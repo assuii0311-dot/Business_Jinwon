@@ -12,7 +12,7 @@
 
 ## 공유용 페이지(HTML)
 
-- `html/proposal/index.html` 추진 제안(결정 안내 + 시나리오 + 계획 + 역할·조건을 한 자료로)
+- `html/proposal/index.html` 추진 제안(결정 안내 + 시나리오 + 계획 + 역할·조건을 한 자료로). 공유 링크: https://claude.ai/artifact/CcfXcnrm9phAnPYsCJPGe8
 - `html/execution-plan/index.html` 추진 계획 전문. 공유 링크: https://claude.ai/artifact/AKEv4SpQa2TdHk1z2PgEpy
 
 ## 착수용 선작업 (`prework/`)
