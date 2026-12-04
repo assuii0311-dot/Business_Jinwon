@@ -15,6 +15,7 @@
 
 - `html/proposal/index.html` 추진 제안(결정 안내 + 시나리오 + 계획 + 역할·조건을 한 자료로). 공유 링크: https://claude.ai/artifact/CcfXcnrm9phAnPYsCJPGe8
 - `html/execution-plan/index.html` 추진 계획 전문. 공유 링크: https://claude.ai/artifact/AKEv4SpQa2TdHk1z2PgEpy
+- `html/service-requirements/index.html` 서비스 성공 요건 도식판(사분면, 경로, 리스크 계통도, 우회 악순환, 질문 관문, 리스크 매트릭스). 공유 링크: https://claude.ai/artifact/R8DyHkCVhHGTmDcaz5VD4x
 
 ## 착수용 선작업 (`prework/`)
 
