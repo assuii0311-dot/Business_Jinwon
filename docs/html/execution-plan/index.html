@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>배송 자동화 추진 계획</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* 문서형 계획서: 왼쪽 정렬 본문 폭 68ch, 표는 1120px까지 확장. 강철빛 중립색 + 깊은 청색 강조, 리스크 등급은 별도 의미색 */
+  --bg: #f4f6f9;
+  --surface: #ffffff;
+  --ink: #1b2430;
+  --ink-soft: #4b5868;
+  --line: #d6dce5;
+  --accent: #244b7a;
+  --accent-soft: #e3ebf5;
+  --high: #b3261e;
+  --high-soft: #fbe6e4;
+  --mid: #9a6400;
+  --mid-soft: #fff1d6;
+  --low: #3d6b4f;
+  --low-soft: #e2f0e7;
+  --font-display: "IBM Plex Sans KR", "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --font-body: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #12171f; --surface: #1a212b; --ink: #e6eaf0; --ink-soft: #a7b1bf; --line: #2e3845;
+    --accent: #8fb3e3; --accent-soft: #223247;
+    --high: #f0867d; --high-soft: #3a2320; --mid: #e3b25a; --mid-soft: #3a2f16; --low: #8cc7a1; --low-soft: #1f3327;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #12171f; --surface: #1a212b; --ink: #e6eaf0; --ink-soft: #a7b1bf; --line: #2e3845;
+  --accent: #8fb3e3; --accent-soft: #223247;
+  --high: #f0867d; --high-soft: #3a2320; --mid: #e3b25a; --mid-soft: #3a2f16; --low: #8cc7a1; --low-soft: #1f3327;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  background: var(--bg); color: var(--ink);
+  font-family: var(--font-body); font-size: 15.5px; line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.page { max-width: 1120px; margin: 0 auto; padding: 32px 20px 72px; }
+header.doc-head { border-bottom: 2px solid var(--accent); padding-bottom: 20px; margin-bottom: 28px; }
+.eyebrow { font-family: var(--font-display); font-weight: 600; font-size: 13px; letter-spacing: .04em; color: var(--accent); text-transform: uppercase; }
+h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(26px, 3.4vw, 36px); line-height: 1.25; margin: 6px 0 10px; text-wrap: balance; }
+.sub { color: var(--ink-soft); max-width: 68ch; margin: 0 0 14px; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 13.5px; color: var(--ink-soft); }
+.meta b { color: var(--ink); font-weight: 600; }
+nav.toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 0; }
+nav.toc a { font-size: 13px; padding: 5px 10px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink); text-decoration: none; background: var(--surface); }
+nav.toc a:hover, nav.toc a:focus-visible { border-color: var(--accent); color: var(--accent); outline: none; }
+section { margin: 40px 0; }
+h2 { font-family: var(--font-display); font-weight: 700; font-size: 22px; margin: 0 0 6px; text-wrap: balance; display: flex; align-items: baseline; gap: 10px; }
+h2 .num { color: var(--accent); font-size: 15px; font-weight: 600; letter-spacing: .02em; }
+h3 { font-family: var(--font-display); font-weight: 600; font-size: 16.5px; margin: 26px 0 8px; color: var(--ink); }
+p, li { max-width: 68ch; }
+.lead { color: var(--ink-soft); margin: 0 0 14px; }
+ol.principles { padding-left: 0; list-style: none; counter-reset: p; display: grid; gap: 10px; margin: 12px 0 0; }
+ol.principles li { counter-increment: p; position: relative; padding: 12px 14px 12px 50px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; max-width: none; }
+ol.principles li::before { content: counter(p); position: absolute; left: 14px; top: 11px; width: 26px; height: 26px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); font-family: var(--font-display); font-weight: 700; font-size: 13px; display: grid; place-items: center; }
+ol.principles li b { font-weight: 600; }
+.stepper { display: flex; gap: 6px; flex-wrap: wrap; margin: 14px 0 20px; }
+.step { flex: 1 1 130px; min-width: 0; background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--accent); border-radius: 6px; padding: 10px 12px; }
+.step .id { font-family: var(--font-display); font-weight: 700; color: var(--accent); font-size: 13px; }
+.step .nm { font-weight: 600; font-size: 14px; margin-top: 2px; }
+.step .ex { font-size: 12.5px; color: var(--ink-soft); margin-top: 4px; line-height: 1.45; }
+.tbl-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); margin: 12px 0 0; }
+table { border-collapse: collapse; width: 100%; font-size: 13.8px; }
+th, td { text-align: left; vertical-align: top; padding: 9px 11px; border-bottom: 1px solid var(--line); line-height: 1.5; }
+thead th { background: var(--accent-soft); color: var(--ink); font-family: var(--font-display); font-weight: 600; font-size: 13px; white-space: nowrap; position: sticky; top: 0; }
+tbody tr:last-child td { border-bottom: none; }
+td.id, th.id { white-space: nowrap; font-family: var(--font-display); font-weight: 600; color: var(--accent); font-variant-numeric: tabular-nums; }
+td.nw { white-space: nowrap; }
+.tbl-wrap.wide table { min-width: 980px; }
+.tbl-wrap.xwide table { min-width: 1180px; }
+.pill { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; white-space: nowrap; line-height: 1.6; }
+.p-high { background: var(--high-soft); color: var(--high); }
+.p-mid { background: var(--mid-soft); color: var(--mid); }
+.p-low { background: var(--low-soft); color: var(--low); }
+.p-acc { background: var(--accent-soft); color: var(--accent); }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 13px; color: var(--ink-soft); margin: 10px 0 0; }
+.callout { background: var(--surface); border-left: 4px solid var(--accent); border-radius: 0 8px 8px 0; padding: 12px 16px; margin: 14px 0; max-width: none; }
+.callout p { margin: 0; max-width: none; }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin-top: 12px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; }
+.card h4 { margin: 0 0 6px; font-family: var(--font-display); font-weight: 600; font-size: 15px; }
+.card ul { margin: 0; padding-left: 18px; }
+.card li { max-width: none; font-size: 14px; }
+footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--ink-soft); font-size: 13px; }
+footer p { max-width: none; margin: 4px 0; }
+a { color: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (max-width: 640px) {
+  body { font-size: 15px; }
+  .page { padding: 20px 16px 56px; }
+  .step { flex-basis: 100%; }
+}
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+</style>
+</head>
+<body>
+<div class="page">
+
+<header class="doc-head">
+  <div class="eyebrow">해사한의원 · 배송 자동화 파트</div>
+  <h1>배송 자동화 추진 계획(안)</h1>
+  <p class="sub">접수부터 시술까지의 물품 공급을 자판기 키팅과 AMR 배송으로 자동화하는 파트의 추진 계획입니다. 날짜가 아니라 단계의 진입·종료 조건, 과업의 선후 관계, 리스크와 대응으로 구성했습니다. 날짜는 단계별 결정의 결과로 뒤에 붙입니다.</p>
+  <div class="meta">
+    <span><b>작성일</b> 2026-12-04</span>
+    <span><b>상태</b> 제안용 초안</span>
+    <span><b>기준 문서</b> 해사한의원 AI &amp; Robotics System Blueprint (2026-11-20)</span>
+    <span><b>범위</b> 자동화 파트 (Clinic OS·RES 개발은 발주자 범위)</span>
+  </div>
+  <nav class="toc" aria-label="목차">
+    <a href="#principles">1 원칙</a>
+    <a href="#ops">2 운영 전환 단계</a>
+    <a href="#stages">3 프로젝트 단계</a>
+    <a href="#tasks">4 과업 리스트</a>
+    <a href="#risks">5 리스크 레지스터</a>
+    <a href="#risk-stage">6 리스크와 단계</a>
+    <a href="#gates">7 Go/No-Go</a>
+    <a href="#dates">8 날짜 도출</a>
+    <a href="#scenarios">부록 시나리오</a>
+  </nav>
+</header>
+
+<section id="principles">
+  <h2><span class="num">1</span>계획의 원칙</h2>
+  <ol class="principles">
+    <li><b>단계는 종료 조건으로 정의한다.</b> "몇 월"이 아니라 "무엇이 결정되고 무엇이 검증되면 다음 단계로 간다"로 쓴다.</li>
+    <li><b>결정이 과업을 만든다.</b> 네 가지 결정(트레이 표준, 자판기 방식, 수취 선반 방식, AMR 인계 방식)이 뒤의 과업 범위를 바꾸므로 앞 단계에 몰아 둔다.</li>
+    <li><b>운영 단계와 프로젝트 단계를 구분한다.</b> 운영은 P1 수동, P2 자판기 키팅, P3 AMR 배송으로 전환되고, 프로젝트는 그 전환을 준비·검증하는 7개 단계로 진행한다.</li>
+    <li><b>리스크는 과업과 시나리오에 연결한다.</b> 대응이 없는 리스크는 과업으로 만들고, 시험이 없는 리스크는 시나리오로 만든다.</li>
+    <li><b>모든 단계에 수동 복귀 경로를 둔다.</b> 자동화가 멈춰도 시술이 멈추지 않는다.</li>
+  </ol>
+</section>
+
+<section id="ops">
+  <h2><span class="num">2</span>운영 전환 단계</h2>
+  <p class="lead">의원의 물류 운영이 거치는 세 단계입니다. 각 단계는 진입 조건을 충족해야 들어가고, 유지 조건을 잃으면 앞 단계로 복귀합니다.</p>
+  <div class="tbl-wrap wide">
+  <table>
+    <thead><tr><th class="id">운영 단계</th><th>내용</th><th>진입 조건</th><th>유지 조건</th><th>복귀 경로</th></tr></thead>
+    <tbody>
+      <tr><td class="id">P1 수동 적재·운반</td><td>직원이 표준 트레이에 오더별 키팅, 직원 또는 임대 로봇이 운반, 간호사 인수 기록</td><td>개원, 절차서·기록 양식, 표준 트레이 확보</td><td>기록 누락률 기준 이하</td><td>해당 없음 (기준 운영)</td></tr>
+      <tr><td class="id">P2 자판기 키팅 + 기존 운반</td><td>자판기가 키팅, 운반은 P1 방식 유지</td><td>SAT 통과, 출고·재고 기록 대조 합격, 수동 복귀 훈련 완료</td><td>물품 오류율이 P1 이하</td><td>자판기 정지 시 P1 수동 키팅</td></tr>
+      <tr><td class="id">P3 자판기 + AMR 배송</td><td>키팅부터 하역까지 자동. 간호사 인수, 의료인 승인, VIP 직원 배송은 유지</td><td>시나리오 12개 시범 통과, 교육·장애 창구 확정</td><td>정시 시작률·오류율 목표 달성</td><td>AMR 정지 시 P2 운반 방식</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section id="stages">
+  <h2><span class="num">3</span>프로젝트 추진 단계</h2>
+  <p class="lead">S2 수동 운영·측정과 S3 소싱·계약은 병행합니다. S2의 실측값이 S3의 발주 사양을 보정하고, S3의 공급사 회신이 S1의 방식 결정을 확정합니다.</p>
+  <div class="stepper" aria-label="단계 개요">
+    <div class="step"><div class="id">S0</div><div class="nm">정의·합의</div><div class="ex">범위, 역할, 결정 기한, 보상 합의</div></div>
+    <div class="step"><div class="id">S1</div><div class="nm">기준·방식 결정</div><div class="ex">수치, 트레이, 네 가지 방식, 선시공</div></div>
+    <div class="step"><div class="id">S2</div><div class="nm">수동 운영·측정</div><div class="ex">P1 가동, 기준선과 실측</div></div>
+    <div class="step"><div class="id">S3</div><div class="nm">소싱·계약</div><div class="ex">시험, RFP, 선정, 계약</div></div>
+    <div class="step"><div class="id">S4</div><div class="nm">연동 명세·제작 감독</div><div class="ex">API 동결, 검수표, FAT</div></div>
+    <div class="step"><div class="id">S5</div><div class="nm">설치·시범 운영</div><div class="ex">SAT, P2 가동, 12 시나리오</div></div>
+    <div class="step"><div class="id">S6</div><div class="nm">가동·인수</div><div class="ex">교육, 장애 창구, 인수</div></div>
+  </div>
+  <div class="tbl-wrap xwide">
+  <table>
+    <thead><tr><th class="id">단계</th><th>목적</th><th>진입 조건</th><th>핵심 결정</th><th>종료 조건 (산출물)</th><th>운영 연계</th></tr></thead>
+    <tbody>
+      <tr><td class="id">S0 정의·합의</td><td>범위, 전제, 역할, 결정 방식을 합의</td><td>발주자의 참여 요청</td><td>리드 범위, 결정 기한 규칙</td><td>합의서(범위, R&amp;R, 결정 기한, 보상), 자료·현장 접근</td><td>없음</td></tr>
+      <tr><td class="id">S1 기준·방식 결정</td><td>장비 규격의 입력값과 네 가지 방식 결정</td><td>S0 완료</td><td>트레이 표준, 자판기 방식 1차, 선반 방식, AMR 인계 방식 1차, 발주 구조</td><td>수치 기준서, 트레이 표준, 요구사항 분해표, 규제 확인 결과, 방식 결정서, 선시공 규격 승인, RFI 발송</td><td>P1 준비</td></tr>
+      <tr><td class="id">S2 수동 운영·측정</td><td>P1을 가동하고 발주 사양의 근거 데이터를 얻음</td><td>절차서·양식·담당 확정, 개원</td><td>선배송 품목 범위 규칙</td><td>기준선 KPI, 변경률·소요시간·반려율 실측, 사양 보정안</td><td>P1 가동</td></tr>
+      <tr><td class="id">S3 소싱·계약</td><td>공급사와 트랙을 확정하고 보호 조항이 있는 계약 체결</td><td>RFI 회신, S1 방식 결정, S2 1차 실측</td><td>트랙 F/S 확정, 공급사 선정, 일괄·분리 발주</td><td>시험 결과서, 평가표, 기술 부속서, 서명 계약</td><td>없음</td></tr>
+      <tr><td class="id">S4 연동 명세·제작 감독</td><td>장치와 RES의 인터페이스를 동결하고 제작을 검증</td><td>계약 체결</td><td>합격 기준, 축퇴 운영 명세</td><td>API·식별자 사전, 시나리오 검수표, 변경 대장, FAT 성적서</td><td>P2 준비</td></tr>
+      <tr><td class="id">S5 설치·시범 운영</td><td>현장 설치와 시나리오 기반 통합 검증</td><td>FAT 통과, 선시공 완료</td><td>P2 가동 승인, P3 가동 승인</td><td>SAT 결과, 자판기 사용 승인, 시범 운영 보고(12 시나리오)</td><td>P2 가동, P3 시범</td></tr>
+      <tr><td class="id">S6 가동·인수</td><td>운영을 의원에 이관</td><td>시범 통과</td><td>운영 책임자, 장애 창구, 유지보수 범위</td><td>교육 기록, 인계 목록, 유지보수 계약, 최종 인수 서명</td><td>P3 정식 가동</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="callout"><p><b>두 트랙.</b> 트랙 F는 기성 장비 기반으로 일정을 지키는 경로(기성 보관장 개조 또는 반자동 키팅, 선반형 AMR과 수동 하차, 패스스루 선반)이고, 트랙 S는 주문제작으로 일정을 조정하는 경로(트레이 키팅 전용 자판기, 컨베이어 인계, 구동형 선반)입니다. S1에서 1차 판단하고 S3에서 확정합니다.</p></div>
+</section>
+
+<section id="tasks">
+  <h2><span class="num">4</span>과업 리스트</h2>
+  <p class="lead">담당 표기: <b>리드</b> 자동화 리드, <b>발주자</b> 성진원·Clinic OS, <b>공급사</b>, <b>의원</b> 원장·간호·데스크·창고, <b>외부</b> 인테리어·법무. 연계 열의 R은 리스크 번호, S는 부록의 시나리오 번호입니다.</p>
+
+  <h3>S0 정의·합의</h3>
+  <div class="tbl-wrap xwide"><table>
+    <thead><tr><th class="id">ID</th><th>과업</th><th>선행</th><th>입력</th><th>산출물</th><th>담당</th><th>연계</th></tr></thead>
+    <tbody>
+      <tr><td class="id">H0</td><td>범위·전제·결정 기한·보상 합의</td><td>없음</td><td>제안 자료, 발주자 답변 6개</td><td>합의서</td><td>리드, 발주자</td><td>R15</td></tr>
+      <tr><td class="id">H1</td><td>일정 재수립, 리스크 레지스터, 결정 대장, 주간 보고 체계</td><td>H0</td><td>본 계획</td><td>운영 중인 일정표·리스크 목록·결정 대장</td><td>리드</td><td>R15</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>S1 기준·방식 결정</h3>
+  <div class="tbl-wrap xwide"><table>
+    <thead><tr><th class="id">ID</th><th>과업</th><th>선행</th><th>입력</th><th>산출물</th><th>담당</th><th>연계</th></tr></thead>
+    <tbody>
+      <tr><td class="id">A1</td><td>수치 기준서: 시술실 수, 일 시술 건수, 피크 오더, SKU, 키트 부피·무게, 동선 실측</td><td>H0</td><td>의원 운영 계획, 도면, 시술 메뉴</td><td>수치 기준서, 실측 도면</td><td>리드, 의원</td><td>R2, S1</td></tr>
+      <tr><td class="id">A5</td><td>트레이 표준: 치수, 하중, 식별자, 적층, 수동 운영 호환</td><td>A1</td><td>키트 부피·무게, 선반·AMR 일반 규격</td><td>트레이 표준서</td><td>리드(안), 발주자(확정)</td><td>R3, S12</td></tr>
+      <tr><td class="id">A2</td><td>요구사항 분해표: 250단계를 기성/개조/신규/수동/보류, P1/P2/P3으로 분류</td><td>H0</td><td>블루프린트</td><td>분해표</td><td>리드</td><td>R1, R4</td></tr>
+      <tr><td class="id">A3</td><td>운영 전환 단계 P1~P3 정의와 전환·복귀 조건</td><td>A2</td><td>분해표</td><td>운영 전환 기준서</td><td>리드(안), 발주자(합의)</td><td>R14</td></tr>
+      <tr><td class="id">A4</td><td>규제·안전 체크리스트와 확인 의뢰: 의약품 보관·출고, 승인 전 출고, 로봇 안전, 위치정보, 소방·자동문</td><td>H0</td><td>운영 기준, 품목 목록</td><td>체크리스트, 법무 확인 결과</td><td>리드(목록), 외부(확인)</td><td>R6, R18, S10</td></tr>
+      <tr><td class="id">B1</td><td>자판기 방식 비교: 주문제작 / 기성 보관장·약국 자동화 개조 / 반자동 피킹 보조</td><td>A1, A5, A2</td><td>수치, 트레이, 분해표, 시장 조사</td><td>비교 분석서, 1차 권고</td><td>리드</td><td>R1, S11</td></tr>
+      <tr><td class="id">B3</td><td>수취 선반 방식: 실내 구동형 / 복도 패스스루 / 단순 선반</td><td>A5, D1</td><td>트레이, 공간 요건</td><td>권고안</td><td>리드(권고), 발주자(결정)</td><td>R8, S2, S5</td></tr>
+      <tr><td class="id">B2</td><td>AMR 인계 방식과 대수: 컨베이어 / 선반형 + 수동 하차, 피크 기준 대수·버퍼</td><td>A1, A5, B3</td><td>수치, 트레이, 선반 방식</td><td>사양 설정서</td><td>리드</td><td>R1, S1, S4</td></tr>
+      <tr><td class="id">B4</td><td>보조 장치 목록과 공급 경로: RTLS 진동벨, 키오스크·단말, 사원증 리더, 자동문 연동, 무전 TTS</td><td>A2</td><td>분해표</td><td>장치 목록, 담당 지정안</td><td>리드(목록), 발주자(담당 지정)</td><td>R11</td></tr>
+      <tr><td class="id">B5</td><td>발주 구조: 일괄 vs 분리, 인터페이스 책임 분할, RES 공급 주체</td><td>B1, B2, B4</td><td>방식 결정</td><td>발주 구조 제안서, 인터페이스 책임표</td><td>리드(안), 발주자(결정)</td><td>R4</td></tr>
+      <tr><td class="id">B6</td><td>축퇴 운영·수동 대체 명세: 통신 단절, 장치 고장, 시술 임박 시 동작</td><td>A2, A3</td><td>분해표, 전환 기준</td><td>축퇴 운영 명세</td><td>리드, 발주자</td><td>R14, S6, S7</td></tr>
+      <tr><td class="id">D1</td><td>공간·설비 요건: 복도·문 폭, 문턱, 창고 면적, 충전, 전원·통신, 공사 경계</td><td>A1</td><td>실측 도면</td><td>배치도 요건, 공종 책임표</td><td>리드, 외부</td><td>R3, R18</td></tr>
+      <tr><td class="id">D2</td><td>선시공 여유 규격 확정: 창고, 수취 선반, 충전, 전원·통신</td><td>A5, B3, D1</td><td>트레이, 선반 방식, 요건</td><td>도면 승인</td><td>리드(요건), 외부(도면), 발주자(승인)</td><td>R3, S12</td></tr>
+      <tr><td class="id">C1</td><td>후보사 조사와 RFI: 자판기, AMR, 선반, 보조 장치</td><td>A5, B1, B2, B3</td><td>트레이 표준, 방식 1차 권고</td><td>후보사 목록, RFI 회신 정리</td><td>리드</td><td>R1, R12, R13</td></tr>
+      <tr><td class="id">G1</td><td>원내 R&amp;R: 선배송, 승인, VIP 배송, 인수·반려, 창고, 문 개방</td><td>A2</td><td>분해표</td><td>R&amp;R 표</td><td>리드(안), 의원(확정)</td><td>R9, R10</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>S2 수동 운영·측정</h3>
+  <div class="tbl-wrap xwide"><table>
+    <thead><tr><th class="id">ID</th><th>과업</th><th>선행</th><th>입력</th><th>산출물</th><th>담당</th><th>연계</th></tr></thead>
+    <tbody>
+      <tr><td class="id">F1</td><td>수동 운영 절차서와 기록 양식: 오더 확인, 트레이 키팅, 운반, 인수, 변경·반려·반품, 수동 대체 규칙</td><td>A5, G1, B6</td><td>트레이, R&amp;R, 축퇴 명세</td><td>절차서, 양식</td><td>리드(작성), 의원(실행)</td><td>R9, R16, S6, S8</td></tr>
+      <tr><td class="id">F1a</td><td>담당자 선정·배치·교육, 임대 로봇 운반 여부 결정</td><td>F1</td><td>절차서</td><td>배치표, 교육 기록</td><td>리드, 의원</td><td>R16</td></tr>
+      <tr><td class="id">F1b</td><td>측정 설계: 지표 정의, 기록 경로, 분석 방법</td><td>F1</td><td>KPI 정의</td><td>측정 계획</td><td>리드</td><td>R2, S8</td></tr>
+      <tr><td class="id">F2</td><td>실측과 사양 보정: 키팅·운반·인수 시간, 변경률, 반려율, 피크 오더</td><td>F1b, 개원</td><td>P1 기록</td><td>실측값, 발주 사양 조정안, 선배송 품목 규칙</td><td>리드</td><td>R2, R7, S3</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>S3 소싱·계약</h3>
+  <div class="tbl-wrap xwide"><table>
+    <thead><tr><th class="id">ID</th><th>과업</th><th>선행</th><th>입력</th><th>산출물</th><th>담당</th><th>연계</th></tr></thead>
+    <tbody>
+      <tr><td class="id">C2</td><td>샘플·모형 시험: 대표 품목 배출·파손, 트레이 인계, 도킹·하역, 자동문·장애물 정지</td><td>C1, A5</td><td>후보사 회신, 트레이</td><td>시험 계획, 결과서</td><td>리드(설계·참관), 공급사(수행)</td><td>R1, R3, R18, S5, S12</td></tr>
+      <tr><td class="id">C3</td><td>RFP, 견적, 시연</td><td>C2, F2(1차)</td><td>분해표, 시험 결과, 실측값</td><td>RFP 패키지, 견적 비교</td><td>리드</td><td>R12, R17</td></tr>
+      <tr><td class="id">C4</td><td>평가·선정: 기술, 비용, 납기, 총비용, 의존도·단종</td><td>C3</td><td>견적, 시연</td><td>평가표, 추천안, 트랙 확정</td><td>리드(평가), 발주자(결정)</td><td>R1, R13, R17</td></tr>
+      <tr><td class="id">C5</td><td>과업서, 기술 부속서, 검수·지급·지연 조항, API 이용권, 도면·설정 인계</td><td>C4, B5</td><td>추천안, 발주 구조</td><td>계약 기술 부속서, 서명 계약</td><td>리드(기술), 발주자·외부(계약)</td><td>R12, R13, S11</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>S4 연동 명세·제작 감독</h3>
+  <div class="tbl-wrap xwide"><table>
+    <thead><tr><th class="id">ID</th><th>과업</th><th>선행</th><th>입력</th><th>산출물</th><th>담당</th><th>연계</th></tr></thead>
+    <tbody>
+      <tr><td class="id">E1</td><td>RES와 장치 간 API, 상태, 식별자 사전, 중복 방지·재시도 규칙</td><td>C5, B5</td><td>블루프린트, 공급사 API</td><td>API·상태 명세</td><td>발주자(작성), 리드(장치 측 검토), 공급사</td><td>R4, R5, S7</td></tr>
+      <tr><td class="id">E2</td><td>연동 범위, 성능 목표, 합격 기준</td><td>E1, F2</td><td>명세, 실측값</td><td>합격 기준서</td><td>리드, 발주자</td><td>R5</td></tr>
+      <tr><td class="id">E3</td><td>설계 개정본과 시나리오 검수표: 12 시나리오를 FAT·SAT·시범 항목으로 전개</td><td>E2</td><td>시나리오</td><td>개정본, 검수표</td><td>리드</td><td>R14, 전체 S</td></tr>
+      <tr><td class="id">F3</td><td>제작·연동 검토, 변경 관리</td><td>C5</td><td>제작 도면, 진척</td><td>검토 결과, 변경 대장</td><td>리드</td><td>R12</td></tr>
+      <tr><td class="id">D3</td><td>설치 일정·연관 업체 조정</td><td>C5, D2</td><td>계약 납기, 공사 일정</td><td>설치 일정표</td><td>리드</td><td>R3</td></tr>
+      <tr><td class="id">F4</td><td>공장 인수시험(FAT): 처리량, 오류 주입, 단절 시험 포함</td><td>F3, E3</td><td>검수표</td><td>FAT 성적서 검토 의견, 재시험 목록</td><td>리드(판정), 공급사(수행)</td><td>R1, R12, S1, S4, S7</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>S5 설치·시범 운영</h3>
+  <div class="tbl-wrap xwide"><table>
+    <thead><tr><th class="id">ID</th><th>과업</th><th>선행</th><th>입력</th><th>산출물</th><th>담당</th><th>연계</th></tr></thead>
+    <tbody>
+      <tr><td class="id">F5</td><td>설치, 현장 인수시험(SAT), P2 가동 승인</td><td>F4, D3</td><td>검수표</td><td>SAT 결과, 사용 승인</td><td>리드, 공급사, 발주자(승인)</td><td>R18</td></tr>
+      <tr><td class="id">F6</td><td>통합 시범 운영: 12 시나리오 실제 경로 시험, P3 가동 승인</td><td>F5, E1</td><td>검수표</td><td>시범 운영 보고, 잔여 결함 목록</td><td>리드, 발주자, 의원, 공급사</td><td>전체 R, 전체 S</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>S6 가동·인수</h3>
+  <div class="tbl-wrap xwide"><table>
+    <thead><tr><th class="id">ID</th><th>과업</th><th>선행</th><th>입력</th><th>산출물</th><th>담당</th><th>연계</th></tr></thead>
+    <tbody>
+      <tr><td class="id">G2</td><td>교육과 운영 인계 목록: 수동 전환, 에러 연락망, 일상 점검</td><td>F6</td><td>절차서, 공급사 자료</td><td>교육 기록, 인계 목록</td><td>리드, 공급사</td><td>R9, R14</td></tr>
+      <tr><td class="id">G3</td><td>운영 책임자, 장애 창구, 유지보수 계약(SLA, 부품)</td><td>F6</td><td>공급사 조건</td><td>지원 체계 문서, 유지보수 계약</td><td>리드(안), 의원, 발주자</td><td>R13</td></tr>
+      <tr><td class="id">G4</td><td>최종 인수와 정식 가동 판정</td><td>G2, G3</td><td>시범 보고, 잔여 결함</td><td>인수 판정 자료, 서명</td><td>리드(자료), 발주자(승인)</td><td>R20</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="risks">
+  <h2><span class="num">5</span>리스크 레지스터</h2>
+  <p class="lead">영향은 <span class="pill p-high">상</span> 사업 성패 또는 2개월 이상 지연, <span class="pill p-mid">중</span> 비용·일정에 큰 영향, <span class="pill p-low">하</span> 보완 가능. 가능성은 높·중·낮.</p>
+  <div class="tbl-wrap xwide"><table>
+    <thead><tr><th class="id">ID</th><th>리스크</th><th>원인</th><th>영향</th><th>가능성</th><th>조기 신호</th><th>대응 (예방·완화)</th><th>담당</th><th>연계</th></tr></thead>
+    <tbody>
+      <tr><td class="id">R1</td><td>문서 사양의 자판기가 기성품에 없어 주문제작이 되고 납기·비용이 초과</td><td>트레이 키팅 + 컨베이어 인계 조합의 기성 사례 부재</td><td><span class="pill p-high">상</span></td><td><span class="pill p-high">높</span></td><td>RFI 회신에서 개조 범위가 크거나 납기 4개월 이상</td><td>방식 비교로 기성 개조·반자동 대안 확보, 트랙 F/S 병행, 브리지 운영</td><td class="nw">리드</td><td class="nw">B1, C1, C4, S11</td></tr>
+      <tr><td class="id">R2</td><td>수치 미확보로 장비 과소·과대 사양</td><td>개원 전이라 실적 없음, 의원 자료 부족</td><td><span class="pill p-high">상</span></td><td><span class="pill p-high">높</span></td><td>수치 기준서에 가정 항목이 절반 이상</td><td>유사 의원 벤치마크, 보수적 가정, P1 실측으로 보정, 발주 수량 조정 조항</td><td class="nw">리드</td><td class="nw">A1, F2, S1</td></tr>
+      <tr><td class="id">R3</td><td>선시공 후 장비·트레이 치수 불일치</td><td>선시공이 공급사 선정보다 앞섬</td><td><span class="pill p-high">상</span></td><td><span class="pill p-mid">중</span></td><td>트레이 표준 미확정 상태로 도면 승인 요구</td><td>트레이 표준 선확정, 여유 규격, RFI에 표준 명시</td><td class="nw">리드</td><td class="nw">A5, D2, S12</td></tr>
+      <tr><td class="id">R4</td><td>통합 책임 공백으로 연동 실패 시 책임 공방</td><td>RES 소유·인터페이스 책임 미정</td><td><span class="pill p-high">상</span></td><td><span class="pill p-mid">중</span></td><td>발주 구조 결정 지연, 공급사가 "타사 장치는 범위 외" 회신</td><td>발주 구조 결정, 인터페이스 책임표, 통합 시운전 책임자 지정</td><td class="nw">발주자</td><td class="nw">B5, C5, E1</td></tr>
+      <tr><td class="id">R5</td><td>Clinic OS·RES 지연으로 장비 시험 불가</td><td>개발 일정과 장비 일정의 결합</td><td><span class="pill p-high">상</span></td><td><span class="pill p-mid">중</span></td><td>연동 명세 동결 지연</td><td>장치 단독 시험 모드(수동 명령·시뮬레이터), 명세 조기 동결, FAT는 장치 단독으로</td><td class="nw">발주자</td><td class="nw">E1, E2, F4</td></tr>
+      <tr><td class="id">R6</td><td>의약품 자동 보관·출고 또는 승인 전 출고가 규제상 불가</td><td>법무 확인 미실시</td><td><span class="pill p-high">상</span></td><td><span class="pill p-mid">중</span></td><td>확인 의뢰 지연</td><td>S1에서 확인, 불가 시 의약품은 승인 후 2차 출고 또는 비치품 전환</td><td class="nw">리드, 외부</td><td class="nw">A4, S10</td></tr>
+      <tr><td class="id">R7</td><td>의료인 변경률이 높아 재배송 과다, 자동화 효과 상쇄</td><td>승인 전 선배송 원칙</td><td><span class="pill p-mid">중</span></td><td><span class="pill p-mid">중</span></td><td>P1 변경률 20% 초과</td><td>선배송 품목 범위 규칙, 변동 품목은 승인 후 출고</td><td class="nw">리드</td><td class="nw">F2, S3</td></tr>
+      <tr><td class="id">R8</td><td>AMR 실내 진입 제약으로 배송 창 협소, 직원 개입 상시화</td><td>실내 선반 하역 설계, 수동 문</td><td><span class="pill p-mid">중</span></td><td><span class="pill p-high">높</span></td><td>시범에서 입실 보류 빈발</td><td>복도 패스스루 선반, 자동 개폐 장치, 선반형 AMR + 수동 하차</td><td class="nw">리드</td><td class="nw">B3, S2, S5</td></tr>
+      <tr><td class="id">R9</td><td>간호사 검수 부하와 저항으로 우회·기록 누락</td><td>트레이당 9단계 검수 추가</td><td><span class="pill p-mid">중</span></td><td><span class="pill p-high">높</span></td><td>P1에서 기록 누락률 상승</td><td>검수를 스캔 1회 + 예외 입력으로 축소, 현장 참여 설계, 교육</td><td class="nw">리드, 의원</td><td class="nw">G1, F1, G2</td></tr>
+      <tr><td class="id">R10</td><td>창고 무인 시 오류 복구 지연</td><td>창고 상주 인력 미정</td><td><span class="pill p-mid">중</span></td><td><span class="pill p-mid">중</span></td><td>오류 복구 평균 10분 초과</td><td>인력 모델 결정, 원격 복구 기능, 복구 SLA</td><td class="nw">리드, 의원</td><td class="nw">G1, S4</td></tr>
+      <tr><td class="id">R11</td><td>보조 장치(RTLS, 단말, 리더, 자동문 연동) 조달 누락으로 절차 미작동</td><td>소싱 목록에 없음</td><td><span class="pill p-mid">중</span></td><td><span class="pill p-high">높</span></td><td>담당자 미지정 상태로 선시공 진행</td><td>목록화, 담당 지정, 선시공에 전원·통신 반영</td><td class="nw">리드, 발주자</td><td class="nw">B4, D2</td></tr>
+      <tr><td class="id">R12</td><td>공급사 납기 지연</td><td>제작·개조 범위, 부품 수급</td><td><span class="pill p-mid">중</span></td><td><span class="pill p-mid">중</span></td><td>제작 검토에서 마일스톤 2주 이상 지연</td><td>단계 검수·지급, 지연 조항, 브리지 운영</td><td class="nw">리드</td><td class="nw">C5, F3, S11</td></tr>
+      <tr><td class="id">R13</td><td>공급사 의존·단종·API 폐쇄</td><td>소수 공급사, 비공개 프로토콜</td><td><span class="pill p-mid">중</span></td><td><span class="pill p-mid">중</span></td><td>API 문서 제공 거부, 유지보수 단가 과다</td><td>API 이용권, 도면·설정 인계 의무, 총비용 평가, 2순위 공급사 유지</td><td class="nw">리드</td><td class="nw">C4, C5, G3</td></tr>
+      <tr><td class="id">R14</td><td>통신·시스템 장애 시 축퇴 운영 미정의로 운영 중단</td><td>오프라인 동작 미명세</td><td><span class="pill p-mid">중</span></td><td><span class="pill p-mid">중</span></td><td>단절 시험 항목 없음</td><td>축퇴 운영 명세, 수동 대체 규칙, 단절 시험</td><td class="nw">리드, 발주자</td><td class="nw">B6, E3, S6, S7</td></tr>
+      <tr><td class="id">R15</td><td>발주자 측 결정 지연으로 연쇄 지연</td><td>결정 창구·기한 미정</td><td><span class="pill p-mid">중</span></td><td><span class="pill p-mid">중</span></td><td>결정 대장에 기한 초과 항목 누적</td><td>5영업일 결정 기한, 단일 창구, 결정 대장</td><td class="nw">발주자</td><td class="nw">H0, H1</td></tr>
+      <tr><td class="id">R16</td><td>개원 혼란기와 조사·측정이 겹쳐 협조 부족</td><td>일정 중첩</td><td><span class="pill p-mid">중</span></td><td><span class="pill p-high">높</span></td><td>자료 요청 응답 지연</td><td>개원 전 자료 선확보, 측정 항목 최소화, 기록을 업무 흐름에 내장</td><td class="nw">리드</td><td class="nw">A1, F1b, S8</td></tr>
+      <tr><td class="id">R17</td><td>예산 미확정으로 방식 선택 불가</td><td>예산 항목 부재</td><td><span class="pill p-mid">중</span></td><td><span class="pill p-mid">중</span></td><td>상한 질의에 미응답</td><td>S0에서 상한 확인, 트랙별 비용 범위 제시</td><td class="nw">발주자</td><td class="nw">H0, C4</td></tr>
+      <tr><td class="id">R18</td><td>안전 사고(AMR과 고객 접촉, 끼임, 문 충돌)</td><td>고객 동선 공유, 자동문</td><td><span class="pill p-high">상</span></td><td><span class="pill p-low">낮</span></td><td>정지 시험 미실시</td><td>안전 규격 인증 기종, 동선 분리, 정지·복구 시험, 보험</td><td class="nw">리드, 공급사</td><td class="nw">A4, C2, F5</td></tr>
+      <tr><td class="id">R19</td><td>다회용 자산 추적 실패로 재고 불일치</td><td>식별 수단 미정</td><td><span class="pill p-low">하</span></td><td><span class="pill p-mid">중</span></td><td>잔여량 수기 기록</td><td>식별 기술 결정(바코드·RFID), Clinic OS 기능 반영</td><td class="nw">리드, 발주자</td><td class="nw">A2, S9</td></tr>
+      <tr><td class="id">R20</td><td>단일 의원 규모에서 투자 회수 미달</td><td>수요 대비 투자 과다</td><td><span class="pill p-high">상</span></td><td><span class="pill p-mid">중</span></td><td>수치 기준서의 피크 오더가 장비 최소 처리량에 미달</td><td>KPI 기준선·목표 설정, 단계별 투자(P2까지 먼저), 확장 전제 확인</td><td class="nw">발주자</td><td class="nw">A1, G4</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="risk-stage">
+  <h2><span class="num">6</span>리스크와 단계의 연결</h2>
+  <div class="grid2">
+    <div class="card"><h4>S1에서 닫아야 하는 리스크</h4><ul><li>R2 수치, R3 치수 불일치, R6 규제, R8 실내 진입, R11 보조 장치, R17 예산</li><li>이 단계가 끝날 때 조기 신호가 남아 있으면 S3 진입을 보류한다.</li></ul></div>
+    <div class="card"><h4>S2에서 데이터로 판정하는 리스크</h4><ul><li>R7 변경률, R9 검수 부하, R16 개원 중첩</li><li>실측값이 규칙으로 바뀐다.</li></ul></div>
+    <div class="card"><h4>S3에서 계약으로 전가·완화하는 리스크</h4><ul><li>R1 주문제작, R4 통합 책임, R12 납기, R13 의존·단종</li></ul></div>
+    <div class="card"><h4>S4·S5에서 시험으로 증명하는 리스크</h4><ul><li>R5 Clinic OS 지연, R14 축퇴 운영, R18 안전</li><li>시나리오 검수표가 증명 수단이다.</li></ul></div>
+    <div class="card"><h4>전 단계 관리</h4><ul><li>R15 결정 지연, R20 투자 회수</li></ul></div>
+  </div>
+</section>
+
+<section id="gates">
+  <h2><span class="num">7</span>단계별 Go/No-Go 판단 항목</h2>
+  <div class="tbl-wrap wide"><table>
+    <thead><tr><th class="id">전환</th><th>판단 항목</th></tr></thead>
+    <tbody>
+      <tr><td class="id">S1 종료</td><td>네 가지 방식 결정이 문서화됨. 트레이 표준 확정. 선시공 승인. 규제 확인 결과 수령. RFI 회신 3개사 이상.</td></tr>
+      <tr><td class="id">S3 종료</td><td>트랙 확정. 계약에 단계 검수·지연 조항·API 이용권·인계 의무 포함. 2순위 공급사 식별.</td></tr>
+      <tr><td class="id">P2 가동</td><td>SAT 합격. 출고·재고 기록 대조 오차 기준 이하. 수동 복귀 훈련 완료. 장애 연락망 가동.</td></tr>
+      <tr><td class="id">P3 가동</td><td>12 시나리오 통과. 잔여 결함에 안전·재고 관련 항목 없음. 운영 책임자·장애 창구 지정. 유지보수 계약 체결.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="dates">
+  <h2><span class="num">8</span>날짜는 어디서 나오는가</h2>
+  <ul>
+    <li>S1 종료는 선시공 마감에 묶인다. 이것이 유일한 외부 고정 시점이다.</li>
+    <li>S3 종료는 RFI 회신과 샘플 시험 소요에 따라 정해진다. 트랙 F와 S에서 1~3주 차이가 난다.</li>
+    <li>S4 종료(FAT)는 계약 시점에 공급사 납기를 더해 정해진다. 트랙 F는 6~8주, 트랙 S는 3~5개월이다.</li>
+    <li>P2·P3 가동은 FAT와 선시공 완료 중 늦은 쪽에 설치·SAT·시범 기간을 더해 정해진다.</li>
+    <li>따라서 제안 단계에서는 날짜를 "S1 종료 후 확정"으로 쓰고, 트랙별 기간만 범위로 제시한다.</li>
+  </ul>
+</section>
+
+<section id="scenarios">
+  <h2><span class="num">부록</span>시나리오 12개</h2>
+  <p class="lead">문서의 절차가 현장에서 어디서 멈추는지를 보여주는 상황입니다. 각 시나리오는 결정 하나와 시험 하나로 끝나며, 그대로 시범 운영 검수표가 됩니다.</p>
+  <div class="tbl-wrap xwide"><table>
+    <thead><tr><th class="id">번호</th><th>상황</th><th>문서가 정한 것</th><th>비어 있는 것</th><th>필요한 결정</th><th>검증 시점</th></tr></thead>
+    <tbody>
+      <tr><td class="id">S1</td><td>10:30, 15분 안에 일반실 4건과 VIP 1건이 결제됨</td><td>VIP 우선(06.20~06.22), 공용 배출구 1개, 버퍼 부족 시 보류(06.42)</td><td>트레이당 키팅 시간, 버퍼 슬롯 수, AMR 대수, 처리량 목표</td><td>처리량 사양, 버퍼 용량, AMR 대수</td><td>A1 수치, B2 용량 모델, FAT 처리량 시험</td></tr>
+      <tr><td class="id">S2</td><td>고객 입실 후 의료인이 시술 항목을 바꿈</td><td>AMR 문 밖 대기, 직원이 고객을 이동시킴(08.28~08.31)</td><td>고객이 어디로 얼마나 나가는가, 고객 경험</td><td>패스스루 선반, 또는 변경 오더는 직원 수운반</td><td>P1 변경 건 처리 시간 측정, 시범 운영</td></tr>
+      <tr><td class="id">S3</td><td>하루 상담 오더의 30%가 의료인 검토에서 변경됨</td><td>변경 시 전량 재배송 경로(08.11~08.37)</td><td>변경률 실측값, 선배송 손익분기</td><td>선배송 품목 범위 규칙(고정 품목만 선배송)</td><td>P1 측정, S2 규칙 확정</td></tr>
+      <tr><td class="id">S4</td><td>피크에 자판기 배출 오류, AMR은 도킹 대기 중</td><td>정지·직원 확인·재개(06.33~06.36), AMR 대기(07.07)</td><td>창고 상주 인력 여부, 복구 시간 예산, 대기 AMR 재배정</td><td>창고 인력 모델, 복구 SLA, 미션 재배정 규칙</td><td>FAT 오류 주입 시험, 시범 운영</td></tr>
+      <tr><td class="id">S5</td><td>AMR이 시술실 앞에 도착했는데 문이 닫혀 있음</td><td>직원 개방 요청, 1분 후 무전 TTS(07.30~07.33)</td><td>누가 몇 초 안에 여는가, 자동 개폐 옵션</td><td>자동 개폐 장치 설치(선시공 영향) 또는 SOP</td><td>C2 동선 시험, 시범 운영</td></tr>
+      <tr><td class="id">S6</td><td>간호사가 트레이를 반려했는데 시술 시작 5분 전</td><td>대체 출고 1회(07.76~07.90)</td><td>시간 예산, 간호사 수동 대체 허용 시점, 재고 기록 정합</td><td>수동 대체 규칙과 기록 방식</td><td>F1 절차서, 시범 운영</td></tr>
+      <tr><td class="id">S7</td><td>Clinic OS 또는 네트워크가 20분 끊김</td><td>마일스톤에 "통신 복구 검증"만 언급</td><td>장치별 오프라인 동작(진행 중 키팅, AMR 미션, 명령 큐)</td><td>축퇴 운영 명세</td><td>E1 명세, FAT 단절 시험</td></tr>
+      <tr><td class="id">S8</td><td>개원 첫 주, 직원이 수동으로 트레이를 준비함</td><td>실행 목록 10·22·24</td><td>무엇을 어떻게 기록하는가, 기록이 발주 사양으로 어떻게 이어지는가</td><td>기록 양식과 지표 정의</td><td>P1 데이터로 F2 사양 보정</td></tr>
+      <tr><td class="id">S9</td><td>시술실에 다회용 자산이 있고 잔여량을 확인해야 함</td><td>직원이 식별자·잔여량 확인(04.16~04.18, 09.10)</td><td>식별 수단(바코드, RFID, 수기), 재처리 상태 추적</td><td>식별 기술과 담당</td><td>절차서, Clinic OS 기능</td></tr>
+      <tr><td class="id">S10</td><td>법무 확인 결과, 의약품의 승인 전 자동 출고가 불가</td><td>운영 기준 "승인 전 선배송"</td><td>불가 시 대안</td><td>의약품은 승인 후 2차 출고(2단 키팅) 또는 비치품 전환</td><td>A4 법무 확인, 설계 동결 전</td></tr>
+      <tr><td class="id">S11</td><td>선정 공급사의 FAT가 두 달 밀림</td><td>대안 없음</td><td>브리지 운영, 계약 조항</td><td>반자동 키팅 브리지, 지연 조항·단계 검수</td><td>C5 계약 조건</td></tr>
+      <tr><td class="id">S12</td><td>선시공으로 선반 치수를 확정했는데 뒤에 선정된 공급사 트레이 규격이 다름</td><td>선시공 확정(18)이 공급사 선정(27)보다 앞섬</td><td>공통 규격</td><td>트레이 표준을 먼저 확정하고 수동 운영에도 같은 트레이 사용. 선반·자판기·AMR은 트레이에 맞춤</td><td>D2 여유 규격, RFI에 트레이 표준 명시</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<footer>
+  <p>이 문서는 제안 단계의 초안입니다. 과업 ID(A~H), 리스크 ID(R1~R20), 시나리오 ID(S1~S12)는 서로 참조되며, 괄호 안의 두 자리 숫자(예: 06.20)는 기준 문서인 블루프린트의 작업번호입니다.</p>
+  <p>관련 문서: 블루프린트 분석, 참여 판단, 제안 자료 구성안은 같은 저장소의 docs 폴더에 있습니다.</p>
+</footer>
+
+</div>
+</body>
+</html>
