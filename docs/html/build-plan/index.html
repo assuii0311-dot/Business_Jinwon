@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>자동화 구축 계획: 소규모 풀필먼트</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* 구축 계획: 단계 구조·결정 트리·게이트를 도식으로 먼저, 과업·투자·리스크 표를 뒤에. 기존 제안·계획 페이지와 같은 강철빛 중립색 + 깊은 청색 강조, 상태·리스크는 의미색 */
+  --bg: #f4f6f9; --surface: #ffffff; --ink: #1b2430; --ink-soft: #4b5868; --line: #d6dce5;
+  --accent: #244b7a; --accent-soft: #e3ebf5;
+  --high: #b3261e; --high-soft: #fbe6e4; --mid: #9a6400; --mid-soft: #fff1d6; --low: #3d6b4f; --low-soft: #e2f0e7;
+  --font-display: "IBM Plex Sans KR", "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --font-body: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #12171f; --surface: #1a212b; --ink: #e6eaf0; --ink-soft: #a7b1bf; --line: #2e3845;
+    --accent: #8fb3e3; --accent-soft: #223247;
+    --high: #f0867d; --high-soft: #3a2320; --mid: #e3b25a; --mid-soft: #3a2f16; --low: #8cc7a1; --low-soft: #1f3327;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #12171f; --surface: #1a212b; --ink: #e6eaf0; --ink-soft: #a7b1bf; --line: #2e3845;
+  --accent: #8fb3e3; --accent-soft: #223247;
+  --high: #f0867d; --high-soft: #3a2320; --mid: #e3b25a; --mid-soft: #3a2f16; --low: #8cc7a1; --low-soft: #1f3327;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 15.5px; line-height: 1.65; -webkit-font-smoothing: antialiased; }
+.page { max-width: 1120px; margin: 0 auto; padding: 32px 20px 72px; }
+header.doc-head { border-bottom: 2px solid var(--accent); padding-bottom: 20px; margin-bottom: 28px; }
+.eyebrow { font-family: var(--font-display); font-weight: 600; font-size: 13px; letter-spacing: .04em; color: var(--accent); text-transform: uppercase; }
+h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(26px, 3.4vw, 36px); line-height: 1.25; margin: 6px 0 10px; text-wrap: balance; }
+.sub { color: var(--ink-soft); max-width: 68ch; margin: 0 0 14px; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 13.5px; color: var(--ink-soft); }
+.meta b { color: var(--ink); font-weight: 600; }
+nav.toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 0; }
+nav.toc a { font-size: 13px; padding: 5px 10px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink); text-decoration: none; background: var(--surface); }
+nav.toc a:hover, nav.toc a:focus-visible { border-color: var(--accent); color: var(--accent); outline: none; }
+section { margin: 44px 0; }
+h2 { font-family: var(--font-display); font-weight: 700; font-size: 22px; margin: 0 0 6px; display: flex; align-items: baseline; gap: 10px; text-wrap: balance; }
+h2 .num { color: var(--accent); font-size: 15px; font-weight: 600; }
+h3 { font-family: var(--font-display); font-weight: 600; font-size: 16.5px; margin: 26px 0 8px; }
+p, li { max-width: 68ch; }
+.lead { color: var(--ink-soft); margin: 0 0 14px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; margin-top: 12px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; }
+.card h4 { margin: 0 0 6px; font-family: var(--font-display); font-weight: 600; font-size: 15px; }
+.card p, .card li { max-width: none; font-size: 14px; margin: 0; }
+.card ul { margin: 0; padding-left: 18px; }
+.card .k { color: var(--accent); font-family: var(--font-display); font-weight: 700; font-size: 13px; }
+.card.must { border-color: var(--accent); box-shadow: inset 4px 0 0 var(--accent); }
+.callout { background: var(--surface); border-left: 4px solid var(--accent); border-radius: 0 8px 8px 0; padding: 12px 16px; margin: 14px 0; }
+.callout p { margin: 0; max-width: none; }
+.callout.warn { border-left-color: var(--mid); }
+.callout.stop { border-left-color: var(--high); }
+figure { margin: 14px 0; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px 14px 10px; }
+.fig-wrap { overflow-x: auto; }
+figure svg { display: block; width: 100%; height: auto; color: var(--ink); }
+figure svg.w640 { min-width: 520px; max-width: 760px; margin: 0 auto; }
+figure svg.w780 { min-width: 680px; }
+figure svg.w600 { min-width: 520px; max-width: 720px; margin: 0 auto; }
+figure svg.w860 { min-width: 720px; }
+figcaption { font-size: 13px; color: var(--ink-soft); margin-top: 10px; line-height: 1.5; }
+/* SVG 도형 토큰 */
+.bx { fill: var(--surface); stroke: var(--line); stroke-width: 1.2; }
+.bx-acc { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 1.4; }
+.bx-mid { fill: var(--mid-soft); stroke: var(--mid); stroke-width: 1.2; }
+.bx-high { fill: var(--high-soft); stroke: var(--high); stroke-width: 1.2; }
+.bx-low { fill: var(--low-soft); stroke: var(--low); stroke-width: 1.2; }
+.bx-dim { fill: var(--bg); stroke: var(--line); stroke-width: 1.2; }
+.ln { stroke: currentColor; fill: none; stroke-width: 1.4; }
+.ln-acc { stroke: var(--accent); fill: none; stroke-width: 1.6; }
+.ln-high { stroke: var(--high); fill: none; stroke-width: 1.4; }
+.dash { stroke-dasharray: 5 4; }
+.t { fill: currentColor; font-family: var(--font-body); font-size: 12px; }
+.t-b { fill: currentColor; font-family: var(--font-display); font-weight: 600; font-size: 13.5px; }
+.t-s { fill: var(--ink-soft); font-family: var(--font-body); font-size: 11px; }
+.t-acc { fill: var(--accent); font-family: var(--font-display); font-weight: 700; font-size: 12px; }
+.t-high { fill: var(--high); font-family: var(--font-display); font-weight: 600; font-size: 12px; }
+.t-mid { fill: var(--mid); font-family: var(--font-display); font-weight: 600; font-size: 12px; }
+.t-low { fill: var(--low); font-family: var(--font-display); font-weight: 600; font-size: 12px; }
+.seg { stroke: var(--surface); stroke-width: 2; }
+/* 요건 계층 */
+.layers { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 12px; }
+.layer { background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--accent); border-radius: 8px; padding: 12px 14px; }
+.layer h4 { margin: 0 0 4px; font-family: var(--font-display); font-weight: 700; font-size: 15px; }
+.layer .q { font-size: 13px; color: var(--ink-soft); margin: 0 0 10px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { font-size: 12.5px; padding: 3px 9px; border-radius: 6px; border: 1px solid var(--line); background: var(--bg); line-height: 1.5; }
+.chip b { font-family: var(--font-display); color: var(--accent); margin-right: 4px; }
+.chip.must { border-color: var(--accent); background: var(--accent-soft); }
+.legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; color: var(--ink-soft); margin: 10px 0 0; }
+.legend .sw { display: inline-block; width: 14px; height: 14px; border-radius: 3px; vertical-align: -2px; margin-right: 6px; border: 1px solid var(--line); }
+/* 리스크 매트릭스 */
+.mx-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); margin-top: 12px; }
+.mx { display: grid; grid-template-columns: 150px repeat(5, minmax(120px, 1fr)); min-width: 820px; font-size: 13px; }
+.mx > div { padding: 10px 10px; border-bottom: 1px solid var(--line); border-right: 1px solid var(--line); min-height: 58px; }
+.mx > div:nth-child(6n) { border-right: none; }
+.mx > div:nth-last-child(-n+6) { border-bottom: none; }
+.mx .h { background: var(--accent-soft); font-family: var(--font-display); font-weight: 600; font-size: 12.5px; min-height: 0; }
+.mx .rh { font-family: var(--font-display); font-weight: 600; font-size: 13px; background: var(--bg); }
+.mx .rh small { display: block; font-weight: 400; color: var(--ink-soft); font-size: 11.5px; line-height: 1.4; margin-top: 2px; }
+.mx .empty { color: var(--ink-soft); font-size: 12px; }
+.rk { display: block; padding: 4px 8px; border-radius: 6px; margin: 2px 0; font-size: 12.5px; line-height: 1.4; }
+.rk b { font-family: var(--font-display); margin-right: 4px; }
+.rk.r-high { background: var(--high-soft); color: var(--high); }
+.rk.r-mid { background: var(--mid-soft); color: var(--mid); }
+.rk.r-acc { background: var(--accent-soft); color: var(--accent); }
+/* 표 */
+.tbl-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); margin: 12px 0 0; }
+table { border-collapse: collapse; width: 100%; font-size: 13.8px; }
+th, td { text-align: left; vertical-align: top; padding: 9px 11px; border-bottom: 1px solid var(--line); line-height: 1.5; }
+thead th { background: var(--accent-soft); font-family: var(--font-display); font-weight: 600; font-size: 13px; white-space: nowrap; position: sticky; top: 0; }
+tbody tr:last-child td { border-bottom: none; }
+td.id, th.id { white-space: nowrap; font-family: var(--font-display); font-weight: 600; color: var(--accent); font-variant-numeric: tabular-nums; }
+td.nw { white-space: nowrap; }
+tr.must td { box-shadow: inset 3px 0 0 var(--accent); }
+.tbl-wrap.wide table { min-width: 900px; }
+.pill { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; white-space: nowrap; line-height: 1.6; }
+.p-high { background: var(--high-soft); color: var(--high); }
+.p-mid { background: var(--mid-soft); color: var(--mid); }
+.p-low { background: var(--low-soft); color: var(--low); }
+.p-acc { background: var(--accent-soft); color: var(--accent); }
+ol.plain { padding-left: 20px; }
+ol.plain li { margin: 4px 0; }
+ul.src li { margin: 4px 0; font-size: 14px; max-width: none; }
+footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--ink-soft); font-size: 13px; }
+footer p { max-width: none; margin: 4px 0; }
+a { color: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (max-width: 640px) {
+  .page { padding: 20px 16px 56px; }
+}
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+.heat { display: grid; grid-template-columns: 120px repeat(3, minmax(160px, 1fr)); min-width: 640px; font-size: 13px; }
+.heat > div { padding: 8px 10px; border-bottom: 1px solid var(--line); border-right: 1px solid var(--line); min-height: 44px; }
+.heat > div:nth-child(4n) { border-right: none; }
+.heat > div:nth-last-child(-n+4) { border-bottom: none; }
+.heat .h { background: var(--accent-soft); font-family: var(--font-display); font-weight: 600; font-size: 12.5px; min-height: 0; }
+.heat .rh { font-family: var(--font-display); font-weight: 600; background: var(--bg); }
+.heat .rh small { display: block; font-weight: 400; color: var(--ink-soft); font-size: 11.5px; }
+.heat .focus { box-shadow: inset 0 0 0 2px var(--high); }
+.rk.r-dim { background: var(--bg); color: var(--ink-soft); border: 1px solid var(--line); }
+.tbl-wrap.xwide table { min-width: 1080px; }
+tr.sub td { background: var(--accent-soft); font-family: var(--font-display); font-weight: 600; font-size: 13px; }
+.mbm { display: inline-block; padding: 1px 7px; border-radius: 5px; font-size: 12px; font-weight: 600; white-space: nowrap; }
+.m-buy { background: var(--low-soft); color: var(--low); }
+.m-adapt { background: var(--mid-soft); color: var(--mid); }
+.m-make { background: var(--high-soft); color: var(--high); }
+.m-man { background: var(--bg); color: var(--ink-soft); border: 1px solid var(--line); }
+</style>
+</head>
+<body>
+<div class="page">
+
+<header class="doc-head">
+  <div class="eyebrow">해사한의원 · AI &amp; Robotics System Blueprint</div>
+  <h1>자동화 구축 계획: 의원 안의 소규모 풀필먼트 센터</h1>
+  <p class="sub">자동화 파트를 "창고를 짓고, 재고와 장비를 관리할 소프트웨어를 정하고, 로봇을 들이는 일"로 다시 짰습니다. 이 규모에 맞는 자동화 장비는 기성품이 없으므로 커스텀 개발이 계획의 중심이고, 그 리스크와 투자를 과업마다 붙였습니다.</p>
+  <div class="meta">
+    <span><b>작성일</b> 2026-12-05</span>
+    <span><b>대체</b> 2026-12-04 서비스 측면 요건 문서</span>
+    <span><b>구조 기준</b> 발주자 레퍼런스 단계(창고 인프라·장비, WMS, WCS, 로봇 소싱)</span>
+    <span><b>단위</b> 금액 만원, 공수 MD(인일)</span>
+  </div>
+  <nav class="toc" aria-label="목차">
+    <a href="#premise">0 전제</a>
+    <a href="#structure">1 단계 구조</a>
+    <a href="#warehouse">2 창고 구축</a>
+    <a href="#software">3 WMS · WCS</a>
+    <a href="#robot">4 로봇 소싱</a>
+    <a href="#invest">5 투자 리소스</a>
+    <a href="#risk">6 리스크</a>
+    <a href="#ask">7 발주자와 정할 것</a>
+  </nav>
+</header>
+
+<section id="premise">
+  <h2><span class="num">0</span>이 계획의 전제</h2>
+  <p class="lead">자동화 파트는 의원 안에 소규모 풀필먼트 센터를 짓는 일입니다. 입고, 보관, 피킹, 키팅, 출고, 배송, 회수의 물류 기능 전부를 갖추고 그중 일부를 자동화합니다. 로봇은 마지막 구간일 뿐입니다.</p>
+  <div class="callout stop"><p><b>이 규모에 맞는 자동화 장비는 기성품이 없습니다.</b> 산업용 마이크로 풀필먼트 설비는 수천 빈이 최소 단위이고 공급사 스스로 "맞춤 구축은 2년"이라고 경고합니다. 병원용 자동 약품 캐비닛은 보관·출고 통제 장비이지 키트 조립 장비가 아닙니다. 서빙·배송 로봇은 기성품이지만 트레이를 싣고 내리는 인계 장치와 시술실 수취 선반은 주문제작입니다. 따라서 키팅 장치, 인계 장치, 수취 선반은 커스텀 개발이 불가피하고, 이 계획의 리스크 중심은 커스텀 개발입니다.</p></div>
+  <div class="grid">
+    <div class="card"><div class="k">원칙 1</div><h4>자동은 커스텀 성공을 전제하지 않는다</h4><p>기능마다 수동, 반자동, 자동의 선택지를 두고, 1호기 실패를 계획의 정상 경로로 둡니다.</p></div>
+    <div class="card"><div class="k">원칙 2</div><h4>소프트웨어는 장비에 종속된다</h4><p>WMS와 WCS는 장비 결정 뒤에 정합니다. 장비를 정하기 전에 소프트웨어를 사거나 만들지 않습니다.</p></div>
+    <div class="card"><div class="k">원칙 3</div><h4>커스텀은 게이트를 거친다</h4><p>요구 규격, 개념 설계, 시제품, 공장 검수, 현장 검수, 인수의 여섯 게이트마다 합격 기준과 실패 시 선택지를 계약 전에 정합니다.</p></div>
+  </div>
+</section>
+
+<section id="structure">
+  <h2><span class="num">1</span>단계 구조와 의존 관계</h2>
+  <p class="lead">발주자의 레퍼런스 네 단계를 뼈대로 하고, 앞에 설계 입력 단계(S0), 뒤에 통합·이관 단계(S5)를 붙였습니다. 장비 결정(S1B)이 중심이며, 나머지 단계의 규격과 필요성이 거기서 정해집니다.</p>
+
+  <figure>
+    <div class="fig-wrap">
+    <svg class="w860" viewBox="0 0 860 300" role="img" aria-label="단계 의존도. S0 요구사항·기준에서 S1B 장비 결정으로, S1B에서 S1A 인프라, S2 WMS, S3 WCS, S4 로봇으로 갈라지고, 넷이 S5 통합·시험·이관으로 모인다. S2와 S3은 인터페이스로, S4와 S3은 FMS 연동으로 묶인다.">
+      <defs><marker id="arA" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="currentColor"/></marker></defs>
+      <rect class="bx" x="20" y="120" width="140" height="60" rx="6"/>
+      <text class="t-b" x="90" y="144" text-anchor="middle">S0 요구사항·기준</text>
+      <text class="t-s" x="90" y="163" text-anchor="middle">수치·트레이·규제·목표</text>
+      <rect class="bx-acc" x="220" y="120" width="170" height="60" rx="6"/>
+      <text class="t-b" x="305" y="144" text-anchor="middle">S1B 장비 결정</text>
+      <text class="t-s" x="305" y="163" text-anchor="middle">기능별 Buy / Adapt / Make</text>
+      <rect class="bx" x="460" y="20" width="170" height="46" rx="6"/>
+      <text class="t-b" x="545" y="39" text-anchor="middle">S1A 인프라</text>
+      <text class="t-s" x="545" y="56" text-anchor="middle">선시공 규격</text>
+      <rect class="bx" x="460" y="86" width="170" height="46" rx="6"/>
+      <text class="t-b" x="545" y="105" text-anchor="middle">S2 WMS 판단·구축</text>
+      <text class="t-s" x="545" y="122" text-anchor="middle">재고·로케이션·지시</text>
+      <rect class="bx" x="460" y="152" width="170" height="46" rx="6"/>
+      <text class="t-b" x="545" y="171" text-anchor="middle">S3 WCS 판단·구축</text>
+      <text class="t-s" x="545" y="188" text-anchor="middle">장비 오케스트레이션(RES)</text>
+      <rect class="bx" x="460" y="218" width="170" height="46" rx="6"/>
+      <text class="t-b" x="545" y="237" text-anchor="middle">S4 로봇 소싱</text>
+      <text class="t-s" x="545" y="254" text-anchor="middle">AMR · 인계 방식</text>
+      <rect class="bx-low" x="700" y="120" width="140" height="60" rx="6"/>
+      <text class="t-b" x="770" y="144" text-anchor="middle">S5 통합·시험·이관</text>
+      <text class="t-s" x="770" y="163" text-anchor="middle">시나리오 검수 · 인수</text>
+      <line class="ln" x1="160" y1="150" x2="216" y2="150" marker-end="url(#arA)"/>
+      <line class="ln" x1="390" y1="150" x2="456" y2="43" marker-end="url(#arA)"/>
+      <line class="ln" x1="390" y1="150" x2="456" y2="109" marker-end="url(#arA)"/>
+      <line class="ln" x1="390" y1="150" x2="456" y2="175" marker-end="url(#arA)"/>
+      <line class="ln" x1="390" y1="150" x2="456" y2="241" marker-end="url(#arA)"/>
+      <text class="t-s" x="452" y="36" text-anchor="end">규격</text>
+      <text class="t-s" x="452" y="102" text-anchor="end">기능 범위</text>
+      <text class="t-s" x="452" y="168" text-anchor="end">제어기·API</text>
+      <text class="t-s" x="452" y="234" text-anchor="end">인계 방식</text>
+      <line class="ln" x1="630" y1="43" x2="696" y2="150" marker-end="url(#arA)"/>
+      <line class="ln" x1="630" y1="109" x2="696" y2="150" marker-end="url(#arA)"/>
+      <line class="ln" x1="630" y1="175" x2="696" y2="150" marker-end="url(#arA)"/>
+      <line class="ln" x1="630" y1="241" x2="696" y2="150" marker-end="url(#arA)"/>
+      <line class="ln-acc dash" x1="545" y1="132" x2="545" y2="152"/>
+      <text class="t-acc" x="552" y="146">인터페이스</text>
+      <line class="ln-acc dash" x1="545" y1="218" x2="545" y2="198"/>
+      <text class="t-acc" x="552" y="212">FMS 연동</text>
+      <text class="t-s" x="90" y="200" text-anchor="middle">P1 수동 운영은</text>
+      <text class="t-s" x="90" y="215" text-anchor="middle">S0 · S1A · S2만으로 가능</text>
+      <text class="t-s" x="305" y="200" text-anchor="middle">P2 키팅은 S1B 키팅 장치 + S3</text>
+      <text class="t-s" x="305" y="215" text-anchor="middle">P3 배송은 S4 + S1B 인계·선반</text>
+    </svg>
+    </div>
+    <figcaption>S4 로봇은 S1A의 문·복도·충전·Wi-Fi 규격도 정합니다. 각 단계의 장비가 실패해도 이전 운영 단계(P1 수동, P2 키팅)로 돌아갈 수 있어야 합니다.</figcaption>
+  </figure>
+
+  <div class="tbl-wrap wide"><table>
+    <thead><tr><th class="id">단계</th><th>이름</th><th class="nw">레퍼런스</th><th>이 단계가 답하는 질문</th><th>종료 조건</th></tr></thead>
+    <tbody>
+      <tr><td class="id">S0</td><td>요구사항·기준 정의</td><td class="nw">(추가)</td><td>무엇을, 얼마나, 어떤 조건에서 다루는가</td><td>수치 기준서, 트레이 표준, 규제 확인서, 자동화 수준 목표 승인</td></tr>
+      <tr><td class="id">S1A</td><td>창고 구축: 인프라</td><td class="nw">1-1</td><td>공간·건축·설비가 장비와 로봇을 받아들이는가</td><td>선시공 규격이 개원 공사 도면에 반영</td></tr>
+      <tr><td class="id">S1B</td><td>창고 구축: 장비</td><td class="nw">1-2</td><td>기능마다 사는가, 고치는가, 만드는가</td><td>장비별 Make/Buy/Adapt 결정, 커스텀 장비 요구 규격서 승인</td></tr>
+      <tr><td class="id">S2</td><td>WMS 필요 여부 판단·구축</td><td class="nw">2</td><td>재고·로케이션·피킹 지시를 누가 관리하는가</td><td>WMS 방식 결정, 마스터 데이터·로케이션 등록</td></tr>
+      <tr><td class="id">S3</td><td>WCS 필요 여부 판단·구축</td><td class="nw">3</td><td>장비 사이의 흐름을 누가 제어하는가</td><td>WCS 방식 결정, 인터페이스 명세 동결, 장비 단독 시험 모드</td></tr>
+      <tr><td class="id">S4</td><td>로봇 소싱</td><td class="nw">4</td><td>어떤 로봇을 어떤 인계 방식으로 쓰는가</td><td>실증 통과, 계약, FMS 연동</td></tr>
+      <tr><td class="id">S5</td><td>통합·시험·운영 이관</td><td class="nw">(추가)</td><td>전체가 한 흐름으로 돌고 직원이 운영할 수 있는가</td><td>시나리오 검수, 성능 보증 평가, 유지보수 체계</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="warehouse">
+  <h2><span class="num">2</span>창고 구축: 기능 흐름과 장비 판정</h2>
+  <p class="lead">풀필먼트의 기능을 순서대로 놓고, 기능마다 어떤 장비를 어떤 방식(Buy 구매, Adapt 개조, Make 제작)으로 갖출지 1차 판정했습니다. 빨간 판정이 커스텀 개발입니다.</p>
+
+  <figure>
+    <div class="fig-wrap">
+    <svg class="w860" viewBox="0 0 900 300" role="img" aria-label="창고 기능 흐름 열한 단계. 입고·검수, 적치·보관, 보충, 피킹, 키팅, 검수·출고 버퍼, 인계, 배송, 수취, 회수·세척, 실사·추적. 각 단계 아래에 장비 판정. 키팅은 Adapt 우선 Make, 인계는 Adapt와 Make, 수취는 Buy 뒤 Make 보류, 나머지는 Buy 또는 수동.">
+      <defs><marker id="arB" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="currentColor"/></marker></defs>
+      <rect class="bx" x="20" y="30" width="130" height="54" rx="5"/><text class="t-b" x="85" y="52" text-anchor="middle">입고·검수</text><text class="t-s" x="85" y="70" text-anchor="middle">스캐너 · 저울</text>
+      <rect class="bx" x="165" y="30" width="130" height="54" rx="5"/><text class="t-b" x="230" y="52" text-anchor="middle">적치·보관</text><text class="t-s" x="230" y="70" text-anchor="middle">랙 · 냉장 · 잠금</text>
+      <rect class="bx" x="310" y="30" width="130" height="54" rx="5"/><text class="t-b" x="375" y="52" text-anchor="middle">보충</text><text class="t-s" x="375" y="70" text-anchor="middle">WMS 지시</text>
+      <rect class="bx" x="455" y="30" width="130" height="54" rx="5"/><text class="t-b" x="520" y="52" text-anchor="middle">피킹</text><text class="t-s" x="520" y="70" text-anchor="middle">전자라벨 · 카트</text>
+      <rect class="bx-high" x="600" y="30" width="130" height="54" rx="5"/><text class="t-b" x="665" y="52" text-anchor="middle">키팅</text><text class="t-s" x="665" y="70" text-anchor="middle">자판기 · 트레이</text>
+      <rect class="bx-mid" x="745" y="30" width="130" height="54" rx="5"/><text class="t-b" x="810" y="52" text-anchor="middle">검수·출고 버퍼</text><text class="t-s" x="810" y="70" text-anchor="middle">컨베이어 모듈</text>
+      <line class="ln" x1="150" y1="57" x2="161" y2="57" marker-end="url(#arB)"/>
+      <line class="ln" x1="295" y1="57" x2="306" y2="57" marker-end="url(#arB)"/>
+      <line class="ln" x1="440" y1="57" x2="451" y2="57" marker-end="url(#arB)"/>
+      <line class="ln" x1="585" y1="57" x2="596" y2="57" marker-end="url(#arB)"/>
+      <line class="ln" x1="730" y1="57" x2="741" y2="57" marker-end="url(#arB)"/>
+      <rect class="bx-low" x="22" y="92" width="126" height="18" rx="4"/><text class="t-s" x="85" y="105" text-anchor="middle">Buy · 수동 · P1</text>
+      <rect class="bx-low" x="167" y="92" width="126" height="18" rx="4"/><text class="t-s" x="230" y="105" text-anchor="middle">Buy · P1</text>
+      <rect class="bx-dim" x="312" y="92" width="126" height="18" rx="4"/><text class="t-s" x="375" y="105" text-anchor="middle">소프트웨어 · P1</text>
+      <rect class="bx-low" x="457" y="92" width="126" height="18" rx="4"/><text class="t-s" x="520" y="105" text-anchor="middle">Buy · 반자동 · P1</text>
+      <rect class="bx-high" x="602" y="92" width="126" height="18" rx="4"/><text class="t-s" x="665" y="105" text-anchor="middle">Adapt → Make · P2</text>
+      <rect class="bx-mid" x="747" y="92" width="126" height="18" rx="4"/><text class="t-s" x="810" y="105" text-anchor="middle">Adapt + 제어 Make · P2</text>
+      <path class="ln" d="M810,110 L810,140 L85,140 L85,166" marker-end="url(#arB)"/>
+      <rect class="bx-mid" x="20" y="170" width="130" height="54" rx="5"/><text class="t-b" x="85" y="192" text-anchor="middle">인계</text><text class="t-s" x="85" y="210" text-anchor="middle">버퍼 → AMR</text>
+      <rect class="bx" x="165" y="170" width="130" height="54" rx="5"/><text class="t-b" x="230" y="192" text-anchor="middle">배송</text><text class="t-s" x="230" y="210" text-anchor="middle">AMR · 자동문</text>
+      <rect class="bx" x="310" y="170" width="130" height="54" rx="5"/><text class="t-b" x="375" y="192" text-anchor="middle">수취</text><text class="t-s" x="375" y="210" text-anchor="middle">선반 · 간호사 검수</text>
+      <rect class="bx" x="455" y="170" width="130" height="54" rx="5"/><text class="t-b" x="520" y="192" text-anchor="middle">회수·세척</text><text class="t-s" x="520" y="210" text-anchor="middle">트레이 · 다회용 자산</text>
+      <rect class="bx" x="600" y="170" width="130" height="54" rx="5"/><text class="t-b" x="665" y="192" text-anchor="middle">실사·추적</text><text class="t-s" x="665" y="210" text-anchor="middle">WMS · 의약품 기록</text>
+      <line class="ln" x1="150" y1="197" x2="161" y2="197" marker-end="url(#arB)"/>
+      <line class="ln" x1="295" y1="197" x2="306" y2="197" marker-end="url(#arB)"/>
+      <line class="ln" x1="440" y1="197" x2="451" y2="197" marker-end="url(#arB)"/>
+      <line class="ln" x1="585" y1="197" x2="596" y2="197" marker-end="url(#arB)"/>
+      <rect class="bx-mid" x="22" y="232" width="126" height="18" rx="4"/><text class="t-s" x="85" y="245" text-anchor="middle">수동 → Adapt/Make · P3</text>
+      <rect class="bx-low" x="167" y="232" width="126" height="18" rx="4"/><text class="t-s" x="230" y="245" text-anchor="middle">Buy AMR · P3</text>
+      <rect class="bx-low" x="312" y="232" width="126" height="18" rx="4"/><text class="t-s" x="375" y="245" text-anchor="middle">Buy 패스스루 · P3</text>
+      <rect class="bx-low" x="457" y="232" width="126" height="18" rx="4"/><text class="t-s" x="520" y="245" text-anchor="middle">Buy · 수동 · P1</text>
+      <rect class="bx-dim" x="602" y="232" width="126" height="18" rx="4"/><text class="t-s" x="665" y="245" text-anchor="middle">소프트웨어 · P1</text>
+      <text class="t-s" x="20" y="282">구동형 수취 선반(Make)은 보류. 패스스루 수동 선반으로 시작하고 P3 실적으로 결정.</text>
+    </svg>
+    </div>
+    <figcaption>열한 기능 중 커스텀 개발이 걸리는 곳은 키팅, 출고 버퍼·인계의 제어, 그리고 보류한 구동형 수취 선반입니다. 나머지는 기성품과 수동 운영으로 개원일에 돌아갑니다.</figcaption>
+  </figure>
+
+  <h3>장비 판정 순서</h3>
+  <figure>
+    <div class="fig-wrap">
+    <svg class="w640" viewBox="0 0 760 340" role="img" aria-label="장비 판정 트리. 기성품이 기능을 충족하면 Buy. 아니면 개조로 충족 가능하고 공급사가 수락하면 Adapt. 아니면 수동·반자동으로 서비스 목표를 만족하면 수동 유지. 그래도 필요하면 Make, 게이트 조건부.">
+      <defs><marker id="arC" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="currentColor"/></marker></defs>
+      <rect class="bx" x="20" y="24" width="320" height="50" rx="6"/>
+      <text class="t-b" x="180" y="44" text-anchor="middle">1 기성품이 기능을 충족하는가</text>
+      <text class="t-s" x="180" y="62" text-anchor="middle">보관 · 식별 · 피킹 지원 · AMR 본체 · 보조 장치</text>
+      <rect class="bx" x="20" y="106" width="320" height="50" rx="6"/>
+      <text class="t-b" x="180" y="126" text-anchor="middle">2 개조로 충족 가능하고 공급사가 수락하는가</text>
+      <text class="t-s" x="180" y="144" text-anchor="middle">기구 · 제어 · 소프트웨어 개조 범위와 지원 약속</text>
+      <rect class="bx" x="20" y="188" width="320" height="50" rx="6"/>
+      <text class="t-b" x="180" y="208" text-anchor="middle">3 수동·반자동으로 서비스 목표를 만족하는가</text>
+      <text class="t-s" x="180" y="226" text-anchor="middle">P1 실측 수치로 판단</text>
+      <rect class="bx-high" x="20" y="270" width="320" height="50" rx="6"/>
+      <text class="t-b" x="180" y="290" text-anchor="middle">4 Make: 커스텀 개발</text>
+      <text class="t-s" x="180" y="308" text-anchor="middle">게이트 G0~G5 조건부 · 예비 30% · 도면·소스 확보</text>
+      <rect class="bx-low" x="560" y="24" width="180" height="50" rx="6"/>
+      <text class="t-b" x="650" y="44" text-anchor="middle">Buy</text>
+      <text class="t-s" x="650" y="62" text-anchor="middle">기성품 구매 · 연동만</text>
+      <rect class="bx-mid" x="560" y="106" width="180" height="50" rx="6"/>
+      <text class="t-b" x="650" y="126" text-anchor="middle">Adapt</text>
+      <text class="t-s" x="650" y="144" text-anchor="middle">기성 자판기·ADC·컨베이어 개조</text>
+      <rect class="bx-dim" x="560" y="188" width="180" height="50" rx="6"/>
+      <text class="t-b" x="650" y="208" text-anchor="middle">수동 유지</text>
+      <text class="t-s" x="650" y="226" text-anchor="middle">자동화 보류, 실측 후 재판정</text>
+      <line class="ln" x1="340" y1="49" x2="556" y2="49" marker-end="url(#arC)"/>
+      <text class="t-s" x="448" y="42" text-anchor="middle">예</text>
+      <line class="ln" x1="340" y1="131" x2="556" y2="131" marker-end="url(#arC)"/>
+      <text class="t-s" x="448" y="124" text-anchor="middle">예</text>
+      <line class="ln" x1="340" y1="213" x2="556" y2="213" marker-end="url(#arC)"/>
+      <text class="t-s" x="448" y="206" text-anchor="middle">예</text>
+      <line class="ln" x1="180" y1="74" x2="180" y2="102" marker-end="url(#arC)"/>
+      <text class="t-s" x="188" y="92">아니오</text>
+      <line class="ln" x1="180" y1="156" x2="180" y2="184" marker-end="url(#arC)"/>
+      <text class="t-s" x="188" y="174">아니오</text>
+      <line class="ln" x1="180" y1="238" x2="180" y2="266" marker-end="url(#arC)"/>
+      <text class="t-s" x="188" y="256">아니오</text>
+    </svg>
+    </div>
+    <figcaption>키팅 장치는 2번(기성 자판기·ADC 개조)부터 확인하고, 안 되면 3번(반자동 피킹으로 충분한가)을 P1 실측으로 판단한 뒤에야 4번으로 갑니다.</figcaption>
+  </figure>
+
+  <h3>S1A 인프라 과업</h3>
+  <div class="tbl-wrap wide"><table>
+    <thead><tr><th class="id">과업</th><th>내용</th><th>요구사항</th><th>산출물</th></tr></thead>
+    <tbody>
+      <tr><td class="id">T1A.1</td><td>레이아웃 설계: 입고 검수, 보관(상온/냉장/잠금), 피킹·키팅 스테이션, 출고 버퍼, 회수·세척, 로봇 충전·대기, 통로 폭</td><td>피크 오더에서 동선 교차 없이 처리, 로봇 회전 반경 확보</td><td>레이아웃 도면</td></tr>
+      <tr><td class="id">T1A.2</td><td>건축·설비 규격: 바닥 평탄도·하중, 문 폭·문턱 제거, 자동문, 복도 폭, 전용 전원·UPS, 유선·Wi-Fi(5GHz, AP 위치), 온습도, 조명, 소방</td><td>후보 로봇과 장비의 설치 요구를 모두 만족</td><td>선시공 규격서</td></tr>
+      <tr><td class="id">T1A.3</td><td>보안·출입: 의약품 구역 잠금, 출입 기록, CCTV</td><td>규제 확인서의 보관 조건 충족</td><td>보안 설계</td></tr>
+      <tr><td class="id">T1A.4</td><td>로케이션 체계·라벨링: 구역-랙-단-칸 코드, 바코드·RFID 태그 규격</td><td>WMS와 장비 채널이 같은 코드 체계</td><td>로케이션 마스터</td></tr>
+      <tr><td class="id">T1A.5</td><td>선시공 반영: 개원 공사 도면에 규격 반영, 마감일 관리</td><td>공사 마감 전 반영 완료</td><td>반영 확인서</td></tr>
+      <tr><td class="id">T1A.6</td><td>환경 모니터링: 냉장 온도 로거·알람, 온습도 기록</td><td>온도 기록 의무 품목의 기록이 자동으로 남음</td><td>모니터링 설정</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>S1B 장비 과업과 1차 판정</h3>
+  <div class="tbl-wrap wide"><table>
+    <thead><tr><th class="id">과업</th><th>장비</th><th class="nw">1차 판정</th><th>근거</th><th>요구사항</th></tr></thead>
+    <tbody>
+      <tr><td class="id">T1B.1</td><td>경량 랙, 빈·서랍, 냉장 의약품 보관고(온도 기록), 잠금 캐비닛</td><td><span class="mbm m-buy">Buy</span></td><td>기성품으로 충분</td><td>로케이션 코드 부착, 온도 기록</td></tr>
+      <tr><td class="id">T1B.2</td><td>바코드 스캐너, 라벨 프린터, RFID 리더·태그, 중량 검수 저울</td><td><span class="mbm m-buy">Buy</span></td><td>기성품</td><td>WMS 연동, 트레이 식별 규격</td></tr>
+      <tr><td class="id">T1B.3</td><td>피킹 카트·토트, 전자라벨 또는 피킹투라이트, 태블릿</td><td><span class="mbm m-buy">Buy</span> 반자동</td><td>빈당 모듈 가격 공개, 설치가 비용의 대부분</td><td>오피킹률 목표, 라인당 피킹 시간</td></tr>
+      <tr><td class="id">T1B.4</td><td>키팅 장치(자판기): 품목 자동 배출, 트레이 공급, 배출 감지, 버퍼</td><td><span class="mbm m-adapt">Adapt</span> → <span class="mbm m-make">Make</span></td><td>의료 키팅용 기성품 없음. 기성 자판기·ADC 개조부터 확인</td><td>배출 성공률, 오배출률, 사이클 타임, 품목 형상 범위, 채널 재구성 시간</td></tr>
+      <tr><td class="id">T1B.5</td><td>출고 버퍼·인계 장치: 컨베이어 모듈, 버퍼, AMR 인계</td><td><span class="mbm m-adapt">Adapt</span> + 제어 <span class="mbm m-make">Make</span></td><td>컨베이어 하드웨어는 저렴, 제어·센서 통합이 비용</td><td>트레이 규격 호환, 인계 실패 감지</td></tr>
+      <tr><td class="id">T1B.6</td><td>수취 선반(시술실): 패스스루 또는 구동형</td><td><span class="mbm m-buy">Buy</span> 패스스루 → <span class="mbm m-make">Make</span> 보류</td><td>구동형은 전 시술실 수량만큼 커스텀</td><td>복도 쪽 개구, 재실 중 투입</td></tr>
+      <tr><td class="id">T1B.7</td><td>자동문 제어기, 진동벨·TTS, 사원증 리더, 시술실 단말</td><td><span class="mbm m-buy">Buy</span> + 연동</td><td>기성품</td><td>로봇·WCS와 연동 가능한 인터페이스</td></tr>
+      <tr><td class="id">T1B.8</td><td>트레이 회수 동선, 세척·소독 장비</td><td><span class="mbm m-buy">Buy</span></td><td>기성품</td><td>다회용 자산 위생 기준</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>커스텀 개발 경로 (키팅 장치, 인계 제어, 구동형 선반, AMR 상부 모듈 공통)</h3>
+  <figure>
+    <div class="fig-wrap">
+    <svg class="w860" viewBox="0 0 900 250" role="img" aria-label="커스텀 개발 여섯 게이트. G0 요구 규격서, G1 개념 설계와 벤치 시험, G2 시제품 연속 500회, G3 공장 검수 연속 1,000회, G4 설치와 현장 검수 시범 2주, G5 인수 보증 3개월. G1부터 G4까지 실패하면 재설계 1회, 반자동 대체, 수동 유지 순서로 내려간다.">
+      <defs><marker id="arE" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="currentColor"/></marker><marker id="arEh" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="var(--high)"/></marker></defs>
+      <rect class="bx-acc" x="20" y="36" width="130" height="72" rx="6"/><text class="t-b" x="85" y="58" text-anchor="middle">G0 요구 규격서</text><text class="t-s" x="85" y="76" text-anchor="middle">형상 범위 · 처리량</text><text class="t-s" x="85" y="92" text-anchor="middle">성공률 · 인터페이스 · 안전</text>
+      <rect class="bx" x="165" y="36" width="130" height="72" rx="6"/><text class="t-b" x="230" y="58" text-anchor="middle">G1 개념 설계</text><text class="t-s" x="230" y="76" text-anchor="middle">핵심 메커니즘 벤치</text><text class="t-s" x="230" y="92" text-anchor="middle">성공률 95% · 견적 확정</text>
+      <rect class="bx" x="310" y="36" width="130" height="72" rx="6"/><text class="t-b" x="375" y="58" text-anchor="middle">G2 시제품</text><text class="t-s" x="375" y="76" text-anchor="middle">1채널 · 대표 품목 전종</text><text class="t-s" x="375" y="92" text-anchor="middle">연속 500회</text>
+      <rect class="bx" x="455" y="36" width="130" height="72" rx="6"/><text class="t-b" x="520" y="58" text-anchor="middle">G3 공장 검수 FAT</text><text class="t-s" x="520" y="76" text-anchor="middle">전 채널 · 연속 1,000회</text><text class="t-s" x="520" y="92" text-anchor="middle">오배출률 · 비상 정지</text>
+      <rect class="bx" x="600" y="36" width="130" height="72" rx="6"/><text class="t-b" x="665" y="58" text-anchor="middle">G4 설치 · SAT</text><text class="t-s" x="665" y="76" text-anchor="middle">WCS 연동 · 실제 BOM</text><text class="t-s" x="665" y="92" text-anchor="middle">시범 2주</text>
+      <rect class="bx-low" x="745" y="36" width="130" height="72" rx="6"/><text class="t-b" x="810" y="58" text-anchor="middle">G5 1호기 인수</text><text class="t-s" x="810" y="76" text-anchor="middle">보증 3개월 KPI</text><text class="t-s" x="810" y="92" text-anchor="middle">도면 · 소스 · 부품 목록</text>
+      <line class="ln" x1="150" y1="72" x2="161" y2="72" marker-end="url(#arE)"/>
+      <line class="ln" x1="295" y1="72" x2="306" y2="72" marker-end="url(#arE)"/>
+      <line class="ln" x1="440" y1="72" x2="451" y2="72" marker-end="url(#arE)"/>
+      <line class="ln" x1="585" y1="72" x2="596" y2="72" marker-end="url(#arE)"/>
+      <line class="ln" x1="730" y1="72" x2="741" y2="72" marker-end="url(#arE)"/>
+      <line class="ln-high dash" x1="230" y1="108" x2="230" y2="166" marker-end="url(#arEh)"/>
+      <line class="ln-high dash" x1="375" y1="108" x2="375" y2="166" marker-end="url(#arEh)"/>
+      <line class="ln-high dash" x1="520" y1="108" x2="520" y2="166" marker-end="url(#arEh)"/>
+      <line class="ln-high dash" x1="665" y1="108" x2="665" y2="166" marker-end="url(#arEh)"/>
+      <text class="t-high" x="238" y="140">미달</text>
+      <text class="t-high" x="383" y="140">미달</text>
+      <text class="t-high" x="528" y="140">미달</text>
+      <text class="t-high" x="673" y="140">미달</text>
+      <rect class="bx-high" x="165" y="170" width="565" height="50" rx="6"/>
+      <text class="t-b" x="447" y="191" text-anchor="middle">실패 시 순서: 재설계 1회(예비 30% 안에서) → 반자동 대체 → 수동 유지</text>
+      <text class="t-s" x="447" y="209" text-anchor="middle">G3 미달 시 부분 인수 또는 해지 조항 · 지체상금 · 단계별 지급 · 검수 기한 7~14일을 계약에 명시</text>
+      <text class="t-s" x="20" y="240">수량이 1~2대이므로 비반복 개발비(NRE)는 전액 이 사업이 부담한다. 다음 의원 계획이 있으면 제작사와 IP·재판매 조건으로 나눈다.</text>
+    </svg>
+    </div>
+    <figcaption>게이트마다 합격 수치와 실패 시 선택지를 계약 전에 정합니다. 1호기 실패는 계획의 정상 경로이며, 개원은 P1 수동으로 열고 장치는 P2 시점에 투입합니다.</figcaption>
+  </figure>
+</section>
+
+<section id="software">
+  <h2><span class="num">3</span>WMS · WCS 필요 여부 판단과 구축</h2>
+  <p class="lead">재고를 관리하는 WMS와 장비를 제어하는 WCS는 서로 다른 계층입니다. 블루프린트의 Inventory &amp; Supply Orchestrator는 WMS의 일부이고, RES는 WCS입니다. 둘 다 장비 결정 뒤에 방식을 정합니다.</p>
+
+  <figure>
+    <div class="fig-wrap">
+    <svg class="w780" viewBox="0 0 780 350" role="img" aria-label="소프트웨어 계층도. 위에서 아래로 Clinic OS, WMS, WCS(RES), 그리고 장비 제어기와 AMR 플릿 매니저. 각 계층 오른쪽에 누가 만드는지와 선택지. P1과 P2 초기에는 WCS를 생략하고 Clinic OS가 장비를 직접 호출한다.">
+      <defs><marker id="arD" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="currentColor"/></marker></defs>
+      <rect class="bx-acc" x="60" y="20" width="440" height="56" rx="6"/>
+      <text class="t-b" x="280" y="43" text-anchor="middle">Clinic OS</text>
+      <text class="t-s" x="280" y="62" text-anchor="middle">접수 · 오더 · 결제 · Catalog(BOM) · 예약 · 출고 허가</text>
+      <text class="t-acc" x="520" y="43">발주자 개발</text>
+      <text class="t-s" x="520" y="60">통합 책임</text>
+      <rect class="bx" x="60" y="104" width="440" height="56" rx="6"/>
+      <text class="t-b" x="280" y="127" text-anchor="middle">WMS</text>
+      <text class="t-s" x="280" y="146" text-anchor="middle">품목 마스터 · 로케이션 · 로트·유효기간 · 재고 · 피킹/키팅 지시 · 실사</text>
+      <text class="t-acc" x="520" y="123">S2 선택</text>
+      <text class="t-s" x="520" y="140">A Clinic OS 내장 / B SaaS 연동</text>
+      <text class="t-s" x="520" y="156">C 오픈소스 / D 장비 번들</text>
+      <rect class="bx" x="60" y="188" width="440" height="56" rx="6"/>
+      <text class="t-b" x="280" y="211" text-anchor="middle">WCS (= 블루프린트의 RES)</text>
+      <text class="t-s" x="280" y="230" text-anchor="middle">장비 오케스트레이션 · 상태기계 · 큐 · 재시도 · 축퇴 · 장비 시뮬레이터</text>
+      <text class="t-acc" x="520" y="207">S3 선택</text>
+      <text class="t-s" x="520" y="224">A 없음(직접 호출) / B 경량 커스텀</text>
+      <text class="t-s" x="520" y="240">C 장비 SI 제공 / D 상용 WES</text>
+      <rect class="bx-high" x="60" y="272" width="210" height="56" rx="6"/>
+      <text class="t-b" x="165" y="295" text-anchor="middle">장비 제어기</text>
+      <text class="t-s" x="165" y="314" text-anchor="middle">자판기 PLC · 컨베이어 · 선반 · 자동문</text>
+      <rect class="bx" x="290" y="272" width="210" height="56" rx="6"/>
+      <text class="t-b" x="395" y="295" text-anchor="middle">AMR 플릿 매니저(FMS)</text>
+      <text class="t-s" x="395" y="314" text-anchor="middle">로봇 공급사 제공 · API 필수</text>
+      <text class="t-acc" x="520" y="291">커스텀 / 기성</text>
+      <text class="t-s" x="520" y="308">외부 API 제공이 선정 조건</text>
+      <line class="ln" x1="280" y1="76" x2="280" y2="100" marker-end="url(#arD)"/>
+      <text class="t-s" x="288" y="92">물류 오더 · BOM 전개</text>
+      <line class="ln" x1="280" y1="160" x2="280" y2="184" marker-end="url(#arD)"/>
+      <text class="t-s" x="288" y="176">키팅 · 출고 지시 · 상태 회신</text>
+      <line class="ln" x1="165" y1="244" x2="165" y2="268" marker-end="url(#arD)"/>
+      <text class="t-s" x="60" y="261">채널 배출 · 이송</text>
+      <line class="ln" x1="395" y1="244" x2="395" y2="268" marker-end="url(#arD)"/>
+      <text class="t-s" x="403" y="261">배송 미션</text>
+      <path class="ln-acc dash" d="M60,132 L30,132 L30,300 L56,300" marker-end="url(#arD)"/>
+      <text class="t-acc" x="20" y="344">P1 · P2 초기: WCS 생략, Clinic OS가 장비 제어기를 직접 호출</text>
+    </svg>
+    </div>
+    <figcaption>장비가 한 종류이고 제어기가 외부 API를 주면 WCS 없이 직접 호출로 충분합니다. 장비가 둘 이상이고 사이에 인계가 있으면 WCS 계층이 필요하며, 그것이 블루프린트에서 담당이 비어 있던 RES입니다.</figcaption>
+  </figure>
+
+  <div class="grid">
+    <div class="card"><div class="k">S2 WMS 필요 판단 기준 (예시 수치)</div>
+      <ul>
+        <li>SKU 150 초과 또는 로케이션 300 초과</li>
+        <li>로트·유효기간 추적 의무 품목이 있음</li>
+        <li>보관 구역이 셋 이상(상온·냉장·잠금)</li>
+        <li>다음 의원 계획이 있음</li>
+      </ul>
+      <p style="margin-top:8px">하나라도 해당하면 WMS 기능이 필요. Clinic OS가 개원 전에 구현 가능하면 A, 아니면 B. 모두 해당 없으면 Clinic OS 재고 모듈에 로케이션·로트 필드만 더한 경량형.</p></div>
+    <div class="card"><div class="k">S3 WCS 필요 판단 기준</div>
+      <ul>
+        <li>제어 장비 2종 이상이고 장비 간 인계가 있음 → 계층 필요</li>
+        <li>장비 1종, 제어기가 외부 API 제공 → A 직접 호출</li>
+        <li>인계가 여럿, 축퇴 경로 복잡 → B 경량 커스텀</li>
+        <li>단일 SI가 전체 장비 공급 → C SI 제공</li>
+      </ul>
+      <p style="margin-top:8px">P1과 P2 초기처럼 수동·반자동이면 WCS는 불필요. 장비 없이 시험할 시뮬레이터는 어느 방식이든 계약에 포함.</p></div>
+  </div>
+
+  <h3>S2 · S3 과업</h3>
+  <div class="tbl-wrap wide"><table>
+    <thead><tr><th class="id">과업</th><th>내용</th><th>요구사항</th><th>산출물</th></tr></thead>
+    <tbody>
+      <tr class="sub"><td colspan="4">S2 WMS</td></tr>
+      <tr><td class="id">T2.1</td><td>기능 요구 도출: 품목 마스터, 로케이션, 입고·적치, 로트·유효기간·시리얼, 재고 예약, BOM 전개·키팅 지시, 피킹 지시, 보충, 실사, 회수·반품, 의약품 관리 기록, 리포트</td><td>규제 확인서의 기록 의무를 모두 포함</td><td>WMS 요구사항서</td></tr>
+      <tr><td class="id">T2.2</td><td>Clinic OS와의 경계: Catalog와 Inventory &amp; Supply Orchestrator가 WMS 기능의 어디까지를 맡는지</td><td>기능마다 단일 책임 시스템</td><td>시스템 경계 정의서</td></tr>
+      <tr><td class="id">T2.3</td><td>필요 여부 판단</td><td>근거가 수치 기준서에서 나옴</td><td>판단서</td></tr>
+      <tr><td class="id">T2.4</td><td>선택지 평가 A/B/C/D</td><td>키팅·BOM·로트 지원 확인</td><td>비교표·권고</td></tr>
+      <tr><td class="id">T2.5</td><td>구축·연동: 마스터 데이터, 로케이션 등록, 오더·재고·상태 인터페이스, 모바일 화면, SOP</td><td>P1 수동 운영에서 먼저 검증</td><td>가동 WMS</td></tr>
+      <tr><td class="id">T2.6</td><td>초기 재고·실사</td><td>재고 정확도 목표</td><td>실사 결과</td></tr>
+      <tr class="sub"><td colspan="4">S3 WCS</td></tr>
+      <tr><td class="id">T3.1</td><td>장비 제어 요구: 자판기 채널·센서, 컨베이어·버퍼, 선반, 자동문, 알림, FMS 연동</td><td>S1B 결정 후 작성</td><td>제어 요구사항서</td></tr>
+      <tr><td class="id">T3.2</td><td>필요 여부 판단</td><td>근거가 제어 요구사항서에서 나옴</td><td>판단서</td></tr>
+      <tr><td class="id">T3.3</td><td>선택지 평가 A/B/C/D. RES 담당 미정 상태를 여기서 해소</td><td>담당과 책임 경계 확정</td><td>비교표·권고</td></tr>
+      <tr><td class="id">T3.4</td><td>인터페이스 명세: Clinic OS ↔ WMS ↔ WCS ↔ 제어기·FMS. 메시지, 상태, 멱등키, 타임아웃, 축퇴</td><td>장비 도착 전 명세 동결</td><td>인터페이스 명세서</td></tr>
+      <tr><td class="id">T3.5</td><td>구축·시뮬레이터: 장비 단독 시험 모드, 장비 시뮬레이터, 통합 시험 환경</td><td>장비 없이 통합 시험 가능</td><td>시험 환경</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="robot">
+  <h2><span class="num">4</span>로봇 소싱</h2>
+  <p class="lead">AMR 본체는 기성품을 삽니다. 리스크는 본체가 아니라 인계 방식(상부 모듈과 인계 장치의 일치), 플릿 매니저 API, 자동문 연동, 공급사 SLA에 있습니다.</p>
+  <div class="tbl-wrap wide"><table>
+    <thead><tr><th class="id">과업</th><th>내용</th><th>요구사항</th><th>산출물</th></tr></thead>
+    <tbody>
+      <tr><td class="id">T4.1</td><td>요구 규격: 적재 중량·트레이 수, 인계 방식, 통과 문 폭, 속도·소음, 충전, 운행 시간, 안전(ISO 3691-4, KC), FMS API, 자동문 연동</td><td>S0 트레이 표준과 S1A 규격에서 도출</td><td>로봇 요구 규격서</td></tr>
+      <tr><td class="id">T4.2</td><td>후보 조사·RFI: 국내 서빙·배송형(LG 클로이 서브봇, 유진로봇 GoCart, 트위니 나르고, 폴라리스쓰리디), 산업용(MiR250 + 컨베이어 탑)</td><td>선작업 RFI 초안 활용</td><td>RFI 회신 비교</td></tr>
+      <tr><td class="id">T4.3</td><td>실증: 1대 임대 2~4주, 현장 또는 유사 환경, 문 통과·자동문·Wi-Fi·정지·복구·인계 시험</td><td>합격 기준 사전 정의</td><td>실증 보고서</td></tr>
+      <tr><td class="id">T4.4</td><td>인계 방식·상부 모듈: 수동 인계(P3 초기) → 컨베이어 탑(기성 모듈 또는 국산 제작)</td><td>트레이 표준 호환, 인계 실패 감지</td><td>인계 방식 결정서</td></tr>
+      <tr><td class="id">T4.5</td><td>계약: 구매 vs 임대·구독, SLA(대응 시간, 부품), 보험, 예비기</td><td>고장 시 운영 시간 안 복구</td><td>계약서</td></tr>
+      <tr><td class="id">T4.6</td><td>FMS 연동·맵·안전 시험: 맵, 경로·우선순위, WCS 연동, 비상 정지·복구</td><td>배송 시나리오 통과</td><td>시험 결과</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="invest">
+  <h2><span class="num">5</span>과업별 투자 리소스</h2>
+  <p class="lead">인건비는 한국소프트웨어산업협회 공표 2025년 SW기술자 일평균임금 396,307원에 2026년 인상률을 반영해 약 41.5만원/일로 두었습니다. 국내 장비 단가는 대부분 견적 방식이라 출처가 있는 수치는 "확인됨", 유사 품목이나 경험칙은 "추정"으로 구분했고, 커스텀 장비는 산정식으로 냈습니다.</p>
+
+  <figure>
+    <div class="fig-wrap">
+    <svg class="w780" viewBox="0 0 760 230" role="img" aria-label="자동화 수준별 초기 투자 범위. M 수동 창고 0.43억에서 0.95억. S 반자동 1.4억에서 3.5억. A 자동 커스텀 2.8억에서 7.0억. 가로축 0에서 7억.">
+      <text class="t-b" x="20" y="58">M 수동 창고</text>
+      <text class="t-s" x="20" y="74">P1만 · 로봇 없음</text>
+      <text class="t-b" x="20" y="108">S 반자동</text>
+      <text class="t-s" x="20" y="124">키팅 Adapt · AMR 임대</text>
+      <text class="t-b" x="20" y="158">A 자동 커스텀</text>
+      <text class="t-s" x="20" y="174">커스텀 3종 · 경량 WCS</text>
+      <line class="ln" x1="140" y1="30" x2="140" y2="180" style="opacity:.35"/>
+      <line class="ln" x1="223" y1="30" x2="223" y2="180" style="opacity:.15"/>
+      <line class="ln" x1="306" y1="30" x2="306" y2="180" style="opacity:.15"/>
+      <line class="ln" x1="389" y1="30" x2="389" y2="180" style="opacity:.15"/>
+      <line class="ln" x1="471" y1="30" x2="471" y2="180" style="opacity:.15"/>
+      <line class="ln" x1="554" y1="30" x2="554" y2="180" style="opacity:.15"/>
+      <line class="ln" x1="637" y1="30" x2="637" y2="180" style="opacity:.15"/>
+      <line class="ln" x1="720" y1="30" x2="720" y2="180" style="opacity:.15"/>
+      <rect class="bx-dim" x="176" y="42" width="43" height="28" rx="3"/>
+      <text class="t-s" x="172" y="60" text-anchor="end">0.43억</text>
+      <text class="t-s" x="224" y="60">0.95억</text>
+      <rect class="bx-acc" x="256" y="92" width="174" height="28" rx="3"/>
+      <text class="t-s" x="252" y="110" text-anchor="end">1.4억</text>
+      <text class="t-s" x="435" y="110">3.5억</text>
+      <rect class="bx-high" x="372" y="142" width="348" height="28" rx="3"/>
+      <text class="t-s" x="368" y="160" text-anchor="end">2.8억</text>
+      <text class="t-s" x="724" y="160">7.0억</text>
+      <line class="ln" x1="140" y1="180" x2="730" y2="180"/>
+      <text class="t-s" x="140" y="198" text-anchor="middle">0</text>
+      <text class="t-s" x="223" y="198" text-anchor="middle">1억</text>
+      <text class="t-s" x="306" y="198" text-anchor="middle">2억</text>
+      <text class="t-s" x="389" y="198" text-anchor="middle">3억</text>
+      <text class="t-s" x="471" y="198" text-anchor="middle">4억</text>
+      <text class="t-s" x="554" y="198" text-anchor="middle">5억</text>
+      <text class="t-s" x="637" y="198" text-anchor="middle">6억</text>
+      <text class="t-s" x="720" y="198" text-anchor="middle">7억</text>
+      <text class="t-s" x="140" y="222">초기 투자(만원 → 억원 환산), 발주자 내부 인건비 포함. A에서 산업용 AMR(MiR250)을 고르면 +1억.</text>
+    </svg>
+    </div>
+    <figcaption>범위가 넓은 이유는 커스텀 장비와 AMR 구매가가 견적 전이기 때문입니다. S0 수치 기준서와 RFI 회신이 오면 범위가 절반 이하로 좁혀집니다.</figcaption>
+  </figure>
+
+  <h3>단계별 재무 투자 (초기, 만원)</h3>
+  <div class="tbl-wrap xwide"><table>
+    <thead><tr><th class="id">단계</th><th class="id">과업</th><th>항목</th><th class="nw">하한</th><th class="nw">상한</th><th>근거</th><th class="nw">구분</th></tr></thead>
+    <tbody>
+      <tr><td class="id">S0</td><td class="id">T0.4</td><td>법무·규제 자문</td><td>100</td><td>300</td><td>자문 2~4회</td><td><span class="pill p-mid">추정</span></td></tr>
+      <tr><td class="id">S1A</td><td class="id">T1A.1~2</td><td>레이아웃·설비 설계 용역</td><td>300</td><td>800</td><td>설계사 견적</td><td><span class="pill p-mid">추정</span></td></tr>
+      <tr><td class="id">S1A</td><td class="id">T1A.2</td><td>자동문 2~4개소 증분</td><td>300</td><td>1,200</td><td>개소당 150~300</td><td><span class="pill p-mid">추정</span></td></tr>
+      <tr><td class="id">S1A</td><td class="id">T1A.2</td><td>바닥·문턱·문 폭 증분</td><td>100</td><td>300</td><td>개원 공사 증분</td><td><span class="pill p-mid">추정</span></td></tr>
+      <tr><td class="id">S1A</td><td class="id">T1A.2</td><td>전용 전원·UPS</td><td>200</td><td>500</td><td>전기 공사</td><td><span class="pill p-mid">추정</span></td></tr>
+      <tr><td class="id">S1A</td><td class="id">T1A.2</td><td>유선·Wi-Fi(AP 4~8대)</td><td>300</td><td>800</td><td>네트워크 공사</td><td><span class="pill p-mid">추정</span></td></tr>
+      <tr><td class="id">S1A</td><td class="id">T1A.6</td><td>냉장 보관고·온도 로거</td><td>200</td><td>500</td><td>의약품용 냉장고</td><td><span class="pill p-mid">추정</span></td></tr>
+      <tr><td class="id">S1A</td><td class="id">T1A.3</td><td>잠금·출입·CCTV 증분</td><td>200</td><td>500</td><td>보안 공사</td><td><span class="pill p-mid">추정</span></td></tr>
+      <tr><td class="id">S1B</td><td class="id">T1B.1</td><td>랙·빈·서랍·잠금 캐비닛</td><td>200</td><td>600</td><td>경량 랙</td><td><span class="pill p-mid">추정</span></td></tr>
+      <tr><td class="id">S1B</td><td class="id">T1B.2</td><td>스캐너·프린터·저울·RFID</td><td>300</td><td>800</td><td>RFID 포함 시 상한</td><td><span class="pill p-mid">추정</span></td></tr>
+      <tr><td class="id">S1B</td><td class="id">T1B.3</td><td>피킹 카트·토트</td><td>50</td><td>150</td><td>기성품</td><td><span class="pill p-mid">추정</span></td></tr>
+      <tr><td class="id">S1B</td><td class="id">T1B.3</td><td>전자라벨·피킹투라이트(200빈)</td><td>1,000</td><td>3,000</td><td>빈당 10~250유로 + 설치 25~150유로</td><td><span class="pill p-low">확인됨(해외)</span></td></tr>
+      <tr><td class="id">S1B</td><td class="id">T1B.4</td><td>키팅 장치 Adapt(기성 개조 1~2대)</td><td>2,000</td><td>6,000</td><td>기성 자판기·ADC 단가 + 개조</td><td><span class="pill p-mid">추정</span></td></tr>
+      <tr class="must"><td class="id">S1B</td><td class="id">T1B.4</td><td>키팅 장치 Make(1호기, 재설계 1회 포함)</td><td>8,000</td><td>20,000</td><td>설계·제어 120~200MD + 자재 3,000~6,000 + 예비 30%</td><td><span class="pill p-acc">산정식</span></td></tr>
+      <tr><td class="id">S1B</td><td class="id">T1B.5</td><td>출고 버퍼·인계 Adapt</td><td>500</td><td>1,500</td><td>기성 모듈 + 제어 통합</td><td><span class="pill p-mid">추정</span></td></tr>
+      <tr class="must"><td class="id">S1B</td><td class="id">T1B.5</td><td>출고 버퍼·인계 Make</td><td>1,500</td><td>4,000</td><td>제어 설계 포함</td><td><span class="pill p-acc">산정식</span></td></tr>
+      <tr><td class="id">S1B</td><td class="id">T1B.6</td><td>패스스루 선반(가구, 6실)</td><td>300</td><td>900</td><td>실당 50~150</td><td><span class="pill p-mid">추정</span></td></tr>
+      <tr class="must"><td class="id">S1B</td><td class="id">T1B.6</td><td>구동형 선반 Make(6실 + 개발)</td><td>3,800</td><td>8,800</td><td>실당 300~800 + 개발 2,000~4,000</td><td><span class="pill p-acc">산정식</span></td></tr>
+      <tr><td class="id">S1B</td><td class="id">T1B.7</td><td>진동벨·TTS·리더·단말</td><td>200</td><td>600</td><td>기성품</td><td><span class="pill p-mid">추정</span></td></tr>
+      <tr><td class="id">S1B</td><td class="id">T1B.8</td><td>회수·세척</td><td>100</td><td>400</td><td>기성품</td><td><span class="pill p-mid">추정</span></td></tr>
+      <tr><td class="id">S2</td><td class="id">T2.4 A</td><td>Clinic OS 내장 WMS(60~120MD)</td><td>2,500</td><td>5,000</td><td>발주자 내부 인건비</td><td><span class="pill p-acc">산정식</span></td></tr>
+      <tr><td class="id">S2</td><td class="id">T2.4 B</td><td>SaaS WMS 초기 설정·연동 + 연 구독</td><td>1,100</td><td>3,200</td><td>연동 500~2,000 + 월 50~100</td><td><span class="pill p-low">확인됨(국내)</span></td></tr>
+      <tr><td class="id">S2</td><td class="id">T2.4 C</td><td>오픈소스 커스터마이즈</td><td>1,500</td><td>4,000</td><td>40~100MD</td><td><span class="pill p-acc">산정식</span></td></tr>
+      <tr><td class="id">S3</td><td class="id">T3.3 A</td><td>장비 제어기 직접 연동(30~60MD)</td><td>1,250</td><td>2,500</td><td>발주자 내부 인건비</td><td><span class="pill p-acc">산정식</span></td></tr>
+      <tr class="must"><td class="id">S3</td><td class="id">T3.3 B</td><td>경량 WCS 커스텀(100~200MD) + 시뮬레이터</td><td>4,000</td><td>8,300</td><td>상태기계·큐·축퇴·시험 환경</td><td><span class="pill p-acc">산정식</span></td></tr>
+      <tr><td class="id">S3</td><td class="id">T3.3 C</td><td>장비 SI 제공 WCS</td><td>1,000</td><td>3,000</td><td>장비 계약 포함</td><td><span class="pill p-mid">추정</span></td></tr>
+      <tr><td class="id">S4</td><td class="id">T4.3</td><td>실증 임대 2~4주</td><td>100</td><td>300</td><td>임대료 + 설치</td><td><span class="pill p-mid">추정</span></td></tr>
+      <tr><td class="id">S4</td><td class="id">T4.5</td><td>국내 배송형 AMR 임대 2대 × 12개월</td><td>720</td><td>1,440</td><td>월 30~60만원</td><td><span class="pill p-low">확인됨(임대)</span></td></tr>
+      <tr><td class="id">S4</td><td class="id">T4.5</td><td>국내 배송형 AMR 구매 2대</td><td>2,000</td><td>6,000</td><td>견적 필요</td><td><span class="pill p-high">미확인</span></td></tr>
+      <tr><td class="id">S4</td><td class="id">T4.5</td><td>산업용 AMR(MiR250) 1대 + 컨베이어 탑</td><td>10,000</td><td>13,000</td><td>5.9만~6.5만 달러 + 탑 1,500~3,000</td><td><span class="pill p-low">확인됨(본체)</span></td></tr>
+      <tr class="must"><td class="id">S4</td><td class="id">T4.4</td><td>상부 모듈 국산 제작</td><td>1,000</td><td>3,000</td><td>컨베이어 탑 커스텀</td><td><span class="pill p-mid">추정</span></td></tr>
+      <tr><td class="id">S4</td><td class="id">T4.6</td><td>FMS 연동·맵·안전 시험(20~40MD)</td><td>830</td><td>1,660</td><td>내부 인건비</td><td><span class="pill p-acc">산정식</span></td></tr>
+      <tr><td class="id">S4</td><td class="id">T4.5</td><td>보험·예비 부품(연)</td><td>200</td><td>500</td><td>영업배상 + 부품</td><td><span class="pill p-mid">추정</span></td></tr>
+      <tr><td class="id">S5</td><td class="id">T5.1~2</td><td>통합 시험·시범 운영(40~80MD)</td><td>1,660</td><td>3,300</td><td>내부 인건비</td><td><span class="pill p-acc">산정식</span></td></tr>
+      <tr><td class="id">S5</td><td class="id">T5.3</td><td>교육·SOP(10~20MD)</td><td>415</td><td>830</td><td>내부 인건비</td><td><span class="pill p-acc">산정식</span></td></tr>
+      <tr><td class="id">S5</td><td class="id">T5.4</td><td>유지보수(연)</td><td colspan="2">장비가의 8~15%</td><td>관행</td><td><span class="pill p-mid">추정</span></td></tr>
+    </tbody>
+  </table></div>
+  <div class="legend"><span><span class="sw" style="background: var(--accent-soft); border-color: var(--accent);"></span>강조 행: 커스텀 개발 항목</span></div>
+
+  <h3>자동화 수준별 초기 투자 합계 (만원)</h3>
+  <div class="tbl-wrap wide"><table>
+    <thead><tr><th class="id">시나리오</th><th>구성</th><th class="nw">하한</th><th class="nw">상한</th><th>비고</th></tr></thead>
+    <tbody>
+      <tr><td class="id">M 수동 창고</td><td>인프라(로봇 없음) + 보관·식별·카트 + Clinic OS 내장 WMS + 통합</td><td>4,300</td><td>9,500</td><td>P1만. 로봇·WCS 없음</td></tr>
+      <tr><td class="id">S 반자동</td><td>인프라(자동문 포함) + 전자라벨 + 키팅 Adapt + 인계 Adapt + 패스스루 선반 + WMS A + WCS A + AMR 임대 1년 + 실증·연동 + 통합·교육</td><td>14,000</td><td>35,000</td><td>P2 반자동 키팅, P3 수동 인계</td></tr>
+      <tr><td class="id">A 자동 커스텀</td><td>인프라 + 키팅 Make + 인계 Make + 구동형 선반 + WMS A + WCS B + AMR 구매 2대 + 상부 모듈 + 실증·연동 + 통합·교육</td><td>28,000</td><td>70,000</td><td>커스텀 3종 + 경량 WCS. 산업용 AMR 선택 시 +10,000</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>인적 리소스 (MD)</h3>
+  <div class="tbl-wrap xwide"><table>
+    <thead><tr><th class="id">단계</th><th class="nw">자동화 총괄</th><th class="nw">발주자 SW 개발</th><th class="nw">장비 제작사(기구·제어)</th><th class="nw">로봇 SI</th><th class="nw">시설·설계</th><th class="nw">의원 운영·간호</th><th class="nw">의료진·법무</th></tr></thead>
+    <tbody>
+      <tr><td class="id">S0</td><td>15~25</td><td>5~10</td><td>0</td><td>0</td><td>0</td><td>3~5</td><td>7~14</td></tr>
+      <tr><td class="id">S1A</td><td>10~20</td><td>0</td><td>0</td><td>2~4</td><td>10~20 (+공사)</td><td>3~5</td><td>0</td></tr>
+      <tr><td class="id">S1B Adapt</td><td>20~30</td><td>5~10</td><td>35~70</td><td>0</td><td>0</td><td>2~4</td><td>2~4</td></tr>
+      <tr class="must"><td class="id">S1B Make</td><td>30~45</td><td>10~20</td><td>120~200</td><td>0</td><td>0</td><td>2~4</td><td>2~4</td></tr>
+      <tr><td class="id">S2 (A 기준)</td><td>10~15</td><td>60~120</td><td>0</td><td>0</td><td>0</td><td>10~20</td><td>2~4</td></tr>
+      <tr><td class="id">S3 (B 기준)</td><td>10~20</td><td>100~200</td><td>20~40</td><td>5~10</td><td>0</td><td>0</td><td>0</td></tr>
+      <tr><td class="id">S4</td><td>15~25</td><td>20~40</td><td>10~20</td><td>20~40</td><td>2~4</td><td>2~4</td><td>0</td></tr>
+      <tr><td class="id">S5</td><td>25~40</td><td>20~40</td><td>10~20</td><td>5~10</td><td>0</td><td>30~60</td><td>3~6</td></tr>
+      <tr class="sub"><td class="id">합계(Make·B 기준)</td><td>115~190</td><td>215~430</td><td>160~280</td><td>30~60</td><td>12~24</td><td>50~100</td><td>14~28</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout warn"><p>자동화 총괄 공수가 이전 추정(85~120MD)보다 큰 이유는 WMS·WCS 판단·구축 감독과 커스텀 장비 게이트 관리가 범위에 들어왔기 때문입니다. 가장 큰 항목은 발주자 SW 개발 공수이며 Clinic OS 본체와 별도입니다. 이 공수를 낼 수 없으면 S2는 B(SaaS), S3는 C(SI 제공)로 가야 하고, 외부 비용이 늘고 내부 공수가 줄어듭니다.</p></div>
+</section>
+
+<section id="risk">
+  <h2><span class="num">6</span>과업별 리스크</h2>
+  <p class="lead">리스크는 S1B 커스텀 개발에 집중됩니다. 가능성 "상"인 리스크 열한 개 중 다섯이 거기에 있고, 나머지는 선시공 마감, 발주자 SW 공수, RES 담당 공백, 시뮬레이터 부재, 통합 시험 기간입니다.</p>
+
+  <div class="mx-wrap">
+    <div class="heat" role="table" aria-label="단계별 리스크 가능성 분포">
+      <div class="h">단계 \ 가능성</div><div class="h">상</div><div class="h">중</div><div class="h">하</div>
+      <div class="rh">S0<small>요구사항·기준</small></div>
+      <div><span class="rk r-high"><b>RB0.1</b>수치 없이 사양 결정</span><span class="rk r-high"><b>RB0.2</b>품목 형상 비표준</span></div>
+      <div><span class="rk r-mid"><b>RB0.3</b>규제로 자동 출고 제한</span><span class="rk r-mid"><b>RB0.4</b>트레이 표준 지연</span></div>
+      <div></div>
+      <div class="rh">S1A<small>인프라</small></div>
+      <div><span class="rk r-high"><b>RB1A.1</b>선시공 마감 놓침</span></div>
+      <div><span class="rk r-mid"><b>RB1A.2</b>통신 음영·자동문 미연동</span><span class="rk r-mid"><b>RB1A.3</b>공간 부족</span><span class="rk r-mid"><b>RB1A.4</b>냉장·온도 기록 미비</span></div>
+      <div></div>
+      <div class="rh focus">S1B<small>장비 · 커스텀 개발</small></div>
+      <div class="focus"><span class="rk r-high"><b>RB1B.1</b>기성품 부재 → 커스텀 불가피</span><span class="rk r-high"><b>RB1B.2</b>1호기 성능 미달</span><span class="rk r-high"><b>RB1B.4</b>품목 다양성으로 범위 폭증</span><span class="rk r-high"><b>RB1B.5</b>수량 1~2대의 비경제</span><span class="rk r-high"><b>RB1B.6</b>개발 일정과 개원 충돌</span></div>
+      <div class="focus"><span class="rk r-mid"><b>RB1B.3</b>제작사 역량·재무</span><span class="rk r-mid"><b>RB1B.7</b>안전·인증·재질</span><span class="rk r-mid"><b>RB1B.8</b>유지보수·부품 단종</span><span class="rk r-mid"><b>RB1B.9</b>사양 변경 미대응</span><span class="rk r-mid"><b>RB1B.10</b>검수 기준 부재</span><span class="rk r-mid"><b>RB1B.11</b>IP·소유권 불명</span><span class="rk r-mid"><b>RB1B.12</b>인계 장치·상부 모듈 불일치</span></div>
+      <div class="focus"></div>
+      <div class="rh">S2<small>WMS</small></div>
+      <div><span class="rk r-high"><b>RB2.1</b>Clinic OS 과부하</span><span class="rk r-high"><b>RB2.4</b>마스터 데이터 품질</span></div>
+      <div><span class="rk r-mid"><b>RB2.2</b>SaaS가 키팅·BOM 미지원</span><span class="rk r-mid"><b>RB2.3</b>재고 이중 관리</span></div>
+      <div></div>
+      <div class="rh">S3<small>WCS</small></div>
+      <div><span class="rk r-high"><b>RB3.1</b>RES 담당 미정</span><span class="rk r-high"><b>RB3.3</b>장비 없이 시험 불가</span></div>
+      <div><span class="rk r-mid"><b>RB3.2</b>제어기 API 폐쇄</span><span class="rk r-mid"><b>RB3.4</b>축퇴 미구현</span></div>
+      <div></div>
+      <div class="rh">S4<small>로봇</small></div>
+      <div></div>
+      <div><span class="rk r-mid"><b>RB4.1</b>인계 통합 실패</span><span class="rk r-mid"><b>RB4.2</b>FMS API 제한</span><span class="rk r-mid"><b>RB4.3</b>SLA 부재</span><span class="rk r-mid"><b>RB4.4</b>안전·인증</span><span class="rk r-mid"><b>RB4.5</b>임대·구매 오판</span></div>
+      <div></div>
+      <div class="rh">S5<small>통합·이관</small></div>
+      <div><span class="rk r-high"><b>RB5.1</b>통합 시험 기간 부족</span></div>
+      <div><span class="rk r-mid"><b>RB5.2</b>운영 인력 미확보</span><span class="rk r-mid"><b>RB5.3</b>교육·축퇴 훈련 미실시</span></div>
+      <div></div>
+    </div>
+  </div>
+
+  <h3>리스크 레지스터</h3>
+  <div class="tbl-wrap xwide"><table>
+    <thead><tr><th class="id">ID</th><th>리스크</th><th>원인</th><th>영향</th><th class="nw">가능성</th><th>조기 신호</th><th>대응</th></tr></thead>
+    <tbody>
+      <tr class="sub"><td colspan="7">S0 요구사항·기준</td></tr>
+      <tr><td class="id">RB0.1</td><td>수치 없이 장비 사양을 정함</td><td>개원 전이라 실측 불가</td><td>과소·과대 사양, 재구매</td><td><span class="pill p-high">상</span></td><td>수치 기준서의 "추정" 항목 비율</td><td>유사 의원 수치 차용, P1 실측 전 장비 확정 금지</td></tr>
+      <tr><td class="id">RB0.2</td><td>품목 형상이 표준화되지 않음</td><td>공급사별 포장 상이</td><td>키팅 장치 배출 모듈 다종화, 개발비 폭증</td><td><span class="pill p-high">상</span></td><td>SKU당 포장 형태 수</td><td>포장 표준(재포장·소분) 결정, 형상 범위를 요구 규격서에 고정</td></tr>
+      <tr><td class="id">RB0.3</td><td>규제로 자동 보관·출고가 제한됨</td><td>의약품·약침 보관 기준, 승인 전 출고</td><td>운영 기준 변경, 장치 요구 변경</td><td><span class="pill p-mid">중</span></td><td>법무 검토 미실시</td><td>S0에서 법무 검토, 제한 품목은 수동 경로</td></tr>
+      <tr><td class="id">RB0.4</td><td>트레이 표준이 늦게 정해짐</td><td>장비·로봇 후보에 맞추려 함</td><td>모든 장비 사양이 지연</td><td><span class="pill p-mid">중</span></td><td>트레이 규격서 미승인</td><td>트레이를 먼저 정하고 장비를 맞춤</td></tr>
+      <tr class="sub"><td colspan="7">S1A 인프라</td></tr>
+      <tr><td class="id">RB1A.1</td><td>선시공 마감을 놓침</td><td>장비·로봇 결정 지연</td><td>개원 후 재공사, 비용 수 배</td><td><span class="pill p-high">상</span></td><td>공사 도면 확정일과 S1B 결정일 역전</td><td>장비 결정 전에도 보수적 규격(문 폭·전원·AP)을 먼저 반영</td></tr>
+      <tr><td class="id">RB1A.2</td><td>통신 음영·자동문 미연동</td><td>AP 설계 부재, 자동문 제어기 폐쇄</td><td>로봇 정지, 문 앞 대기</td><td><span class="pill p-mid">중</span></td><td>자동문 공급사의 연동 API 미확인</td><td>연동 가능한 자동문 제어기 지정, AP 현장 측정</td></tr>
+      <tr><td class="id">RB1A.3</td><td>공간 부족</td><td>창고 면적이 레이아웃 요구 미달</td><td>장비 축소, 통로 교차</td><td><span class="pill p-mid">중</span></td><td>레이아웃 도면의 통로 폭 미달</td><td>보관 밀도 상향(서랍형), 자동화 범위 축소</td></tr>
+      <tr><td class="id">RB1A.4</td><td>냉장·온도 기록 미비</td><td>일반 냉장고 사용</td><td>규제 미준수, 품목 폐기</td><td><span class="pill p-mid">중</span></td><td>온도 로거 미설치</td><td>의약품용 보관고와 로거를 S1A에 포함</td></tr>
+      <tr class="sub"><td colspan="7">S1B 장비 · 커스텀 개발</td></tr>
+      <tr class="must"><td class="id">RB1B.1</td><td>기성품이 없어 커스텀이 불가피함</td><td>의원 규모 키팅 장비 시장 부재</td><td>NRE 전액 부담, 일정·성능 불확실</td><td><span class="pill p-high">상(확인됨)</span></td><td>RFI 회신에 "맞춤 제작" 일색</td><td>Adapt 우선 검토, Make는 게이트 조건부</td></tr>
+      <tr class="must"><td class="id">RB1B.2</td><td>1호기 성능 미달</td><td>배출 메커니즘이 품목 형상 범위를 못 다룸</td><td>재설계, 일정 지연, 수동 유지</td><td><span class="pill p-high">상</span></td><td>G1 벤치 성공률 미달, G2 연속 시험 실패</td><td>게이트별 합격 기준·실패 선택지 계약 명시, 예비 30%</td></tr>
+      <tr class="must"><td class="id">RB1B.3</td><td>제작사 역량·재무 리스크</td><td>소규모 제작사, 중개업체, 폐업·잠적</td><td>미완성 장비, 보수 불가</td><td><span class="pill p-mid">중</span></td><td>직접 생산 여부 불명, 유사 납품 실적 없음</td><td>직접 생산 제작사 선정, 단계별 지급, 도면·소스 에스크로</td></tr>
+      <tr class="must"><td class="id">RB1B.4</td><td>품목 다양성으로 개발 범위 폭증</td><td>형상 표준 미확정</td><td>배출 모듈 종류 증가, 비용·일정 증가</td><td><span class="pill p-high">상</span></td><td>요구 규격서의 형상 범위가 열려 있음</td><td>형상 범위 고정, 범위 밖 품목은 수동 피킹</td></tr>
+      <tr class="must"><td class="id">RB1B.5</td><td>수량 1~2대의 비경제</td><td>NRE를 나눌 수 없음</td><td>대당 비용이 기성 대비 수 배</td><td><span class="pill p-high">상</span></td><td>견적의 NRE 비중</td><td>다음 의원·제품화 전제 확인, 제작사와 IP·재판매 조건 협의</td></tr>
+      <tr class="must"><td class="id">RB1B.6</td><td>개발 일정이 개원과 충돌</td><td>시제품 반복</td><td>수동 운영 기간 연장, 직원 피로</td><td><span class="pill p-high">상</span></td><td>G2 지연</td><td>개원은 P1으로, 장치는 P2 시점에 투입</td></tr>
+      <tr class="must"><td class="id">RB1B.7</td><td>안전·인증·재질</td><td>전기안전 KC, 기계 안전, 의약품 접촉 재질, 전자파</td><td>설치 불가, 재제작</td><td><span class="pill p-mid">중</span></td><td>요구 규격서에 인증 항목 없음</td><td>인증·재질 요구 명시, 인증 비용 견적 포함</td></tr>
+      <tr class="must"><td class="id">RB1B.8</td><td>유지보수·부품 단종</td><td>커스텀 부품, 제작사 이탈</td><td>고장 시 장기 정지</td><td><span class="pill p-mid">중</span></td><td>부품 목록·도면 미인도</td><td>예비 부품 1세트, 도면·소스·BOM 인도 조건</td></tr>
+      <tr class="must"><td class="id">RB1B.9</td><td>사양 변경에 장치가 못 따라감</td><td>시술 메뉴·품목 변경</td><td>채널 재구성, 재개조</td><td><span class="pill p-mid">중</span></td><td>BOM 변경 빈도</td><td>채널 재구성 시간을 규격에, 범용 채널 비율 확보</td></tr>
+      <tr class="must"><td class="id">RB1B.10</td><td>검수 기준 부재로 분쟁</td><td>FAT·SAT 기준 미정</td><td>인수 거부 불가, 대금 분쟁</td><td><span class="pill p-mid">중</span></td><td>계약서에 수치 기준 없음</td><td>FAT·SAT 수치, 지체상금, 하자 보증, 검수 기한 명시</td></tr>
+      <tr class="must"><td class="id">RB1B.11</td><td>IP·소유권 불명</td><td>도면·소스 귀속 미합의</td><td>2호기 제작 불가, 타사 보수 불가</td><td><span class="pill p-mid">중</span></td><td>계약서에 귀속 조항 없음</td><td>공동 소유 또는 영구 사용권, 제작사의 타 판매 조건</td></tr>
+      <tr class="must"><td class="id">RB1B.12</td><td>인계 장치와 AMR 상부 모듈의 불일치</td><td>각각 다른 공급사</td><td>트레이 인계 실패</td><td><span class="pill p-mid">중</span></td><td>두 공급사의 규격 교환 미실시</td><td>트레이 표준 공유, 인계 시험을 S4 실증에 포함</td></tr>
+      <tr class="sub"><td colspan="7">S2 WMS</td></tr>
+      <tr><td class="id">RB2.1</td><td>Clinic OS가 WMS 역할까지 떠안아 지연</td><td>발주자 개발 공수 부족</td><td>개원 시 재고 관리 불가</td><td><span class="pill p-high">상</span></td><td>발주자 SW 공수 215~430MD 수용 여부</td><td>경계 정의 후 B(SaaS) 병행 검토</td></tr>
+      <tr><td class="id">RB2.2</td><td>SaaS WMS가 키팅·BOM·로트를 지원 안 함</td><td>이커머스용 WMS가 대부분</td><td>핵심 기능을 Clinic OS가 다시 만듦</td><td><span class="pill p-mid">중</span></td><td>기능 체크리스트 미충족</td><td>요구사항서로 사전 검증, D 번들 검토</td></tr>
+      <tr><td class="id">RB2.3</td><td>재고의 이중 관리</td><td>Clinic OS와 WMS에 같은 데이터</td><td>재고 불일치, 오배송</td><td><span class="pill p-mid">중</span></td><td>단일 책임 시스템 미정</td><td>기능별 단일 책임, 인터페이스 명세</td></tr>
+      <tr><td class="id">RB2.4</td><td>마스터 데이터 품질</td><td>품목·BOM 입력 오류</td><td>자동화가 오류를 증폭</td><td><span class="pill p-high">상</span></td><td>실사 불일치율</td><td>의료진 승인 절차, P1에서 검증</td></tr>
+      <tr class="sub"><td colspan="7">S3 WCS</td></tr>
+      <tr><td class="id">RB3.1</td><td>RES 담당이 끝까지 미정</td><td>블루프린트의 RES 담당 공란</td><td>장비 도착 후 제어 계층 부재</td><td><span class="pill p-high">상</span></td><td>S3 판단서 미작성</td><td>S1B 결정 직후 S3 판단, 담당 지정</td></tr>
+      <tr><td class="id">RB3.2</td><td>장비 제어기 API 폐쇄</td><td>제작사가 외부 연동 미지원</td><td>WCS가 장비를 제어 못 함</td><td><span class="pill p-mid">중</span></td><td>RFI에 API 문서 없음</td><td>요구 규격서에 API 요구, 미제공 시 탈락</td></tr>
+      <tr><td class="id">RB3.3</td><td>장비 없이 시험 불가</td><td>시뮬레이터 부재</td><td>통합 시험이 설치 후로 밀림</td><td><span class="pill p-high">상</span></td><td>T3.5 미계획</td><td>시뮬레이터와 단독 시험 모드를 계약에 포함</td></tr>
+      <tr><td class="id">RB3.4</td><td>축퇴 운영 미구현</td><td>정상 경로만 개발</td><td>장애 시 수동 전환 불가</td><td><span class="pill p-mid">중</span></td><td>명세에 축퇴 항목 없음</td><td>축퇴 시나리오를 명세·검수에 포함</td></tr>
+      <tr class="sub"><td colspan="7">S4 로봇</td></tr>
+      <tr><td class="id">RB4.1</td><td>인계 장치 커스텀 통합 실패</td><td>상부 모듈과 인계 장치 불일치</td><td>수동 인계로 후퇴</td><td><span class="pill p-mid">중</span></td><td>실증에 인계 시험 없음</td><td>P3 초기 수동 인계, 컨베이어 탑은 2단계</td></tr>
+      <tr><td class="id">RB4.2</td><td>FMS API 제한</td><td>공급사 플랫폼 폐쇄</td><td>WCS 연동 불가</td><td><span class="pill p-mid">중</span></td><td>API 문서 미제공</td><td>RFI 필수 항목, 미제공 시 탈락</td></tr>
+      <tr><td class="id">RB4.3</td><td>공급사 SLA 부재</td><td>서빙로봇 시장 관행</td><td>고장 장기화</td><td><span class="pill p-mid">중</span></td><td>계약서에 대응 시간 없음</td><td>SLA·예비기·보험 계약</td></tr>
+      <tr><td class="id">RB4.4</td><td>안전·인증</td><td>ISO 3691-4·KC 미인증 기종</td><td>사고 시 책임</td><td><span class="pill p-mid">중</span></td><td>인증서 미제출</td><td>인증 기종만 후보</td></tr>
+      <tr><td class="id">RB4.5</td><td>임대 vs 구매 오판</td><td>가격 미공개</td><td>총비용 증가</td><td><span class="pill p-mid">중</span></td><td>견적 비교 없음</td><td>1년 임대 후 구매 전환 조건</td></tr>
+      <tr class="sub"><td colspan="7">S5 통합·이관</td></tr>
+      <tr><td class="id">RB5.1</td><td>동시 개발로 통합 시험 기간 부족</td><td>Clinic OS·WMS·WCS·장비가 같이 늦음</td><td>검수 없이 가동</td><td><span class="pill p-high">상</span></td><td>통합 시험 시작일 미정</td><td>시뮬레이터 기반 선행 시험, 가동 승인 게이트</td></tr>
+      <tr><td class="id">RB5.2</td><td>운영 인력 미확보</td><td>창고 담당 미채용</td><td>자동화가 간호사 부담으로</td><td><span class="pill p-mid">중</span></td><td>운영 인력 계획 없음</td><td>S0에서 인력 모델 확정</td></tr>
+      <tr><td class="id">RB5.3</td><td>교육·축퇴 훈련 미실시</td><td>일정 압박</td><td>장애 시 혼란</td><td><span class="pill p-mid">중</span></td><td>교육 기록 없음</td><td>가동 조건에 훈련 완료 포함</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>리스크가 집중되는 곳과 대응 예산</h3>
+  <div class="grid">
+    <div class="card must"><div class="k">커스텀 개발 RB1B.1~12</div><h4>가능성 상 5개</h4><p>Adapt 우선, 게이트 계약, 예비 30%, 도면·소스 확보, 형상 범위 고정. 대응 예산은 키팅 Make 상한의 30%(2,400~6,000만원)와 제작사 실사·계약 법무(200~400만원).</p></div>
+    <div class="card"><div class="k">소프트웨어 공수 RB2.1 · RB3.1 · RB3.3 · RB5.1</div><h4>발주자 SW 215~430MD의 수용 여부</h4><p>이 공수가 S2·S3 방식을 정합니다. 수용 불가 시 외부 비용 2,000~6,000만원 증가.</p></div>
+    <div class="card"><div class="k">선시공 RB1A.1</div><h4>돌이킬 수 없는 리스크</h4><p>장비 결정 전에도 문 폭·전원·AP 같은 보수적 규격을 먼저 공사 도면에 반영합니다.</p></div>
+  </div>
+</section>
+
+<section id="ask">
+  <h2><span class="num">7</span>발주자와 정해야 할 것 (이 계획의 입력)</h2>
+  <ol class="plain">
+    <li>발주자 SW 개발 공수 215~430MD를 낼 수 있는가. 없으면 S2는 B(SaaS), S3는 C(SI 제공).</li>
+    <li>커스텀 장비 1호기의 실패를 허용하는 예비 예산(30%)을 둘 수 있는가.</li>
+    <li>자동화 수준 목표: M, S, A 중 어디까지를 이 의원에서 하는가. 다음 의원 계획이 있는가(NRE 분담 근거).</li>
+    <li>개원 공사 도면 확정일. 그 전에 보수적 선시공 규격을 반영할 권한.</li>
+    <li>품목 포장 표준(재포장·소분)을 의료진이 받아들이는가.</li>
+    <li>규제 법무 검토를 S0에서 할 수 있는가.</li>
+  </ol>
+</section>
+
+<section id="src">
+  <h2><span class="num">8</span>근거</h2>
+  <ul class="src">
+    <li>KOSA 2025년 적용 SW기술자 평균임금 공표(일 396,307원) · <a href="https://byline.network/2024/12/4-249/">byline.network</a></li>
+    <li>국내 WMS 비용 개요(블로그, 검증 필요) · <a href="https://tilnote.io/pages/6a5661aff1a34f9f86ade1a1">tilnote.io</a></li>
+    <li>해외 WMS 가격 가이드(소규모 첫해 2.5만~7.5만 달러) · <a href="https://www.fynd.com/blog/warehouse-management-system-cost-wms-pricing-hidden-costs-and-roi-fynd">fynd.com</a></li>
+    <li>피킹투라이트 빈당 비용(모듈 10~250유로, 설치 25~150유로) · <a href="https://www.ekko.io/en/wissen/pick-to-light-cost">ekko.io</a></li>
+    <li>서빙로봇 임대 월 29.9만원(36개월) · <a href="https://www.cio.com/article/3519368/">cio.com</a></li>
+    <li>로봇 구독 모델 전환 · <a href="https://www.hankyung.com/article/2025031822811">hankyung.com</a></li>
+    <li>MiR250 가격(5.9만~6.5만 달러) · <a href="https://robotpriceindex.com/robots/mir-250">robotpriceindex.com</a></li>
+    <li>스마트 쇼케이스 300~500만원, 맞춤 제작 납기 2~3주 · <a href="https://blog.hansungshowcase.kr/post-d120c932">hansungshowcase.kr</a></li>
+    <li>마이크로 풀필먼트 비용과 맞춤 구축 경고 · <a href="https://www.mmh.com/article/answering_the_call_for_micro_fulfillment/automation_warehouse">mmh.com</a></li>
+    <li>WMS·WCS·WES 선택 기준 · <a href="https://www.techtarget.com/enterprise-software/tip/WMS-vs-WCS-vs-WES-Learn-the-differences">techtarget.com</a></li>
+    <li>설비 구매 검수 기준(FAT·SAT) · <a href="https://sales-machinery.com/automation-equipment/">sales-machinery.com</a></li>
+    <li>제작 계약 지체상금·검수 기한 · <a href="https://cclim.kr/blog/c84e4fa5-7752-4299-88a0-1aff2da8d0f7/">cclim.kr</a></li>
+    <li>의료기관 시설기준(의료법 시행규칙 별표 3·4) 안내 · <a href="https://www.law.go.kr/LSW/expcInfoP.do?expcSeq=343647">law.go.kr</a></li>
+    <li>원외탕전실 인증(보관·조제·약침 기준) · <a href="https://www.dailypharm.com/user/news/86696">dailypharm.com</a></li>
+    <li>소형 롤러 컨베이어 가격 · <a href="https://search.danawa.com/dsearch.php?k1=Roller">danawa.com</a></li>
+  </ul>
+</section>
+
+<footer>
+  <p>이 페이지는 2026-12-04 「서비스 측면 성공 요건」을 대체합니다. 과업 ID(T), 리스크 ID(RB), 게이트 ID(G)는 저장소 문서 <code>docs/2026-12-05-automation-build-plan.md</code>와 같습니다. 추진 계획(S0~S6)과 결정 안내(D1~D12)는 「배송 자동화 추진 제안」 페이지에 있습니다.</p>
+  <p>금액은 견적 전 추정이며, S0 수치 기준서와 RFI 회신으로 갱신합니다.</p>
+</footer>
+
+</div>
+</body>
+</html>

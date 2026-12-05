@@ -9,13 +9,15 @@
 3. `2026-12-04-decision-guide.md` 결정 요소 안내: 발주자가 결정해야 할 12개 항목(선택지, 판단 기준, 권고)
 4. `2026-12-04-execution-plan.md` 추진 계획: 운영 전환 단계, 프로젝트 단계, 과업 36개, 리스크 20개
 5. `2026-12-04-proposal-outline-for-owner.md` 제안 자료 구성안(상태 진단 14항목, 시나리오 12개)
-6. `2026-12-04-service-success-requirements.md` 서비스 측면 성공 요건 15개, 서비스 리스크 12개, 성진원에게 반드시 들어야 할 질문 16개
+6. `2026-12-05-automation-build-plan.md` 자동화 구축 계획: 소규모 풀필먼트 구조(S0 기준, S1A 인프라, S1B 장비 Make/Buy/Adapt, S2 WMS, S3 WCS, S4 로봇, S5 통합), 과업별 투자(재무·인적)와 리스크 RB
+7. `2026-12-04-service-success-requirements.md` (대체됨) 서비스 측면 성공 요건. 6번 문서로 대체
 
 ## 공유용 페이지(HTML)
 
 - `html/proposal/index.html` 추진 제안(결정 안내 + 시나리오 + 계획 + 역할·조건을 한 자료로). 공유 링크: https://claude.ai/artifact/CcfXcnrm9phAnPYsCJPGe8
 - `html/execution-plan/index.html` 추진 계획 전문. 공유 링크: https://claude.ai/artifact/AKEv4SpQa2TdHk1z2PgEpy
-- `html/service-requirements/index.html` 서비스 성공 요건 도식판(사분면, 경로, 리스크 계통도, 우회 악순환, 질문 관문, 리스크 매트릭스). 공유 링크: https://claude.ai/artifact/R8DyHkCVhHGTmDcaz5VD4x
+- `html/build-plan/index.html` 자동화 구축 계획 도식판(단계 의존도, 창고 기능 흐름, 장비 판정 트리, 커스텀 개발 게이트, 소프트웨어 계층도, 투자 범위, 리스크 격자). 공유 링크: https://claude.ai/artifact/R8DyHkCVhHGTmDcaz5VD4x
+- `html/service-requirements/index.html` (대체됨) 2026-12-04 서비스 측면 요건 페이지. 위 링크는 이제 구축 계획을 보여준다
 
 ## 착수용 선작업 (`prework/`)
 
