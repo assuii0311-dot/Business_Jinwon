@@ -1,0 +1,794 @@
+{
+ "batch": "B2",
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "MK-04",
+   "summary": "2024년 한방의료이용 실태조사에서 성인의 67.3%가 한방의료 이용 경험이 있다고 답해 2022년(71.0%)보다 3.7%p 줄었고, 이용 목적은 질환치료가 93.9%로 가장 많았다.",
+   "figure": "67.3 / 71.0 / 93.9",
+   "unit": "%",
+   "evidence_type": "사실",
+   "source_name": "보건복지부 보도자료 '2024년 한방의료이용 실태조사 결과 발표'",
+   "source_type": "공공·법령",
+   "url": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1485130&act=view",
+   "location": "보도자료 본문(검색 요약으로 확인)",
+   "source_date": "2025-03",
+   "lang": "ko",
+   "note": "원문 페이지는 WebFetch로 열지 못함. 보고서 원문(일반국민편) PDF는 https://nikom.or.kr/board/boardFile/download/139/565181/34735.do 에 게시"
+  },
+  {
+   "ref": "e2",
+   "item": "MK-04",
+   "summary": "같은 조사 일반국민 응답에서 '건강 증진 및 미용' 목적으로 한방의료를 택했다는 비율은 9.5%로 2022년 조사(14.9%)보다 줄었다고 보도됐다.",
+   "figure": "9.5 / 14.9",
+   "unit": "% (일반국민, 이용 목적)",
+   "evidence_type": "사실",
+   "source_name": "경향신문 '성인 10명 중 7명 한방의료 경험 있어, 근골격계 질환 치료 목적 방문'",
+   "source_type": "언론",
+   "url": "https://www.khan.co.kr/article/202503301211001",
+   "location": "기사 본문",
+   "source_date": "2025-03",
+   "lang": "ko",
+   "note": "검색 요약은 '언론 보도'로만 표시해 이 수치가 실린 기사를 정확히 특정하지 못함. 같은 결과 묶음의 경향신문·메디포뉴스(https://www.medifonews.com/news/article.html?no=201189) 중 하나. 외래환자 기준 미용 목적 비율은 확인 못 함. 피부·미용 단독 항목 수치는 아님(건강증진과 합산)"
+  },
+  {
+   "ref": "e3",
+   "item": "MK-04",
+   "summary": "2025년 비급여 진료비 공개에서 전체 의료기관 약침술의 전국 중간가격은 1만원, 최고가격 30만원, 최저가격 10원(0원 기관 제외)으로 보도됐다. 약침술은 가격 편차가 커진 항목으로 언급됐다.",
+   "figure": "중간 10,000 / 최고 300,000 / 최저 10",
+   "unit": "원(1회)",
+   "evidence_type": "사실",
+   "source_name": "파이낸셜뉴스 외 2025-09-03 비급여 공개 보도",
+   "source_type": "언론",
+   "url": "https://www.fnnews.com/news/202509031202136008",
+   "location": "기사 본문",
+   "source_date": "2025-09",
+   "lang": "ko",
+   "note": "검색 요약상 '한 보도'로 표시. 같은 날 쿠키뉴스(https://www.kukinews.com/article/view/kuk202509030136), 메디게이트뉴스(https://medigatenews.com/news/1701652787), 머니투데이(https://www.mt.co.kr/thebio/2025/09/03/2025090311135050622)도 같은 공개를 보도. 원자료는 심평원 누리집·건강e음 앱. 한의원만이 아닌 전체 의료기관 기준"
+  },
+  {
+   "ref": "e4",
+   "item": "MK-04",
+   "summary": "보건복지부·심평원은 2026년 비급여 진료비용을 7만 4,449개 의료기관, 753개 항목에 대해 심평원 누리집과 건강e음 앱에 공개했다. 2025년 공개 항목은 693개였다.",
+   "figure": "74,449 / 753 / 693",
+   "unit": "개 기관 / 개 항목",
+   "evidence_type": "사실",
+   "source_name": "대한민국 정책브리핑(korea.kr) 정책뉴스",
+   "source_type": "공공·법령",
+   "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148972680",
+   "location": "기사 본문",
+   "source_date": "2026",
+   "lang": "ko",
+   "note": "매선 항목이 공개 목록에 있는지는 확인 못 함"
+  },
+  {
+   "ref": "e5",
+   "item": "MK-04",
+   "summary": "민간 병원 가격 비교 플랫폼은 2026년 기준 병원 104곳의 약침·추나 가격 정보를 모아 최저가 1,000원, 평균가 1만 5,105원으로 표시한다.",
+   "figure": "최저 1,000 / 평균 15,105",
+   "unit": "원",
+   "evidence_type": "사실",
+   "source_name": "닥터나우 '약침·추나 한방치료비 가격 비교 (2026)'",
+   "source_type": "조달·가격 데이터",
+   "url": "https://doctornow.co.kr/hospital-price/oriental",
+   "location": "페이지 상단 요약",
+   "source_date": "2026",
+   "lang": "ko",
+   "note": "평균값(공식 중간값 아님), 약침과 추나 합산 페이지. 집계 범위·시점이 심평원 공개와 다름"
+  },
+  {
+   "ref": "e6",
+   "item": "MK-04",
+   "summary": "다른 가격 비교 사이트는 경기 지역 약침술 평균 9,310원, 최저 600원으로 집계한다.",
+   "figure": "평균 9,310 / 최저 600",
+   "unit": "원",
+   "evidence_type": "사실",
+   "source_name": "my-doctor.io 비급여 진료비(약침술-경기)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://my-doctor.io/medical-cost/한방/약침술-경기",
+   "location": "지역 요약",
+   "source_date": "2026",
+   "lang": "ko",
+   "note": "일반 약침 기준(미용 약침 아님). 집계 시점 미표기(검색 시점 2026-12)"
+  },
+  {
+   "ref": "e7",
+   "item": "MK-04",
+   "summary": "미용 시술 플랫폼에 올라온 한의원 매선 이벤트 가격 예: 매선 1줄 10,000원, 매선 리프팅 20줄+ 패키지 320,000원(VAT 포함)에서 270,000원, 코 매선 4줄 800,000원에서 450,000원, 다른 한의원의 매선리프팅 1회 77,000원에서 55,000원.",
+   "figure": "10,000 / 270,000 / 450,000 / 55,000",
+   "unit": "원(이벤트가, VAT 포함)",
+   "evidence_type": "사실",
+   "source_name": "강남언니 이벤트 페이지(한의원 매선)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.gangnamunni.com/events/73419",
+   "location": "이벤트 가격 표시",
+   "source_date": "2026",
+   "lang": "ko",
+   "note": "검색 결과 요약에서 확인했고 가격별 정확한 이벤트 페이지는 특정하지 못함(같은 결과 묶음: events/140628, 79060, 79796, 46759 등). 할인·이벤트가로 정가가 아님. 매선은 비급여로 기관마다 가격 차이가 큼"
+  },
+  {
+   "ref": "e8",
+   "item": "MK-04",
+   "summary": "한의원 여드름·피부 약침 이벤트 가격 예: 여드름 자국 미세약초침 1회 110,000원(등+가슴 165,000원), 여드름 치료 1회 88,000원(할인 전 132,000원), 여드름 염증 약침 3부위 33,000원, 연어약침 1회 97,900원(할인 전 195,000원), 얼굴 약초침 정가 197,950원 상품을 99,000원에 표시.",
+   "figure": "33,000~165,000",
+   "unit": "원(1회, 이벤트가)",
+   "evidence_type": "사실",
+   "source_name": "강남언니·모두닥 한의원 피부 시술 이벤트",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.gangnamunni.com/events/99069",
+   "location": "이벤트 가격 표시",
+   "source_date": "2026",
+   "lang": "ko",
+   "note": "검색 요약에서 확인, 가격별 페이지 특정 못 함(같은 결과 묶음: gangnamunni events/156281, 53130, 139855, 98747; modoodoc treatment-detail/72723/533). 시술 후 가려움·따가움·수포·착색 가능, 다운타임 3일 안내 상품도 있음"
+  },
+  {
+   "ref": "e9",
+   "item": "MK-04",
+   "summary": "대한한의사협회 소속 한의사 427명을 대상으로 한 웹 설문에서 매선침을 미용 목적으로 사용해 본 경험은 287명(67.2%), 턱관절 장애 치료 경험은 102명(23.9%)이었고 평균 시술 간격은 2.12주였다.",
+   "figure": "427 / 67.2 / 23.9 / 2.12",
+   "unit": "명 / % / % / 주",
+   "evidence_type": "사실",
+   "source_name": "턱관절 장애 치료 시 매선침 활용 현황에 대한 설문 연구(JKMR 2023;33(3))",
+   "source_type": "학술",
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002984190",
+   "location": "초록 결과",
+   "source_date": "2023",
+   "lang": "ko",
+   "note": "턱관절 연구지만 응답 한의사의 미용 목적 매선 사용 경험 비율을 함께 보고"
+  },
+  {
+   "ref": "e10",
+   "item": "MK-04",
+   "summary": "매선 시술 경험이 있는 한의사 대상 온라인 설문으로 안면부 매선침의 시술 목적, 소요 시간, 청구 비용, 이상반응을 조사한 2024년 논문이 있다. 매선은 건강보험 비급여 항목이다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "안면부 매선침 활용 현황 설문 연구(JKMR 2024;34(2))",
+   "source_type": "학술",
+   "url": "https://koreascience.or.kr/article/JAKO202412944148034.do",
+   "location": "초록",
+   "source_date": "2024",
+   "lang": "ko",
+   "note": "검색 요약에 결과 수치(청구 비용 등)는 나오지 않음. 원문 표 확인 필요"
+  },
+  {
+   "ref": "e11",
+   "item": "MK-04",
+   "summary": "의료계(대한개원의협의회 등)는 한의원의 피부·미용 시술이 급증한다고 주장하며, 광고 실태와 레이저·집속초음파 등 의료기기 및 마취제 사용 실태에 대한 정부 조사를 요구했다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "데일리메디 '한방 미용시술 급증 추세…醫 실태조사 필요'",
+   "source_type": "언론",
+   "url": "https://www.dailymedi.com/news/news_view.php?wr_id=941359",
+   "location": "기사 본문",
+   "source_date": "2026",
+   "lang": "ko",
+   "note": "이해당사자(의사단체) 주장. 급증 규모 수치는 검색 요약에 없음"
+  },
+  {
+   "ref": "e12",
+   "item": "MK-04",
+   "summary": "한의 미용 매선요법은 진피 아래 연조직에 매선사(실)를 삽입하는 방식으로 설명되며, 기전을 정리한 논문이 있다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "J Korean Med Ophthalmol Otolaryngol Dermatol 36(4):113 'Analysis of the Mechanism of Thread-Embedding Acupuncture in Korean Medicine Beauty Treatment'",
+   "source_type": "학술",
+   "url": "https://www.jkmood.org/archive/view_article?pid=jkmood-36-4-113",
+   "location": "초록",
+   "source_date": "2023",
+   "lang": "ko",
+   "note": "게재 연도는 권호로 추정(36권). 시술 재료는 일회용 매선(PDO 등)으로 이벤트 페이지에 표기"
+  },
+  {
+   "ref": "e13",
+   "item": "MK-10",
+   "summary": "2024년 의료서비스경험조사(한국보건사회연구원, 1만 4,681명)에서 외래 진료를 위해 접수 후 기다린 시간은 평균 16.7분, 진료시간은 평균 7.0분이었고, 응답자의 61.1%는 실제 진료가 1~5분이었다.",
+   "figure": "16.7 / 7.0 / 61.1",
+   "unit": "분 / 분 / %",
+   "evidence_type": "사실",
+   "source_name": "헤럴드경제 '외래 진료 대기 시간 16.7분...실제 진료 1∼5분'",
+   "source_type": "언론",
+   "url": "https://biz.heraldcorp.com/article/10455804",
+   "location": "기사 본문",
+   "source_date": "2025",
+   "lang": "ko",
+   "note": "의원·병원 종별 구분 수치는 검색에서 확인 못 함. 원자료는 보건복지부·한국보건사회연구원 보고서"
+  },
+  {
+   "ref": "e14",
+   "item": "MK-10",
+   "summary": "2023년 의료서비스경험조사(1만 4,910명)에서는 외래 접수 후 대기 평균 17.9분, 평균 진료시간 8.0분이었다.",
+   "figure": "17.9 / 8.0",
+   "unit": "분",
+   "evidence_type": "사실",
+   "source_name": "경향신문 '환자 2명 중 1명은 5분 미만 진료…대기 시간은 평균 18분'",
+   "source_type": "언론",
+   "url": "https://www.khan.co.kr/article/202407241409011",
+   "location": "기사 본문",
+   "source_date": "2024-07",
+   "lang": "ko",
+   "note": "일부 블로그는 2024년 수치에 2023년 진료시간 8분을 섞어 인용함"
+  },
+  {
+   "ref": "e15",
+   "item": "MK-10",
+   "summary": "일본 후생노동성 令和5(2023)년 受療行動調査(概数)에서 외래환자의 진찰 등까지 대기시간은 1시간 미만이 약 7할이었고, 진찰시간은 '5분~10분 미만'이 40.9%로 가장 많았다.",
+   "figure": "약 70 / 40.9",
+   "unit": "%",
+   "evidence_type": "사실",
+   "source_name": "厚生労働省 令和5(2023)年受療行動調査(概数)の概況",
+   "source_type": "공공·법령",
+   "url": "https://www.mhlw.go.jp/toukei/saikin/hw/jyuryo/23/dl/gaisu-gaikyo2023.pdf",
+   "location": "4頁 図2·図3",
+   "source_date": "2024",
+   "lang": "ja",
+   "note": "조사 대상은 일반병원(전문지 기사 기준 489시설, 약 10만 4천 명)으로 진료소(診療所)는 포함되지 않음. 확정치는 kakuteisu-gaikyo2023.pdf"
+  },
+  {
+   "ref": "e16",
+   "item": "MK-10",
+   "summary": "종합병원 외래환자 10,383명을 다중회귀분석한 연구에서 대기시간 영향 요인으로 연령, 거주 지역, 이전 외래 방문 경험, 최근 입원 이력, 진료과, 전문의 진료 여부, 진료 개시 후 경과 시간, 요일이 제시됐고, 진료과가 진료시간·대기시간 모두에 가장 강한 요인이었다.",
+   "figure": "10,383",
+   "unit": "명",
+   "evidence_type": "사실",
+   "source_name": "황지인, 종합병원 외래 진료시간·진료대기시간 영향요인 분석, 한국의료질향상학회지(2006)",
+   "source_type": "학술",
+   "url": "https://koreascience.kr/article/JAKO200613067171750.page?lang=ko",
+   "location": "초록",
+   "source_date": "2006",
+   "lang": "ko",
+   "note": "종합병원 대상(의원 아님)"
+  },
+  {
+   "ref": "e17",
+   "item": "MK-10",
+   "summary": "종합병원 외래환자 536명 조사에서 평균 대기시간은 28.3±30.7분이었고, 대기시간은 만족도와 약한 음의 상관(r=-.10)을 보였다.",
+   "figure": "28.3±30.7",
+   "unit": "분",
+   "evidence_type": "사실",
+   "source_name": "고유경, 종합병원 외래환자의 진료대기시간과 만족도·재이용의도의 관계, 간호행정학회지(2010)",
+   "source_type": "학술",
+   "url": "https://koreascience.kr/article/JAKO201033538928104.pdf",
+   "location": "초록",
+   "source_date": "2010",
+   "lang": "ko",
+   "note": "검색 결과 묶음에서 논문과 URL의 대응이 명시되지 않아 URL 대응은 확인 필요"
+  },
+  {
+   "ref": "e18",
+   "item": "MK-10",
+   "summary": "미국 Geisinger 26개 진료소 1차의료 36,437건을 EHR audit file로 분석한 결과 방문 1건은 평균 54.6분이었고 간호사 5분, 의사 15.5분, 나머지 62%는 진료자 대기 또는 수납 대기였다. 고령·여성·만성질환은 대기가 길고, 늦은 체크인·당일 예약은 짧았다.",
+   "figure": "54.6 / 5 / 15.5 / 62",
+   "unit": "분 / 분 / 분 / %",
+   "evidence_type": "사실",
+   "source_name": "Hirsch et al., The electronic health record audit file: the patient is waiting, JAMIA(2017)",
+   "source_type": "학술",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27375293/",
+   "location": "Abstract",
+   "source_date": "2017",
+   "lang": "en",
+   "note": "대기실 시간 정의: 체크인~간호사 진료실 입실"
+  },
+  {
+   "ref": "e19",
+   "item": "MK-10",
+   "summary": "1차의료 클리닉 품질개선 프로젝트에서 2017년 1년 동안 환자 cycle time이 71분에서 65분으로 12% 줄었고, 2019년 4월에는 환자 수 증가에도 60분이었다.",
+   "figure": "71→65→60",
+   "unit": "분",
+   "evidence_type": "사실",
+   "source_name": "BMJ Open Quality 9(2):e000910",
+   "source_type": "학술",
+   "url": "https://bmjopenquality.bmj.com/content/9/2/e000910.abstract",
+   "location": "Abstract",
+   "source_date": "2020-05",
+   "lang": "en",
+   "note": "단일 기관 QI 보고"
+  },
+  {
+   "ref": "e20",
+   "item": "MK-10",
+   "summary": "가정의학 실무지(AAFP FPM)는 늦게 도착하는 환자가 진료 흐름 지연의 큰 원인이며, 15분으로 예약된 방문이 1시간까지 늘어나 다른 환자의 대기를 늘린다고 기술한다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "의견",
+   "source_name": "Family Practice Management 2015 Mar p18",
+   "source_type": "학술",
+   "url": "https://www.aafp.org/pubs/fpm/issues/2015/0300/p18.html",
+   "location": "본문",
+   "source_date": "2015-03",
+   "lang": "en",
+   "note": "실무 경험 기반 기고"
+  },
+  {
+   "ref": "e21",
+   "item": "MK-10",
+   "summary": "애리조나대 품질개선 과제에서 클리닉 기준선 환자 대기시간은 평균 30분이었고 지연 원인으로 분절된 업무 흐름이 지목됐다.",
+   "figure": "30",
+   "unit": "분",
+   "evidence_type": "사실",
+   "source_name": "University of Arizona Repository, Reducing Clinic Wait Times: A Quality Improvement Project",
+   "source_type": "학술",
+   "url": "https://repository.arizona.edu/handle/10150/670306?show=full",
+   "location": "Abstract",
+   "source_date": "",
+   "lang": "en",
+   "note": "학위(DNP) 프로젝트, 단일 기관"
+  },
+  {
+   "ref": "e22",
+   "item": "MK-11",
+   "summary": "미국 36개 병원 내외과 병동 time-motion 연구(Hendrich 등)는 간호사가 PDA로 활동을 기록하게 해 간호 실무·비임상·병동 관련·낭비 범주로 분류했으나, 낭비(waste) 범주 결과는 분석상 문제로 논문에 포함하지 않았다.",
+   "figure": "36",
+   "unit": "개 병원(17개 의료체계, 15개 주)",
+   "evidence_type": "사실",
+   "source_name": "Hendrich et al., A 36-hospital time and motion study, The Permanente Journal(2008)",
+   "source_type": "학술",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3037121",
+   "location": "Abstract/Methods",
+   "source_date": "2008",
+   "lang": "en",
+   "note": "물품 찾기 비율은 이 논문에서 확인 안 됨"
+  },
+  {
+   "ref": "e23",
+   "item": "MK-11",
+   "summary": "응급실 point-of-use storage 도입 전후 관찰 연구에서 간호사의 병실 밖 물품 찾기 이탈이 8시간 근무당 중앙값 11회(또는 8회)·12시간 근무당 10회에서 각각 2.5회·1회로 줄었고, 8시간 근무당 병상 이탈 시간이 16분에서 2분으로 줄었다고 요약됐다. 도입 전 1회 이탈 탐색 중앙값은 54초였다.",
+   "figure": "16→2 / 11→2.5 / 54",
+   "unit": "분/8시간 근무 / 회/8시간 근무 / 초",
+   "evidence_type": "사실",
+   "source_name": "Richardson et al. 2014(Center for Health Design 요약) 및 PubMed 25340926",
+   "source_type": "학술",
+   "url": "https://www.pubmed.gov/25340926/",
+   "location": "Abstract / CHD Key Point Summary",
+   "source_date": "2014",
+   "lang": "en",
+   "note": "기준선 횟수가 논문(11회)과 CHD 요약(8회)에서 다름. 주간 근무 RN만, 단일 병원. CHD 요약: https://healthdesign.org/system/files/Richardson_Rupp_Long_Urquhart_Ricart_Newcomb_Myers_Kane-2014-CHD-KPS.pdf"
+  },
+  {
+   "ref": "e24",
+   "item": "MK-11",
+   "summary": "응급실 물품 보충 연구 등록 자료는 간호사가 근무의 5~20% 이상을 병상 밖 물품 확보에 쓴다는 선행 연구와, 12시간 근무 중 30분~2.5시간이 물품 확보로 손실된다는 추정을 가설로 제시한다. 다른 응급실 관찰에서는 1회 이탈 평균 1.4분, 12시간 근무당 13.5회 이탈, 최소 8%(12시간 근무 중 약 1시간) 손실 추정이 언급됐다.",
+   "figure": "5~20 / 30분~2.5시간 / 1.4 / 13.5 / 8",
+   "unit": "% / 12시간 근무당 / 분 / 회 / %",
+   "evidence_type": "추정",
+   "source_name": "ClinicalTrials.gov NCT01586832 'Stocking of a Busy Emergency Department'",
+   "source_type": "학술",
+   "url": "https://clinicaltrials.gov/study/NCT01586832",
+   "location": "Brief Summary / Detailed Description",
+   "source_date": "2012",
+   "lang": "en",
+   "note": "측정 결과가 아니라 연구 가설·배경 추정. 1.4분·13.5회·8% 수치는 같은 검색 묶음의 요약으로, 정확한 출처 문서(등록 자료 또는 core.ac.uk/download/267867337.pdf)는 확인 필요"
+  },
+  {
+   "ref": "e25",
+   "item": "MK-11",
+   "summary": "공급망 솔루션 업체 설문에서 간호사의 32%가 근무당 20분 이상을 물품 찾기에 쓴다고 응답했다.",
+   "figure": "32",
+   "unit": "%(20분/근무 이상 응답)",
+   "evidence_type": "주장",
+   "source_name": "Infor 블로그 'Optimizing supply availability for nurses'",
+   "source_type": "기업 자료",
+   "url": "https://www.infor.com/blog/optimizing-supply-availability-for-nurses",
+   "location": "본문",
+   "source_date": "",
+   "lang": "en",
+   "note": "자가 응답 설문, 벤더 자료"
+  },
+  {
+   "ref": "e26",
+   "item": "MK-11",
+   "summary": "Huron 컨설팅 백서는 간호사가 근무의 최대 절반을 심부름, 이송 대기, 장비·물품 찾기에 쓸 수 있다고 기술한다.",
+   "figure": "최대 50",
+   "unit": "%(근무시간)",
+   "evidence_type": "주장",
+   "source_name": "Huron Consulting Group, Reducing Waste in Care Process White Paper",
+   "source_type": "업계 보고서",
+   "url": "https://www.huronconsultinggroup.com/-/media/Resource-Media-Content/Healthcare/HC_Insights_Reducing-Waste-in-Care-Process_White-Paper_rebrand2016.pdf",
+   "location": "본문",
+   "source_date": "2016",
+   "lang": "en",
+   "note": "여러 활동 합산, 물품 찾기 단독 수치 아님"
+  },
+  {
+   "ref": "e27",
+   "item": "MK-11",
+   "summary": "벨기에 간호사 설문 연구에서 간호사는 근무당 물류·행정 업무에 중앙값 18%를 쓴다고 보고했고, 일반 간호사(20%)가 수간호사(10%)보다 높았다.",
+   "figure": "18 / 20 / 10",
+   "unit": "%(근무당, 중앙값)",
+   "evidence_type": "사실",
+   "source_name": "Paquay et al., The Work Behind the Work: Logistical-Administrative Workload, Journal of Nursing Management(2026)",
+   "source_type": "학술",
+   "url": "https://orbi.uliege.be/handle/2268/348432",
+   "location": "Abstract Results",
+   "source_date": "2026",
+   "lang": "en",
+   "note": "자가 보고 설문(관찰 아님), 물류와 행정 합산"
+  },
+  {
+   "ref": "e28",
+   "item": "MK-11",
+   "summary": "병동 간호 업무 연구를 인용한 자료에서 물품·장비 재주문을 포함한 병동 관련 활동이 간호 근무시간의 약 3~9%를 차지한다고 보고됐다(Lavander et al., 2016 인용).",
+   "figure": "3~9",
+   "unit": "%(근무시간)",
+   "evidence_type": "사실",
+   "source_name": "Westbrook et al. 관련 검색 묶음 내 인용(Lavander et al. 2016)",
+   "source_type": "학술",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8518809",
+   "location": "Introduction/Discussion 인용",
+   "source_date": "2016",
+   "lang": "en",
+   "note": "2차 인용. 정확한 원문 위치 확인 필요"
+  },
+  {
+   "ref": "e29",
+   "item": "MK-11",
+   "summary": "호주 교육병원 2개 병동 간호사 57명을 191.3시간 관찰한 연구에서 간호사가 환자와 함께한 시간은 37.0%였다. '병동 활동'은 병상·인력 조정을 포함하는 범주로 정의됐다.",
+   "figure": "37.0 / 57 / 191.3",
+   "unit": "% / 명 / 시간",
+   "evidence_type": "사실",
+   "source_name": "Westbrook et al., How much time do nurses have for patients?, BMC Health Services Research 11:319(2011)",
+   "source_type": "학술",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3238335",
+   "location": "Abstract",
+   "source_date": "2011-11",
+   "lang": "en",
+   "note": "물품 관련 범주 비율은 검색 요약에 없음"
+  },
+  {
+   "ref": "e30",
+   "item": "MK-11",
+   "summary": "국내 한 상급종합병원 연구는 물품과 인력을 찾거나 기다리는 시간, 타부서 지원 업무 등을 비부가가치 간호활동으로 규명했으며, 후속 논문은 이 연구를 인용해 간호사 전체 업무 시간 중 비부가가치 활동이 20%에 이른다고 소개했다.",
+   "figure": "20",
+   "unit": "%(전체 업무시간)",
+   "evidence_type": "사실",
+   "source_name": "김미영·박성애, 일 병원의 비부가가치 간호활동에 관한 연구, 간호행정학회지 17(3):315-326(2011)",
+   "source_type": "학술",
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001589191",
+   "location": "초록; 20% 수치는 노인간호학회지 2018 특별호(https://www.jkgn.org/upload/pdf/jkgn-20-Suppl1-144.pdf) 인용",
+   "source_date": "2011",
+   "lang": "ko",
+   "note": "물품 찾기 단독 비율은 확인 못 함. 별도 학위논문(RISS)은 비부가가치 발생시간 20.34% 보고"
+  },
+  {
+   "ref": "e31",
+   "item": "MK-11",
+   "summary": "싱가포르 병원 간호사 time-motion 연구는 소모품·기기 찾기 시간이 물품 계획·배치 개선으로 줄 수 있다고 기술한다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "의견",
+   "source_name": "Nurses' Time Allocation and Multitasking of Nursing Activities: A Time Motion Study (Singapore)",
+   "source_type": "학술",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30815156/",
+   "location": "Discussion",
+   "source_date": "2018",
+   "lang": "en",
+   "note": "검색 발췌에 물품 찾기 비율 수치 없음. PMC6371290에도 게재"
+  },
+  {
+   "ref": "e32",
+   "item": "MK-11",
+   "summary": "공급망 서비스 업체 블로그는 2023년 McKinsey 연구를 인용해 간호사가 지원 인력에 위임 가능한 업무에 시간의 최대 10%를 쓴다고 기술한다. 한 미국 특허 문서 배경 기술은 간호사가 비부가가치 물류·행정 업무 때문에 하루의 약 31%만 직접 환자 간호에 쓴다고 적고 있다.",
+   "figure": "10 / 31",
+   "unit": "%",
+   "evidence_type": "주장",
+   "source_name": "Canon Business Process Services 블로그; US 특허 10556334",
+   "source_type": "기업 자료",
+   "url": "https://cbps.canon.com/blog/healthcare-supply-chain-onsite-logistics-five-key-services-to-centralize",
+   "location": "본문; 특허 배경기술",
+   "source_date": "2023",
+   "lang": "en",
+   "note": "2차 인용·출처 미표기. 특허: https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10556334"
+  }
+ ],
+ "not_found": [
+  {
+   "item": "LG-02",
+   "queries": [
+    "일회용 멸균 호침 1박스 1000개 포장 단위 동방침 규격",
+    "BD 일회용 주사기 1cc 100개입 박스 크기 중량 포장단위"
+   ],
+   "note": "두 검색어 모두 실행되지 않음(세션 공용 WebSearch 한도 200회 소진). 실제로 자료가 없다는 뜻이 아니라 미수집 상태"
+  },
+  {
+   "item": "LG-03",
+   "queries": [],
+   "note": "WebSearch 한도 소진 후 차례가 와서 검색을 실행하지 못함. 미수집 상태. 계획했던 검색 방향: 원외탕전실 인증 현황(한국한의약진흥원), 약침 조제 기관·약침학회 공급, 규격품 한약재 포장 단위"
+  },
+  {
+   "item": "LG-13",
+   "queries": [],
+   "note": "WebSearch 한도 소진으로 미수집. 계획했던 검색 방향: 케어캠프·이지메디컴 등 국내 구매대행 서비스 범위와 의원급 대상 서비스, 일본 SPD 사업자(예: SPD 院内物流 外部委託)"
+  },
+  {
+   "item": "LG-15",
+   "queries": [],
+   "note": "WebSearch 한도 소진으로 미수집. 계획했던 검색 방향: Medline·Owens & Minor·Cardinal Health custom procedure trays, 국내 의료 유통사 시술 키트 조립 납품"
+  },
+  {
+   "item": "RS-01",
+   "queries": [],
+   "note": "WebSearch 한도 소진으로 미수집. 계획했던 검색 방향: PubMed/Google Scholar 'hospital delivery robot systematic review', 'autonomous mobile robot hospital logistics review', KCI 병원 물류 로봇"
+  }
+ ],
+ "tech_cards": [],
+ "players": [
+  {
+   "name": "보건복지부",
+   "country": "KR",
+   "category": "PC24",
+   "product": "한방의료이용 실태조사, 의료서비스경험조사 발표, 비급여 진료비 공개 제도",
+   "url": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1485130&act=view",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e1",
+    "e4",
+    "e13"
+   ]
+  },
+  {
+   "name": "한국한의약진흥원",
+   "country": "KR",
+   "category": "PC24",
+   "product": "한방의료이용실태조사 보고서 게시",
+   "url": "https://nikom.or.kr/board/boardFile/download/139/565181/34735.do",
+   "medical_reference": "",
+   "api": "",
+   "note": "2024년 한방의료이용실태조사(일반국민) 보고서 파일 게시처",
+   "evidence_refs": [
+    "e1"
+   ]
+  },
+  {
+   "name": "건강보험심사평가원",
+   "country": "KR",
+   "category": "PC24",
+   "product": "비급여 진료비용 공개(심평원 누리집, 건강e음 앱)",
+   "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148972680",
+   "medical_reference": "",
+   "api": "",
+   "note": "2026년 74,449개 기관 753개 항목 공개",
+   "evidence_refs": [
+    "e3",
+    "e4"
+   ]
+  },
+  {
+   "name": "한국보건사회연구원",
+   "country": "KR",
+   "category": "PC22",
+   "product": "의료서비스경험조사 수행",
+   "url": "https://biz.heraldcorp.com/article/10455804",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e13",
+    "e14"
+   ]
+  },
+  {
+   "name": "닥터나우",
+   "country": "KR",
+   "category": "PC26",
+   "product": "병원 비급여 가격 비교(약침·추나 등)",
+   "url": "https://doctornow.co.kr/hospital-price/oriental",
+   "medical_reference": "",
+   "api": "",
+   "note": "비대면진료·병원 정보 플랫폼",
+   "evidence_refs": [
+    "e5"
+   ]
+  },
+  {
+   "name": "my-doctor.io",
+   "country": "KR",
+   "category": "PC26",
+   "product": "지역별 비급여 진료비 집계 페이지",
+   "url": "https://my-doctor.io/medical-cost/한방/약침술-경기",
+   "medical_reference": "",
+   "api": "",
+   "note": "운영사 미확인",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "name": "강남언니(힐링페이퍼)",
+   "country": "KR",
+   "category": "PC26",
+   "product": "미용 시술 이벤트·가격 플랫폼(한의원 매선·약침 이벤트 게재)",
+   "url": "https://www.gangnamunni.com/events/73419",
+   "medical_reference": "한의원 이벤트 다수 게재(검색 시점 2026-12)",
+   "api": "",
+   "note": "운영사명(힐링페이퍼)은 이번 검색에서 확인하지 않은 기존 지식이므로 확인 필요",
+   "evidence_refs": [
+    "e7",
+    "e8"
+   ]
+  },
+  {
+   "name": "모두닥",
+   "country": "KR",
+   "category": "PC26",
+   "product": "병원 정보·시술 가격 플랫폼",
+   "url": "https://www.modoodoc.com/treatment-detail/72723/533",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "name": "대한한의사협회",
+   "country": "KR",
+   "category": "PC24",
+   "product": "한의사 단체(매선침 설문 대상 모집단)",
+   "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002984190",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e9",
+    "e10"
+   ]
+  },
+  {
+   "name": "대한개원의협의회",
+   "country": "KR",
+   "category": "PC24",
+   "product": "의사 개원의 단체",
+   "url": "https://www.dailymedi.com/news/news_view.php?wr_id=941359",
+   "medical_reference": "",
+   "api": "",
+   "note": "한방 미용시술 실태조사 요구",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "name": "厚生労働省(일본 후생노동성)",
+   "country": "JP",
+   "category": "PC24",
+   "product": "受療行動調査",
+   "url": "https://www.mhlw.go.jp/toukei/saikin/hw/jyuryo/23/dl/gaisu-gaikyo2023.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "name": "Geisinger(연구진)",
+   "country": "US",
+   "category": "PC22",
+   "product": "EHR audit file 기반 1차의료 방문 시간 연구",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27375293/",
+   "medical_reference": "자사 26개 1차의료 진료소 데이터",
+   "api": "",
+   "note": "의료체계 소속 연구진",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "name": "The Center for Health Design",
+   "country": "US",
+   "category": "PC24",
+   "product": "의료시설 설계 연구 요약(Key Point Summary)",
+   "url": "https://healthdesign.org/node/48108",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "name": "Infor",
+   "country": "US",
+   "category": "PC16",
+   "product": "의료 공급망·재고 관리 소프트웨어",
+   "url": "https://www.infor.com/blog/optimizing-supply-availability-for-nurses",
+   "medical_reference": "",
+   "api": "",
+   "note": "간호사 물품 찾기 설문 인용",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "name": "Huron Consulting Group",
+   "country": "US",
+   "category": "PC20",
+   "product": "병원 운영 컨설팅",
+   "url": "https://www.huronconsultinggroup.com/-/media/Resource-Media-Content/Healthcare/HC_Insights_Reducing-Waste-in-Care-Process_White-Paper_rebrand2016.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "name": "Canon Business Process Services",
+   "country": "US",
+   "category": "PC19",
+   "product": "병원 공급망 온사이트 물류 서비스(아웃소싱)",
+   "url": "https://cbps.canon.com/blog/healthcare-supply-chain-onsite-logistics-five-key-services-to-centralize",
+   "medical_reference": "",
+   "api": "",
+   "note": "서비스 범위·고객 병원은 이번 검색에서 확인 못 함(LG-13 관련)",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "University of Liège (Paquay 연구진)",
+   "country": "BE",
+   "category": "PC22",
+   "product": "간호사 물류·행정 업무량 연구",
+   "url": "https://orbi.uliege.be/handle/2268/348432",
+   "medical_reference": "",
+   "api": "",
+   "note": "ULB 공동 연구로 표시",
+   "evidence_refs": [
+    "e27"
+   ]
+  },
+  {
+   "name": "Macquarie University (Westbrook 연구진)",
+   "country": "AU",
+   "category": "PC22",
+   "product": "간호사 업무시간 분포 time-motion 연구",
+   "url": "https://researchers.mq.edu.au/en/publications/how-much-time-do-nurses-have-for-patients-a-longitudinal-study-qu/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e29"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "MK-11",
+   "where": "미국 단일 병원 응급실",
+   "what": "Lean 기반 point-of-use storage(병실 내 물품 보관) 도입",
+   "period": "2014년 보고",
+   "status": "불명",
+   "detail": "간호사 병실 밖 물품 찾기 이탈 8시간 근무당 중앙값 11회(또는 8회)→2.5회, 12시간 근무당 10회→1회, 8시간 근무당 병상 이탈 시간 16분→2분으로 보고. 주간 RN만 관찰, 단일 병원. 현재 운영 여부는 확인 못 함",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "item": "MK-10",
+   "where": "1차의료 클리닉(BMJ Open Quality 보고, 국가 미확인)",
+   "what": "환자 cycle time 단축 품질개선 프로젝트",
+   "period": "2017~2019-04",
+   "status": "불명",
+   "detail": "cycle time 71분→65분(2017), 2019-04 60분, 환자 수 증가 중",
+   "evidence_refs": [
+    "e19"
+   ]
+  }
+ ],
+ "collection_notes": [
+  "수집 제약: WebFetch가 akomnews.com, medicaltimes.com에서 호스트 해석 실패(세션 네트워크 허용 목록 밖)로 열리지 않아, 이후 페이지 열기는 중단하고 WebSearch 결과 요약에만 의존했다. 따라서 수치 대부분은 검색 결과 발췌 기준이며 원문 표·쪽 위치는 확인하지 못했다.",
+  "수집 제약: MK-11 이후 LG-02 검색 시점에 세션 공용 WebSearch 한도(200회)가 소진되어 LG-02, LG-03, LG-13, LG-15, RS-01은 검색을 하나도 실행하지 못했다(not_found에 기록). 이 다섯 항목은 재수집이 필요하다.",
+  "MK-04: 2024년 한방의료이용 실태조사에서 미용 관련 수치는 '건강 증진 및 미용' 합산 9.5%(일반국민)만 확인했다. 피부·미용 시술 종류별 이용 비중이나 외래환자 기준 수치는 보고서 원문(nikom.or.kr 게시 PDF) 표를 직접 봐야 한다.",
+  "MK-04: 비급여 공개의 약침술 수치(중간 1만원, 최고 30만원, 최저 10원)는 한의원 외 기관을 포함한 전체 의료기관 기준이다. 민간 플랫폼(닥터나우 평균 15,105원, my-doctor 경기 평균 9,310원)은 평균값이라 공식 중간값과 정의가 다르다. 매선 항목이 심평원 공개 목록에 있는지는 확인하지 못했다.",
+  "MK-04: 미용 시술 가격은 강남언니·모두닥 이벤트가가 대부분이라 정가와 다르고, 검색 요약에서 가격별 페이지를 특정하지 못했다. 한의원 홈페이지 자체 가격표는 이번에 확인하지 못했다.",
+  "MK-10: 2024년 의료서비스경험조사 진료시간은 7.0분인데 일부 블로그는 2023년 수치(8.0분)를 섞어 인용한다. 의원/병원 종별 대기시간 분리 수치는 찾지 못했다. 일본 受療行動調査는 일반병원 대상이라 진료소(診療所) 수치가 없다.",
+  "MK-10: 국내 외래 대기시간 원인 연구는 종합병원 대상(2000년대 중심)이 대부분이었고 의원급 대상 연구는 찾지 못했다.",
+  "MK-11: 물품 찾기 시간 비율은 출처마다 정의·방법이 달라 3~9%(병동 관련 활동), 5~20%(가설 인용), 8%(추정), 18%(물류·행정 합산 자가보고), 최대 50%(컨설팅 백서) 등으로 흩어져 있다. 36개 병원 time-motion 연구는 낭비 범주 결과를 싣지 않았다. ED point-of-use storage 연구의 기준선 횟수는 논문(11회)과 CHD 요약(8회)이 다르다.",
+  "MK-11: 의원급(외래 클리닉) 간호인력의 물품 준비 시간 연구는 찾지 못했다. 대부분 병동·응급실 대상이다.",
+  "추가로 훑을 만한 출처: 한방의료이용실태조사 보고서 원문 표(이용 치료 종류별 비중), 심평원 비급여 진료비 정보 검색 화면(매선·약침 항목), Lavander et al. 2016 원문, 김미영·박성애 2011 원문 표(물품 찾기 세부 활동 시간)."
+ ]
+}

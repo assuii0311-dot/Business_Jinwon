@@ -1,0 +1,1539 @@
+{
+ "batch": "B4",
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "TE-D01",
+   "summary": "ScanModul은 400×600mm 모듈의 ISO 표준이 자사 'ScanModul System'에서 나왔다고 설명하며, 1970년대 초 스칸디나비아 의료 시장에 모듈 개념을 도입했다고 밝힌다. 회사는 1912년 덴마크에서 설립되어 병원 침대·장비 공급으로 시작했다.",
+   "figure": "1912; 1970년대 초",
+   "unit": "설립연도; 도입 시기",
+   "evidence_type": "주장",
+   "source_name": "ScanModul 회사 소개(MedicalExpo 업체 페이지·카탈로그)",
+   "source_type": "기업 자료",
+   "url": "https://medicalexpo.com/soc/scanmodul-104122.html",
+   "location": "검색 결과 스니펫(페이지 미열람)",
+   "source_date": "",
+   "lang": "en",
+   "note": "'ISO 표준의 기원'은 회사 자체 주장이며 독립 출처로 확인 못 함"
+  },
+  {
+   "ref": "e2",
+   "item": "TE-D01",
+   "summary": "ScanModul 랙 카탈로그는 400×600mm 빈을 분할해 투빈 칸반에 쓰는 것을 병원 물류 흐름의 기본으로 설명하고, ScanMo 랙이 ISO 모듈 표준을 따르므로 자사 모든 모듈과 호환된다고 적는다.",
+   "figure": "400×600",
+   "unit": "mm",
+   "evidence_type": "주장",
+   "source_name": "ScanModul 07 Racks 카탈로그(MedicalExpo PDF)",
+   "source_type": "기업 자료",
+   "url": "https://pdf.medicalexpo.com/pdf/scanmodul/07-scanmodul-racks-en/104122-279978.html",
+   "location": "검색 결과 스니펫(페이지 미열람)",
+   "source_date": "",
+   "lang": "en",
+   "note": "독일 측 회사 문서(leipziger-messe.de PDF)에 2008년 Stanley Healthcare 인수 언급이 있다는 검색 요약이 있으나 원문 미확인"
+  },
+  {
+   "ref": "e3",
+   "item": "TE-D01",
+   "summary": "ZARGES(독일)는 ISO 규격 모듈, 모듈 가구, 선반, 부속품으로 이루어진 의료용 수납 시스템을 판매하며, 모듈이 ISO 3394에 맞아 타사 기존 시스템과도 호환된다고 설명한다. ABS 모듈 바스켓은 적층·포개기가 가능하다고 한다.",
+   "figure": "600×400",
+   "unit": "mm",
+   "evidence_type": "주장",
+   "source_name": "ZARGES Medical modular system 제품 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.zarges.com/en/products/medical/modular-system",
+   "location": "검색 결과 스니펫(페이지 미열람)",
+   "source_date": "",
+   "lang": "en",
+   "note": "WebFetch 접속 불가로 검색 요약만 확인"
+  },
+  {
+   "ref": "e4",
+   "item": "TE-D01",
+   "summary": "Hupfer(독일) 고형 캐비닛 'Medidul' 시스템 1 ISO형 제품번호 7506381은 약 600×650×2000mm, 여닫이문, 스테인리스 본체로 게시되어 있다.",
+   "figure": "600×650×2000",
+   "unit": "mm(약)",
+   "evidence_type": "사실",
+   "source_name": "Hupfer 제품 데이터시트 PDF",
+   "source_type": "기업 자료",
+   "url": "https://www.hupfer.com/de/additionalProductInfo/pdf/sOrdernumber/7506381/sArticle/64",
+   "location": "검색 결과 스니펫(페이지 미열람)",
+   "source_date": "",
+   "lang": "de",
+   "note": "치수는 제조사가 'circa'로 표기"
+  },
+  {
+   "ref": "e5",
+   "item": "TE-D01",
+   "summary": "LISTA(독일·스위스) 의료기기 캐비닛 대형(W552×D735×H1770mm)은 ISO 바스켓 미포함으로 판매되며 폭 396~399mm ISO 모듈 바스켓을 바스켓당 5kg까지 수용한다고 게시한다. 키 잠금, 캐스터, 항균 사양이 있다.",
+   "figure": "552×735×1770; 5",
+   "unit": "mm; kg/바스켓",
+   "evidence_type": "사실",
+   "source_name": "LISTA 스위스 온라인숍 제품 페이지",
+   "source_type": "기업 자료",
+   "url": "https://shop-ch.lista.com/en/Medical-device-cabinet-Large-WxDxH-552x735x1770mm-without-ISO-baskets-ESD-rubber-castors-O100mm-KEY-Lock-Light-grey-RAL-7035-Antibacterial-3634805.html",
+   "location": "검색 결과 스니펫(페이지 미열람)",
+   "source_date": "",
+   "lang": "en",
+   "note": ""
+  },
+  {
+   "ref": "e6",
+   "item": "TE-D01",
+   "summary": "Pegasus Medical Concepts는 자사 ISO 6040 시스템이 중앙 약국부터 병상까지의 경로를 다루며 수납량을 최대 50% 늘릴 수 있다고 소개한다.",
+   "figure": "50",
+   "unit": "%(최대 수납량 증가)",
+   "evidence_type": "주장",
+   "source_name": "MedicalExpo Trends - Pegasus Medical Concepts",
+   "source_type": "기업 자료",
+   "url": "https://trends.medicalexpo.com/pegasus-medical-concepts/project-100333-445172.html",
+   "location": "검색 결과 스니펫(페이지 미열람)",
+   "source_date": "",
+   "lang": "en",
+   "note": ""
+  },
+  {
+   "ref": "e7",
+   "item": "TE-D01",
+   "summary": "InterMetro(미국) Starsys는 단폭·2폭·3폭 구성의 폴리머 모듈 수납 시스템으로, 레일에 슬라이드하는 바스켓, 공구 없이 교체 가능한 서랍, 카트·워크센터에 같은 바스켓을 쓰는 구조를 갖는다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Metro Healthcare Starsys System 브랜드 페이지",
+   "source_type": "기업 자료",
+   "url": "https://metro.com/healthcare/brands/starsys-system",
+   "location": "검색 결과 스니펫(페이지 미열람)",
+   "source_date": "",
+   "lang": "en",
+   "note": "ISO 600×400 규격 호환 여부는 검색에서 확인되지 않음(미국식 치수 체계로 보임, 미확인)"
+  },
+  {
+   "ref": "e8",
+   "item": "TE-D01",
+   "summary": "Herman Miller의 Co/Struc는 용기·프레임·카트·레일로 구성된 의료용 이동식 모듈 시스템으로, 수납 부품을 락커·카트·작업대 아래에 서로 바꿔 끼울 수 있고 공급 카트는 강철 프레임에 HIPS를 씌운 구조다. 제품 시트에 12년 보증이 적혀 있다.",
+   "figure": "12",
+   "unit": "년(보증)",
+   "evidence_type": "주장",
+   "source_name": "Herman Miller Co/Struc System product sheet",
+   "source_type": "기업 자료",
+   "url": "https://www.hermanmiller.com/content/dam/hermanmiller/documents/product_literature/product_sheets/costruc_system_product_sheet.pdf",
+   "location": "검색 결과 스니펫(페이지 미열람)",
+   "source_date": "",
+   "lang": "en",
+   "note": "Herman Miller 스토리 기사에서 '최초의 의료용 이동식 모듈 시스템'(Propst 설계 50주년)이라고 소개"
+  },
+  {
+   "ref": "e9",
+   "item": "TE-D01",
+   "summary": "Capsa Healthcare(미국)는 FLX(모듈형 소모품 캐비닛: 선반·슬롯 선반·카테터형), MAX(벽 부착 대용량 캐비닛), 인수한 MASS 케이스워크 제품군을 판매한다. 유통사 게시 FLX 사양 예: 잠금 유리문, 적재 500lb, 높이 84인치.",
+   "figure": "500; 84",
+   "unit": "lb; inch",
+   "evidence_type": "주장",
+   "source_name": "Capsa Healthcare FLX Storage Cabinets 페이지",
+   "source_type": "기업 자료",
+   "url": "https://capsahealthcare.com/?p=3090",
+   "location": "검색 결과 스니펫(페이지 미열람)",
+   "source_date": "",
+   "lang": "en",
+   "note": "사양 수치는 유통사(CME Corp) 게시 기반 요약"
+  },
+  {
+   "ref": "e10",
+   "item": "TE-D01",
+   "summary": "Conf Industries Space ISO-2B는 ISO 600×400 바스켓 2칸을 넣는 운반·보관 트롤리로 키 잠금 슬라이딩 셔터가 있다.",
+   "figure": "600×400",
+   "unit": "mm",
+   "evidence_type": "주장",
+   "source_name": "MedicalExpo Conf Industries 제품 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.medicalexpo.com/prod/conf-industries/product-68089-2804702.html",
+   "location": "검색 결과 스니펫(페이지 미열람)",
+   "source_date": "",
+   "lang": "en",
+   "note": ""
+  },
+  {
+   "ref": "e11",
+   "item": "TE-D01",
+   "summary": "Belintra ISO 운반 트롤리(오픈 구조, 18005)는 커버를 씌우면 운반 중 물품을 보호한다고 소개된다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "HealthManagement.org 제품 목록 - Belintra",
+   "source_type": "기업 자료",
+   "url": "https://healthmanagement.org/products/view/transport-trolley-with-basket-open-structure-18005-belintra",
+   "location": "검색 결과 스니펫(페이지 미열람)",
+   "source_date": "",
+   "lang": "en",
+   "note": ""
+  },
+  {
+   "ref": "e12",
+   "item": "TE-D01",
+   "summary": "Villard Medical Eolis 600×400 처치 카트는 ISO 600×400×100 회색 ABS 바스켓 6개를 기본 포함하고 서랍·바스켓·선반 등 ISO 600×400 부속을 장착한다.",
+   "figure": "6",
+   "unit": "개(기본 바스켓)",
+   "evidence_type": "사실",
+   "source_name": "MedicalExpo Villard Medical 제품 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.medicalexpo.com/prod/villard-medical/product-70952-837767.html",
+   "location": "검색 결과 스니펫(페이지 미열람)",
+   "source_date": "",
+   "lang": "en",
+   "note": ""
+  },
+  {
+   "ref": "e13",
+   "item": "TE-D01",
+   "summary": "중국 Dongguan Raytarget은 수술실·CSSD·병동용 스테인리스 제품과 의료 모듈 수납 시스템을 다루며 ISO 9001, ISO 13485 인증을 표기한다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Made-in-China Raytarget 업체 페이지",
+   "source_type": "기업 자료",
+   "url": "https://kr.made-in-china.com/co_raytarget",
+   "location": "검색 결과 스니펫(페이지 미열람)",
+   "source_date": "",
+   "lang": "ko",
+   "note": ""
+  },
+  {
+   "ref": "e14",
+   "item": "TE-D01",
+   "summary": "CJ올리브네트웍스가 양산부산대학교병원에 수술재료·의료소모품을 저장하는 3D 큐브형 자동창고를 포함한 스마트 물류센터를 구축한다고 보도되었다. 국내 ISO 모듈 수납 가구 제조사는 이번 검색에서 확인되지 않았다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "ITWorld Korea 기사",
+   "source_type": "언론",
+   "url": "https://www.itworld.co.kr/article/3553585/cj%ec%98%ac%eb%a6%ac%eb%b8%8c%eb%84%a4%ed%8a%b8%ec%9b%8d%ec%8a%a4-%ec%96%91%ec%82%b0%eb%b6%80%ec%82%b0%eb%8c%80%ed%95%99%ea%b5%90%eb%b3%91%ec%9b%90-%ec%8a%a4%eb%a7%88%ed%8a%b8-%eb%ac%bc%eb%a5%98.html",
+   "location": "검색 결과 스니펫(페이지 미열람)",
+   "source_date": "",
+   "lang": "ko",
+   "note": "모듈 수납 가구가 아니라 자동창고 사례"
+  },
+  {
+   "ref": "e15",
+   "item": "TE-J01",
+   "summary": "ISO 3394:2012(포장-강성 직사각형 포장 치수)는 600×400mm를 기본 모듈로 두고 정수배·정수분할로 치수를 만든다. 2012판은 600×500, 550×366mm 모듈을 추가했고 2024년 검토·확인되어 현행이다. 1984판 표에는 300×400, 200×400, 150×400mm 분할 치수가 있다.",
+   "figure": "600×400; 300×400; 200×400; 150×400",
+   "unit": "mm",
+   "evidence_type": "사실",
+   "source_name": "ISO 3394:2012 표준 페이지 / ISO 3394:1984 샘플",
+   "source_type": "공공·법령",
+   "url": "https://www.iso.org/standard/50990.html",
+   "location": "ISO 표준 페이지(요약), 1984판 표",
+   "source_date": "2012(2024 확인)",
+   "lang": "en",
+   "note": "1984판 샘플: https://cdn.standards.iteh.ai/samples/8694/ccd0b63545b84a54aa1d5bd9ebfbac72/ISO-3394-1984.pdf. 의료용 트레이 전용 표준은 아님"
+  },
+  {
+   "ref": "e16",
+   "item": "TE-J01",
+   "summary": "Topmodul(Tongde Medical Technology, 중국 간저우)은 ISO6040 모듈 트레이·바스켓을 PC와 ABS로 50·100·200mm 높이로 만들고 스테인리스 와이어 바스켓도 판매한다. ABS 트레이 시스템 최대 하중 60kg으로 게시.",
+   "figure": "50/100/200; 60",
+   "unit": "mm(높이); kg",
+   "evidence_type": "주장",
+   "source_name": "Topmodul ISO Modular Tray System 카탈로그(MedicalExpo PDF)",
+   "source_type": "기업 자료",
+   "url": "https://pdf.medicalexpo.com/pdf/topmodul/iso-modular-tray-system/4580602-271128.html",
+   "location": "검색 결과 스니펫(페이지 미열람)",
+   "source_date": "",
+   "lang": "en",
+   "note": "PC 제품: https://www.medicalexpo.com/prod/tongde-medical-technology-ganzhou-co-ltd/product-4580602-1135115.html"
+  },
+  {
+   "ref": "e17",
+   "item": "TE-J01",
+   "summary": "LISTA는 폴리카보네이트 ISO 모듈 바스켓(600×400×50/100/200mm, 하중 35kg)을 판매하며, 600×400×50mm 측면 막힘형은 스위스 온라인숍에서 부가세 포함 71.35 CHF로 게시되어 있다.",
+   "figure": "71.35",
+   "unit": "CHF(VAT 포함)",
+   "evidence_type": "사실",
+   "source_name": "LISTA 스위스 온라인숍 제품 페이지",
+   "source_type": "조달·가격 데이터",
+   "url": "https://shop-ch.lista.com/en/ISO-modular-basket-WxDxH-600x400x50mm-closed-at-the-sides-closed-at-the-bottom-35kg-polycarbonate-2489954.html",
+   "location": "검색 결과 스니펫(페이지 미열람)",
+   "source_date": "2026 검색 시점",
+   "lang": "en",
+   "note": "100mm형: https://configurator.lista.com/en/ISO-modular-basket-WxDxH-600x400x100mm-open-at-the-sides-closed-at-the-bottom-35kg-polycarbonate-3377060.html"
+  },
+  {
+   "ref": "e18",
+   "item": "TE-J01",
+   "summary": "ZARGES ABS 모듈 바스켓 600×400×100mm(주문번호 46005)는 약 1.2kg, 연청색 ABS로 게시된다.",
+   "figure": "600×400×100; 1.2",
+   "unit": "mm; kg",
+   "evidence_type": "사실",
+   "source_name": "ZARGES ABS modules and ABS modular baskets 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.zarges.com/en/products/abs-modules-and-abs-modular-baskets",
+   "location": "검색 결과 스니펫(페이지 미열람)",
+   "source_date": "",
+   "lang": "en",
+   "note": "가격은 스니펫에 없음"
+  },
+  {
+   "ref": "e19",
+   "item": "TE-J01",
+   "summary": "Fangge Medical CSSD 바스켓 E16B는 의료용 ABS, 600×400×200mm, 탈착식 칸막이, ISO 카트·선반·캐비닛 호환으로 소개된다. Mdose의 ABS 바스켓 56209는 600×400×50mm로 ISO 600×400 카트·캐비닛용이다.",
+   "figure": "600×400×200; 600×400×50",
+   "unit": "mm",
+   "evidence_type": "주장",
+   "source_name": "MedicalExpo Fangge Medical / Mdose 제품 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.medicalexpo.com/prod/fangge-medical/product-124997-2803063.html",
+   "location": "검색 결과 스니펫(페이지 미열람)",
+   "source_date": "",
+   "lang": "en",
+   "note": "Mdose: https://www.medicalexpo.com/prod/mdose/product-301001-1180300.html"
+  },
+  {
+   "ref": "e20",
+   "item": "TE-J01",
+   "summary": "Hammerlit 폴리카보네이트 ISO 빈 M1611H는 맞춤 제품으로 가격 '문의'로 게시되어 있다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "MedicalExpo Hammerlit 제품 페이지",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.medicalexpo.com/prod/hammerlit/product-68679-851105.html",
+   "location": "검색 결과 스니펫(페이지 미열람)",
+   "source_date": "",
+   "lang": "en",
+   "note": ""
+  },
+  {
+   "ref": "e21",
+   "item": "TE-D04",
+   "summary": "Seattle Children's 병원은 투빈 시스템으로 간호사의 물품 탐색 이동 시간을 50% 줄였고, 전 병원 확대 후 연간 8,000시간 이상을 환자 진료로 돌렸다고 보고된다.",
+   "figure": "50; 8000",
+   "unit": "%; 시간/년",
+   "evidence_type": "주장",
+   "source_name": "University of Michigan Tauber Institute & Seattle Children's 자료",
+   "source_type": "업계 보고서",
+   "url": "https://tauber.umich.edu/sites/default/files/u-m_tauber_institute_and_seattle_childrens.pdf",
+   "location": "검색 결과 스니펫(페이지 미열람)",
+   "source_date": "",
+   "lang": "en",
+   "note": "기관 자체 보고, 대조군 없음"
+  },
+  {
+   "ref": "e22",
+   "item": "TE-D04",
+   "summary": "Ohio State Wexner Medical Center는 칸반 전환 시 각 보관 위치에서 평균 4만 달러의 과잉 재고를 회수했다고 밝힌다.",
+   "figure": "40000",
+   "unit": "USD/위치(평균)",
+   "evidence_type": "주장",
+   "source_name": "OSU Wexner Medical Center Strategic Plan - Supply Chain",
+   "source_type": "기업 자료",
+   "url": "https://wexnermedical.osu.edu/about-us/strategic-plan/supply-chain",
+   "location": "검색 결과 스니펫(페이지 미열람)",
+   "source_date": "",
+   "lang": "en",
+   "note": ""
+  },
+  {
+   "ref": "e23",
+   "item": "TE-D04",
+   "summary": "Bendavid·Boeck·Philippe(2010, Business Process Management Journal)는 수동형 HF RFID 기반 'e-kanban' 투빈 시스템을 한 간호 병동에 적용한 사례 연구로, 발주 책임이 간호 인력에서 자재 담당자로 옮겨가고 분산 보관 위치의 재고가 크게 줄었다고 보고한다. RFID 캐비닛보다 저렴한 대안으로 제시된다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Business Process Management Journal 16(6), Emerald",
+   "source_type": "학술",
+   "url": "https://emerald.com/insight/content/doi/10.1108/14637151011093035/full/html",
+   "location": "초록",
+   "source_date": "2010",
+   "lang": "en",
+   "note": "단일 병동 사례, 초록만 확인"
+  },
+  {
+   "ref": "e24",
+   "item": "TE-D04",
+   "summary": "미국 특허 US 8113424, US 8461962는 투빈마다 탈착식 RFID 태그를 두고, 빈이 비면 태그를 공급 보드로 옮겨 리더·중앙장치가 보충 요청을 만들고 소비율·보충 시간 통계를 모으는 방식을 기술한다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "USPTO 특허 US 8113424 / US 8461962",
+   "source_type": "특허",
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8113424",
+   "location": "청구항·명세서(검색 요약)",
+   "source_date": "",
+   "lang": "en",
+   "note": "US 8461962: https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8461962"
+  },
+  {
+   "ref": "e25",
+   "item": "TE-D04",
+   "summary": "University of Chicago Medical Center는 35,000개 품목을 RFID 투빈 칸반으로 옮겼고, 재고 부족 카드를 카드 홀더의 리더가 읽는 구조로 소개된다.",
+   "figure": "35000",
+   "unit": "품목",
+   "evidence_type": "주장",
+   "source_name": "NC State Supply Chain Resource Cooperative 기사",
+   "source_type": "언론",
+   "url": "https://scm.ncsu.edu/scm-articles/article/using-rfid-two-bin-kanban-at-the-university-of-chicago-medical-center-healthcare-analytics-innovation",
+   "location": "검색 결과 스니펫(페이지 미열람)",
+   "source_date": "",
+   "lang": "en",
+   "note": ""
+  },
+  {
+   "ref": "e26",
+   "item": "TE-D04",
+   "summary": "University of Cincinnati 연구는 RFID로 재보급 인건비를 최대 18% 줄일 수 있다고 추정했다고 보도되었다.",
+   "figure": "18",
+   "unit": "%(최대)",
+   "evidence_type": "추정",
+   "source_name": "Healthcare Finance News",
+   "source_type": "언론",
+   "url": "https://www.healthcarefinancenews.com/news/new-research-offers-tips-cutting-supply-chain-costs",
+   "location": "검색 결과 스니펫(페이지 미열람)",
+   "source_date": "",
+   "lang": "en",
+   "note": ""
+  },
+  {
+   "ref": "e27",
+   "item": "TE-D04",
+   "summary": "Tecsys useIT Two-Bin Kanban은 첫 칸 물품이 소진되면 마지막 사용자가 RFID 태그를 보관대 옆 'smartpanel'로 옮기고, 시스템이 공급 애플리케이션에 보충 요청을 보내 피킹 목록이나 청구서를 만든다고 설명한다. 재고 수준·회전 관리와 유효기간 경과품 사용 방지를 내세운다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Tecsys useIT Two Bin Kanban 브로셔",
+   "source_type": "기업 자료",
+   "url": "https://infohub.tecsys.com/hubfs/Brochures/TECSYS-useIT-Two-Bin-Kanban-Brochure.pdf",
+   "location": "검색 결과 스니펫(페이지 미열람)",
+   "source_date": "",
+   "lang": "en",
+   "note": "MMH 기사: Tecsys가 RFID 칸반을 타 산업으로 확대 https://www.mmh.com/article/tecsys_extends_rfid_kanban_solution_to_multiple_industries1/news"
+  },
+  {
+   "ref": "e28",
+   "item": "TE-D04",
+   "summary": "Vanderbilt University Medical Center 업무 지침: 1차 빈이 비면 임상 직원이 흰색 태그를 떼어 고정식 보드에 걸어 보충을 시작하고, 자재부서가 스캔한 태그를 표시한다. Tecsys 도입은 2022년 가을로 예정되었다.",
+   "figure": "2022",
+   "unit": "년(도입 예정)",
+   "evidence_type": "사실",
+   "source_name": "VUMC Tecsys Clinician Static Board Workflow Two-Bin Kanban 직무 보조자료",
+   "source_type": "기업 자료",
+   "url": "https://www.vumc.org/pou/sites/default/files/public_files/JobAids/Tecsys_Clinician_Static_Board_Workflow_Two-Bin_Kanban.pdf",
+   "location": "검색 결과 스니펫(페이지 미열람)",
+   "source_date": "2022",
+   "lang": "en",
+   "note": "성과 보고가 아니라 절차 문서"
+  },
+  {
+   "ref": "e29",
+   "item": "TE-D04",
+   "summary": "Owens & Minor는 칸반(투빈)을 저가·고사용 소모품용으로 설명하고, 매일 재고를 세던 par 카트 방식을 대체한다고 소개한다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "의견",
+   "source_name": "Owens & Minor Insights - Kanban 기사",
+   "source_type": "기업 자료",
+   "url": "https://www.owens-minor.com/insights/kanban-a-simple-effective-solution-to-consumable-supply-management-in-the-hospital/",
+   "location": "검색 결과 스니펫(페이지 미열람)",
+   "source_date": "",
+   "lang": "en",
+   "note": "관련 기사: https://www.owens-minor.com/insights/5-myths-about-kanban-in-hospital-inventory-management"
+  },
+  {
+   "ref": "e30",
+   "item": "TE-D04",
+   "summary": "일본 후생노동성 2009년 심의회 자료에는 SPD 업자·원내 창고가 정수(定数) 카드를 쓰고 카드리더·바코드 라벨로 소비 데이터를 관리하며 부서별 정수(예: 내과 3, 정형 2, 산부인과 4)를 두는 흐름이 도식으로 실려 있다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "厚生労働省 審議会資料 s0213-12c",
+   "source_type": "공공·법령",
+   "url": "https://www.mhlw.go.jp/shingi/2009/02/dl/s0213-12c_0002.pdf",
+   "location": "검색 결과 스니펫(페이지 미열람)",
+   "source_date": "2009-02",
+   "lang": "ja",
+   "note": ""
+  },
+  {
+   "ref": "e31",
+   "item": "TE-D04",
+   "summary": "게이오기주쿠대학병원 SPD 도입 후 재고 감축·보충 방식 재검토를 다룬 보고서(지바대학 PDF)가 있다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "千葉大学 보고서 PDF(慶應義塾大学病院 사례)",
+   "source_type": "업계 보고서",
+   "url": "https://www.n.chiba-u.jp/center/static/pdf/report/0895e654c01493bfd4166983d4d66958.pdf",
+   "location": "검색 결과 스니펫(페이지 미열람)",
+   "source_date": "",
+   "lang": "ja",
+   "note": "내용 미열람"
+  },
+  {
+   "ref": "e32",
+   "item": "TE-D04",
+   "summary": "2008년 경희대 동서신의학병원이 바코드·PDA·전자상거래를 결합한 통합물류시스템을 도입했다고 보도되었다. 국내 병동 투빈 칸반 도입 사례는 이번 검색에서 확인되지 않았다.",
+   "figure": "2008",
+   "unit": "년",
+   "evidence_type": "사실",
+   "source_name": "메디칼타임즈 기사",
+   "source_type": "언론",
+   "url": "https://www.medicaltimes.com/Main/view.html?ID=48077",
+   "location": "검색 결과 스니펫(페이지 미열람)",
+   "source_date": "2008",
+   "lang": "ko",
+   "note": ""
+  },
+  {
+   "ref": "e33",
+   "item": "TE-D01",
+   "summary": "ISO 600×400 모듈과 쓰는 병원 수납 가구·랙·트롤리가 여러 공급사 목록에서 확인된다: Viviam Med APOLLO(ISO 60×40 모듈 호환 수납 트롤리), Mattteo MODUL-IT ISO 보관 랙, Praticdose Modulo(셔터문 의료 캐비닛), Wiegand B10 051(캐스터 의료 캐비닛), MMS(Medical Modular System S.A.) MMSLOG 모듈 캐비닛, FF Co. MEGAPROGRESS 병원 캐비닛, Forster 의료용 선반, Kardex 병원 부문, LISTA 헬스케어 부문.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "MedicalExpo·HealthManagement.org 제품 목록, 각 사 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.medicalexpo.com/prod/viviam-med/product-4609819-2801220.html",
+   "location": "검색 결과 제목·URL만 확인(내용 미열람); APOLLO만 검색 요약에 ISO 60×40 호환 설명 있음",
+   "source_date": "",
+   "lang": "en",
+   "note": "Mattteo: https://medicalexpo.com/prod/mattteo/product-93305-1117436.html; Praticdose: https://healthmanagement.org/products/view/medical-cabinet-storage-for-healthcare-facilities-with-tambour-door-modulo-praticdose; Wiegand: https://healthmanagement.org/products/view/medical-cabinet-storage-for-healthcare-facilities-on-casters-b10-051-wiegand; MMS: https://healthmanagement.org/products/view/medical-cabinet-storage-for-healthcare-facilities-modular-mmslog-r-medical-modular-system-s-a-mms; FF Co: https://www.medicalexpo.com/prod/ff-co-ltd/product-128721-957426.html; Forster: https://www.forster.at/en/shelving-systems/health-care; Kardex: https://www.kardex.com/en/industry-segments/hospitals; LISTA: https://www.lista.com/en/applications/industry-overview/healthcare.html"
+  },
+  {
+   "ref": "e34",
+   "item": "TE-D01",
+   "summary": "Southwest Solutions Group(미국) 자료에 멸균물품 코어 보관 랙, 바스켓 서랍 랙, 병원 카트 등 병원 자재관리용 수납 제품군이 소개된다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Southwest Solutions - Next Generation in Inventory Management for Hospital Materials Managers",
+   "source_type": "기업 자료",
+   "url": "https://southwestsolutions.com/?p=3860",
+   "location": "검색 결과 스니펫(페이지 미열람)",
+   "source_date": "",
+   "lang": "en",
+   "note": "ISO 규격 자료는 아님"
+  },
+  {
+   "ref": "e35",
+   "item": "TE-J01",
+   "summary": "ISO 600×400 바스켓·트레이를 게시한 기타 공급사: Belintra 약품 바스켓(2502 2034206), Reda 보관 바스켓(2e-11007), Hidemar ABS 바스켓, Topmodul 약품 바스켓(T604010CH)·보관 바스켓(T604020AH 등).",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "MedicalExpo 제품 목록",
+   "source_type": "기업 자료",
+   "url": "https://medicalexpo.com/prod/belintra/product-67767-921951.html",
+   "location": "검색 결과 제목·URL만 확인(내용 미열람)",
+   "source_date": "",
+   "lang": "en",
+   "note": "Reda: https://www.medicalexpo.com/prod/reda/product-299162-983658.html; Hidemar: https://www.medicalexpo.com/prod/hidemar/product-68739-837863.html; Topmodul: https://www.medicalexpo.com/prod/topmodul/product-4580602-1138949.html"
+  },
+  {
+   "ref": "e36",
+   "item": "TE-D04",
+   "summary": "Oracle Fusion Cloud SCM 문서에 'Two Bin Replenishment' 기능 항목이 있다. 일부 클라우드 시스템은 빈 바코드 스캔만으로 MMIS 보충을 자동 시작한다고 소개된다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Oracle Cloud SCM 24B 문서 / Southwest Solutions 자료",
+   "source_type": "기업 자료",
+   "url": "https://docs.oracle.com/en/cloud/saas/supply-chain-and-manufacturing/24b/faims/two-bin-replenishment.html",
+   "location": "검색 결과 스니펫(페이지 미열람)",
+   "source_date": "2024",
+   "lang": "en",
+   "note": "바코드 스캔 보충 설명 출처: https://www.southwestsolutions.com/?p=155494"
+  },
+  {
+   "ref": "e37",
+   "item": "TE-E02",
+   "summary": "스페인 대형병원(Cruces) 고가 의료소모품 RFID 스마트 캐비닛 도입·평가 연구에서 감독 인력이 물류 전 과정에 쓰는 시간이 기존 수기 방식 995분에서 RFID 428분으로 58% 줄었다고 보고한다. 연구는 바코드가 수작업 과정과 관련된 운영 문제를 여전히 안고 있다고 적는다.",
+   "figure": "995; 428; 58",
+   "unit": "분; 분; %",
+   "evidence_type": "사실",
+   "source_name": "Implementation and Evaluation of a RFID Smart Cabinet to Improve Traceability and the Efficient Consumption of High Cost Medical Supplies in a Large Hospital (PMC6853857)",
+   "source_type": "학술",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6853857/",
+   "location": "검색 결과 스니펫(페이지 미열람)",
+   "source_date": "",
+   "lang": "en",
+   "note": "검색 결과에 발행 연도 미표기, 원문 확인 필요. TE-D04 국내 검색 중 함께 나온 결과"
+  },
+  {
+   "ref": "e38",
+   "item": "TE-E02",
+   "summary": "Avery Dennison 한국어 헬스케어 사례 자료(호주 의료서비스 기업): RFID 일련번호 부여로 재고 선입선출이 가능해져 유통기한 경과로 인한 손실이 크게 줄었다고 소개한다. 같은 사이트에 Bluesight 사례 한국어 PDF도 있다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Avery Dennison RFID Healthcare case study (KO)",
+   "source_type": "기업 자료",
+   "url": "https://rfid.averydennison.com/content/dam/rfid/ko/News%20&%20Insights/Insights/case%20studies/Healthcare-case-study-zero-hassle-maximum-control_KO.pdf",
+   "location": "검색 결과 스니펫(페이지 미열람)",
+   "source_date": "",
+   "lang": "ko",
+   "note": "Bluesight 사례(미열람): https://rfid.averydennison.com/content/dam/rfid/ko/News%20&%20Insights/Insights/case%20studies/Healthcare-case-study-bluesight-KO.pdf"
+  },
+  {
+   "ref": "e39",
+   "item": "TE-E04",
+   "summary": "STERIS는 수술실 보관 솔루션 항목에 'Evolve Modular Casework'를 두고 있고, 유통사 CME Corp은 Innerspace Evolve 카테터 캐비닛(경첩 유리문, 압착 보드)을 판매 목록에 올렸다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "STERIS Operating Room Storage Solutions 페이지 / CME Corp 제품 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.steris.com/healthcare/products/operating-room-storage-solutions/evolve-modular-casework",
+   "location": "검색 결과 제목·URL만 확인(내용 미열람)",
+   "source_date": "",
+   "lang": "en",
+   "note": "CME: https://cmecorp.com/shop/shop-by-category/furniture/cabinetry-casework-and-sinks/innerspace-evolve-catheter-cabinet-with-hinged-glass-door-compression-board.html. 자동화 처치실 캐비닛(ProcedureStation 등)은 미조사"
+  },
+  {
+   "ref": "e40",
+   "item": "TE-D09",
+   "summary": "기계식 잠금 의료 수납장 게시 예: Capsa Healthcare 생물학적 위해물 잠금 캐비닛(CDW 판매 목록), Harloff 3열 스테인리스 의료 수납장(유리문·키 잠금, MSSM83-00GK, Zoro 판매 목록). LISTA 의료기기 캐비닛(키 잠금), Conf Industries Space ISO-2B(키 잠금 셔터)도 기계식 잠금이다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "CDW / Zoro 판매 목록",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.zoro.com/harloff-3-column-stainless-medical-storage-cabinet-with-double-wide-open-right-column-glass-doors-key-lock-mssm83-00gk/i/G708045386",
+   "location": "검색 결과 제목·URL만 확인(내용 미열람)",
+   "source_date": "",
+   "lang": "en",
+   "note": "Capsa: https://m.cdw.com/product/capsa-healthcare-biohazard-locking-cabinet/7718445. 전자 잠금·접근 기록 제품은 미조사"
+  }
+ ],
+ "not_found": [
+  {
+   "item": "TE-D01",
+   "queries": [
+    "Variomed ISO modular storage system hospital",
+    "Lamed ISO modul Klinik Lagersystem Schrank 600x400",
+    "Medilogistic OR \"Lamed\" ISO module hospital storage cabinet Germany modular baskets",
+    "병원 물품 수납 모듈 시스템 국내 제조사 병원가구 ISO 규격 바스켓",
+    "병원 ISO 모듈 바스켓 600x400 수납장 카트"
+   ],
+   "note": "Variomed, Lamed, Medilogistic 이름의 결과 없음. 국내 ISO 모듈 병원 가구 제조사·판매처 확인 못 함."
+  },
+  {
+   "item": "TE-J01",
+   "queries": [
+    "ISO modular basket 600x400x100 ABS polycarbonate price euro hospital divider"
+   ],
+   "note": "유로 가격 미확인(CHF 가격 1건만 확인). 국내 판매가 미확인."
+  },
+  {
+   "item": "TE-D04",
+   "queries": [
+    "병원 투빈 칸반 소모품 재고관리 도입 RFID 바코드 병동"
+   ],
+   "note": "국내 병동 투빈 칸반 도입 사례 확인 못 함."
+  },
+  {
+   "item": "TE-D08",
+   "queries": [
+    "의약품 냉장고 백신 보관 온도 기록 알람 잠금 기능 제품 의원",
+    "질병관리청 예방접종 백신 보관 냉장고 온도 관리 기준 자동온도기록계 위탁의료기관"
+   ],
+   "note": "두 검색 모두 검색 한도(턴당 200회, 공유) 소진으로 실행되지 않음. 조사 미수행."
+  },
+  {
+   "item": "TE-D09",
+   "queries": [],
+   "note": "검색 한도 소진으로 미실행. 다음 라운드 검색어 예: 전자 잠금 의료 캐비닛 접근 기록, 마약류 저장시설 기준 마약류 관리에 관한 법률 시행규칙 저장시설, narcotics safe electronic lock audit trail hospital."
+  },
+  {
+   "item": "TE-E01",
+   "queries": [],
+   "note": "검색 한도 소진으로 미실행. 다음 라운드 검색어 예: BD Pyxis MedStation ES 구성 가격, Omnicell XT automated dispensing cabinet, Swisslog MedStation, 약품 자동 분배 캐비닛 국내 도입 병원, JVM 자동 약품 캐비닛, automated dispensing cabinet override safety study."
+  },
+  {
+   "item": "TE-E02",
+   "queries": [],
+   "note": "검색 한도 소진으로 미실행(RFID 스마트 캐비닛 연구 1건은 TE-D04 검색 중 확보). 다음 라운드 검색어 예: Pyxis SupplyStation price, Omnicell supply cabinet RFID, Cardinal Health Inventory Management RFID cabinet, Terso Solutions RFID cabinet."
+  },
+  {
+   "item": "TE-E04",
+   "queries": [],
+   "note": "검색 한도 소진으로 미실행. 다음 라운드 검색어 예: BD Pyxis ProcedureStation, Omnicell procedure room cabinet, operating room supply cabinet RFID."
+  }
+ ],
+ "tech_cards": [
+  {
+   "item": "TE-D01",
+   "기능": "600×400mm(ISO 3394 기본 모듈) 바스켓·트레이·서랍을 캐비닛, 개방 랙, 벽 레일, 이동 카트에 같은 규격으로 끼워 보관·운반·보충하는 병원 수납 체계.",
+   "작동 원리": "같은 모듈 바스켓을 캐비닛 레일·랙·카트 사이에서 옮겨 끼우는 방식. 바스켓을 분할해 투빈 칸반 보충 단위로 쓰는 구성이 공급사 자료에 나온다(ScanModul).",
+   "대표 제품·공급사": "ScanModul(ScanMo 랙), ZARGES(ISO 모듈·모듈 가구), Hupfer(Medidul 캐비닛), LISTA(의료기기 캐비닛), Pegasus Medical Concepts(ISO 6040), Conf Industries(Space ISO-2B), Belintra(ISO 트롤리), Villard Medical(Eolis 600×400), Viviam Med(APOLLO), Raytarget(중국). 비ISO 계열 모듈 수납: InterMetro Starsys, Herman Miller Co/Struc, Capsa FLX/MAX. Variomed·Lamed·Medilogistic은 검색에서 확인 안 됨.",
+   "용량·처리량": "LISTA 캐비닛: 바스켓당 5kg. Pegasus: 수납량 최대 50% 증가 주장. Capsa FLX(유통사 게시): 500lb.",
+   "크기·설치 조건": "Hupfer ISO 고형 캐비닛 약 600×650×2000mm. LISTA 대형 캐비닛 552×735×1770mm(캐스터). Capsa FLX 높이 84인치. LISTA 캐비닛은 폭 396~399mm ISO 바스켓 수용.",
+   "다룰 수 있는 품목": "의료 소모품, 멸균물품, 약품, 카테터(Capsa 카테터형) 등.",
+   "적용 사례": "국내 ISO 모듈 수납 가구 제조사·병원 적용 사례는 이번 검색에서 확인 안 됨.",
+   "연동 방식": "",
+   "안전·인증": "ZARGES는 ISO 3394 준수를 표기. Raytarget은 ISO 9001·ISO 13485 표기. LISTA·Conf는 키 잠금.",
+   "위생": "LISTA 캐비닛 항균 사양 표기. Hupfer 스테인리스 본체. InterMetro Starsys는 폴리머로 녹·부식이 없다고 주장.",
+   "유지보수": "Herman Miller Co/Struc 12년 보증. InterMetro 서랍은 공구 없이 교체.",
+   "가격": "",
+   "리드타임": "",
+   "알려진 문제": "",
+   "evidence_refs": [
+    "e1",
+    "e2",
+    "e3",
+    "e4",
+    "e5",
+    "e6",
+    "e7",
+    "e8",
+    "e9",
+    "e10",
+    "e11",
+    "e12",
+    "e13",
+    "e14",
+    "e33",
+    "e34"
+   ]
+  },
+  {
+   "item": "TE-J01",
+   "기능": "ISO 600×400 모듈 캐비닛·카트·랙에 넣는 바스켓·트레이·서랍 용기.",
+   "작동 원리": "ISO 3394:2012의 600×400mm 기본 모듈과 그 분할 치수(300×400, 200×400, 150×400 등)를 따라 용기 크기를 맞추고, 높이(50·100·200mm 등)로 변형한다.",
+   "대표 제품·공급사": "Topmodul/Tongde Medical(PC·ABS 트레이·바스켓, 와이어 바스켓), LISTA(PC 바스켓), ZARGES(ABS 바스켓 46005), Fangge Medical(CSSD 바스켓 E16B), Mdose(ABS 56209), Hammerlit(PC ISO 빈), Belintra(약품 바스켓), Reda, Hidemar.",
+   "용량·처리량": "LISTA PC 바스켓 하중 35kg. Topmodul ABS 트레이 시스템 최대 60kg. ZARGES ABS 600×400×100 약 1.2kg(자중).",
+   "크기·설치 조건": "600×400mm, 높이 50/100/200mm가 흔함. ISO 3394:2012는 600×500, 550×366mm 모듈도 둔다.",
+   "다룰 수 있는 품목": "약품(약품 바스켓), CSSD 기구(CSSD 바스켓), 일반 소모품.",
+   "적용 사례": "",
+   "연동 방식": "탈착식 칸막이(Fangge). 투빈 칸반용 분할(ScanModul).",
+   "안전·인증": "ISO 3394는 포장 치수 표준으로 의료용 용기 전용 표준은 아님.",
+   "위생": "재질: 폴리카보네이트(PC), ABS, 스테인리스 와이어.",
+   "유지보수": "",
+   "가격": "LISTA 600×400×50mm 측면 막힘 PC 바스켓 71.35 CHF(VAT 포함, 스위스 온라인숍). Hammerlit 맞춤 ISO 빈은 가격 문의.",
+   "리드타임": "",
+   "알려진 문제": "LISTA 캐비닛은 폭 396~399mm 바스켓을 수용한다고 게시(제조사별 실제 외곽 치수 차이 존재 가능성).",
+   "evidence_refs": [
+    "e15",
+    "e16",
+    "e17",
+    "e18",
+    "e19",
+    "e20",
+    "e35"
+   ]
+  },
+  {
+   "item": "TE-D04",
+   "기능": "품목마다 빈 2개를 두고 첫 빈이 비면 그 빈(또는 카드·태그)을 보충 신호로 써서 자재부가 채우는 방식. 일본에서는 SPD 정수(定数) 카드 운영과 연결된다.",
+   "작동 원리": "수동형: 빈 빈을 윗선반에 올리거나 태그를 보드에 걸면 자재 담당자가 순회 스캔(VUMC 고정식 보드). 바코드형: 빈 바코드 스캔으로 MMIS 보충 자동 시작. RFID형: 탈착식 RFID 태그를 리더가 달린 보드(Tecsys smartpanel, UChicago 카드 홀더)에 옮기면 보충 요청 생성(특허 US 8113424·8461962).",
+   "대표 제품·공급사": "Tecsys useIT Two-Bin Kanban, Owens & Minor 칸반, Oracle Cloud SCM Two Bin Replenishment, ScanModul(분할 빈).",
+   "용량·처리량": "UChicago Medical Center 35,000개 품목 RFID 투빈 전환.",
+   "크기·설치 조건": "",
+   "다룰 수 있는 품목": "저가·고사용 소모품 중심(Owens & Minor 설명, 일본어 검색 요약).",
+   "적용 사례": "Seattle Children's(탐색 이동 시간 50%↓, 연 8,000시간+), OSU Wexner(위치당 평균 4만 달러 과잉 재고 회수), UChicago(RFID), VUMC(Tecsys, 2022 가을 예정), 간호 병동 e-kanban 연구(2010), 게이오대 병원 SPD, 경희대 동서신의학병원(바코드·PDA, 2008).",
+   "연동 방식": "MMIS·공급 애플리케이션으로 보충 요청 전송, 피킹 목록·청구서 생성(Tecsys). 소비율·보충 시간 통계 수집(특허).",
+   "안전·인증": "",
+   "위생": "",
+   "유지보수": "",
+   "가격": "",
+   "리드타임": "",
+   "알려진 문제": "공개 성과 수치 대부분이 기관 자체 보고 또는 공급사 자료이며 대조군 연구는 검색에서 확인 안 됨. University of Cincinnati 연구는 RFID로 재보급 인건비 최대 18% 절감 추정.",
+   "evidence_refs": [
+    "e2",
+    "e21",
+    "e22",
+    "e23",
+    "e24",
+    "e25",
+    "e26",
+    "e27",
+    "e28",
+    "e29",
+    "e30",
+    "e31",
+    "e32",
+    "e36"
+   ]
+  },
+  {
+   "item": "TE-D08",
+   "기능": "",
+   "작동 원리": "",
+   "대표 제품·공급사": "",
+   "용량·처리량": "",
+   "크기·설치 조건": "",
+   "다룰 수 있는 품목": "",
+   "적용 사례": "",
+   "연동 방식": "",
+   "안전·인증": "",
+   "위생": "",
+   "유지보수": "",
+   "가격": "",
+   "리드타임": "",
+   "알려진 문제": "검색 한도 소진으로 조사 미수행.",
+   "evidence_refs": []
+  },
+  {
+   "item": "TE-D09",
+   "기능": "",
+   "작동 원리": "",
+   "대표 제품·공급사": "기계식 키 잠금 예만 확인: LISTA 의료기기 캐비닛, Conf Industries Space ISO-2B(키 잠금 셔터), Harloff 스테인리스 의료 수납장(MSSM83-00GK), Capsa 생물학적 위해물 잠금 캐비닛. 전자 잠금·접근 기록·마약류 금고 제품은 조사 미수행.",
+   "용량·처리량": "",
+   "크기·설치 조건": "",
+   "다룰 수 있는 품목": "",
+   "적용 사례": "",
+   "연동 방식": "",
+   "안전·인증": "",
+   "위생": "",
+   "유지보수": "",
+   "가격": "",
+   "리드타임": "",
+   "알려진 문제": "검색 한도 소진으로 전자 잠금·접근 기록 제품과 국내 마약류 저장시설 기준 조사 미수행.",
+   "evidence_refs": [
+    "e5",
+    "e10",
+    "e40"
+   ]
+  },
+  {
+   "item": "TE-E01",
+   "기능": "",
+   "작동 원리": "",
+   "대표 제품·공급사": "",
+   "용량·처리량": "",
+   "크기·설치 조건": "",
+   "다룰 수 있는 품목": "",
+   "적용 사례": "",
+   "연동 방식": "",
+   "안전·인증": "",
+   "위생": "",
+   "유지보수": "",
+   "가격": "",
+   "리드타임": "",
+   "알려진 문제": "검색 한도 소진으로 조사 미수행.",
+   "evidence_refs": []
+  },
+  {
+   "item": "TE-E02",
+   "기능": "",
+   "작동 원리": "RFID형: 태그 붙은 고가 소모품을 캐비닛 안테나가 읽어 소비·재고를 기록(Cruces 연구). 개방형 스캔형·잠금형 구조와 BD Pyxis SupplyStation·Omnicell·Cardinal·Terso 제품은 조사 미수행.",
+   "대표 제품·공급사": "",
+   "용량·처리량": "",
+   "크기·설치 조건": "",
+   "다룰 수 있는 품목": "고가 의료소모품(Cruces 연구).",
+   "적용 사례": "스페인 Cruces 대학병원 RFID 스마트 캐비닛(감독 인력 물류 시간 995분→428분, 58% 감소). 호주 의료서비스 기업 RFID 일련번호 관리(Avery Dennison 자료).",
+   "연동 방식": "",
+   "안전·인증": "",
+   "위생": "",
+   "유지보수": "",
+   "가격": "",
+   "리드타임": "",
+   "알려진 문제": "Cruces 연구는 바코드 방식이 수작업 관련 운영 문제를 안고 있다고 적음. 가격·구조 자료는 검색 한도 소진으로 미수집.",
+   "evidence_refs": [
+    "e37",
+    "e38"
+   ]
+  },
+  {
+   "item": "TE-E04",
+   "기능": "",
+   "작동 원리": "",
+   "대표 제품·공급사": "수술실 보관 케이스워크만 확인: STERIS Evolve Modular Casework, Innerspace Evolve 카테터 캐비닛(CME Corp 유통). ProcedureStation 등 자동화 처치실 캐비닛은 조사 미수행.",
+   "용량·처리량": "",
+   "크기·설치 조건": "",
+   "다룰 수 있는 품목": "",
+   "적용 사례": "",
+   "연동 방식": "",
+   "안전·인증": "",
+   "위생": "",
+   "유지보수": "",
+   "가격": "",
+   "리드타임": "",
+   "알려진 문제": "검색 한도 소진으로 조사 미수행.",
+   "evidence_refs": [
+    "e39"
+   ]
+  }
+ ],
+ "players": [
+  {
+   "name": "ScanModul International Holding BV",
+   "country": "DK",
+   "category": "PC15",
+   "product": "ISO 400×600 모듈 바스켓·트레이·랙(ScanMo)·카트",
+   "url": "https://medicalexpo.com/soc/scanmodul-104122.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "덴마크 1912년 창업(자사 설명), ISO 400×600 모듈 기원 주장. 2008년 Stanley Healthcare 인수 언급(원문 미확인)",
+   "evidence_refs": [
+    "e1",
+    "e2"
+   ]
+  },
+  {
+   "name": "ZARGES",
+   "country": "DE",
+   "category": "PC15",
+   "product": "ISO 3394 모듈·ABS 모듈 바스켓·모듈 가구·선반, ZIP 박스",
+   "url": "https://www.zarges.com/en/products/medical/modular-system",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e3",
+    "e18"
+   ]
+  },
+  {
+   "name": "Hupfer",
+   "country": "DE",
+   "category": "PC15",
+   "product": "Medidul 시스템 ISO 고형 캐비닛(스테인리스), 모듈 지지 패널 캐비닛",
+   "url": "https://www.hupfer.com/de/additionalProductInfo/pdf/sOrdernumber/7506381/sArticle/64",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "name": "LISTA",
+   "country": "CH",
+   "category": "PC15",
+   "product": "ISO 바스켓용 의료기기 캐비닛, PC ISO 모듈 바스켓, 병동 카트",
+   "url": "https://www.lista.com/en/applications/industry-overview/healthcare.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "스위스 온라인숍(shop-ch.lista.com)에서 가격 확인. 일부 검색 요약은 독일 업체로 표기",
+   "evidence_refs": [
+    "e5",
+    "e17",
+    "e33",
+    "e40"
+   ]
+  },
+  {
+   "name": "Pegasus Medical Concepts",
+   "country": "",
+   "category": "PC15",
+   "product": "ISO 6040 수납 시스템(중앙약국~병상)",
+   "url": "https://trends.medicalexpo.com/pegasus-medical-concepts/project-100333-445172.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "name": "InterMetro Industries (Metro)",
+   "country": "US",
+   "category": "PC15",
+   "product": "Starsys 폴리머 모듈 수납·카트, qwikSIGHT 바스켓",
+   "url": "https://metro.com/healthcare/brands/starsys-system",
+   "medical_reference": "",
+   "api": "",
+   "note": "ISO 600×400 호환 여부 미확인",
+   "evidence_refs": [
+    "e7"
+   ]
+  },
+  {
+   "name": "Herman Miller",
+   "country": "US",
+   "category": "PC15",
+   "product": "Co/Struc 의료용 이동식 모듈 시스템(용기·프레임·카트·레일)",
+   "url": "https://www.hermanmiller.com/content/dam/hermanmiller/documents/product_literature/product_sheets/costruc_system_product_sheet.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "name": "Capsa Healthcare",
+   "country": "US",
+   "category": "PC05",
+   "product": "FLX 모듈 소모품 캐비닛, MAX 벽 캐비닛, MASS 케이스워크, 잠금 캐비닛",
+   "url": "https://capsahealthcare.com/?p=3090",
+   "medical_reference": "",
+   "api": "",
+   "note": "MASS 케이스워크가 Capsa 소속이 됨(검색 요약)",
+   "evidence_refs": [
+    "e9",
+    "e40"
+   ]
+  },
+  {
+   "name": "Conf Industries",
+   "country": "",
+   "category": "PC15",
+   "product": "Space ISO-2B ISO 600×400 바스켓 트롤리(키 잠금 셔터)",
+   "url": "https://www.medicalexpo.com/prod/conf-industries/product-68089-2804702.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e10",
+    "e40"
+   ]
+  },
+  {
+   "name": "Belintra",
+   "country": "",
+   "category": "PC15",
+   "product": "ISO 운반 트롤리, 약품 바스켓",
+   "url": "https://healthmanagement.org/products/view/transport-trolley-with-basket-open-structure-18005-belintra",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e11",
+    "e35"
+   ]
+  },
+  {
+   "name": "Villard Medical",
+   "country": "",
+   "category": "PC15",
+   "product": "Eolis 600×400 처치 카트",
+   "url": "https://www.medicalexpo.com/prod/villard-medical/product-70952-837767.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "Topmodul (Tongde Medical Technology, Ganzhou)",
+   "country": "CN",
+   "category": "PC15",
+   "product": "ISO6040 PC·ABS 트레이·바스켓, 와이어 바스켓, 보관 부속",
+   "url": "https://pdf.medicalexpo.com/pdf/topmodul/iso-modular-tray-system/4580602-271128.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e16",
+    "e35"
+   ]
+  },
+  {
+   "name": "Fangge Medical",
+   "country": "",
+   "category": "PC15",
+   "product": "CSSD 바스켓 E16B, 의료 트롤리·랙",
+   "url": "https://www.medicalexpo.com/prod/fangge-medical/product-124997-2803063.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "Mdose",
+   "country": "",
+   "category": "PC15",
+   "product": "ISO 600×400 ABS 바스켓·카트 바스켓",
+   "url": "https://www.medicalexpo.com/prod/mdose/product-301001-1180300.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "Hammerlit",
+   "country": "",
+   "category": "PC15",
+   "product": "폴리카보네이트 ISO 빈(맞춤)",
+   "url": "https://www.medicalexpo.com/prod/hammerlit/product-68679-851105.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "name": "Dongguan Raytarget",
+   "country": "CN",
+   "category": "PC15",
+   "product": "스테인리스 의료 모듈 수납 시스템(수술실·CSSD·병동)",
+   "url": "https://kr.made-in-china.com/co_raytarget",
+   "medical_reference": "",
+   "api": "",
+   "note": "ISO 9001, ISO 13485 표기",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "Viviam Med",
+   "country": "",
+   "category": "PC15",
+   "product": "APOLLO ISO 60×40 모듈 호환 수납 트롤리",
+   "url": "https://www.medicalexpo.com/prod/viviam-med/product-4609819-2801220.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "Mattteo",
+   "country": "",
+   "category": "PC15",
+   "product": "MODUL-IT ISO 보관 랙",
+   "url": "https://medicalexpo.com/prod/mattteo/product-93305-1117436.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "제목만 확인",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "Praticdose",
+   "country": "",
+   "category": "PC15",
+   "product": "Modulo 셔터문 의료 캐비닛·투약 카트",
+   "url": "https://healthmanagement.org/products/view/medical-cabinet-storage-for-healthcare-facilities-with-tambour-door-modulo-praticdose",
+   "medical_reference": "",
+   "api": "",
+   "note": "제목만 확인",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "Wiegand",
+   "country": "",
+   "category": "PC15",
+   "product": "B10 051 캐스터형 의료 캐비닛",
+   "url": "https://healthmanagement.org/products/view/medical-cabinet-storage-for-healthcare-facilities-on-casters-b10-051-wiegand",
+   "medical_reference": "",
+   "api": "",
+   "note": "제목만 확인",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "Medical Modular System S.A. (MMS)",
+   "country": "",
+   "category": "PC15",
+   "product": "MMSLOG 모듈 의료 캐비닛",
+   "url": "https://healthmanagement.org/products/view/medical-cabinet-storage-for-healthcare-facilities-modular-mmslog-r-medical-modular-system-s-a-mms",
+   "medical_reference": "",
+   "api": "",
+   "note": "제목만 확인",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "FF Co., Ltd.",
+   "country": "",
+   "category": "PC15",
+   "product": "MEGAPROGRESS 병원 캐비닛",
+   "url": "https://www.medicalexpo.com/prod/ff-co-ltd/product-128721-957426.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "제목만 확인",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "Forster",
+   "country": "AT",
+   "category": "PC15",
+   "product": "의료용 선반 시스템",
+   "url": "https://www.forster.at/en/shelving-systems/health-care",
+   "medical_reference": "",
+   "api": "",
+   "note": "제목만 확인(.at 도메인)",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "Kardex",
+   "country": "",
+   "category": "PC11",
+   "product": "병원 부문 자동 보관 시스템",
+   "url": "https://www.kardex.com/en/industry-segments/hospitals",
+   "medical_reference": "",
+   "api": "",
+   "note": "제목만 확인",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "Southwest Solutions Group",
+   "country": "US",
+   "category": "PC15",
+   "product": "멸균물품 보관 랙, 바스켓 서랍 랙, 병원 카트",
+   "url": "https://southwestsolutions.com/?p=3860",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e34",
+    "e36"
+   ]
+  },
+  {
+   "name": "Reda",
+   "country": "",
+   "category": "PC15",
+   "product": "보관 바스켓 2e-11007",
+   "url": "https://www.medicalexpo.com/prod/reda/product-299162-983658.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "제목만 확인",
+   "evidence_refs": [
+    "e35"
+   ]
+  },
+  {
+   "name": "Hidemar",
+   "country": "",
+   "category": "PC15",
+   "product": "ABS 바스켓",
+   "url": "https://www.medicalexpo.com/prod/hidemar/product-68739-837863.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "제목만 확인",
+   "evidence_refs": [
+    "e35"
+   ]
+  },
+  {
+   "name": "CJ올리브네트웍스",
+   "country": "KR",
+   "category": "PC20",
+   "product": "병원 스마트 물류센터(3D 큐브형 자동창고)",
+   "url": "https://www.itworld.co.kr/article/3553585/cj%ec%98%ac%eb%a6%ac%eb%b8%8c%eb%84%a4%ed%8a%b8%ec%9b%8d%ec%8a%a4-%ec%96%91%ec%82%b0%eb%b6%80%ec%82%b0%eb%8c%80%ed%95%99%ea%b5%90%eb%b3%91%ec%9b%90-%ec%8a%a4%eb%a7%88%ed%8a%b8-%eb%ac%bc%eb%a5%98.html",
+   "medical_reference": "양산부산대학교병원 스마트 물류센터 구축 발표(운영 여부 미확인)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "Tecsys",
+   "country": "",
+   "category": "PC16",
+   "product": "useIT Two-Bin Kanban(RFID smartpanel), 병원 POU 재고관리",
+   "url": "https://infohub.tecsys.com/hubfs/Brochures/TECSYS-useIT-Two-Bin-Kanban-Brochure.pdf",
+   "medical_reference": "Vanderbilt University Medical Center(2022년 가을 도입 예정 문서, 현재 상태 미확인)",
+   "api": "공급 애플리케이션으로 보충 요청 전송(브로셔 설명)",
+   "note": "",
+   "evidence_refs": [
+    "e27",
+    "e28"
+   ]
+  },
+  {
+   "name": "Owens & Minor",
+   "country": "",
+   "category": "PC19",
+   "product": "병원 칸반(투빈) 공급 관리 솔루션",
+   "url": "https://www.owens-minor.com/insights/kanban-a-simple-effective-solution-to-consumable-supply-management-in-the-hospital/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e29"
+   ]
+  },
+  {
+   "name": "Oracle",
+   "country": "",
+   "category": "PC16",
+   "product": "Fusion Cloud SCM Two Bin Replenishment",
+   "url": "https://docs.oracle.com/en/cloud/saas/supply-chain-and-manufacturing/24b/faims/two-bin-replenishment.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e36"
+   ]
+  },
+  {
+   "name": "Avery Dennison (RFID)",
+   "country": "",
+   "category": "PC13",
+   "product": "의료용 RFID 태그·일련번호 솔루션",
+   "url": "https://rfid.averydennison.com/content/dam/rfid/ko/News%20&%20Insights/Insights/case%20studies/Healthcare-case-study-zero-hassle-maximum-control_KO.pdf",
+   "medical_reference": "호주 의료서비스 기업 사례(자사 자료)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e38"
+   ]
+  },
+  {
+   "name": "Bluesight",
+   "country": "",
+   "category": "PC13",
+   "product": "의료용 RFID 솔루션(사례 PDF 제목만 확인)",
+   "url": "https://rfid.averydennison.com/content/dam/rfid/ko/News%20&%20Insights/Insights/case%20studies/Healthcare-case-study-bluesight-KO.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "제목만 확인",
+   "evidence_refs": [
+    "e38"
+   ]
+  },
+  {
+   "name": "STERIS",
+   "country": "",
+   "category": "PC15",
+   "product": "Evolve Modular Casework(수술실 보관)",
+   "url": "https://www.steris.com/healthcare/products/operating-room-storage-solutions/evolve-modular-casework",
+   "medical_reference": "",
+   "api": "",
+   "note": "제목·URL만 확인",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "name": "Innerspace",
+   "country": "",
+   "category": "PC15",
+   "product": "Evolve 카테터 캐비닛(유리문)",
+   "url": "https://cmecorp.com/shop/shop-by-category/furniture/cabinetry-casework-and-sinks/innerspace-evolve-catheter-cabinet-with-hinged-glass-door-compression-board.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "제목만 확인",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "name": "CME Corp",
+   "country": "",
+   "category": "PC19",
+   "product": "의료 장비·가구 유통(InterMetro, Capsa, Innerspace 등 판매)",
+   "url": "https://www.cmecorp.com/capsa-healthcare-lsc-t2736-g-cath-lsc-t2736-g-cath.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "유통사",
+   "evidence_refs": [
+    "e9",
+    "e39"
+   ]
+  },
+  {
+   "name": "Harloff",
+   "country": "",
+   "category": "PC05",
+   "product": "스테인리스 의료 수납장(키 잠금) MSSM83-00GK",
+   "url": "https://www.zoro.com/harloff-3-column-stainless-medical-storage-cabinet-with-double-wide-open-right-column-glass-doors-key-lock-mssm83-00gk/i/G708045386",
+   "medical_reference": "",
+   "api": "",
+   "note": "판매 목록 제목만 확인",
+   "evidence_refs": [
+    "e40"
+   ]
+  },
+  {
+   "name": "ISO (International Organization for Standardization)",
+   "country": "",
+   "category": "PC24",
+   "product": "ISO 3394:2012 포장 치수 표준(600×400 모듈)",
+   "url": "https://www.iso.org/standard/50990.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "name": "厚生労働省(일본 후생노동성)",
+   "country": "JP",
+   "category": "PC24",
+   "product": "SPD·정수 카드 운영 도식이 실린 2009년 심의회 자료",
+   "url": "https://www.mhlw.go.jp/shingi/2009/02/dl/s0213-12c_0002.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "name": "University of Michigan Tauber Institute",
+   "country": "US",
+   "category": "PC22",
+   "product": "Seattle Children's 투빈 프로젝트 자료",
+   "url": "https://tauber.umich.edu/sites/default/files/u-m_tauber_institute_and_seattle_childrens.pdf",
+   "medical_reference": "Seattle Children's",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e21"
+   ]
+  },
+  {
+   "name": "University of Cincinnati",
+   "country": "US",
+   "category": "PC22",
+   "product": "병원 공급망 RFID 연구",
+   "url": "https://www.healthcarefinancenews.com/news/new-research-offers-tips-cutting-supply-chain-costs",
+   "medical_reference": "",
+   "api": "",
+   "note": "UC 보도자료: https://www.uc.edu/news/NR.aspx?id=13807",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "name": "NC State Supply Chain Resource Cooperative",
+   "country": "US",
+   "category": "PC22",
+   "product": "공급망 사례 기사",
+   "url": "https://scm.ncsu.edu/scm-articles/article/using-rfid-two-bin-kanban-at-the-university-of-chicago-medical-center-healthcare-analytics-innovation",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e25"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "TE-D04",
+   "where": "Seattle Children's 병원(미국)",
+   "what": "투빈 칸반 물품 보충",
+   "period": "",
+   "status": "불명",
+   "detail": "간호사 물품 탐색 이동 시간 50% 감소, 전 병원 확대 후 연간 8,000시간 이상을 환자 진료로 전환했다고 보고(기관 자체 보고). 재고 감축 언급 있으나 수치는 스니펫에서 잘림.",
+   "evidence_refs": [
+    "e21"
+   ]
+  },
+  {
+   "item": "TE-D04",
+   "where": "Ohio State University Wexner Medical Center(미국)",
+   "what": "칸반 방식 보관실 재정비",
+   "period": "",
+   "status": "불명",
+   "detail": "전환 시 각 위치에서 평균 4만 달러 과잉 재고 회수. 도입 전 간호사들이 정리 안 된 보관실에서 물품을 찾는 시간에 불만이 있었다고 기술.",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "item": "TE-D04",
+   "where": "University of Chicago Medical Center(미국)",
+   "what": "RFID 투빈 칸반",
+   "period": "",
+   "status": "불명",
+   "detail": "35,000개 품목을 RFID 투빈으로 전환, 재고 부족 카드를 카드 홀더 리더가 읽는 구조.",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "item": "TE-D04",
+   "where": "Vanderbilt University Medical Center(미국)",
+   "what": "Tecsys 투빈 칸반(고정식 태그 보드 방식)",
+   "period": "2022 가을 도입 예정~",
+   "status": "불명",
+   "detail": "임상 직원이 빈 1차 빈의 흰 태그를 보드에 걸고 자재부가 스캔. 직무 보조자료 기준이며 성과 보고 아님.",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "item": "TE-D04",
+   "where": "간호 병동 1곳(Bendavid 외 2010 연구, 기관명 미확인)",
+   "what": "수동형 HF RFID e-kanban 투빈",
+   "period": "2010 이전",
+   "status": "불명",
+   "detail": "발주 책임이 간호 인력에서 자재 담당자로 이동, 분산 보관 위치 재고 감소 보고(초록 기준).",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "item": "TE-D04",
+   "where": "경희대 동서신의학병원(한국)",
+   "what": "바코드·PDA·전자상거래 통합물류시스템",
+   "period": "2008~",
+   "status": "불명",
+   "detail": "2008년 보도. 투빈 칸반 여부는 확인 안 됨.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "item": "TE-D04",
+   "where": "게이오기주쿠대학병원(일본)",
+   "what": "SPD 도입, 재고 감축·보충 방식 재검토",
+   "period": "",
+   "status": "불명",
+   "detail": "지바대학 보고서 PDF 존재(내용 미열람).",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "item": "TE-D01",
+   "where": "양산부산대학교병원(한국)",
+   "what": "수술재료·의료소모품 저장 3D 큐브형 자동창고 포함 스마트 물류센터(CJ올리브네트웍스)",
+   "period": "",
+   "status": "불명",
+   "detail": "구축 발표 보도. 모듈 수납 가구가 아닌 자동창고 사례.",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "item": "TE-E02",
+   "where": "Cruces 대학병원(스페인)",
+   "what": "고가 의료소모품 RFID 스마트 캐비닛",
+   "period": "",
+   "status": "불명",
+   "detail": "감독 인력 물류 시간 995분→428분(58% 감소) 보고. 바코드 방식의 수작업 관련 운영 문제 지적.",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "item": "TE-E02",
+   "where": "호주 의료서비스 기업(Avery Dennison 사례, 기업명 미확인)",
+   "what": "RFID 일련번호 기반 재고 관리",
+   "period": "",
+   "status": "불명",
+   "detail": "선입선출로 유통기한 경과 손실 크게 감소(제조사 측 사례 자료).",
+   "evidence_refs": [
+    "e38"
+   ]
+  }
+ ],
+ "collection_notes": [
+  "WebFetch로 www.zarges.com, www.medicalexpo.com을 열려 했으나 호스트 해석 실패(세션 네트워크 허용 범위 밖)로 이후 페이지 열람을 중단했다. 이 파일의 근거는 모두 WebSearch 결과 요약·스니펫 기준이며 location에 그렇게 적었다. 원문 확인 시 수치·문구가 다를 수 있다.",
+  "WebSearch 턴당 한도(200회, 다른 조사원과 공유)가 소진되어 TE-D08, TE-D09, TE-E01, TE-E02, TE-E04는 사실상 조사하지 못했다. TE-E02 근거 2건, TE-E04·TE-D09 근거 각 1건은 다른 항목 검색 중 함께 나온 결과다. 다음 라운드에서 이 5개 항목 재조사가 필요하다.",
+  "Variomed, Lamed, Medilogistic은 검색어로 넣어도 결과가 나오지 않았다. 독일어 원문 사이트를 직접 열거나 회사명 철자를 바꿔 다시 찾을 여지가 있다.",
+  "ScanModul은 ISO 400×600 모듈 표준의 기원을 자사로 설명하나 독립 출처는 확인 못 했다. ISO 3394는 포장(운송 포장) 치수 표준이며 의료용 트레이·바스켓 전용 표준은 검색에서 나오지 않았다.",
+  "LISTA의 국가는 검색 요약마다 독일/스위스로 엇갈렸다(스위스 온라인숍 확인).",
+  "InterMetro Starsys, Herman Miller Co/Struc, Capsa FLX는 모듈 수납이지만 ISO 600×400 규격과의 호환 여부는 검색에서 확인되지 않았다(미국식 치수 체계 계열로 보이나 미확인).",
+  "투빈 칸반 성과 수치(Seattle Children's 50%, OSU 4만 달러, UChicago 35,000품목)는 기관·업계 자체 보고이며 대조군 연구는 검색에서 나오지 않았다.",
+  "국내 자료: ISO 모듈 병원 수납 가구 제조사, 병동 투빈 칸반 도입 사례 모두 이번 검색에서 확인되지 않았다. 국내 병원 SPD·구매대행 업체의 정수·투빈 운영 여부, 조달청 나라장터의 병원 수납 가구 규격서 검색이 추가로 훑을 만한 출처다.",
+  "일본 SPD 정수 카드(후생노동성 2009 자료), 게이오대 병원 SPD 보고서는 원문 미열람이다. 일본 SPD 업체의 정수 카드·바코드 운영 자료를 별도로 훑을 만하다.",
+  "MedicalExpo에서 ISO 바스켓·카트 공급사가 다수(제목만 확인) 나왔다. 업체별 국가·가격은 미확인이다."
+ ]
+}

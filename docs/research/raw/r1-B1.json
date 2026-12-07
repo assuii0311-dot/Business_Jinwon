@@ -1,0 +1,716 @@
+{
+ "batch": "B1",
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "RG-01",
+   "summary": "의료법 시행규칙 제34조는 법 제36조제1호·제14호에 따른 의료기관 종류별 시설기준을 별표 3에, 시설규격을 별표 4에 두고 있다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "국민참여입법센터 법령해석 사례(의료법 시행규칙 제34조 관련)",
+   "source_type": "공공·법령",
+   "url": "https://opinion.lawmaking.go.kr/nl4li/lsItptEmp/445580?mode=all&pageIndex=7",
+   "location": "의료법 시행규칙 제34조 인용부",
+   "source_date": "",
+   "lang": "ko",
+   "note": "검색 결과 스니펫으로 확인. 페이지 직접 열람 못함"
+  },
+  {
+   "ref": "e2",
+   "item": "RG-01",
+   "summary": "의료법 시행규칙 별표 3(의료기관의 종류별 시설기준, 제34조 관련) 표의 한의원 열에 조제실 1('조제실을 두는 경우에만 갖춘다'), 탕전실 1('탕전을 하는 경우에만 갖춘다'), 소독시설 1이 기재되어 있다.",
+   "figure": "각 1",
+   "unit": "개(실)",
+   "evidence_type": "사실",
+   "source_name": "국가법령정보센터 의료법 시행규칙 [별표 3] 파일(2010.1.29 개정본 및 2024.7.24 개정본)",
+   "source_type": "공공·법령",
+   "url": "https://law.go.kr/flDownload.do?gubun=&flSeq=153244925&bylClsCd=110201",
+   "location": "별표 3 표, 한의원 열",
+   "source_date": "2024-07",
+   "lang": "ko",
+   "note": "검색 스니펫의 표 텍스트가 셀 단위로 쪼개져 있어 열 대응은 검색 요약에 의존. 2010년 개정본 파일: https://www.law.go.kr/flDownload.do?gubun=&flSeq=43801579. 의무기록실은 한의원 열에서 확인되지 않음"
+  },
+  {
+   "ref": "e3",
+   "item": "RG-01",
+   "summary": "별표 3의 비고(그 밖의 시설)에서 '탕전실, 의무기록실, 급식시설, 세탁처리시설 및 적출물소각시설은 의료기관이 공동으로 사용할 수 있다', '탕전실은 의료기관에서 분리하여 따로 설치할 수 있다'고 규정한다. 2026년 법령해석 자료는 이를 별표 3 제20호가목으로 인용한다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "국가법령정보센터 의료법 시행규칙 [별표 3]; 구리시보건소 공지",
+   "source_type": "공공·법령",
+   "url": "https://www.law.go.kr/flDownload.do?gubun=&flSeq=43801579",
+   "location": "별표 3 비고(제20호가목으로 인용됨)",
+   "source_date": "2010-01",
+   "lang": "ko",
+   "note": "구리시보건소 공지: https://www.guri.go.kr/health/selectBbsNttView.do?key=1327&bbsNo=121&nttNo=76766&searchCnd=all&pageIndex=87"
+  },
+  {
+   "ref": "e4",
+   "item": "RG-01",
+   "summary": "별표 4(시설규격) 관련 문구: '조제실에는 개봉된 한약재를 보관할 수 있는 한약장 또는 기계·장치와 한약을 조제할 수 있는 시설을 두어야 한다', '탕전실에는 조제실, 한약재 보관시설, 작업실, 그 밖에 탕전에 필요한 시설을 갖추어야 한다. 다만, 의료기관 내에 조제실 및 한약재 보관시설을 구비하고 있는 경우에는 이를 충족한 것으로 본다.' 탕전실 규격은 2008년 개정 때 신설된 것으로 안내된다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "구리시보건소 공지사항(의료법 시행규칙 개정 안내)",
+   "source_type": "공공·법령",
+   "url": "https://www.guri.go.kr/health/selectBbsNttView.do?key=1327&bbsNo=121&nttNo=76766&searchCnd=all&pageIndex=87",
+   "location": "별표 4 탕전실·조제실 규격 인용부",
+   "source_date": "2008",
+   "lang": "ko",
+   "note": "2008년 개정 시점 안내 자료. 현행 별표 4 원문과 대조 못함(law.go.kr 열람 불가)"
+  },
+  {
+   "ref": "e5",
+   "item": "RG-01",
+   "summary": "학술논문은 의료법 및 시행규칙에 서술된 시설기준·규격이 의약품으로서 조제된 한약의 안전성·품질을 보장하기에 다소 부족하고, 환기·실내공기 세부규정은 명시되어 있지 않다고 서술한다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "의견",
+   "source_name": "koreascience 게재 한의학 논문(2017)",
+   "source_type": "학술",
+   "url": "https://koreascience.kr/article/JAKO201722647666776.pdf",
+   "location": "본문(시설기준 검토부)",
+   "source_date": "2017",
+   "lang": "ko",
+   "note": "2023년 논문(https://koreascience.kr/article/JAKO202334555908926.pdf)도 별표 4 탕전실 지침이 미흡하다고 서술"
+  },
+  {
+   "ref": "e6",
+   "item": "RG-01",
+   "summary": "법제처는 2026년 9월 3일 회신한 법령해석에서, 약국을 개설한 한약사가 의료법 시행규칙 별표 3 제20호가목에 따라 공동사용 가능하도록 설치된 의료기관 탕전실을 이용해 조제할 수 없다는 취지로 해석했다고 보도되었다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "데일리메디 「약국 개설 한약사, 의료기관 탕전실 이용 불가」",
+   "source_type": "언론",
+   "url": "https://www.dailymedi.com/news/news_view.php?wr_id=940259",
+   "location": "기사 본문",
+   "source_date": "2026-09",
+   "lang": "ko",
+   "note": "법령해석 원문: https://www.law.go.kr/LSW/expcInfoP.do?expcSeq=343647 (열람 불가). 안건번호가 검색 요약마다 26-0573, 26-0409로 다르게 나옴"
+  },
+  {
+   "ref": "e7",
+   "item": "RG-02",
+   "summary": "의료법 시행규칙 제39조의3(의약품 및 일회용 의료기기의 사용 기준, 법 제36조제8호)은 '변질ㆍ오염ㆍ손상되었거나 유효기한ㆍ사용기한이 지난 의약품을 진열하거나 사용하지 말 것'을 규정한다. 제39조의2는 법 제36조제7호의 위생관리 기준(처치 기구 소독 등)이다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "국가법령정보센터 의료법 시행규칙 본문",
+   "source_type": "공공·법령",
+   "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9D%98%EB%A3%8C%EB%B2%95%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+   "location": "제39조의3 제1호, 제39조의2",
+   "source_date": "2025",
+   "lang": "ko",
+   "note": "검색 스니펫으로 확인. 의원의 보관 온도·장소를 정한 법령 조문은 이번 검색에서 확인 못함"
+  },
+  {
+   "ref": "e8",
+   "item": "RG-02",
+   "summary": "한국병원약사회 '의료기관 내 개봉 의약품 관리 지침'은 개봉 의약품 보관 조건으로 온도 25℃ 이하(냉장 필요 약은 2~8℃), 습도 보통 60% 이하, 차광 필요 약은 차광을 제시하고, 개봉 의약품에 약품명·함량·유효기간을 명시하며 개봉 후 사용가능기간(BUD)은 원래 유효기간을 넘을 수 없다고 한다.",
+   "figure": "25℃ 이하; 2~8℃; 습도 60% 이하",
+   "unit": "℃, %",
+   "evidence_type": "사실",
+   "source_name": "한국병원약사회 질향상위원회 「의료기관 내 개봉 의약품 관리 지침」",
+   "source_type": "업계 보고서",
+   "url": "https://pds.dailypharm.com/pds/5358.pdf",
+   "location": "보관 조건·BUD 항목",
+   "source_date": "2019-10",
+   "lang": "ko",
+   "note": "협회 지침(법적 구속력 있는 기준 아님)"
+  },
+  {
+   "ref": "e9",
+   "item": "RG-02",
+   "summary": "의료기관평가인증원 3주기 급성기병원 인증기준(2018년 발표)은 냉장보관이 필요한 주의 의약품의 범위·보관방법 규정을 신설하고, 보관온도 적합성(2~8℃), 적정온도 유지 모니터링, 정전 등 대처방법을 평가 대상으로 넣었다고 보도되었다.",
+   "figure": "2~8",
+   "unit": "℃",
+   "evidence_type": "사실",
+   "source_name": "데일리팜 「병원평가인증에 조제·투약 등 약제관리 대폭 강화」",
+   "source_type": "언론",
+   "url": "https://www.dailypharm.com/user/news/84331",
+   "location": "기사 본문",
+   "source_date": "2018",
+   "lang": "ko",
+   "note": "병원급 대상 인증기준. 의원급 인증기준 원문은 찾지 못함"
+  },
+  {
+   "ref": "e10",
+   "item": "RG-02",
+   "summary": "보건복지부 안내에 따르면 급성기병원 인증은 4주기(2023~2026년)로 운영되며 의약품관리는 '환자진료체계' 영역에 속한다.",
+   "figure": "2023~2026",
+   "unit": "년",
+   "evidence_type": "사실",
+   "source_name": "보건복지부 의료기관 인증제도 안내",
+   "source_type": "공공·법령",
+   "url": "https://www.mohw.go.kr/menu.es?mid=a10702030200",
+   "location": "인증기준 체계 안내",
+   "source_date": "",
+   "lang": "ko",
+   "note": "2026년 1월 보도(https://www.kukinews.com/article/view/kuk202601020304)는 인증원이 인증기준 운영 방식을 개편 중이라고 전함"
+  },
+  {
+   "ref": "e11",
+   "item": "RG-03",
+   "summary": "보도에 따르면 의료법 시행규칙 제39조의3을 근거로 한의원·한방병원은 중금속·잔류농약 검사를 포함한 품질관리기준을 충족한 규격품 한약재를 사용해야 한다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "데일리팜 「한방 의료기관 원외탕전실, 올해 9월부터 인증제 도입」",
+   "source_type": "언론",
+   "url": "https://www.dailypharm.com/user/news/86696",
+   "location": "기사 본문",
+   "source_date": "2018",
+   "lang": "ko",
+   "note": "기사 설명. 제39조의3 현행 조문 원문과 대조 못함"
+  },
+  {
+   "ref": "e12",
+   "item": "RG-03",
+   "summary": "2007년 의료법 시행규칙 일부개정령(안)에는 한방병원 또는 한의원 개설자가 한약재를 구입하거나 한약·한약제제를 직접 조제하는 경우 약사법 시행규칙상 규격품을 사용하도록 하는 내용이 담겼다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "의료법시행규칙 일부개정령(최종, 070126) 첨부 문서",
+   "source_type": "공공·법령",
+   "url": "https://khna.or.kr/bbs/data/file/news/data_news_%EC%9D%98%EB%A3%8C%EB%B2%95%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99_%EC%9D%BC%EB%B6%80%EA%B0%9C%EC%A0%95%EB%A0%B9%28%EC%B5%9C%EC%A2%85%2C_070126%29.hwp",
+   "location": "개정 이유·주요 내용",
+   "source_date": "2007-01",
+   "lang": "ko",
+   "note": "개정안 단계 자료(협회 게시 hwp). 확정 조문 여부 별도 확인 필요"
+  },
+  {
+   "ref": "e13",
+   "item": "RG-03",
+   "summary": "원외탕전실 평가인증은 '일반한약 조제 원외탕전실 인증'과 '약침조제 원외탕전실 인증'으로 나뉘며, 대상은 의료법령에 따라 설치된 한방의료기관 원외탕전실이다. 인터뷰·서류 검토·현장 관찰로 평가하고 정규항목을 모두 충족해야 인증되며 권장항목은 현재 자율이다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "한국한의약진흥원 「원외탕전실 평가인증 자주 묻는 질문(FAQ)」",
+   "source_type": "공공·법령",
+   "url": "https://nikom.or.kr/board/boardFile/download/106/566373/36144.do",
+   "location": "FAQ 본문",
+   "source_date": "2025-08",
+   "lang": "ko",
+   "note": ""
+  },
+  {
+   "ref": "e14",
+   "item": "RG-03",
+   "summary": "원외탕전실 2주기 인증기준에서 '약침조제 원외탕전실'은 9개 영역 168개 조사항목, '일반한약조제 원외탕전실'은 9개 영역 84개 조사항목이며, 소규모 원외탕전실 기준은 56개 항목이다.",
+   "figure": "168; 84; 56",
+   "unit": "조사항목",
+   "evidence_type": "사실",
+   "source_name": "보건복지부 보도자료 「원외탕전실 2주기 인증기준 마련」, 「한약 조제 소규모 원외탕전실 최초 인증」",
+   "source_type": "공공·법령",
+   "url": "https://mohw.go.kr/board.es?act=view&bid=0027&list_no=371676&mid=a10503010100",
+   "location": "보도자료 본문",
+   "source_date": "2022",
+   "lang": "ko",
+   "note": "소규모 인증 보도자료: https://mohw.go.kr/board.es?act=view&bid=0027&cg_code=&list_no=375714&mid=a10503010100&tag=. 시점은 보도자료 번호로 추정한 것"
+  },
+  {
+   "ref": "e15",
+   "item": "RG-03",
+   "summary": "원외탕전실 인증 유효기간은 3년에서 인증주기(4년)에 맞춰 4년으로 바뀌었고, 인증 후 매년 자체점검과 중간 현장평가를 한다.",
+   "figure": "4",
+   "unit": "년",
+   "evidence_type": "사실",
+   "source_name": "데일리팜 「원외탕전실 새 평가인증 9월부터 시행…유효기간 4년」",
+   "source_type": "언론",
+   "url": "https://dailypharm.com/user/news/39470",
+   "location": "기사 본문",
+   "source_date": "",
+   "lang": "ko",
+   "note": "격년 중간평가 관련 보도: https://dailymedi.com/news/news_view.php?wr_id=935031"
+  },
+  {
+   "ref": "e16",
+   "item": "RG-03",
+   "summary": "2019년 연구는 약침이 무균제이므로 약침 인증기준이 KGMP에 준하는 항목(청정구역 설정·환경관리, 멸균 처리공정 등)으로 구성되며 218개 기준항목(정규 165, 권장 53)이라고 정리했다.",
+   "figure": "218(정규 165, 권장 53)",
+   "unit": "기준항목",
+   "evidence_type": "사실",
+   "source_name": "대한한의학방제학회지 「탕전실의 조제 관리 및 운영 기준에 대한 연구」 27(1):31~44",
+   "source_type": "학술",
+   "url": "https://koreascience.kr/article/JAKO201913747259026.pdf",
+   "location": "본문",
+   "source_date": "2019",
+   "lang": "ko",
+   "note": "2주기 기준(168개)과 항목 수가 다름. 연구 시점 기준"
+  },
+  {
+   "ref": "e17",
+   "item": "RG-03",
+   "summary": "2026년 3주기 기준 개편 보도: 원외탕전실 용어를 '공동이용탕전실'로 바꾸고, 약침 무균성 보증 중요 장비(조제용수, 멸균기·청정증기, 공기조화시스템)의 설치·운전 적격성 평가 외에 성능적격성 평가(PQ)를 신설하며 약침 완제품 관리 세부 조치를 추가했다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "메디칼타임즈 「원외탕전실→공동이용탕전실 명칭 변경…평가인증 개선」",
+   "source_type": "언론",
+   "url": "https://www.medicaltimes.com/Mobile/News/NewsView.html?ID=1166130",
+   "location": "기사 본문",
+   "source_date": "2026-03",
+   "lang": "ko",
+   "note": "적용 기간은 2029년까지로 예정이라는 검색 요약 있음(원문 미확인)"
+  },
+  {
+   "ref": "e18",
+   "item": "RG-03",
+   "summary": "2026년 국정감사에서 약침 편법 판매와 원외탕전실 부실 문제가 제기되었고, 보건복지부 장관이 개혁안 마련 입장을 밝혔다고 보도되었다(인증 의무화, 공동사용 한의원 수 제한 등 거론).",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "데일리팜 「[국감] 정은경 \"약침 편법 판매·원탕실 부실, 개혁안 마련\"」",
+   "source_type": "언론",
+   "url": "https://m.dailypharm.com/user/news/343859",
+   "location": "기사 본문",
+   "source_date": "2026-10",
+   "lang": "ko",
+   "note": "현재 원외탕전실 인증은 의무가 아닌 것으로 보도됨. 개선안 확정 여부 미확인"
+  },
+  {
+   "ref": "e19",
+   "item": "RG-03",
+   "summary": "2023년 논문은 보건복지부가 2018년부터 원외탕전실 평가인증제를 시행하고 있으며 한국한의약진흥원이 현장평가로 인증 여부를 결정한다고 서술한다.",
+   "figure": "2018",
+   "unit": "년",
+   "evidence_type": "사실",
+   "source_name": "koreascience 게재 논문(2023)",
+   "source_type": "학술",
+   "url": "https://koreascience.kr/article/JAKO202334555908926.pdf",
+   "location": "13쪽 전후",
+   "source_date": "2023",
+   "lang": "ko",
+   "note": ""
+  },
+  {
+   "ref": "e20",
+   "item": "RG-05",
+   "summary": "2003년 마약류관리법 시행규칙 개정 입법예고 보도: 시행규칙 제26조제4항에 '향정약은 잠금장치가 설치된 장소에 보관할 것'을 명시하고, 잠금장치 보관의무 불이행 시 1차 15일, 2차 1월 취급업무정지 처분을 두도록 했다.",
+   "figure": "1차 15일; 2차 1월",
+   "unit": "취급업무정지 기간",
+   "evidence_type": "사실",
+   "source_name": "데일리팜 마약류관리법 시행규칙 개정 관련 기사",
+   "source_type": "언론",
+   "url": "https://m.dailypharm.com/user/news/284863",
+   "location": "기사 본문",
+   "source_date": "2003",
+   "lang": "ko",
+   "note": "2003년 자료로 현행 조문과 다를 수 있음. 검색 결과의 두 기사(284863, 283242 「향정약 손실율 0.2%-내달 26일부터」) 중 어느 쪽 문구인지 검색 요약만으로 구분되지 않음. 현행 제26조의 '이중 잠금장치'·'철제금고' 문구는 검색 결과에서 확인 못함"
+  },
+  {
+   "ref": "e21",
+   "item": "RG-05",
+   "summary": "2003년 규제개혁위원회 의결 보도: 향정약 취급자는 저장시설에 도난경보장치 등을 설치·운영해야 하고, 향정약 취급 약사는 저장시설에 잠금장치를 설치·운영하는 등 마약류 도난·불법유출 방지 방안을 강구해야 한다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "데일리팜 「향정약 손실율 0.2%-내달 26일부터」",
+   "source_type": "언론",
+   "url": "https://m.dailypharm.com/user/news/283242",
+   "location": "기사 본문",
+   "source_date": "2003",
+   "lang": "ko",
+   "note": "위 기사와의 대응 관계는 검색 요약 기준. 현행 기준과 대조 필요"
+  },
+  {
+   "ref": "e22",
+   "item": "RG-05",
+   "summary": "군산시 안내문: 의료용 마약류 저장시설은 주 1회 이상 점검하고 점검부를 작성·비치하여 2년간 보존해야 한다.",
+   "figure": "주 1회 이상; 2년",
+   "unit": "점검 주기; 보존 기간",
+   "evidence_type": "사실",
+   "source_name": "군산시 의료용 마약류 취급 안내문(첨부파일)",
+   "source_type": "공공·법령",
+   "url": "https://www.gunsan.go.kr/_cms/board/eFileDownload/161/9832987/7d056aa6395cc7b55f555576194d86a4",
+   "location": "저장시설 점검 항목",
+   "source_date": "",
+   "lang": "ko",
+   "note": "지자체 안내 자료. 근거 조문 번호는 검색 요약에 없음"
+  },
+  {
+   "ref": "e23",
+   "item": "RG-05",
+   "summary": "식약처 점검 보도: 의료용 마약류 취급 병의원 기획점검에서 취급보고 이행 여부, 사용량과 재고량 일치, 보관 적정성을 점검하며, 2024년에는 저장시설 기준 준수와 점검부 기록 여부도 점검 항목에 들어갔다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "데일리팜 「오늘부터 의료용 마약류 불법취급 병의원 기획점검」",
+   "source_type": "언론",
+   "url": "https://dailypharm.com/user/news/2973",
+   "location": "기사 본문",
+   "source_date": "2024~2025",
+   "lang": "ko",
+   "note": "도난·분실 병의원·약국 68곳 현장점검 보도(https://dailypharm.com/user/news/19602)도 검색됨. 두 기사 시점(2024-02, 2025-08)과 문구 대응은 검색 요약 기준"
+  },
+  {
+   "ref": "e24",
+   "item": "RG-05",
+   "summary": "식약처는 2026년 10월 마약류관리법 시행규칙 일부개정령안을 입법예고했으며 수수료 신설, 사고마약류 보고기간, 의사 자기 투약 제한 범위 등을 다룬다. 의견 제출 기한은 2026년 11월 17일이다.",
+   "figure": "2026-11-17",
+   "unit": "의견 제출 기한",
+   "evidence_type": "사실",
+   "source_name": "국민참여입법센터 입법예고(마약류 관리에 관한 법률 시행규칙 일부개정령안)",
+   "source_type": "공공·법령",
+   "url": "https://opinion.lawmaking.go.kr/gcom/ogLmPp/88958",
+   "location": "입법예고 본문",
+   "source_date": "2026-10",
+   "lang": "ko",
+   "note": "저장시설 잠금장치 조항은 개정 대상에 포함되지 않은 것으로 검색 요약에 나옴"
+  },
+  {
+   "ref": "e25",
+   "item": "RG-05",
+   "summary": "2026년 6월 보도: 병·의원 폐업 후 발견된 마약류도 양도 또는 폐기 후 마약류통합관리시스템(NIMS)에 보고해야 하며, 자격 상실자에게도 직접 보고 의무가 부여되었다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "데일리메디 「식약처, 병·의원 폐업 후 발견된 마약류도 추적」",
+   "source_type": "언론",
+   "url": "https://dailymedi.com/news/news_view.php?wr_id=937221",
+   "location": "기사 본문",
+   "source_date": "2026-06",
+   "lang": "ko",
+   "note": "시행일 등 세부 내용은 검색 요약에 없음"
+  },
+  {
+   "ref": "e26",
+   "item": "LG-10",
+   "summary": "군산시 안내문: 의료용 마약류를 구입·투약·폐기·양도·양수하면 마약류통합관리시스템(NIMS)에 제품명, 수량, 재고량 등을 법정 기한 안에 보고해야 하며 근거는 「마약류 관리에 관한 법률」 제11조·제32조이다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "군산시 의료용 마약류 취급 안내문(첨부파일)",
+   "source_type": "공공·법령",
+   "url": "https://www.gunsan.go.kr/_cms/board/eFileDownload/161/9832987/7d056aa6395cc7b55f555576194d86a4",
+   "location": "취급보고 항목",
+   "source_date": "",
+   "lang": "ko",
+   "note": "RG-05 검색 중 확보. 의원에서 흔히 쓰는 마약류·향정 해당 품목 목록은 검색하지 못함. 식약처 NIMS 회원가입 안내: https://www.mfds.go.kr/brd/m_857/view.do?seq=40834. 보고 기한은 중점관리품목(마약)과 일반관리품목(향정)이 다를 수 있다는 약국 대상 보도(https://m.dailypharm.com/user/news/72946)가 있음"
+  },
+  {
+   "ref": "e27",
+   "item": "LG-09",
+   "summary": "군산시 '백신 보관 및 관리 가이드라인'은 백신 보관 온도를 냉장 2~8℃(평균 5℃)로 제시하고, 디지털 온도제어·자동 기록·알람 기능이 있는 의약품 보관 전용 냉장고 사용과 다른 물품 동시 보관 금지를 권장하며, 온도 기록은 최소 5년 보관하도록 바뀌었다고 안내한다. 온도 이탈 시 책임자 즉시 보고, 사용 금지 표시, 이탈 시간·온도·경위·영향 품목 기록을 요구한다.",
+   "figure": "2~8(평균 5); 5",
+   "unit": "℃; 년(온도기록 보관)",
+   "evidence_type": "사실",
+   "source_name": "군산시 「백신 보관 및 관리 가이드라인」(첨부파일)",
+   "source_type": "공공·법령",
+   "url": "https://www.gunsan.go.kr/_cms/board/eFileDownload/155/6736362/d7e8f44b87a0ef47822d3e6686d6ac4b",
+   "location": "보관 온도·장비·온도 이탈 조치 항목",
+   "source_date": "",
+   "lang": "ko",
+   "note": "RG-02 검색 중 확보. 지자체 자료이며 질병관리청 원 지침과 대조 못함. 보톡스·필러 등 제품별 보관 온도는 검색하지 못함"
+  },
+  {
+   "ref": "e28",
+   "item": "RG-03",
+   "summary": "보건복지부는 일반한약 조제 소규모 원외탕전실 1개소를 최초로 인증했다고 발표했다.",
+   "figure": "1",
+   "unit": "개소",
+   "evidence_type": "사실",
+   "source_name": "메디컬월드뉴스 「보건복지부, 일반한약 조제 소규모 원외탕전실 1개소 최초 인증」; 보건복지부 보도자료",
+   "source_type": "언론",
+   "url": "https://www.medicalworldnews.co.kr/m/view.php?idx=1510954857",
+   "location": "기사 본문",
+   "source_date": "",
+   "lang": "ko",
+   "note": "보도자료: https://mohw.go.kr/board.es?act=view&bid=0027&cg_code=&list_no=375714&mid=a10503010100&tag=. 기관명·시점은 검색 요약에 없음"
+  }
+ ],
+ "not_found": [
+  {
+   "item": "RG-01",
+   "queries": [
+    "의료법 시행규칙 별표 4 의료기관의 시설기준 및 규격 한의원 탕전실",
+    "한의원 개설 시설기준 약제실 탕전실 의료법 시행규칙 별표3",
+    "\"한의원\" \"탕전실\" \"탕전을 하는 경우에만\" 시설기준 별표",
+    "의료법 시행규칙 별표4 탕전실 \"조제실과 분리\" 환기시설 \"작업대\"",
+    "한의원 개원 시설기준 진료실 조제실 탕전실 소독시설 의무기록실 별표4 탕전실 규격 한약재 보관시설"
+   ],
+   "note": "부분 수집. 현행 별표 4의 한의원 진료실·조제실 면적·구조 요건 원문과 별표 3 현행본 전체 문구는 확인 못함(law.go.kr WebFetch 불가, 검색 스니펫만 확인)"
+  },
+  {
+   "item": "RG-02",
+   "queries": [
+    "의료기관 의약품 보관 기준 의료법 제36조 시행규칙 제39조의2 변질 유효기한 경과 의약품 보관 금지",
+    "의원 의약품 보관 냉장고 온도 기록 유효기간 관리 의료기관 인증기준 약품 관리",
+    "의료기관평가인증원 인증기준 의약품 보관 관리 고위험 의약품 냉장 의약품 온도 모니터링 조사항목",
+    "의약품 등의 안전에 관한 규칙 의약품 저장 기준 \"용기나 포장에 적힌 저장방법\" 의료기관 의약품 보관"
+   ],
+   "note": "부분 수집. 의원 의약품 보관 장소·온도·기록을 직접 정한 법령 조문, 의원급 인증기준 원문, 약사법상 의료기관 보관 기준은 확인 못함"
+  },
+  {
+   "item": "RG-03",
+   "queries": [
+    "의료법 시행규칙 제39조의3 한약재 규격품 사용 한의원 \"규격품\" 의무 조문",
+    "원외탕전실 평가인증 기준 한국한의약진흥원 인증 항목 약침 조제 무균 시설",
+    "약침 조제 보관 기준 한의원 원내 약침 조제 규정 탕전실 약침 무균 시설 법령 공동이용탕전실 명칭 변경"
+   ],
+   "note": "부분 수집. 한의원 원내 약침 조제·보관 기준을 직접 정한 조문과 제39조의3 현행 원문은 확인 못함"
+  },
+  {
+   "item": "RG-05",
+   "queries": [
+    "마약류 관리에 관한 법률 시행규칙 제26조 저장시설 \"이중으로 잠금장치\" 철제금고 향정신성의약품 잠금장치",
+    "마약류 취급 의료기관 의무 마약류통합관리시스템 보고 기한 저장시설 점검 식약처 안내 의원"
+   ],
+   "note": "부분 수집. 현행 시행규칙 제26조 원문(마약 이중잠금 철제금고 등 문구)은 확인 못함. 세 번째 검색 시도에서 세션 공유 WebSearch 한도(200회)가 소진되어 중단"
+  },
+  {
+   "item": "RG-09",
+   "queries": [],
+   "note": "검색 미실시: 세션 공유 WebSearch 한도 소진. 확인할 출처 후보: 국가기술표준원 전기용품 및 생활용품 안전관리법 대상 품목, 국립전파연구원 방송통신기자재등의 적합성평가에 관한 고시, KTL·KTC·KTR 등 시험기관 안내"
+  },
+  {
+   "item": "RG-19",
+   "queries": [],
+   "note": "검색 미실시: 세션 공유 WebSearch 한도 소진. 확인할 출처 후보: 식약처 의료기기 품목 및 품목별 등급에 관한 규정, 의료기기 해당 여부 질의 사례, FDA 21 CFR 880(병원 장비)·Product Classification DB"
+  },
+  {
+   "item": "LG-06",
+   "queries": [],
+   "note": "검색 미실시: 세션 공유 WebSearch 한도 소진. 확인할 출처 후보: 심평원 의약품관리종합정보센터 일련번호 보고, 의료기기정보기술지원센터 UDI·공급내역 보고"
+  },
+  {
+   "item": "LG-09",
+   "queries": [],
+   "note": "전용 검색 미실시(세션 공유 WebSearch 한도 소진). RG-02 검색 중 걸린 지자체 백신 보관 가이드라인 1건만 기록. 질병관리청 지침 원문, 보톡스·필러·주사제 제품 설명서 보관 온도는 미확인"
+  },
+  {
+   "item": "LG-10",
+   "queries": [],
+   "note": "전용 검색 미실시(세션 공유 WebSearch 한도 소진). RG-05 검색 중 걸린 NIMS 보고 의무 자료 1건만 기록. 의원에서 흔히 쓰는 마약류·향정 해당 품목(마취·진정제, 식욕억제제 등) 목록은 미확인"
+  },
+  {
+   "item": "MK-07",
+   "queries": [],
+   "note": "검색 미실시: 세션 공유 WebSearch 한도 소진. 확인할 출처 후보: 의료법 제33조제8항(1인 1개소), 헌법재판소 2019년 1인 1개소 합헌 결정, 대법원 네트워크 병원 요양급여 환수 관련 판결, MSO 관련 법령해석·보도"
+  },
+  {
+   "item": "TE-N08",
+   "queries": [],
+   "note": "검색 미실시: 세션 공유 WebSearch 한도 소진. tech_cards에 빈 카드 1장만 만듦. 확인할 출처 후보: KTL·KTC·KTR 공개 수수료표, 국립전파연구원 적합성평가 수수료, 시험기관 소요기간 안내"
+  }
+ ],
+ "tech_cards": [
+  {
+   "item": "TE-N08",
+   "기능": "",
+   "작동 원리": "",
+   "대표 제품·공급사": "",
+   "용량·처리량": "",
+   "크기·설치 조건": "",
+   "다룰 수 있는 품목": "",
+   "적용 사례": "",
+   "연동 방식": "",
+   "안전·인증": "",
+   "위생": "",
+   "유지보수": "",
+   "가격": "",
+   "리드타임": "",
+   "알려진 문제": "",
+   "evidence_refs": []
+  }
+ ],
+ "players": [
+  {
+   "name": "법제처(국가법령정보센터·국민참여입법센터)",
+   "country": "KR",
+   "category": "PC24",
+   "product": "법령 원문·별표 제공, 법령해석, 입법예고 게시",
+   "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9D%98%EB%A3%8C%EB%B2%95%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99",
+   "medical_reference": "",
+   "api": "",
+   "note": "이 세션에서 law.go.kr WebFetch 불가(검색 스니펫만 확인)",
+   "evidence_refs": [
+    "e1",
+    "e2",
+    "e3",
+    "e6",
+    "e7",
+    "e24"
+   ]
+  },
+  {
+   "name": "보건복지부",
+   "country": "KR",
+   "category": "PC24",
+   "product": "의료법 소관, 의료기관 인증제도·원외탕전실 평가인증 제도 운영",
+   "url": "https://www.mohw.go.kr/menu.es?mid=a10702030200",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e10",
+    "e14",
+    "e18",
+    "e28"
+   ]
+  },
+  {
+   "name": "한국한의약진흥원",
+   "country": "KR",
+   "category": "PC24",
+   "product": "원외탕전실(공동이용탕전실) 평가인증 현장평가·운영",
+   "url": "https://nikom.or.kr/board/boardFile/download/106/566373/36144.do",
+   "medical_reference": "",
+   "api": "",
+   "note": "URL은 FAQ 첨부파일 주소",
+   "evidence_refs": [
+    "e13",
+    "e19"
+   ]
+  },
+  {
+   "name": "의료기관평가인증원",
+   "country": "KR",
+   "category": "PC24",
+   "product": "의료기관 인증(급성기병원 등) 기준·조사",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "홈페이지 URL은 검색 결과 링크로 확인하지 못해 비움",
+   "evidence_refs": [
+    "e9",
+    "e10"
+   ]
+  },
+  {
+   "name": "한국병원약사회",
+   "country": "KR",
+   "category": "PC24",
+   "product": "「의료기관 내 개봉 의약품 관리 지침」(2019.10, 질향상위원회)",
+   "url": "https://pds.dailypharm.com/pds/5358.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "URL은 지침 PDF(데일리팜 자료실) 주소",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "name": "식품의약품안전처",
+   "country": "KR",
+   "category": "PC24",
+   "product": "마약류관리법 소관, 마약류통합관리시스템(NIMS) 운영·점검, 시행규칙 개정 입법예고",
+   "url": "https://www.mfds.go.kr/brd/m_857/view.do?seq=40834",
+   "medical_reference": "",
+   "api": "",
+   "note": "URL은 NIMS 회원가입 안내 게시물",
+   "evidence_refs": [
+    "e23",
+    "e24",
+    "e25",
+    "e26"
+   ]
+  },
+  {
+   "name": "마약류통합정보관리센터(NIMS)",
+   "country": "KR",
+   "category": "PC24",
+   "product": "마약류 취급보고 시스템·상담",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약에 상담번호 1670-6721이 나왔으나 시스템 URL은 검색 결과 링크로 확인하지 못함",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "name": "구리시보건소",
+   "country": "KR",
+   "category": "PC24",
+   "product": "의료법 시행규칙 시설기준 개정 안내 공지",
+   "url": "https://www.guri.go.kr/health/selectBbsNttView.do?key=1327&bbsNo=121&nttNo=76766&searchCnd=all&pageIndex=87",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e3",
+    "e4"
+   ]
+  },
+  {
+   "name": "군산시(보건소)",
+   "country": "KR",
+   "category": "PC24",
+   "product": "의료용 마약류 취급 안내문, 백신 보관 및 관리 가이드라인 게시",
+   "url": "https://www.gunsan.go.kr/_cms/board/eFileDownload/155/6736362/d7e8f44b87a0ef47822d3e6686d6ac4b",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e22",
+    "e26",
+    "e27"
+   ]
+  },
+  {
+   "name": "대한한의학방제학회",
+   "country": "KR",
+   "category": "PC24",
+   "product": "대한한의학방제학회지(탕전실 조제 관리·운영 기준 연구 게재)",
+   "url": "https://koreascience.kr/article/JAKO201913747259026.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "URL은 게재 논문 주소",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "한성쇼케이스",
+   "country": "KR",
+   "category": "PC05",
+   "product": "약국·의약품 냉장고(블로그에서 KGSP 인증·가격 안내)",
+   "url": "https://blog.hansungshowcase.kr/yakguknaetjatgo-2026nyeon-gumae-gaideu-gagyeok-kgsp-injeut-silsu-top-3",
+   "medical_reference": "",
+   "api": "",
+   "note": "RG-02 검색 결과에 제목만 노출. 내용은 확인하지 못함",
+   "evidence_refs": []
+  },
+  {
+   "name": "medinterior.com(병원 인테리어 블로그 운영사)",
+   "country": "KR",
+   "category": "PC20",
+   "product": "의료법 시행규칙 의료기관 시설기준·공간별 규격 정리 글",
+   "url": "https://medinterior.com/%EC%9D%98%EB%A3%8C%EB%B2%95-%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99-%EC%9D%98%EB%A3%8C%EA%B8%B0%EA%B4%80-%EC%8B%9C%EC%84%A4%EA%B8%B0%EC%A4%80/",
+   "medical_reference": "",
+   "api": "",
+   "note": "회사명·업종은 도메인과 글 제목으로만 확인. 카테고리 배정은 잠정",
+   "evidence_refs": []
+  }
+ ],
+ "cases": [
+  {
+   "item": "RG-03",
+   "where": "국내 소규모 원외탕전실 1개소(기관명 미확인)",
+   "what": "일반한약 조제 소규모 원외탕전실 평가인증(56개 항목 기준)",
+   "period": "최초 인증 보도 시점~(연도 미확인)",
+   "status": "불명",
+   "detail": "보건복지부가 소규모 원외탕전실 인증 기준으로 1개소를 처음 인증했다고 발표. 기관명, 이후 유지 여부는 확인 못함",
+   "evidence_refs": [
+    "e28",
+    "e14"
+   ]
+  }
+ ],
+ "collection_notes": [
+  "WebFetch로 www.law.go.kr, www.nhis.or.kr를 열 수 없었다(DNS 미해결, 세션 네트워크 허용 목록 밖). 법령·별표 문구는 모두 검색 결과 스니펫으로만 확인했다. 이후 다른 사이트 WebFetch는 시도하지 않았다.",
+  "RG-05 세 번째 검색에서 세션 공유 WebSearch 한도(턴당 200회, 모든 에이전트 공유)가 소진되어 검색이 중단됐다. RG-09, RG-19, LG-06, MK-07, TE-N08은 검색하지 못했고, LG-09·LG-10은 다른 항목 검색 중 걸린 자료 1건씩만 있다. 재실행 필요.",
+  "법제처 2026-09-03 회신 탕전실 이용 법령해석의 안건번호가 검색 요약마다 26-0573, 26-0409로 다르게 나온다(law.go.kr expcSeq 343647, 343639 두 건이 검색됨).",
+  "의료법 시행규칙 제39조의3이 '변질·유효기한 경과 의약품 진열·사용 금지'(e7)와 '규격품 한약재 사용'(e11) 양쪽의 근거로 인용된다. 같은 조의 다른 호일 수 있으나 원문 대조를 못했다.",
+  "원외탕전실 약침 인증기준 항목 수가 2019년 연구(218개: 정규 165, 권장 53)와 2주기 보도자료(168개 조사항목)에서 다르다. 기준 개정 시점 차이로 보인다.",
+  "원외탕전실 명칭이 2026년 3주기 개편 보도에서 '공동이용탕전실'로 바뀌어 나온다. 이후 검색 시 두 용어를 모두 써야 한다.",
+  "마약류 저장시설 기준은 2003년 개정 보도만 확인됐고 현행 시행규칙 제26조 원문의 잠금장치·금고 문구는 확인하지 못했다.",
+  "온도기록 '최소 5년 보관'은 군산시 백신 가이드라인 1건에만 나온다. 질병관리청 원 지침과 대조 필요.",
+  "더 훑을 출처: law.go.kr 의료법 시행규칙 별표 3·4 현행본과 마약류관리법 시행규칙 제26조, nikom.or.kr 공동이용탕전실 3주기 인증기준 원문, koiha.or.kr 의원급 인증기준, 질병관리청 백신 보관·수송 가이드라인, 식약처 의료기기 품목분류 고시, 의료기기정보기술지원센터 UDI, 심평원 의약품관리종합정보센터, KTL·KTC·KTR·국립전파연구원 수수료표.",
+  "추가할 만한 조사 질문: 2026년 10월 입법예고된 마약류관리법 시행규칙 개정안(수수료 신설, 사고마약류 보고기간)이 의원 업무에 바꾸는 것; 공동이용탕전실 3주기 기준 적용 일정과 인증 의무화 논의 진행 상황."
+ ]
+}

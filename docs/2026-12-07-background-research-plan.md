@@ -8,6 +8,7 @@
   - `player-db.xlsx` 플레이어·공급사 DB 틀. 카테고리 26개, 시드 95곳. 평가 기준 칸은 비어 있고 R2에서 채운다
   - `evidence-log.xlsx` 근거 기록부와 태그 정의
   - `analysis-log.xlsx` R2부터 쓰는 분석 기록. 빈 가설 로그, 기존 문서의 전제 21개(대조용), 판정 기준
+  - `tech-cards.xlsx` 기술 카드, `case-log.xlsx` 사례 기록, `R1-progress.md` 수집 진행 기록, `raw/` 수집 원자료
 
 ## 0. 원칙
 

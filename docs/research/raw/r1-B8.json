@@ -1,0 +1,1363 @@
+{
+ "batch": "B8",
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "EC-01",
+   "summary": "배민 로봇 자회사 비로보틱스가 서빙로봇 렌탈과 영업배상책임보험이 포함된 안심케어 프로그램을 36개월 약정 월 29만9천원에 제공한다고 보도됨.",
+   "figure": "299000",
+   "unit": "원/월(36개월 약정)",
+   "evidence_type": "사실",
+   "source_name": "CIO Korea",
+   "source_type": "언론",
+   "url": "https://www.cio.com/article/3519368/%EB%B0%B0%EB%AF%BC-%EB%A1%9C%EB%B4%87-%EC%9E%90%ED%9A%8C%EC%82%AC-%EB%B9%84-%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4-%EC%9B%94-29-9%EB%A7%8C%EC%9B%90-%EC%84%9C%EB%B9%99%EB%A1%9C%EB%B4%87-%EC%83%81.html",
+   "location": "기사 본문",
+   "source_date": "",
+   "lang": "ko",
+   "note": "가격 게시 보도. 기사 날짜는 검색 결과에서 확인하지 못함. 본문은 열지 못하고 검색 요약으로 확인"
+  },
+  {
+   "ref": "e2",
+   "item": "EC-01",
+   "summary": "배민 딜리S 렌탈 요금이 36개월 약정 월 34만원 수준이고, 만기 시 300만원을 내면 로봇을 영구 소유할 수 있다고 보도됨.",
+   "figure": "340000; 3000000",
+   "unit": "원/월(36개월); 원(만기 인수가)",
+   "evidence_type": "사실",
+   "source_name": "CEO스코어데일리",
+   "source_type": "언론",
+   "url": "https://ceoscoredaily.com/page/view/2022061309504039318",
+   "location": "기사 본문",
+   "source_date": "2022-06",
+   "lang": "ko",
+   "note": "검색 요약 기준. 같은 검색에서 딜리S 월 45만원 36개월 약정(완납 시 소유) 상품도 언급됨(출처 기사 특정 못함)"
+  },
+  {
+   "ref": "e3",
+   "item": "EC-01",
+   "summary": "2019년 우아한형제들이 서빙로봇 딜리를 월정액 렌탈로 제공한다고 발표했으며, 2년 계약 기준 월 90만원으로 보도됨.",
+   "figure": "900000",
+   "unit": "원/월(2년 계약)",
+   "evidence_type": "사실",
+   "source_name": "와우테일",
+   "source_type": "언론",
+   "url": "https://wowtale.net/2019/11/18/8861/",
+   "location": "기사 본문",
+   "source_date": "2019-11",
+   "lang": "ko",
+   "note": "검색 요약 기준"
+  },
+  {
+   "ref": "e4",
+   "item": "EC-01",
+   "summary": "인건비 부담 비교 기사(‘30만원 vs 200만원’)에서 서빙로봇이 초기에는 월 50~100만원 수준이었으나 월 30만원 내외 상품이 나왔다고 서술됨.",
+   "figure": "500000~1000000; 약 300000",
+   "unit": "원/월",
+   "evidence_type": "사실",
+   "source_name": "지디넷코리아",
+   "source_type": "언론",
+   "url": "https://zdnet.co.kr/view/?no=20230307165036",
+   "location": "기사 본문",
+   "source_date": "2023-03",
+   "lang": "ko",
+   "note": "검색 요약에서 해당 문장의 출처 기사를 명확히 대응시키지 못함. 원문 확인 필요"
+  },
+  {
+   "ref": "e5",
+   "item": "EC-01",
+   "summary": "2025년 3월 기사에서 서빙로봇은 월 30만~60만원을 내는 구독·렌털형이 초기 자본 부담을 줄여 인기라고 서술됨.",
+   "figure": "300000~600000",
+   "unit": "원/월",
+   "evidence_type": "사실",
+   "source_name": "한국경제",
+   "source_type": "언론",
+   "url": "https://www.hankyung.com/article/2025031822811",
+   "location": "기사 본문",
+   "source_date": "2025-03",
+   "lang": "ko",
+   "note": "검색 요약 기준"
+  },
+  {
+   "ref": "e6",
+   "item": "EC-01",
+   "summary": "LG전자가 2024년 7월 로봇 구독 서비스를 시작했고, LG 클로이 서브봇은 3년 계약 월 66만원, 튀봇은 월 140만원으로 보도됨. 대상 공간으로 리테일 매장, 호텔, 병원, 식당이 언급됨.",
+   "figure": "660000; 1400000",
+   "unit": "원/월(3년 계약)",
+   "evidence_type": "사실",
+   "source_name": "CEO스코어데일리",
+   "source_type": "언론",
+   "url": "https://ceoscoredaily.com/page/view/2024070115054093771",
+   "location": "기사 본문",
+   "source_date": "2024-07",
+   "lang": "ko",
+   "note": "LG전자 보도자료(https://lg.co.kr/media/release/27835)는 구독 서비스 시작만 확인, 금액은 언론 보도에서 확인"
+  },
+  {
+   "ref": "e7",
+   "item": "EC-01",
+   "summary": "미국 리셀러 RobotLAB이 Pudu BellaBot을 구매 $14,500부터, RaaS 리스 월 $409부터로 게시함. BellaBot Pro는 $16,000부터, RaaS 월 $399 또는 $335로 페이지마다 다르게 표시됨.",
+   "figure": "14500; 409; 16000; 399; 335",
+   "unit": "USD; USD/월",
+   "evidence_type": "사실",
+   "source_name": "RobotLAB",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.robotlab.com/bellabot/",
+   "location": "제품 페이지",
+   "source_date": "2026",
+   "lang": "en",
+   "note": "리셀러 게시가. 페이지별 수치 불일치. 페이지는 열지 못하고 검색 요약으로 확인"
+  },
+  {
+   "ref": "e8",
+   "item": "EC-01",
+   "summary": "RobotShop이 PUDU BellaBot Pro(화이트)를 $16,120에 판매 게시하며 미국 내 관세 포함 가격이라고 표기함.",
+   "figure": "16120",
+   "unit": "USD",
+   "evidence_type": "사실",
+   "source_name": "RobotShop",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.robotshop.com/products/pudu-bellabot-pro-delivery-advertising-robot-white",
+   "location": "제품 페이지",
+   "source_date": "2026",
+   "lang": "en",
+   "note": "BellaBot(일반) 판매가 $15,900 게시도 검색 요약에 나옴(https://robotshop.com/products/robotlab-pudu-bellabot)"
+  },
+  {
+   "ref": "e9",
+   "item": "EC-01",
+   "summary": "Bear Robotics Servi는 RobotLAB에서 $11,990(Servi+ $13,990), 월 $799 또는 RaaS 월 $499+로 게시됨. Airpuria는 Servi $14,995(정가 $16,000), 리스 월 $850(12개월)/$800(24개월)/$750(36개월)로 게시함.",
+   "figure": "11990; 13990; 14995; 750~850",
+   "unit": "USD; USD/월",
+   "evidence_type": "사실",
+   "source_name": "Airpuria / RobotLAB",
+   "source_type": "조달·가격 데이터",
+   "url": "https://airpuria.com/blogs/front-page-blog/how-to-lease-a-servi-robot-for-your-restaurant",
+   "location": "리스 안내 글, 제품 페이지",
+   "source_date": "2026",
+   "lang": "en",
+   "note": "RobotLAB 페이지 https://www.robotlab.com/store/servi . 리셀러마다 가격 상이. grabarobot 2026 가이드도 같은 차이를 지적"
+  },
+  {
+   "ref": "e10",
+   "item": "EC-01",
+   "summary": "Keenon ButlerBot W3는 Knoxlabs 정가 $19,600, RobotLAB 시작가 $29,600, 36개월 리스 월 $829로 게시됨. DINERBOT T8은 RobotLAB에서 가격 미표시(문의).",
+   "figure": "19600; 29600; 829",
+   "unit": "USD; USD/월(36개월)",
+   "evidence_type": "사실",
+   "source_name": "Knoxlabs / RobotLAB",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.knoxlabs.com/products/keenon-butlerbot-w3-delivery-robot",
+   "location": "제품 페이지",
+   "source_date": "2026",
+   "lang": "en",
+   "note": "RobotLAB W3 페이지 https://www.robotlab.com/store/keenon-w3/ . 리셀러 간 수치 1만달러 차이"
+  },
+  {
+   "ref": "e11",
+   "item": "EC-01",
+   "summary": "로봇 정보 사이트 Robotomated는 Aethon TUG를 구매가 $100,000, 연 유지보수 $15,000~20,000, RaaS 월 $3,500으로 제시함. 같은 사이트 2026년 3월 글은 대당 $120,000~160,000, RaaS 로봇당 월 $3,000~5,000으로 다르게 제시함.",
+   "figure": "100000; 15000~20000; 3500; 120000~160000",
+   "unit": "USD; USD/년; USD/월",
+   "evidence_type": "추정",
+   "source_name": "Robotomated",
+   "source_type": "업계 보고서",
+   "url": "https://robotomated.com/explore/delivery/aethon-tug",
+   "location": "제품 페이지",
+   "source_date": "2026",
+   "lang": "en",
+   "note": "제조사 공식가 아님. 제휴 수수료를 받는 사이트로 표기됨. 같은 사이트 내 수치 불일치"
+  },
+  {
+   "ref": "e12",
+   "item": "EC-01",
+   "summary": "과거 보도에서 Aethon TUG는 구매 $105,000 또는 리스 월 $1,500(Machine Design), 서비스 포함 리스 월 약 $1,800(Computerworld)로 소개됨. UCSF 프로그램은 병원 인프라 개조 포함 약 600만달러가 들었다고 보도됨.",
+   "figure": "105000; 1500; 1800; 6000000",
+   "unit": "USD; USD/월; USD(UCSF 총비용)",
+   "evidence_type": "사실",
+   "source_name": "Machine Design / Computerworld",
+   "source_type": "언론",
+   "url": "https://www.machinedesign.com/archive/robots-making-rounds",
+   "location": "기사 본문",
+   "source_date": "",
+   "lang": "en",
+   "note": "오래된 기사(연도 미확인). Computerworld 기사 https://www.computerworld.com/article/1563100/robots-to-the-nurses-station-stat.html . UCSF 수치는 어느 기사인지 검색 요약에서 특정 못함"
+  },
+  {
+   "ref": "e13",
+   "item": "EC-01",
+   "summary": "Relay Robotics는 공식 월 요금을 공개하지 않음. 한 로봇 디렉터리는 RaaS 월 $5,000~15,000을 서비스로봇 일반 추정치로 제시했고, Relay 블로그는 로봇 시간당 비용 $10을 정규직 인건비와 비교하는 계산을 게시함.",
+   "figure": "5000~15000; 10",
+   "unit": "USD/월(추정); USD/시간",
+   "evidence_type": "추정",
+   "source_name": "Origin of Bots / Relay Robotics 블로그",
+   "source_type": "기업 자료",
+   "url": "https://relayrobotics.com/blog/cost-savings-of-autonomous-delivery-robots-for-hospitals-and-hotels",
+   "location": "블로그 비용 비교",
+   "source_date": "",
+   "lang": "en",
+   "note": "디렉터리 페이지 https://www.originofbots.com/robot/delivery-robots-by-relay-delivery-robots-details-specifications-rating 는 추정치로 표기"
+  },
+  {
+   "ref": "e14",
+   "item": "EC-01",
+   "summary": "Diligent Robotics를 인수한 Serve Robotics가 Moxi를 운영하는 병원 1곳당 연 20만~40만달러 매출을 예상한다고 보도됨. Moxi는 사용량 기반 구독으로 제공된다고 소개됨.",
+   "figure": "200000~400000",
+   "unit": "USD/년/병원(공급사 예상 매출)",
+   "evidence_type": "주장",
+   "source_name": "PYMNTS",
+   "source_type": "언론",
+   "url": "https://pymnts.com/healthcare/2026/robots-give-hospitals-more-capacity-without-adding-beds",
+   "location": "기사 본문",
+   "source_date": "2026",
+   "lang": "en",
+   "note": "병원 지불가가 아니라 공급사 기대 매출"
+  },
+  {
+   "ref": "e15",
+   "item": "EC-01",
+   "summary": "일본에서 소프트뱅크로보틱스의 Servi가 3년 렌탈 월 99,800엔으로 소개됨. 아이리스오야마는 Servi 아이리스 에디션을 99,800엔(세전)×60개월, 별도 초기비용으로 표기함.",
+   "figure": "99800",
+   "unit": "엔/월",
+   "evidence_type": "사실",
+   "source_name": "미츠모아(meetsmore) / 아이리스오야마",
+   "source_type": "조달·가격 데이터",
+   "url": "https://meetsmore.com/products/servi",
+   "location": "제품 소개",
+   "source_date": "",
+   "lang": "ja",
+   "note": "계약기간(3년/5년)이 출처마다 다름"
+  },
+  {
+   "ref": "e16",
+   "item": "EC-01",
+   "summary": "미츠모아 기사에 따르면 2025년 일본 배선(서빙)로봇 월 리스·렌탈 시세는 엔트리 3만~5만엔, 스탠다드 5만~7만엔, 하이엔드 8만~10만엔.",
+   "figure": "30000~50000; 50000~70000; 80000~100000",
+   "unit": "엔/월",
+   "evidence_type": "추정",
+   "source_name": "미츠모아(meetsmore)",
+   "source_type": "업계 보고서",
+   "url": "https://meetsmore.com/product-services/serving-robot/media/261877",
+   "location": "가격 시세 섹션",
+   "source_date": "2025",
+   "lang": "ja",
+   "note": "견적 매칭 플랫폼의 시세 안내"
+  },
+  {
+   "ref": "e17",
+   "item": "EC-01",
+   "summary": "아이리스오야마 공식 사이트는 반송(운반) 로봇 Keenbot을 5년 계약 시 월 89,000엔부터로 게시함. 적재 40kg, 트레이 4단, 자기테이프 설치 불필요로 소개.",
+   "figure": "89000",
+   "unit": "엔/월(5년 계약)",
+   "evidence_type": "사실",
+   "source_name": "아이리스오야마",
+   "source_type": "기업 자료",
+   "url": "https://www.irisohyama.co.jp/b2b/robotics/products/conveyance/",
+   "location": "제품 페이지 가격 각주",
+   "source_date": "2026",
+   "lang": "ja",
+   "note": "세전/세후 구분은 검색 요약에 없음. 페이지는 열지 못함"
+  },
+  {
+   "ref": "e18",
+   "item": "EC-01",
+   "summary": "파나소닉 HOSPI를 안내로봇으로 전용하는 구상에서 HOSPI 1대와 충전 제어 등 조정을 포함한 초기 도입비를 약 1000만엔으로 상정했다고 보도됨. 제품 가격은 미정이라고 함.",
+   "figure": "약 10000000",
+   "unit": "엔(초기 도입비 상정)",
+   "evidence_type": "추정",
+   "source_name": "뉴스위치(닛칸공업신문)",
+   "source_type": "언론",
+   "url": "https://newswitch.jp/p/17738",
+   "location": "기사 본문",
+   "source_date": "",
+   "lang": "ja",
+   "note": "공식 페이지(https://www.panasonic.com/jp/company/ppe/hospi.html)에는 가격 미기재. 기사 날짜 미확인"
+  },
+  {
+   "ref": "e19",
+   "item": "EC-01",
+   "summary": "중국 가격 비교 사이트 태평양전탈(pconline)의 Keenon 페이지에서 S100·S300 배송로봇은 '暂无报价'(가격 없음)으로, 휴머노이드 XMAN-R1은 980,000위안, XMAN-F1은 1,180,000위안으로 표시됨. 별도로 나인봇 실내 배송로봇 공식 지도가는 19,999위안부터로 보도됨(2022).",
+   "figure": "980000; 1180000; 19999",
+   "unit": "위안",
+   "evidence_type": "사실",
+   "source_name": "pconline / 快科技(mydrivers)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://product.pconline.com.cn/robot/keenon/",
+   "location": "제품 가격 목록",
+   "source_date": "2026",
+   "lang": "zh",
+   "note": "나인봇 가격 기사 https://news.mydrivers.com/1/829/829227.htm (2022). 의료용 배송로봇 중국 가격은 미확인"
+  },
+  {
+   "ref": "e20",
+   "item": "EC-01",
+   "summary": "Interact Analysis는 AGV·AMR 출하량이 두 배가 될 때마다 단가가 약 10~15% 하락할 것으로 보았고, APAC은 평균판매가(ASP)가 낮아 매출 성장이 느릴 것이라고 함.",
+   "figure": "10~15",
+   "unit": "% (출하 2배당 가격 하락)",
+   "evidence_type": "추정",
+   "source_name": "Robotics 24/7 (Interact Analysis 보고서 인용)",
+   "source_type": "업계 보고서",
+   "url": "https://www.robotics247.com/article/interact_analysis_report_find_mobile_robots_shipments_grew_70_in_2021",
+   "location": "기사 본문",
+   "source_date": "2022",
+   "lang": "en",
+   "note": "후속 보도에서는 예상보다 빠른 가격 하락으로 매출 전망을 하향(https://www.therobotreport.com/interact-analysis-downgrades-mobile-robot-forecast-by-18/)했다는 내용과 가격 하락이 예상보다 느리다는 내용이 서로 엇갈림"
+  },
+  {
+   "ref": "e21",
+   "item": "EC-01",
+   "summary": "The Robot Report 기사에서 AMR 평균가격은 약 $20,000, AGV는 약 $75,000, 소형 분류용 AMR은 $4,000까지 낮다고 서술됨.",
+   "figure": "20000; 75000; 4000",
+   "unit": "USD/대",
+   "evidence_type": "추정",
+   "source_name": "The Robot Report",
+   "source_type": "언론",
+   "url": "https://www.therobotreport.com/mobile-robots-rapidly-mainstreaming-by-2025-agvs-and-amrs-could-be-deployed-in-53k-facilities/",
+   "location": "기사 본문",
+   "source_date": "",
+   "lang": "en",
+   "note": "기사 시점 미확인. 검색 요약에서 어느 Robot Report 기사인지 정확히 특정하지 못함"
+  },
+  {
+   "ref": "e22",
+   "item": "EC-01",
+   "summary": "조달청 혁신장터 운영규정은 혁신제품 전용몰 등록업체가 제시한 가격을 '희망가격'으로 정의함. 조달청은 혁신제품 지정 후 3년간 수의계약이 가능하다고 안내함.",
+   "figure": "3",
+   "unit": "년(수의계약 가능 기간)",
+   "evidence_type": "사실",
+   "source_name": "국가법령정보센터(조달청 훈령) / 조달청",
+   "source_type": "공공·법령",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=162855671",
+   "location": "혁신장터 운영규정 정의 조항",
+   "source_date": "2026",
+   "lang": "ko",
+   "note": "조달청 혁신제품 안내 https://pps.go.kr/kor/content.do?key=00648 . 개별 배송로봇 희망가격은 확인 못함"
+  },
+  {
+   "ref": "e23",
+   "item": "EC-01",
+   "summary": "트위니의 자율주행 물류로봇 '나르고60'이 2023년 조달청 혁신제품으로 지정됨. 업체 대표는 좁은 실내 시장에서는 기술 차이가 크지 않아 가격 경쟁력이 중요하고 중국 로봇이 들어오고 있다고 말함.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "바이라인네트워크",
+   "source_type": "언론",
+   "url": "https://byline.network/?p=9004111222616216",
+   "location": "기사 본문",
+   "source_date": "2023",
+   "lang": "ko",
+   "note": "판매가는 기사에 없음"
+  },
+  {
+   "ref": "e24",
+   "item": "EC-01",
+   "summary": "로보티즈 실외 배송로봇 '일개미' 단가가 옵션에 따라 2500만~3000만원 수준으로 책정됐다고 2025년 보도됨. 실내용 '집개미' 가격은 확인되지 않음.",
+   "figure": "25000000~30000000",
+   "unit": "원/대",
+   "evidence_type": "사실",
+   "source_name": "딜사이트",
+   "source_type": "언론",
+   "url": "https://dealsite.co.kr/articles/136093",
+   "location": "기사 본문",
+   "source_date": "2025",
+   "lang": "ko",
+   "note": "검색 요약에서 수치가 dealsite 기사 2건 중 어느 쪽인지 특정하지 못함(다른 하나 https://dealsite.co.kr/articles/134788)"
+  },
+  {
+   "ref": "e25",
+   "item": "EC-01",
+   "summary": "병원 내 로봇 사용 확대의 장애물로 비용과 건물 구조가 거론되며, 로봇은 종류마다 차이가 있지만 대당 평균 비용이 억 단위로 알려졌다고 보도됨.",
+   "figure": "억 단위",
+   "unit": "원/대",
+   "evidence_type": "주장",
+   "source_name": "데일리메디",
+   "source_type": "언론",
+   "url": "https://dailymedi.com/news/news_view.php?wr_id=938895",
+   "location": "기사 본문",
+   "source_date": "",
+   "lang": "ko",
+   "note": "구체 단가 없음. 검색 요약에서 출처 기사 대응이 확실하지 않음"
+  },
+  {
+   "ref": "e26",
+   "item": "EC-01",
+   "summary": "2026년 1차 혁신제품 시범구매는 133개 제품, 약 323억원, 사용기관 245곳 규모로 단일 규모 역대 최대라고 보도됨. 시범구매는 조달청 예산으로 구매해 수요기관은 별도 구매비용을 부담하지 않는다고 함.",
+   "figure": "133; 32300000000; 245",
+   "unit": "개 제품; 원; 기관",
+   "evidence_type": "사실",
+   "source_name": "보안뉴스",
+   "source_type": "언론",
+   "url": "https://m.boannews.com/html/detail.html?idx=141851",
+   "location": "기사 본문",
+   "source_date": "2026",
+   "lang": "ko",
+   "note": "시범구매 무상 부담 설명은 데일리팜 기사(https://m.dailypharm.com/user/news/334346). 배송로봇 포함 여부 미확인"
+  },
+  {
+   "ref": "e27",
+   "item": "EC-01",
+   "summary": "아이리스오야마가 2021-12 니혼의과대학 지바호쿠소병원 코로나 전문 병동에 Servi 아이리스 에디션 1대가 도입되어 약·비품 운반에 쓰인다고 발표. 도입 전 시험에서 1개월 약 69시간 가동, 도입 비용 포함 월 약 8만엔 비용 절감이라고 밝힘.",
+   "figure": "1; 69; 약 80000",
+   "unit": "대; 시간/월; 엔/월(절감)",
+   "evidence_type": "주장",
+   "source_name": "아이리스오야마 뉴스",
+   "source_type": "기업 자료",
+   "url": "https://www.irisohyama.co.jp/news/2021/?date=1215",
+   "location": "2021-12-15 보도자료",
+   "source_date": "2021-12",
+   "lang": "ja",
+   "note": "병원 시설 전국 최초라고 회사가 주장"
+  },
+  {
+   "ref": "e28",
+   "item": "EC-01",
+   "summary": "아이리스오야마가 2022-05 배선·운반 로봇 Servi 아이리스 에디션이 치과 클리닉(야마구치 치과클리닉, 이바라키현)에 처음 도입됐다고 발표하고 사례 페이지를 게시함.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "아이리스오야마 뉴스·사례",
+   "source_type": "기업 자료",
+   "url": "https://www.irisohyama.co.jp/news/2022/?date=0510",
+   "location": "2022-05-10 보도자료; 사례 case014",
+   "source_date": "2022-05",
+   "lang": "ja",
+   "note": "사례 페이지 https://www.irisohyama.co.jp/b2b/robotics/case-studies/servi/case014/"
+  },
+  {
+   "ref": "e29",
+   "item": "EC-01",
+   "summary": "니혼의과대학 자료(PDF)에 2026-04-01부터 실내 배송로봇 FORRO(가와사키중공업)로 원내 배송을 시작했다는 문구가 있음.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "니혼의과대학",
+   "source_type": "기업 자료",
+   "url": "https://www.nms.ac.jp/var/rev0/0064/7841/126421145028.pdf",
+   "location": "PDF 본문",
+   "source_date": "2026-04",
+   "lang": "ja",
+   "note": "검색 요약 기준, PDF는 열지 못함. 병원 공지 성격"
+  },
+  {
+   "ref": "e30",
+   "item": "EC-01",
+   "summary": "브이디컴퍼니가 월 20만원대 서빙로봇 요금제를 선보였고, 온라인 전용 다이렉트 상품 중 최저가 '다이렉트299'가 월 29만9천원이라고 보도됨.",
+   "figure": "299000",
+   "unit": "원/월",
+   "evidence_type": "사실",
+   "source_name": "한국경제",
+   "source_type": "언론",
+   "url": "https://www.hankyung.com/article/202502195330i",
+   "location": "기사 본문",
+   "source_date": "2025-02",
+   "lang": "ko",
+   "note": "검색 요약에서 이 수치가 어느 기사에서 나왔는지 명확히 대응시키지 못함(같은 검색 결과의 한경 2025-02 기사로 추정). 원문 확인 필요"
+  },
+  {
+   "ref": "e31",
+   "item": "PL-02",
+   "summary": "LG유플러스가 서빙로봇 국내 1위와 협업해 'U+서빙로봇 푸두봇'을 출시했다고 발표하며 푸두봇이 국내 보급 서빙로봇 점유율 과반 이상이라고 소개함.",
+   "figure": "과반 이상",
+   "unit": "점유율",
+   "evidence_type": "주장",
+   "source_name": "LG 보도자료",
+   "source_type": "기업 자료",
+   "url": "https://lg.co.kr/media/release/26555",
+   "location": "보도자료 본문",
+   "source_date": "",
+   "lang": "ko",
+   "note": "가격 정보 없음. 날짜 미확인"
+  },
+  {
+   "ref": "e32",
+   "item": "PL-02",
+   "summary": "LG유플러스가 자율주행 'U+약제배송로봇'을 H+양지병원에 공급했다고 발표. 약 배송에 직원 5명이 투입되던 업무에서 로봇 도입 후 배송 횟수를 늘리고 인력을 효율적으로 운영하게 됐다고 밝힘.",
+   "figure": "5",
+   "unit": "명(기존 약 배송 투입 인력)",
+   "evidence_type": "주장",
+   "source_name": "LG 보도자료",
+   "source_type": "기업 자료",
+   "url": "https://www.lg.co.kr/media/release/24050",
+   "location": "보도자료 본문",
+   "source_date": "2021",
+   "lang": "ko",
+   "note": "검색 요약 기준"
+  },
+  {
+   "ref": "e33",
+   "item": "PL-02",
+   "summary": "한림대성심병원이 의료서비스로봇 11종 77대를 운용하고 그중 배송로봇 16대가 3만1782건으로 가장 많이 활용됐으며, 간호사 109명 중 90% 이상이 단순업무가 경감됐다고 응답했다고 보도됨.",
+   "figure": "77; 16; 31782; 109",
+   "unit": "대; 대; 건; 명(응답 간호사)",
+   "evidence_type": "주장",
+   "source_name": "데일리메디",
+   "source_type": "언론",
+   "url": "https://dailymedi.com/news/news_view.php?wr_id=920939",
+   "location": "기사 본문(사용 5만건 돌파)",
+   "source_date": "",
+   "lang": "ko",
+   "note": "로봇 제조사명은 검색 요약에 없음. 설문 시점 2023년"
+  },
+  {
+   "ref": "e34",
+   "item": "PL-02",
+   "summary": "분당서울대병원이 그해 3월 도입한 자율주행 이송로봇 6대가 의료물품을 병동과 수술실로 배송하며 야간 배송도 한다고 보도됨.",
+   "figure": "6",
+   "unit": "대",
+   "evidence_type": "사실",
+   "source_name": "지디넷코리아",
+   "source_type": "언론",
+   "url": "https://zdnet.co.kr/view/?no=20230726175214",
+   "location": "기사 본문",
+   "source_date": "2023-07",
+   "lang": "ko",
+   "note": "로봇 제조사명은 검색 요약에 없음"
+  },
+  {
+   "ref": "e35",
+   "item": "PL-02",
+   "summary": "원내 약 배송로봇 도입이 늘고 있으나 오래된 병원은 공간 한계로 도입이 쉽지 않으며, 배송로봇 사업을 하는 대기업들이 구독 서비스를 시작했다고 보도됨.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "데일리팜",
+   "source_type": "언론",
+   "url": "https://www.dailypharm.com/user/news/15128",
+   "location": "기사 본문",
+   "source_date": "",
+   "lang": "ko",
+   "note": "날짜 미확인"
+  },
+  {
+   "ref": "e36",
+   "item": "PL-02",
+   "summary": "푸두(Pudu)가 병원 후방지원 서비스 업체 의관가(医管家), 칩 업체 신츠(芯驰)와 병원 물류 운송 장면에서 인간-로봇 협업 모델을 만든다고 보도됨.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "펑황망 과학기술(ifeng)",
+   "source_type": "언론",
+   "url": "https://tech.ifeng.com/c/8y9TSbMsf5Z",
+   "location": "기사 본문",
+   "source_date": "",
+   "lang": "zh",
+   "note": "가격 정보 없음"
+  },
+  {
+   "ref": "e37",
+   "item": "PL-02",
+   "summary": "BayCare가 Winter Haven 병원들에 Relay 로봇을 추가 도입해 자율 원내 배송을 확대했다고 2026년 6월 보도됨. 별도로 Relay가 HCA Florida JFK Hospital에 자율 배송을 도입했다는 보도도 있음.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Robotics Tomorrow / Webull 뉴스",
+   "source_type": "언론",
+   "url": "https://www.roboticstomorrow.com/news/2026/06/03/baycare-expands-autonomous-hospital-delivery-with-new-relay-robots-at-winter-haven-hospitals/26666/",
+   "location": "보도자료 게재",
+   "source_date": "2026-06",
+   "lang": "en",
+   "note": "HCA 기사 https://www.webull.com/news/15667210765157376 (날짜 미확인)"
+  },
+  {
+   "ref": "e38",
+   "item": "PL-02",
+   "summary": "Diligent Robotics가 Moxi로 약제 배송 30만건을 완료했다고 보도됨. MultiCare 병원은 Moxi 비용 공개를 거절했다고 보도됨. 경쟁사 Standard Bots 블로그는 Moxi 1대에 연 $20,000 이상 예산을 잡으라고 씀.",
+   "figure": "300000; 20000",
+   "unit": "건; USD/년(블로그 추정)",
+   "evidence_type": "주장",
+   "source_name": "The Robot Report / Seattle Met / Standard Bots",
+   "source_type": "언론",
+   "url": "https://www.therobotreport.com/diligent-robotics-completes-300000-pharmacy-deliveries-with-moxi/",
+   "location": "기사 본문",
+   "source_date": "",
+   "lang": "en",
+   "note": "MultiCare 내용 https://www.seattlemet.com/news-and-city-life/2023/10/hospital-robots-nurses-health-care-moxi , Standard Bots 추정 https://standardbots.com/blog/moxi-robot (의견). 수치 성격이 서로 다름"
+  },
+  {
+   "ref": "e39",
+   "item": "EC-01",
+   "summary": "Interact Analysis 2026년 보고서 보도: 모바일 로봇 매출이 2024~2030년 연평균 19% 성장해 2030년 140억달러에 이를 것으로 전망하고, 중국 매출 비중은 대당 평균가격이 낮아 36%에서 27%로 줄 것으로 봄.",
+   "figure": "19; 14000000000; 36→27",
+   "unit": "%/년; USD; %",
+   "evidence_type": "추정",
+   "source_name": "Robotics 24/7 (Interact Analysis)",
+   "source_type": "업계 보고서",
+   "url": "https://www.robotics247.com/article/report-mobile-robots-market-outpaces-fixed-automation-with-19-annual-growth-to-2030/technologies",
+   "location": "기사 본문",
+   "source_date": "2026",
+   "lang": "en",
+   "note": "미국 대당 평균매출(ARPU) 하락 전망이 중국 저가 공급사 경쟁 감소로 완화된다는 별도 보도도 있음(https://www.therobotreport.com/interact-analysis-slashes-mobile-robot-outlook-amid-tariff-uncertainty/)"
+  },
+  {
+   "ref": "e40",
+   "item": "PL-02",
+   "summary": "로보티즈 실내외 자율주행 배송로봇 '개미'를 카카오모빌리티 로봇배송 서비스 '브링온'과 연동한 배송 서비스를 기획·출시할 예정이라고 2024년 보도됨. 로보티즈는 실내 배송로봇 '집개미'를 공급하게 된다고 함.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "전자신문",
+   "source_type": "언론",
+   "url": "https://www.etnews.com/20241023000299",
+   "location": "기사 본문",
+   "source_date": "2024-10",
+   "lang": "ko",
+   "note": "같은 시기 세계일보 기사 https://www.segye.com/view/20241028505064 . 검색 요약에서 두 기사 중 어느 쪽 문장인지 특정 못함"
+  },
+  {
+   "ref": "e41",
+   "item": "PL-02",
+   "summary": "로보티즈 실외 자율주행 로봇 '개미'가 배달 플랫폼 '땡겨요'와 결합해 인천대 송도캠퍼스에서 배달 서비스를 시작했다고 보도됨.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "지디넷코리아",
+   "source_type": "언론",
+   "url": "https://zdnet.co.kr/view/?no=20251229183115",
+   "location": "기사 본문",
+   "source_date": "2025-12",
+   "lang": "ko",
+   "note": "실외 배송 사례"
+  },
+  {
+   "ref": "e42",
+   "item": "EC-01",
+   "summary": "순찰(경비)로봇 임대 서비스가 나라장터 종합쇼핑몰에 등록되었다고 2026년 4월 보도됨(로봇 임대형 서비스의 종합쇼핑몰 등록 사례).",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "다자비 보험매거진",
+   "source_type": "언론",
+   "url": "https://dazabi.com/insurance_magazine/article.php?id=17698",
+   "location": "기사 본문",
+   "source_date": "2026-04",
+   "lang": "ko",
+   "note": "2차 매체. 단가는 검색 요약에 없음"
+  },
+  {
+   "ref": "e43",
+   "item": "EC-01",
+   "summary": "공공데이터포털의 나라장터 데이터 항목 설명에서 계약 체결형태를 총액계약, 단가계약, 제3자단가계약 등으로 구분하며, 단가계약 물품은 종합쇼핑몰 등록일·인증 목록 등과 함께 관리된다고 설명함.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "공공데이터포털",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.data.go.kr/data/15131726/fileData.do",
+   "location": "데이터 항목 설명",
+   "source_date": "",
+   "lang": "ko",
+   "note": "서빙·배송로봇 종합쇼핑몰 단가는 이번 검색에서 찾지 못함"
+  },
+  {
+   "ref": "e44",
+   "item": "EC-01",
+   "summary": "2024년 혁신제품 3차 수요매칭에서 약 134억원 규모 86개 제품을 시범 사용할 168개 기관이 선정됐고, AI 소셜로봇이 포함됐다고 보도됨.",
+   "figure": "13400000000; 86; 168",
+   "unit": "원; 개 제품; 기관",
+   "evidence_type": "사실",
+   "source_name": "디지털타임스",
+   "source_type": "언론",
+   "url": "https://www.dt.co.kr/article/11618137",
+   "location": "기사 본문",
+   "source_date": "2024",
+   "lang": "ko",
+   "note": "배송로봇 포함 여부 미확인"
+  }
+ ],
+ "not_found": [
+  {
+   "item": "PL-15",
+   "queries": [
+    "캐파 CAPA 제조 견적 플랫폼 CNC 3D프린팅 파트너 수",
+    "크몽 기구설계 제품설계 시제품 제작 비용 가격",
+    "Xometry instant quote CNC machining pricing marketplace suppliers number",
+    "테크노파크 시제품 제작 지원사업 2026 기구 설계 3D프린팅"
+   ],
+   "note": "이 4개 검색 시점에 세션 전체 WebSearch 한도(200회)가 소진되어 검색이 실행되지 않음. WebFetch도 이 세션 네트워크 허용 목록 밖 호스트는 열리지 않음. 수집 미수행이지 자료 부재가 아님"
+  },
+  {
+   "item": "RS-11",
+   "queries": [],
+   "note": "WebSearch 한도 소진으로 검색을 시작하지 못함. EC-01 검색 중 세계로봇대회(WRC) 사이트 2026-07-21 게시 PDF(https://www.worldrobotconference.com/profile/robot/download/2026/07/21/20260721135431000586_20260721135431A001.pdf)와 온라인 전시 플랫폼 MedicalExpo만 노출됨. 일정·장소·참가사 목록은 확인하지 못함"
+  },
+  {
+   "item": "PL-02",
+   "queries": [],
+   "note": "협회 회원사 목록·전시회 참가사 목록 검색을 시작하기 전에 WebSearch 한도가 소진됨. players는 EC-01 검색 중 만난 회사만 기록했고 목표 80곳에 미달"
+  },
+  {
+   "item": "EC-01",
+   "queries": [
+    "나라장터 종합쇼핑몰 자율주행 서빙로봇 단가 계약",
+    "배송로봇 구매 입찰 공고 추정가격 의료원 자율주행",
+    "조달청 혁신제품 실내 배송로봇 가격"
+   ],
+   "note": "나라장터 종합쇼핑몰·혁신장터의 실내 배송·서빙로봇 개별 단가는 검색 결과로 찾지 못함. 나라장터 직접 조회 필요"
+  }
+ ],
+ "tech_cards": [],
+ "players": [
+  {
+   "name": "비로보틱스(우아한형제들 자회사)",
+   "country": "KR",
+   "category": "PC01",
+   "product": "서빙로봇 렌탈(딜리 등), 299 상품",
+   "url": "https://www.cio.com/article/3519368/%EB%B0%B0%EB%AF%BC-%EB%A1%9C%EB%B4%87-%EC%9E%90%ED%9A%8C%EC%82%AC-%EB%B9%84-%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4-%EC%9B%94-29-9%EB%A7%8C%EC%9B%90-%EC%84%9C%EB%B9%99%EB%A1%9C%EB%B4%87-%EC%83%81.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "공식 홈페이지 URL 미확인, 기사 URL 기재",
+   "evidence_refs": [
+    "e1",
+    "e2",
+    "e3"
+   ]
+  },
+  {
+   "name": "LG전자(클로이 로봇)",
+   "country": "KR",
+   "category": "PC01",
+   "product": "LG 클로이 서브봇, 튀봇, 로봇 구독 서비스",
+   "url": "https://lg.co.kr/media/release/27835",
+   "medical_reference": "H+양지병원 U+약제배송로봇(LG유플러스 공급, 2021) 보도",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "name": "Pudu Robotics(普渡科技)",
+   "country": "CN",
+   "category": "PC01",
+   "product": "BellaBot, BellaBot Pro 등 배송·서빙로봇",
+   "url": "https://www.robotlab.com/bellabot/",
+   "medical_reference": "",
+   "api": "",
+   "note": "공식 사이트 URL 미확인, 리셀러 페이지 기재",
+   "evidence_refs": [
+    "e7",
+    "e8"
+   ]
+  },
+  {
+   "name": "RobotLAB",
+   "country": "US",
+   "category": "PC20",
+   "product": "서비스로봇 유통·SI, RaaS 리스",
+   "url": "https://www.robotlab.com/bellabot/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e7",
+    "e9",
+    "e10"
+   ]
+  },
+  {
+   "name": "RobotShop",
+   "country": "",
+   "category": "PC26",
+   "product": "로봇 온라인 유통",
+   "url": "https://www.robotshop.com/products/pudu-bellabot-pro-delivery-advertising-robot-white",
+   "medical_reference": "",
+   "api": "",
+   "note": "국가 미확인",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "name": "Bear Robotics(베어로보틱스)",
+   "country": "US",
+   "category": "PC01",
+   "product": "Servi, Servi Plus 서빙로봇",
+   "url": "https://www.robotlab.com/store/servi",
+   "medical_reference": "일본 니혼의대 지바호쿠소병원(Servi 아이리스 에디션, 2021-12 발표)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e9",
+    "e15"
+   ]
+  },
+  {
+   "name": "Airpuria",
+   "country": "US",
+   "category": "PC23",
+   "product": "Servi 판매·리스",
+   "url": "https://airpuria.com/products/bear-robotics-servi-service-robot",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "name": "Keenon Robotics(擎朗智能)",
+   "country": "CN",
+   "category": "PC01",
+   "product": "DINERBOT T8, ButlerBot W3, S100/S300 배송로봇",
+   "url": "https://www.knoxlabs.com/products/keenon-butlerbot-w3-delivery-robot",
+   "medical_reference": "",
+   "api": "",
+   "note": "공식 사이트 URL 미확인",
+   "evidence_refs": [
+    "e10",
+    "e19"
+   ]
+  },
+  {
+   "name": "Knoxlabs",
+   "country": "US",
+   "category": "PC26",
+   "product": "서비스로봇 유통",
+   "url": "https://www.knoxlabs.com/collections/keenon",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "name": "Aethon(ST Engineering)",
+   "country": "US",
+   "category": "PC01",
+   "product": "TUG 병원 자율이송로봇",
+   "url": "https://www.aethon.com/tug/tughealthcare/",
+   "medical_reference": "UCSF 등 미국 병원(보도)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e11",
+    "e12"
+   ]
+  },
+  {
+   "name": "Relay Robotics",
+   "country": "US",
+   "category": "PC01",
+   "product": "Relay 병원·호텔 배송로봇",
+   "url": "https://relayrobotics.com",
+   "medical_reference": "HCA Florida JFK Hospital, BayCare Winter Haven 병원(2026-06 확대 보도)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "Diligent Robotics",
+   "country": "US",
+   "category": "PC01",
+   "product": "Moxi 병원 물품 운반 로봇",
+   "url": "https://diligentrobots.com/",
+   "medical_reference": "미국 병원 다수(약제 배송 30만건 보도, Robot Report)",
+   "api": "",
+   "note": "Serve Robotics에 인수되었다고 보도(PYMNTS 2026)",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "Serve Robotics",
+   "country": "US",
+   "category": "PC01",
+   "product": "배송로봇, Diligent 인수",
+   "url": "https://pymnts.com/healthcare/2026/robots-give-hospitals-more-capacity-without-adding-beds",
+   "medical_reference": "",
+   "api": "",
+   "note": "공식 사이트 URL 미확인",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "소프트뱅크로보틱스",
+   "country": "JP",
+   "category": "PC01",
+   "product": "Servi 일본 판매",
+   "url": "https://meetsmore.com/products/servi",
+   "medical_reference": "",
+   "api": "",
+   "note": "공식 사이트 URL 미확인",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "name": "아이리스오야마(Iris Ohyama) 로보틱스",
+   "country": "JP",
+   "category": "PC01",
+   "product": "Servi 아이리스 에디션, Keenbot 반송로봇",
+   "url": "https://www.irisohyama.co.jp/b2b/robotics/",
+   "medical_reference": "니혼의대 지바호쿠소병원 코로나 병동(2021-12 발표), 야마구치 치과클리닉(이바라키현, 2022-05 치과 첫 도입 발표)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e15",
+    "e17",
+    "e27",
+    "e28"
+   ]
+  },
+  {
+   "name": "미츠모아(meetsmore)",
+   "country": "JP",
+   "category": "PC26",
+   "product": "견적 매칭 플랫폼(서빙로봇 시세 정보)",
+   "url": "https://meetsmore.com/product-services/serving-robot/media/261877",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "파나소닉(Panasonic)",
+   "country": "JP",
+   "category": "PC01",
+   "product": "HOSPI 자율반송로봇, HOSPI Trail",
+   "url": "https://www.panasonic.com/jp/company/ppe/hospi.html",
+   "medical_reference": "일본 병원 약제·검체 반송 용도(공식 페이지)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "name": "나인봇(九号机器人)",
+   "country": "CN",
+   "category": "PC01",
+   "product": "실내 배송로봇",
+   "url": "https://news.mydrivers.com/1/829/829227.htm",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "Interact Analysis",
+   "country": "",
+   "category": "PC24",
+   "product": "모바일 로봇 시장 조사",
+   "url": "https://www.therobotreport.com/interact-analysis-downgrades-mobile-robot-forecast-by-18/",
+   "medical_reference": "",
+   "api": "",
+   "note": "국가 미확인",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "name": "조달청",
+   "country": "KR",
+   "category": "PC24",
+   "product": "나라장터, 종합쇼핑몰, 혁신장터, 혁신제품 시범구매",
+   "url": "https://pps.go.kr/kor/content.do?key=00648",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e22",
+    "e26"
+   ]
+  },
+  {
+   "name": "트위니(Twinny)",
+   "country": "KR",
+   "category": "PC02",
+   "product": "나르고60 자율주행 물류로봇(2023 조달청 혁신제품)",
+   "url": "https://byline.network/?p=9004111222616216",
+   "medical_reference": "",
+   "api": "",
+   "note": "공식 사이트 URL 미확인",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "name": "로보티즈(ROBOTIS)",
+   "country": "KR",
+   "category": "PC01",
+   "product": "개미(일개미 실외, 집개미 실내) 배송로봇",
+   "url": "https://dealsite.co.kr/articles/136093",
+   "medical_reference": "",
+   "api": "카카오모빌리티 브링온 연동 보도",
+   "note": "",
+   "evidence_refs": [
+    "e24"
+   ]
+  },
+  {
+   "name": "가와사키중공업",
+   "country": "JP",
+   "category": "PC01",
+   "product": "FORRO 실내 배송로봇",
+   "url": "https://www.nms.ac.jp/var/rev0/0064/7841/126421145028.pdf",
+   "medical_reference": "니혼의대 지바호쿠소병원 2026-04-01 원내 배송 개시(검색 요약)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e29"
+   ]
+  },
+  {
+   "name": "브이디컴퍼니",
+   "country": "KR",
+   "category": "PC01",
+   "product": "서빙로봇 렌탈 요금제(다이렉트299 등)",
+   "url": "https://www.hankyung.com/article/202502195330i",
+   "medical_reference": "",
+   "api": "",
+   "note": "공식 사이트 URL 미확인, 기사 URL 기재. 출처 대응 불확실",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "name": "LG유플러스",
+   "country": "KR",
+   "category": "PC01",
+   "product": "U+서빙로봇 푸두봇, U+약제배송로봇(유통·서비스)",
+   "url": "https://www.lg.co.kr/media/release/24050",
+   "medical_reference": "H+양지병원 약제 배송(2021 발표), 현재 운영 여부 미확인",
+   "api": "",
+   "note": "제조사 아닌 통신사의 로봇 공급·서비스",
+   "evidence_refs": [
+    "e31",
+    "e32"
+   ]
+  },
+  {
+   "name": "카카오모빌리티",
+   "country": "KR",
+   "category": "PC26",
+   "product": "로봇배송 서비스 브링온",
+   "url": "https://www.etnews.com/20241023000299",
+   "medical_reference": "",
+   "api": "로보티즈 개미와 연동 보도",
+   "note": "공식 URL 미확인",
+   "evidence_refs": [
+    "e40"
+   ]
+  },
+  {
+   "name": "땡겨요(배달 플랫폼)",
+   "country": "KR",
+   "category": "PC26",
+   "product": "배달 앱(로봇 배달 연계)",
+   "url": "https://zdnet.co.kr/view/?no=20251229183115",
+   "medical_reference": "",
+   "api": "",
+   "note": "운영사명은 검색 요약에 없음",
+   "evidence_refs": [
+    "e41"
+   ]
+  },
+  {
+   "name": "나비아로보틱스(Navia Robotics)",
+   "country": "KR",
+   "category": "PC01",
+   "product": "푸두봇 소개 페이지(유통 추정)",
+   "url": "https://naviarobotics.com/pudubot.php",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 결과에 URL만 노출, 사업 내용 미확인",
+   "evidence_refs": []
+  },
+  {
+   "name": "의관가(医管家)",
+   "country": "CN",
+   "category": "PC19",
+   "product": "병원 후방지원(물류 운송 포함) 서비스",
+   "url": "https://tech.ifeng.com/c/8y9TSbMsf5Z",
+   "medical_reference": "푸두와 병원 물류 협업 보도",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e36"
+   ]
+  },
+  {
+   "name": "신츠커지(芯驰科技, SemiDrive)",
+   "country": "CN",
+   "category": "PC26",
+   "product": "칩(로봇 협업 파트너)",
+   "url": "https://tech.ifeng.com/c/8y9TSbMsf5Z",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e36"
+   ]
+  },
+  {
+   "name": "Standard Bots",
+   "country": "US",
+   "category": "PC10",
+   "product": "협동로봇",
+   "url": "https://standardbots.com/blog/moxi-robot",
+   "medical_reference": "",
+   "api": "",
+   "note": "Moxi 비용 추정 블로그 게시",
+   "evidence_refs": [
+    "e38"
+   ]
+  },
+  {
+   "name": "The Robot Warehouse",
+   "country": "",
+   "category": "PC26",
+   "product": "서비스로봇 온라인 판매(Keenon 등)",
+   "url": "https://therobotwarehouse.odoo.com/shop/category/service-robots-1",
+   "medical_reference": "",
+   "api": "",
+   "note": "국가 미확인",
+   "evidence_refs": []
+  },
+  {
+   "name": "PB Tech",
+   "country": "NZ",
+   "category": "PC26",
+   "product": "IT·로봇 유통(BellaBot Pro 판매)",
+   "url": "https://www.pbtech.co.nz/product/ROBPDUBBP001/Pudu-BellaBot-Pro-Black-delivery--advertising-bot",
+   "medical_reference": "",
+   "api": "",
+   "note": "게시가 23,105(+GST, 통화 NZD로 추정)",
+   "evidence_refs": []
+  },
+  {
+   "name": "Grabarobot",
+   "country": "",
+   "category": "PC26",
+   "product": "로봇 가격 가이드·유통",
+   "url": "https://grabarobot.com/blog/bear-robotics-servi-price-guide-2026/",
+   "medical_reference": "",
+   "api": "",
+   "note": "국가 미확인",
+   "evidence_refs": []
+  },
+  {
+   "name": "Robotomated",
+   "country": "",
+   "category": "PC26",
+   "product": "로봇 정보·비교 사이트(제휴 수수료)",
+   "url": "https://robotomated.com/learn/medical/hospital-logistics-robots-guide",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "name": "Origin of Bots",
+   "country": "",
+   "category": "PC26",
+   "product": "로봇 디렉터리",
+   "url": "https://www.originofbots.com/robot/delivery-robots-by-relay-delivery-robots-details-specifications-rating",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "Hangzhou AMY Robot Co., Ltd.",
+   "country": "CN",
+   "category": "PC01",
+   "product": "MedicalExpo 등록 제품(의료 배송로봇 검색에서 노출)",
+   "url": "https://medicalexpo.com/prod/hangzhou-amy-robot-co-ltd/product-304928-1034485.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "제품명 미확인",
+   "evidence_refs": []
+  },
+  {
+   "name": "MedicalExpo / DirectIndustry",
+   "country": "",
+   "category": "PC26",
+   "product": "온라인 의료·산업 제품 전시 플랫폼(Relay, Diligent, Keenon 등 등록)",
+   "url": "https://www.medicalexpo.com/prod/relay-robotics/product-4579461-1106946.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "국가 미확인",
+   "evidence_refs": []
+  },
+  {
+   "name": "로엔서지컬",
+   "country": "KR",
+   "category": "PC26",
+   "product": "신장결석 수술로봇 자메닉스(조달청 혁신제품)",
+   "url": "https://m.dailypharm.com/user/news/334346",
+   "medical_reference": "국립중앙의료원 시범구매 실증 보도",
+   "api": "",
+   "note": "물류 아닌 수술로봇. 혁신제품 시범구매 사례로 만남",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "name": "산군(sankun)",
+   "country": "KR",
+   "category": "PC26",
+   "product": "입찰정보 집계 서비스",
+   "url": "https://www.sankun.com/bid-info/3zel88pasYq4gKbA79sio8LNqIfWT9Rm8PTXOZiPJlM",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": []
+  },
+  {
+   "name": "부천대학교 산학협력단",
+   "country": "KR",
+   "category": "PC22",
+   "product": "자율주행 로봇 플랫폼 구매 입찰(추정가격 118,363,636원)",
+   "url": "https://www.sankun.com/bid-info/ht6dMDz4b-JpEl2KWZPqPG9T5KTHejHkNkZzVUWm8lc",
+   "medical_reference": "",
+   "api": "",
+   "note": "발주처로 만남. 어느 산군 URL이 어느 공고인지 검색 요약에서 정확히 대응되지 않음",
+   "evidence_refs": []
+  },
+  {
+   "name": "인제대학교 산학협력단",
+   "country": "KR",
+   "category": "PC22",
+   "product": "연구·교육용 오픈 자율주행 모빌리티 플랫폼 구매 입찰(추정가격 98,800,000원)",
+   "url": "https://www.sankun.com/bid-info/WY9GvWMrvuKLtwKUaIosd7ixZvz9GiWFerhPKr5v6LQ",
+   "medical_reference": "",
+   "api": "",
+   "note": "발주처로 만남. URL 대응 불확실",
+   "evidence_refs": []
+  }
+ ],
+ "cases": [
+  {
+   "item": "EC-01",
+   "where": "니혼의과대학 지바호쿠소병원(일본) 코로나 전문 병동",
+   "what": "Servi 아이리스 에디션 1대, 약·비품 운반",
+   "period": "2021-12~",
+   "status": "불명",
+   "detail": "아이리스오야마 발표에 따르면 병원 시설 전국 첫 본격 도입. 도입 전 시험에서 1개월 약 69시간 가동, 도입 비용 포함 월 약 8만엔 비용 절감을 보았다고 함. 같은 병원은 2026-04부터 가와사키중공업 FORRO로 원내 배송(검체 등)을 시작했다는 검색 요약이 있음.",
+   "evidence_refs": [
+    "e27",
+    "e29"
+   ]
+  },
+  {
+   "item": "EC-01",
+   "where": "야마구치 치과클리닉(일본 이바라키현)",
+   "what": "Servi 아이리스 에디션(치과 클리닉 첫 도입 발표)",
+   "period": "2022-05~",
+   "status": "불명",
+   "detail": "아이리스오야마 2022-05 뉴스 및 사례 페이지에서 치과 클리닉 첫 도입으로 소개. 상세 운용 내용은 이번 검색에서 확인 못함.",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "item": "PL-02",
+   "where": "H+양지병원(서울)",
+   "what": "LG유플러스 U+약제배송로봇, 약제 배송",
+   "period": "2021~",
+   "status": "불명",
+   "detail": "LG 발표: 약 배송에 직원 5명이 투입되던 업무에서 배송 횟수를 늘리고 인력 운영을 효율화했다고 함.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "item": "PL-02",
+   "where": "한림대성심병원(경기 안양)",
+   "what": "의료서비스로봇 11종 77대(배송로봇 16대)",
+   "period": "불명~",
+   "status": "불명",
+   "detail": "배송로봇 16대 이용 3만1782건으로 가장 많음. 간호사 109명 중 90% 이상이 단순업무 경감 응답(2023 조사). 전체 사용 5만건 돌파 보도.",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "item": "PL-02",
+   "where": "분당서울대병원",
+   "what": "자율주행 이송로봇 6대, 의료물품 병동·수술실 배송(야간 포함)",
+   "period": "2023-03~",
+   "status": "불명",
+   "detail": "2023-07 보도 시점 운영 중. 제조사명은 검색 요약에 없음.",
+   "evidence_refs": [
+    "e34"
+   ]
+  },
+  {
+   "item": "PL-02",
+   "where": "BayCare Winter Haven 병원들(미국 플로리다)",
+   "what": "Relay 배송로봇 추가 도입",
+   "period": "2026-06 확대~",
+   "status": "운영 중",
+   "detail": "BayCare가 Relay 로봇을 추가해 원내 자율 배송을 확대했다는 보도.",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "item": "PL-02",
+   "where": "HCA Florida JFK Hospital(미국)",
+   "what": "Relay Robotics 자율 배송",
+   "period": "불명",
+   "status": "불명",
+   "detail": "도입 보도만 확인.",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "item": "EC-01",
+   "where": "UCSF(미국)",
+   "what": "Aethon TUG 원내 이송",
+   "period": "불명",
+   "status": "불명",
+   "detail": "프로그램 비용이 병원 인프라 개조 포함 약 600만달러로 보도됨.",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "item": "PL-02",
+   "where": "MultiCare(미국 워싱턴주)",
+   "what": "Diligent Moxi",
+   "period": "2023 보도",
+   "status": "불명",
+   "detail": "병원은 로봇 비용 공개를 거절했다고 보도됨.",
+   "evidence_refs": [
+    "e38"
+   ]
+  },
+  {
+   "item": "PL-02",
+   "where": "인천대 송도캠퍼스",
+   "what": "로보티즈 개미 실외 배달(땡겨요 연동)",
+   "period": "2025-12~",
+   "status": "불명",
+   "detail": "캠퍼스 내 배달로봇 서비스 시작 보도. 실외 배송 인접 사례.",
+   "evidence_refs": [
+    "e41"
+   ]
+  }
+ ],
+ "collection_notes": [
+  "WebSearch 한도(세션 공유 200회)가 EC-01 수집 도중 소진되어 PL-15, RS-11, PL-02는 사실상 수집하지 못함. 후속 배치로 다시 돌릴 필요가 있음",
+  "WebFetch는 이 세션 네트워크 허용 목록 밖 호스트(panasonic.com, irisohyama.co.jp, robotlab.com, robotomated.com, dailymedi.com)에서 DNS 실패. 모든 근거는 검색 결과 요약 기준이며 원문 대조가 안 됨. 일부 근거는 검색 요약에서 수치와 URL의 대응이 불확실해 note에 표시함",
+  "같은 제품 가격이 리셀러마다 크게 다름: Servi $11,990(RobotLAB)~$14,995(Airpuria), Keenon W3 $19,600(Knoxlabs)~$29,600(RobotLAB), Aethon TUG는 같은 사이트(Robotomated) 안에서도 $100,000와 $120,000~160,000로 다름",
+  "Interact Analysis 관련 보도끼리 가격 하락 속도에 대한 서술이 엇갈림(예상보다 빠른 가격 하락으로 매출 전망 하향 vs 가격 하락이 예상보다 느려 보급 둔화)",
+  "한국 서빙로봇 렌탈가는 2019년 월 90만원(딜리) → 2022년 월 34만~45만원(딜리S) → 월 29.9만원(비로보틱스, 브이디컴퍼니 다이렉트299)로 보도됨. LG 클로이 서브봇 구독은 2024년 월 66만원으로 보도",
+  "병원용 배송로봇(Aethon, Relay, Moxi, HOSPI)은 공식 가격 공개가 거의 없고 리셀러·디렉터리·언론 추정치만 있음. 한국 병원 배송로봇은 '대당 억 단위'라는 서술만 확인",
+  "일본은 단일 의원(치과 클리닉)에 Servi 도입 사례가 기업 사례 페이지로 공개되어 있음(아이리스오야마 case014). 비슷한 소규모 의원 사례 페이지를 더 훑어볼 만함",
+  "더 훑을 만한 출처: 조달청 혁신장터 혁신제품 목록(로봇 분류), 나라장터 종합쇼핑몰 '로봇' 품명 검색, 공공데이터포털 조달 계약 데이터셋, 아이리스오야마·소프트뱅크로보틱스 의료 사례 페이지, 한국로봇산업협회 회원사 목록, 로보월드·KIMES 참가사 목록"
+ ]
+}

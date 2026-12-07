@@ -1,0 +1,1841 @@
+{
+ "batch": "B5",
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "TE-E05",
+   "summary": "CribMaster ToolBox(나선형 산업 자판기)는 공구 인서트·용접 팁 같은 작은 단품용 오거(auger) 나선, 단일 배터리 같은 좁은 품목용 V채널 미니 나선을 따로 둔다. 단일 나선 선반은 2.5in 개구에 10 SKU를 둔다.",
+   "figure": "2.5 / 10",
+   "unit": "in(나선 개구) / SKU(단일 나선 선반당)",
+   "evidence_type": "사실",
+   "source_name": "CribMaster ToolBox 제품 자료(SlideShare 게시본)",
+   "source_type": "기업 자료",
+   "url": "https://www.slideshare.net/slideshow/cribmaster-toolbox/230061636",
+   "location": "나선 구성 설명",
+   "source_date": "",
+   "lang": "en",
+   "note": "검색 결과 요약으로 확인, 원문 직접 열람은 네트워크 차단으로 못 함. 6단·7단 선반 구성 언급(유통사 자료)도 함께 검색됨"
+  },
+  {
+   "ref": "e2",
+   "item": "TE-E05",
+   "summary": "CribMaster Express ToolBox는 단일·대형·더블와이드·맞춤 선반 나선을 고를 수 있고, 2.5in 단일 나선은 피치 수 5~32개, 칸 깊이(나선 한 피치 꼭짓점 간 거리) 약 4.04in~0.53in로 표시된다. 표의 값은 실제 개구 크기가 아니라는 단서가 붙어 있다.",
+   "figure": "5~32 / 4.04~0.53",
+   "unit": "피치 수 / in(칸 깊이)",
+   "evidence_type": "사실",
+   "source_name": "Source Atlantic 게시 CribMaster Express ToolBox 사양서",
+   "source_type": "기업 자료",
+   "url": "https://www.sourceatlantic.ca/userfiles/solutions%20pages/express-toolbox.pdf",
+   "location": "나선 사양 표",
+   "source_date": "",
+   "lang": "en",
+   "note": "검색 결과 요약 기반. Express ToolBox는 메인 유닛 단독 운용 설계라는 언급 있음"
+  },
+  {
+   "ref": "e3",
+   "item": "TE-E05",
+   "summary": "Crane Merchant(상업용 나선 자판기) 구성 자료는 더블 스파이럴 코일 간격 범위를 0.44in(11.2mm)~4.58in(116.3mm)로 제시하고, 상품 두께는 코일 간격보다 0.1in 이상 작아야 한다고 적는다.",
+   "figure": "11.2~116.3",
+   "unit": "mm(코일 간격)",
+   "evidence_type": "사실",
+   "source_name": "Crane Payment Innovations, Merchant Vending graphic & configurations",
+   "source_type": "기업 자료",
+   "url": "https://www.cranepi.com/sites/default/files/2023-03/Merchant%20Vending%20graphic%20%26%20configurations.pdf",
+   "location": "코일 구성 표",
+   "source_date": "2023-03",
+   "lang": "en",
+   "note": "상업용 자판기 자료지만 나선 피치와 품목 크기 관계를 보여 E05·E08·N01 공통 참고"
+  },
+  {
+   "ref": "e4",
+   "item": "TE-E05",
+   "summary": "AutoCrib RDS는 나선(helix-coil) 방식 산업 자판기로 최대 약 70 SKU를 둔다고 소개되고, 업계지 기사도 나선형 기계를 약 70개 SKU 규모로 설명한다. 가격은 견적 요청 방식이다.",
+   "figure": "70",
+   "unit": "SKU",
+   "evidence_type": "주장",
+   "source_name": "Cutting Tool Engineering 기사(0403-ToolVend) 및 AutoCrib 유통 자료",
+   "source_type": "언론",
+   "url": "https://ctemag.com/wp-content/uploads/legacy/archive_pdf/0403-ToolVend.pdf",
+   "location": "",
+   "source_date": "2003",
+   "lang": "en",
+   "note": "검색 요약에서 RDS 70 SKU 문구의 정확한 출처 URL이 묶음으로 제시되어 위치 미확정. 파일명 기준 2003년 4월 기사로 추정"
+  },
+  {
+   "ref": "e5",
+   "item": "TE-E05",
+   "summary": "SupplyPro SupplyBay는 나선 기반 산업 자판기로 최대 70 SKU, 평균 35 SKU를 둔다. 데이터시트는 거친 산업 환경에서 대량 배출을 하도록 설계했다고 하며 나선·모터 옵션과 배터리 배출 모듈을 둔다.",
+   "figure": "70 / 35",
+   "unit": "SKU(최대 / 평균)",
+   "evidence_type": "주장",
+   "source_name": "SupplyPro SupplyBay Data Sheet",
+   "source_type": "기업 자료",
+   "url": "https://SupplyPro.com/Content/pdfs/SupplyPro%20SupplyBay%20Data%20Sheet.pdf",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "note": "검색 요약 기반. SupplyBay 5는 터치스크린 내장(제품 페이지 https://supplypro.com/products/supplybay)"
+  },
+  {
+   "ref": "e6",
+   "item": "TE-E05",
+   "summary": "Apex EDGE 시리즈(나선형)는 36 고유 SKU·총 1,080개부터 최대 60 SKU·1,800개까지 담고, 나선으로 배출하기 어려운 품목을 낱개로 배출하는 VDM(Versatile Dispensing Module)을 둔다. EDGE 3000NA 사양은 최대 36 SKU, 무게 695lb, 폭 30in.",
+   "figure": "36~60 / 1,080~1,800 / 695 / 30",
+   "unit": "SKU / 개 / lb / in",
+   "evidence_type": "사실",
+   "source_name": "Apex Supply Chain Technologies, EDGE Series 브로슈어",
+   "source_type": "기업 자료",
+   "url": "https://apexsupplychain.com/wp-content/uploads/2022/06/Apex_EDGE_Series.pdf",
+   "location": "",
+   "source_date": "2022-06",
+   "lang": "en",
+   "note": "검색 요약 기반. 2020-09판(https://apexsupplychain.com/wp-content/uploads/2020/09/Apex_EDGE_Series.pdf)도 존재"
+  },
+  {
+   "ref": "e7",
+   "item": "TE-E05",
+   "summary": "Fastenal FAST 5000/3000 FAQ는 기계가 110V 단일 콘센트와 인터넷 연결을 요구하고, 별도 OS 없이 내장 프로세서로 동작하며, 모든 통신은 기계가 Fastenal 웹서버로 시작하고 거래는 AES 암호화된다고 적는다.",
+   "figure": "110",
+   "unit": "V",
+   "evidence_type": "사실",
+   "source_name": "Fastenal FAST 5000/3000 Master FAQ",
+   "source_type": "기업 자료",
+   "url": "https://img.fastenal.com/content/documents/2016/08/MasterFAQ2.pdf",
+   "location": "",
+   "source_date": "2016-08",
+   "lang": "en",
+   "note": "검색 요약 기반. Scribd 사본 https://www.scribd.com/document/714282607/MasterFAQ2"
+  },
+  {
+   "ref": "e8",
+   "item": "TE-E05",
+   "summary": "Fastenal의 FASTBin·FASTVend 설치 대수는 2025년 말 136,638대로 1년 전 126,957대에서 늘었다(2차 보도).",
+   "figure": "136,638 / 126,957",
+   "unit": "대(2025년 말 / 2024년 말)",
+   "evidence_type": "사실",
+   "source_name": "Digital Commerce 360, Fastenal ecommerce sales Q4 2025",
+   "source_type": "언론",
+   "url": "https://www.digitalcommerce360.com/2026/01/20/fastenal-ecommerce-sales-q4-2025/",
+   "location": "",
+   "source_date": "2026-01",
+   "lang": "en",
+   "note": "FASTBin(빈 센서형)과 FASTVend 합산 수치. 나선형만의 대수 아님. In Practise 기사(https://inpractise.com/articles/fastenals-industrial-vending-competitive-advantage)는 날짜 불명으로 약 91,000 machine-equivalent 언급"
+  },
+  {
+   "ref": "e9",
+   "item": "TE-E05",
+   "summary": "Fastenal 자료는 지역 직원이 기계마다 구성을 정하고 해당 품목이 필요한 수량으로 안정적으로 배출되는지 시험한다고 적는다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Fastenal FAST Solutions 카탈로그 'The Machine Behind the Machine'(SlideShare)",
+   "source_type": "기업 자료",
+   "url": "https://es.slideshare.net/jacesparkman/9702862-fast-solutions-catalog",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "note": "검색 요약 기반. 낙하 센서 등 배출 감지 하드웨어 언급은 찾지 못함"
+  },
+  {
+   "ref": "e10",
+   "item": "TE-E05",
+   "summary": "나선 자판기의 배출 실패 원인으로 상품이 트레이 앞 끝에 걸려 나선 배출이 막히는 현상, 넓은 칸에서 포장이 나선 사이로 옆으로 미끄러져 걸리는 현상이 특허 배경에 기술된다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "US 특허 6772906 'Apparatus and method for vending from a vending machine' 외",
+   "source_type": "특허",
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6772906",
+   "location": "배경기술",
+   "source_date": "",
+   "lang": "en",
+   "note": "검색 요약에서 두 현상이 여러 특허(6772906, 6145699 'Helix alignment device')에 걸쳐 언급되어 특허별 대응 위치 미확정. 공개된 배출 실패율 수치는 찾지 못함"
+  },
+  {
+   "ref": "e11",
+   "item": "TE-E05",
+   "summary": "자판기 서비스 업체 글은 '돈은 받고 상품은 안 나오는' 현상의 원인으로 나선에 걸린 상품, 모터·트레이 배선 고장, 막히거나 뿌옇게 된 배출 센서를 들고, 서비스 모드 시험 배출로 원인을 가리라고 한다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "의견",
+   "source_name": "VMFS USA, Common vending machine issues and fixes",
+   "source_type": "기업 자료",
+   "url": "https://vmfsusa.com/blogs/business/common-vending-machine-issues-and-fixes",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "note": "판매사 블로그"
+  },
+  {
+   "ref": "e12",
+   "item": "TE-E05",
+   "summary": "Kyocera Unimerco는 산업용 자판기 기반 공구 관리 서비스를 제공하며 로그인부터 새 공구를 손에 쥐기까지 약 10초, 재고가 최소치에 이르면 자동 재주문 또는 알림을 한다고 설명한다.",
+   "figure": "10",
+   "unit": "초",
+   "evidence_type": "주장",
+   "source_name": "Kyocera Unimerco, Tool management",
+   "source_type": "기업 자료",
+   "url": "https://www.kyocera-unimerco.com/en-gb/services/tool-management",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "note": ""
+  },
+  {
+   "ref": "e13",
+   "item": "TE-E05",
+   "summary": "웰킵스인텔리벤은 KISS 2026에서 개인보호구(PPE)·소모성 자재(MRO) 무인 지급 자판기를 선보였다. 주력 '세이프벤'은 보호구 60종을 상시 지급하고 사원증·지문으로 접근을 통제하며, 건설 공구용 '엠알오벤'은 전동 공구 대여·반납을 실시간 모니터링한다. 개인별 지급 한도 설정 시 분실·오남용이 20~30% 줄었다는 자체 조사를 밝혔다.",
+   "figure": "60 / 20~30",
+   "unit": "종 / %",
+   "evidence_type": "주장",
+   "source_name": "산업일보(kidd.co.kr)",
+   "source_type": "언론",
+   "url": "https://kidd.co.kr/news/246672",
+   "location": "",
+   "source_date": "2026-07",
+   "lang": "ko",
+   "note": "배출 방식(나선/락커)은 검색 요약에서 확인되지 않음. 원문 열람 차단"
+  },
+  {
+   "ref": "e14",
+   "item": "TE-E05",
+   "summary": "Hoffmann Group은 GARANT Tool24·HOLEX 24seven 공구 출고 시스템(공구·보호구·소모품 24시간 지급, 재고 추적, ERP 연동)을 팔며 최대 50% 비용 절감을 내세운다. 가격은 공개하지 않는다.",
+   "figure": "50",
+   "unit": "%(비용 절감, 최대)",
+   "evidence_type": "주장",
+   "source_name": "Hoffmann Group, GARANT & HOLEX Tool issuing systems",
+   "source_type": "기업 자료",
+   "url": "https://www.hoffmann-group.com/IE/en/brownlo/areas-of-application/workstations-and-storage/goods-issuing-systems/e/49610/",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "note": ""
+  },
+  {
+   "ref": "e15",
+   "item": "TE-E06",
+   "summary": "Apex Axcess 6100 락커는 높이 2종과 칸 크기를 골라 3도어·6도어 줄을 조합하며, 풀하이트 유닛당 최대 36도어, 단독 컨트롤러당 108도어까지 둔다. 클라우드 플랫폼 Trajectory로 누가·무엇을·언제·어디서 썼는지를 24시간 기록하고 자동 알림을 보낸다.",
+   "figure": "36 / 108",
+   "unit": "도어(유닛당 / 컨트롤러당)",
+   "evidence_type": "사실",
+   "source_name": "Apex Supply Chain Technologies, Axcess 6100 Series 사양서",
+   "source_type": "기업 자료",
+   "url": "https://apexsupplychain.com/wp-content/uploads/2022/06/ApexSCT-Axcess6100.pdf",
+   "location": "",
+   "source_date": "2022-06",
+   "lang": "en",
+   "note": "검색 요약 기반. Axcess 6000(https://apexsupplychain.com/wp-content/uploads/2022/06/ApexSCT-Axcess6000.pdf)은 금속 또는 투명 도어, 여러 칸 크기"
+  },
+  {
+   "ref": "e16",
+   "item": "TE-E06",
+   "summary": "Apex는 2016년 1월 클릭앤콜렉트용으로 칸을 키운 셀프서비스 락커를 내놓았다고 발표했다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Business Wire, Apex Introduces Larger Compartment Locker for Self-Service Shopping Solutions",
+   "source_type": "언론",
+   "url": "https://businesswire.com/news/home/20160117005010/en/Apex-Introduces-Larger-Compartment-Locker-for-Self-Service-Shopping-Solutions",
+   "location": "",
+   "source_date": "2016-01",
+   "lang": "en",
+   "note": "보도자료"
+  },
+  {
+   "ref": "e17",
+   "item": "TE-E06",
+   "summary": "Fastenal 락커형 자판기는 전동 공구와 배터리 같은 부속의 체크아웃·체크인을 자동으로 통제·추적하고, 직원 코드로 접근을 통제해 마지막 사용자를 확인한다. 2011년 기사는 FAST 5000에 큰 품목 배출과 비소모품 체크아웃·체크인용 Auto Locker를 옵션으로 붙일 수 있다고 적었다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Occupational Health & Safety, '24/7 Supply' 및 Fastenal 사례 자료",
+   "source_type": "언론",
+   "url": "https://ohsonline.com/articles/2011/06/01/24-7-supply.aspx",
+   "location": "",
+   "source_date": "2011-06",
+   "lang": "en",
+   "note": "검색 요약 기반으로 문장별 출처가 OH&S 기사와 Fastenal 사례 PDF(https://www.fastenal.com/content/documents/2013/01/HigherEducation_Case%20Study.pdf)에 나뉘어 있을 수 있음. Fastenal 락커 칸 치수 자료는 찾지 못함"
+  },
+  {
+   "ref": "e18",
+   "item": "TE-E06",
+   "summary": "SupplyPro SupplyLocker(2026 데이터시트)는 호환 모듈 조합으로 11~77개 보관 칸을 두며 단독 메인 또는 보조(Auxiliary)로 설치한다. 보조 캐비닛 외형은 79.50in(H)×38.00in(W)×26.70in(D), 무게 274lb.",
+   "figure": "11~77 / 79.50×38.00×26.70 / 274",
+   "unit": "칸 / in / lb",
+   "evidence_type": "사실",
+   "source_name": "SupplyPro SupplyLocker Data Sheet 2026, SupplyLocker Auxiliary Data Sheet",
+   "source_type": "기업 자료",
+   "url": "https://www.supplypro.com/Content/pdfs/SupplyPro SupplyLocker Data Sheet_2026.pdf",
+   "location": "",
+   "source_date": "2026",
+   "lang": "en",
+   "note": "외형 치수는 보조 데이터시트(https://www.supplypro.com/Content/pdfs/SupplyPro%20SupplyLocker%20Auxiliary%20Data%20Sheet.pdf)"
+  },
+  {
+   "ref": "e19",
+   "item": "TE-E06",
+   "summary": "SupplyPro 2026 제품 브로슈어는 SupplyScale 연동을 옵션으로 두어 칸 단위로 무게 기반 수량 추적을 붙일 수 있다고 적는다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "SupplyPro 2026 Product Brochure",
+   "source_type": "기업 자료",
+   "url": "https://supplypro.com/Content/pdfs/2026 SupplyPro Product Brochure_spreads version.pdf",
+   "location": "",
+   "source_date": "2026",
+   "lang": "en",
+   "note": ""
+  },
+  {
+   "ref": "e20",
+   "item": "TE-E06",
+   "summary": "AutoCrib AutoLocker FX Scale은 칸 바닥 저울로 꺼낸 수량을 계산하는 락커로 저울당 5/25/50lb, 최소 분해능 1g/5g/10g. 모터 구동 래치와 다색 LED 상태등이 있고 프레임·칸 크기·옵션·용량을 골라 구성한다.",
+   "figure": "5/25/50 / 1/5/10",
+   "unit": "lb(저울 용량) / g(최소 분해능)",
+   "evidence_type": "사실",
+   "source_name": "AutoCrib AutoLocker FX Scale 사양서(DGI Supply 게시)",
+   "source_type": "기업 자료",
+   "url": "https://cdn.dgisupply.ca/pdf/vending/AutoLocker_FX_Scale.pdf",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "note": "유통사 브로슈어는 장갑부터 연마 디스크·스프레이 캔까지 배출한다고 소개"
+  },
+  {
+   "ref": "e21",
+   "item": "TE-E06",
+   "summary": "Hilti 커넥티드 락커 도움말은 아주 가벼운 품목은 락커 저울이 정확히 감지하지 못할 수 있다고 적는다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Hilti ON!Track 도움말",
+   "source_type": "기업 자료",
+   "url": "https://help.ontrack3.hilti.com/hc/en-us/articles/34399809634961",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "note": "수량이 잘못 표시되는 문제 도움말(https://help.ontrack3.hilti.com/hc/en-us/articles/35233419921809)도 있음. 무게 감지 락커의 알려진 한계"
+  },
+  {
+   "ref": "e22",
+   "item": "TE-E06",
+   "summary": "MSC ControlPoint 락커는 아크릴(plexi glass) 도어와 LED 조명을 갖추고 작은·큰·무거운 품목을 다루며 세 가지 구성(전부 소형 칸 등)으로 나온다.",
+   "figure": "3",
+   "unit": "구성",
+   "evidence_type": "사실",
+   "source_name": "MSC Industrial, Locker ControlPoint Vending 브로슈어",
+   "source_type": "기업 자료",
+   "url": "https://cdn.mscdirect.com/global/media/pdf/solutions/vending/locker-controlpoint-vending.pdf",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "note": "나머지 두 구성은 검색 요약에서 잘려 확인 못 함. MSC 캐비닛형은 440lb 서랍"
+  },
+  {
+   "ref": "e23",
+   "item": "TE-E06",
+   "summary": "Fuji Electric은 2025년 4월 출시 예정 락커형 자판기를 예약 접수했다. 설치 치수 H1,854×W1,785×D650mm, 칸 크기 조절, 냉장 대응, 실물이 보이는 창, 품절 시 결제 차단 기능.",
+   "figure": "1,854×1,785×650",
+   "unit": "mm",
+   "evidence_type": "사실",
+   "source_name": "IPROS(일본 제조업 포털) 락커형 자판기 목록",
+   "source_type": "기업 자료",
+   "url": "https://mono.ipros.com/en/cg3/Locker-type vending machine/",
+   "location": "",
+   "source_date": "2025",
+   "lang": "en",
+   "note": "같은 목록(https://www.ipros.com/en/cg2/Locker-type vending machine)에 칸 크기·수를 맞춤 설계하는 전기 없는 기계식 코인락커형 자판기도 실림"
+  },
+  {
+   "ref": "e24",
+   "item": "TE-E06",
+   "summary": "Selectivend ClearVision 20칸 위성형 스마트 리테일 락커는 30 1/8in×25 3/8in×73 5/16in 크기로 판매된다.",
+   "figure": "20 / 30.125×25.375×73.3125",
+   "unit": "칸 / in",
+   "evidence_type": "사실",
+   "source_name": "WebstaurantStore 상품 페이지",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.webstaurantstore.com/selectivend-clearvision-30-1-8-x-25-3-8-x-73-5-16-20-compartment-satellite-smart-retail-locker-36420014/40BLOCK20D.html",
+   "location": "상품명",
+   "source_date": "",
+   "lang": "en",
+   "note": "가격은 검색 결과에서 확인 못 함"
+  },
+  {
+   "ref": "e25",
+   "item": "TE-E06",
+   "summary": "중국 스마트 셀프 락커 제조사 목록에서 한 업체는 FOB 단가를 상품당 US$900~1,800으로 표시한다.",
+   "figure": "900~1,800",
+   "unit": "US$/대(FOB)",
+   "evidence_type": "사실",
+   "source_name": "Made-in-China.com 스마트 셀프 락커 공장 목록",
+   "source_type": "조달·가격 데이터",
+   "url": "https://kr.made-in-china.com/factory/smart-type-self-locker.html",
+   "location": "",
+   "source_date": "",
+   "lang": "ko",
+   "note": "칸 수 미표시, 업체명 검색 요약에 없음"
+  },
+  {
+   "ref": "e26",
+   "item": "TE-E08",
+   "summary": "엘리베이터식 자판기는 모터 구동 승강 플랫폼이 상품을 받아 취출구까지 내려 주고 광전 센서로 배출을 확인한 뒤 결제를 끝낸다. 판매사는 나선식은 상품이 떨어져 유리병 파손·캔 찌그러짐·도시락 눌림이 생길 수 있다고 하고, 나선식 약 $3,500~6,000, 엘리베이터식 약 $7,500~12,000으로 비교한다.",
+   "figure": "3,500~6,000 / 7,500~12,000",
+   "unit": "US$/대(나선 / 엘리베이터)",
+   "evidence_type": "주장",
+   "source_name": "VMFS USA, How elevator vending machines work",
+   "source_type": "기업 자료",
+   "url": "https://vmfsusa.com/blogs/business/how-elevator-vending-machines-work",
+   "location": "비교 표",
+   "source_date": "",
+   "lang": "en",
+   "note": "엘리베이터 기계 판매사의 홍보성 자료, 단일 출처 가격. 파손률 비교 독립 자료는 찾지 못함"
+  },
+  {
+   "ref": "e27",
+   "item": "TE-E08",
+   "summary": "US 특허 6199720(엘리베이터 승강로를 둔 자판기)과 6513677(깨지기 쉬운 병 음료를 다루는 배출 장치) 등 엘리베이터·리프트식 배출 특허가 있고, 특허 배경은 식품은 떨어뜨리지 말고 부드럽게 전달해야 깨지지 않는다고 적는다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Google Patents US6199720B1, US6513677B1",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/US6513677",
+   "location": "배경기술",
+   "source_date": "",
+   "lang": "en",
+   "note": "US6199720: https://patents.google.com/patent/US6199720 . '식품은 떨어뜨리지 말고' 문장의 정확한 특허 번호는 검색 요약에서 확정 못 함(US 9870671 'Mechanical lift for delivery bins' 등 함께 검색됨)"
+  },
+  {
+   "ref": "e28",
+   "item": "TE-E08",
+   "summary": "특허 배경은 나선(스파이럴) 방식을 가장 널리 쓰는 방식으로 들면서 상품 공간 손실, 기울어진 적재, 상품별 나선 교체 필요를 단점으로 적고, 나선의 힘과 배출구 낙하 충격을 상품 손상 원인으로 든다. 트레이에 평벨트를 적용해 상품을 밀어내는 벨트식 설계도 특허에 있다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "USPTO 특허 11145154 'Enhanced ejection device for an automatic vending machine' 외",
+   "source_type": "특허",
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11145154",
+   "location": "배경기술",
+   "source_date": "",
+   "lang": "en",
+   "note": "검색 요약이 여러 특허(11145154, 10431034, 12441551)를 묶어 서술해 문장별 특허 대응 미확정"
+  },
+  {
+   "ref": "e29",
+   "item": "TE-E08",
+   "summary": "Crane BevMax 4 브로슈어는 X-Y 상품 배출 장치가 문 아래쪽에 숨겨져 들어간다고 하고, BevMax Classic 사양서는 8초 안에 상품을 배출한다고 적는다. BevMax MEDIA2 R290은 723(협폭)·713(광폭) 모델이 35·45 셀렉션, 20oz 병 기준 280·360개를 담는다.",
+   "figure": "8 / 35·45 / 280·360",
+   "unit": "초 / 셀렉션 / 병",
+   "evidence_type": "주장",
+   "source_name": "Crane BevMax 4 브로슈어, BevMax Classic Cut Sheet 2023, BevMax MEDIA2 R290 Sell Sheet 2023",
+   "source_type": "기업 자료",
+   "url": "https://CranePI.com/sites/default/files/2023-03/BevMax%20Classic%20Cut%20Sheet%202023.pdf",
+   "location": "",
+   "source_date": "2023",
+   "lang": "en",
+   "note": "BevMax 4: https://cdn.shopify.com/s/files/1/1165/3474/files/bevmax4_brochure_08_09.pdf , MEDIA2: https://www.cranepi.com/sites/default/files/2023-03/CPI-BevMax-MEDIA2-R290-REFRESH-SellSheet%202023.pdf"
+  },
+  {
+   "ref": "e30",
+   "item": "TE-E08",
+   "summary": "Evoke Elevator 식음료 자판기는 최대 60 셀렉션, 깨지기 쉬운 품목용 부드러운 엘리베이터 배출로 소개된다.",
+   "figure": "60",
+   "unit": "셀렉션",
+   "evidence_type": "주장",
+   "source_name": "Vital Vending Sales 상품 페이지",
+   "source_type": "기업 자료",
+   "url": "https://vitalvendingsales.squarespace.com/equipment/p/evoke-elevator-food-beverage-vending-machine",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "note": "유통사 페이지. 제조사는 Wittern Group 계열(Evoke 브랜드)로 알려져 있으나 이 검색에서 확인한 것은 아님"
+  },
+  {
+   "ref": "e31",
+   "item": "TE-E08",
+   "summary": "igus는 자판기 리프트용 수평·수직 XY 갠트리 구성을 비교하는 백서를 내고, 화장품·건강기능식품 등으로 자판기 품목이 넓어진다고 적는다. 소형 약국용 자동 의약품 배출 장치에 drylin XYZ 갠트리를 쓴 사례를 소개한다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "igus, USA vending machine whitepaper / automated medication dispensing",
+   "source_type": "기업 자료",
+   "url": "https://blog.igus.ca/wp-content/uploads/2026/01/USA_vending-machine_whitepaper.pdf",
+   "location": "",
+   "source_date": "2026-01",
+   "lang": "en",
+   "note": "약국 사례 페이지: https://www.igus.ca/industry/vending-machines/applications/automated-medication-dispensing"
+  },
+  {
+   "ref": "e32",
+   "item": "TE-E08",
+   "summary": "US 특허 9659427은 제어기가 모터로 픽 기구를 x-y 평면의 지점으로 옮기고 별도 피커 암이 z 방향으로 움직이는 로봇팔 자판기를 청구하며, 진공 피커 청구항을 포함한다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "USPTO 특허 9659427 'Vending machine and associated methods'",
+   "source_type": "특허",
+   "url": "https://patents.justia.com/patent/9659427",
+   "location": "청구항",
+   "source_date": "",
+   "lang": "en",
+   "note": "공개번호 US20150021348(https://uspto.report/patent/app/20150021348)"
+  },
+  {
+   "ref": "e33",
+   "item": "TE-E08",
+   "summary": "Alibaba에 SNBC의 XY 로봇팔+엘리베이터 자판기가 약국·화장품 시장용으로 약 $4,000~4,500에 올라와 있다.",
+   "figure": "4,000~4,500",
+   "unit": "US$/대",
+   "evidence_type": "사실",
+   "source_name": "Alibaba 상품 페이지(SNBC XY Robotic Arm and Elevator)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.alibaba.fr/product-detail/SNBC-XY-Robotic-Arm-and-Elevator_1600156489189.html",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "note": "판매자 게시 가격, 사양 미검증"
+  },
+  {
+   "ref": "e34",
+   "item": "TE-E08",
+   "summary": "한성쇼케이스 공식 블로그는 스프링(나선) 회전 방식이 상품 크기·무게 변화에 취약하다고 하고, 자사 최신 제품의 정밀 엘리베이터 배출은 엘리베이터가 내려와 상품을 받아 전달해 낙하 충격·걸림이 거의 없다고 주장한다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "한성쇼케이스 블로그, 냉장자판기 선택 가이드",
+   "source_type": "기업 자료",
+   "url": "https://blog.hansungshowcase.kr/90026",
+   "location": "",
+   "source_date": "",
+   "lang": "ko",
+   "note": "고장률·시험 데이터 제시 없음. 같은 블로그 다른 글 URL도 검색됨"
+  },
+  {
+   "ref": "e35",
+   "item": "TE-E08",
+   "summary": "동서테크는 화장지·생리대 수동 자판기, 종이컵 자동 자판기 등을 제조·유통하고 스마트폰 앱으로 생리대를 무상 공급하는 자판기를 냈으며 IoT 자판기를 개발 중이라고 2019년 기사에 소개됐다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "산업일보(kidd.co.kr)",
+   "source_type": "언론",
+   "url": "https://kidd.co.kr/news/209393",
+   "location": "",
+   "source_date": "2019",
+   "lang": "ko",
+   "note": "배출 방식 언급 없음"
+  },
+  {
+   "ref": "e36",
+   "item": "TE-E08",
+   "summary": "1995년 기사는 국내 자판기 시장에 삼성전자, LG산전, 합동정밀이 차례로 들어왔고 두산기계, 롯데기공, 해태전자, 만도기계 등이 음료 자판기 시장을 겨냥했으며 시장 규모를 약 2천억원으로 전망했다. 롯데기공은 1992년 자판기 사업에 진출했다.",
+   "figure": "2,000",
+   "unit": "억원(1995년 국내 자판기 시장 전망)",
+   "evidence_type": "추정",
+   "source_name": "전자신문 1995-04-11",
+   "source_type": "언론",
+   "url": "https://m.etnews.com/199504110087",
+   "location": "",
+   "source_date": "1995-04",
+   "lang": "ko",
+   "note": "오래된 자료. 현재 제조사 현황 아님. 롯데기공의 2007년 '국내 최초 캔&PET 음료자판기' 출시는 학술지 벤딩인더스트리 자료(https://koreascience.or.kr/article/JAKO200740737638851.page)"
+  },
+  {
+   "ref": "e37",
+   "item": "TE-E08",
+   "summary": "일본 특허에는 세로 나선식 상품 선반(JPS6062179U), 엘리베이터식 상품 선반, 버킷 안의 구동 벨트로 상품을 취출구 쪽으로 보내는 반출 장치(JP3407188B2) 등이 있고, 종래 자판기는 상품 수납실과 취출구의 높이 차로 상품을 자연 낙하·활강시키는 구조가 일반적이었다고 적는다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Google Patents JP3407188B2 외",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/JP3407188B2/en",
+   "location": "배경기술·실시예",
+   "source_date": "",
+   "lang": "ja",
+   "note": "JPS6062179U: https://patents.google.com/patent/JPS6062179U/enExample . 일본 국립과학박물관 '음료 자판기 기술 발달 계통화' 보고서(https://sts.kahaku.go.jp/diversity/document/system/pdf/026.pdf)도 검색되었으나 내용 미확인"
+  },
+  {
+   "ref": "e38",
+   "item": "TE-E08",
+   "summary": "WebstaurantStore는 Selectivend 26셀렉션 스낵 자판기(29×35×72in, 동전기·지폐기·카드리더 포함)를 판매한다.",
+   "figure": "26",
+   "unit": "셀렉션",
+   "evidence_type": "사실",
+   "source_name": "WebstaurantStore 상품 페이지",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.webstaurantstore.com/vend-mach-snack-26-slt-mech-val-cc-29x35x72/40B26VMCBC.html",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "note": "가격은 검색 결과에 없음"
+  },
+  {
+   "ref": "e39",
+   "item": "TE-N01",
+   "summary": "나선(헬릭스) 배출 관련 미국 특허로 US4312460 'Helical vending machine', US4600119 'Helical coil dispensing machine apparatus', US3908858A '나선 배출 유닛용 칸막이 장치', 공구 배출용 US5205436 'Maine tool dispensing device and system'이 있고, 구멍 뚫린 걸이형 포장 배출(US4638922 'Shake compensated hole-punched product vending system'), 수평 진열 배출(US7066348B2) 특허도 있다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Google Patents",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/US4600119",
+   "location": "특허 제목",
+   "source_date": "",
+   "lang": "en",
+   "note": "검색 결과 제목만 확인, 원문 미열람(patents.google.com 차단). 다른 URL: https://patents.google.com/patent/US4312460 , https://patents.google.com/patent/US5205436 , https://patents.google.com/patent/US3908858A/en , https://patents.google.com/patent/US4638922 , https://patents.google.com/patent/US7066348"
+  },
+  {
+   "ref": "e40",
+   "item": "TE-N01",
+   "summary": "AutoCrib RoboCrib는 회전 캐러셀 방식 산업 자판기로 VX1000은 1,048 SKU를 담는다. 상자·포장형 TX750은 19in 터치 화면, 최대 900종 고유 품목, 적재 1,200lb(544kg), 최밀 구성 최대 987빈, 바닥 면적 10ft² 미만으로 소개된다.",
+   "figure": "1,048 / 900 / 1,200(544) / 987",
+   "unit": "SKU / 종 / lb(kg) / 빈",
+   "evidence_type": "주장",
+   "source_name": "Tenaquip AutoCrib RoboCrib VX1000 페이지, RoboCrib TX750 사양서(DGI Supply 게시)",
+   "source_type": "기업 자료",
+   "url": "https://www.tenaquip.com/services/auto-crib/robocrib-vx1000",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "note": "TX750: https://cdn.dgisupply.ca/pdf/vending/RoboCrib_TX750.pdf . 검색 요약에는 캐러셀형이 7초 안에 배출, LX2000은 2,500개 이상이라는 문구도 있었으나 출처 URL 확정 못 함"
+  },
+  {
+   "ref": "e41",
+   "item": "TE-N01",
+   "summary": "CribMaster X3는 나선과 캐러셀 배출을 한 기계에 결합한 소규모 현장용 자판기이고, CribMaster는 낱개 배출을 자동화하는 Auger Vending Kit를 발표했다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Industrial Distribution 'CribMaster Automates Single Item Dispensing', Vending Market Watch",
+   "source_type": "언론",
+   "url": "https://www.inddist.com/supply-chain/press-release/13762853/cribmaster-automates-single-item-dispensing",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "note": "Vending Market Watch 기사: https://www.vendingmarketwatch.com/management/news/11527192/cribmastertm-automates-single-item-dispensing-with-the-latest-release-of-the-auger-vending-kit . X3 사양서 https://www.sourceatlantic.ca/userfiles/solutions%20pages/x3.pdf"
+  },
+  {
+   "ref": "e42",
+   "item": "TE-N01",
+   "summary": "igus 블로그는 식음료·전자·의약품 자판기의 픽앤플레이스 동작에 델타 기구가 최적이라고 주장하고, 백서에서는 갠트리를 픽앤플레이스용 구성으로 설명한다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "igus blog, Automated Vending Solutions – Reduce Costs with the Right Robot",
+   "source_type": "기업 자료",
+   "url": "https://blog.igus.ca/2026/05/20/automated-vending-robots/",
+   "location": "",
+   "source_date": "2026-05",
+   "lang": "en",
+   "note": "부품 판매사 자료"
+  },
+  {
+   "ref": "e43",
+   "item": "TE-F10",
+   "summary": "자동 조제 준비 시스템 특허(US 12365499)는 갠트리 방식이 일반 다관절 로봇팔보다 적어도 3배 또는 4배 빠를 수 있다고 적는다.",
+   "figure": "3~4",
+   "unit": "배(다관절 로봇팔 대비 속도)",
+   "evidence_type": "주장",
+   "source_name": "USPTO 특허 12365499 'Systems and methods for automated prescription preparation'",
+   "source_type": "특허",
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12365499",
+   "location": "상세 설명",
+   "source_date": "",
+   "lang": "en",
+   "note": "출원인 자체 서술, 독립 시험 아님. 검색 요약 기반"
+  },
+  {
+   "ref": "e44",
+   "item": "TE-F10",
+   "summary": "PharmaX 학생 보고서는 3축 직교 갠트리 위에 만든 소형 약국 조제 배출 장치 시제품을 다루며 높은 성공률과 취급 시간 단축을 보고한다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "An-Najah National University 저장소, PharmaX 보고서",
+   "source_type": "학술",
+   "url": "https://repository.najah.edu/bitstreams/3ba69538-db4f-41e6-afd6-b31943eda618/download",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "note": "학부 프로젝트 보고서로 보임, 수치는 검색 요약에 없음"
+  },
+  {
+   "ref": "e45",
+   "item": "TE-F10",
+   "summary": "igus는 소형 약국용 자동 의약품 배출 장치에 drylin XYZ 갠트리를 쓴 사례를 소개하며, 기존 약국 자동화 장비는 대체로 비싸 소형 약국에는 경제적이지 않다고 적는다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "igus UK, automated medicine dispensing system",
+   "source_type": "기업 자료",
+   "url": "https://www.igus.co.uk/info/automated-medicine-dispensing-system",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "note": "디스펜서 배열형인지 갠트리 픽업형인지 검색 요약으로는 구분되지 않음. 고객·국가 정보 미확인"
+  },
+  {
+   "ref": "e46",
+   "item": "TE-N02",
+   "summary": "자판기 부품 판매사 Vendnet USA는 범용 낙하 센서 보드(drop sensor board), 교체용 낙하 센서(모델 3578), 특정 기계(CB300)용 낙하 센서 키트를 판다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Vendnet USA 상품 페이지",
+   "source_type": "조달·가격 데이터",
+   "url": "https://vendnetusa.com/products/drop-sensor-board",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "note": "가격은 검색 결과에 없음. https://vendnetusa.com/pages/drop-sensor-replacement-model-3578 , https://vendnetusa.com/products/drop-sensor-kit-4"
+  },
+  {
+   "ref": "e47",
+   "item": "TE-N02",
+   "summary": "자판기 제어용 광학 배출 감지 시스템 특허(US6794634B2 'Optical vend-sensing system for control of vending machine')가 있고, 자판기 제조사 Fawn Engineering 명의 특허 목록이 공개돼 있다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Google Patents US6794634B2, Justia Patents(Fawn Engineering)",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/US6794634",
+   "location": "특허 제목",
+   "source_date": "",
+   "lang": "en",
+   "note": "제목만 확인, 출원인·구조는 원문 미열람(차단). Fawn Engineering 목록: https://patents.justia.com/assignee/fawn-engineering?page=3"
+  },
+  {
+   "ref": "e48",
+   "item": "TE-N02",
+   "summary": "특허 배경에는 첫 배출 사이클 뒤 상품이 감지되지 않아도 두 번째 배출 사이클을 시도하지 않는 기존 구조의 한계가 서술된다(배출 감지 후 재배출 제어 관련).",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "USPTO 특허 6772906 'Apparatus and method for vending from a vending machine'",
+   "source_type": "특허",
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6772906",
+   "location": "배경기술",
+   "source_date": "",
+   "lang": "en",
+   "note": "검색 요약이 여러 특허를 묶어 서술해 이 문장의 특허 대응은 확정되지 않음"
+  },
+  {
+   "ref": "e49",
+   "item": "TE-N02",
+   "summary": "센서 유통사 Sensor Partners는 자판기 상품 낙하 감지(fall detection) 적용 사례 페이지를 둔다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Sensor Partners, Fall detection of product in vending machine",
+   "source_type": "기업 자료",
+   "url": "https://sensorpartners.com/en/applications/fall-detection-product-in-sale-machine/",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "note": "제목만 확인, 센서 종류·사양은 원문 미열람(차단)"
+  },
+  {
+   "ref": "e50",
+   "item": "TE-N02",
+   "summary": "한국 실용신안 KR900008332Y1 '냉동 자동판매기에 있어서의 상품품절 검출장치'가 있다(배출 감지가 아니라 품절 감지).",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Google Patents KR900008332Y1",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/KR900008332Y1/en%01rdf_load_stackoverflow",
+   "location": "제목",
+   "source_date": "1990",
+   "lang": "ko",
+   "note": "제목만 확인. URL은 검색 결과에 나온 형태 그대로"
+  },
+  {
+   "ref": "e51",
+   "item": "TE-N02",
+   "summary": "Mettler Toledo는 선반 저울 기반 재고 관리 시스템 SmartShelf를 판매한다(무게 기반 꺼냄 감지 계열).",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Mettler Toledo SmartShelf 제품 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.mt.com/my/en/home/products/Industrial_Weighing_Solutions/bench-scales/smartshelf-inventory-management-system.html",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "note": "제목만 확인"
+  },
+  {
+   "ref": "e52",
+   "item": "EC-03",
+   "summary": "숨고에서 거래된 자판기 렌탈 평균 가격은 월 110,000원, 최저 40,000원, 최고 200,000원으로 표시된다.",
+   "figure": "110,000 (40,000~200,000)",
+   "unit": "원/월",
+   "evidence_type": "사실",
+   "source_name": "숨고 자판기 렌탈·구매 가격 페이지",
+   "source_type": "조달·가격 데이터",
+   "url": "https://soomgo.com/prices/%EC%9E%90%ED%8C%90%EA%B8%B0-%EB%A0%8C%ED%83%88%EA%B5%AC%EB%A7%A4",
+   "location": "",
+   "source_date": "",
+   "lang": "ko",
+   "note": "식음료 자판기 중심 견적 데이터, 집계 시점 미확인"
+  },
+  {
+   "ref": "e53",
+   "item": "EC-03",
+   "summary": "자판기 렌탈 안내 글은 월 렌탈료를 소형 캔 전용 150,000~220,000원, 대형 스낵·음료 복합형 320,000~450,000원, 중고 보급형 120,000~200,000원으로 적고, 방문 점검·수리를 포함할수록 오르고 기간이 길수록 월액은 낮아진다고 설명한다.",
+   "figure": "150,000~220,000 / 320,000~450,000 / 120,000~200,000",
+   "unit": "원/월",
+   "evidence_type": "추정",
+   "source_name": "미소(miso.kr) 블로그, 구로구 자판기 렌탈 상담 비용",
+   "source_type": "커뮤니티",
+   "url": "https://miso.kr/blog/thread/%EA%B5%AC%EB%A1%9C%EA%B5%AC/%EC%9E%90%ED%8C%90%EA%B8%B0-%EB%A0%8C%ED%83%88-%EA%B5%AC%EB%A7%A4-%EC%83%81%EB%8B%B4-%EB%B9%84%EC%9A%A9",
+   "location": "",
+   "source_date": "",
+   "lang": "ko",
+   "note": "서비스 중개 플랫폼의 안내 글"
+  },
+  {
+   "ref": "e54",
+   "item": "EC-03",
+   "summary": "미국 자판기 판매사 VMFS는 현금 없는 결제·원격 측정·원격 알림을 갖춘 기본형 나선 자판기를 $3,000~6,000으로 적는다.",
+   "figure": "3,000~6,000",
+   "unit": "US$/대",
+   "evidence_type": "주장",
+   "source_name": "VMFS USA, Smart vending machines cost",
+   "source_type": "기업 자료",
+   "url": "https://vmfsusa.com/smart-vending-machines-cost/",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "note": "판매사 자료"
+  },
+  {
+   "ref": "e55",
+   "item": "EC-03",
+   "summary": "VMFS는 자판기 종류별 가격을 카운터탑 스낵형 약 $1,900부터 엘리베이터식 아이스크림 기계 $19,950까지로, 스낵 자판기는 대체로 $2,000~9,000으로 적고, 공장 재생·재제조품은 신품보다 20~50% 싸다고 한다.",
+   "figure": "1,900~19,950 / 2,000~9,000 / 20~50",
+   "unit": "US$/대 / US$/대 / %(재생품 할인)",
+   "evidence_type": "주장",
+   "source_name": "VMFS USA, How much does a vending machine cost / Snack vending machine cost",
+   "source_type": "기업 자료",
+   "url": "https://vmfsusa.com/how-much-does-a-vending-machine-cost/",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "note": "스낵 가격: https://vmfsusa.com/blogs/business/snack-vending-machine-cost . 주문 제작 가격 가이드(https://vmfsusa.com/blogs/business/custom-vending-machine-cost-complete-pricing-guide)도 검색됐으나 수치 미확인"
+  },
+  {
+   "ref": "e56",
+   "item": "EC-03",
+   "summary": "유럽 자판기 운영사 Selecta는 영국에서 자판기 리스를 계약·모델에 따라 월 £80~400, 신품 구매를 £4,000~15,000으로 안내한다.",
+   "figure": "80~400 / 4,000~15,000",
+   "unit": "GBP/월 / GBP/대",
+   "evidence_type": "사실",
+   "source_name": "Selecta UK, Vending Machine: Buy, Lease or Hire",
+   "source_type": "기업 자료",
+   "url": "https://selecta.com/uk/en/vending-machines",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "note": "식음료 자판기 기준"
+  },
+  {
+   "ref": "e57",
+   "item": "EC-03",
+   "summary": "미국 비용 안내 사이트는 자판기 구매가를 대체로 $3,000~13,000 이상으로 적는다. 다른 안내는 설치·배송 $300~1,000 이상, 보충 월 $100~250, 전기료 월 $10~30을 든다.",
+   "figure": "3,000~13,000+ / 300~1,000+ / 100~250 / 10~30",
+   "unit": "US$/대 / US$ / US$/월 / US$/월",
+   "evidence_type": "추정",
+   "source_name": "ThePricer, How Much Does a Vending Machine Cost?",
+   "source_type": "커뮤니티",
+   "url": "https://www.thepricer.org/?p=7020",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "note": "검색 요약에서 부대비용 수치의 출처가 ThePricer와 SEO형 사이트(risingsunartscentre)로 섞여 있어 대응 미확정. 품질 낮은 출처 포함"
+  },
+  {
+   "ref": "e58",
+   "item": "TE-E08",
+   "summary": "일본 잡화점 로프트에 화장품 샘플 자판기 '로후보'가 시범 설치됐다. 고객이 QR코드를 스캔하고 설문에 답하면 샘플을 받으며 어퓨·바닐라코·달바 등 한국 브랜드 샘플도 들어 있다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "인사이트",
+   "source_type": "언론",
+   "url": "https://www.insight.co.kr/news/504106",
+   "location": "",
+   "source_date": "2026-08",
+   "lang": "ko",
+   "note": "배출 방식·제조사는 검색 요약에서 확인 안 됨"
+  },
+  {
+   "ref": "e59",
+   "item": "TE-E05",
+   "summary": "SecuraStock은 한 캐비닛에 250 SKU를 넣는 산업 자판기를 내세우며, 나선형 기계는 보통 60~80종 고유 부품을 담는다고 비교한다. 나선에 맞지 않는 공구·자산용으로 SecuraLocker를 둔다.",
+   "figure": "250 / 60~80",
+   "unit": "SKU / 종(나선형 기계, 경쟁사 주장)",
+   "evidence_type": "주장",
+   "source_name": "SecuraStock 제품 페이지",
+   "source_type": "기업 자료",
+   "url": "https://securastock.com/securastock",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "note": "경쟁사가 나선형을 비교 대상으로 쓴 홍보 문구. 락커: https://securastock.com/securalocker"
+  },
+  {
+   "ref": "e60",
+   "item": "TE-E05",
+   "summary": "Fastenal은 FAST 5000 등 자판기 배치 사례 PDF를 공개하며, 목록에 의료기관 Mercy Health, Sulzer Pumps, Tompkins County, Terracon(FASTVend) 등이 있다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Fastenal 사례 자료(Mercy Health)",
+   "source_type": "기업 자료",
+   "url": "https://www.fastenal.com/content/documents/2013/01/Mercy Health.pdf",
+   "location": "",
+   "source_date": "2013-01",
+   "lang": "en",
+   "note": "사례 존재만 검색 결과로 확인, 내용 미열람. Sulzer: https://www.fastenal.com/content/documents/web/solutions/Sulzer_CaseStudy.pdf , Terracon: https://pages.fastenal.com/?p=4834"
+  },
+  {
+   "ref": "e61",
+   "item": "TE-E05",
+   "summary": "업계지는 Fastenal의 10,000번째, 50,000번째 산업용 자판기 설치와 활성 기계 100,000대 이상 돌파를 각각 보도했다.",
+   "figure": "10,000 / 50,000 / 100,000+",
+   "unit": "대",
+   "evidence_type": "사실",
+   "source_name": "Industrial Distribution, Vending Times",
+   "source_type": "언론",
+   "url": "https://www.inddist.com/home/news/13768572/fastenal-installs-50000th-fast-vending-machine",
+   "location": "기사 제목",
+   "source_date": "",
+   "lang": "en",
+   "note": "기사 제목만 확인, 보도 시점 미확인. 10,000대: https://www.inddist.com/home/news/13768228/fastenal-installs-10000-industrial-vending-machines , 100,000대: https://www.vendingtimes.com/blogs/fastenal-hits-industrial-vending-milestone-100000-plus-active-machines/"
+  }
+ ],
+ "not_found": [
+  {
+   "item": "TE-E05",
+   "queries": [
+    "공구 자판기 산업용 자판기 나선형 가격",
+    "industrial vending machine price cost helix machine lease per month",
+    "\"industrial vending machine\" cost \"$\" helix coil machine purchase price range",
+    "공구자판기 MRO 자판기 국내 렌탈 월 비용"
+   ],
+   "note": "산업용 나선 자판기의 공개 가격·렌탈료와 국내 공구 자판기 업체 가격은 찾지 못함. 낙하 센서 유무(Fastenal·CribMaster·SupplyBay)도 확인 못 함"
+  },
+  {
+   "item": "TE-E06",
+   "queries": [
+    "락커형 자판기 제작 칸 수 무인 판매 업체",
+    "스마트 락커 자판기 칸 크기 무인 보관함 비품 지급 소프트웨어"
+   ],
+   "note": "국내 락커형 자판기 제조사·칸 사양·가격은 찾지 못함. Fastenal 락커 칸 치수 미확인"
+  },
+  {
+   "item": "TE-E08",
+   "queries": [
+    "국내 자판기 제조사 엘리베이터 방식 스마트 자판기 제작 업체",
+    "스마트 자판기 국산 제조 기업 화장품 자판기 엘리베이터 배출 출시",
+    "롯데기공 자판기 사업 철수 국내 자판기 시장 제조사"
+   ],
+   "note": "현재 국내 엘리베이터·로봇 픽업형 자판기 제조사와 롯데기공 자판기 사업 현황은 확인 못 함"
+  },
+  {
+   "item": "TE-F10",
+   "queries": [
+    "automated kitting system array of dispensers fill tray container multiple items patent",
+    "pharmacy automation canister dispensers vial filling Parata Max cells tablet counting canister array",
+    "automatic kit assembly machine picks components from feeders into tray medical kit procedure pack automation"
+   ],
+   "note": "세 검색어 모두 세션의 웹 검색 한도 소진으로 실행되지 못함. 디스펜서 배열형 키팅(약국 카니스터, 화장품, 부품 키팅, 특허) 자료는 다음 수집에서 다시 찾아야 함"
+  },
+  {
+   "item": "TE-N02",
+   "queries": [
+    "(비전 배출 감지 검색 미실행)"
+   ],
+   "note": "비전 카메라 기반 배출 감지 자료는 검색 한도 소진으로 찾지 못함. 광센서 커튼은 특허·부품 제목 수준만 확인"
+  },
+  {
+   "item": "EC-03",
+   "queries": [
+    "(조달청 종합쇼핑몰 자판기·키오스크 단가 검색 미실행)",
+    "(국내 스마트 자판기·키오스크 제작 단가 언론 검색 미실행)"
+   ],
+   "note": "검색 한도 소진으로 조달청 종합쇼핑몰 단가, 국내 키오스크 단가, 주문 제작 추가 비용 자료를 찾지 못함. 확보한 것은 식음료 자판기 렌탈료(숨고, 미소)와 미국·영국·중국 판매가"
+  }
+ ],
+ "tech_cards": [
+  {
+   "item": "TE-E05",
+   "기능": "공구·보호구·소모품을 칸(나선)별로 담아 사용자 인증 뒤 낱개 또는 정해진 수량을 배출하고 사용 기록·재고를 남기는 산업용 자판기",
+   "작동 원리": "선반마다 모터로 도는 금속 나선(코일)에 상품을 피치 사이에 끼워 두고, 선택 시 나선을 한 바퀴(또는 정해진 각도) 돌려 맨 앞 상품을 앞으로 밀어 떨어뜨린다. 소형 단품용 오거(auger) 나선, 좁은 품목용 V채널 미니 나선, 단일·대형·더블와이드 나선을 섞어 구성한다(e1, e2). 일부 기종은 나선으로 배출이 어려운 품목용 별도 모듈(Apex VDM)을 둔다(e6)",
+   "대표 제품·공급사": "CribMaster ToolBox·Express ToolBox(e1, e2), AutoCrib RDS(e4), SupplyPro SupplyBay(e5), Apex EDGE(e6), Fastenal FAST 5000(e7), Kyocera Unimerco(e12), Hoffmann GARANT Tool24/HOLEX 24seven(e14), 국내 웰킵스인텔리벤 세이프벤·엠알오벤(e13, 배출 방식 미확인)",
+   "용량·처리량": "SupplyBay 최대 70 SKU·평균 35 SKU(e5), AutoCrib RDS 약 70 SKU(e4), Apex EDGE 36~60 SKU·1,080~1,800개(e6), CribMaster 단일 나선 선반당 10 SKU(e1). 경쟁사는 나선형이 보통 60~80종이라고 비교(e59). 로그인부터 수령까지 약 10초(Kyocera Unimerco 주장, e12)",
+   "크기·설치 조건": "Apex EDGE 3000NA 폭 30in·무게 695lb(e6). Fastenal FAST 5000은 110V 단일 콘센트와 인터넷 연결 필요(e7)",
+   "다룰 수 있는 품목": "나선 피치 사이에 들어가는 포장·단품: 공구 인서트, 용접 팁, 배터리 등(e1). 2.5in 나선은 피치 수 5~32개, 칸 깊이 약 4.04~0.53in(e2). 상업용 기준 코일 간격 11.2~116.3mm, 상품 두께는 간격보다 0.1in 이상 작아야 함(e3)",
+   "적용 사례": "Fastenal FASTBin·FASTVend 합계 2025년 말 136,638대(e8), 10,000·50,000번째 설치와 활성 100,000대 이상 보도(e61), 사례 자료에 의료기관 Mercy Health·Sulzer 등(e60)",
+   "연동 방식": "Fastenal은 기계가 웹서버로 통신을 시작하고 AES 암호화(e7). Kyocera Unimerco 최소 재고 자동 재주문(e12), Hoffmann ERP 연동(e14)",
+   "안전·인증": "",
+   "위생": "",
+   "유지보수": "Fastenal은 지역 직원이 구성·배출 시험을 한다고 설명(e9). 공급사가 보충·관리를 맡는 VMI형 운영이 많음(e9, e12)",
+   "가격": "산업용 나선 자판기의 공개 가격은 찾지 못함(AutoCrib 견적 요청 방식, e4). 상업용 나선 자판기는 $3,000~6,000(e54)",
+   "리드타임": "",
+   "알려진 문제": "상품이 트레이 앞 끝에 걸리거나 넓은 칸에서 나선 사이로 미끄러져 배출이 막힘(e10). 상품 걸림, 모터·배선 고장, 배출 센서 오염(e11). 공개 배출 실패율 수치는 찾지 못함",
+   "evidence_refs": [
+    "e1",
+    "e2",
+    "e3",
+    "e4",
+    "e5",
+    "e6",
+    "e7",
+    "e8",
+    "e9",
+    "e10",
+    "e11",
+    "e12",
+    "e13",
+    "e14",
+    "e54",
+    "e59",
+    "e60",
+    "e61"
+   ]
+  },
+  {
+   "item": "TE-E06",
+   "기능": "문이 달린 칸마다 전자 잠금을 두고 인증된 사용자에게 해당 칸만 열어 주는 방식으로 큰 품목·고가 공구의 지급, 체크아웃·체크인(반납)을 관리",
+   "작동 원리": "모터 구동 래치가 칸 문을 열고 LED 상태등으로 칸을 표시한다(e20). 칸 단위 저울을 붙이면 무게로 꺼낸 수량을 계산(AutoLocker FX Scale, SupplyScale, e19, e20). 사용자는 직원 코드·사원증 등으로 인증(e17)",
+   "대표 제품·공급사": "Apex Axcess 6000·6100(e15), AutoCrib AutoLocker FX/FX Scale(e20), SupplyPro SupplyLocker(e18), Fastenal 락커(e17), MSC ControlPoint 락커(e22), Hilti 커넥티드 락커(e21), SecuraStock SecuraLocker(e59), 일본 Fuji Electric 락커형 자판기(e23), Selectivend ClearVision(e24)",
+   "용량·처리량": "Apex 6100 유닛당 최대 36도어, 컨트롤러당 108도어(e15). SupplyLocker 모듈 조합 11~77칸(e18). Selectivend 20칸(e24)",
+   "크기·설치 조건": "SupplyLocker 보조 캐비닛 79.50×38.00×26.70in, 274lb(e18). Fuji Electric H1,854×W1,785×D650mm(e23). Selectivend 30 1/8×25 3/8×73 5/16in(e24)",
+   "다룰 수 있는 품목": "나선에 맞지 않는 크거나 무거운 품목, 전동 공구·배터리 같은 반납형 자산(e17, e22, e59). 저울 락커는 장갑부터 연마 디스크·스프레이 캔까지(e20)",
+   "적용 사례": "Fastenal 고등교육기관 사례 자료(전동 공구 체크아웃·체크인, e17). Apex 2016년 클릭앤콜렉트용 대형 칸 출시(e16)",
+   "연동 방식": "Apex Trajectory 클라우드 플랫폼으로 사용 기록과 자동 알림(e15). SupplyLocker는 메인 또는 보조로 다른 유닛과 연결(e18)",
+   "안전·인증": "",
+   "위생": "Fuji Electric 모델은 냉장 대응(e23)",
+   "유지보수": "",
+   "가격": "중국 스마트 락커 FOB US$900~1,800(e25). 산업용 락커 자판기 공개 가격은 찾지 못함",
+   "리드타임": "Fuji Electric 2025년 4월 출시 예정으로 예약 접수(e23)",
+   "알려진 문제": "무게 감지 락커는 아주 가벼운 품목을 정확히 감지하지 못할 수 있고 수량 표시 오류 도움말이 있음(Hilti, e21)",
+   "evidence_refs": [
+    "e15",
+    "e16",
+    "e17",
+    "e18",
+    "e19",
+    "e20",
+    "e21",
+    "e22",
+    "e23",
+    "e24",
+    "e25",
+    "e59"
+   ]
+  },
+  {
+   "item": "TE-E08",
+   "기능": "상업용 자판기에서 선택된 상품을 수납부에서 취출구까지 옮기는 배출 구조",
+   "작동 원리": "나선식: 나선을 돌려 상품을 밀어 낙하(e3, e28). 엘리베이터·승강식: 모터 구동 플랫폼이 상품 앞까지 올라가 받아 취출구로 내려 줌, 광전 센서로 배출 확인(e26, e27). X-Y 배출 장치: BevMax처럼 운반 장치가 X-Y로 움직여 상품을 받아 옴(e29). 벨트식: 트레이 바닥 평벨트나 버킷 내부 구동 벨트로 상품을 앞으로 보냄(e28, e37). 로봇 픽업형: x-y 이동 픽 기구와 z축 피커(진공 흡착 포함)(e32), XY 로봇팔+엘리베이터(e33). 락커형: 칸 문을 열어 꺼내게 함(TE-E06 참조, e23). 종래 일본 자판기는 높이 차로 자연 낙하·활강(e37)",
+   "대표 제품·공급사": "Crane Merchant(나선, e3), Crane BevMax(X-Y, e29), Evoke Elevator(e30), VMFS(판매, e26), Selectivend(e38), SNBC(로봇팔, e33), Fuji Electric(락커형, e23), igus(갠트리 부품, e31), 국내 한성쇼케이스(엘리베이터 주장, e34), 동서테크(위생용품 자판기, e35)",
+   "용량·처리량": "BevMax MEDIA2 35·45 셀렉션, 20oz 병 280·360개, BevMax Classic 8초 배출(e29). Evoke 최대 60 셀렉션(e30). Selectivend 26 셀렉션(e38)",
+   "크기·설치 조건": "Selectivend 스낵 29×35×72in(e38)",
+   "다룰 수 있는 품목": "나선식은 코일 간격 범위 안의 포장 스낵·소형 음료(e3, e26). 엘리베이터·X-Y식은 유리병, 도시락, 전자제품, 큰 포장(판매사 주장, e26). 로봇 픽업형은 약국·화장품 시장 대상(e33)",
+   "적용 사례": "일본 로프트 화장품 샘플 자판기 '로후보' 시범 설치(2026-08, e58)",
+   "연동 방식": "",
+   "안전·인증": "Crane R290 콤보는 UL·cUL·FCC·CE, Energy Star 4.0 언급(검색 요약)",
+   "위생": "",
+   "유지보수": "",
+   "가격": "나선식 약 $3,500~6,000, 엘리베이터식 약 $7,500~12,000(판매사 비교, e26). SNBC XY 로봇팔 기기 $4,000~4,500(판매자 게시, e33)",
+   "리드타임": "",
+   "알려진 문제": "나선 회전 힘과 낙하 충격으로 상품 손상, 공간 손실, 상품별 나선 교체 필요(특허 배경, e28). 나선식은 상품 크기·무게 변화에 취약하다는 제조사 주장(e34). 방식별 파손률을 비교한 독립 자료는 찾지 못함",
+   "evidence_refs": [
+    "e3",
+    "e23",
+    "e26",
+    "e27",
+    "e28",
+    "e29",
+    "e30",
+    "e31",
+    "e32",
+    "e33",
+    "e34",
+    "e35",
+    "e36",
+    "e37",
+    "e38",
+    "e58"
+   ]
+  },
+  {
+   "item": "TE-F10",
+   "기능": "여러 디스펜서(카니스터·피더)를 나란히 두고 트레이·용기에 품목을 모아 키트를 만드는 자동 장치",
+   "작동 원리": "이번 수집에서는 디스펜서 배열형 키팅 장치 자료를 직접 찾지 못했다. 인접 자료로 3축 직교 갠트리가 약품을 집어 담는 소형 약국 조제 장치(e44, e45)와 갠트리 방식 조제 준비 시스템 특허(e43)가 있다",
+   "대표 제품·공급사": "igus drylin XYZ 갠트리(약국 사례, e45)",
+   "용량·처리량": "갠트리가 다관절 로봇팔보다 3~4배 빠를 수 있다는 특허 서술(e43)",
+   "크기·설치 조건": "",
+   "다룰 수 있는 품목": "",
+   "적용 사례": "소형 약국용 자동 의약품 배출 장치(igus 소개, 고객 미상, e45)",
+   "연동 방식": "",
+   "안전·인증": "",
+   "위생": "",
+   "유지보수": "",
+   "가격": "기존 약국 자동화 장비는 소형 약국에 경제적이지 않다는 부품사 서술(e45)",
+   "리드타임": "",
+   "알려진 문제": "",
+   "evidence_refs": [
+    "e43",
+    "e44",
+    "e45"
+   ]
+  },
+  {
+   "item": "TE-N01",
+   "기능": "보관부에서 품목을 하나씩(또는 정해진 수량) 분리해 내보내는 기계 메커니즘",
+   "작동 원리": "나선(코일): 피치 사이에 품목을 끼우고 회전으로 전진·낙하(e1, e2, e3, e39). 푸셔·벨트: 트레이 바닥 평벨트나 밀대로 앞으로 밀어 냄(e28). 버킷 내부 구동 벨트로 취출구 쪽 이송(e37). 중력: 수납부와 취출구 높이 차로 자연 낙하·활강(e37). 걸이형: 구멍 뚫린 포장을 고리에 걸어 배출(e39). 회전 캐러셀: 칸이 달린 원형 드럼을 돌려 해당 칸만 문으로 노출(RoboCrib, e40, CribMaster X3 결합형 e41). 엘리베이터·X-Y 운반: 운반 장치가 상품 위치로 가서 받아 내려 줌(e26, e29). 흡착·로봇 픽업: x-y 갠트리+z축 진공 피커(e32), 델타 기구·갠트리(e42)",
+   "대표 제품·공급사": "CribMaster(오거 나선·Auger Vending Kit, e1, e41), AutoCrib RoboCrib(캐러셀, e40), Crane(나선·X-Y, e3, e29), igus(갠트리·델타 부품, e42), SNBC(XY 로봇팔, e33)",
+   "용량·처리량": "RoboCrib VX1000 1,048 SKU, TX750 최대 900종·987빈(e40)",
+   "크기·설치 조건": "RoboCrib TX750 바닥 10ft² 미만, 적재 1,200lb(e40)",
+   "다룰 수 있는 품목": "나선: 코일 간격(11.2~116.3mm)보다 0.1in 이상 얇은 포장(e3), 오거 나선은 인서트 같은 소형 단품(e1). 캐러셀: 상자·포장형 품목(e40). 엘리베이터: 깨지기 쉬운 병·큰 포장(e26)",
+   "적용 사례": "",
+   "연동 방식": "",
+   "안전·인증": "",
+   "위생": "",
+   "유지보수": "",
+   "가격": "",
+   "리드타임": "",
+   "알려진 문제": "나선: 앞 끝 걸림, 옆 미끄러짐(e10), 상품별 나선 교체·공간 손실(e28)",
+   "evidence_refs": [
+    "e1",
+    "e2",
+    "e3",
+    "e10",
+    "e26",
+    "e28",
+    "e29",
+    "e32",
+    "e33",
+    "e37",
+    "e39",
+    "e40",
+    "e41",
+    "e42"
+   ]
+  },
+  {
+   "item": "TE-N02",
+   "기능": "배출 동작 뒤 품목이 실제로 나왔는지, 몇 개가 꺼내졌는지 확인하는 감지",
+   "작동 원리": "광센서 커튼(drop sensor): 배출구 아래를 가로지르는 광선이 낙하 상품에 가려지는지로 판정, 미감지 시 재시도 여부를 제어(e46, e47, e48, e49). 엘리베이터식은 광전 센서로 배출 확인 뒤 결제 완료(e26). 중량: 칸·선반 저울로 무게 변화에서 꺼낸 수량 계산(e19, e20, e51). 비전: 이번 수집에서 자료 찾지 못함",
+   "대표 제품·공급사": "Vendnet USA(낙하 센서 보드·키트, e46), Sensor Partners(낙하 감지 적용, e49), Fawn Engineering(관련 특허, e47), AutoCrib AutoLocker FX Scale(e20), SupplyPro SupplyScale(e19), Mettler Toledo SmartShelf(e51)",
+   "용량·처리량": "AutoLocker FX Scale 저울당 5/25/50lb, 최소 분해능 1/5/10g(e20)",
+   "크기·설치 조건": "",
+   "다룰 수 있는 품목": "저울식은 아주 가벼운 품목 감지가 어려울 수 있음(e21)",
+   "적용 사례": "",
+   "연동 방식": "",
+   "안전·인증": "",
+   "위생": "",
+   "유지보수": "배출 센서가 막히거나 뿌옇게 되면 '돈은 받고 상품은 안 나옴' 증상의 원인이 됨(e11). 교체용 센서 부품이 따로 팔림(e46)",
+   "가격": "",
+   "리드타임": "",
+   "알려진 문제": "첫 사이클 뒤 미감지 시 재배출하지 않는 구조의 한계(특허 배경, e48). 저울 락커 수량 표시 오류(e21)",
+   "evidence_refs": [
+    "e11",
+    "e19",
+    "e20",
+    "e21",
+    "e26",
+    "e46",
+    "e47",
+    "e48",
+    "e49",
+    "e50",
+    "e51"
+   ]
+  }
+ ],
+ "players": [
+  {
+   "name": "Fastenal",
+   "country": "US",
+   "category": "PC07",
+   "product": "FAST 5000 나선형 자판기, FASTVend·FASTBin, 락커형 자판기",
+   "url": "https://www.fastenal.com/content/documents/2013/01/Mercy Health.pdf",
+   "medical_reference": "Mercy Health 사례 자료(2013년 게시) 존재, 현재 운영 여부 불명",
+   "api": "기계가 Fastenal 웹서버로 통신 시작, AES 암호화(e7)",
+   "note": "2025년 말 FASTBin·FASTVend 136,638대",
+   "evidence_refs": [
+    "e7",
+    "e8",
+    "e9",
+    "e17",
+    "e60",
+    "e61"
+   ]
+  },
+  {
+   "name": "AutoCrib",
+   "country": "US",
+   "category": "PC07",
+   "product": "RDS(나선), RoboCrib VX500/VX1000/TX750/LX2000(캐러셀·상자형), AutoLocker FX/FX Scale",
+   "url": "https://www.tenaquip.com/services/auto-crib",
+   "medical_reference": "",
+   "api": "",
+   "note": "가격 견적 요청 방식",
+   "evidence_refs": [
+    "e4",
+    "e20",
+    "e40"
+   ]
+  },
+  {
+   "name": "Apex Supply Chain Technologies(Apex Industrial Technologies)",
+   "country": "US",
+   "category": "PC07",
+   "product": "EDGE 나선형 자판기, Axcess 6000/6100/6300 락커, Trajectory 클라우드",
+   "url": "https://apexsupplychain.com/wp-content/uploads/2022/06/ApexSCT-Axcess6100.pdf",
+   "medical_reference": "",
+   "api": "Trajectory 클라우드 플랫폼",
+   "note": "2016년 클릭앤콜렉트용 대형 칸 락커 발표",
+   "evidence_refs": [
+    "e6",
+    "e15",
+    "e16"
+   ]
+  },
+  {
+   "name": "CribMaster",
+   "country": "US",
+   "category": "PC07",
+   "product": "ToolBox·Express ToolBox(나선), X3(나선+캐러셀), ProStock, Express Vend, Auger Vending Kit",
+   "url": "https://www.inddist.com/supply-chain/press-release/13762853/cribmaster-automates-single-item-dispensing",
+   "medical_reference": "",
+   "api": "",
+   "note": "Stanley Black & Decker 소속 여부는 이번 검색에서 확인 안 됨",
+   "evidence_refs": [
+    "e1",
+    "e2",
+    "e41"
+   ]
+  },
+  {
+   "name": "SupplyPro",
+   "country": "US",
+   "category": "PC07",
+   "product": "SupplyBay(나선), SupplyLocker, SupplyScale, SmartBin, SupplyCabinet",
+   "url": "https://supplypro.com/products/supplybay",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e5",
+    "e18",
+    "e19"
+   ]
+  },
+  {
+   "name": "Kyocera Unimerco",
+   "country": "DK",
+   "category": "PC07",
+   "product": "산업용 자판기 기반 공구 관리 서비스",
+   "url": "https://www.kyocera-unimerco.com/en-gb/services/tool-management",
+   "medical_reference": "",
+   "api": "최소 재고 자동 재주문·알림",
+   "note": "",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "Hoffmann Group",
+   "country": "DE",
+   "category": "PC07",
+   "product": "GARANT Tool24, HOLEX 24seven 공구 출고 시스템",
+   "url": "https://www.hoffmann-group.com/IE/en/brownlo/areas-of-application/workstations-and-storage/goods-issuing-systems/e/49610/",
+   "medical_reference": "",
+   "api": "ERP 연동 강조",
+   "note": "",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "웰킵스인텔리벤",
+   "country": "KR",
+   "category": "PC07",
+   "product": "세이프벤(보호구 60종 지급), 엠알오벤(공구 대여·반납)",
+   "url": "https://kidd.co.kr/news/246672",
+   "medical_reference": "",
+   "api": "",
+   "note": "KISS 2026 출품. 사원증·지문 인증",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "MSC Industrial Supply",
+   "country": "US",
+   "category": "PC07",
+   "product": "ControlPoint 락커·캐비닛 자판기",
+   "url": "https://cdn.mscdirect.com/global/media/pdf/solutions/vending/locker-controlpoint-vending.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "name": "Hilti",
+   "country": "LI",
+   "category": "PC07",
+   "product": "ON!Track 커넥티드 락커(무게 감지)",
+   "url": "https://help.ontrack3.hilti.com/hc/en-us/articles/34399809634961",
+   "medical_reference": "",
+   "api": "",
+   "note": "가벼운 품목 감지 한계 도움말",
+   "evidence_refs": [
+    "e21"
+   ]
+  },
+  {
+   "name": "SecuraStock",
+   "country": "US",
+   "category": "PC07",
+   "product": "SecuraStock(250 SKU 캐비닛), SecuraLocker",
+   "url": "https://securastock.com/securastock",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e59"
+   ]
+  },
+  {
+   "name": "Würth Industry",
+   "country": "US",
+   "category": "PC07",
+   "product": "산업용 자판기 프로그램(브로슈어에 SupplyBay 등)",
+   "url": "https://www.wurthindustry.com/media/downloads/pdf/Vending_Brochure_11x17_Digital~1.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 결과에서 브로슈어 존재만 확인",
+   "evidence_refs": []
+  },
+  {
+   "name": "Optimas Solutions",
+   "country": "US",
+   "category": "PC07",
+   "product": "Vending Solutions(자판기 프로그램)",
+   "url": "https://optimas.com/wp-content/uploads/2021/06/SellSheet_Vending_Solutions.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "원문 미열람",
+   "evidence_refs": []
+  },
+  {
+   "name": "RS Components",
+   "country": "GB",
+   "category": "PC07",
+   "product": "RS VendStock",
+   "url": "https://uk.rs-online.com/web/content/services/inventory-solutions/rs-vendstock",
+   "medical_reference": "",
+   "api": "",
+   "note": "원문 미열람",
+   "evidence_refs": []
+  },
+  {
+   "name": "Penn Care / VendNovation",
+   "country": "US",
+   "category": "PC07",
+   "product": "Optima Helix(산업·EMS용), 터치형(IT용)",
+   "url": "https://www.penncare.net/wp-content/uploads/2026/01/VendNovation_Product-Catalog_web_v4wPCinfo.pdf",
+   "medical_reference": "EMS(응급의료) 용도 언급, 구체 기관 미확인",
+   "api": "",
+   "note": "",
+   "evidence_refs": []
+  },
+  {
+   "name": "Sandvik Coromant",
+   "country": "SE",
+   "category": "PC16",
+   "product": "CoroPlus Tool Supply(공구 재고 소프트웨어)",
+   "url": "https://www.sandvik.coromant.com/ko-kr/tools/digital-machining/coroplus-tool-supply",
+   "medical_reference": "",
+   "api": "관리 시스템으로 사용 정보 전송",
+   "note": "",
+   "evidence_refs": []
+  },
+  {
+   "name": "하이머코리아(HAIMER)",
+   "country": "KR",
+   "category": "PC07",
+   "product": "디지털 공구 관리·공구실 자동화",
+   "url": "https://kidd.co.kr/news/246672",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약 언급만, URL은 같은 검색 묶음",
+   "evidence_refs": []
+  },
+  {
+   "name": "Tenaquip",
+   "country": "CA",
+   "category": "PC07",
+   "product": "AutoCrib 유통·VMI",
+   "url": "https://www.tenaquip.com/services/auto-crib",
+   "medical_reference": "",
+   "api": "",
+   "note": "유통사",
+   "evidence_refs": [
+    "e40"
+   ]
+  },
+  {
+   "name": "DGI Supply",
+   "country": "CA",
+   "category": "PC07",
+   "product": "AutoCrib 사양서 게시 유통사",
+   "url": "https://cdn.dgisupply.ca/pdf/vending/AutoLocker_FX_Scale.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "유통사",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "name": "Source Atlantic",
+   "country": "CA",
+   "category": "PC07",
+   "product": "CribMaster 사양서 게시 유통사",
+   "url": "https://www.sourceatlantic.ca/userfiles/solutions%20pages/express-toolbox.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "유통사",
+   "evidence_refs": [
+    "e2"
+   ]
+  },
+  {
+   "name": "Southwest Solutions Group",
+   "country": "US",
+   "category": "PC20",
+   "product": "산업용 자판기 카탈로그, 스마트 락커, 자산 추적 락커 자판기",
+   "url": "https://www.southwestsolutions.com/wp-content/uploads/2021/02/industrial-vending-machines-catalog.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AutoCrib 등 유통",
+   "evidence_refs": []
+  },
+  {
+   "name": "Hisco / Southern Carlson / Caulfield Industrial / Van Meter",
+   "country": "US",
+   "category": "PC07",
+   "product": "AutoCrib·락커 자판기 유통(VMI)",
+   "url": "https://www.hisco.com/vmi-autocrib",
+   "medical_reference": "",
+   "api": "",
+   "note": "유통사 묶음. Southern Carlson https://www.southerncarlson.com/vending-solutions/autolocker-fx , Van Meter https://media.vanmeterinc.com/image/upload/marketing/services/2021_Locker_Van_Meter.pdf",
+   "evidence_refs": []
+  },
+  {
+   "name": "SupplyPoint",
+   "country": "US",
+   "category": "PC07",
+   "product": "산업용 락커(Clear Front Locker 등)",
+   "url": "https://supplypoint.com/node/412",
+   "medical_reference": "",
+   "api": "",
+   "note": "원문 미열람",
+   "evidence_refs": []
+  },
+  {
+   "name": "Crane Payment Innovations(Crane Merchandising)",
+   "country": "US",
+   "category": "PC08",
+   "product": "Merchant(나선) 자판기, BevMax(X-Y 배출) 음료 자판기",
+   "url": "https://www.cranepi.com/sites/default/files/2023-03/Merchant%20Vending%20graphic%20%26%20configurations.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e3",
+    "e29"
+   ]
+  },
+  {
+   "name": "VMFS USA",
+   "country": "US",
+   "category": "PC08",
+   "product": "나선·엘리베이터 자판기 판매",
+   "url": "https://vmfsusa.com/blogs/business/how-elevator-vending-machines-work",
+   "medical_reference": "",
+   "api": "",
+   "note": "판매사",
+   "evidence_refs": [
+    "e11",
+    "e26",
+    "e54",
+    "e55"
+   ]
+  },
+  {
+   "name": "Selectivend",
+   "country": "US",
+   "category": "PC08",
+   "product": "스낵·음료 자판기, ClearVision 스마트 리테일 락커",
+   "url": "https://www.webstaurantstore.com/vend-mach-snack-26-slt-mech-val-cc-29x35x72/40B26VMCBC.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "WebstaurantStore 판매",
+   "evidence_refs": [
+    "e24",
+    "e38"
+   ]
+  },
+  {
+   "name": "Evoke(엘리베이터 자판기) / Vital Vending Sales",
+   "country": "US",
+   "category": "PC08",
+   "product": "Evoke Elevator 식음료 자판기",
+   "url": "https://vitalvendingsales.squarespace.com/equipment/p/evoke-elevator-food-beverage-vending-machine",
+   "medical_reference": "",
+   "api": "",
+   "note": "제조사 확인 안 됨",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "name": "AMS(Automatic Merchandising Systems)",
+   "country": "US",
+   "category": "PC08",
+   "product": "나선 자판기, 코일 부품",
+   "url": "https://www.gumball.com/pages/ams-vending-machine-coils-parts-list",
+   "medical_reference": "",
+   "api": "",
+   "note": "코일 부품 목록(gumball.com), Betson 사양서",
+   "evidence_refs": []
+  },
+  {
+   "name": "Fuji Electric",
+   "country": "JP",
+   "category": "PC08",
+   "product": "락커형 자판기(2025년 4월 출시 예정)",
+   "url": "https://mono.ipros.com/en/cg3/Locker-type vending machine/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "name": "SNBC(新北洋)",
+   "country": "CN",
+   "category": "PC08",
+   "product": "XY 로봇팔+엘리베이터 자판기",
+   "url": "https://www.alibaba.fr/product-detail/SNBC-XY-Robotic-Arm-and-Elevator_1600156489189.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "판매자 게시",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "igus",
+   "country": "DE",
+   "category": "PC21",
+   "product": "drylin XYZ 갠트리·델타 로봇 부품(자판기·약국 배출용)",
+   "url": "https://www.igus.co.uk/info/automated-medicine-dispensing-system",
+   "medical_reference": "소형 약국용 의약품 배출 장치 사례 소개, 약국명 미확인",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e31",
+    "e42",
+    "e45"
+   ]
+  },
+  {
+   "name": "한성쇼케이스",
+   "country": "KR",
+   "category": "PC08",
+   "product": "냉장 쇼케이스·냉장 자판기(엘리베이터 배출 주장)",
+   "url": "https://blog.hansungshowcase.kr/90026",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e34"
+   ]
+  },
+  {
+   "name": "동서테크",
+   "country": "KR",
+   "category": "PC08",
+   "product": "화장지·생리대 자판기, 종이컵 자판기, IoT 자판기",
+   "url": "https://kidd.co.kr/news/209393",
+   "medical_reference": "",
+   "api": "",
+   "note": "2019년 기사",
+   "evidence_refs": [
+    "e35"
+   ]
+  },
+  {
+   "name": "롯데기공",
+   "country": "KR",
+   "category": "PC08",
+   "product": "음료 자판기(1992 진출, 2007 캔&PET 자판기)",
+   "url": "https://m.etnews.com/199504110087",
+   "medical_reference": "",
+   "api": "",
+   "note": "현재 자판기 사업 상태 미확인",
+   "evidence_refs": [
+    "e36"
+   ]
+  },
+  {
+   "name": "삼성전자·LG산전·합동정밀·두산기계·해태전자·만도기계",
+   "country": "KR",
+   "category": "PC08",
+   "product": "1990년대 자판기 사업 참여 기업",
+   "url": "https://m.etnews.com/199504110087",
+   "medical_reference": "",
+   "api": "",
+   "note": "1995년 기사 기준, 현재 사업 여부 미확인",
+   "evidence_refs": [
+    "e36"
+   ]
+  },
+  {
+   "name": "Selecta",
+   "country": "CH",
+   "category": "PC08",
+   "product": "자판기 운영·리스(유럽)",
+   "url": "https://selecta.com/uk/en/vending-machines",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e56"
+   ]
+  },
+  {
+   "name": "Pitney Bowes",
+   "country": "US",
+   "category": "PC05",
+   "product": "스마트 락커(택배·자산 관리)",
+   "url": "https://www.pitneybowes.com/us/blog/smart-locker-sizes-turnkey-and-modular-system-designs.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "칸 높이 구성 자료",
+   "evidence_refs": []
+  },
+  {
+   "name": "Meridian Kiosks",
+   "country": "US",
+   "category": "PC08",
+   "product": "스마트 락커·키오스크",
+   "url": "https://www.meridiankiosks.com/configurator/smart-locker-dimensions-page.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": []
+  },
+  {
+   "name": "Vendnet USA",
+   "country": "US",
+   "category": "PC13",
+   "product": "자판기 낙하 센서 보드·키트",
+   "url": "https://vendnetusa.com/products/drop-sensor-board",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e46"
+   ]
+  },
+  {
+   "name": "Sensor Partners",
+   "country": "BE",
+   "category": "PC13",
+   "product": "자판기 상품 낙하 감지 센서 적용",
+   "url": "https://sensorpartners.com/en/applications/fall-detection-product-in-sale-machine/",
+   "medical_reference": "",
+   "api": "",
+   "note": "국가는 확인 안 됨(벨기에·네덜란드 기반으로 알려짐, 이번 검색으로 미확인)",
+   "evidence_refs": [
+    "e49"
+   ]
+  },
+  {
+   "name": "Fawn Engineering",
+   "country": "US",
+   "category": "PC08",
+   "product": "자판기(배출 감지 관련 특허 보유)",
+   "url": "https://patents.justia.com/assignee/fawn-engineering?page=3",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e47"
+   ]
+  },
+  {
+   "name": "Mettler Toledo",
+   "country": "CH",
+   "category": "PC13",
+   "product": "SmartShelf 선반 저울 재고 관리",
+   "url": "https://www.mt.com/my/en/home/products/Industrial_Weighing_Solutions/bench-scales/smartshelf-inventory-management-system.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e51"
+   ]
+  },
+  {
+   "name": "Suzohapp",
+   "country": "US",
+   "category": "PC08",
+   "product": "자판기 부품",
+   "url": "https://na.suzohapp.com/products/vending parts/17500038",
+   "medical_reference": "",
+   "api": "",
+   "note": "부품 종류 미확인",
+   "evidence_refs": []
+  },
+  {
+   "name": "숨고",
+   "country": "KR",
+   "category": "PC26",
+   "product": "자판기 렌탈·구매 견적 중개(가격 데이터)",
+   "url": "https://soomgo.com/prices/%EC%9E%90%ED%8C%90%EA%B8%B0-%EB%A0%8C%ED%83%88%EA%B5%AC%EB%A7%A4",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e52"
+   ]
+  },
+  {
+   "name": "미소(miso.kr)",
+   "country": "KR",
+   "category": "PC26",
+   "product": "생활 서비스 중개, 자판기 렌탈 비용 안내",
+   "url": "https://miso.kr/blog/%EC%9E%90%ED%8C%90%EA%B8%B0-%EB%A0%8C%ED%83%88-%EB%B0%8F-%EA%B5%AC%EB%A7%A4-%EB%B9%84%EC%9A%A9",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e53"
+   ]
+  },
+  {
+   "name": "Made-in-China.com / Alibaba",
+   "country": "CN",
+   "category": "PC26",
+   "product": "자판기·스마트 락커 B2B 거래 플랫폼(중국 제조사 다수)",
+   "url": "https://kr.made-in-china.com/factory/vending-machine.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "중국 자판기 제조사 페이지 다수(easivend, dkmvending, zdvending 등) 검색됨",
+   "evidence_refs": [
+    "e25",
+    "e33"
+   ]
+  },
+  {
+   "name": "일본 국립과학박물관(国立科学博物館)",
+   "country": "JP",
+   "category": "PC24",
+   "product": "음료 자판기 기술 발달 계통화 보고서",
+   "url": "https://sts.kahaku.go.jp/diversity/document/system/pdf/026.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "내용 미열람",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "name": "An-Najah National University",
+   "country": "PS",
+   "category": "PC22",
+   "product": "PharmaX 소형 약국 조제 배출 장치 보고서",
+   "url": "https://repository.najah.edu/bitstreams/3ba69538-db4f-41e6-afd6-b31943eda618/download",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e44"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "TE-E05",
+   "where": "Fastenal 고객사 전체(미국 등)",
+   "what": "FASTVend·FASTBin 산업용 자판기·빈 설치",
+   "period": "~2025년 말",
+   "status": "운영 중",
+   "detail": "2025년 말 설치 대수 136,638대(1년 전 126,957대). 과거 50,000번째 기계 설치(Industrial Distribution 기사 제목), 활성 기계 100,000대 이상 돌파(Vending Times 기사 제목)도 보도됨",
+   "evidence_refs": [
+    "e8",
+    "e61"
+   ]
+  },
+  {
+   "item": "TE-E05",
+   "where": "Mercy Health(미국 의료기관)",
+   "what": "Fastenal FAST 자판기",
+   "period": "2013년 사례 자료 게시",
+   "status": "불명",
+   "detail": "Fastenal 사례 PDF(https://www.fastenal.com/content/documents/2013/01/Mercy Health.pdf)가 검색됨. 내용·현재 운영 여부 미확인",
+   "evidence_refs": [
+    "e60"
+   ]
+  },
+  {
+   "item": "TE-E06",
+   "where": "미국 고등교육기관(Fastenal 사례)",
+   "what": "Fastenal 락커형 자판기로 전동 공구·배터리 체크아웃·체크인",
+   "period": "2013년 사례 자료 게시",
+   "status": "불명",
+   "detail": "직원 코드로 접근 통제, 마지막 사용자 확인",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "item": "TE-E08",
+   "where": "로프트(일본 잡화점)",
+   "what": "화장품 샘플 자판기 '로후보'(QR 스캔+설문 후 샘플 지급)",
+   "period": "2026-08 시범 설치",
+   "status": "불명",
+   "detail": "한국 브랜드(어퓨, 바닐라코, 달바) 샘플 포함. 배출 방식·제조사 미확인",
+   "evidence_refs": [
+    "e58"
+   ]
+  }
+ ],
+ "collection_notes": [
+  "이 세션에서 WebFetch는 거의 모든 외부 호스트(sourceatlantic.ca, optimas.com, slideshare.net, img.fastenal.com, kidd.co.kr, supplypro.com, patents.google.com, sensorpartners.com 등)에서 DNS 차단으로 실패해 원문을 하나도 열지 못했다. 모든 근거는 WebSearch 결과 요약과 결과 목록의 URL에 기반한다. 원문 위치(쪽, 표)는 대부분 비어 있다.",
+  "수집 도중 세션 공유 웹 검색 한도(200회)가 소진되어 TE-F10, TE-N02(비전), EC-03(조달청, 키오스크) 검색을 실행하지 못했다. 이 항목들은 추가 수집이 필요하다.",
+  "검색 요약이 여러 URL을 묶어 서술한 경우 문장별 출처 대응이 확정되지 않아 note에 적었다(e4, e10, e17, e27, e28, e48, e57).",
+  "산업용 자판기 업체(AutoCrib, CribMaster, Apex 등)는 가격을 공개하지 않고 견적 요청 방식이었다. 공개 가격은 상업용(식음료) 자판기 판매사 자료와 중국 B2B 플랫폼 게시가에 한정됐다.",
+  "Fastenal 설치 대수는 FASTBin(빈 센서형)과 FASTVend를 합친 수치라 나선형·락커형 자판기만의 대수가 아니다. In Practise 기사의 약 91,000 machine-equivalent는 날짜가 불명확해 2025년 수치와 맞춰 보기 어렵다.",
+  "엘리베이터식과 나선식의 파손·걸림률을 비교한 독립 자료는 찾지 못했다. 비교 자료는 엘리베이터 기계 판매사(VMFS, 한성쇼케이스)의 홍보 글이었다.",
+  "더 훑을 만한 출처: Fastenal Mercy Health 사례 PDF(의료기관 자판기 사례), Apex·SupplyPro 데이터시트 원문, CribMaster ToolBox 사양서 원문, 일본 국립과학박물관 음료 자판기 기술 계통화 보고서, 산업일보 웰킵스인텔리벤 기사 원문, KISS(국제안전보건전시회) 출품사 목록, 무인유통산업전 출품사 목록.",
+  "새 조사 질문 후보: 의료기관(병원·응급의료)에서 산업용 자판기(Fastenal, VendNovation Optima Helix EMS용)를 쓰는 사례와 현재 운영 여부."
+ ]
+}
