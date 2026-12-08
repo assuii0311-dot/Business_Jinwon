@@ -1,0 +1,1725 @@
+{
+ "batch": "E2",
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "TE-A06",
+   "summary": "Aethon T3XL 사양서: 총 적재 1,000 lbs(454kg), 최대 카트 56\"L×32\"W(142.2×81.3cm), 리프트 면 길이 45.9\"(116.6), 폭 22.4\"(57.0), 회전 영역 62\"(157cm), 4WD 전방향 구동, 연속 9.0시간·완전 방전 충전 3.2시간, 문턱 0.50\"·틈 1.25\", 자동 픽업·드롭오프와 자동 충전 도킹, 승강기 연동 하드웨어 또는 소프트웨어. 준수 표준 EN 12100:2010, EN 60204-1, EN 60601-1-2:2007 등 (분야: 병원)",
+   "figure": "1000; 56x32; 9.0; 3.2",
+   "unit": "lbs; inch; h; h",
+   "evidence_type": "주장",
+   "source_name": "Aethon T3XL Spec Sheet",
+   "source_type": "기업 자료",
+   "url": "https://cdn.aethon.com/wp-content/uploads/2026/11/Aethon_SpecSheet_T3XL-1.pdf",
+   "location": "사양표(SPECIFICATIONS, STANDARDS COMPLIANCE)",
+   "source_date": "2026-11",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "T3 사양서(C4:e51)와 짝. 같은 제품 페이지(C4:e47 URL)는 T3가 카트 밑으로 들어가 들어 올리고 고정 클램프로 잠근 뒤 운반하며, 내릴 때 클램프를 풀고 빠져나온다고 적음(원문 재확인, URL 중복이라 따로 기록하지 않음)"
+  },
+  {
+   "ref": "e5",
+   "item": "TE-A05",
+   "summary": "MiR 공식 MiR250 Hook 페이지: 최대 500kg(1100 lbs) 카트를 집어 견인, AprilTag로 카트를 식별하고 기존 카트는 바꿀 필요 없이 태그만 붙이면 된다고 적음. 높이가 다른 카트를 집을 수 있고 최고 2.0m/s, 운행 10시간, 적용 분야로 생산·물류·헬스케어를 들고 Vestfrost Solutions 사례 링크 (분야: 제조·물류·공통)",
+   "figure": "500; 2.0; 10",
+   "unit": "kg; m/s; h",
+   "evidence_type": "주장",
+   "source_name": "Mobile Industrial Robots(MiR250 Hook)",
+   "source_type": "기업 자료",
+   "url": "https://mobile-industrial-robots.com/products/applications/mir250-hook",
+   "location": "제품 페이지 사양",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "그립 높이 수치는 페이지에 없음. 검색 요약에는 '그립 높이 80~250mm', '한 번에 카트 1대만 견인 권장' 문구가 있었으나 원문 미확인"
+  },
+  {
+   "ref": "e6",
+   "item": "TE-B03",
+   "summary": "IDEC 팩토리 솔루션즈(일본 MiR 대리점) MiR Hook 250 페이지: 견인 상부 모듈이 '팔로 잡는(arm grip)' 방식, 카트에 붙인 QR 코드 또는 AprilTag를 읽어 자동 운반, 2.0m/s(7.2km/h), 약 10시간, MiR250 장착 총중량 188kg, IP21. 경사별 견인 능력이 'Up to 1 kg at 500% incline, up to 5 kg at 300% incline'로 표기 (분야: 제조·물류)",
+   "figure": "188; 21",
+   "unit": "kg; IP",
+   "evidence_type": "주장",
+   "source_name": "IDEC Factory Solutions MiR Hook 250",
+   "source_type": "기업 자료",
+   "url": "https://en.idec-fs.com/mir/products/hook250/",
+   "location": "사양 표",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "경사별 견인 수치는 오기로 보임(원문 그대로 옮김). MiR 본사 페이지는 AprilTag만 언급, 대리점은 QR도 언급"
+  },
+  {
+   "ref": "e7",
+   "item": "TE-A05",
+   "summary": "로봇뱅크(일본) AMR 'Star 시리즈' 견인 기능 구현 모델 D600T: 대차·선반 카트·6륜 카트에 간단한 부속을 달아 견인, 적용처로 물류 창고·제조 공장·의료시설을 들고 정식 제품명·상세 사양·가격·사례는 준비되는 대로 발표한다고 적음 (분야: 물류·제조·병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "ロボットバンク(イプロス 제품 페이지)",
+   "source_type": "기업 자료",
+   "url": "https://pr.mono.ipros.com/en/robotbank/product/detail/2001629232",
+   "location": "제품 상세",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "자동 결합 여부·견인 하중은 페이지에 없음. 영문은 자동 번역"
+  },
+  {
+   "ref": "e8",
+   "item": "TE-B03",
+   "summary": "OMRON LD Platform Cart Transporter 사용자 가이드(14766-000 Rev G): 플랫폼이 카트 밑으로 들어가 카트 쪽 수동 결합판(슬롯)과 플랫폼 쪽 결합판(정렬용 결합 레이저+전동 래칭 기구)을 맞물림. 결합하면 플랫폼이 레버를 눌러 카트 캐스터 브레이크를 풀고, 목적지에서 분리하면 브레이크가 자동으로 걸림. 소프트웨어가 카트 결합 여부를 앎. 적재 LD-105CT 105kg·LD-130CT 130kg(카트 무게 제외), 카트 22.7kg, 본체 894×1073×383mm·81kg, 연속 약 15시간, 카트 포함 넘는 턱·틈 5mm(250mm/s), 클린룸 ISO Class 5 (분야: 제조·공통)",
+   "figure": "105; 130; 22.7; 15; 5",
+   "unit": "kg; kg; kg; h; mm",
+   "evidence_type": "주장",
+   "source_name": "OMRON LD Platform Cart Transporter User's Guide",
+   "source_type": "기업 자료",
+   "url": "https://assets.omron.com/m/65b76dca5a05032a/original/LD-Cart-Transporter-User-s-Guide.pdf",
+   "location": "1.2 Product Description(Cart, Coupling, Coupling Plates), 3장 Table 3-1, 11.2 Specifications",
+   "source_date": "2019",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "가이드는 운반물 이송 상태 감시·확인과 설비 인터록은 최종 사용자 책임이라고 적고, 주행 중 카트가 풀리면 브레이크가 6피트 안에 세우도록 설계했다고 적음"
+  },
+  {
+   "ref": "e9",
+   "item": "TE-A05",
+   "summary": "Konica Minolta 호주 MiR Hook 250 페이지: Konica Minolta가 호주 시장에서 자율 물류 솔루션 판매·지원을 중단했으며, 기존 MiR 고객의 서비스·유지보수·기술지원은 Robotics Automation이 맡는다고 공지 (분야: 공통)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Konica Minolta Australia",
+   "source_type": "기업 자료",
+   "url": "https://www.konicaminolta.com.au/products/robotics/mir-hook-250",
+   "location": "페이지 공지문",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "유통사 철수 사례. 철수 시점은 페이지에 없음"
+  },
+  {
+   "ref": "e10",
+   "item": "TE-O02",
+   "summary": "Shi 외(SUTD, arXiv 2107.03002, 2021-07) WaspL 논문: 병원 물류 로봇의 적재 방식을 (a) 위로 들어 올리기, (b) 지상고 낮은 짐을 포크로 들기, (c) 바퀴 달린 트롤리 견인으로 나눔. Swisslog·TUG·MiR 같은 리프트형은 병원에 설치돼 있으나 로봇이 카트 밑으로 들어가야 해서 로봇마다 전용 카트가 필요하다는 제약을 적고, 병원 기존 트롤리를 바꾸지 않는 견인과 병원 내 포크 방식은 보고된 바 없다고 씀. WaspL은 상부 리프트(지상고 320mm 이상 트롤리용)·후방 단일 캔틸레버 포크·원형 홈 후크 견인을 한 대에 넣음 (분야: 병원)",
+   "figure": "320",
+   "unit": "mm",
+   "evidence_type": "주장",
+   "source_name": "Shi, Hayat, Vinu, Elara, 'WaspL: Design of a Reconfigurable Logistic Robot for Hospital Settings'(arXiv)",
+   "source_type": "학술",
+   "url": "https://arxiv.org/pdf/2107.03002",
+   "location": "Abstract, I. Introduction, III.B Mechanical layout, Fig.3",
+   "source_date": "2021-07",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "시험 병원은 Changi General Hospital(요구사항 수집처)"
+  },
+  {
+   "ref": "e11",
+   "item": "TE-A06",
+   "summary": "같은 WaspL 논문의 Changi General Hospital 트롤리 조사: 급식 트롤리 최대 200kg·지상고 약 36cm, 식판 랙 트롤리 지상고 35cm, 만재 린넨 트롤리 최대 300kg·지상고 22cm, 경량 이송 트롤리 지상고 15cm 미만. 경량 트롤리는 캐스터 4개 모두 회전형, 중량 트롤리는 고정 2·회전 2. 현장에는 서로 다른 로봇 3종이 쓰였고 각자 전용 충전기가 공간을 차지하며, 로봇 크기 때문에 승강기에 1대만 타고, 급식 로봇 소음이 65dB를 넘어(싱가포르 NEA 병원 주간 기준 60dB) 병동 주행이 제한됐다고 적음. 요구 적재 350~400kg. 비교표: WaspL 적재 400kg·740×625mm·리프트 높이 206~365mm, MSA AGVS 500kg, Kuka-1500 935kg 등 (분야: 병원)",
+   "figure": "200; 36; 300; 22; 15; 65; 60; 350-400",
+   "unit": "kg; cm; kg; cm; cm; dB; dB; kg",
+   "evidence_type": "사실",
+   "source_name": "Shi 외 WaspL 논문(arXiv)",
+   "source_type": "학술",
+   "url": "https://arxiv.org/abs/2107.03002",
+   "location": "II. Design requirements, Fig.1, Table II",
+   "source_date": "2021-07",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "트롤리 수치는 한 병원 관찰값. PDF 본문 확인(arxiv.org/pdf/2107.03002와 같은 논문)"
+  },
+  {
+   "ref": "e12",
+   "item": "TE-A06",
+   "summary": "Geek+ P 시리즈(선반 하부 진입 리프트형) 공식 페이지: P500R(소규모 창고·중소형 품목), P800R(인기), P800R V6(슬림), P1200R을 싣고, 사양표에는 네 모델 모두 최대 적재 600kg, 적재 시 2m/s, 최소 리프트 시간 4초, 최대 리프트 높이 60mm, 최대 선반 880×880mm, 본체 950×702×275mm, 170kg로 같은 값이 적혀 있음. 개요는 최대 1,200kg·4.5m/s라고 적어 표와 다름. 평탄한 바닥의 기존 창고에 배치 가능, 선반-투-퍼슨 (분야: 이커머스·물류 풀필먼트)",
+   "figure": "600; 60; 880x880; 950x702x275",
+   "unit": "kg; mm; mm; mm",
+   "evidence_type": "주장",
+   "source_name": "Geek+ P-series 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.geekplus.com/technology-detail-page/p-series",
+   "location": "사양표·개요",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "같은 페이지 안 수치 불일치. 검색 요약으로는 P800R 1,000kg·선반 1250~1600mm·본체 1325×1020×275mm(Geek+ 페이지), 리셀러는 리프트 55mm로 다름"
+  },
+  {
+   "ref": "e13",
+   "item": "TE-B02",
+   "summary": "MiR250 Shelf Carrier 사용자 가이드(v1.1, 2020-07): 상부 모듈의 액추에이터가 캐리어 핀을 올려(36.4mm, 내릴 때 6.5mm) 선반의 핀 구멍(지름 30.9±0.1mm, 지면에서 최소 425mm, 핀 중심 간 450±1mm)에 끼우고, 선반은 자기 바퀴(최소 4개)로 굴러가며 들어 올리지 않음. 적재는 선반 자체 무게 포함 300kg. MiR는 표준 선반을 제공하지 않고 사용자가 규격에 맞춰 만들거나 사야 함: 선반 길이 최대 790mm·폭 최대 800mm, 다리 높이 383mm, 다리 간격 최소 680mm, 지름 20mm 비대칭 다리 4개(측면 간격 550mm·반대편 765mm), 다리 안쪽은 무광 밝은 회색. 로봇은 다리를 레이저 스캐너 마커로 써서 도킹하고, 다리 외 물체가 스캐너 영역(지면 175~216mm)에 있으면 보호 정지. 핀 위치는 안전 PLC의 입력 2·출력 2로 제어 (분야: 제조·물류)",
+   "figure": "300; 36.4; 790; 800; 383",
+   "unit": "kg; mm; mm; mm; mm",
+   "evidence_type": "주장",
+   "source_name": "MiR250 Shelf Carrier User Guide(en) v1.1",
+   "source_type": "기업 자료",
+   "url": "https://download.astor.com.pl/dokumentacja/Mobile%20Industrial%20Robots/Opcje/MiR%20Shelf/Podr%C4%99czniki/mir250-shelf-carrier-user-guide-11-en.pdf",
+   "location": "2.4 How MiR250 Shelf Carrier works, 8.3 Shelf specifications(Figure 8.1, 8.2)",
+   "source_date": "2020-07",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "폴란드 대리점(ASTOR) 문서 서버의 사본. 검색 요약: MiR Shelf Lift(MiR600·1350용)는 500kg·1250kg, 스트로크 60mm, Shelf Carrier 250은 27mm(Phoenix Mecano 목록)"
+  },
+  {
+   "ref": "e14",
+   "item": "TE-O02",
+   "summary": "코메디닷컴(2024-12-04): 삼성창원병원이 직원이 카트에 물품을 채워 두면 로봇이 병동까지 운송하는 스마트 로봇 물류 시스템을 구축했다고 보도. 로봇은 승강기를 스스로 호출하고 스크린 도어를 통과하며, 2021년부터 추진한 지능형 진료재료 공급관리 시스템(SMART)의 일환이고 부산·울산·경남 병원계 첫 대규모 물류 이송 로봇 도입이라고 적음. 대수·제조사·인계 인증 방식은 기사에 없음 (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "코메디닷컴",
+   "source_type": "언론",
+   "url": "https://kormedi.com/1741794/",
+   "location": "기사 본문",
+   "source_date": "2024-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "실증(2024-06~12) 내용은 1차 B3:e25. 같은 매체 2024-06-27 기사(kormedi.com/1700553)는 대상이 1000병상 이하 중형 종합병원이고 사용 끝난 카트를 회수해 물류창고로 옮긴다고 적음"
+  },
+  {
+   "ref": "e15",
+   "item": "TE-A05",
+   "summary": "검색 요약: MiR 사례 페이지 'The Hospital of Southern Jutland'(덴마크 Sønderjylland 병원)는 일부 MiR 로봇에 MiRHook을 달아 적재 가능한 카트를 끌고, 직원이 전화로 로봇을 불러 도착하면 싣는다고 소개 (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Mobile Industrial Robots 고객 사례",
+   "source_type": "기업 자료",
+   "url": "https://mobile-industrial-robots.com/cases/the-hospital-of-southern-jutland-in-denmark",
+   "location": "사례 페이지(검색 결과 요약)",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "페이지 직접 열기 404. 대수·시점 미확인"
+  },
+  {
+   "ref": "e16",
+   "item": "TE-O02",
+   "summary": "검색 요약: MiR 사례 'Zealand University Hospital'(덴마크 셸란 대학병원)은 2018년 6월부터 MiR100(리프트 용량 100kg)이 멸균센터에서 멸균 일회용품을 10개 정차 지점으로 옮기고, 각 부서 직원이 카트를 비운다. 5개 부서가 매일 배송을 받으며, 별도의 쾨게 사례 문구는 MiR100에 플랫폼 부착물을 달아 롤러 캐비닛으로 멸균물품을 옮긴다고 적음 (분야: 병원)",
+   "figure": "10; 5",
+   "unit": "정차 지점; 부서",
+   "evidence_type": "주장",
+   "source_name": "Mobile Industrial Robots 고객 사례",
+   "source_type": "기업 자료",
+   "url": "https://mobile-industrial-robots.com/cases/zealand-university-hospital-in-denmark",
+   "location": "사례 페이지(검색 결과 요약)",
+   "source_date": "2018-06",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "페이지 직접 열기 404. 현재 운영 여부 미확인"
+  },
+  {
+   "ref": "e17",
+   "item": "TE-B03",
+   "summary": "LOGISTICS TODAY(2025-08-05 판매 개시 발표): 四恩システム(후쿠오카 구루메)의 견인형 AGV 'RETAINER'는 최대 1100kg 견인, 쓰바키모토체인이 개발 중인 자동 연결·분리 유닛 'ACTDOM'과의 연계를 전제로 설계. 마커 인식으로 대차 위치를 찾아 자동 연결·분리하고, ACTDOM의 자동 후진 주차로 지정 위치에 대차를 정렬해 통로 방치를 막아 작업자 상주가 필요 없다고 설명. 가격 미기재 (분야: 제조·창고)",
+   "figure": "1100",
+   "unit": "kg",
+   "evidence_type": "주장",
+   "source_name": "LOGISTICS TODAY",
+   "source_type": "언론",
+   "url": "https://www.logi-today.com/825815",
+   "location": "기사 본문",
+   "source_date": "2025-08",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e18",
+   "item": "TE-B03",
+   "summary": "SHARP AGV 표준 타입(TYPE A/E, GL-A/GL-E) 페이지: 옵션 자동 후크 기능은 롤테이너(カゴ車) 밑으로 들어간 뒤 후크가 올라가 프레임을 감지해 자동 연결. 상업시설에서 흔한 폭 850mm 롤테이너 잠입 견인 가능, 폭 950mm 이상도 대응. 잠입 견인 질량 TYPE A/GL-A 200kg·TYPE E/GL-E 350kg, 끌기 견인 전 기종 500kg, 적재 200kg(조건에 따라 변동). 유궤도는 자기 테이프 유도·정지 정밀도 ±10mm, 무궤도는 2D-LiDAR SLAM+자기 유도. 가격은 문의 (분야: 매장 후방·물류·제조)",
+   "figure": "850; 950; 200; 350; 500; 10",
+   "unit": "mm; mm; kg; kg; kg; ±mm",
+   "evidence_type": "주장",
+   "source_name": "SHARP 자동반송장치(AGV) 표준 타입",
+   "source_type": "기업 자료",
+   "url": "https://jp.sharp/business/agv/products/standard/",
+   "location": "제품 페이지 사양",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e19",
+   "item": "TE-B07",
+   "summary": "미국 특허 US11142401B2 'Autonomous mobile delivery robot and chain of custody system'(ST Engineering Aethon, 우선일 2019-01-11, 출원 2020-01-10, 등록 2021-10-12): 로봇 UI가 코드·개인 식별자를 요구해 사용자를 확인한 뒤 잠금 칸을 열고, 방 열쇠 같은 토큰 스캔이나 생체 스캐너도 쓸 수 있다고 기술. 인계 기록에 칸을 연 시각·장소, 물품을 꺼낸 시각·장소, 접근자, 배송 여부·수령자, 경로·배송 시간·정차 시간·잘못된 인증 시도를 남김 (분야: 병원·공통)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Google Patents US11142401B2",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/US11142401B2/en",
+   "location": "서지사항, Description",
+   "source_date": "2021-10",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "같은 계열 US11634280. 페이지 앞부분만 읽음"
+  },
+  {
+   "ref": "e20",
+   "item": "TE-B08",
+   "summary": "같은 특허 US11142401B2: 물품에 바코드·RFID 태그·적외선 감지 마커를 붙여 로봇 센서가 읽고, 수납 공간 안 센서가 물품의 유무·위치를 추적. 꺼낸 물품을 정해진 시간 안에 스캔하지 않으면 경고 신호 전송·경보·문 닫고 잠금 (분야: 병원·공통)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Google Patents US11142401B2",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/US11142401B2/en",
+   "location": "Description(센서·알림 부분)",
+   "source_date": "2021-10",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "중량 센서는 읽은 범위에서 언급 없음"
+  },
+  {
+   "ref": "e21",
+   "item": "TE-B07",
+   "summary": "Dartmouth Hitchcock Medical Center 기사(2023-07-03): TUG 3대를 들여 약제부(2층)에서 Patient Pavilion 3·4층 입원 병동으로 약을 나르고, 2대는 정기 운행·1대는 약제부 안 수시 요청을 맡음. 서랍은 잠겨 있어 지정된 장소의 지정된 직원만 열 수 있고, TUG는 통제약물을 나르지 않는다고 적음 (분야: 병원)",
+   "figure": "3",
+   "unit": "대",
+   "evidence_type": "사실",
+   "source_name": "Dartmouth Health 기사",
+   "source_type": "기업 자료",
+   "url": "https://dartmouth-hitchcock.org/stories/article/robots-deployed-dartmouth-hitchcock-medical-center-will-provide-faster-safer-delivery",
+   "location": "기사 본문",
+   "source_date": "2023-07",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "해제 수단(PIN·지문 등)은 기사에 없음"
+  },
+  {
+   "ref": "e22",
+   "item": "TE-B07",
+   "summary": "Relay Robotics 홈페이지·병원·호텔 페이지: 잠금 수납함 41L(10갤런)에 크기가 다른 삽입 빈, FAQ는 '인증 옵션이 약사에게 병원 내 모든 약 배송의 검증 가능한 기록을 준다'고 적고 병원 페이지는 '종단 간 chain of custody 추적'을 듦. 수치: 누적 150만 건 이상, 월 2.5만 건 이상(홈), 월 3만 건·병원당 월 800건 이상·병원당 월 150시간 이상 절감(병원 페이지), 성공률 99.8%. 병원 로고 Johns Hopkins·HCA·IU Health 등, 호텔 로고 Hyatt·Hilton·Marriott 등 (분야: 병원·호텔)",
+   "figure": "41; 1.5M; 30K; 800",
+   "unit": "L; 건; 건/월; 건/월·병원",
+   "evidence_type": "주장",
+   "source_name": "Relay Robotics 웹사이트",
+   "source_type": "기업 자료",
+   "url": "https://www.relayrobotics.com/relay-delivery-robots-for-hospitals",
+   "location": "병원 페이지 핵심 혜택·수치, 홈 FAQ",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "수납함 해제 수단(PIN·배지 등)은 세 페이지 모두 명시 없음. 홈과 병원 페이지의 월 배송 수가 다름(2.5만 대 3만)"
+  },
+  {
+   "ref": "e24",
+   "item": "TE-B07",
+   "summary": "LG유플러스 특허 KR102577423B1 '단지 내 로봇 배송 시스템 및 그 동작방법'(출원 2020-11-02, 등록 2023-09-11): 무인 택배함 서버·관제 서버·홈서비스 서버가 연동해, 입주민 재실을 감지하면 로봇이 택배함에서 물품을 받아 세대로 배송. 택배함은 물품을 컨베이어로 옮기고 간이 승강기로 올려 배출구에서 로봇에 실음. 수령 시 로봇이 배송 코드를 표시하고 비밀번호를 받아, 배송 정보의 비밀번호와 맞을 때만 트렁크가 열림(홈패드·모바일 앱이 코드·비밀번호 표시) (분야: 아파트 단지)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Google Patents KR102577423B1",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/KR102577423B1/ko",
+   "location": "요약·상세 설명",
+   "source_date": "2023-09",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "수령 확인 센서·기록 상세는 문서에 없음. 택배함→로봇 자동 적재는 TE-O02와도 관련"
+  },
+  {
+   "ref": "e25",
+   "item": "TE-B07",
+   "summary": "자동운전 LAB(2019-08-31): ZMP 'CarriRo Deli'가 게이오대 쇼난후지사와 캠퍼스에서 로손 협력으로 실증할 때 스마트폰으로 받은 QR 코드를 로봇 카메라에 대면 상품이 든 로커가 열렸고, 배달 거점은 8곳이었다고 정리. 근처 거점형은 스마트폰으로 잠금 해제, 집 앞 도로형은 도착 알림 후 이용자가 받으러 가는 방식으로 분류 (분야: 캠퍼스·도시 배달)",
+   "figure": "8",
+   "unit": "곳",
+   "evidence_type": "사실",
+   "source_name": "自動運転ラボ",
+   "source_type": "언론",
+   "url": "https://jidounten-lab.com/u_13432",
+   "location": "기사 본문",
+   "source_date": "2019-08",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e26",
+   "item": "TE-B08",
+   "summary": "LG전자 미국 특허 US11584286B2 'Loading module and delivery robot equipped with same'(우선일 2019-04-11, 출원 2019-09-18, 등록 2023-02-21): 수납 공간마다 무게 감지 센서를 두어 물품 적재·하역을 인식하고, 목적지에서 그 공간 총중량이 해당 물품 무게만큼 줄면 배송 완료로 보고 배송 목록에서 지움. 위험 물품은 수령인 접근을 인식하면 발송인 단말과 영상통화를 걸고 수령인 사진을 보내 발송인이 앱에서 '동의'해야 칸이 열림. 센서 목록에 근접·카메라·초음파·적외선·광학·지문 센서, 바코드·QR 입력부 (분야: 공통 배송)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Google Patents US11584286B2",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/US11584286B2/en",
+   "location": "Description(무게 감지·위험물 인계 부분)",
+   "source_date": "2023-02",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "B07(발송인 승인형 인증)과도 관련"
+  },
+  {
+   "ref": "e27",
+   "item": "TE-B08",
+   "summary": "검색 요약: 서빙 로봇 특허군 'Robots for serving food and/or drinks'(US11279042 등)은 트레이 아래 스트레인 게이지 무게 센서로 물품 올림·꺼냄을 판단하고, 무게가 줄면 고객이 물품을 꺼낸 것으로 보아 배송 완료 신호로 쓰며, 무게 변화가 있으면 카메라 촬영을 트리거하는 구성을 기술 (분야: 식음료 서빙)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "USPTO 특허 전문(US11279042)",
+   "source_type": "특허",
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11279042",
+   "location": "청구·상세 설명(검색 결과 요약)",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "출원인 미확인(Justia 페이지 403)"
+  },
+  {
+   "ref": "e28",
+   "item": "TE-B07",
+   "summary": "중국 국가인터넷정보판공실 게재 글(2022-06-07, 원 출처 국가약감국 계통 전재): 상하이교통대 의대 부속 루이진병원이 2020년 6월부터 운송 로봇 2대로 정맥배합센터(静配中心)→병동 수액 약품을 운송. 직원이 사번 카드(工号牌)로 로봇 상자 문을 열어 넣고 상자 코드를 스캔해 '적재 완료'를 누르며, 병동 간호사도 사번 카드로 문을 열어 약상자를 꺼내고 PDA로 스캔 서명. 2021년 6월까지 6개 병동, 운송 인력 1명 감축, 출차 2,384회, 436,800m, 적재 총 46,785kg, 운송장 14,060건, 이상 11회(0.4614%) (분야: 병원)",
+   "figure": "2; 2384; 436800; 46785; 14060; 0.4614",
+   "unit": "대; 회; m; kg; 건; %",
+   "evidence_type": "사실",
+   "source_name": "中国网信网(cac.gov.cn)",
+   "source_type": "공공·법령",
+   "url": "https://www.cac.gov.cn/2022-06/07/c_1656239237921047.htm",
+   "location": "본문 절차 1~5단계, 효과 수치",
+   "source_date": "2022-06",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "로봇 제조사 미기재. 병원 자체 보고 수치. 같은 URL을 동시 진행 묶음 E7:e35(TE-A14)도 기록. 이 근거는 개함 인증·서명 절차 관점"
+  },
+  {
+   "ref": "e29",
+   "item": "TE-B07",
+   "summary": "MiR Go 파트너 제품 'lifeline connected-cabinet'(Lifelines 로고, MiR250 호환): 칸 4개 또는 6개(각 360×480×390mm), 적재 220kg(5% 경사 205kg), 800×580×1300/1800mm, 자동 잠금+수동 열쇠 해제(저항력 360kg), 직원은 내장 RFID 리더 또는 7인치 터치 화면으로 신원 확인. Smart Shelf와 쓰면 어떤 물품이 언제 누구에게 꺼내졌는지 RFID로 확인한다고 적음. 많은 병원·민간병원·의원에 배치 중이라고 주장(기관명 없음) (분야: 병원·의원)",
+   "figure": "4/6; 220; 360x480x390",
+   "unit": "칸; kg; mm",
+   "evidence_type": "주장",
+   "source_name": "Mobile Industrial Robots MiR Go(딜러 파트너 게시)",
+   "source_type": "기업 자료",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/lifeline-connected-cabinet",
+   "location": "제품 페이지 사양",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "제조사명은 페이지에 명시되지 않음(Lifelines 로고)"
+  },
+  {
+   "ref": "e30",
+   "item": "TE-B08",
+   "summary": "같은 lifeline connected-cabinet 페이지: Smart Shelf 연동 시 RFID로 운송된 물품·꺼낸 시각·꺼낸 사람을 확인(중량·광센서 언급 없음) (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Mobile Industrial Robots MiR Go",
+   "source_type": "기업 자료",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/lifeline-connected-cabinet",
+   "location": "제품 설명",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "e29와 같은 URL, 항목 구분용"
+  },
+  {
+   "ref": "e31",
+   "item": "TE-B03",
+   "summary": "Dei 외(IEEE T-ASE vol.23, 2026, DOI 10.1109/TASE.2026.3674356, EU ODIN 과제) HOSBOT: AMR(Robotnik RB-1 BASE, 견인 하중 실험값 최소 100kg)이 비동력 카트 SmartRack 뒤쪽 반사 띠 2개로 중심을 맞추고 전진해 3D 프린팅 센터링 부품이 맞물리면(요 각 정렬) 승강부를 올려 원뿔대형 자석 커넥터 4쌍(N52, 각 약 80N)으로 결합, 수평력으로 끌고 감. 동시에 10극 스프링 접점 커넥터로 카트의 비상정지·음향·조명에 전원을 공급. 도킹 스테이션은 알루미늄 프로파일 구조가 SmartRack을 센터링해 로봇 픽업을 돕고 SmartBox도 충전 (분야: 병원)",
+   "figure": "100; 80; 10",
+   "unit": "kg; N; 극",
+   "evidence_type": "사실",
+   "source_name": "IEEE Transactions on Automation Science and Engineering(Dei 외)",
+   "source_type": "학술",
+   "url": "https://www.iris.unicampus.it/retrieve/f0124249-43e3-4091-a844-11c1871e59d3/Design_and_Performance_Evaluation_of_a_Modular_Mobile_Robot.pdf",
+   "location": "III. SmartRack Design, Fig.2·3, docking station",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "대학 저장소(Campus Bio-Medico) 공개본"
+  },
+  {
+   "ref": "e32",
+   "item": "TE-B08",
+   "summary": "같은 HOSBOT 논문: SmartBox(Festool Systainer3 상용 용기, 적재 20kg)마다 UHF RFID 리더(CAEN R4320C, 865.6~867.6MHz)와 안테나 2개, 14시간 배터리, 뚜껑 열림을 알리는 포토다이오드, 무단 접근 방지 리니어 액추에이터 잠금을 넣고, 알루미늄 덮개 삽입물로 패러데이 케이지를 만들어 상자 안 태그만 읽게 함. 실험실에서 RFID 태그 물품 4종 각 20회 넣고 빼기 성공률 100%(500ml 유리 용기는 뚜껑 안테나 앞에서 최대 5번 움직여야 했음, 액체가 전파 흡수). 마드리드 Hospital Clínico San Carlos 4주 파일럿: 로컬 DB 감지 100%, 네트워크로 실시간 전달된 것은 100개 중 83개(83%) (분야: 병원)",
+   "figure": "20; 100; 83",
+   "unit": "kg; %; %",
+   "evidence_type": "사실",
+   "source_name": "IEEE T-ASE HOSBOT 논문",
+   "source_type": "학술",
+   "url": "https://www.iris.unicampus.it/retrieve/f0124249-43e3-4091-a844-11c1871e59d3/Design_and_Performance_Evaluation_of_a_Modular_Mobile_Robot.pdf",
+   "location": "III. SmartBox, 실험실 시험, V.B Pilot 2 Results",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e33",
+   "item": "TE-B07",
+   "summary": "같은 HOSBOT 논문: SmartBox는 SmartRack 서랍에 꽂히면 전기기계식으로 잠기고, 사용자 식별 후 리니어 액추에이터가 잠금을 들어 올리면 5초 안에 손잡이를 들어 서랍을 빼야 하며, 다시 밀어 넣으면 기계적으로 재잠금. 웹 HMI는 사용자명·비밀번호로 접속하고 특정 SmartBox 잠금 해제·내용물 확인·이전 스캔 조회를 제공. 파일럿 3곳(폴란드 우치 의과대 2주, 마드리드 San Carlos 4주·사용자 25명 수용도 70.60/100, 네덜란드 UMC Utrecht 2주), 파일럿1 주행 17회 중 15회 성공(88.24%), 파일럿2 20회 중 19회(95%) (분야: 병원)",
+   "figure": "5; 25; 70.60; 88.24; 95",
+   "unit": "초; 명; 점; %; %",
+   "evidence_type": "사실",
+   "source_name": "IEEE T-ASE HOSBOT 논문",
+   "source_type": "학술",
+   "url": "https://www.iris.unicampus.it/retrieve/f0124249-43e3-4091-a844-11c1871e59d3/Design_and_Performance_Evaluation_of_a_Modular_Mobile_Robot.pdf",
+   "location": "III. SmartBox, III.B HMI, V. Pilot 1~3",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "실험 성격 파일럿, 상시 운영 아님"
+  },
+  {
+   "ref": "e34",
+   "item": "TE-B08",
+   "summary": "Pepperl+Fuchs IQH1-F61-V1 HF RFID 리드/라이트 헤드(13.56MHz, ISO 15693): 소형 반송 로봇 차체 위에 붙여 적재 캐리어 밑면 태그를 0~55mm 거리에서 읽고, 다가온 캐리어 태그만 읽혀 잘못된 할당 위험을 줄인다고 설명. 시선 불필요, 오염·표면 손상 영향 없음, -25~+70°C, 물류센터·제조 인트라로지스틱스 AGV·AMR용 (분야: 물류·제조)",
+   "figure": "0-55; 13.56",
+   "unit": "mm; MHz",
+   "evidence_type": "주장",
+   "source_name": "Pepperl+Fuchs 제품 기사(ga3184)",
+   "source_type": "기업 자료",
+   "url": "https://www.pepperl-fuchs.com/nl-be/ga3184",
+   "location": "본문",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "도킹 완료 확인 용도라는 명시는 없음(캐리어 식별)"
+  },
+  {
+   "ref": "e35",
+   "item": "TE-B08",
+   "summary": "Pudu BellaBot 공식 제품 페이지: 모듈식 빠른 분리 구조와 '적외선 트레이 센서(infrared tray sensors)'로 트레이를 스마트하게 하고 배송 효율을 높인다고 적음. 최대 40kg·트레이당 10kg, 트레이 41.00×50.01cm. 센서 작동 방식·출발 조건은 설명 없음 (분야: 식음료 서빙)",
+   "figure": "40; 10",
+   "unit": "kg; kg/트레이",
+   "evidence_type": "주장",
+   "source_name": "Pudu Robotics BellaBot",
+   "source_type": "기업 자료",
+   "url": "https://www.pudurobotics.com/products/bellabot",
+   "location": "제품 특징·사양",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "검색 요약상 BellaBot Pro는 'tray sensing and mis-pick alerts' 문구(리셀러)"
+  },
+  {
+   "ref": "e36",
+   "item": "TE-B03",
+   "summary": "MONOist(2023-10-03): 파나소닉 생산엔지니어링이 2023-09-19 발표한 병원용 '置き配'형 반송 로봇 HOSPI Trail은 반송처에서 카트를 자동으로 떼고 이때 카트 캐스터가 자동 잠김. 카트 2종(약제 트레이·접이식 컨테이너용, 대형 물품용), 청결물·불결물 수납 구분, 최고 0.75m/s, 연속 약 5시간·충전 약 2.5시간, 약 680×1085×1405mm, 로봇 약 145kg·카트 약 60kg. 보안·가격·도입 병원은 기사에 없음 (분야: 병원)",
+   "figure": "0.75; 5; 2.5; 145; 60",
+   "unit": "m/s; h; h; kg; kg",
+   "evidence_type": "주장",
+   "source_name": "MONOist(ITmedia)",
+   "source_type": "언론",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2310/03/news008.html",
+   "location": "기사 본문",
+   "source_date": "2023-10",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "페이지 문자 인코딩이 깨져 일부 값은 판독에 의존. 제조사 페이지(hospitrail.html)는 403, 그 검색 요약은 동시 진행 묶음 E1:e45에 있음(속도 0.75m/s·연속 약 5시간·카트 2종이 검색 요약과 일치)"
+  },
+  {
+   "ref": "e37",
+   "item": "TE-B07",
+   "summary": "뉴스위치(2018-12): 세이마리안나의과대학병원이 NEC네츠에스아이 제공, 미국 Savioke 개발 자율 반송 로봇 'Relay'로 검체·약제 운반 실증(~2019-01-11). 무선식별(RFID) 인증에 의한 용기 개폐, 로그 관리에 의한 반송품 안전성, 병원 이용자 스트레스 여부를 검증 (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "ニュースイッチ(日刊工業新聞)",
+   "source_type": "언론",
+   "url": "https://newswitch.jp/p/15700",
+   "location": "기사 본문",
+   "source_date": "2018-12",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "실증 후 도입 여부는 미확인"
+  },
+  {
+   "ref": "e38",
+   "item": "TE-B07",
+   "summary": "新正源(신정원) 병원 물류 로봇 계정 글(网易号, 2026-07-27): 창고에서 코드 스캔 출고 시 물자 정보를 배송 로봇에 묶고, 수령자가 코드를 스캔해 서명 확인하면 시스템이 서명 기록을 자동 보관, 출고·운송·서명·회수·대장 보관 5단계 폐쇄 루프, 병원 출입통제·승강기·HIS 연동을 주장. 개함 인증 방식·중량·RFID는 언급 없음 (분야: 병원)",
+   "figure": "5",
+   "unit": "단계",
+   "evidence_type": "주장",
+   "source_name": "网易号(新正源医院物流机器人)",
+   "source_type": "기업 자료",
+   "url": "https://www.163.com/dy/article/L2S1E61J05568K64.html",
+   "location": "본문",
+   "source_date": "2026-07",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "제조사 홍보글"
+  },
+  {
+   "ref": "e39",
+   "item": "TE-O02",
+   "summary": "Savoye HAIPICK 브로슈어(2021-11): Hai Robotics ACR(자율 케이스 핸들링 로봇)이 선반과 작업대 사이 모든 이송을 맡는 GTP 시스템. 로봇 1.8m/s, 0~45°C, 한 번에 5~8개 적재, 선반 높이 최대 5m(단일·이중 깊이), 적재물 카톤·토트 최대 30kg·600×400mm·높이 120~400mm, 완전 충전 1.5시간 미만·급속 40분 미만, 현장 배치 5주 미만, 이커머스·리테일·3PL·제조·헬스케어 등에 적용, 작업자 생산성 3~4배 주장 (분야: 이커머스·3PL·공통)",
+   "figure": "5-8; 30; 600x400; 5; 5",
+   "unit": "개; kg; mm; m; 주",
+   "evidence_type": "주장",
+   "source_name": "Savoye HAIPICK Brochure(Cisco-Eagle 게시)",
+   "source_type": "기업 자료",
+   "url": "https://www.cisco-eagle.com/uploads/Savoye/HAIPICK-Brochure.pdf",
+   "location": "1~2쪽 사양",
+   "source_date": "2021-11",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "검색 요약: A42T-E2는 포크 대신 그래플 훅, A42-FW는 화물 폭에 맞춰 조절하는 포크"
+  },
+  {
+   "ref": "e40",
+   "item": "TE-A05",
+   "summary": "Robotomated MiR250 Hook 페이지(2026-04 갱신): 가격 $42,000(MSRP·현재가 동일), 연 유지보수 추정 $3,360~5,040(8~12%, 업계 평균 기준), 리스 통상 월 $1,167, 견인 500kg·2m/s·배터리 10시간. 가격 출처는 명시하지 않고 5년 TCO 칸은 '가격 데이터 필요'로 비어 있음 (분야: 제조·물류·공통)",
+   "figure": "42000; 3360-5040; 1167",
+   "unit": "USD; USD/년; USD/월",
+   "evidence_type": "추정",
+   "source_name": "Robotomated",
+   "source_type": "업계 보고서",
+   "url": "https://robotomated.com/explore/warehouse/mir-250-hook",
+   "location": "Key figures, FAQ",
+   "source_date": "2026-04",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "제3자 집계 사이트. 검색 요약: 같은 사이트 비교 페이지는 5년 TCO $58,800, 이탈리아 중고 매물 €13,000(부가세 별도)"
+  },
+  {
+   "ref": "e41",
+   "item": "TE-A05",
+   "summary": "미국 MiR 재판매사 GCG의 'MiR CARE PLANS' 전단: 연 2회 방문 점검(안전 레이저 스캐너·브레이크 시험·구동륜/캐스터 교체 1회 포함, MiR·ROEQ 상부 모듈 점검) 플랜 가격 MiR 250 Hook/Shelf $4,499.00, 추가 로봇 $2,599.00, MiR 500/600 $5,299.00, MiR 1000/1350 $5,999.00, 부품·서비스 10% 할인, 10대 이상 10%·15대 이상 15% 할인 (분야: 제조·물류·공통)",
+   "figure": "4499; 2599",
+   "unit": "USD/플랜; USD/대",
+   "evidence_type": "사실",
+   "source_name": "GCG MiR Care flyer",
+   "source_type": "조달·가격 데이터",
+   "url": "https://afs.gogcg.com/hubfs/AFS%20Items/AFS%20Literature/MiR%20Care%20flyer.pdf?hsLang=en",
+   "location": "2쪽 가격표",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "플랜 기간(연간 여부)은 표에 명시 없음, '2 visits per year'만 적힘. 게시 시점 미상"
+  },
+  {
+   "ref": "e42",
+   "item": "TE-B02",
+   "summary": "MiR Shelf Lift(MiR600·MiR1350용 상부 모듈) 공식 페이지: MiR600으로 최대 500kg, MiR1350으로 최대 1250kg 카트를 들어 옮기고 팔레트 랙 없이 여러 크기의 카트·선반을 다루며 로봇 1대가 여러 카트를 처리한다고 적음. 사례로 Florisa 링크. 스트로크·카트 설계 요건은 페이지에 없음 (분야: 물류·제조)",
+   "figure": "500; 1250",
+   "unit": "kg; kg",
+   "evidence_type": "주장",
+   "source_name": "Mobile Industrial Robots(MiR Shelf Lift)",
+   "source_type": "기업 자료",
+   "url": "https://mobile-industrial-robots.com/products/applications/mir-shelf-lift-600",
+   "location": "제품 페이지",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "검색 요약(Phoenix Mecano 목록): Shelf Lift 최대 스트로크 60mm, Shelf Carrier 250은 27mm·운반 카트 포함 300kg"
+  },
+  {
+   "ref": "e43",
+   "item": "TE-B02",
+   "summary": "MiR Go 파트너 제품 NONEAD Lift Top System CB3(쑤저우 NONEAD, MiR250 호환): 운반체·구성에 따라 최대 250kg, 캐스터형·받침발형 랙 모두 들어 올림, 내부 전동 푸시로드로 측면 연결 기구를 내밀어 카트에 잠그는 자동 훅킹, 상부 플랫폼에 전원·신호 모듈 공급(퀵 커넥트 플러그), 전·후면 비상정지 2개. 경사·고르지 않은 바닥에 맞는다고 주장. 리프트 높이·가격 미기재 (분야: 물류·제조)",
+   "figure": "250; 2",
+   "unit": "kg; 개",
+   "evidence_type": "주장",
+   "source_name": "MiR Go(딜러 파트너 게시, NONEAD)",
+   "source_type": "기업 자료",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/nonead-lift-top-system-cb3",
+   "location": "제품 페이지",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "MiR는 파트너 정보에 책임지지 않는다고 고지"
+  },
+  {
+   "ref": "e44",
+   "item": "TE-A06",
+   "summary": "OTSAW TransCar 페이지: 리프트 기구로 트롤리를 바닥에서 들어 올리고 적재 500kg, '20대 플릿이 하루 1,000건 이상 작업' 가능, 24/7, 전 세계 수백 개 헬스케어 시스템이라고 주장. 카트 규격·자동 픽업 방식·고객명은 없음. 링크 일부가 otsaw-swisslog.com 도메인 (분야: 병원)",
+   "figure": "500; 20; 1000",
+   "unit": "kg; 대; 건/일",
+   "evidence_type": "주장",
+   "source_name": "OTSAW TransCar",
+   "source_type": "기업 자료",
+   "url": "https://www.otsaw.com/transcar",
+   "location": "제품 페이지",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "1차 B3:e11 브로슈어는 50개 이상 병원 700대 이상 주장"
+  }
+ ],
+ "not_found": [
+  {
+   "item": "TE-A05",
+   "queries": [
+    "Aethon TUG cart attachment hitch carts types exchangeable cart hospital specifications"
+   ],
+   "note": "병원 쪽: Aethon TUG의 견인 히치 방식 자료 미발견(현행 T3는 리프트 방식). Aethon tughealthcare 페이지 404. ABB Flexley Tug 제품·뉴스 페이지 503으로 원문 미확인"
+  },
+  {
+   "item": "TE-A06",
+   "queries": [
+    "병원 물품 카트 이송 로봇 잠입형 리프트 카트 들어올려 병동 공급 도입",
+    "医院 物流 潜伏顶升 AMR 推车 自动搬运 机器人 案例"
+   ],
+   "note": "병원 쪽: 한국·중국 병원의 잠입형(카트 하부 리프트) AMR 명시 사례 미발견. 삼성창원병원 카트 로봇은 방식 미기재"
+  },
+  {
+   "item": "TE-B02",
+   "queries": [
+    "hospital autonomous mobile robot lifts carts ROEQ MiR sterile supplies linen cart pickup drop-off case study Denmark"
+   ],
+   "note": "병원 쪽: MiR Shelf Lift·ROEQ 리프트 모듈의 병원 사례 원문 미확인(MiR 병원 사례 페이지 404, industrial-production.de·danskindustri.dk 403)"
+  },
+  {
+   "item": "TE-B03",
+   "queries": [
+    "견인형 AMR 카트 자동 연결 대차 견인 로봇 출시 공장 병원"
+   ],
+   "note": "한국 제조사의 카트 자동 결합·분리 장치 제품 미발견"
+  },
+  {
+   "item": "TE-O02",
+   "queries": [
+    "医院 物流机器人 自动装卸 无人交接 对接站 滚筒 自动上下料 周转箱 药房 静配中心",
+    "搬送ロボット 自動移載 コンテナ トレー 受け渡し 無人 病院 検体 薬剤部 ステーション",
+    "HaiPick ACR tote handling robot telescopic fork climbing arm mechanism specifications hospital pharmacy medical warehouse deployment"
+   ],
+   "note": "병원 쪽: 병원 내 고정 스테이션-로봇 간 자동 이적재(롤러·컨베이어·셔틀 암) 사례와 ACR의 병원·약국 사례 미발견. 소형 무인 포크(포크형 AMR) 제품은 검색하지 못함(예산)"
+  },
+  {
+   "item": "TE-B07",
+   "queries": [
+    "配送ロボット 受け取り 認証 暗証番号 QRコード 顔認証 ICカード 解錠 オフィス ホテル 病院 履歴",
+    "배달로봇 적재함 잠금 해제 수령 인증 비밀번호 QR 앱 아파트 실내 배송 로봇 수령 방법"
+   ],
+   "note": "병원 밖 쪽: 호텔·오피스 실내 배송 로봇의 칸 해제 수단 원문 미발견(Relay 호텔 페이지에 수단 없음, medicalexpo Relay 페이지 403). 아파트 실내 배송 로봇의 실제 운영 수령 절차 원문 미발견(특허만 확인)"
+  },
+  {
+   "item": "TE-B08",
+   "queries": [
+    "delivery robot compartment weight sensor detects item removed tray load detection automatic return Keenon Pudu Bellabot sensor",
+    "医院 物流机器人 箱体 人脸识别 指纹 刷卡 取物 签收 称重 RFID 交接 记录 配送机器人",
+    "serving robot \"weight sensing\" trays automatically leaves when items taken Keenon Pudu Bear Servi specifications",
+    "AMR top module RFID reader identifies cart ID tag shelf cart presence sensor confirms cart docked ROEQ Nord Modules cart detection"
+   ],
+   "note": "병원 쪽 중량 센서 방식 미발견. 병원 밖 쪽: 상용 배송·서빙 로봇의 무게·적외선 센서 작동 원리(출발 조건) 원문 미발견, 특허만 확인. ROEQ·Nord Modules 카트 감지 방식 미발견"
+  },
+  {
+   "item": "TE-A05",
+   "queries": [
+    "MiR250 Hook price USD quote cart towing AMR cost lifting AMR price per unit"
+   ],
+   "note": "리프트형 AMR 대당 가격 공개 자료 미발견(MiR Hook만 제3자 집계 가격)"
+  }
+ ],
+ "tech_cards": [
+  {
+   "item": "TE-O02",
+   "기능": "이동체가 사람 없이 캐리어(카트·선반·토트·트레이)를 싣고 내리는 방식 전체. 방식별로 상부 리프트(카트·선반 밑으로 들어가 들기), 견인 결합(후크·핀·자석·래치로 잡고 끌기), 포크(지상고 낮은 짐을 갈퀴로 들기), 컨베이어 탑(롤러·벨트로 밀고 받기), 셔틀 암·텔레스코픽 포크(선반에서 토트를 꺼내 싣기)로 나뉨(e10, e39, C4:e2)",
+   "작동 원리": "공통 순서: 캐리어 식별(태그·마커·카메라) → 정렬·정밀 정지 → 기구 동작(리프트·래치·롤러·포크) → 결합/이송 확인 → 출발, 목적지에서 역순으로 분리·하역. 리프트형은 카트 밑 진입 후 들어 올려 클램프로 고정(Aethon T3, C4:e47 원문 재확인), 견인형은 팔로 잡거나(MiR Hook, e6) 결합판 래치(OMRON, e8), 컨베이어형은 롤러 구동(C4:e1~e7), ACR은 텔레스코픽 포크로 선반에서 토트를 꺼내 몸체 선반에 5~8개 싣고 감(e39). WaspL 논문은 병원 트롤리를 지상고에 따라 상부 리프트(320mm 이상)·단일 캔틸레버 포크(낮은 지상고 경량)·후크 견인(낮은 지상고 중량)으로 나눠 한 로봇에 넣음(e10). 무인 택배함이 컨베이어·간이 승강기로 물품을 로봇에 넣어 주는 고정 설비 측 적재 방식도 특허로 있음(e24)",
+   "대표 제품·공급사": "[리프트] Aethon T3/T3XL(e1), OTSAW TransCar(e44, E1:e44), Geek+ P 시리즈(e12), Bear Robotics 카티 600(C4:e8), OMRON MD+ROEQ TML(C4:e7), MiR Shelf Lift(e42), NONEAD CB3(e43) / [견인·결합] MiR250 Hook(e5), OMRON LD Cart Transporter(e8), SHARP 자동 후크(e18), 四恩システム RETAINER+쓰바키모토 ACTDOM(e17), Panasonic HOSPI Trail(e36) / [컨베이어 탑] Interroll·ROEQ·Dimalog 등(C4 TE-B01 카드) / [ACR 셔틀·포크] Hai Robotics HaiPick(e39) / [연구] WaspL(e10), HOSBOT(e31)",
+   "용량·처리량": "리프트: T3 750lbs·T3XL 1,000lbs(C4:e51, e1), TransCar 500kg·'20대로 하루 1,000건 이상' 주장(e44), Geek+ 표 600kg(e12), MiR Shelf Lift 500/1250kg(e42). 견인: MiR Hook 500kg(e5), RETAINER 1100kg(e17), SHARP 끌기 500kg·잠입 200/350kg(e18), OMRON LD-CT 105/130kg(e8), HOSBOT 실험 최소 100kg(e31). ACR: 토트 최대 30kg, 한 번에 5~8개(e39)",
+   "크기·설치 조건": "리프트형은 카트 지상고가 로봇 높이보다 커야 함(WaspL: 로봇마다 전용 카트 필요, e10). T3 카트 최대 44\"×32\"(C4:e51), T3XL 56\"×32\"(e1), Geek+ 선반 최대 880×880mm·본체 높이 275mm(e12), MiR Shelf Carrier 선반 790×800mm·다리 높이 383mm(e13). 견인형은 카트를 포함한 전체 길이로 선회 가능한 통로 폭 확인 필요(D4:e59). ACR 선반 최대 5m, 현장 배치 5주 미만(e39)",
+   "다룰 수 있는 품목": "병원 트롤리(급식·린넨·약제·멸균·폐기물, e10, e11, E3:e35), 롤테이너(e18), 선반 카트(e13), 토트·카톤 600×400mm(e39)",
+   "적용 사례": "[병원] Changi General Hospital 트롤리 로봇 3종(e11), 셸란 대학병원 MiR100 멸균물품(e16), 삼성창원병원 카트형 물품장(e14, B3:e25), Sønderjylland 병원 MiRHook(e15), 쇼난카마쿠라 MiR100 약제 카트 견인 실증(D4:e58) / [제조] Vestfrost MiR Hook(e5) / [물류·풀필먼트] Geek+ 선반 GTP(e12), HAIPICK(e39), Florisa Shelf Lift(e42) / [매장 후방] SHARP 롤테이너 잠입 견인(e18) / [아파트] LG유플러스 택배함→로봇 적재 특허(e24)",
+   "연동 방식": "로봇-상부 모듈: 안전 PLC I/O(MiR Shelf Carrier 입력 2·출력 2, e13), 결합 여부 소프트웨어 인지(OMRON, e8). 로봇-설비: Carrello-Oracle 재고 거래(E3:e35), 컨베이어 스테이션 핸드셰이크(C4 TE-B06 카드)",
+   "안전·인증": "OMRON 가이드는 운반물 이송 상태 감시·확인과 설비 인터록을 최종 사용자 책임으로 둠(e8). T3XL EN 12100·EN 60204-1·EN 60601-1-2(e1). HOSBOT 파일럿은 UNI EN ISO 3691-4:2020에 따라 운용했다고 적음(e33 원문)",
+   "위생": "HOSPI Trail은 청결물·불결물 수납을 나눔(e36). OMRON LD-CT 클린룸 ISO Class 5(e8)",
+   "유지보수": "MiR Care 플랜 연 2회 방문(e41)",
+   "가격": "MiR250 Hook $42,000(제3자 집계, e40), MiR Care Hook/Shelf $4,499/플랜(e41), TUG $100,000 등(B8:e11). 리프트형·ACR 단가 공개 자료 미발견",
+   "리드타임": "HAIPICK 현장 배치 5주 미만 주장(e39)",
+   "알려진 문제": "리프트형은 로봇마다 전용 카트가 필요하다는 학술 서술(e10)과 '기존 카트에 표준 베이스만 붙이면 된다'(Aethon, C4:e47 원문)·'전용 카트 교체 불필요'(TransCar, E1:e44)라는 제조사 서술이 엇갈림. 견인은 저속이라 쇼난카마쿠라 실증에서 약제 카트 업무 시간이 13분 늘었음(D4:e59). 로봇 크기 때문에 승강기 1대 탑승 제한, 소음 기준 초과(e11)",
+   "evidence_refs": [
+    "e1",
+    "e5",
+    "e6",
+    "e8",
+    "e10",
+    "e11",
+    "e12",
+    "e13",
+    "e14",
+    "e15",
+    "e16",
+    "e17",
+    "e18",
+    "e24",
+    "e36",
+    "e39",
+    "e40",
+    "e41",
+    "e42",
+    "e43",
+    "e44",
+    "C4:e47",
+    "C4:e51",
+    "C4:e7",
+    "C4:e8",
+    "D4:e58",
+    "D4:e59",
+    "E1:e44",
+    "E3:e35",
+    "B3:e25",
+    "B8:e11"
+   ]
+  },
+  {
+   "item": "TE-A05",
+   "기능": "카트를 뒤에 달고 끄는 견인형 AMR. 카트를 들지 않고 카트 바퀴로 굴려 운반(e5, e17, e18)",
+   "작동 원리": "카트 식별(AprilTag·QR, e5, e6; 마커 인식, e17) → 카트 앞 정렬 → 결합(팔로 손잡이·프레임을 잡기: MiR Hook 'arm grip', e6 / 카트 밑 잠입 후 후크 상승해 프레임 감지·잡기: SHARP, e18 / 결합판 슬롯에 전동 래치: OMRON, e8 / 자석 커넥터: HOSBOT, e31) → 견인 주행 → 목적지에서 분리. 카트 캐스터 브레이크를 결합 시 풀고 분리 시 거는 방식(OMRON, e8; HOSPI Trail 분리 시 캐스터 자동 잠김, e36)",
+   "대표 제품·공급사": "[병원 쪽] Panasonic HOSPI Trail(e36), MiR250 Hook 병원 사용(e15), HOSBOT(RB-1 BASE, e31), 쇼난카마쿠라 MiR100 약제 카트 견인(D4:e58) / [병원 밖] MiR250 Hook(e5, e6), 로봇뱅크 D600T(e7), SHARP AGV 자동 후크(e18), 四恩システム RETAINER(e17), ABB Flexley Tug(검색 결과에서만 확인, 페이지 503), OMRON LD Cart Transporter(e8, 카트 밑 결합판 방식)",
+   "용량·처리량": "MiR Hook 500kg·2.0m/s·10시간(e5), RETAINER 1100kg(e17), SHARP 끌기 견인 500kg(e18), HOSBOT 실험 최소 100kg(e31), HOSPI Trail 0.75m/s·연속 약 5시간(e36)",
+   "크기·설치 조건": "MiR Hook 장착 총중량 188kg·IP21(e6). HOSPI Trail 약 680×1085×1405mm·로봇 145kg·카트 60kg(e36). 견인 시 카트 포함 전체 길이로 선회 가능한 통로 폭 확인(D4:e59). 그립 높이 80~250mm는 검색 요약에만 있음(e5 note)",
+   "다룰 수 있는 품목": "기존 카트에 태그만 붙여 사용(MiR, e5), 대차·선반 카트·6륜 카트(로봇뱅크, e7), 폭 850mm·950mm 이상 롤테이너(SHARP, e18), 약제 트레이·접이식 컨테이너·대형 물품 카트(HOSPI Trail, e36)",
+   "적용 사례": "[병원] Sønderjylland 병원 MiRHook(e15), HOSBOT 3개 병원 파일럿(e33), 쇼난카마쿠라 실증(D4:e58) / [제조] Vestfrost(e5), RETAINER 공정 간 반송(e17) / [매장 후방·물류] SHARP 롤테이너(e18) / [물류·제조·의료시설 표방] 로봇뱅크 D600T(e7)",
+   "연동 방식": "",
+   "안전·인증": "OMRON 래치 끼임 위험 경고, 주행 중 카트가 풀리면 브레이크로 6피트 안에 정지하도록 설계(e8). 한 번에 카트 1대만 견인 권장 문구는 검색 요약에만 있음(e5 note)",
+   "위생": "",
+   "유지보수": "MiR Care Hook/Shelf 플랜 연 2회 방문, 구동륜·캐스터 교체 포함(e41)",
+   "가격": "MiR250 Hook $42,000·연 유지 추정 $3,360~5,040·리스 월 $1,167(제3자 집계, e40), MiR Care $4,499/플랜·추가 로봇 $2,599(e41). 검색 요약: 이탈리아 중고 €13,000. TUG 계열 가격은 B8:e11",
+   "리드타임": "",
+   "알려진 문제": "견인은 저속이라 쇼난카마쿠라에서 약제 카트 업무 시간이 13분 늘었음(D4:e59). 유통사 철수: Konica Minolta 호주 MiR 판매·지원 중단(e9). MiR 본사는 AprilTag만, 일본 대리점은 QR·AprilTag라고 적어 식별 수단 서술이 다름(e5, e6). 대리점 페이지의 경사별 견인 수치 오기(e6). Aethon TUG는 '견인형'으로 흔히 불리나 현행 T3 제품 페이지는 카트 밑 리프트 방식으로 설명(C4:e47 원문)",
+   "evidence_refs": [
+    "e5",
+    "e6",
+    "e7",
+    "e8",
+    "e9",
+    "e15",
+    "e17",
+    "e18",
+    "e31",
+    "e33",
+    "e36",
+    "e40",
+    "e41",
+    "D4:e58",
+    "D4:e59",
+    "C4:e47",
+    "B8:e11"
+   ]
+  },
+  {
+   "item": "TE-A06",
+   "기능": "카트·선반 밑으로 들어가 상판을 올려 카트·선반을 바닥에서 띄워 운반하는 AMR(잠입·리프트형)(e1, e12, e44)",
+   "작동 원리": "카트 밑 진입(정렬 기준: 카트 다리·반사판·바닥 코드 등) → 상판 승강(스크루 잭·액추에이터) → 고정 클램프·핀으로 고정 → 운반 → 하강·해제 후 빠져나옴. Aethon T3는 카트 밑으로 정밀 주행해 들어 올리고 고정 클램프로 잠근 뒤, 내릴 때 클램프를 풀고 빠져나오며 빈 카트·찬 카트 모두 자동 픽업·드롭(C4:e47 원문). 기존 카트에 표준 베이스를 붙이거나 로봇 대응 카트를 새로 삼(C4:e47 원문). Geek+ 최소 리프트 시간 4초·리프트 높이 60mm(e12)",
+   "대표 제품·공급사": "[병원 쪽] Aethon T3/T3XL(e1, C4:e51), OTSAW TransCar(일본 대리점 모레인, e44, E1:e44), Swisslog TransCar AGV(B3:e11), WaspL 연구 시제품(e10) / [병원 밖] Geek+ P 시리즈(e12), Bear Robotics 카티 600(C4:e8), OMRON MD+ROEQ TML(C4:e7), MSI AMR-AI-Lift(C4:e11)",
+   "용량·처리량": "T3 750lbs(340kg)·T3XL 1,000lbs(454kg)(C4:e51, e1), TransCar 500kg(e44), Geek+ 표 600kg(개요 1,200kg)(e12), 카티 600 최대 600kg·도킹 ±5mm(C4:e8), WaspL 400kg(e11). 운행: T3XL 9.0시간·충전 3.2시간(e1)",
+   "크기·설치 조건": "T3XL 리프트 면 길이 45.9\"·폭 22.4\"·회전 영역 62\", 문턱 0.50\"·틈 1.25\"(e1). Geek+ 본체 950×702×275mm(e12). WaspL 비교표 리프트 높이: WaspL 206~365mm, MSA AGVS 345~385mm, Kuka-1500 470~670mm 등(e11)",
+   "다룰 수 있는 품목": "T3 카트 최대 44\"×32\"·T3XL 56\"×32\"(C4:e51, e1). Changi General Hospital 트롤리 지상고: 급식 약 36cm, 식판 랙 35cm, 린넨 22cm, 경량 15cm 미만(e11) — 지상고가 낮은 트롤리는 일반 리프트형 진입이 어려워 WaspL은 포크·견인을 따로 둠(e10). TransCar는 주사약·린넨·급식 카트(E1:e44)",
+   "적용 사례": "[병원] TransCar 일본 출시 소개(2026-07, E1:e44), Swisslog TransCar 50개 이상 병원 주장(B3:e11), TUG 운용 병원들(D7:e8·e10·e11) / [풀필먼트·창고] Geek+ 선반-투-퍼슨(e12) / [제조·물류] 카티 600(C4:e8). 한국 병원의 잠입형 리프트 AMR 명시 사례는 이번에 미발견(삼성창원병원 카트 로봇은 방식 미기재, e14)",
+   "연동 방식": "TransCar 원내 서버 온프레미스·외부망 미연결(E1:e44). T3XL 와이파이, 지휘센터 암호화 통신(e1)",
+   "안전·인증": "T3XL EN 12100:2010, EN 60204-1, EN 60601-1-2:2007, FCC Part 15 등(e1). TransCar 레이저 스캐너·초음파·접촉 범퍼(E1:e44)",
+   "위생": "",
+   "유지보수": "",
+   "가격": "공개 단가 미발견(TUG 계열 B8:e11 참고)",
+   "리드타임": "",
+   "알려진 문제": "리프트형은 로봇마다 전용 카트가 필요하다는 학술 서술(e10)과 기존 카트 활용 가능하다는 제조사 서술(C4:e47 원문, E1:e44)이 다름. Geek+ 페이지 안 수치 불일치(e12)",
+   "evidence_refs": [
+    "e1",
+    "e10",
+    "e11",
+    "e12",
+    "e14",
+    "e44",
+    "C4:e47",
+    "C4:e51",
+    "C4:e7",
+    "C4:e8",
+    "C4:e11",
+    "B3:e11",
+    "E1:e44",
+    "D7:e8",
+    "D7:e10",
+    "D7:e11",
+    "B8:e11"
+   ]
+  },
+  {
+   "item": "TE-B02",
+   "기능": "AMR 상부에 얹는 리프트·핀 모듈로 선반·카트를 스스로 집어 싣고 내림(self-loading)(e13, e42, e43)",
+   "작동 원리": "MiR250 Shelf Carrier: 선반 다리 4개를 레이저 스캐너 마커로 삼아 도킹하고 캐리어 핀을 36.4mm로 올려 선반 핀 구멍에 끼운 뒤 선반 자체 바퀴로 굴려 운반(들어 올리지 않음), 내릴 때 핀을 6.5mm로 내림(e13). MiR Shelf Lift(MiR600·1350)는 카트를 들어 올림(e42). NONEAD CB3는 전동 푸시로드로 측면 연결 기구를 내밀어 카트에 잠그고 캐스터·받침발형 랙 모두 듦(e43). HOSBOT은 AMR 승강부를 올려 자석 커넥터로 SmartRack에 결합(e31). OMRON+ROEQ TML 리프터(C4:e7)",
+   "대표 제품·공급사": "[병원 밖] MiR250 Shelf Carrier(e13), MiR Shelf Lift(e42), NONEAD Lift Top CB3(e43), ROEQ TML 계열(C4:e7, C8:e33) / [병원 쪽] Aethon T3 리프트(C4:e47 원문), TransCar 리프트(e44), HOSBOT 승강부+SmartRack(e31), lifeline connected-cabinet(MiR250 상부 캐비닛, 상시 장착형, e29)",
+   "용량·처리량": "Shelf Carrier 선반 무게 포함 300kg(e13), Shelf Lift 500/1250kg(e42), NONEAD 최대 250kg(e43), lifeline 220kg(e29)",
+   "크기·설치 조건": "MiR Shelf Carrier 선반 규격(MiR는 표준 선반 미제공): 길이 ≤790mm, 폭 ≤800mm, 다리 높이 383mm(+3/-0), 다리 간격 ≥680mm, 지름 20mm 비대칭 다리 4개(측면 550mm·반대편 765mm), 핀 구멍 지름 30.9mm·지면 ≥425mm·중심 간 450mm, 다리 안쪽 무광 밝은 회색, 스캐너 영역(175~216mm)에 다리 외 물체 금지(e13). 검색 요약: Shelf Lift 스트로크 60mm, Shelf Carrier 27mm(e42 note)",
+   "다룰 수 있는 품목": "규격 선반·카트(e13), 캐스터형·받침발형 랙(e43), HOSBOT SmartRack(서랍형 SmartBox 탑재, e31)",
+   "적용 사례": "[병원] HOSBOT 3개 병원 파일럿(e33), lifeline 다수 병원 배치 주장(e29) / [물류] Florisa Shelf Lift(e42) / [제조] ROEQ TMC300 TE Esztergom 공장(C8:e33)",
+   "연동 방식": "Shelf Carrier 핀 제어·위치 신호는 안전 PLC I/O 입력 2·출력 2(e13). NONEAD 상부 플랫폼 전원·신호 퀵 커넥트(e43). HOSBOT 10극 접점으로 카트 쪽 안전장치 전원 공급(e31)",
+   "안전·인증": "선반 규격을 벗어나면 MiR 비지원·충돌 책임 지지 않음(e13). NONEAD 전·후면 비상정지 2개(e43)",
+   "위생": "",
+   "유지보수": "MiR Care Hook/Shelf 플랜(e41)",
+   "가격": "MiR Care Hook/Shelf $4,499/플랜(e41). 모듈 단가 미발견",
+   "리드타임": "",
+   "알려진 문제": "선반 다리 위치·재질이 규격에서 벗어나면 주행할 때마다 보호 정지(e13)",
+   "evidence_refs": [
+    "e13",
+    "e29",
+    "e31",
+    "e33",
+    "e41",
+    "e42",
+    "e43",
+    "e44",
+    "C4:e7",
+    "C4:e47",
+    "C8:e33"
+   ]
+  },
+  {
+   "item": "TE-B03",
+   "기능": "견인·운반 로봇이 카트를 사람 없이 잡고(결합) 목적지에서 놓고(분리) 오는 장치(e8, e17, e18, e36)",
+   "작동 원리": "(1) 결합판+전동 래치: 카트 쪽 수동 결합판 슬롯에 로봇 쪽 결합판(정렬 레이저+전동 래칭 기구)이 맞물리고, 결합 시 레버를 눌러 카트 캐스터 브레이크 해제, 분리 시 자동 제동(OMRON, e8). (2) 팔 그립: 상부 모듈 팔로 카트를 잡음, 카트 식별 QR·AprilTag(MiR Hook, e6). (3) 잠입 후 후크 상승: 롤테이너 밑으로 들어가 후크가 올라가 프레임을 감지·잡음(SHARP, e18). (4) 별도 연결·분리 유닛: 마커로 대차 위치 인식 후 자동 연결·분리, 자동 후진 주차로 지정 위치에 정렬(ACTDOM+RETAINER, e17). (5) 자석·형상 결합: 반사 띠로 센터링→3D 프린팅 센터링 부품 맞물림→승강→원뿔대 자석 커넥터 4쌍(각 약 80N)(HOSBOT, e31). (6) 전동 푸시로드 측면 잠금(NONEAD, e43). (7) 핀-구멍 결합(MiR Shelf Carrier, e13). (8) 분리 시 캐스터 자동 잠김(HOSPI Trail, e36)",
+   "대표 제품·공급사": "[병원 쪽] Panasonic HOSPI Trail(e36, E1:e45), Swisslog AGV 기존 카트 자동 결합·RFID(B3:e48), Aethon T3 클램프(C4:e47 원문), HOSBOT(e31) / [병원 밖] OMRON LD Cart Transporter(e8), MiR Hook(e6), SHARP 자동 후크(e18), 쓰바키모토체인 ACTDOM+四恩システム RETAINER(e17), NONEAD CB3(e43)",
+   "용량·처리량": "OMRON 105/130kg(e8), SHARP 잠입 견인 200/350kg(e18), RETAINER 1100kg(e17), MiR Hook 500kg(e5)",
+   "크기·설치 조건": "OMRON 카트 22.7kg, 브레이크 해제 레버 케이블 1524mm·22mm 튜브 클램프, 본체 몸체 지상고 50mm(e8). SHARP 롤테이너 폭 850mm·950mm 이상(e18). 유궤도 정지 정밀도 ±10mm(e18)",
+   "다룰 수 있는 품목": "전용 카트(OMRON, e8), 기존 카트+태그(MiR, e5), 롤테이너(e18), 병원 약제·컨테이너 카트(e36)",
+   "적용 사례": "[병원] HOSPI Trail(2023-09 발표, e36), HOSBOT 파일럿(e33), Swisslog(B3:e48) / [제조·창고] RETAINER(e17), OMRON(e8) / [매장 후방] SHARP 롤테이너(e18). 한국 제품은 이번에 미발견",
+   "연동 방식": "OMRON 소프트웨어가 카트 결합 여부 인지, 조작반 LATCH·UNLATCH 버튼(e8)",
+   "안전·인증": "OMRON 래치·벨트 풀리 끼임 경고, 주행 중 분리되면 카트 브레이크가 6피트 안 정지(e8). 분리 시 캐스터 잠금으로 구름 방지(e8, e36)",
+   "위생": "",
+   "유지보수": "OMRON 래칭 기구 커버 분리·점검 절차가 가이드에 있음(e8 목차)",
+   "가격": "공개 단가 미발견",
+   "리드타임": "ACTDOM은 기사 시점 개발 중(e17)",
+   "알려진 문제": "OMRON 가이드는 운반물 이송 문제 감시·설비 인터록을 최종 사용자 책임으로 둠(e8). 카트 바닥·브레이크 구조를 결합판에 맞춰야 하는 전용 카트 방식과 태그만 붙이는 방식이 공존(e8, e5)",
+   "evidence_refs": [
+    "e5",
+    "e6",
+    "e8",
+    "e13",
+    "e17",
+    "e18",
+    "e31",
+    "e33",
+    "e36",
+    "e43",
+    "B3:e48",
+    "C4:e47",
+    "E1:e45"
+   ]
+  },
+  {
+   "item": "TE-B07",
+   "기능": "로봇 칸·서랍의 잠금을 지정된 수령인만 풀게 하는 인증과 그 기록(e19, e28, e33)",
+   "작동 원리": "인증 수단: PIN·코드(Aethon 특허 e19, LG유플러스 특허 비밀번호+배송 코드 e24, 1차 한림대 B3:e32, OrionStar C4:e23), 사번 카드·배지·RFID(루이진병원 e28, 세이마리안나 실증 e37, lifeline RFID 리더 e29, HOSPI ID 태그 B3:e6, Duke 배지 D7:e15), 생체(지정맥 B3:e13, 얼굴 B3:e22, 특허상 생체 스캐너 e19), 앱·QR(로보티즈 앱 '문 열기' B8:e41 원문, ZMP QR e25, uLog NFC·QR C4:e24), 발송인 원격 승인(LG 특허 영상통화+앱 동의 e26), HMI 사용자 식별 후 5초 안 서랍 인출(HOSBOT e33). 기록: 개함 시각·장소, 꺼낸 시각·장소, 접근자, 배송 여부·수령자, 경로·정차 시간, 잘못된 인증 시도(e19), PDA 스캔 서명(e28), 스캔 서명 기록 자동 보관(e38)",
+   "대표 제품·공급사": "[병원 쪽] Aethon TUG·ZenaRx(e19, e21, B3:e2), Relay(e22, e37), lifeline cabinet(e29), HOSBOT(e33), 新正源(e38), 루이진병원 운송 로봇(e28), Panasonic HOSPI(B3:e6) / [병원 밖] 로보티즈 개미(B8:e41), ZMP CarriRo Deli(e25), LG유플러스 단지 배송(e24), LG전자 특허(e26), Pudu FlashBot(B3:e17), OrionStar(C4:e23), United Robotics uLog(C4:e24)",
+   "용량·처리량": "Relay 수납함 41L, 월 3만 건·병원당 월 800건 이상(e22). 루이진병원 14,060건(2020-06~2021-06, e28)",
+   "크기·설치 조건": "lifeline 칸 4/6개 각 360×480×390mm(e29)",
+   "다룰 수 있는 품목": "약품·검체(e21, e28, e37), 통제약물은 싣지 않는 병원도 있음(Dartmouth e21; 1차 한림대 마약류 제외 B3:e32), 음식·택배(e24, e25)",
+   "적용 사례": "[병원] Dartmouth TUG 잠금 서랍(e21), 루이진병원 사번 카드+PDA(e28), 세이마리안나 RFID 실증(e37), HOSBOT 파일럿(e33), Duke 배지(D7:e15) / [캠퍼스 배달] 인천대 앱 해제(B8:e41), 게이오대 QR(e25) / [아파트] LG유플러스 비밀번호(e24) / [호텔] Relay 호텔 로고만 확인, 해제 수단 미기재(e22)",
+   "연동 방식": "병원정보시스템 연동 인증(B3:e13), 웹 HMI 사용자명·비밀번호(e33), 홈패드·모바일 앱이 코드·비밀번호 표시(e24), 배달앱 알림·카카오톡(B8:e41 원문)",
+   "안전·인증": "",
+   "위생": "",
+   "유지보수": "",
+   "가격": "",
+   "리드타임": "",
+   "알려진 문제": "Relay는 '인증 옵션'·'chain of custody'를 내세우나 해제 수단을 공개 페이지에 적지 않음(e22). 많은 병원 보도가 '지정 직원만 개방'이라고만 쓰고 수단을 밝히지 않음(e21, e14). 인천대 사례는 수업 직후 인파가 운영 변수(B8:e41 원문)",
+   "evidence_refs": [
+    "e19",
+    "e21",
+    "e22",
+    "e24",
+    "e25",
+    "e26",
+    "e28",
+    "e29",
+    "e33",
+    "e37",
+    "e38",
+    "B3:e2",
+    "B3:e6",
+    "B3:e13",
+    "B3:e17",
+    "B3:e22",
+    "B3:e32",
+    "B8:e41",
+    "C4:e23",
+    "C4:e24",
+    "D7:e15"
+   ]
+  },
+  {
+   "item": "TE-B08",
+   "기능": "로봇·카트·칸에서 물품이 실제로 넘겨졌는지(넣음·꺼냄·카트 결합·분리)를 센서로 확인(e20, e26, e32)",
+   "작동 원리": "중량: 칸마다 무게 센서로 적재·하역 인식, 목적지에서 해당 물품 무게만큼 줄면 배송 완료 처리(LG 특허, e26), 트레이 아래 스트레인 게이지로 꺼냄 판단·카메라 촬영 트리거(서빙 로봇 특허, e27). 광: 적외선 트레이 센서(Pudu BellaBot, e35), 뚜껑 열림 포토다이오드(HOSBOT, e32), 컨베이어 탑 전·후방 화물 광센서(C4:e1, C4:e4). RFID: 상자 내 UHF 리더+차폐로 상자 안 태그만 읽어 넣고 꺼낸 물품 기록(HOSBOT, e32), Smart Shelf RFID로 무엇을 언제 누가 꺼냈는지(lifeline, e30), 물품 바코드·RFID·적외선 마커를 로봇이 읽고 수납 공간 센서가 유무 추적(Aethon 특허, e20), 로봇 상판 HF 리더가 캐리어 밑면 태그를 0~55mm에서 읽어 캐리어 식별(e34), 카트 RFID 식별(Swisslog B3:e48). 카메라: 천장·벽 카메라가 카트 주차 칸 감시·카트 식별(Carrello, E3:e35), 수납부 카메라가 꺼냄 감지(LG LDLIM31, C4:e20). 결합 감지: 소프트웨어가 카트 결합 여부 인지(OMRON, e8)",
+   "대표 제품·공급사": "[병원 쪽] Aethon Carrello(E3:e35)·특허(e20), HOSBOT SmartBox(CAEN R4320C, e32), lifeline+Smart Shelf(e30), Swisslog(B3:e48) / [병원 밖] LG전자 특허(e26), 서빙 로봇 특허(e27), Pudu BellaBot(e35), Pudu FlashBot 물품 제거 감지(B3:e17), Pepperl+Fuchs IQH1-F61-V1(e34), 컨베이어 탑 광센서(C4:e1, C4:e4)",
+   "용량·처리량": "HOSBOT 실험 넣기·꺼내기 성공 100%(4종×20회), 파일럿 실시간 전달 83%(e32)",
+   "크기·설치 조건": "HF RFID 0~55mm·13.56MHz·-25~+70°C(e34). UHF 865.6~867.6MHz, 금속·물에 약해 전용 태그 사용, 알루미늄 패러데이 케이지(e32)",
+   "다룰 수 있는 품목": "바늘 봉투(금속)·플라스틱 용기·액체 용기 시험(e32)",
+   "적용 사례": "[병원] HOSBOT 마드리드 파일럿(e32), Carrello 공급·린넨·쓰레기·급식 카트(E3:e35), 루이진병원은 센서 대신 PDA 스캔 서명(e28) / [식음료 서빙] BellaBot(e35) / [물류·제조] P+F HF 리더(e34). 관련 제도: 한국 의료폐기물 인계·인수는 RFID 장비 입력 의무(D3:e9)",
+   "연동 방식": "HOSBOT SmartBox 태그 ID를 SoM이 받아 HMI·네트워크로 전송(e32). Carrello-Oracle 재고 거래 완료 신호(E3:e35)",
+   "안전·인증": "",
+   "위생": "",
+   "유지보수": "",
+   "가격": "",
+   "리드타임": "",
+   "알려진 문제": "액체가 든 큰 유리 용기는 RFID 판독을 위해 안테나 앞에서 최대 5번 움직여야 했음, 네트워크 전달 실패로 실시간 반영 83%(e32). 특허 배경 서술: 압력판·광커튼·정전용량·RFID·카메라 방식마다 한계(C6:e53)",
+   "evidence_refs": [
+    "e8",
+    "e20",
+    "e26",
+    "e27",
+    "e28",
+    "e30",
+    "e32",
+    "e34",
+    "e35",
+    "B3:e17",
+    "B3:e48",
+    "C4:e1",
+    "C4:e4",
+    "C4:e20",
+    "C6:e53",
+    "D3:e9",
+    "E3:e35"
+   ]
+  }
+ ],
+ "players": [
+  {
+   "name": "ST Engineering Aethon",
+   "country": "US",
+   "category": "PC01",
+   "product": "TUG T3·T3XL(카트 하부 진입 리프트형), Carrello(카메라 카트 감지), ZenaRx",
+   "url": "https://aethon.com/carrello/",
+   "medical_reference": "Dartmouth Hitchcock Medical Center TUG 3대(2023 여름 도입 예정 보도, 현재 상태 미확인). 기존 원자료: UNC·UCSF·Mercy 등(D7:e8, D7:e10, D7:e11)",
+   "api": "Carrello-Oracle 재고 거래 연동(E3:e35). 승강기 연동 하드웨어 또는 소프트웨어(e1)",
+   "note": "chain of custody 특허 US11142401B2 보유",
+   "evidence_refs": [
+    "e1",
+    "e19",
+    "e20",
+    "e21",
+    "E3:e35",
+    "C4:e47",
+    "C4:e51"
+   ]
+  },
+  {
+   "name": "OTSAW",
+   "country": "SG",
+   "category": "PC02",
+   "product": "TransCar(트롤리 리프트형, 500kg), Camello+",
+   "url": "https://www.otsaw.com/transcar",
+   "medical_reference": "전 세계 수백 개 헬스케어 시스템이라고 주장(기관명 없음). 1차 B3:e11은 50개 이상 병원 700대 이상",
+   "api": "",
+   "note": "Swisslog와 합작(B3:e11), 페이지 링크 일부가 otsaw-swisslog.com",
+   "evidence_refs": [
+    "e44",
+    "E1:e44",
+    "B3:e11"
+   ]
+  },
+  {
+   "name": "モレーンコーポレーション(Moraine Corporation)",
+   "country": "JP",
+   "category": "PC19",
+   "product": "TransCar·Camello+ 일본 대리점",
+   "url": "https://www.logi-today.com/974628",
+   "medical_reference": "",
+   "api": "",
+   "note": "2026-07 일본환경감염학회 출전 보도(동시 진행 묶음 E1:e44)",
+   "evidence_refs": [
+    "E1:e44"
+   ]
+  },
+  {
+   "name": "パナソニック 生産エンジニアリング(Panasonic Production Engineering)",
+   "country": "JP",
+   "category": "PC01",
+   "product": "HOSPI Trail(병원용 카트 자동 분리 '置き配'형)",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2310/03/news008.html",
+   "medical_reference": "HOSPI 계열은 국내 의료기관 다수(1차 B3:e7). HOSPI Trail 도입 병원명은 미확인",
+   "api": "",
+   "note": "2023-09-19 발표",
+   "evidence_refs": [
+    "e36",
+    "E1:e45",
+    "B3:e8"
+   ]
+  },
+  {
+   "name": "Mobile Industrial Robots(MiR)",
+   "country": "DK",
+   "category": "PC02",
+   "product": "MiR250 Hook(카트 견인), MiR250 Shelf Carrier, MiR Shelf Lift(MiR600·1350), MiR Go 파트너 마켓",
+   "url": "https://mobile-industrial-robots.com/products/applications/mir250-hook",
+   "medical_reference": "덴마크 Sønderjylland 병원 MiRHook 카트 견인, 셸란 대학병원 MiR100 멸균물품(2018-06~) — 모두 검색 요약, 현재 상태 미확인",
+   "api": "Shelf Carrier 핀 제어는 안전 PLC 입력 2·출력 2(e13)",
+   "note": "",
+   "evidence_refs": [
+    "e5",
+    "e13",
+    "e15",
+    "e16",
+    "e42"
+   ]
+  },
+  {
+   "name": "IDEC ファクトリーソリューションズ(IDEC Factory Solutions)",
+   "country": "JP",
+   "category": "PC20",
+   "product": "MiR 일본 판매(MiR Hook 250 등)",
+   "url": "https://en.idec-fs.com/mir/products/hook250/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "name": "Konica Minolta Australia",
+   "country": "AU",
+   "category": "PC20",
+   "product": "MiR AMR 판매(호주) — 판매·지원 중단",
+   "url": "https://www.konicaminolta.com.au/products/robotics/mir-hook-250",
+   "medical_reference": "",
+   "api": "",
+   "note": "자율 물류 솔루션 판매·지원 중단 공지, 기존 고객 지원은 Robotics Automation으로 이관",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "name": "Robotics Automation",
+   "country": "AU",
+   "category": "PC20",
+   "product": "호주 MiR 기존 고객 서비스·유지보수 인수",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "Konica Minolta 공지문에서만 확인(roboticautomation.com.au 링크 언급), 페이지 직접 미확인",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "name": "ロボットバンク(Robotbank)",
+   "country": "JP",
+   "category": "PC02",
+   "product": "AMR Star 시리즈 견인 모델 D600T",
+   "url": "https://pr.mono.ipros.com/en/robotbank/product/detail/2001629232",
+   "medical_reference": "적용처로 의료시설을 들지만 사례 미확인",
+   "api": "",
+   "note": "1차 C4:e9 컨베이어 AMR도 같은 회사",
+   "evidence_refs": [
+    "e7",
+    "C4:e9"
+   ]
+  },
+  {
+   "name": "OMRON",
+   "country": "JP",
+   "category": "PC02",
+   "product": "LD Platform Cart Transporter(LD-105CT·LD-130CT, 결합판·전동 래칭)",
+   "url": "https://assets.omron.com/m/65b76dca5a05032a/original/LD-Cart-Transporter-User-s-Guide.pdf",
+   "medical_reference": "",
+   "api": "ARCL(AIV·부속·적재 장치 운전·감시)",
+   "note": "",
+   "evidence_refs": [
+    "e8",
+    "C4:e7"
+   ]
+  },
+  {
+   "name": "Singapore University of Technology and Design(SUTD)",
+   "country": "SG",
+   "category": "PC22",
+   "product": "WaspL 재구성형 병원 물류 로봇(리프트·포크·견인) 연구",
+   "url": "https://arxiv.org/abs/2107.03002",
+   "medical_reference": "Changi General Hospital과 요구사항 수집",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e10",
+    "e11"
+   ]
+  },
+  {
+   "name": "Geekplus(Geek+)",
+   "country": "CN",
+   "category": "PC28",
+   "product": "P 시리즈 선반 하부 리프트 로봇(P500R·P800R·P800R V6·P1200R)",
+   "url": "https://www.geekplus.com/technology-detail-page/p-series",
+   "medical_reference": "",
+   "api": "",
+   "note": "페이지 사양표와 개요 수치 불일치",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "四恩システム(Shion System)",
+   "country": "JP",
+   "category": "PC02",
+   "product": "견인형 AGV RETAINER(최대 1100kg)",
+   "url": "https://www.logi-today.com/825815",
+   "medical_reference": "",
+   "api": "",
+   "note": "2025-08 판매 개시 발표",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "name": "椿本チエイン(Tsubakimoto Chain)",
+   "country": "JP",
+   "category": "PC03",
+   "product": "자동 연결·분리 유닛 ACTDOM(개발 중, 자동 후진 주차)",
+   "url": "https://www.logi-today.com/825815",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "name": "SHARP",
+   "country": "JP",
+   "category": "PC02",
+   "product": "AGV 표준 타입(TYPE A/E, GL-A/GL-E), 옵션 자동 후크",
+   "url": "https://jp.sharp/business/agv/products/standard/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "name": "LG유플러스",
+   "country": "KR",
+   "category": "PC26",
+   "product": "단지 내 로봇 배송 시스템 특허(무인 택배함→로봇 자동 적재, 비밀번호 수령)",
+   "url": "https://patents.google.com/patent/KR102577423B1/ko",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e24"
+   ]
+  },
+  {
+   "name": "LG전자",
+   "country": "KR",
+   "category": "PC01",
+   "product": "배송 로봇 적재 모듈 특허(칸별 무게 감지·발송인 승인 개함)",
+   "url": "https://patents.google.com/patent/US11584286B2/en",
+   "medical_reference": "기존 원자료: 용인세브란스 서브봇 지정맥 인증(B3:e13)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e26",
+    "B3:e13"
+   ]
+  },
+  {
+   "name": "Relay Robotics",
+   "country": "US",
+   "category": "PC01",
+   "product": "Relay 배송 로봇(41L 잠금 수납함)",
+   "url": "https://www.relayrobotics.com/relay-delivery-robots-for-hospitals",
+   "medical_reference": "로고·후기: Johns Hopkins, HCA, IU Health, Beth Israel Lahey, Dignity, BayCare, MedStar Georgetown 등. 세이마리안나의대병원 2018-12 실증(Savioke 시절)",
+   "api": "",
+   "note": "전신 Savioke",
+   "evidence_refs": [
+    "e22",
+    "e37",
+    "B8:e37"
+   ]
+  },
+  {
+   "name": "NECネッツエスアイ(NEC Networks & System Integration)",
+   "country": "JP",
+   "category": "PC20",
+   "product": "Relay 로봇 병원 실증 제공",
+   "url": "https://newswitch.jp/p/15700",
+   "medical_reference": "세이마리안나의과대학병원 실증(2018-12~2019-01-11)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "name": "로보티즈(Robotis)",
+   "country": "KR",
+   "category": "PC01",
+   "product": "실외 배달로봇 개미(앱 '문 열기' 잠금 해제)",
+   "url": "https://zdnet.co.kr/view/?no=20251229183115",
+   "medical_reference": "",
+   "api": "관제 서버 자동 배차, 땡겨요 앱 연동",
+   "note": "이 URL은 원자료 B8:e41",
+   "evidence_refs": [
+    "B8:e41"
+   ]
+  },
+  {
+   "name": "신한은행 땡겨요",
+   "country": "KR",
+   "category": "PC26",
+   "product": "배달앱(로봇 배달 연동)",
+   "url": "https://zdnet.co.kr/view/?no=20251229183115",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "B8:e41"
+   ]
+  },
+  {
+   "name": "ZMP",
+   "country": "JP",
+   "category": "PC01",
+   "product": "CarriRo Deli(QR 코드 로커 해제)",
+   "url": "https://jidounten-lab.com/u_13432",
+   "medical_reference": "",
+   "api": "",
+   "note": "게이오대 SFC 실증, 로손 협력",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "name": "ローソン(Lawson)",
+   "country": "JP",
+   "category": "PC26",
+   "product": "ZMP 캠퍼스 배달 실증 협력",
+   "url": "https://jidounten-lab.com/u_13432",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "name": "Lifelines(제조사명 미기재)",
+   "country": "",
+   "category": "PC03",
+   "product": "lifeline connected-cabinet(MiR250 상부 잠금 캐비닛, RFID 리더)",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/lifeline-connected-cabinet",
+   "medical_reference": "많은 병원·민간병원·의원 배치 주장(기관명 없음)",
+   "api": "",
+   "note": "MiR Go 딜러 파트너 게시",
+   "evidence_refs": [
+    "e29",
+    "e30"
+   ]
+  },
+  {
+   "name": "Pepperl+Fuchs",
+   "country": "DE",
+   "category": "PC13",
+   "product": "IQH1-F61-V1 HF RFID 헤드(적재 캐리어 식별)",
+   "url": "https://www.pepperl-fuchs.com/nl-be/ga3184",
+   "medical_reference": "",
+   "api": "",
+   "note": "safePGV(C4:e14)도 같은 회사",
+   "evidence_refs": [
+    "e34",
+    "C4:e14"
+   ]
+  },
+  {
+   "name": "Pudu Robotics",
+   "country": "CN",
+   "category": "PC01",
+   "product": "BellaBot(적외선 트레이 센서)",
+   "url": "https://www.pudurobotics.com/products/bellabot",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e35"
+   ]
+  },
+  {
+   "name": "Robotnik Automation",
+   "country": "ES",
+   "category": "PC02",
+   "product": "RB-1 BASE AMR(HOSBOT 견인 베이스)",
+   "url": "https://www.iris.unicampus.it/retrieve/f0124249-43e3-4091-a844-11c1871e59d3/Design_and_Performance_Evaluation_of_a_Modular_Mobile_Robot.pdf",
+   "medical_reference": "HOSBOT 병원 파일럿 3곳(우치·마드리드·위트레흐트)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "name": "CAEN RFID",
+   "country": "IT",
+   "category": "PC13",
+   "product": "UHF RFID 리더 R4320C(SmartBox 탑재)",
+   "url": "https://www.iris.unicampus.it/retrieve/f0124249-43e3-4091-a844-11c1871e59d3/Design_and_Performance_Evaluation_of_a_Modular_Mobile_Robot.pdf",
+   "medical_reference": "HOSBOT 파일럿",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "Festool",
+   "country": "DE",
+   "category": "PC15",
+   "product": "Systainer3 용기(SmartBox 외함, 20kg)",
+   "url": "https://www.iris.unicampus.it/retrieve/f0124249-43e3-4091-a844-11c1871e59d3/Design_and_Performance_Evaluation_of_a_Modular_Mobile_Robot.pdf",
+   "medical_reference": "HOSBOT 파일럿",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "MYSPHERA",
+   "country": "ES",
+   "category": "PC25",
+   "product": "RTLS(HOSBOT 파일럿 SmartRack 위치 파악)",
+   "url": "https://www.iris.unicampus.it/retrieve/f0124249-43e3-4091-a844-11c1871e59d3/Design_and_Performance_Evaluation_of_a_Modular_Mobile_Robot.pdf",
+   "medical_reference": "Hospital Clínico San Carlos 파일럿",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e32",
+    "e33"
+   ]
+  },
+  {
+   "name": "ODIN 컨소시엄 HOSBOT 연구진(공개 저장소 Università Campus Bio-Medico di Roma)",
+   "country": "IT",
+   "category": "PC22",
+   "product": "HOSBOT(AMR+SmartRack+RFID SmartBox)",
+   "url": "https://www.iris.unicampus.it/retrieve/f0124249-43e3-4091-a844-11c1871e59d3/Design_and_Performance_Evaluation_of_a_Modular_Mobile_Robot.pdf",
+   "medical_reference": "Medical University of Łódź, Hospital Clínico San Carlos, UMC Utrecht 파일럿",
+   "api": "MQTT·ESB 기반 ODIN 플랫폼",
+   "note": "저자 소속은 원문 확인 범위에서 미확인, 저장소 위치만 기록",
+   "evidence_refs": [
+    "e31",
+    "e32",
+    "e33"
+   ]
+  },
+  {
+   "name": "新正源(Xinzhengyuan) 医院物流机器人",
+   "country": "CN",
+   "category": "PC01",
+   "product": "병원 물류 로봇(스캔 서명·출입통제·승강기·HIS 연동 주장)",
+   "url": "https://www.163.com/dy/article/L2S1E61J05568K64.html",
+   "medical_reference": "원내 사례 주장(기관명 없음)",
+   "api": "HIS·출입통제·승강기 연동 주장",
+   "note": "글에 표기된 홈페이지 xzyrobot.com(미확인)",
+   "evidence_refs": [
+    "e38"
+   ]
+  },
+  {
+   "name": "Hai Robotics",
+   "country": "CN",
+   "category": "PC28",
+   "product": "HaiPick ACR(토트·카톤 자동 집기)",
+   "url": "https://www.cisco-eagle.com/uploads/Savoye/HAIPICK-Brochure.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "브로슈어 적용 업종에 헬스케어 표기, 병원 사례 미확인",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "name": "Savoye",
+   "country": "FR",
+   "category": "PC20",
+   "product": "HAIPICK 통합·WES, X-PTS",
+   "url": "https://www.cisco-eagle.com/uploads/Savoye/HAIPICK-Brochure.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "name": "Cisco-Eagle",
+   "country": "US",
+   "category": "PC20",
+   "product": "물류 설비 유통·통합(HAIPICK 브로슈어 게시)",
+   "url": "https://www.cisco-eagle.com/uploads/Savoye/HAIPICK-Brochure.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "name": "NONEAD(SuZhou Nonead Robot S&T)",
+   "country": "CN",
+   "category": "PC03",
+   "product": "Lift Top System CB3(MiR250용 리프트·자동 훅킹)",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/nonead-lift-top-system-cb3",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e43"
+   ]
+  },
+  {
+   "name": "GCG(gogcg.com)",
+   "country": "US",
+   "category": "PC20",
+   "product": "MiR 재판매·MiR Care 유지보수 플랜",
+   "url": "https://afs.gogcg.com/hubfs/AFS%20Items/AFS%20Literature/MiR%20Care%20flyer.pdf?hsLang=en",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e41"
+   ]
+  },
+  {
+   "name": "Robotomated",
+   "country": "US",
+   "category": "PC26",
+   "product": "로봇 정보·가격 집계 사이트",
+   "url": "https://robotomated.com/explore/warehouse/mir-250-hook",
+   "medical_reference": "",
+   "api": "",
+   "note": "가격 출처 비공개",
+   "evidence_refs": [
+    "e40",
+    "B8:e11"
+   ]
+  },
+  {
+   "name": "ABB Robotics",
+   "country": "CH",
+   "category": "PC02",
+   "product": "Flexley Tug(트롤리 견인형 AMR) — 검색 결과에서만 확인",
+   "url": "https://www.abb.com/global/en/areas/robotics/products/mobile-robots/flexley-tug",
+   "medical_reference": "",
+   "api": "",
+   "note": "제품·뉴스 페이지 모두 503으로 원문 미확인. 근거 미기록",
+   "evidence_refs": []
+  },
+  {
+   "name": "Phoenix Mecano",
+   "country": "CH",
+   "category": "PC20",
+   "product": "MiR 상부 모듈(Shelf Lift·Shelf Carrier) 목록 판매 — 검색 결과에서만 확인",
+   "url": "https://www.phoenix-mecano.com/en-uk/products/smart-production/automated-guided-vehicles/mir-top-modules/",
+   "medical_reference": "",
+   "api": "",
+   "note": "스트로크 60mm·27mm 수치는 검색 요약(e42 note)",
+   "evidence_refs": [
+    "e42"
+   ]
+  },
+  {
+   "name": "Vestfrost Solutions",
+   "country": "DK",
+   "category": "PC26",
+   "product": "MiR250 Hook 사용 제조사(사례)",
+   "url": "https://mobile-industrial-robots.com/products/applications/mir250-hook",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR 페이지 사례 링크로만 확인",
+   "evidence_refs": [
+    "e5"
+   ]
+  },
+  {
+   "name": "Florisa",
+   "country": "",
+   "category": "PC26",
+   "product": "MiR Shelf Lift·대형 MiR 사용(사례)",
+   "url": "https://mobile-industrial-robots.com/products/applications/mir-shelf-lift-600",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR 페이지 사례 제목으로만 확인, 국가 미확인",
+   "evidence_refs": [
+    "e42"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "TE-A06",
+   "where": "[병원] Changi General Hospital(싱가포르)",
+   "what": "급식·린넨·이송 트롤리 운반 로봇 3종 운용 현황과 트롤리 규격 조사(WaspL 요구사항 수집)",
+   "period": "~2021(논문 시점)",
+   "status": "불명",
+   "detail": "서로 다른 로봇 3종이 각자 전용 충전기를 쓰고, 로봇 크기 때문에 승강기에 1대만 타며, 급식 로봇 소음이 65dB를 넘어 병동 주행이 제한됐다고 기록. 트롤리 지상고 15cm 미만~36cm, 무게 최대 200~300kg",
+   "evidence_refs": [
+    "e10",
+    "e11"
+   ]
+  },
+  {
+   "item": "TE-O02",
+   "where": "[병원] Zealand University Hospital(덴마크)",
+   "what": "MiR100(플랫폼 부착, 롤러 캐비닛)으로 멸균센터→10개 정차 지점 멸균 일회용품 운반",
+   "period": "2018-06~",
+   "status": "불명",
+   "detail": "5개 부서 매일 배송, 부서 직원이 카트를 비움(사람 하역). 제조사 사례 검색 요약, 페이지 404",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "item": "TE-A05",
+   "where": "[병원] Hospital of Southern Jutland(덴마크 Sønderjylland)",
+   "what": "MiR 로봇 일부에 MiRHook을 달아 적재 카트 견인",
+   "period": "",
+   "status": "불명",
+   "detail": "직원이 전화로 로봇을 부르고 도착 시 적재. 제조사 사례 검색 요약, 페이지 404",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "item": "TE-O02",
+   "where": "[병원] 삼성창원병원(한국)",
+   "what": "카트형 물품장+물류 이송 로봇+통합관제(치료재료 카트 병동 이송·빈 카트 회수)",
+   "period": "2024-06 실증~2024-12 구축 보도",
+   "status": "불명",
+   "detail": "직원이 카트를 채우면 로봇이 병동까지 운송, 승강기 자동 호출·스크린 도어 통과, 야간 운영(1차). 부울경 첫 대규모 물류 로봇 도입이라고 보도. 로봇 대수·제조사·인계 인증 방식 미확인",
+   "evidence_refs": [
+    "e14",
+    "B3:e25"
+   ]
+  },
+  {
+   "item": "TE-B07",
+   "where": "[병원] Dartmouth Hitchcock Medical Center(미국 뉴햄프셔)",
+   "what": "TUG 3대로 약제부→입원 병동 약 운반(잠금 서랍)",
+   "period": "2023 여름~",
+   "status": "불명",
+   "detail": "2대 정기 운행, 1대 약제부 내 수시 요청. 지정 장소의 지정 직원만 서랍 개방, 통제약물은 싣지 않음",
+   "evidence_refs": [
+    "e21"
+   ]
+  },
+  {
+   "item": "TE-B07",
+   "where": "[병원] 상하이교통대 의대 부속 루이진병원(중국)",
+   "what": "운송 로봇 2대로 정맥배합센터→병동 수액 운송, 사번 카드 개함·PDA 스캔 서명",
+   "period": "2020-06~(수치는 2021-06까지)",
+   "status": "불명",
+   "detail": "6개 병동, 운송 인력 1명 감축, 출차 2,384회, 436.8km, 46,785kg, 14,060건, 이상 11회(0.4614%). 동시 진행 묶음 E7:e35도 같은 사례",
+   "evidence_refs": [
+    "e28",
+    "E7:e35"
+   ]
+  },
+  {
+   "item": "TE-B07",
+   "where": "[병원] 세이마리안나의과대학병원(일본 가와사키)",
+   "what": "Savioke Relay(NEC네츠에스아이 제공)로 검체·약제 운반 실증, RFID 인증 용기 개폐·로그 관리 검증",
+   "period": "2018-12~2019-01-11",
+   "status": "불명",
+   "detail": "실증 기간 종료. 이후 도입 여부 미확인",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "item": "TE-B08",
+   "where": "[병원] Medical University of Łódź(폴란드)",
+   "what": "HOSBOT(AMR+SmartRack+RFID SmartBox) 채혈 바이알 운반 실험 파일럿",
+   "period": "2주(2025 전후, 논문 2026 게재)",
+   "status": "불명",
+   "detail": "주행 17회 중 15회 성공(88.24%). 파일럿 종료, 상시 운영 아님",
+   "evidence_refs": [
+    "e31",
+    "e33"
+   ]
+  },
+  {
+   "item": "TE-B08",
+   "where": "[병원] Hospital Clínico San Carlos(스페인 마드리드)",
+   "what": "HOSBOT 소모품 운반·RFID 실시간 재고 파일럿",
+   "period": "4주",
+   "status": "불명",
+   "detail": "주행 20회 중 19회 성공(95%), SmartBox 로컬 감지 100%·네트워크 실시간 전달 83%, 사용자 25명 수용도 70.60/100. 파일럿 종료",
+   "evidence_refs": [
+    "e32",
+    "e33"
+   ]
+  },
+  {
+   "item": "TE-B08",
+   "where": "[병원] University Medical Center Utrecht(네덜란드)",
+   "what": "HOSBOT 고혼잡 구역 물류 파일럿",
+   "period": "2주",
+   "status": "불명",
+   "detail": "카트·빈이 많은 고통행 구역 운영 시험. 세부 결과는 이번에 읽지 않음",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "item": "TE-B07",
+   "where": "[캠퍼스 배달] 인천대학교 송도캠퍼스(한국)",
+   "what": "로보티즈 실외 배달로봇 개미+땡겨요 앱 교내 배달, 앱 '문 열기'로 적재함 해제",
+   "period": "2025-11 전후 시범~",
+   "status": "운영 중",
+   "detail": "2025-12 기사 시점 시범 운영 두 달 미만, 상점 2곳, 평균 배달 약 20건, 수업 직후 인파가 변수(원자료 B8:e41 URL 원문 재확인)",
+   "evidence_refs": [
+    "B8:e41"
+   ]
+  },
+  {
+   "item": "TE-B07",
+   "where": "[캠퍼스 배달] 게이오대 쇼난후지사와 캠퍼스(일본)",
+   "what": "ZMP CarriRo Deli 로손 상품 배달 실증, QR 코드로 로커 해제",
+   "period": "2019 전후",
+   "status": "불명",
+   "detail": "배달 거점 8곳",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "item": "TE-A05",
+   "where": "[공통] Konica Minolta Australia(호주)",
+   "what": "MiR AMR(Hook 등) 판매·지원",
+   "period": "~(철수 시점 미기재)",
+   "status": "중단",
+   "detail": "호주 시장 자율 물류 솔루션 판매·지원 중단, 기존 고객은 Robotics Automation이 지원",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "item": "TE-A05",
+   "where": "[제조] Vestfrost Solutions(덴마크)",
+   "what": "MiR250 Hook 카트 견인",
+   "period": "",
+   "status": "불명",
+   "detail": "MiR 제품 페이지의 사례 링크로만 확인",
+   "evidence_refs": [
+    "e5"
+   ]
+  },
+  {
+   "item": "TE-B02",
+   "where": "[물류] Florisa",
+   "what": "MiR 대형 로봇+MiR Shelf Lift로 중량 카트 운반",
+   "period": "",
+   "status": "불명",
+   "detail": "MiR 제품 페이지의 사례 제목으로만 확인",
+   "evidence_refs": [
+    "e42"
+   ]
+  }
+ ],
+ "collection_notes": [
+  "WebSearch 22회 사용(예산 22회). WebFetch와 공개 PDF 내려받기(dl/E2: OMRON LD Cart Transporter 가이드, MiR250 Shelf Carrier 가이드, WaspL 논문, HAIPICK 브로슈어, HOSBOT 논문, T3XL 사양서, MiR Care 전단)는 예산 밖.",
+  "URL 중복 처리: 원자료 B8:e41(인천대 로보티즈 개미 기사)과 C4:e47(Aethon T3 제품 페이지)은 URL이 이미 있어 근거로 다시 기록하지 않고, 원문을 다시 열어 확인한 추가 내용(앱 '문 열기' 해제, T3 카트 하부 리프트·클램프 방식, 기존 카트에 표준 베이스 부착)을 기술 카드·cases에 'B8:e41 원문'·'C4:e47 원문'으로 적었다.",
+  "동시 진행 묶음과 같은 URL: Carrello(E3:e35), TransCar 일본 기사(E1:e44), HOSPI Trail 제조사 페이지 검색 요약(E1:e45)은 내용이 같아 이 파일 근거에서 빼고 묶음:ref로 연결했다. 루이진병원 cac.gov.cn 글은 E7:e35와 URL이 같으나 이 파일(e28)은 개함 인증·PDA 서명 절차 관점이라 남겼다.",
+  "자료끼리 어긋나는 곳: (1) 리프트형 AMR이 '로봇마다 전용 카트가 필요'하다는 학술 서술(WaspL, e10)과 '기존 카트에 표준 베이스만 붙이면 된다'(Aethon)·'전용 카트로 바꿀 필요 없다'(TransCar)는 제조사 서술. (2) Geek+ P 시리즈 페이지는 사양표(600kg·2m/s)와 개요(1,200kg·4.5m/s)가 다르고 검색 요약의 P800R 사양(1,000kg)과도 다름. (3) MiR Hook 카트 식별: 본사는 AprilTag만, 일본 대리점은 QR·AprilTag. 대리점의 경사별 견인 수치 'Up to 1 kg at 500% incline'은 오기로 보임. (4) Relay 월 배송 수가 홈(2.5만 건 이상)과 병원 페이지(3만 건)에서 다름. (5) Aethon TUG는 흔히 '견인(tug)' 로봇으로 불리나 현행 T3 페이지는 카트 하부 리프트 방식으로 설명.",
+  "열리지 않은 출처: Panasonic HOSPI Trail 페이지 2종(403), MiR 병원 사례 2종(404), Aethon tughealthcare(404), 유진로봇 헬스케어 페이지 2종(404), ABB Flexley Tug 제품·뉴스(503), medicalexpo Relay(403), Justia 특허 US11279042(403), industrial-production.de·danskindustri.dk(403), MONOist 기사는 문자 인코딩이 깨져 일부 판독 의존.",
+  "더 훑을 만한 출처: OMRON LD Cart Transporter 가이드 11장 카트 치수 도면(Figure 11-3), MiR Shelf Lift 사용자 가이드(스트로크·선반 규격), Aethon '로봇 대응 카트' 사양과 표준 베이스 치수, Swisslog TransCar 카트 규격, Hai Robotics 의료·약품 유통 사례, 일본 RFA 규격 외 카트 결합 표준 여부, 한국 병원 카트 로봇(삼성서울병원 90개 이상 카트, D7:e3)의 결합 방식.",
+  "새로 추가할 만한 조사 질문: 병원·의원 카트의 지상고·캐스터 구성(고정 2+회전 2 등)이 리프트·견인 방식 선택 조건과 어떻게 대응하는지 실측 자료, 수령 인증 수단별 기록 항목(시각·장소·사용자·실패 시도)을 규정한 국내 의약품·검체 운반 지침 유무, 서빙 로봇 무게·적외선 트레이 센서의 실제 작동 조건(제조사 매뉴얼)."
+ ]
+}

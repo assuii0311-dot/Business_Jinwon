@@ -1,0 +1,1728 @@
+{
+ "batch": "E6",
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "EC-14",
+   "summary": "Hyster-Yale(Yale) 백서는 WERC 2026 DC Measures 보고서의 상위 12개 지표(정시 출하, 입고-적치 시간, 평균·피크 창고 용량 사용률, 결품 라인 비율, 재고 실사 정확도, 주문 피킹 정확도 등)를 소개하고, 최상위(응답자 상위 20%) 기준을 정시 출하 99.5% 이상, 입고-적치(dock-to-stock) 3.1시간 미만, 평균 창고 용량 사용 90% 이상, 주문 피킹 정확도 99.7% 이상으로 적는다. 입고 서류 정확 주문 비율은 2025년 30위에서 2026년 8위로 올랐다. (분야: 공통 물류센터)",
+   "figure": ">=99.5 / <3.1 / >=90 / >=99.7",
+   "unit": "% / 시간 / % / %",
+   "evidence_type": "사실",
+   "source_name": "Yale(Hyster-Yale) 'Benchmarking and improving distribution center metrics' 백서(WERC 2026 DC Measures 요약)",
+   "source_type": "업계 보고서",
+   "url": "https://www.yale.com/4a4034/globalassets/coms/yale/north-america/documents/white-papers/yal-1558_werc2026updates_improvingdcmetricswhitepaper.pdf",
+   "location": "2쪽 상위 12개 지표, 3쪽 Best-in-class 표",
+   "source_date": "2026-08",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "WERC 보고서 원문은 유료·회원용. 중앙값(median)은 이 백서에 없음. 인쇄 코드 082026."
+  },
+  {
+   "ref": "e2",
+   "item": "EC-14",
+   "summary": "Yale 인포그래픽은 WERC 2025 DC Measures 보고서의 최상위 기준을 주문 피킹 정확도 99.68% 이상, 시간당 1인 피킹·출하 라인 70 이상, 입고-적치 3.5시간 미만, 위치별 재고 실사 정확도 99.5% 이상, 내부 주문 사이클 3.36시간 미만, 전체 주문 사이클 6시간 미만, 초과근무 비율 1.88% 미만으로 적는다. (분야: 공통 물류센터)",
+   "figure": ">=99.68 / >=70 / <3.5 / >=99.5 / <3.36 / <6 / <1.88",
+   "unit": "% / 라인·인·시간 / 시간 / % / 시간 / 시간 / %",
+   "evidence_type": "사실",
+   "source_name": "Yale 'Top 12 distribution center metrics' 인포그래픽(WERC 2025)",
+   "source_type": "업계 보고서",
+   "url": "https://www.yale.com/globalassets/coms/yale/north-america/documents/white-papers/snack-drawer/YALE-1520_WERC-DC-Metrics-infographic.pdf",
+   "location": "1쪽 표",
+   "source_date": "2025-08",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "검색 요약에는 2024 보고서 기준 시간당 라인 73.8 이상이라는 다른 Yale 인포그래픽(yale-1520_..._072924.pdf)이 있었으나 그 URL은 404로 열리지 않음."
+  },
+  {
+   "ref": "e3",
+   "item": "EC-14",
+   "summary": "Honeywell 블로그(2020-02)는 WERC 2018 보고서를 인용해 시간당 피킹·출하 라인 중앙값 35, 주문 피킹 정확도 중앙값 99.30%를 적은 것으로 검색 요약에 나온다. (분야: 공통 물류센터)",
+   "figure": "35 / 99.30",
+   "unit": "라인/인·시간 / %",
+   "evidence_type": "사실",
+   "source_name": "Honeywell 'Which metrics matter most to DC operations'",
+   "source_type": "기업 자료",
+   "url": "https://www.honeywell.com/us/en/news/featured-stories/2020/02/which-metrics-matter-most-to-dc-operations",
+   "location": "본문",
+   "source_date": "2020-02",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "페이지를 열었을 때 본문이 나오지 않아 수치는 검색 요약에서만 확인. 2018년 보고서 기준이라 위 e1·e2(2025·2026 최상위값)와 기준(중앙값/최상위)이 다름."
+  },
+  {
+   "ref": "e4",
+   "item": "EC-14",
+   "summary": "Fulfill.com 3PL 가격 페이지(2026-11 갱신)는 The Fulfillment Advisor 2025 설문(600곳 이상 창고)을 인용해 B2C 피킹·포장 첫 품목 주문당 $3.20, 추가 품목당 $0.48, B2B 주문당 $4.80, 팔레트 보관 월 $20.17, 빈(bin) 보관 월 $3.08, 입고 팔레트당 $10.52(미국), 월 최소 이용액 $517(2025, 2024년 $337.50)을 적는다. 자사 접수 데이터 기준 DTC 브랜드 월 주문 중앙값 200건, 67%가 월 500건 미만이라고 쓴다. (분야: 이커머스 풀필먼트)",
+   "figure": "3.20 / 0.48 / 4.80 / 20.17 / 3.08 / 10.52 / 517 / 337.50 / 200 / 67",
+   "unit": "USD/주문 / USD/품목 / USD/주문 / USD/팔레트·월 / USD/빈·월 / USD/팔레트 / USD/월 / USD/월 / 건/월 / %",
+   "evidence_type": "사실",
+   "source_name": "Fulfill.com '3PL Pricing: How Much Does a 3PL Cost in 2026?'",
+   "source_type": "기업 자료",
+   "url": "https://fulfill.com/3pl-pricing",
+   "location": "평균 요금 표, 방법론",
+   "source_date": "2026-11",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "검색 요약은 2024년 월 최소액을 $437.50으로 적었으나 이 페이지는 $337.50. 설문 원출처(warehousingandfulfillment.com)는 thefulfillmentadvisor.com으로 이동해 원문 미확인. 중개 플랫폼 자료."
+  },
+  {
+   "ref": "e5",
+   "item": "EC-14",
+   "summary": "Red Stag Fulfillment 가격 안내(2026-08-21 갱신)는 Warehousing and Fulfillment 2025 설문을 인용해 계정 설정 평균 약 $425($250~1,000+), 입고 팔레트당 평균 약 $10.52($5~15), 팔레트 보관 월 약 $20($15~40), 입방피트당 월 $0.46을 적고, B2C 피킹·포장은 주문당 $0.20~2.00+이나 이커머스에서는 $3.25+가 흔하다고 쓴다. (분야: 이커머스 풀필먼트)",
+   "figure": "425 / 10.52 / 20 / 0.46 / 3.25+",
+   "unit": "USD",
+   "evidence_type": "주장",
+   "source_name": "Red Stag Fulfillment '3PL pricing explained'",
+   "source_type": "기업 자료",
+   "url": "https://redstagfulfillment.com/3pl-pricing-explained",
+   "location": "요금 항목 표, FAQ",
+   "source_date": "2026-08",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "페이지 안 JSON-LD 게시일이 서로 다름(2024-10-15/2024-12-20). 3PL 운영사가 쓴 자료."
+  },
+  {
+   "ref": "e6",
+   "item": "EC-14",
+   "summary": "두핸즈(품고)는 2026년 5월 연 경기 이천 5,000평 자동화 풀필먼트센터 XFC가 3개월 만에 보관 적재율 100%, 7,000 SKU, 하루 최대 약 2만 건 처리(자동화 설비 처리 50%)에 이르렀고, 수작업 대비 1건 처리 리드타임 약 70% 단축, 패킹 시간 40% 단축, 1인당 시간당 포장 생산성 약 90% 증가라고 밝혔다. 오출고율은 공개되지 않았다. (분야: 이커머스 풀필먼트)",
+   "figure": "5,000 / 100 / 7,000 / 20,000 / 50 / 70 / 40 / 90",
+   "unit": "평 / % / SKU / 건/일 / % / % / % / %",
+   "evidence_type": "주장",
+   "source_name": "바이라인네트워크",
+   "source_type": "언론",
+   "url": "https://byline.network/2026/09/08_poomgo/",
+   "location": "본문",
+   "source_date": "2026-09",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "리드 문단은 '2배 가까이', 본문은 '약 90%'로 표현이 다름. 로봇 종류·대수·공급사는 기사에 없음(1차 자동화는 포장 공정, WMS·WCS 자체 개발)."
+  },
+  {
+   "ref": "e7",
+   "item": "PL-21",
+   "summary": "벤처스퀘어 같은 날 기사는 두핸즈가 XFC 외에 경기·충남·제주에 풀필먼트센터 16곳을 운영하고, WMS·WCS를 자체 개발했으며 휴머노이드 로봇 PoC를 진행 중이라고 적는다. (분야: 이커머스 풀필먼트)",
+   "figure": "16",
+   "unit": "곳",
+   "evidence_type": "주장",
+   "source_name": "벤처스퀘어",
+   "source_type": "언론",
+   "url": "https://www.venturesquare.net/1111655/",
+   "location": "본문",
+   "source_date": "2026-09",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "e6과 같은 보도자료 기반."
+  },
+  {
+   "ref": "e8",
+   "item": "EC-14",
+   "summary": "Zhu 등(BMC Health Services Research 2019;19:176)은 중국 쑤저우대학 제1부속병원 중앙공급실(CSSD)에서 2016년 1~8월 수술기구 포장 33,839건 중 오류 398건(1.18%)을 관찰했다. 오류 유형은 규격 오류 44.0%, 기구 누락 19.4%, 불완전 포장 17.6%, 기구 고장 6.8% 등이고, 16~20시 오류율 1.35%(08~12시 0.89%), 경력 1년 미만 간호사 2.04%(5년 이상 0.39%)였다. (분야: 병원)",
+   "figure": "33,839 / 398 / 1.18 / 44.0 / 19.4 / 1.35 / 2.04 / 0.39",
+   "unit": "건 / 건 / % / % / % / % / % / %",
+   "evidence_type": "사실",
+   "source_name": "Zhu X 외, BMC Health Services Research",
+   "source_type": "학술",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6425664/",
+   "location": "Results, Table 1~3",
+   "source_date": "2019-03",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "기구 세트 포장(키팅)의 오류율 자료. 소모품 케이스카트 피킹 오류율과는 다름."
+  },
+  {
+   "ref": "e9",
+   "item": "EC-14",
+   "summary": "위스콘신대 소아 수술실 직접 관찰 연구(BMC Surgery 2024)는 147건 수술에서 기구 관련 오류 236건을 기록했고, 오류 비중은 입원 수술 42.73%, 외래 수술 22.32%, 오류가 생긴 수술의 평균 지연은 10.16분이었다고 검색 요약에 나온다. (분야: 병원)",
+   "figure": "147 / 236 / 42.73 / 22.32 / 10.16",
+   "unit": "건 / 건 / % / % / 분",
+   "evidence_type": "사실",
+   "source_name": "BMC Surgery(Springer)",
+   "source_type": "학술",
+   "url": "https://link.springer.com/article/10.1186/s12893-024-02407-1",
+   "location": "초록",
+   "source_date": "2024",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "원문 페이지가 로그인 리다이렉트로 열리지 않음."
+  },
+  {
+   "ref": "e10",
+   "item": "EC-14",
+   "summary": "Healthcare Purchasing News(2017-10-24)는 테네시대 메디컬센터(UTMC)가 수술 1건을 위해 꺼낸 품목의 50~70%가 재고로 반납된다는 것을 확인했고, RFID 태그 품목의 사용 기록(capture) 비율이 99.8%에 이르렀다고 적는다. (분야: 병원)",
+   "figure": "50~70 / 99.8",
+   "unit": "%",
+   "evidence_type": "주장",
+   "source_name": "Healthcare Purchasing News 'Inclusion collusion'",
+   "source_type": "언론",
+   "url": "https://hpnonline.com/sourcing-logistics/article/13000910/inclusion-collusion",
+   "location": "본문",
+   "source_date": "2017-10",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "케이스카트 준비 시간·피킹 오류율 수치는 기사에 없음."
+  },
+  {
+   "ref": "e11",
+   "item": "EC-14",
+   "summary": "일본적십자사의학회지 71권 1호(224쪽) 초록: 모리오카적십자병원 수술실은 1,800종 이상 재료의 수술 전 준비(피킹)를 2018년 10월부터 SPD 업자에게 넘겨, 다음 주 수술 오더 확정 후 환자별로 1주일분을 피킹하게 했다. 재료 세트를 외회용 5→12종, 기계출용 17→33종으로 나누고 7개 과 92종 피킹 리스트를 만들었으며, 6개월간 13점(총 213,737엔)의 청구 누락을 막았다. 같은 쪽의 기타미적십자병원(연 약 4,500건 수술)은 피킹 리스트 도입으로 하루 약 8시간이던 '바구니 만들기'가 3시간이 됐다고 보고했다. (분야: 병원)",
+   "figure": "1,800 / 5→12 / 17→33 / 92 / 213,737 / 4,500 / 8→3",
+   "unit": "종 / 종 / 종 / 종 / 엔 / 건/년 / 시간/일",
+   "evidence_type": "주장",
+   "source_name": "日本赤十字社医学会誌 71(1) 학술대회 초록(P-1-13, P-1-15)",
+   "source_type": "학술",
+   "url": "https://redcross.repo.nii.ac.jp/record/17090/files/jrcmj7101_224.pdf",
+   "location": "224쪽 P-1-13, P-1-15",
+   "source_date": "2020",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "학회 초록. 같은 쪽 P-1-18(나고야제2적십자병원)은 수술실 의약품 수기 전표 운용에서 매일 약사 5명×약 1.5시간, 간호사 약 5명×1.5시간이 들고 2018년도 정수 과부족 107건이 생겨 2019-05 GS1 바코드 관리로 바꿨다고 적음."
+  },
+  {
+   "ref": "e12",
+   "item": "TE-P07",
+   "summary": "Locus Robotics RaaS 페이지는 요금을 '로봇당·연 단위(Pay Per Bot, Per Year)' 전액 포함 구독으로 연간 선불 청구하고, 새 사이트마다 솔루션 설계·서버·Wi-Fi·교육을 포함한 소액 일회성 설치비를 받는다고 적는다. 소프트웨어(LocusONE)·유지·지원·업데이트가 포함되고 성수기에 처리 용량을 더할 수 있으며 회수 기간은 통상 12개월 이내라고 주장한다. 계약 기간·최소 대수는 적혀 있지 않다. (분야: 이커머스 풀필먼트·3PL)",
+   "figure": "12",
+   "unit": "개월(회수 기간 주장)",
+   "evidence_type": "주장",
+   "source_name": "Locus Robotics 'Robots as a Service'",
+   "source_type": "기업 자료",
+   "url": "https://locusrobotics.com/why-locus/robots-as-a-service",
+   "location": "요금 섹션",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "검색 요약에 따르면 SAP 마켓플레이스의 Locus 목록은 최소 3년(36개월)·연 선불로 표시되나 해당 페이지는 403으로 열리지 않음. Locus FAQ(https://locusrobotics.com/faqs/about-locus-robotics)는 통상 수 주 내 가동, RaaS에 로봇·SW·지원·업데이트 포함, 성수기 로봇 추가 가능, 산업에 healthcare 포함이라고 적고 가격·계약 기간·최소 대수는 없음."
+  },
+  {
+   "ref": "e13",
+   "item": "TE-P07",
+   "summary": "Sacra 기업 분석 페이지는 Locus Robotics 요금을 로봇당 월 약 $2,000(하드웨어·SW·유지보수·지원 포함) 수준으로 추정하고, 배치 로봇 17,000대 이상, 사이트 360곳 이상, 누적 피킹 70억 건 이상, ARR 약 $180M(2026-06 추정)을 적는다. 고객은 DHL·GEODIS·Ryder·CEVA 등 3PL·유통이 중심이고 Cardinal Health·UPS Healthcare 같은 의료 유통사가 일부라고 쓴다. (분야: 3PL·의약품 유통)",
+   "figure": "2,000 / 17,000+ / 360+ / 70억+ / 180M",
+   "unit": "USD/로봇·월(추정) / 대 / 곳 / 건 / USD",
+   "evidence_type": "추정",
+   "source_name": "Sacra 'Locus Robotics'",
+   "source_type": "업계 보고서",
+   "url": "https://sacra.com/c/locus-robotics",
+   "location": "Business model, Revenue",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "애널리스트 추정치이며 Locus 공시 가격이 아님. 페이지 헤더와 본문에서 매출/ARR 표기가 다름."
+  },
+  {
+   "ref": "e14",
+   "item": "TE-P07",
+   "summary": "FreightWaves(2022-04-12)는 창고 RaaS 계약이 로봇당 월 고정 요금 또는 물량 기반 거래당 요금으로 짜이고 계약 기간은 9개월~3~4년이라고 적는다. Tompkins Robotics는 환불 가능한 보증금을 받고 운송·기사 출동비는 고객이 낸다고 하며, Pitney Bowes는 Ambi Robotics와 4년 2,300만 달러 RaaS 확장 계약을 맺었다고 쓴다. (분야: 이커머스 풀필먼트·택배 분류)",
+   "figure": "9개월~3~4년 / 4 / 23,000,000",
+   "unit": "계약 기간 / 년 / USD",
+   "evidence_type": "사실",
+   "source_name": "FreightWaves 'Rent-a-robot concept delivers affordable automation to warehouse operators'",
+   "source_type": "언론",
+   "url": "https://www.freightwaves.com/news/rent-a-robot-concept-delivers-affordable-automation-to-logistics-warehouse-operators",
+   "location": "본문",
+   "source_date": "2022-04",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "보험 포함 여부는 언급 없음."
+  },
+  {
+   "ref": "e15",
+   "item": "TE-P07",
+   "summary": "TechCrunch(2018-08-19)는 inVia Robotics가 로봇이 토트를 가져와 작업자 앞에 놓을 때마다, 즉 주문 라인 단위로 과금하고 고객은 로봇 하드웨어 비용을 생각하지 않아도 된다고 전한다. Rakuten Super Logistics는 선불 비용 없이 2018년 2월 말 평가를 시작해 3월 말 가동했다. (분야: 이커머스 풀필먼트 3PL)",
+   "figure": "약 1",
+   "unit": "개월(평가~가동)",
+   "evidence_type": "주장",
+   "source_name": "TechCrunch",
+   "source_type": "언론",
+   "url": "https://techcrunch.com/2018/08/19/robotics-as-a-service-is-on-the-way-and-invia-robotics-is-leading-the-charge",
+   "location": "본문",
+   "source_date": "2018-08",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "라인당 단가는 기사에 없음. 검색 요약에 2017년 기사 기준 '피킹당 10센트' 수치가 있었으나 원문 미확인."
+  },
+  {
+   "ref": "e16",
+   "item": "TE-P07",
+   "summary": "BTW Media(2026-07, 11월 갱신)는 inVia의 공개 페이지가 월 구독·처리량 연동 과금을 말하지만 단위당 가격, 최소 월 지출, 계약 기간, 구축비, 해지 비용을 공개하지 않는다고 정리하고, inVia가 호스팅한 2022년 Frost & Sullivan 보고서는 고객이 시간당 총 처리량에 대해 지불하며 요구 생산성이 안 나오면 inVia가 돈을 받지 않는다고 적었다고 쓴다. 고객 사례로 SICK(미네소타, Picker 로봇 20대), Scholastic Canada, CarParts.com 등을 들고, 2019년 사용 사례인 Hollar는 이후 영업을 멈췄다고 적는다. (분야: 이커머스 풀필먼트·제조)",
+   "figure": "20",
+   "unit": "대",
+   "evidence_type": "의견",
+   "source_name": "BTW Media",
+   "source_type": "언론",
+   "url": "https://btw.media/en/the-warehouse-robot-bill-starts-after-the-walking-stops-testing-invia-robotics-pay-for-productivity-promise",
+   "location": "본문",
+   "source_date": "2026-07",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "inVia는 비상장, 2021-07 시리즈C 3,000만 달러(누적 5,900만 달러)라고 적음."
+  },
+  {
+   "ref": "e17",
+   "item": "TE-P07",
+   "summary": "Tecsys 블로그(2022-12-13)는 Locus Robotics의 RaaS 모델로 의료기관이 통합서비스센터(CSC)에 필요할 때 AMR을 추가하고 수요에 따라 대수를 늘리거나 줄일 수 있다고 적는다. 특정 병원 사례와 대수는 없다. (분야: 병원 물류센터)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Tecsys 'Automation in healthcare: the robotics revolution'",
+   "source_type": "기업 자료",
+   "url": "https://www.tecsys.com/blog/automation-in-healthcare-the-robotics-revolution",
+   "location": "본문",
+   "source_date": "2022-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e18",
+   "item": "TE-P07",
+   "summary": "BayCare(2023-08-11)는 플로리다 템플테라스의 258,000 sq ft 통합서비스센터(BISC)에 로봇 25대를 배치해 피킹 모듈 구역에서 로봇이 토트를 싣고 경로를 안내하고 직원이 병원 물품을 피킹해 로봇 토트에 넣는다고 발표했다. 센터는 병원 16곳과 수백 곳의 기타 시설을 지원한다. 공급사·구독 여부는 밝히지 않았다. (분야: 병원 물류센터)",
+   "figure": "258,000 / 25 / 16",
+   "unit": "sq ft / 대 / 병원",
+   "evidence_type": "주장",
+   "source_name": "BayCare Newsroom",
+   "source_type": "기업 자료",
+   "url": "https://baycare.org/newsroom/2023/august/bisc-robots-launch",
+   "location": "본문",
+   "source_date": "2023-08",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "작동 방식(토트 운반·경로 안내)은 협동형 피킹 AMR과 같으나 제조사명은 확인 못 함."
+  },
+  {
+   "ref": "e19",
+   "item": "TE-P07",
+   "summary": "헬로티(2026-03-28)는 트위니가 '나르고 오더피킹' AMR을 직접 판매하면서 월 100만 원 수준의 구독형 렌탈(RaaS)도 운영한다고 적고, 대형 이커머스 현장에서 피킹 시간이 45~52% 줄었다고 소개한다. 한 달간 PoC를 거친다. 계약 기간·포함 범위·최소 대수는 기사에 없다. (분야: 이커머스 풀필먼트)",
+   "figure": "100만 / 45~52 / 1",
+   "unit": "원/월 / % / 개월(PoC)",
+   "evidence_type": "주장",
+   "source_name": "헬로티",
+   "source_type": "언론",
+   "url": "https://www.hellot.net/mobile/article.html?no=111686",
+   "location": "본문",
+   "source_date": "2026-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "1차 B6:e16(피코이노베이션 평택센터 트위니 렌탈, 피킹 인력 10→6명)과 같은 제품군."
+  },
+  {
+   "ref": "e20",
+   "item": "TE-P07",
+   "summary": "벤처스퀘어(2026-10-27)는 파스토로보틱스가 AMR 'FASSTO FX100'·'FASSTO BX100'(국내 생산, 최소 폭 75cm 통로 주행)과 클라우드 WES '파스토 브레인'을 묶어 로봇·운영 SW·A/S를 월 구독료로 제공하는 RaaS를 내놓았다고 적는다. 설치·초기 설정·작업자 교육을 지원하고 SW 업데이트는 추가 비용이 없으며, 필수 PoC 없이 도입 결정 후 약 한 달 안에 기존 랙·통로를 바꾸지 않고 운영을 시작할 수 있고 구매도 가능하다. 자사 용인 센터에서 2022년부터 AMR 피킹을 써 이동 거리 절반 이하, 작업량 약 3배라고 주장한다. (분야: 이커머스 풀필먼트)",
+   "figure": "75 / 1 / 2022 / 3",
+   "unit": "cm / 개월 / 년 / 배",
+   "evidence_type": "주장",
+   "source_name": "벤처스퀘어",
+   "source_type": "언론",
+   "url": "https://www.venturesquare.net/1123327/",
+   "location": "본문",
+   "source_date": "2026-10",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "월 요금·계약 기간·최소 대수는 기사에 없음."
+  },
+  {
+   "ref": "e21",
+   "item": "TE-P07",
+   "summary": "로지투데이(2025-09-09)는 시리우스재팬이 AMR 'FlexSwift' 구독(RaaS) 요금을 월 10만 엔에서 절반인 월 5만 엔(하루 약 1,667엔)으로 낮췄다고 적는다. 현장 조사 프로그램은 도입 약속이 필요 없다. 사례로 EC 물류 STOCKCREW와 시코쿠 고밀도 센터를 든다. 계약 기간·포함 범위는 적혀 있지 않다. (분야: 이커머스 풀필먼트)",
+   "figure": "100,000→50,000 / 1,667",
+   "unit": "엔/월 / 엔/일",
+   "evidence_type": "주장",
+   "source_name": "LOGISTICS TODAY",
+   "source_type": "언론",
+   "url": "https://www.logi-today.com/841671",
+   "location": "본문",
+   "source_date": "2025-09",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "'공창 1,000대'는 최소 주문이 아니라 양산 가격용 공동 목표 대수."
+  },
+  {
+   "ref": "e22",
+   "item": "TE-P07",
+   "summary": "뉴스위치(닛칸공업신문, 2020-01)는 미쓰비시상사의 월정액 창고 로봇 서비스 'Roboware'가 인도 GreyOrange 'Butler' 등 AGV·이동 선반을 빌려주며, 기체 5대부터, 선반 100개분, 약 100평 공간에서 자동화를 시작할 수 있다고 적는다. 월 요금·계약 기간은 기사에 없다. (분야: 창고·반품, 제조 공정 간 운반)",
+   "figure": "5 / 100 / 약 100",
+   "unit": "대 / 선반 / 평(坪)",
+   "evidence_type": "주장",
+   "source_name": "ニュースイッチ(日刊工業新聞)",
+   "source_type": "언론",
+   "url": "https://newswitch.jp/p/20800",
+   "location": "본문",
+   "source_date": "2020-01",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "현재 서비스 지속 여부는 확인 못 함."
+  },
+  {
+   "ref": "e23",
+   "item": "TE-P07",
+   "summary": "비즈니스+IT(2023-08-08) 공개 부분은 1대당 월 수십만 엔으로 도입할 수 있는 물류 로봇 구독 서비스가 나왔다고 쓰고, 플러스오토메이션의 로봇 도입 거점이 첫해 5곳에서 4년 만에 100거점·약 3,400대로 늘었다고 적는다. (분야: 이커머스·3PL 물류)",
+   "figure": "5 / 100 / 3,400",
+   "unit": "거점 / 거점 / 대",
+   "evidence_type": "주장",
+   "source_name": "ビジネス+IT(SBクリエイティブ)",
+   "source_type": "언론",
+   "url": "https://www.sbbit.jp/article/st/119187",
+   "location": "공개 부분",
+   "source_date": "2023-08",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "본문 나머지는 회원 전용. 검색 요약에는 플러스오토메이션 RaaS는 계약 기간 구속이 없고 가동 후 계약 변경 가능, 소팅 로봇 스타터팩 월 30만 엔부터, 2020년 닛케이 보도 AMR 1대 월 약 12만 엔이라는 내용이 있었으나 원문 미확인."
+  },
+  {
+   "ref": "e24",
+   "item": "TE-P07",
+   "summary": "MONOist(2020-11-02)는 플러스오토메이션이 여러 로봇 제조사 제품을 정액 구독으로 제공하고 도입 지원·효과 검증·운용·보수까지 일괄 제공하는 RaaS 모델을 설명했으며, 기존 고객으로 JUN 그룹과 3PL 기업을 들고 2021년 3월 말까지 20사이트 이상 도입을 목표로 했다고 적는다. (분야: 이커머스·3PL 물류)",
+   "figure": "20+",
+   "unit": "사이트(목표)",
+   "evidence_type": "주장",
+   "source_name": "MONOist(ITmedia)",
+   "source_type": "언론",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2011/02/news049.html",
+   "location": "본문",
+   "source_date": "2020-11",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "페이지 문자 인코딩 문제로 요금 부분 판독 불가."
+  },
+  {
+   "ref": "e25",
+   "item": "TE-A16",
+   "summary": "KT AI 로봇 이용약관(2024-07-10판) 제1장 AI서빙로봇은 판매형(일시불 2,000만원 또는 12·24·36개월 할부 월 171만·87만·60만원+서비스 이용료 월 5만원), 임대형(약정 12·24·36개월 신규 월 90만·80만·60만원, 재약정 요금제 월 45만·40만·30만원, 재약정 적용 12개월), 유예형(36개월 월 44만원+이용료 5만원, 종료 후 유예대금 300만원)으로 나눈다. 임대형 월 이용료는 단말 임대료와 관제 플랫폼·AI 서비스 이용료를 포함한다(VAT 별도). (분야: 외식·공통)",
+   "figure": "2,000만 / 171만·87만·60만 / 5만 / 90만·80만·60만 / 45만·40만·30만 / 44만 / 300만",
+   "unit": "원 / 원/월 / 원/월 / 원/월 / 원/월 / 원/월 / 원",
+   "evidence_type": "사실",
+   "source_name": "KT 'KT AI 로봇 이용약관'",
+   "source_type": "기업 자료",
+   "url": "https://corp.kt.com/attach/board/BS00000004/10411/KT+AI+%EB%A1%9C%EB%B4%87+%EC%9D%B4%EC%9A%A9%EC%95%BD%EA%B4%80+%EB%B0%8F+%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EC%B2%98%EB%A6%AC%EB%B0%A9%EC%B9%A8_240710.pdf",
+   "location": "제5조 계약기간, 제16·17조 상품·월 이용료",
+   "source_date": "2024-07",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "PDF 32쪽. 2021-05-04 제정, 이후 개정."
+  },
+  {
+   "ref": "e26",
+   "item": "TE-A16",
+   "summary": "같은 KT 약관의 해지·비용 조항: 임대형 고객 사유 중도 해지 위약금 = [총 이용료(할인 전 월 이용료×약정 개월)×(남은 약정일수/총 약정일수)×60%] + 철거비 50만원. 설치비 50만원(660㎡ 초과 시 66㎡당 1만원 추가), 고객 사유 AS 출동비 3만원, 이전 설치비 50만원, 고객 사유 수리비는 부품·인건비 실비. 임대형은 연 1회 총 30일 일시정지 가능(약정기간 연장), 약정 만료 후 별도 의사표시가 없으면 신규 가입 요금으로 계속 유지된다. KT 귀책 장애가 48시간을 넘으면 이용 못 한 기간만큼 이용금액을 감면하되 매출 등 영업손실은 보상하지 않는다. 할부 고객은 보증보험증권 또는 분할결제신용보험(할부이자 4.11~4.18%)에 가입해야 한다. (분야: 외식·공통)",
+   "figure": "60 / 50만 / 50만 / 3만 / 30 / 48 / 4.11~4.18",
+   "unit": "% / 원 / 원 / 원 / 일 / 시간 / %",
+   "evidence_type": "사실",
+   "source_name": "KT 'KT AI 로봇 이용약관'",
+   "source_type": "기업 자료",
+   "url": "https://corp.kt.com/attach/board/BS00000004/10411/KT+AI+%EB%A1%9C%EB%B4%87+%EC%9D%B4%EC%9A%A9%EC%95%BD%EA%B4%80+%EB%B0%8F+%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EC%B2%98%EB%A6%AC%EB%B0%A9%EC%B9%A8_240710.pdf",
+   "location": "제7조, 제10조 손해배상, 제18조 기타 비용, 제19조 해지 위약금, 제20조",
+   "source_date": "2024-07",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "제10조: KT가 고객을 피보험자로 하는 영업배상 서비스에 가입한 경우 보험사 약관을 따를 수 있다고만 적고 보험 포함 여부는 상품별로 명시하지 않음(방역로봇 임대형은 '손해보험 무상 제공' 명시)."
+  },
+  {
+   "ref": "e27",
+   "item": "TE-A16",
+   "summary": "같은 KT 약관 제3장 AI실내배송로봇은 '음식, 음료, 어매니티, 검체, 서류 등'을 제한된 실내에서 지정 장소로 배송하는 서비스로 정의되며 판매형만 있다. 일시불 4,525만원 또는 12·24·36개월 할부 월 393만·205만·141.5만원(총 4,711만·4,897만·5,092만원)에 서비스 이용료 월 5만원(관제플랫폼·로보케어앱), KT 무선상품 별도 가입이 필요하다. 로봇설치비 450만원/대, 엘리베이터 연동비 500만원/대(환경에 따라 추가), 자동문·스피드게이트 연동비 1~3대 기본 180만원+추가 60만원/대, AS 출동비 3만원/건, 이전 설치비 450만원, 주문서비스 부가 이용료 월 6.5만원. 해지 시 잔여 할부금을 즉시 납부한다. (분야: 병원(검체)·호텔·공통)",
+   "figure": "4,525만 / 393만·205만·141.5만 / 5만 / 450만 / 500만 / 180만+60만 / 6.5만",
+   "unit": "원 / 원/월 / 원/월 / 원/대 / 원/대 / 원 / 원/월",
+   "evidence_type": "사실",
+   "source_name": "KT 'KT AI 로봇 이용약관'",
+   "source_type": "기업 자료",
+   "url": "https://corp.kt.com/attach/board/BS00000004/10411/KT+AI+%EB%A1%9C%EB%B4%87+%EC%9D%B4%EC%9A%A9%EC%95%BD%EA%B4%80+%EB%B0%8F+%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EC%B2%98%EB%A6%AC%EB%B0%A9%EC%B9%A8_240710.pdf",
+   "location": "제27~30조(제3장 AI실내배송로봇)",
+   "source_date": "2024-07",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "실내배송로봇은 임대형이 없고 판매형(할부)만 게시됨. 엘리베이터 연동비가 별도 항목."
+  },
+  {
+   "ref": "e28",
+   "item": "TE-A16",
+   "summary": "같은 KT 약관 제2장 AI방역로봇 임대형은 베이직·밸류·프리미엄 3단계(약정 12·24·36개월 신규 월 85만~95만/66만~76만/60만~70만원)로 나뉘며, 모든 단계에 분기 1회 방문케어와 손해보험 무상 제공이 포함되고 상위 단계일수록 필터·플라즈마 교체 횟수, 충전스테이션, 연 1회 이전설치비가 더해진다. 판매형 고객용 케어서비스는 밸류 월 5만원, 프리미엄 월 10만원이고, 방문케어 단건은 15만원/대, 소모품 필터 20만원·플라즈마 40만원이다. (분야: 공통 시설)",
+   "figure": "85만~95만 / 60만~70만 / 5만 / 10만 / 15만",
+   "unit": "원/월 / 원/월 / 원/월 / 원/월 / 원/대",
+   "evidence_type": "사실",
+   "source_name": "KT 'KT AI 로봇 이용약관'",
+   "source_type": "기업 자료",
+   "url": "https://corp.kt.com/attach/board/BS00000004/10411/KT+AI+%EB%A1%9C%EB%B4%87+%EC%9D%B4%EC%9A%A9%EC%95%BD%EA%B4%80+%EB%B0%8F+%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EC%B2%98%EB%A6%AC%EB%B0%A9%EC%B9%A8_240710.pdf",
+   "location": "제21~26조(제2장 AI방역로봇)",
+   "source_date": "2024-07",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "렌탈 요금 단계별로 보험·정기 방문·소모품 포함 범위가 달라지는 구조의 예."
+  },
+  {
+   "ref": "e29",
+   "item": "TE-A16",
+   "summary": "그루메엑스(グルメエックス)의 'Keenbot T5 렌탈 이용규약'(2024-05-01 제정, 2025-06-16 개정)은 배선·운반 로봇 Keenbot T5 3년 플랜을 최저 36개월, 이후 12개월 자동 갱신(종료 1개월 전까지 해약 신청 없을 때)으로 정하고, 렌탈품·SW 라이선스·렌탈 지원·보수 지원을 포함하며 첫 달은 무상 기간이다. 계약 성립 후 원칙적으로 취소·해약 불가이고 중도 종료 시 만기까지의 미지급 렌탈료 전액을 일시 지급한다. 납품 후 회사 책임이 아닌 멸실·훼손은 고객 부담이고, 고장 시 교환기를 보내되 고객 과실·사용법 위반·옥외 사용·천재지변·외장 파손·소모품 소모 등은 유상 수리이며 반납 지연·분실은 실비 청구, 연체 이율 연 14.6%. 고객 지원 창구는 365일 10~22시. (분야: 외식·운반 공통)",
+   "figure": "36 / 12 / 1 / 14.6 / 4",
+   "unit": "개월 / 개월 / 개월(무상) / %/년 / 주(반납 기한)",
+   "evidence_type": "사실",
+   "source_name": "グルメエックス(SoftBank Robotics 게시) 'Keenbot T5 レンタル利用規約'",
+   "source_type": "기업 자료",
+   "url": "https://jp.softbankrobotics.com/hubfs/Keenbot/pdf/gourmet-x_keenbott5_terms_of_use.pdf",
+   "location": "제8조 위험부담, 별지1~4(서비스 플랜, 해약, 반납, 보수요강)",
+   "source_date": "2025-06",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "요금은 신청서 참조로 규약에 없음. 보험 포함 조항은 없음. 1차 B8:e17(아이리스오야마 Keenbot 월 89,000엔부터)과 같은 기종."
+  },
+  {
+   "ref": "e30",
+   "item": "TE-A16",
+   "summary": "United Robotics Group의 'RaaS 임대·서비스 조건'(2024-10)은 계약을 견적서에 정한 고정 기간으로 두고, 인도 후 3일 안에 결함을 서면 통보하지 않으면 무결함 인도로 간주한다. 회사는 기간 중 마모·노화를 포함한 유지보수를 맡고 유지보수 중 정지는 요금 감액 사유가 아니며, 고객·제3자 귀책 손상 수리는 고객 부담이다. 연속 2회 또는 2개월분 이상 연체, 약정 장소 외 사용 등은 즉시 해지 사유이고, 반납 지연 시 지연 기간 요금의 125%를 청구하며 일실이익·간접 손해 책임은 배제된다. 고객은 안전한 운영 환경, 인터넷 연결, 교육받은 운용자를 갖춰야 한다. (분야: 병원·물류·공통 서비스 로봇)",
+   "figure": "3 / 2 / 125",
+   "unit": "일 / 개월 / %",
+   "evidence_type": "사실",
+   "source_name": "United Robotics Group 'Lease and Service Conditions RaaS'",
+   "source_type": "기업 자료",
+   "url": "https://unitedrobotics.group/legal/lease-and-service-conditions-raas-en.pdf",
+   "location": "2.1~2.3, 4, 5, 6.1~6.3, 8.4~8.6, 10.3",
+   "source_date": "2024-10",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "보험(insurance) 조항은 문서에 없음. 이 회사의 uLog 배송 로봇·상부 락커는 2차 C4:e24에 있음."
+  },
+  {
+   "ref": "e31",
+   "item": "TE-A16",
+   "summary": "미국 로봇 리셀러 RobotLAB 약관(RaaS 2조)은 조기 해지 시 3개월분 위약금을 물고 첫해에는 첫해 약정액 전액을 내야 하며, 초기 기간은 계약서에 정한 기간으로 로봇 배치일부터 시작해 해지하지 않으면 자동 갱신된다고 적는다. 자사 금융 조기 해지는 잔여 계약 잔액의 50%와 작동 상태 반납, 제3자 금융(Ascentium Capital)은 그 계약을 따른다. 미국 내 보증 수리 운송비는 고객 부담이고 보험 조항은 없다. 지원 플랜은 Basic·Silver·Gold·Platinum 4단계. (분야: 외식·호텔·교육 등 공통)",
+   "figure": "3 / 50",
+   "unit": "개월분 / %",
+   "evidence_type": "사실",
+   "source_name": "RobotLAB Terms & Conditions",
+   "source_type": "기업 자료",
+   "url": "https://www.robotlab.com/legal/terms/?hsLang=en",
+   "location": "RaaS Section 2·4·9, General Terms",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "페이지에 갱신일 표시 없음(© 2026). 1차 B8:e7·e9에 RobotLAB 가격 게시 근거 있음."
+  },
+  {
+   "ref": "e32",
+   "item": "TE-A16",
+   "summary": "Express Tribune(2026-08-27)는 중국 공업정보화부·국자위가 2026년 6월 사용량 기반 지불과 운용 리스를 쓰는 RaaS 모델을 장려했고, 상하이 푸둥 정부 수치로 2025년 중국 로봇 렌탈 시장이 10억 위안을 넘었으며, 베이징은 적격 프로젝트 렌탈비의 10%(기업당 연 300만 위안 한도)를 보조한다고 적는다. 노르웨이 Autobot Rentals는 중국산 서비스 로봇을 사서 호텔에 빌려주며 설치·지도 작성·엘리베이터 연결·유지보수를 맡는다. (분야: 호텔·가정·공통)",
+   "figure": "10억 / 10 / 300만",
+   "unit": "위안 / % / 위안/년",
+   "evidence_type": "사실",
+   "source_name": "The Express Tribune 'China's robots go up for rent'",
+   "source_type": "언론",
+   "url": "https://tribune.com.pk/story/2626084/chinas-robots-go-up-for-rent",
+   "location": "본문",
+   "source_date": "2026-08",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "iiMedia는 2026년 100억 위안 초과를 전망(추정). 창고 로봇 월 렌탈 단가는 기사에 없음."
+  },
+  {
+   "ref": "e34",
+   "item": "EC-14",
+   "summary": "Almalki 외(Global Journal on Quality and Safety in Healthcare 2023;6(4):117-125)는 사우디 제다 King Fahad 군병원이 BD Pyxis MedStation ES 자동조제함(ADC)을 오더 시스템과 연동하고 린 식스시그마로 흐름을 바꾼 뒤, 오더부터 투약까지 소요 시간(기준 평균 약 170분, 140~210분)이 83% 줄고 지연 사건이 7건에서 0건(2020-08)이 됐다고 보고했다. 병동 재고 81%, 월 반품 72%, 유효기간 경과 손실 57%(연 약 75만 달러) 감소. 약제부→병동 배송 구간은 따로 보고하지 않았다. (분야: 병원)",
+   "figure": "170 / 140~210 / 83 / 7→0 / 81 / 72 / 57",
+   "unit": "분 / 분 / % / 건 / % / % / %",
+   "evidence_type": "주장",
+   "source_name": "Almalki A 외, Global Journal on Quality and Safety in Healthcare",
+   "source_type": "학술",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10887473/",
+   "location": "Results",
+   "source_date": "2023",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "마약류·냉장품·수술실·NICU 제외. 단일 기관 개선 보고."
+  },
+  {
+   "ref": "e35",
+   "item": "EC-14",
+   "summary": "검색 요약: 영국 왕립약학회의 의회 서면 증거(PHA0070)는 대부분 NHS 트러스트가 조제 과정 표준 소요 시간 목표를 두며, 보통 오더 접수부터 운반 준비 완료까지 120분 미만이라고 적었다. 같은 검색의 영국 Shrewsbury·Telford 병원 자료(2016)는 퇴원약 처방 전체 리드타임 4시간 40분 중 환자에게 돌아가는 배송이 평균 약 1시간이었다고 적었다. (분야: 병원)",
+   "figure": "<120 / 4h40m / 약 60",
+   "unit": "분 / 시간 / 분",
+   "evidence_type": "사실",
+   "source_name": "UK Parliament written evidence PHA0070(Royal Pharmaceutical Society)",
+   "source_type": "공공·법령",
+   "url": "https://committees.parliament.uk/writtenevidence/128417/html/",
+   "location": "본문",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "원문 403으로 열리지 않음. 퇴원약 리드타임 수치 출처는 https://www.library.sath.nhs.uk/research/tag/medication/ (검색 결과에서만 확인)."
+  },
+  {
+   "ref": "e36",
+   "item": "TE-P08",
+   "summary": "Shopify Enterprise 블로그(2026-12-01 갱신)는 소규모 창고 슬로팅 방법으로 회전율(ABC) 슬로팅, 가슴 높이 '골든존', 함께 주문되는 품목 묶음(10피트 이내), 부피·무게·취급 제약, 구역(파손·온도·고가·반품) 슬로팅, 계절 슬로팅을 들고, 절차로 피킹 10~15건 계시·혼잡 관찰 → 60일 판매 데이터로 상위 20% A·다음 30% B·나머지 C 구분 → 구역 설계(상위 A 약 15개 품목 고속 피킹 구역, 10~15피트 거리 보조 구역 등) → 피킹면 보충 규칙(A 2~3일분, B 1일분, C 10~20개 월 보충) → 단계 이동 → 월간 점검·분기 재슬로팅(90일 데이터)을 제시한다. 피킹이 창고 운영비의 최대 75%, 슬로팅으로 피킹 인건비 15~30% 절감이라는 인용을 싣는다. (분야: 이커머스 풀필먼트)",
+   "figure": "60 / 20·30·50 / 15 / 2~3 / 90 / 75 / 15~30",
+   "unit": "일 / % / 품목 / 일분 / 일 / % / %",
+   "evidence_type": "의견",
+   "source_name": "Shopify Enterprise Blog 'Warehouse slotting'",
+   "source_type": "기업 자료",
+   "url": "https://www.shopify.com/enterprise/blog/warehouse-slotting",
+   "location": "방법·단계 섹션",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "도구로는 Shopify 분석·보고서·태그만 이름을 들고 별도 슬로팅 소프트웨어는 일반명으로만 언급."
+  },
+  {
+   "ref": "e37",
+   "item": "TE-P08",
+   "summary": "Looms·Xie의 arXiv 논문 'CPU-Based Layout Design for Picker-to-Parts Pallet Warehouses'(2025-06, 11월 개정)는 무작위 저장·ABC 등급 저장의 전통 직사각형 배치, Flying-V 배치, 성능(P)·효율(E)·공유(S) 구역으로 나눈 CPU식 배치를 이산사건 시뮬레이션으로 비교해 CPU식 배치가 처리 시간과 인력 소요를 줄였다고 초록에 적는다. 검색 요약은 ABC 등급 배치가 무작위보다 피커 이동 시간을 크게 줄였고 제안 배치의 피킹 시간이 14분 56초로 가장 짧았다고 전한다. (분야: 팔레트 창고)",
+   "figure": "14분 56초",
+   "unit": "피킹 시간(시뮬레이션)",
+   "evidence_type": "사실",
+   "source_name": "arXiv 2506.04266",
+   "source_type": "학술",
+   "url": "https://arxiv.org/abs/2506.04266",
+   "location": "초록",
+   "source_date": "2025-11",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "14분 56초 수치는 검색 요약에서만 확인(초록에는 수치 없음)."
+  },
+  {
+   "ref": "e38",
+   "item": "TE-P08",
+   "summary": "국내 정보 블로그(tilnote) 글은 중소기업 창고 로케이션 관리로 파레토(80/20) 기반 ABC 분류, A등급은 가장 접근 쉬운 위치·짧은 실사 주기, 고회전 상품은 출고 동선이 짧은 곳, 함께 주문되는 품목 인접 배치, 일괄·존 피킹 방식 설계를 제시하고 피킹이 창고 작업 시간의 50% 이상이라고 적는다. 저회전(C) 품목 위치는 글마다 '창고 안쪽' 또는 '외곽·상부 랙'으로 표현이 다르다. (분야: 중소 창고 공통)",
+   "figure": "80/20 / 50+",
+   "unit": "% / %",
+   "evidence_type": "의견",
+   "source_name": "tilnote '창고 로케이션 관리, 중소기업이 재고 회전율 15% 높인 전략 7가지'",
+   "source_type": "커뮤니티",
+   "url": "https://tilnote.io/pages/6a6ea868dc356629a87d243c",
+   "location": "본문",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "수치(회전율 15%, 50% 이상) 출처 불명확. 국내 소규모 창고 레이아웃의 공공·학술 자료는 이번 검색에서 못 찾음."
+  },
+  {
+   "ref": "e39",
+   "item": "TE-P08",
+   "summary": "미국 국방부 보건시설 공간계획 기준 제550장 약제부(입원·외래, 2013-01-17)는 약제부 기능 구역을 입고·보관·조제·조립·검수·직원·행정·교육으로 정의하고, 고정 벽을 줄이고 시야를 확보하며 구역 간 이동을 최적화하는 개방형 설계와 모듈형 집기를 권한다. 피킹 스테이션은 자동 피킹 기술을 보완하고 대량 보관(냉장·냉동고 포함)에 가깝게 두며, 구매·입고 공간은 재고 보관 구역과 같은 곳·후면 출입구 근처에 두고 재고는 이동식·고밀도 선반에 보관한다. 입고→보관→분배→조립→검수→조제·자동조제·보류·우편 발송까지 원형 연속 동선을 고려하라고 적는다. 입고 분해실 180 NSF, 입고 서류 스테이션 60 NSF 등 면적 기준을 둔다. (분야: 병원 약제부)",
+   "figure": "180 / 60 / 120",
+   "unit": "NSF(순면적 sq ft)",
+   "evidence_type": "사실",
+   "source_name": "DoD Space Planning Criteria Chapter 550: Pharmacy (IP & OP)",
+   "source_type": "공공·법령",
+   "url": "https://www.wbdg.org/FFC/DOD/MHSSC/ARCHIVES/spaceplanning_healthfac_550_2013.pdf",
+   "location": "2.I·N 정의, 9 Design Considerations(Organization of Space A~R), 6장 공간 기준",
+   "source_date": "2013-01",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "WBDG 보관본(ARCHIVES). 현행판 여부 미확인."
+  },
+  {
+   "ref": "e40",
+   "item": "TE-P08",
+   "summary": "검색 요약: Lin·Barker·Hassall·Gallelli(1988)는 504병상 병원 외래 약국의 집기 배치를 시뮬레이션해 원형 집기 배치가 처방 1건 조제 시 약사 평균 이동 거리를 약 86.3% 줄였고 약품 카운터만 둔 경우는 줄지 않았다고 보고했다. 같은 검색의 Loughborough대 연구는 로봇 조제기 도입 등으로 배치가 바뀐 병원 약제부를 입고문 기준 거리 지도로 평가했다. (분야: 병원 약제부)",
+   "figure": "504 / 86.3",
+   "unit": "병상 / %",
+   "evidence_type": "사실",
+   "source_name": "Lin, Barker, Hassall, Gallelli(1988), Center for Health Design 게재본",
+   "source_type": "학술",
+   "url": "https://www.healthdesign.org/sites/default/files/article-pdfs/Lin_Barker_Hassall_Gallelli-1988-CHD-KPS_1.pdf",
+   "location": "초록",
+   "source_date": "1988",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "PDF 403으로 원문 미확인. Loughborough 원문(https://repository.lboro.ac.uk/articles/journal_contribution/Using_evidence-based_design_to_improve_pharmacy_department_efficiency_/9449543/1/files/17071565.pdf)도 403."
+  },
+  {
+   "ref": "e41",
+   "item": "PL-21",
+   "summary": "바이라인네트워크(2019-01-22)는 네이버 소규모 셀러 사례로 물류 선택지를 비교하며, 이름을 밝히지 않은 풀필먼트 업체가 건당 택배비 2,500원+작업비 약 1,000원+보관료 별도를 받고, 공유오피스는 입주 셀러 물량을 모아 택배비 약 1,850원, 카페24 창업센터(전국 33개 지점, 1좌석 월 20만원부터)는 CJ대한통운 제휴 택배 VAT 별도 1,555원, 우체국은 약 2,700원(방문 픽업은 월 300개 이상)이라고 적는다. (분야: 이커머스 소규모 셀러)",
+   "figure": "2,500 / 1,000 / 1,850 / 1,555 / 2,700 / 300 / 33 / 20만",
+   "unit": "원/건 / 원/건 / 원/건 / 원/건 / 원/건 / 개/월 / 지점 / 원/월",
+   "evidence_type": "사실",
+   "source_name": "바이라인네트워크 '그 네이버 셀러는 왜 풀필먼트를 이용하지 않을까'",
+   "source_type": "언론",
+   "url": "https://byline.network/2019/01/22-34/",
+   "location": "본문",
+   "source_date": "2019-01",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "2019년 단가. 국내 풀필먼트사별 요금표·최소 출고량은 이번 검색에서 확인 못 함(파스토 공식 안내는 '문의')."
+  },
+  {
+   "ref": "e42",
+   "item": "PL-21",
+   "summary": "Business Today(2026-02-24)는 인도 퀵커머스 다크스토어 수를 Blinkit 2,027곳(2025-12 말), Swiggy Instamart 131개 도시 1,136곳(FY26 3분기), Zepto 1,000곳 남짓(약 300곳 가맹 운영), BigBasket 800곳 이상, Flipkart Minutes 600곳 이상, JioMart 약 800곳, Amazon Now 마이크로 풀필먼트 센터 300곳 이상, 전체 6,563곳으로 적는다. Instamart 평균 매장 면적은 3,475에서 4,217 sq ft로 커졌고 매장당 하루 평균 1,034건을 처리한다. 자동화·로봇 언급은 없고, 벵갈루루 슈퍼마켓 1,000곳 중 300곳 이상 폐점(유통인 단체 주장)과 긱 노동자 수입 감소를 함께 적는다. (분야: 다크스토어·퀵커머스)",
+   "figure": "2,027 / 1,136 / 1,000+ / 6,563 / 4,217 / 1,034",
+   "unit": "곳 / 곳 / 곳 / 곳 / sq ft / 건/일·매장",
+   "evidence_type": "사실",
+   "source_name": "Business Today(India)",
+   "source_type": "언론",
+   "url": "https://www.businesstoday.in/amp/magazine/deep-dive/story/quick-commerce-firms-go-big-on-dark-stores-517751-2026-02-24",
+   "location": "본문",
+   "source_date": "2026-02",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "회사 공시·보도 수치 혼합."
+  },
+  {
+   "ref": "e43",
+   "item": "PL-21",
+   "summary": "Outlook Business(2024-08-16)는 Ola가 2024-08-15 행사에서 일반 다크스토어의 약 3배 공간인 '완전 자동화' 다크스토어를 공장에서 만든 이동식 컨테이너로 트럭에 실어 전원만 있으면 어디든 놓는 방식으로 ONDC와 함께 내놓겠다고 발표했고, 기존 다크스토어보다 90% 싸다고 주장했다고 적는다. 로봇·공급사·출시 시점은 기사에 없다. (분야: 다크스토어·퀵커머스)",
+   "figure": "3 / 90",
+   "unit": "배(공간) / %(비용 주장)",
+   "evidence_type": "주장",
+   "source_name": "Outlook Business",
+   "source_type": "언론",
+   "url": "https://www.outlookbusiness.com/in-depth/how-ola-plans-to-enter-quick-commerce-space-with-automated-dark-stores-ondc-partnership",
+   "location": "본문",
+   "source_date": "2024-08",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "이후 운영 여부는 확인 못 함."
+  },
+  {
+   "ref": "e44",
+   "item": "PL-21",
+   "summary": "제몐(界面, 2021-07-21, 좡솨이 기고)은 중국 생선 이커머스 전치창(前置仓)을 다루며 딩동마이차이(叮咚买菜) 950곳·메이르유셴(每日优鲜) 631곳(2021년 1분기), 전치창 면적 보통 200~500㎡, 메이르유셴 단일 창고 약 300㎡·SKU 4,300개(투자설명서), 딩동 성숙 창고 하루 약 2,000건·전체 평균 815건, 배송원 1인 하루 85건(성숙)·48건(평균), 메이르유셴 배송원 하루 50건·건당 약 39분, 재고 회전 3.8일·손실률 2.5%를 적는다. 딩동의 2021년 1분기 주문당 운영 손실은 19.1위안. 자동화·로봇은 언급하지 않는다. (분야: 다크스토어·전치창)",
+   "figure": "950 / 631 / 200~500 / 300 / 4,300 / 2,000 / 815 / 19.1",
+   "unit": "곳 / 곳 / ㎡ / ㎡ / SKU / 건/일 / 건/일 / 위안/주문",
+   "evidence_type": "사실",
+   "source_name": "界面新闻(JMedia) '前置仓的生鲜电商模式有未来吗?'",
+   "source_type": "언론",
+   "url": "https://www.jiemian.com/article/6380853.html",
+   "location": "본문",
+   "source_date": "2021-07",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "같은 글이 前瞻网(https://www.qianzhan.com/analyst/detail/329/210721-0c8a678e.html)에도 실림. 두 회사의 이후 운영 상태는 이번 수집에서 확인하지 못함."
+  },
+  {
+   "ref": "e45",
+   "item": "EC-14",
+   "summary": "The Fulfillment Advisor(구 Warehousing and Fulfillment)의 '2025 Warehousing and Fulfillment Costs & Pricing Survey'(매년 600곳 이상 창고 응답)는 2025년(2024년) 평균을 B2C 1품목 주문 피킹·포장 $3.20($3.18), B2B $4.80($4.79), 팔레트 보관 월 $20.17($20.37), 빈 보관 월 $3.08($2.67), 입고 팔레트당 $10.52($12.91), 월 최소 이용액 $517($337.50)로 적는다. 계정 설정비는 창고의 51%가 평균 $333(2024년 54%, $385), 계정 관리비는 35%가 평균 $102.88(33%, $236.67)을 받는다. 주문량이 적은 사업자는 최소 이용액 상승 때문에 창고 비용을 재검토해야 할 수 있다고 쓴다. (분야: 이커머스 풀필먼트·3PL)",
+   "figure": "3.20 / 4.80 / 20.17 / 3.08 / 10.52 / 517 / 337.50 / 333 / 102.88",
+   "unit": "USD/주문 / USD/주문 / USD/팔레트·월 / USD/빈·월 / USD/팔레트 / USD/월 / USD/월 / USD / USD",
+   "evidence_type": "사실",
+   "source_name": "The Fulfillment Advisor '2025 vs. 2024 Warehousing Costs & Pricing'",
+   "source_type": "업계 보고서",
+   "url": "https://www.thefulfillmentadvisor.com/2025-warehousing-market-report/",
+   "location": "본문 비교 표",
+   "source_date": "2025",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "e4·e5가 인용한 설문의 원출처. 추가 품목당 요금은 이 페이지에 없음(e4는 $0.48로 인용)."
+  },
+  {
+   "ref": "e46",
+   "item": "PL-21",
+   "summary": "NHN커머스(고도몰) 파스토 연동 소개 페이지는 입고 판매단위당 50원, 셀 기준 보관료 4단계 90·150·250·400원, 박스 크기별 배송·작업 요금 Basic 2,700~4,500원·Premium 2,800~4,900원(VAT 별도, 120cm 초과·파레트는 별도 문의)을 게시하고, 택배·작업비·기본 보관료가 기본 요금에 포함되며 주문은 NHN커머스 API로 스마트스토어 등과 연동된다고 적는다. 상품마다 바코드가 필요하고 한 셀 혼합 입고는 추가 요금 대상이다. 최소 이용 기간·물량은 명시되지 않았다. (분야: 이커머스 풀필먼트)",
+   "figure": "50 / 90·150·250·400 / 2,700~4,500 / 2,800~4,900",
+   "unit": "원/판매단위 / 원/셀 / 원/박스 / 원/박스",
+   "evidence_type": "사실",
+   "source_name": "NHN커머스 고도몰 '파스토 풀필먼트' 소개",
+   "source_type": "기업 자료",
+   "url": "https://www.godo.co.kr/echost/power/add/design/fassto-intro.gd",
+   "location": "요금 안내",
+   "source_date": "",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "페이지 인코딩 문제로 일부 단위 기준(판매단위, 보관료 기간 단위)이 불명확. 게시 시점 표시 없음."
+  }
+ ],
+ "not_found": [
+  {
+   "item": "EC-14",
+   "queries": [
+    "풀필먼트센터 오출고율 피킹 생산성 시간당 출고 건수 인당 물류센터 지표"
+   ],
+   "note": "국내 풀필먼트·물류센터 공통 오출고율·시간당 피킹 라인 통계(협회·정부 통계) 미발견. 기업 발표 증가율만 있음(e6)."
+  },
+  {
+   "item": "EC-14",
+   "queries": [
+    "hospital case cart picking error rate missing items percentage study surgical supply kit preparation time minutes",
+    "病院 SPD 払出 ピッキングミス 率 物品 搬送 所要時間 調査"
+   ],
+   "note": "병원 쪽: 케이스카트·소모품 피킹 오류율과 키트 준비 시간의 표준·벤치마크 수치 미발견. 기구 포장 오류율(e8)과 개별 병원 보고(e11)만 확인."
+  },
+  {
+   "item": "EC-14",
+   "queries": [
+    "hospital medication delivery turnaround time minutes pharmacy to ward study porter pneumatic tube robot comparison stat dose"
+   ],
+   "note": "병원 쪽: 약제부→병동 배송 구간을 운반 수단(사람·기송관·로봇)별로 비교한 자료 미발견. 필리핀 3차병원 소요 시간 연구(pjhrd.upm.edu.ph)는 503으로 열리지 않음."
+  },
+  {
+   "item": "TE-P07",
+   "queries": [
+    "Locus Robotics RaaS pricing per robot per month minimum robots contract term small warehouse",
+    "inVia Robotics robots-as-a-service pay per pick pricing customer small ecommerce warehouse"
+   ],
+   "note": "병원 밖 쪽: Locus·inVia의 최소 대수·소규모 고객 요금 미공개."
+  },
+  {
+   "item": "TE-P07",
+   "queries": [
+    "health system consolidated service center warehouse autonomous mobile robots picking hospital supplies robots-as-a-service"
+   ],
+   "note": "병원 쪽: 병원 물류센터의 창고 로봇 구독 계약 단위·요금·기간 미발견(사례 e18은 공급사·계약 형태 미공개)."
+  },
+  {
+   "item": "TE-P07",
+   "queries": [
+    "물류로봇 구독 RaaS 월 이용료 창고 중소 물류센터 렌탈 도입 사례",
+    "物流ロボット サブスクリプション 月額 RaaS 中小倉庫 AMR 導入 契約期間 最低台数"
+   ],
+   "note": "국내·일본 창고 로봇 구독의 계약 기간·최소 대수는 대부분 미공개(월 요금만 일부 공개)."
+  },
+  {
+   "item": "TE-A16",
+   "queries": [
+    "병원 자율주행 배송로봇 임차 입찰 공고 월 임차료 유지보수 포함 계약기간 의료원"
+   ],
+   "note": "병원 쪽: 국내 병원·의료원의 배송로봇 임차(렌탈) 입찰 공고와 계약 조건 미발견. 나라장터 직접 검색 필요."
+  },
+  {
+   "item": "TE-A16",
+   "queries": [
+    "搬送ロボット レンタル 契約期間 中途解約 違約金 保守 動産保険 含む 月額 病院 介護施設"
+   ],
+   "note": "병원 쪽: 일본 병원용 반송 로봇(HOSPI 등) 렌탈 계약 조건 미발견(Panasonic HOSPI FAQ 403)."
+  },
+  {
+   "item": "TE-A16",
+   "queries": [
+    "仓储机器人 租赁 月租 按月付费 RaaS 中小仓库 料箱机器人 AMR 租赁模式 合同 运维",
+    "\"robots as a service\" agreement terms early termination fee insurance damage customer responsibility maintenance included warehouse robot subscription contract"
+   ],
+   "note": "병원 밖 쪽: 창고 로봇(토트·AMR) 월 렌탈 단가와 표준 계약 조항(보증금·최소 기간·위약)은 중국·미국 모두 공개 자료 미발견. 보험 포함 조항을 명시한 창고 로봇 계약 미발견."
+  },
+  {
+   "item": "TE-P08",
+   "queries": [
+    "slotting small warehouse golden zone ABC velocity cube-per-order index pick path layout guide tool spreadsheet",
+    "소규모 물류창고 레이아웃 설계 로케이션 지정 피킹 동선 ABC 분석 고회전 상품 배치 방법"
+   ],
+   "note": "병원 밖 쪽: 슬로팅 전용 소프트웨어 이름·가격, 국내 공공·학술 소규모 창고 레이아웃 자료 미발견."
+  },
+  {
+   "item": "TE-P08",
+   "queries": [
+    "hospital pharmacy layout design workflow space planning guide storage picking area dispensing redesign study travel distance"
+   ],
+   "note": "병원 쪽: 병원 물품 창고(SPD·중앙공급) 레이아웃 자료와 국내 약제부 레이아웃 자료는 미발견. 일본어 '病院 倉庫 レイアウト' 검색은 예산 소진으로 미실행."
+  },
+  {
+   "item": "PL-21",
+   "queries": [
+    "중소 온라인 셀러 풀필먼트 업체 비교 파스토 아워박스 위킵 품고 셀피 마이창고 요금 최소 출고량"
+   ],
+   "note": "국내 풀필먼트사별 요금표·최소 출고량 비교 자료 미발견(파스토 연동 페이지 e46만 확인)."
+  },
+  {
+   "item": "PL-21",
+   "queries": [
+    "quick commerce dark store automation India Zepto Blinkit Swiggy Instamart robots goods-to-person vendor dark store size SKUs orders per day",
+    "前置仓 面积 平方米 SKU 日均单量 每日优鲜 关闭 叮咚买菜 前置仓 自动化 机器人"
+   ],
+   "note": "인도 다크스토어·중국 전치창의 자동화 설비 공급사와 로봇 도입 사례 미발견. 일본 중소 물류 SI·EC 물류 대행 생태계 검색은 예산 소진으로 미실행."
+  }
+ ],
+ "tech_cards": [
+  {
+   "item": "TE-P07",
+   "기능": "창고 피킹·운반·분류 로봇(협동 피킹 AMR, 토트·선반 이송 GTP, 큐브 저장, 분류 로봇)을 구매 대신 구독(RaaS)·월정액 렌탈로 제공",
+   "작동 원리": "과금 단위는 (1) 로봇당 연·월 고정(Locus 로봇당 연 선불 e12, Brightpick 로봇당 월 B7:e13·e14, 트위니 월 100만원 e19, 시리우스 월 5만 엔 e21), (2) 처리량·주문 라인당(inVia e15·e16), (3) 거래당(e14), (4) 하이브리드(AutoStore Pio: 로봇·SW는 구독, 그리드·빈은 일회 구매 B7:e11). 공급사가 로봇을 소유하고 SW·유지보수·지원·업데이트를 묶어 제공(e12, e20, e24), 사이트별 설치비는 따로 받는 경우가 있음(e12)",
+   "대표 제품·공급사": "Locus Robotics, inVia Robotics, Brightpick, AutoStore Pio, Tompkins Robotics, Ambi Robotics, GreyOrange(미쓰비시상사 Roboware), 플러스오토메이션, 시리우스재팬, 트위니, 파스토로보틱스",
+   "용량·처리량": "Locus 17,000대 이상·360곳 이상·누적 70억 피킹(추정 e13), 플러스오토메이션 100거점·약 3,400대(e23), 파스토 작업량 약 3배 주장(e20), 트위니 피킹 시간 45~52% 단축 주장(e19)",
+   "크기·설치 조건": "Roboware 기체 5대부터·선반 100개·약 100평(e22), 파스토 BX100 최소 75cm 통로·기존 랙 유지(e20), AutoStore 시스템당 포트 최소 2(B7:e10), Brightpick 선불 최소 7만 달러(B7:e14). Locus·inVia 최소 대수는 공개 안 됨(e12, e16)",
+   "다룰 수 있는 품목": "토트·빈·선반에 담기는 이커머스 소형 품목, 의약품·의료용품(Locus 고객 Cardinal Health·UPS Healthcare e13, 지오영 AutoStore B6:e26)",
+   "적용 사례": "[병원] BayCare 통합서비스센터 로봇 25대(e18, 공급사 미공개), Tecsys가 병원 CSC용 Locus RaaS 소개(e17) / [의약품 유통] 피코이노베이션 평택센터 트위니 렌탈(B6:e16), Locus 고객 Cardinal Health·UPS Healthcare(e13) / [풀필먼트] Rakuten Super Logistics-inVia(e15), 파스토 용인(e20), STOCKCREW-시리우스(e21), 대형 이커머스 현장-트위니(e19) / [제조] SICK-inVia 20대(e16) / [택배 분류] Pitney Bowes-Ambi 4년 2,300만 달러(e14)",
+   "연동 방식": "공급사 WES·관리 SW(LocusONE e12, 파스토 브레인 클라우드 WES e20)와 고객 WMS 연동",
+   "안전·인증": "",
+   "위생": "",
+   "유지보수": "구독료에 유지보수·지원·SW 업데이트 포함(Locus e12, 파스토 e20, 플러스오토메이션 e24). Tompkins는 운송·기사 출동비 고객 부담(e14)",
+   "가격": "Locus 로봇당 월 약 $2,000(애널리스트 추정 e13), Brightpick 로봇당 월 $1,900~2,200(B7:e13·e14), AutoStore Pio 월 $4,996부터+초기 $85,999부터(B7:e11·e12), 트위니 월 100만원 수준(e19), 시리우스 월 10만→5만 엔(e21), 1대당 월 수십만 엔(일본 보도 e23). inVia 단가는 비공개(e16)",
+   "리드타임": "inVia-Rakuten 평가 시작~가동 약 1개월(e15), 파스토 결정 후 약 1개월·PoC 필수 아님(e20), 트위니 PoC 1개월(e19), Locus 통상 수 주(FAQ)",
+   "알려진 문제": "단가·최소 지출·계약 기간·해지 비용이 공개되지 않는 경우가 많음(e16). 서비스형 모델에서 소유형으로 바꾼 사례(Fabric, B7:e1), 고객사 영업 중단(Hollar e16)",
+   "evidence_refs": [
+    "e12",
+    "e13",
+    "e14",
+    "e15",
+    "e16",
+    "e17",
+    "e18",
+    "e19",
+    "e20",
+    "e21",
+    "e22",
+    "e23",
+    "e24",
+    "B7:e11",
+    "B7:e13",
+    "B7:e14",
+    "B6:e16"
+   ]
+  },
+  {
+   "item": "TE-A16",
+   "기능": "로봇을 렌탈·리스·구독으로 쓰는 계약 조건(기간, 포함 범위, 보험, 해지)",
+   "작동 원리": "상품 유형은 판매형(일시불·할부+월 서비스 이용료), 임대형(단말 임대료+서비스 이용료), 유예형(할부+만기 잔금)으로 나뉨(KT e25). 렌탈 요금 단계에 따라 방문 점검·소모품·보험 포함 범위가 달라짐(KT 방역로봇 e28)",
+   "대표 제품·공급사": "KT(AI서빙·방역·실내배송로봇), 비로보틱스·LG전자(1차 B8), 그루메엑스·SoftBank Robotics(Keenbot), 아이리스오야마(B8:e15·e17), United Robotics Group, RobotLAB, Autobot Rentals, 빅웨이브로보틱스(B3:e34)",
+   "용량·처리량": "",
+   "크기·설치 조건": "KT 설치비 50만원(660㎡ 초과 시 66㎡당 1만원), 실내배송로봇 설치비 450만원/대·엘리베이터 연동비 500만원/대·자동문 연동 180만원~(e26, e27). URG는 고객이 안전한 운영 환경·인터넷·교육받은 운용자 제공(e30)",
+   "다룰 수 있는 품목": "KT 실내배송로봇 정의: 음식·음료·어매니티·검체·서류(e27)",
+   "적용 사례": "[병원] KT 실내배송로봇 약관에 검체 배송 포함(e27), Aethon TUG 리스 월 $1,500~1,800·RaaS 월 $3,500(B8:e11·e12), LG 클로이 서브봇 3년 월 66만원(B8:e6), 한림대성심병원 사용량 기반 RaaS(B3:e34), 아이리스오야마 Servi 병원 도입(B8:e27) / [외식] KT 서빙로봇 임대 12·24·36개월 월 90만·80만·60만원(e25), 배민 비로보틱스 36개월 월 29.9만원(보험 포함 B8:e1), Keenbot T5 최저 36개월(e29) / [호텔] Autobot Rentals(e32) / [창고] FreightWaves 9개월~3~4년(e14), Pio 3년(B7:e11), Brightpick 최소 3년(B7:e13)",
+   "연동 방식": "KT: 관제플랫폼·로보케어앱, KT 무선상품 필수(e27)",
+   "안전·인증": "",
+   "위생": "",
+   "유지보수": "KT 방역로봇 임대형은 분기 1회 방문케어 포함, 고객 사유 AS 출동비 3만원·수리비 실비(e26, e28). Keenbot: 고장 시 교환기 발송, 고객 과실·옥외 사용·외장 파손·소모품 등 13개 사유는 유상(e29). URG: 마모·노화 포함 유지보수, 고객·제3자 귀책 수리는 고객 부담, 정비 중 정지는 감액 사유 아님(e30). RobotLAB: 지원 4단계, 미국 내 보증 수리 운송비 고객 부담(e31)",
+   "가격": "KT 서빙 임대 월 60만~90만원·판매 2,000만원, 방역 임대 월 60만~95만원, 실내배송 판매 4,525만원(e25, e27, e28). 국내 서빙로봇 구독 월 30만~60만원(B8:e5), 일본 배선 로봇 월 3만~10만 엔(B8:e16)",
+   "리드타임": "Keenbot 첫 달 무상 기간(e29). URG 인도 후 3일 내 결함 통보(e30)",
+   "알려진 문제": "중도 해지 부담: KT 임대형 위약금=총 이용료×잔여 비율×60%+철거비 50만원(e26), Keenbot 잔여 렌탈료 전액 일시 지급(e29), RobotLAB 3개월분·첫해 전액, 자사 금융 잔액 50%(e31), URG 반납 지연 125%(e30). 국내 외식업 렌탈 위약금 분쟁 다수(C7:e3). 보험: KT 방역로봇은 손해보험 포함 명시, 서빙·배송로봇 조항은 '영업배상 가입 시 보험사 약관'으로만 언급(e26), Keenbot·URG·RobotLAB 문서에는 보험 조항 없음. 납품 후 회사 책임 아닌 멸실·훼손은 고객 부담(Keenbot e29)",
+   "evidence_refs": [
+    "e25",
+    "e26",
+    "e27",
+    "e28",
+    "e29",
+    "e30",
+    "e31",
+    "e32",
+    "e14",
+    "B8:e1",
+    "B8:e5",
+    "B8:e6",
+    "B8:e11",
+    "B8:e12",
+    "B8:e16",
+    "B3:e34",
+    "C7:e3"
+   ]
+  },
+  {
+   "item": "TE-P08",
+   "기능": "소규모 창고·피킹 구역·약제부의 배치, 품목 위치 지정(슬로팅), 동선 설계",
+   "작동 원리": "회전율(ABC) 등급 배치, 허리~어깨(가슴 높이) 골든존에 고회전 품목, 함께 주문되는 품목 인접 배치, 부피·무게·취급 제약, 구역 슬로팅, 계절 슬로팅, 주기적 재슬로팅(월 점검·분기 재분류)(e36, e38). 배치 유형(무작위/ABC 직사각형, Flying-V, 구역 분할형) 시뮬레이션 비교(e37). 약제부는 개방형 평면·모듈 집기, 피킹 스테이션을 대량 보관 가까이, 입고→보관→분배→조립→검수→조제의 원형 연속 동선(e39), 원형 집기 배치로 이동 거리 약 86.3% 감소(시뮬레이션, e40)",
+   "대표 제품·공급사": "Shopify 분석·ABC 보고서(e36), WMS 슬로팅 모듈(일반명), 이산사건 시뮬레이션(e37)",
+   "용량·처리량": "",
+   "크기·설치 조건": "DoD 약제부 기준: 입고 분해실 180 NSF, 입고 서류 스테이션 60 NSF, 쓰레기 보관 120 NSF 등(e39). Shopify 예: 상위 A 약 15개 품목 고속 피킹 구역, 보조 구역 10~15피트(e36)",
+   "다룰 수 있는 품목": "",
+   "적용 사례": "[병원] 미국 국방부 약제부 공간계획 기준(e39), 504병상 외래약국 집기 시뮬레이션(e40), 모리오카적십자병원 수술 재료 세트 재구성·피킹 리스트(e11), 기타미적십자병원 피킹 리스트 도입(e11) / [풀필먼트] Shopify 소규모 창고 슬로팅 절차(e36), 국내 중소 창고 로케이션 관리 글(e38) / [팔레트 창고] CPU식 구역 배치 시뮬레이션(e37)",
+   "연동 방식": "판매·주문 데이터 내보내기(60~90일)로 등급 산정(e36)",
+   "안전·인증": "약제부 마약류 금고·감시 카메라, 무균 조제실 USP 797(e39)",
+   "위생": "",
+   "유지보수": "월간 점검, 분기 재슬로팅, 계절 회전(e36)",
+   "가격": "",
+   "리드타임": "Shopify 예: 라벨 준비 1일, 고속 구역 이동 1일, 보조 구역 2일, 검증 1일, 안정화 1~2주(e36)",
+   "알려진 문제": "회전율만으로 배치하면 무겁거나 깨지기 쉬운 품목이 불편한 높이에 놓일 수 있음, 계절 슬로팅 후 원복하지 않으면 배치가 나빠짐(e36). 블로그 수치 출처 불명확(e38). 약제부는 로봇 조제기 등 신기술 도입 뒤 배치가 업무에 맞지 않게 될 수 있음(e40 note)",
+   "evidence_refs": [
+    "e36",
+    "e37",
+    "e38",
+    "e39",
+    "e40",
+    "e11"
+   ]
+  }
+ ],
+ "players": [
+  {
+   "name": "WERC(Warehousing Education and Research Council)",
+   "country": "US",
+   "category": "PC24",
+   "product": "연례 DC Measures 보고서(물류센터 지표 벤치마크)",
+   "url": "https://www.yale.com/4a4034/globalassets/coms/yale/north-america/documents/white-papers/yal-1558_werc2026updates_improvingdcmetricswhitepaper.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "보고서 원문은 유료·회원용, 요약은 Yale·Honeywell 등이 재게시",
+   "evidence_refs": [
+    "e1",
+    "e2",
+    "e3"
+   ]
+  },
+  {
+   "name": "Hyster-Yale Materials Handling(Yale)",
+   "country": "US",
+   "category": "PC26",
+   "product": "지게차 제조사, WERC 지표 요약 백서·인포그래픽 발행",
+   "url": "https://www.yale.com/globalassets/coms/yale/north-america/documents/white-papers/snack-drawer/YALE-1520_WERC-DC-Metrics-infographic.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e1",
+    "e2"
+   ]
+  },
+  {
+   "name": "Honeywell",
+   "country": "US",
+   "category": "PC17",
+   "product": "물류 자동화·WES(Intelligrated), WERC 지표 블로그",
+   "url": "https://www.honeywell.com/us/en/news/featured-stories/2020/02/which-metrics-matter-most-to-dc-operations",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e3"
+   ]
+  },
+  {
+   "name": "The Fulfillment Advisor(구 Warehousing and Fulfillment)",
+   "country": "US",
+   "category": "PC20",
+   "product": "3PL·창고 디렉터리, 연례 창고 비용·가격 설문",
+   "url": "https://www.thefulfillmentadvisor.com/2025-warehousing-market-report/",
+   "medical_reference": "",
+   "api": "",
+   "note": "warehousingandfulfillment.com이 이 도메인으로 이동",
+   "evidence_refs": [
+    "e45",
+    "e4",
+    "e5"
+   ]
+  },
+  {
+   "name": "Fulfill.com",
+   "country": "US",
+   "category": "PC27",
+   "product": "3PL 중개·매칭 플랫폼, 가격 안내",
+   "url": "https://fulfill.com/3pl-pricing",
+   "medical_reference": "",
+   "api": "",
+   "note": "자사 접수 데이터 기준 DTC 브랜드 월 주문 중앙값 200건",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "name": "Red Stag Fulfillment",
+   "country": "US",
+   "category": "PC27",
+   "product": "이커머스 풀필먼트 3PL",
+   "url": "https://redstagfulfillment.com/3pl-pricing-explained",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e5"
+   ]
+  },
+  {
+   "name": "두핸즈(품고)",
+   "country": "KR",
+   "category": "PC27",
+   "product": "풀필먼트 서비스 '품고', 이천 자동화 풀필먼트센터 XFC(5,000평), 자체 WMS·WCS",
+   "url": "https://byline.network/2026/09/08_poomgo/",
+   "medical_reference": "",
+   "api": "",
+   "note": "풀필먼트센터 16곳(경기·충남·제주), 휴머노이드 PoC 진행",
+   "evidence_refs": [
+    "e6",
+    "e7"
+   ]
+  },
+  {
+   "name": "Locus Robotics",
+   "country": "US",
+   "category": "PC28",
+   "product": "협동 피킹 AMR(LocusBot), LocusONE, 로봇당 연 구독 RaaS",
+   "url": "https://locusrobotics.com/why-locus/robots-as-a-service",
+   "medical_reference": "Tecsys가 병원 통합서비스센터(CSC)용 RaaS로 소개(e17). 고객에 Cardinal Health·UPS Healthcare 등 의료 유통사 포함(e13, 추정 자료)",
+   "api": "",
+   "note": "FAQ는 통상 수 주 내 가동, 산업에 healthcare 포함, 계약 기간·최소 대수 미공개",
+   "evidence_refs": [
+    "e12",
+    "e13",
+    "e17"
+   ]
+  },
+  {
+   "name": "inVia Robotics",
+   "country": "US",
+   "category": "PC28",
+   "product": "토트 이송 GTP 로봇(Picker), 처리량 연동 구독(RaaS)",
+   "url": "https://techcrunch.com/2018/08/19/robotics-as-a-service-is-on-the-way-and-invia-robotics-is-leading-the-charge",
+   "medical_reference": "",
+   "api": "",
+   "note": "비상장, 누적 투자 5,900만 달러(2021)",
+   "evidence_refs": [
+    "e15",
+    "e16"
+   ]
+  },
+  {
+   "name": "Tompkins Robotics",
+   "country": "US",
+   "category": "PC28",
+   "product": "분류 로봇(t-Sort) RaaS, 환불 가능 보증금",
+   "url": "https://www.freightwaves.com/news/rent-a-robot-concept-delivers-affordable-automation-to-logistics-warehouse-operators",
+   "medical_reference": "",
+   "api": "",
+   "note": "운송·기사 출동비는 고객 부담",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "Ambi Robotics",
+   "country": "US",
+   "category": "PC09",
+   "product": "AI 로봇팔 소포 분류, RaaS",
+   "url": "https://www.freightwaves.com/news/rent-a-robot-concept-delivers-affordable-automation-to-logistics-warehouse-operators",
+   "medical_reference": "",
+   "api": "",
+   "note": "Pitney Bowes와 4년 2,300만 달러 RaaS",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "Pitney Bowes",
+   "country": "US",
+   "category": "PC27",
+   "product": "이커머스 물류 허브 네트워크",
+   "url": "https://www.freightwaves.com/news/rent-a-robot-concept-delivers-affordable-automation-to-logistics-warehouse-operators",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "Rakuten Super Logistics",
+   "country": "US",
+   "category": "PC27",
+   "product": "이커머스 풀필먼트 3PL",
+   "url": "https://techcrunch.com/2018/08/19/robotics-as-a-service-is-on-the-way-and-invia-robotics-is-leading-the-charge",
+   "medical_reference": "",
+   "api": "",
+   "note": "inVia 로봇 2018년 도입",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "name": "SICK(미네소타 사업장)",
+   "country": "US",
+   "category": "PC13",
+   "product": "센서 제조사, inVia Picker 로봇 20대 사용 사례",
+   "url": "https://btw.media/en/the-warehouse-robot-bill-starts-after-the-walking-stops-testing-invia-robotics-pay-for-productivity-promise",
+   "medical_reference": "",
+   "api": "",
+   "note": "inVia 사례 연구 기반",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "BayCare Health System",
+   "country": "US",
+   "category": "PC19",
+   "product": "통합서비스센터 BISC(258,000 sq ft, 병원 16곳 지원)",
+   "url": "https://baycare.org/newsroom/2023/august/bisc-robots-launch",
+   "medical_reference": "자체 병원 물류센터에서 피킹 지원 로봇 25대 운영(2023-08 발표)",
+   "api": "",
+   "note": "로봇 공급사 미공개",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "name": "Tecsys",
+   "country": "CA",
+   "category": "PC16",
+   "product": "헬스케어 공급망 WMS·소프트웨어",
+   "url": "https://www.tecsys.com/blog/automation-in-healthcare-the-robotics-revolution",
+   "medical_reference": "병원 CSC 자동화 자료 발행",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "name": "Cardinal Health",
+   "country": "US",
+   "category": "PC19",
+   "product": "의약품·의료용품 유통",
+   "url": "https://sacra.com/c/locus-robotics",
+   "medical_reference": "",
+   "api": "",
+   "note": "Sacra가 Locus 고객으로 언급",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "UPS Healthcare",
+   "country": "US",
+   "category": "PC27",
+   "product": "의료 물류 3PL",
+   "url": "https://sacra.com/c/locus-robotics",
+   "medical_reference": "",
+   "api": "",
+   "note": "Sacra가 Locus 고객으로 언급",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "DHL Supply Chain",
+   "country": "DE",
+   "category": "PC27",
+   "product": "3PL",
+   "url": "https://sacra.com/c/locus-robotics",
+   "medical_reference": "",
+   "api": "",
+   "note": "Locus 고객으로 언급(GEODIS, Ryder, CEVA, Radial, Kenco도 함께 언급)",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "트위니",
+   "country": "KR",
+   "category": "PC28",
+   "product": "나르고 오더피킹 AMR, 월 100만원 수준 구독형 렌탈",
+   "url": "https://www.hellot.net/mobile/article.html?no=111686",
+   "medical_reference": "1차 B3:e18(용인세브란스병원 나르고 3대)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "파스토(파스토로보틱스)",
+   "country": "KR",
+   "category": "PC27",
+   "product": "풀필먼트 서비스, AMR FASSTO FX100·BX100, WES 파스토 브레인, 구독형 RaaS",
+   "url": "https://www.venturesquare.net/1123327/",
+   "medical_reference": "",
+   "api": "NHN커머스 API로 쇼핑몰 주문 연동(e46)",
+   "note": "PC28(AMR)도 해당",
+   "evidence_refs": [
+    "e20",
+    "e46"
+   ]
+  },
+  {
+   "name": "시리우스재팬(Sirius Japan)",
+   "country": "JP",
+   "category": "PC28",
+   "product": "AMR FlexSwift 구독(월 5만 엔), FlexGalaxy.ai",
+   "url": "https://www.logi-today.com/841671",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e21"
+   ]
+  },
+  {
+   "name": "STOCKCREW",
+   "country": "JP",
+   "category": "PC27",
+   "product": "EC 물류 대행",
+   "url": "https://www.logi-today.com/841671",
+   "medical_reference": "",
+   "api": "",
+   "note": "시리우스 AMR 사례",
+   "evidence_refs": [
+    "e21"
+   ]
+  },
+  {
+   "name": "미쓰비시상사(三菱商事)",
+   "country": "JP",
+   "category": "PC23",
+   "product": "월정액 창고 로봇 서비스 Roboware(AGV·이동 선반 대여)",
+   "url": "https://newswitch.jp/p/20800",
+   "medical_reference": "",
+   "api": "",
+   "note": "2020년 발표, 현재 지속 여부 미확인",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "name": "GreyOrange",
+   "country": "US",
+   "category": "PC28",
+   "product": "GTP 이동 선반 로봇 Butler",
+   "url": "https://newswitch.jp/p/20800",
+   "medical_reference": "",
+   "api": "",
+   "note": "인도 창업, Roboware 기체",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "name": "플러스오토메이션(+Automation)",
+   "country": "JP",
+   "category": "PC23",
+   "product": "물류 로봇 RaaS(정액 구독, 도입·운용·보수 일괄)",
+   "url": "https://www.sbbit.jp/article/st/119187",
+   "medical_reference": "",
+   "api": "",
+   "note": "4년 만에 100거점·약 3,400대(2023 보도)",
+   "evidence_refs": [
+    "e23",
+    "e24"
+   ]
+  },
+  {
+   "name": "KT",
+   "country": "KR",
+   "category": "PC23",
+   "product": "AI서빙로봇·AI방역로봇 임대·판매·유예형, AI실내배송로봇 판매형(검체·서류 배송 포함)",
+   "url": "https://corp.kt.com/attach/board/BS00000004/10411/KT+AI+%EB%A1%9C%EB%B4%87+%EC%9D%B4%EC%9A%A9%EC%95%BD%EA%B4%80+%EB%B0%8F+%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EC%B2%98%EB%A6%AC%EB%B0%A9%EC%B9%A8_240710.pdf",
+   "medical_reference": "약관상 실내배송로봇 서비스 정의에 '검체' 포함. 의료기관 사용처는 이번 수집에서 확인 못 함",
+   "api": "관제플랫폼·로보케어앱, KT 무선상품 필수",
+   "note": "PC01(배송 로봇)도 해당",
+   "evidence_refs": [
+    "e25",
+    "e26",
+    "e27",
+    "e28"
+   ]
+  },
+  {
+   "name": "グルメエックス(Gourmet X)",
+   "country": "JP",
+   "category": "PC23",
+   "product": "Keenbot T5 렌탈(3년 플랜)",
+   "url": "https://jp.softbankrobotics.com/hubfs/Keenbot/pdf/gourmet-x_keenbott5_terms_of_use.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "규약을 SoftBank Robotics 사이트에 게시",
+   "evidence_refs": [
+    "e29"
+   ]
+  },
+  {
+   "name": "SoftBank Robotics",
+   "country": "JP",
+   "category": "PC01",
+   "product": "Keenbot·Servi 등 배선·운반 로봇 판매·렌탈",
+   "url": "https://jp.softbankrobotics.com/hubfs/Keenbot/pdf/gourmet-x_keenbott5_terms_of_use.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e29"
+   ]
+  },
+  {
+   "name": "Keenon Robotics",
+   "country": "CN",
+   "category": "PC01",
+   "product": "Keenbot T5 배선·운반 로봇 제조",
+   "url": "https://jp.softbankrobotics.com/hubfs/Keenbot/pdf/gourmet-x_keenbott5_terms_of_use.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e29"
+   ]
+  },
+  {
+   "name": "United Robotics Group",
+   "country": "DE",
+   "category": "PC23",
+   "product": "서비스 로봇 RaaS 임대(uLog 배송 로봇 등), 표준 RaaS 임대·서비스 조건",
+   "url": "https://unitedrobotics.group/legal/lease-and-service-conditions-raas-en.pdf",
+   "medical_reference": "2차 C4:e24(uLog Locker)",
+   "api": "",
+   "note": "PC01도 해당",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "name": "RobotLAB",
+   "country": "US",
+   "category": "PC23",
+   "product": "서비스 로봇 리셀러·RaaS 리스·지원 플랜",
+   "url": "https://www.robotlab.com/legal/terms/?hsLang=en",
+   "medical_reference": "",
+   "api": "",
+   "note": "1차 B8:e7·e9 가격 근거",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "name": "Ascentium Capital",
+   "country": "US",
+   "category": "PC23",
+   "product": "장비 금융(RobotLAB 제3자 금융)",
+   "url": "https://www.robotlab.com/legal/terms/?hsLang=en",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "name": "Autobot Rentals",
+   "country": "NO",
+   "category": "PC23",
+   "product": "중국산 서비스 로봇 호텔 렌탈(설치·지도·엘리베이터 연결·유지보수)",
+   "url": "https://tribune.com.pk/story/2626084/chinas-robots-go-up-for-rent",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "Futuring Robot",
+   "country": "CN",
+   "category": "PC23",
+   "product": "가정용 로봇 렌탈(주 약 700위안, 월 3,000위안)",
+   "url": "https://tribune.com.pk/story/2626084/chinas-robots-go-up-for-rent",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "Shopify",
+   "country": "CA",
+   "category": "PC26",
+   "product": "커머스 플랫폼, 창고 슬로팅 가이드·ABC 보고서",
+   "url": "https://www.shopify.com/enterprise/blog/warehouse-slotting",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e36"
+   ]
+  },
+  {
+   "name": "NHN커머스(고도몰)",
+   "country": "KR",
+   "category": "PC26",
+   "product": "쇼핑몰 솔루션, 파스토 풀필먼트 연동",
+   "url": "https://www.godo.co.kr/echost/power/add/design/fassto-intro.gd",
+   "medical_reference": "",
+   "api": "주문 API 연동",
+   "note": "",
+   "evidence_refs": [
+    "e46"
+   ]
+  },
+  {
+   "name": "카페24(창업센터)",
+   "country": "KR",
+   "category": "PC27",
+   "product": "셀러 창업센터(공간·택배 제휴)",
+   "url": "https://byline.network/2019/01/22-34/",
+   "medical_reference": "",
+   "api": "",
+   "note": "전국 33개 지점(2019)",
+   "evidence_refs": [
+    "e41"
+   ]
+  },
+  {
+   "name": "CJ대한통운",
+   "country": "KR",
+   "category": "PC27",
+   "product": "택배·풀필먼트",
+   "url": "https://byline.network/2019/01/22-34/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e41"
+   ]
+  },
+  {
+   "name": "Blinkit",
+   "country": "IN",
+   "category": "PC27",
+   "product": "퀵커머스 다크스토어(2,027곳, 2025-12)",
+   "url": "https://www.businesstoday.in/amp/magazine/deep-dive/story/quick-commerce-firms-go-big-on-dark-stores-517751-2026-02-24",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e42",
+    "e43"
+   ]
+  },
+  {
+   "name": "Swiggy Instamart",
+   "country": "IN",
+   "category": "PC27",
+   "product": "퀵커머스 다크스토어(1,136곳, 평균 4,217 sq ft, 매장당 하루 1,034건)",
+   "url": "https://www.businesstoday.in/amp/magazine/deep-dive/story/quick-commerce-firms-go-big-on-dark-stores-517751-2026-02-24",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e42"
+   ]
+  },
+  {
+   "name": "Zepto",
+   "country": "IN",
+   "category": "PC27",
+   "product": "퀵커머스 다크스토어(1,000곳 남짓, 약 300곳 가맹)",
+   "url": "https://www.businesstoday.in/amp/magazine/deep-dive/story/quick-commerce-firms-go-big-on-dark-stores-517751-2026-02-24",
+   "medical_reference": "",
+   "api": "",
+   "note": "BigBasket·Flipkart Minutes·JioMart·Amazon Now도 같은 기사에 다크스토어 수 기재",
+   "evidence_refs": [
+    "e42"
+   ]
+  },
+  {
+   "name": "Ola",
+   "country": "IN",
+   "category": "PC27",
+   "product": "컨테이너형 자동화 다크스토어 계획(2024 발표), ONDC 연계",
+   "url": "https://www.outlookbusiness.com/in-depth/how-ola-plans-to-enter-quick-commerce-space-with-automated-dark-stores-ondc-partnership",
+   "medical_reference": "",
+   "api": "",
+   "note": "운영 여부 미확인",
+   "evidence_refs": [
+    "e43"
+   ]
+  },
+  {
+   "name": "叮咚买菜(Dingdong Maicai)",
+   "country": "CN",
+   "category": "PC27",
+   "product": "생선 이커머스 전치창(950곳, 2021Q1)",
+   "url": "https://www.jiemian.com/article/6380853.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e44"
+   ]
+  },
+  {
+   "name": "每日优鲜(Missfresh)",
+   "country": "CN",
+   "category": "PC27",
+   "product": "생선 이커머스 전치창(631곳, 2021Q1, 단일 창고 약 300㎡·4,300 SKU)",
+   "url": "https://www.jiemian.com/article/6380853.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "이후 상태는 이번 수집에서 미확인",
+   "evidence_refs": [
+    "e44"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "EC-14",
+   "where": "두핸즈 XFC(경기 이천, 이커머스 풀필먼트, 한국)",
+   "what": "자동화 풀필먼트센터(1차 포장 공정 자동화, 자체 WMS·WCS)",
+   "period": "2026-05~",
+   "status": "운영 중",
+   "detail": "5,000평, 3개월 만에 적재율 100%, 7,000 SKU, 하루 최대 약 2만 건(자동화 처리 50%), 1인당 시간당 포장 생산성 약 90% 증가 주장. 오출고율 미공개.",
+   "evidence_refs": [
+    "e6",
+    "e7"
+   ]
+  },
+  {
+   "item": "EC-14",
+   "where": "모리오카적십자병원 수술실(병원, 일본)",
+   "what": "수술 재료 1,800종 이상의 수술 전 피킹을 SPD 업자에게 위탁(환자별 1주일분 피킹), 세트 재구성",
+   "period": "2018-10~",
+   "status": "불명",
+   "detail": "세트 외회용 5→12종, 기계출용 17→33종, 피킹 리스트 7개 과 92종. 6개월간 13점(213,737엔) 청구 누락 방지. 피킹 오류율 수치 없음.",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "item": "EC-14",
+   "where": "기타미적십자병원 수술실(병원, 일본)",
+   "what": "수술 재료·강제 소물 준비(바구니 만들기)에 피킹 리스트 도입",
+   "period": "2019 무렵(학회 보고)",
+   "status": "불명",
+   "detail": "연 약 4,500건 수술. 키트화·외부 위탁은 비용 문제로 채택 안 함. 하루 약 8시간이던 준비 업무가 3시간으로 줄었다고 보고.",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "item": "EC-14",
+   "where": "나고야제2적십자병원 수술실·약제부(병원, 일본)",
+   "what": "수술실 의약품 수기 전표를 GS1 바코드 전자카르테 입력으로 대체, 환자별 트레이 개별 세트 폐지·일괄 불출",
+   "period": "2019-05~",
+   "status": "불명",
+   "detail": "도입 전 매일 약사 5명×약 1.5시간, 간호사 약 5명×1.5시간 소요, 2018년도 정수 과부족 107건.",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "item": "EC-14",
+   "where": "쑤저우대학 제1부속병원 중앙공급실(병원, 중국)",
+   "what": "수술기구 추적 시스템 기반 포장 오류 관찰",
+   "period": "2016-01~08(관찰)",
+   "status": "불명",
+   "detail": "33,839건 중 398건(1.18%) 오류, 규격 오류 44.0%·누락 19.4%, 저녁 시간대·신규 간호사 오류율 높음.",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "item": "EC-14",
+   "where": "University of Tennessee Medical Center(병원, 미국)",
+   "what": "수술 케이스카트 물품 관리, RFID 태그 품목 사용 기록",
+   "period": "2017 보도",
+   "status": "불명",
+   "detail": "수술 1건용으로 꺼낸 품목의 50~70%가 재고로 반납, RFID 품목 사용 기록률 99.8%.",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "item": "EC-14",
+   "where": "King Fahad Armed Forces Hospital(병원, 사우디아라비아 제다)",
+   "what": "BD Pyxis MedStation ES ADC 연동과 린 식스시그마 흐름 개선",
+   "period": "2019~2021(보고 기간)",
+   "status": "불명",
+   "detail": "오더→투약 소요 시간(기준 약 170분) 83% 감소, 지연 사건 7→0건, 병동 재고 81% 감소.",
+   "evidence_refs": [
+    "e34"
+   ]
+  },
+  {
+   "item": "TE-P07",
+   "where": "BayCare Integrated Service Center(병원 물류센터, 미국 플로리다)",
+   "what": "피킹 모듈 구역 토트 운반·경로 안내 로봇 25대",
+   "period": "2023-08 발표~",
+   "status": "불명",
+   "detail": "258,000 sq ft, 병원 16곳 지원. 공급사·구독 여부 미공개, 수치 결과 미공개.",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "item": "TE-P07",
+   "where": "Rakuten Super Logistics(이커머스 풀필먼트 3PL, 미국)",
+   "what": "inVia Robotics 토트 이송 로봇, 주문 라인 단위 과금",
+   "period": "2018-03~",
+   "status": "불명",
+   "detail": "선불 비용 없이 약 1개월 평가 후 가동, 성수기 추가 채용 대신 도입.",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "item": "TE-P07",
+   "where": "SICK 미네소타 사업장(제조, 미국)",
+   "what": "inVia Picker 로봇 20대",
+   "period": "",
+   "status": "불명",
+   "detail": "inVia 사례 연구에 근거한 BTW Media 정리.",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "item": "TE-P07",
+   "where": "Hollar(이커머스, 미국)",
+   "what": "inVia 로봇 운영",
+   "period": "2019 사용 보도",
+   "status": "중단",
+   "detail": "BTW Media는 Hollar가 이후 영업을 멈췄다고 적음.",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "item": "TE-P07",
+   "where": "Pitney Bowes 이커머스 허브(택배 분류, 미국)",
+   "what": "Ambi Robotics AI 분류 로봇 RaaS 확장(4년, 2,300만 달러)",
+   "period": "2022 보도~",
+   "status": "불명",
+   "detail": "Stockton 허브에서 분류 처리량이 거의 2배가 됐다고 보도.",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "item": "TE-P07",
+   "where": "파스토 용인 메가 스마트물류센터(이커머스 풀필먼트, 한국)",
+   "what": "AMR 피킹(자사), 이후 구독형 RaaS로 외부 판매",
+   "period": "2022~",
+   "status": "운영 중",
+   "detail": "작업자 이동 거리 절반 이하, 작업량 약 3배(회사 주장).",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "item": "TE-P07",
+   "where": "STOCKCREW(EC 물류, 일본)",
+   "what": "시리우스 AMR",
+   "period": "",
+   "status": "불명",
+   "detail": "시리우스재팬이 사례로 제시.",
+   "evidence_refs": [
+    "e21"
+   ]
+  },
+  {
+   "item": "PL-21",
+   "where": "인도 퀵커머스(다크스토어, 인도 전국)",
+   "what": "Blinkit·Instamart·Zepto 등 다크스토어 망",
+   "period": "~2026",
+   "status": "운영 중",
+   "detail": "전체 6,563곳(2026-02 보도), Instamart 평균 4,217 sq ft·매장당 하루 1,034건. 자동화 언급 없음.",
+   "evidence_refs": [
+    "e42"
+   ]
+  },
+  {
+   "item": "PL-21",
+   "where": "Ola(다크스토어, 인도)",
+   "what": "컨테이너형 완전 자동화 다크스토어 계획",
+   "period": "2024-08 발표",
+   "status": "불명",
+   "detail": "일반 다크스토어의 약 3배 공간, 90% 저렴 주장. 로봇·공급사 미공개.",
+   "evidence_refs": [
+    "e43"
+   ]
+  },
+  {
+   "item": "PL-21",
+   "where": "叮咚买菜·每日优鲜(전치창, 중국)",
+   "what": "도심 전치창 기반 생선 배송",
+   "period": "~2021",
+   "status": "불명",
+   "detail": "950곳·631곳(2021Q1), 단일 창고 200~500㎡, 성숙 창고 하루 약 2,000건, 주문당 운영 손실 19.1위안(딩동 2021Q1).",
+   "evidence_refs": [
+    "e44"
+   ]
+  }
+ ],
+ "collection_notes": [
+  "검색 예산 22회를 모두 썼다: EC-14 5회(WERC, 3PL 요금, 국내 지표, 케이스카트 오류, 일본 SPD) + 병원 배송 소요 시간 1회, TE-P07 5회(Locus, inVia, 병원 CSC, 국내, 일본), TE-A16 5회(국내 서빙 렌탈 해지, 영문 RaaS 계약, 일본 반송 로봇, 병원 임차 입찰, 중국 렌탈), TE-P08 3회(슬로팅, 약제부 레이아웃, 국내 소규모 창고), PL-21 3회(국내 풀필먼트, 인도 다크스토어, 중국 전치창). 나머지는 WebFetch와 내려받은 PDF·HWP 원문으로 확인했다.",
+  "WERC 지표는 기준이 섞여 있다: 2026·2025 보고서 요약(e1·e2)은 상위 20% 최상위값(피킹 정확도 99.7%·99.68% 이상, 시간당 라인 70 이상), Honeywell(e3)은 2018년 중앙값(35라인, 99.30%)이다. 검색 요약에는 2024년 보고서 최상위 73.8라인 이상 인포그래픽이 있었으나 URL이 404였다. 중앙값 최신치는 유료 보고서에만 있다.",
+  "3PL 설문 월 최소 이용액 2024년 값이 자료마다 다르다: 원출처(e45)와 Fulfill.com(e4)은 $337.50, 검색 요약은 $437.50. 추가 품목 요금 $0.48은 Fulfill.com만 인용하고 원출처 페이지에는 없다.",
+  "국내 실내배송로봇 가격 구조: KT 약관(e27)에서 실내배송로봇은 판매형만 있고(4,525만원), 엘리베이터 연동비 500만원/대와 자동문 연동비가 별도다. 서빙로봇은 임대형 월 60만~90만원으로 1차 B8의 배민·LG 구독가와 함께 볼 수 있다. 3차 D8 노트의 '엘리베이터 연동 개수비가 별도 큰 항목'과 같은 방향의 자료다.",
+  "렌탈 해지 조건은 문서마다 계산 방식이 다르다: KT 임대형 잔여분×60%+철거비, Keenbot 잔여분 100% 일시 지급, RobotLAB 3개월분(첫해는 첫해 전액), URG는 위약 산식 없이 '고정 기간'과 연체 시 즉시 해지만 규정. 보험은 KT 방역로봇·배민 비로보틱스(B8:e1)만 포함을 명시했고 나머지 문서에는 조항이 없거나 고객 부담(멸실·훼손 위험)이다.",
+  "창고 로봇 RaaS 가격은 공개된 것이 적다. 공개 사례는 Brightpick·Pio(1차 B7), 트위니·시리우스(e19·e21)뿐이고 Locus·inVia는 비공개, Locus 월 $2,000은 애널리스트 추정(e13)이다. 일본 보도는 '1대당 월 수십만 엔'(e23), 2020년 닛케이 'AMR 1대 월 약 12만 엔'(검색 요약, 원문 미확인)으로 폭이 크다.",
+  "병원 물류 지표는 '피킹 오류율' 표준이 없고 기관별 보고만 있다: 기구 포장 오류 1.18%(e8), 반납률 50~70%(e10), 일본 적십자 병원 학회 초록의 준비 시간 8→3시간(e11). 키트 준비 시간 벤치마크와 병원 내 배송 소요 시간의 운반 수단별 비교는 찾지 못했다.",
+  "BayCare 통합서비스센터 로봇(e18)은 작동 방식(토트 운반·경로 안내)이 협동 피킹 AMR과 같지만 공급사와 계약 형태(구매/구독)가 공개되지 않았다.",
+  "한국로봇산업진흥원 2026 첨단제조로봇 실증사업 공고 HWP(https://www.kitech.re.kr/api/v1/attachment/3e2b415c-8853-4537-9ede-27de044a0204/download)를 열어 보니 서비스로봇이 아닌 제조로봇 공정모델 실증(세부과제당 국비 최대 5억원, 재제조형 2억원, 예산 96억원, SI 공급기업이 설치·유지보수 담당)이었다. 렌탈 조건과 관련이 없어 근거로 기록하지 않았다.",
+  "더 훑을 만한 출처: WERC DC Measures 원문(유료), Panasonic HOSPI FAQ(403), Loughborough 약제부 레이아웃 연구 원문(403), Lin 외 1988 원문(403), SAP 마켓플레이스 Locus 목록(403), 필리핀 pjhrd 약 소요 시간 연구(503), 나라장터 '배송로봇 임차' 공고, 일본 '病院 倉庫 レイアウト' SPD 자료, 인도 다크스토어 자동화 공급사 자료.",
+  "새 조사 질문 후보: 국내 서빙·배송로봇 렌탈의 보험 포함 여부와 보험료 수준, 창고 로봇 RaaS의 최소 계약 대수·최소 월 지출, 병원 약제부·물품 창고 레이아웃 국내 지침(의료기관 시설 기준 포함), 소규모 풀필먼트의 오출고율 공개 사례."
+ ]
+}

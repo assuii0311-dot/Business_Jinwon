@@ -1,0 +1,1441 @@
+{
+ "batch": "E8",
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "TE-D02",
+   "summary": "한국농어촌공사 안전진단본부의 '2025년 비품(경량랙) 구매' 입찰(공고일 2025-12-24)은 추정가격 2,654,545원, 품목 '보관용선반' 수량 8, 단가 365,000원이며 규격은 '규격서 참조'로만 표기된다. (분야: 공공기관 사무·자재 보관)",
+   "figure": "365,000",
+   "unit": "원/개(보관용선반 8개), 추정가격 2,654,545원",
+   "evidence_type": "사실",
+   "source_name": "산군(입찰정보 집계) - 2025년 비품(경량랙) 구매",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.sankun.com/bid-info/SVzqMgPGdEK4nxtieMF7-Bzi-MKmfWgHZrRBlSp4xGM",
+   "location": "공고 개요·품목 표",
+   "source_date": "2025-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "랙 크기·단수·하중은 페이지에 없음. 나라장터 종합쇼핑몰 등록 단가는 이번 검색에서 찾지 못함."
+  },
+  {
+   "ref": "e2",
+   "item": "TE-D02",
+   "summary": "의료 유통사 CME Corp은 Akro-Mils 30636 루버 벽 패널(35.75in L × 0.312in W × 19in H, 회색)을 개당 $77.00에 게시하고, 루버 패널이 AkroBins와 Insight 빈을 걸어 지지한다고 적는다. 페이지에 의료시설 신축·증축·리모델링용 공급망 안내 문구가 있다. (분야: 병원·공통)",
+   "figure": "77.00",
+   "unit": "USD/개(Each)",
+   "evidence_type": "사실",
+   "source_name": "CME Corp 상품 페이지 - Akro-Mils 30636 Louvered Wall Panel",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.cmecorp.com/akro-mils-30636-36-w-x-19-h-louvered-panel-gray-4-per-ctn.html",
+   "location": "상품 상세",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "URL에는 '4 per ctn' 표기, 화면 단위는 Each. 게시 시점 표기 없음(열람일 2026-12)."
+  },
+  {
+   "ref": "e3",
+   "item": "TE-D02",
+   "summary": "AliMed 카탈로그 페이지(검색 결과 요약)에 와이어 루버 패널 가격이 36in×18in $49.00, 36in×30in $78.53, 48in×30in $97.72(각 개당)로 나온다. (분야: 병원)",
+   "figure": "49.00 / 78.53 / 97.72",
+   "unit": "USD/개",
+   "evidence_type": "사실",
+   "source_name": "AliMed Operating Room & Medical Imaging eCatalog p.318(검색 결과)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://alimed.com/operating-room-medical-imaging-ecatalog/inc/html/318.html",
+   "location": "카탈로그 318쪽",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "페이지를 열었을 때 제품 목록이 보이지 않아 원문 대조 못함. 카탈로그 연도 미상."
+  },
+  {
+   "ref": "e4",
+   "item": "TE-D02",
+   "summary": "RS Components 한국 사이트(검색 결과 요약)에 공장·작업장용 서랍형 부품 보관함 가격이 Treston 8서랍 폴리프로필렌 유닛(550×310×180mm) 팩당 ₩181,739.60, Treston 3서랍(290mm) 약 ₩96,650, Raaco 45서랍 스틸 프레임 ₩309,094.50, Raaco 8서랍 약 ₩512,244, RS PRO 16서랍 플라스틱 약 ₩33,287로 나온다. (분야: 제조·공장)",
+   "figure": "33,287 ~ 512,244",
+   "unit": "원/개(팩)",
+   "evidence_type": "사실",
+   "source_name": "RS Components Korea 서랍 보관함 상품 목록(검색 결과)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://kr.rs-online.com/web/p/drawer-storage/2675625",
+   "location": "상품 페이지(Treston 8서랍), 같은 검색의 다른 상품 페이지",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "페이지 직접 열기는 403. 사이트는 표시가가 실제 구매가와 다를 수 있다고 안내. VAT 포함 여부 미확인. 1차 묶음(B5·C6)에 다른 RS 상품 URL이 있으나 이 URL은 없음."
+  },
+  {
+   "ref": "e5",
+   "item": "TE-D02",
+   "summary": "일본 타이호(タイホー, 구 대표 명칭 大豊鋼器)는 혈관조영실용 카테터·디바이스 수납장을 훅식, 슬라이드 레일식(라벨 부착), 박스식(인출식·경사식), 선반식, 트레이·바스켓, 넓은 서랍, 카트(준비실→혈관조영실·수술실 세트 반송)로 구성하고 외형은 설치 장소에 맞춰 정하며, 청소가 어려운 셔터문은 권하지 않는다고 적는다. 가격·납기는 '문의'. (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "IPROS 제품 페이지 - タイホー 血管造影室関連機器",
+   "source_type": "기업 자료",
+   "url": "https://www.ipros.com/product/detail/2000443662",
+   "location": "제품 설명",
+   "source_date": "2020-05",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "최종 갱신 2020-05-18. ISO 600×400 모듈 언급 없음."
+  },
+  {
+   "ref": "e6",
+   "item": "TE-D02",
+   "summary": "치바시립 마쿠하리카이힌병원(千葉市立幕張海浜病院)의 재료·약품 선반 납품 특기사양서는 납입기한 令和8年9月30日(2026-09-30)로, 1~5층 구급외래·내시경실·수술부 약제실·중앙재료실·NICU·병동 스태프스테이션 등 44개 설치 행에 톱모듈·약제모듈·베이스모듈, 정수(定数)트레이 S/M과 디바이더, IC 이력 보안박스를 배치한다. 참고품은 ケルン(KH6000FT, KH5521FT, KK602, KK603 등) 또는 サカセ化学工業(SHT60B, STL60B, PT64-05, PT64-10 등)이며 마지막 행이 가구 반입·설치·조립 공사비다. (분야: 병원)",
+   "figure": "44",
+   "unit": "설치 위치 행(No.1~44) + 공사비 1행",
+   "evidence_type": "사실",
+   "source_name": "千葉市 病院局 特記仕様書(材料・薬品棚)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.city.chiba.jp/byoin/kikaku/documents/shiyousho_zairyouyakuhinndana.pdf",
+   "location": "특기사양서 1~3항, 참고예시품 표 No.1~45",
+   "source_date": "2026-09",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "PDF를 텍스트로 추출해 확인(파일 작성일 2026-09-03). 금액은 문서에 없음."
+  },
+  {
+   "ref": "e7",
+   "item": "TE-D03",
+   "summary": "Omnicell 특허 US5745366A(우선일 1994-07-14, 출원 1995-10-10, 등록 1998-04-28)는 정의 부분에서 교환 카트 방식을, 분배 카트를 시설 곳곳의 원격 분배 지점에 두고 주기적으로 완전히 채운 카트와 맞바꾸며, 쓰던 카트는 중앙 공급 구역으로 돌려보내 미리 정한 par 수준까지 다시 채우는 방식으로 설명한다. (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Google Patents US5745366A 'Pharmaceutical dispensing device and methods'",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/US5745366A/en",
+   "location": "Definitions 절",
+   "source_date": "1998-04",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "검색 결과 요약에는 카트 재고를 면밀히 보지 않으면 품절이 생길 수 있다는 서술도 있었으나 이번 열람 범위(앞 100,000자)에서는 직접 확인하지 못함."
+  },
+  {
+   "ref": "e8",
+   "item": "TE-D03",
+   "summary": "AliMed는 Nexel 밀폐형 교환·린넨 운반 트럭(크롬, 48in W × 69in H × 24in D, 오픈 와이어 선반 5단, 하중 800lb, 5in 폴리우레탄 캐스터 중 2개 브레이크, SKU 2970015149)을 $1,317.25에 게시하고, 60in 크롬형은 800lb $1,046.25, 1,200lb $1,857.75로 게시한다. (분야: 병원)",
+   "figure": "1,317.25",
+   "unit": "USD/대",
+   "evidence_type": "사실",
+   "source_name": "AliMed 상품 페이지 - Nexel Enclosed Exchange and Linen Transport Truck",
+   "source_type": "조달·가격 데이터",
+   "url": "https://alimed.com/nexel-wire-shelf-exchange-cart-with-5-open-shelves.html",
+   "location": "상품 옵션·가격",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "일부 Poly-Z-Brite 옵션은 품절 표시."
+  },
+  {
+   "ref": "e9",
+   "item": "TE-D03",
+   "summary": "미주리대 헬스케어(MU Health) 교육부서 문서 'Exchange Program for Crash Cart or Drug Tray'(2012-08-08 개정)는 MUPC·UH·WCH 내 신형 응급카트를 대상으로, 잠금을 열었을 때 또는 카트에 붙은 유효기간에 이르렀을 때 카트 교환을 시작하고, 월간 내용물 점검을 없애고 매일 카트·약물 트레이 유효기간만 점검·기록한다고 적는다. 외부 시설, UH 수술실, EFCC, MOI는 제외된다. (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "MU Health CED - Crash Cart Exchange Program (REVISED 08/08/2012)",
+   "source_type": "공공·법령",
+   "url": "https://ced.muhealth.org/sites/ced/files/Crash%20Cart%20Exchange%20Program%20REVISED%2008%2008%202012.pdf",
+   "location": "1~8항",
+   "source_date": "2012-08",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "기관 내부 절차 문서(출처 유형은 기관 자료). PDF 텍스트 추출로 확인."
+  },
+  {
+   "ref": "e10",
+   "item": "TE-D03",
+   "summary": "같은 문서의 교환 절차: 간호부는 물류(Distribution)에 교환을 요청하고 제세동기·부서 고유 물품을 새 카트로 옮긴 뒤 잠금번호·새 유효기간을 기록한다. 물류는 교환 카트를 배달하고 기존 카트를 회수하며, 체크리스트대로 전 품목을 점검·보충하고, 가장 먼저 만료되는 품목의 날짜를 카트 유효기간으로 게시하며, 잠금을 채워 보내고 모든 교환 카트를 같은 배치로 채운다. 약제부는 봉인한 약물 트레이와 잠금을 내준다. (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "MU Health CED - Crash Cart Exchange Program (REVISED 08/08/2012)",
+   "source_type": "공공·법령",
+   "url": "https://ced.muhealth.org/sites/ced/files/Crash%20Cart%20Exchange%20Program%20REVISED%2008%2008%202012.pdf",
+   "location": "PROCESS FOR EXCHANGE 1~4항",
+   "source_date": "2012-08",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "유효기간 순환(TE-D11)과도 관련."
+  },
+  {
+   "ref": "e11",
+   "item": "TE-D03",
+   "summary": "Southwest Solutions Group은 의료용 교환 카트를, 정해진 일정에 따라 소진된 카트를 가득 찬 카트로 맞바꿔 시간이 드는 PAR 수준 재고 관리를 없애는 방식으로 소개한다(검색 결과 요약). (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Southwest Solutions Group - Improve Supply Handling with Medical Exchange Carts",
+   "source_type": "기업 자료",
+   "url": "https://www.southwestsolutions.com/?p=7853",
+   "location": "본문",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "페이지 열기 시 본문이 잘려 원문 대조 못함. 반대 방향으로 Ohio State는 par 카트 방식을 투빈 칸반으로 바꿨다고 밝힘(B4:e22)."
+  },
+  {
+   "ref": "e12",
+   "item": "TE-D03",
+   "summary": "일본 간호관리 학술지 '看護管理' 6권 5호(1996-05, pp.326-330) 「責任ある看護ケアの提供をめざして」는 서두에서 주사약 개별 세트화, 물품관리 방법(定数カート交換方式, 정수 카트 교환 방식), 클러크 도입 등을 추진했다고 적는다. (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "医学書院 看護管理 6巻5号 抄録",
+   "source_type": "학술",
+   "url": "https://webview.isho.jp/journal/detail/abs/10.11477/mf.1686901952",
+   "location": "はじめに",
+   "source_date": "1996-05",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "병원명·교환 주기 등 구체 절차는 초록에 없음."
+  },
+  {
+   "ref": "e13",
+   "item": "TE-D03",
+   "summary": "Lean Enterprise Institute 글(2013-10-19)에 따르면 Delphi Delco Electronics 코코모(인디애나) 공장 오디오 셀에서는 30분마다 전동 터거가 부품 마켓에서 카트 5대를 끌고 와 셀 몇 걸음 앞 표시 구역에 떼어 두고 앞서 둔 빈 카트를 회수하며, 운전자가 매니페스트를 제출해 보충을 시작했다. 15분마다 다른 터거가 셀 바깥 둘레의 완제품 랙에서 가득 찬 토트를 빼고 빈 토트를 넣었다. (분야: 제조)",
+   "figure": "30 / 5 / 15",
+   "unit": "분 간격 / 카트 대수 / 분 간격(완제품 토트 교환)",
+   "evidence_type": "사실",
+   "source_name": "Lean Enterprise Institute - Following Four Steps to a Lean Material-Handling System Leads to a Leap in Performance",
+   "source_type": "업계 보고서",
+   "url": "https://www.lean.org/common/display/?o=788",
+   "location": "본문(코코모 오디오 셀 사례)",
+   "source_date": "2013-10",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "저자 Chet Marchwinski. 운영 현황(현재)은 불명."
+  },
+  {
+   "ref": "e14",
+   "item": "TE-D03",
+   "summary": "Creform 보도자료(검색 결과 요약)는 항공우주 부품 공급사에서 부품을 슈퍼마켓에서 순서대로 칸막이형 키팅 카트에 담고, AGV 터거가 가득 찬 카트를 작업장으로 가져가고 빈 카트를 가지고 돌아와 다시 채우는 시스템을 소개한다. (분야: 제조·항공)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Thomasnet News - Creform BST-style AGV and flexible kitting cart",
+   "source_type": "기업 자료",
+   "url": "https://news.thomasnet.com/fullstory/creform-bst-style-agv-and-flexible-kitting-cart-eliminates-line-side-assembly-storage-20004339",
+   "location": "보도자료 본문",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "URL이 thomasnet.com/insights로 리디렉트되어 원문 대조 못함. 고객사명·날짜 미상."
+  },
+  {
+   "ref": "e15",
+   "item": "TE-D03",
+   "summary": "Modern Materials Handling 기사(검색 결과 요약)에서 Topper Industrial CEO는 큰 카트(마더) 안에 작은 카트(도터)를 싣고 각 스테이션에서 라인 양쪽으로 작은 카트를 빼내는 설계를 설명하고, Hamilton Caster 사장은 라인 옆에 배달된 카트는 보통 작업자가 위치를 맞춰야 한다고 말한다. (분야: 제조)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "의견",
+   "source_name": "MMH - Tuggers, carts work together to increase productivity and ergonomics",
+   "source_type": "언론",
+   "url": "https://www.mmh.com/article/tuggers_carts_work_together_to_increase_productivity_and_ergonomics/other",
+   "location": "본문",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "페이지 열기 403. 같은 검색에서 다른 MMH 기사는 카트 교체로 라인 공급 품목을 바꿀 수 있고 카트 이동에 약 10분 걸린다고 요약됨(원문 미확인)."
+  },
+  {
+   "ref": "e16",
+   "item": "TE-D10",
+   "summary": "Vizient 공급망 담당 이사 글(검색 결과 요약)은 저울에 매달거나 저울 위에 올린 빈을 시스템에 유선 연결해 무게 변화로 거래를 기록하는 '가중 빈(weighted bin)' 기술을 응급실·중환자 구역·일반 병동 같은 고사용 임상 구역에 쓰라고 하고, 공조 급기구 근처의 매우 가벼운 품목 빈은 잘못된 수량을 낼 수 있으며 빈 사이 측면 간격이 필요하다고 적는다. (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "의견",
+   "source_name": "Vizient Newsroom - Weighted bin technology: accurate inventory without heavy lifting (Thomas Toll)",
+   "source_type": "업계 보고서",
+   "url": "https://newsroom.vizientinc.com/weighted-bin-technology-accurate-inventory-without-heavy-lifting.htm",
+   "location": "본문",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "URL이 vizient.com/newsroom으로 리디렉트되어 원문 대조 못함. 날짜 미상."
+  },
+  {
+   "ref": "e17",
+   "item": "TE-D10",
+   "summary": "PAR Excellence Systems의 특허 목록(검색 결과 요약)에는 로드셀이 빈 무게를 계속 측정해 무게 또는 무게 변화를 수신기로 보내는 모듈형 재고 감시 시스템, 용기별 하중 센서를 둔 의료용품 보관 특허가 있다. (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Justia Patents - PAR Excellence Systems Inc 출원인 목록",
+   "source_type": "특허",
+   "url": "https://patents.justia.com/assignee/par-excellence-systems-inc",
+   "location": "특허 목록",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "페이지 열기 403. 회사 홈페이지(parexcellencesystems.com)는 이 세션에서 이름 해석 실패(ENOTFOUND). 상용 제품 사양·가격·도입 병원 미확인."
+  },
+  {
+   "ref": "e18",
+   "item": "TE-D10",
+   "summary": "FUTEK은 부품 빈 아래에 LSM 시리즈 소형 로드셀을 설치해 무게를 재고 소프트웨어로 보내고, 빈 무게가 사용자가 정한 최소값 아래로 떨어지면 재고관리 시스템이 빈 최대 용량만큼 보충 주문을 자동으로 보낸다고 설명한다. 적용 예로 제약(원료의약품·부형제 무게 감시)과 반도체(웨이퍼)를 든다. (분야: 제조·제약)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "FUTEK - Weight Sensors for Inventory Management",
+   "source_type": "기업 자료",
+   "url": "https://www.futek.com/applications/Weight-Sensors-for-Inventory-Management",
+   "location": "응용 사례 페이지",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "로드셀 부품 공급사의 응용 설명."
+  },
+  {
+   "ref": "e19",
+   "item": "TE-D10",
+   "summary": "에스매트(S-Mat) '스마트매트 클라우드' 소개 자료는 업종 불문 1,400사 넘게 도입했다고 하고, Wi-Fi 모델 크기·내하중을 A3 SM-W25 500kg(30×40×4cm), A3 SM-W34 100kg(30×40×3cm, 2.4kg), A4 SM-W44 30kg(20×30×3cm), A5 SM-W54 5kg(15×20×3.5cm), A6 SM-W64 2kg(14.8×10.5×3.5cm)로, 계측 단위를 A5·A6 ±(1g+계측중량×0.15%)로 적는다. 하루 1회 계측 시 전지 5년(단3×4)·3년(단4×4) 연속 가동, Wi-Fi 2.4GHz, 냉장·냉동고 안 사용 가능(조건 있음), 권장 0~35℃, IPX3. (분야: 공통)",
+   "figure": "1,400 / 2~500",
+   "unit": "사(도입 기업 수) / kg(매트 내하중)",
+   "evidence_type": "주장",
+   "source_name": "S-Mat SmartMatCloud WebDoc(서비스 소개 자료)",
+   "source_type": "기업 자료",
+   "url": "https://www.smartmat.io/hubfs/Document/SmartMatCloud_WebDoc.pdf",
+   "location": "'業種問わず1400社超の導入実績' 쪽, 'スマートマットのサイズ展開' 표(29쪽 앞)",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "PDF 텍스트 추출로 확인. 전지 수명과 모델의 대응이 표에서 명확히 나뉘지 않음. 정확도는 설치 환경에 따라 더 큰 오차가 날 수 있다는 단서가 있음."
+  },
+  {
+   "ref": "e20",
+   "item": "TE-D10",
+   "summary": "같은 자료의 '도입 효과' 표: 기계 제조업 500대 이용 시 재고조사·재고점검 50% 감소, 치과 의원 100대 이용 시 재고량 30% 감소, 대형 호텔 900대 이용 시 매입량 20% 감소, 오피스 서플라이어 300대 이용 시 점검·수주 처리 50% 감소. 재고가 지정값에 이르면 메일·FAX·API로 자동 발주하는 구조다. (분야: 공통 - 제조·치과 의원·호텔)",
+   "figure": "500대/50%, 100대/30%, 900대/20%, 300대/50%",
+   "unit": "매트 대수 / 감소율",
+   "evidence_type": "주장",
+   "source_name": "S-Mat SmartMatCloud WebDoc(서비스 소개 자료)",
+   "source_type": "기업 자료",
+   "url": "https://www.smartmat.io/hubfs/Document/SmartMatCloud_WebDoc.pdf",
+   "location": "'導入効果' 쪽",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "고객명 비공개. 자동 발주 방식(메일·FAX·API)은 검색 결과의 MONOist 기사 요약과도 같음."
+  },
+  {
+   "ref": "e21",
+   "item": "TE-D10",
+   "summary": "스마트매트 도입 사례집(2026-08 작성)의 의료 사례: 사회의료법인 頌徳会 日野病院은 약 1,500대로 의료재료·기저귀·린넨·복사용지·주방 식재료·청소용품 재고를 가시화해 재고 확인·발주·재고조사 공수를 '대폭' 줄였다고 하고, 医療法人慶睦会 千手堂病院은 주 2~3회 3~4명이 1시간씩 선반을 돌던 정수(定数) 점검이 주 1회 정도로 줄고 과잉 발주가 줄었다고 한다. (분야: 병원)",
+   "figure": "약 1,500 / 주2~3회→주1회",
+   "unit": "대(매트) / 정수 점검 빈도",
+   "evidence_type": "주장",
+   "source_name": "S-Mat スマートマットクラウド_導入事例集",
+   "source_type": "기업 자료",
+   "url": "https://www.smartmat.io/hubfs/Document/SmartMatCloud_CaseStudies.pdf",
+   "location": "Case.5 의료·숙박·기타 사례 28~29쪽",
+   "source_date": "2026-08",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "PDF 텍스트 추출로 확인. 도입 시점·비용은 사례집에 없음."
+  },
+  {
+   "ref": "e22",
+   "item": "TE-D10",
+   "summary": "같은 사례집의 병원 밖 수치: Tokyo Tea Trading 재고금액 약 6,000만엔 반년 감축, SG모터스 재고 약 5,000만엔(27.5%) 감축, 東京電機 구입비 첫해 약 3,000만엔 억제, 協和キリン 폐기 손실 약 2,000만엔 감축 여지, ISS山崎機械 재고관리·발주 월 105시간 감소, 東京ガスネットワーク 월 30시간 감소, NTT필드테크노 시즈오카 재고 확인 시간 90% 이상 감소, 京セラ 가고시마 고쿠부 공장 현장 운용만으로 도입비 100% 회수, 호텔(エフ・ジェイホテルズ) 회당 5~6시간 걸리던 재고조사 대폭 감축. (분야: 제조·제약·인프라·호텔)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "S-Mat スマートマットクラウド_導入事例集",
+   "source_type": "기업 자료",
+   "url": "https://www.smartmat.io/hubfs/Document/SmartMatCloud_CaseStudies.pdf",
+   "location": "'数字で見る導入効果' 쪽, 30쪽",
+   "source_date": "2026-08",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "각 수치는 회사 공개 사례 페이지에서 옮겼다고 표기."
+  },
+  {
+   "ref": "e23",
+   "item": "TE-D10",
+   "summary": "SaaS 비교 사이트들(BOXIL, imitsu)의 스마트매트 클라우드 항목은 월 이용료·초기비용을 비워 두거나 '要問合せ(문의)'로 표기한다(검색 결과 요약). 캐논 마케팅 재팬 사이트에도 스마트매트 클라우드 제품·사용 사례 페이지가 있다. (분야: 공통)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "imitsu SmartMat Cloud 서비스 페이지(검색 결과)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://saas.imitsu.jp/cate-inventory-control/service/1485",
+   "location": "요금 항목",
+   "source_date": "",
+   "lang": "ja",
+   "source_check": "검색 요약",
+   "note": "가격 비공개 확인용. 캐논 페이지 https://canon.jp/biz/product/ht-mobile/lineup/edge/smartmatcloud 는 검색 결과에서만 확인."
+  },
+  {
+   "ref": "e24",
+   "item": "TE-D10",
+   "summary": "Retail TouchPoints(2022-09-20)에 따르면 Walmart Canada는 Focal Systems 컴퓨터비전 결품 감지를 70개 매장 시범 후 전 매장에 적용한다. 카메라는 매장 내 붐비는 구역에 설치되어 정해진 간격으로 선반을 촬영하고, 재고 시스템과 연동해 결품·저재고를 실시간 표시하고 직원에게 보충을 지시한다. (분야: 소매)",
+   "figure": "70",
+   "unit": "시범 매장 수",
+   "evidence_type": "사실",
+   "source_name": "Retail TouchPoints - Walmart Canada Rolls Out AI-Powered Out-of-Stock Detection to All Locations",
+   "source_type": "언론",
+   "url": "https://www.retailtouchpoints.com/topics/inventory-merchandising/walmart-canada-rolls-out-ai-powered-out-of-stock-detection-to-all-locations",
+   "location": "본문",
+   "source_date": "2022-09",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "성과 수치·비용 없음. 월마트 미국의 진열대 스캔 로봇 중단은 C7:e10."
+  },
+  {
+   "ref": "e25",
+   "item": "TE-D10",
+   "summary": "RFID Journal(2023-10-27)에 따르면 Wakefern은 Simbe Robotics Tally 로봇(여러 대의 카메라로 선반을 스캔하고 머신러닝으로 진열 계획·가격표와 대조)을 20여 개 넘는 매장에서 시험했고 ShopRite 매장은 북동부에 280개다. Simbe는 대부분의 소매 고객이 60일 안에 3~4배 ROI를 얻는다고 말한다. (분야: 소매)",
+   "figure": "20+ / 280 / 3~4배",
+   "unit": "시험 매장 / 전체 매장 / ROI(공급사 주장)",
+   "evidence_type": "주장",
+   "source_name": "RFID Journal - Wakefern Achieves Inventory Management with Computer Vision and AI",
+   "source_type": "언론",
+   "url": "https://www.rfidjournal.com/news/wakefern-achieves-inventory-management-with-computer-vision-and-ai/200659/",
+   "location": "본문",
+   "source_date": "2023-10",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "선반 고정형이 아닌 이동 로봇 카메라 방식."
+  },
+  {
+   "ref": "e26",
+   "item": "TE-D10",
+   "summary": "Simbe 사례 글(2026-02-03)은 미국 대형 식료품 소매사가 1단계 4개 매장, 2단계 35개 매장을 더해 시범했고, 매장당 연 매출 증가 20만 달러 이상, 6주 만에 진열 가용성(OSA) 약 30% 증가를 얻었다고 주장한다. (분야: 소매)",
+   "figure": "4 / 35 / 200,000+ / ~30",
+   "unit": "매장 / 매장 / USD(매장당 연 매출 증가) / %(OSA 증가)",
+   "evidence_type": "주장",
+   "source_name": "Simbe Robotics - How a leading grocer improved on-shelf availability and drove store profitability",
+   "source_type": "기업 자료",
+   "url": "https://www.simberobotics.com/resources/insights/how-a-leading-grocer-improved-on-shelf-availability-and-drove-store-profitability",
+   "location": "본문",
+   "source_date": "2026-02",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "고객명 비공개. 장비·운영 비용은 없음."
+  },
+  {
+   "ref": "e27",
+   "item": "TE-D10",
+   "summary": "Würth Industrie Service의 iBin(검색 결과 요약)은 소형 부품 빈 안에 카메라 모듈(광학계+이미지 인식+CPU)을 달아, 빈이 배달될 때 찍은 사진을 충전율 100%로 삼고 이후 남은 재고를 스스로 감시해 필요 시 주문을 낸다고 브로슈어에 적는다. (분야: 제조)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Würth Industrie Service iBin 페이지·브로슈어(검색 결과)",
+   "source_type": "기업 자료",
+   "url": "https://www.wuerth-industrie.com/web/media/downloads/brochures/en_wis/ibin.pdf",
+   "location": "브로슈어",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "제품 페이지를 열었을 때 iBin 본문을 찾지 못함. 출시 연도·가격 미확인."
+  },
+  {
+   "ref": "e28",
+   "item": "TE-D10",
+   "summary": "Bossard SmartBin Cloud는 움직임으로 작동하는 무게 센서가 사용할 때마다 재고를 갱신하고, 재주문점에 이르면 주문을 자동 발생시키며, 클라우드로 ARIMS 소프트웨어 플랫폼에 연결된다. 저울 용량은 S 6kg, M 20kg, L 80kg(빈당 최대 80kg)이다. (분야: 제조)",
+   "figure": "6 / 20 / 80",
+   "unit": "kg(SmartBin Cloud S/M/L)",
+   "evidence_type": "주장",
+   "source_name": "Bossard - Inventory and C-Parts Management (SmartBin Cloud)",
+   "source_type": "기업 자료",
+   "url": "https://www.bossard.com/ch-en/smart-factory-logistics/systems/smartbin-cloud",
+   "location": "제품 페이지",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "전지 수명·통신 규격·가격은 페이지에 없음. 검색 결과 요약상 무선형 SmartBin flex도 있음."
+  },
+  {
+   "ref": "e29",
+   "item": "TE-D10",
+   "summary": "Würth Industrie Service 칸반 혁신 페이지는 생산 보관 위치에서 품목 정보·재고·예정 보충을 보여 주는 디지털 선반 라벨 iDISPLAY(2024-03-25), 칸반 선반 내용을 모니터에 실시간 표시하는 iTERMINAL(2024-03-22), 작업장에서 C-부품을 자동 재주문하는 배터리 소형 모듈 iPLACER(Linde Hydraulics 사례 2023-07-21), 주변을 RFID로 스캔해 수요를 보내는 iPALLET(2023-05-26), 무게로 수요를 알리는 팔레트 저울 iSCALE pal(2023-06-07)을 소개한다. 기본 칸반은 RFID 투빈 방식이다. (분야: 제조)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Würth Industrie Service - Kanban control / iBin 페이지(뉴스 목록)",
+   "source_type": "기업 자료",
+   "url": "https://www.wuerth-industrie.com/web/en/wuerthindustrie/cteile_management/kanban/kanban_steuerung/ibin_intelligenterbehaelter/ibin.php",
+   "location": "페이지 뉴스 항목(100,000자 이후)",
+   "source_date": "2024-03",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "가격·설치 수 없음."
+  },
+  {
+   "ref": "e31",
+   "item": "TE-D10",
+   "summary": "서울시립대 산업공학 창의설계(캡스톤) 최종보고서(검색 결과 요약)는 로드셀 무게 감지로 재고 소진율을 파악해 주문이 필요한 품목을 자동 주문하는 시스템을 시제품으로 만들었다. 국내 병원·약국·편의점의 무게 센서 선반 상용 도입 사례는 이번 검색에서 확인되지 않았다. (분야: 공통 - 연구)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "서울시립대 산업공학과 캡스톤 1조 최종보고서",
+   "source_type": "학술",
+   "url": "https://capstone.uos.ac.kr/mie/images/0/0f/1%EC%A1%B0_5_%EC%B5%9C%EC%A2%85%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf",
+   "location": "보고서",
+   "source_date": "2022",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "학생 과제(상용 아님). 원문 미열람."
+  },
+  {
+   "ref": "e32",
+   "item": "TE-D11",
+   "summary": "Southwest Solutions Group의 병원 약제부 선반은 캔틸레버 경사 선반, 조절식 칸막이, 아크릴 빈 전면판으로 구성되고, 선반 경사가 제품을 앞으로 흘러가게 하며 앞이나 뒤에서 적재할 수 있고 선반이 밖으로 빠진다. 선입선출에 맞춰 직원이 뒤에서 채우고 앞에서 꺼낸다고 설명하며, 자료 목록에 Flat Shelf, Drawer Tower, 'Pharmacy Smart Shelf', Pull-Out, Rear Load Pharmacy Cabinets 브로슈어가 있다. (분야: 병원 약제부)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Southwest Solutions Group - Hospital Pharmacy Shelving",
+   "source_type": "기업 자료",
+   "url": "https://www.southwestsolutions.com/divisions/healthcare/medication-storage/hospital-pharmacy-shelving/",
+   "location": "Innovative Hospital Pharmacy Shelving / Efficient Rotation of Medications 절",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "WebFetch는 본문이 잘려 HTML을 직접 내려받아 확인. 가격은 'See Budget Prices' 링크로만 안내."
+  },
+  {
+   "ref": "e33",
+   "item": "TE-D11",
+   "summary": "Shelving.com은 Lyon 중력 흐름 랙(36in D × 48in W × 72in H)을 '$479.98부터'로 게시하고, 조절식 4단·단당 1,000lb, 아연도금 와이어 데크, 완만한 경사로 피킹 생산성을 높이고 선입선출 재고 순환을 유지한다고 적는다. 화물 운송으로 배송한다. (분야: 창고·제조)",
+   "figure": "479.98",
+   "unit": "USD/대(시작가)",
+   "evidence_type": "사실",
+   "source_name": "Shelving.com - Lyon Gravity Flow Racks",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.shelving.com/products/lyon-gravity-flow-racks",
+   "location": "상품 페이지",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "리드타임 표기 없음."
+  },
+  {
+   "ref": "e34",
+   "item": "TE-D11",
+   "summary": "검색 결과 요약상 카톤 플로우 랙 가격: Zoro의 Unex Flow Cell 이동식(36in W × 48in D × 54in H, 3단, 3,000lb) $1,277.99(특수 배송비 $130 별도, 다른 목록 $1,448.99), Global Industrial 96in W × 48in D × 84in H 3단 '$829.00부터', 96×36×84in 5단 스타터 '$1,469.00부터', Platforms and Ladders 48in 깊이 3단 $1,826, Shelving.com Lyon 고하중형 '$822.91부터'(단당 3,000lb). (분야: 창고·제조)",
+   "figure": "829 ~ 1,826",
+   "unit": "USD/대",
+   "evidence_type": "사실",
+   "source_name": "Zoro, Global Industrial, Platforms and Ladders, Shelving.com 상품 목록(검색 결과)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://zoro.com/unex-flow-cell-gravity-flow-rack-36-in-w-3-shelves-fcm99sr36483/i/G4057037",
+   "location": "상품 목록",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "Zoro·Global Industrial 페이지 직접 열기는 403. 다른 URL: https://www.globalindustrial.com/c/storage/shelving/utility_racks/carton_flow_racks , https://www.platformsandladders.com/material-storage/carton-flow-racks , https://www.shelving.com/products/lyon-heavy-duty-gravity-flow-racks"
+  },
+  {
+   "ref": "e35",
+   "item": "TE-D11",
+   "summary": "일본 요시카와(ヨシカワ) 実現屋事業部의 SUS304 슬라이드 기구 부착 수납 선반은 단마다 따로 앞으로 빼내 뒤쪽으로 보충할 수 있어 선입선출에 대응하며, 크기 H2,097×W1,738×D684mm, 단당 90kg·슬라이드 1곳당 30kg, 650×440×340mm 컨테이너 12개 적재(컨테이너 별도), 가격대 50만~100만엔, 납기 협의. 동시에 두 곳 이상 빼지 말고 바닥·벽에 고정해야 한다. 회사 개요에는 식품·의약·제약·화학 고객과 클린룸·냉동창고 설치 실적이 적혀 있다. (분야: 제약·식품 공장)",
+   "figure": "500,000 ~ 1,000,000",
+   "unit": "엔(가격대)",
+   "evidence_type": "사실",
+   "source_name": "IPROS - ヨシカワ スライド機構付き収納棚(SUS304製)",
+   "source_type": "기업 자료",
+   "url": "https://pr.mono.ipros.com/jitsugenya/product/detail/2001085996/",
+   "location": "제품 상세",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "병원 도입처는 명시 없음."
+  },
+  {
+   "ref": "e36",
+   "item": "TE-D11",
+   "summary": "MISUMI 일본 통판의 '경사 선반 사양(傾斜棚仕様)' 경·중량 랙(중간 선반이 기울어진 형태)은 통상 단가(세별) 58,308~132,276엔으로 표시된다(검색 결과 요약). (분야: 공장·공통)",
+   "figure": "58,308 ~ 132,276",
+   "unit": "엔(세별)",
+   "evidence_type": "사실",
+   "source_name": "MISUMI-VONA 상품 페이지(검색 결과)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://jp.misumi-ec.com/vona2/detail/223012815880/",
+   "location": "상품 상세",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "검색 요약",
+   "note": "페이지 직접 열기 403. 경사각·치수 미확인."
+  },
+  {
+   "ref": "e37",
+   "item": "TE-D11",
+   "summary": "미국 특허 US6273276B1 'Gravity flow shelving system'(Specialty Equipment Inc., 출원 1999-04-01, 등록 2001-08-14)은 앞쪽 아래로 기운 랙의 저마찰 트랙 위에 상품을 두어 앞 상품을 꺼내면 나머지가 앞으로 미끄러져 오래된 것부터 팔리게 하는 구조이며, 배경에서 중력 흐름 랙이 평 선반보다 선반 공간을 더 준다고 적는다. (분야: 소매)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Google Patents US6273276B1",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/US6273276B1/en",
+   "location": "Background, Description",
+   "source_date": "2001-08",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "현재 권리자 표기는 Google 목록상 BEVERAGE-AIR Corp, Universal Nolin Co LLC(정확성 보장 안 됨)."
+  }
+ ],
+ "not_found": [
+  {
+   "item": "TE-D02",
+   "queries": [
+    "경량랙 조달청 나라장터 쇼핑몰 단가 규격 선반"
+   ],
+   "note": "나라장터 종합쇼핑몰 등록 경량랙 단가는 검색 결과에 나오지 않음(개별 입찰 1건만 확인). 병원 쪽 국내 수납 시스템(ISO 모듈·정수 트레이) 공급사·가격 미발견."
+  },
+  {
+   "item": "TE-D02",
+   "queries": [
+    "病院 物品棚 定数配置 収納ボックス 価格 カタログ",
+    "hospital supply room wire shelving louvered bins price InterMetro Akro-Mils"
+   ],
+   "note": "병원 쪽 일본 제품 가격은 대부분 '문의'로 공개되지 않음. Akro-Mils 의료 카탈로그 PDF 두 건과 McKesson 상품 페이지는 404·로그인 리디렉트로 열지 못함."
+  },
+  {
+   "item": "TE-D03",
+   "queries": [
+    "병원 물품 공급 카트 교환 방식 병동 정수 카트 중앙공급실 보충",
+    "カート交換方式 SPD 病棟 定数 補充 カートごと交換"
+   ],
+   "note": "병원 쪽: 국내 병원의 교체형 카트 운영 절차·주기 자료는 새로 찾지 못함(기존 B3:e25·C7:e27 삼성창원병원 로봇 카트 회수만 있음). 일본 定数カート交換方式의 구체 절차(교환 주기·카트 규격)는 미발견."
+  },
+  {
+   "item": "TE-D03",
+   "queries": [
+    "kitting cart exchange line side full cart empty cart swap milk run tugger manufacturing case study"
+   ],
+   "note": "병원 밖 쪽: 카트 교환 방식의 제조 사례는 확인했으나 카트 교환 시스템 가격·투자액 미발견."
+  },
+  {
+   "item": "TE-D10",
+   "queries": [
+    "重力感应 智能货架 医院 耗材 采购 中标 价格",
+    "무게 센서 스마트 선반 재고 자동 인식 병원 약국 편의점 국내 도입"
+   ],
+   "note": "병원 쪽: 중국 병원 중량 감지 스마트 선반 조달 공고 미발견, 국내 병원·약국 무게 센서 선반 도입 사례 미발견. 개방형 RFID 스마트 선반(캐비닛 아닌 선반) 병원 사례는 예산 소진으로 미실행."
+  },
+  {
+   "item": "TE-D10",
+   "queries": [
+    "weight sensing smart shelf bins hospital supply room automatic replenishment load cell PAR Excellence",
+    "retail smart shelf weight sensors cameras out-of-stock detection pilot cost per store rollout ended"
+   ],
+   "note": "PAR Excellence 상용 제품 사양·가격 미확인(홈페이지 접속 불가). 소매 스마트 선반의 매장당 비용 수치 미발견."
+  },
+  {
+   "item": "TE-D11",
+   "queries": [
+    "流利架 先进先出 价格 医院 药房 药库 采购",
+    "先入れ先出し 傾斜棚 調剤薬局 医薬品 棚 価格 スライド"
+   ],
+   "note": "병원 쪽: 중국 병원 약고 流利架 가격·사례 미발견, 일본 조제약국·병원 약제부 전용 경사 선반 가격 미발견. 한국어 선입선출 랙·플로우랙 가격 검색은 예산 소진으로 미실행."
+  }
+ ],
+ "tech_cards": [
+  {
+   "item": "TE-D02",
+   "기능": "작은 부품·소모품을 칸·빈·서랍 단위로 나눠 보관하는 경량 선반(경량랙, 와이어 선반), 루버 패널·레일에 거는 빈, 서랍 유닛·서랍 캐비닛.",
+   "작동 원리": "선반·패널·레일 프레임에 표준 규격 빈·트레이·서랍을 끼우거나 거는 수동 보관 구조. 병원용은 정수(定数) 트레이·칸막이, ISO 600×400 모듈(TE-D01, B4:e1~e12) 계열이 많고, 공장용은 루버 패널+오픈 빈, 다단 서랍 유닛이 많다.",
+   "대표 제품·공급사": "[병원] Akro-Mils 루버 패널·AkroBins(CME Corp 유통), AliMed 와이어 루버 패널, 일본 タイホー(혈관조영실 수납), ケルン·サカセ化学工業(정수 트레이 모듈), InterMetro·Herman Miller 등(B4:e7, e8) / [제조·공장] Treston, Raaco, RS PRO 서랍 유닛(RS Components), 국내 경량랙(공공 입찰)",
+   "용량·처리량": "Raaco 45서랍, Treston 8서랍 등 서랍 수 기준 / Nexel 운반 트럭 800~1,200lb(참고, TE-D03)",
+   "크기·설치 조건": "Akro-Mils 30636 루버 패널 35.75×19in / Treston 8서랍 550×310×180mm / 일본 병원 수납장은 설치 장소에 맞춰 외형 결정(タイホー)",
+   "다룰 수 있는 품목": "카테터·시스·가이드와이어·주사기·거즈·약품(병원), 나사·전자부품·공구(공장)",
+   "적용 사례": "[병원] 千葉市立幕張海浜病院 1~5층 44개 위치에 정수 트레이 모듈 선반(2026-09 납기, e6), 혈관조영실 카테터 수납(e5) / [공공·사무] 한국농어촌공사 안전진단본부 보관용선반 8개(e1) / [제조] 부품 서랍 유닛 상용 판매(e4)",
+   "연동 방식": "수동 구조. 라벨 부착 위치·IC 이력 보안박스(치바 사양서) 정도. 전자 연동은 TE-D10·TE-D04 참고.",
+   "안전·인증": "",
+   "위생": "일본 병원 수납 제조사는 청소가 어려운 셔터문을 권하지 않는다고 적음(e5).",
+   "유지보수": "",
+   "가격": "[KR] 보관용선반 단가 365,000원(공공 입찰 2025-12) / RS 서랍 유닛 약 ₩33,287~₩512,244 / [US] Akro-Mils 루버 패널 $77.00/개, AliMed 와이어 루버 패널 $49.00~$97.72(검색 요약) / [JP] 병원 수납은 대부분 견적(문의)",
+   "리드타임": "タイホー 납기 '문의'",
+   "알려진 문제": "",
+   "evidence_refs": [
+    "e1",
+    "e2",
+    "e3",
+    "e4",
+    "e5",
+    "e6",
+    "B4:e1",
+    "B4:e7",
+    "B4:e8",
+    "B4:e34"
+   ]
+  },
+  {
+   "item": "TE-D03",
+   "기능": "보관 위치의 재고를 낱개로 보충하지 않고, 중앙에서 미리 채운 카트(또는 트레이·토트)를 통째로 가져다 놓고 쓰던 카트를 회수해 다시 채우는 방식.",
+   "작동 원리": "같은 카트를 2대 이상 순환: 현장 카트 사용 → 정해진 일정 또는 이벤트(잠금 해제, 유효기간 도래)에 교환 → 회수 카트를 중앙 공급 구역에서 par 수준까지 보충 → 다음 교환에 투입. 제조에서는 터거·AGV가 정해진 간격으로 가득 찬 카트를 두고 빈 카트를 회수하며, 매니페스트가 보충 신호가 된다.",
+   "대표 제품·공급사": "[병원] Nexel 교환·린넨 운반 트럭(AliMed 유통), Southwest Solutions Group 의료 교환 카트, Omnicell(1994 특허 배경에 교환 카트 방식 서술) / [제조] Creform 키팅 카트+AGV 터거, Topper Industrial 마더·도터 카트, Hamilton Caster",
+   "용량·처리량": "Nexel 48in 트럭 5단 800lb, 60in 1,200lb / Delphi 코코모: 30분마다 카트 5대, 완제품 토트 15분마다 교환",
+   "크기·설치 조건": "Nexel 48in W × 69in H × 24in D, 5in 폴리우레탄 캐스터",
+   "다룰 수 있는 품목": "병동 소모품, 린넨, 응급카트 물품·약물 트레이(봉인), 조립 부품 키트",
+   "적용 사례": "[병원] 미주리대 헬스케어 응급카트·약물 트레이 교환 프로그램(2012 개정, e9·e10), 일본 병원 '定数カート交換方式'(1996 논문 언급, e12), 삼성창원병원 로봇이 치료재료 카트를 병동에 옮기고 빈 카트 회수(2024 실증, B3:e25, C7:e27) / [제조] Delphi Delco Electronics 코코모 공장 터거 카트 교환(e13), 항공우주 공급사 AGV 키팅 카트 교환(e14)",
+   "연동 방식": "체크리스트·잠금번호·유효기간 기록(응급카트), 매니페스트 제출로 보충 트리거(제조). 로봇 운반 연동은 B3:e25.",
+   "안전·인증": "응급카트는 물류부서가 잠금을 채워 보내고 간호부가 잠금번호를 기록(e10).",
+   "위생": "MU Health: 카트 외부 청소는 간호부, 내부 청소는 물류 담당(e10).",
+   "유지보수": "",
+   "가격": "[US] Nexel 교환·린넨 트럭 $1,046.25~$1,857.75(AliMed 게시) / 시스템 단위 투자액 미발견",
+   "리드타임": "",
+   "알려진 문제": "카트 2배수 필요. 카트 재고를 면밀히 보지 않으면 품절 가능(특허 검색 요약). Ohio State는 par 카트 방식을 투빈 칸반으로 바꿨다고 밝힘(B4:e22). 라인 옆에 배달된 카트는 보통 작업자가 위치를 맞춰야 함(e15, 검색 요약).",
+   "evidence_refs": [
+    "e7",
+    "e8",
+    "e9",
+    "e10",
+    "e11",
+    "e12",
+    "e13",
+    "e14",
+    "e15",
+    "B3:e25",
+    "C7:e27",
+    "B4:e22"
+   ]
+  },
+  {
+   "item": "TE-D10",
+   "기능": "선반·빈·매트에 붙인 센서(중량, RFID, 카메라)로 재고 수량이나 결품을 자동으로 읽고, 정해진 값 아래로 내려가면 알림·자동 발주를 내는 선반.",
+   "작동 원리": "[중량] 빈·선반·매트 아래 로드셀이 무게를 재고 단위 무게로 나눠 개수로 환산, 무선(Wi-Fi·클라우드)으로 전송, 재주문점 도달 시 메일·FAX·API·ERP로 발주. [카메라] 빈 내부 카메라가 충전율을 판정(Würth iBin) 또는 매장 고정 카메라·이동 로봇이 선반을 주기적으로 촬영해 결품·가격표 대조(Focal Systems, Simbe). [RFID] 선반 레일을 따라 움직이는 리더로 위치 판별(한미IT 프리즈마), RFID 캐비닛(C5:e43, C5:e52).",
+   "대표 제품·공급사": "[병원] PAR Excellence(가중 빈, 특허), S-Mat 스마트매트 클라우드(일본 병원 사례), SupplyPro SupplyScale(B5:e19), Mettler Toledo SmartShelf(B5:e51), 한미IT / [제조] Bossard SmartBin Cloud·flex, Würth iBin·iPLACER·iSCALE pal, FUTEK 로드셀, S-Mat / [소매] Focal Systems, Simbe Robotics Tally",
+   "용량·처리량": "스마트매트 내하중 2kg(A6)~500kg(A3), Bossard 6/20/80kg / 일본 병원 1곳 약 1,500대 매트(日野病院) / 치과 의원 100대, 제조 500대, 호텔 900대",
+   "크기·설치 조건": "스마트매트 A6 14.8×10.5×3.5cm ~ A3 30×40cm, Wi-Fi 2.4GHz(RSSI -70 이상), 0~35℃, 냉장·냉동고 안 사용 가능(조건), IPX3, 건전지 3~5년(하루 1회 계측) / Vizient: 빈 사이 측면 간격 필요, 공조 급기구 근처 경량 품목 주의",
+   "다룰 수 있는 품목": "무게가 일정한 소모품·부품(나사, 의료재료, 기저귀, 린넨, 위생 소모품), 액체는 최대 용량 대비 비율 표시(스마트매트), 진열 상품(소매 카메라)",
+   "적용 사례": "[병원] 日野病院 약 1,500대로 의료재료·린넨 등 가시화, 千手堂病院 정수 점검 주 2~3회→주 1회(e21), 미국 병원 고사용 임상 구역의 가중 빈(Vizient 의견, e16) / [치과 의원] 스마트매트 100대, 재고량 30% 감소(e20) / [제조] 교세라 가고시마 고쿠부 공장·ISS山崎機械 등(e22), Bossard·Würth C-부품 VMI(e27~e29) / [소매] Walmart Canada Focal 70개 매장 시범 후 전 매장(2022, e24), Wakefern ShopRite 20+ 매장 시험(e25), 미국 식료품사 4+35개 매장 시범(e26), Walmart 미국 진열 스캔 로봇 중단(C7:e10) / [호텔] エフ・ジェイホテルズ, 新宿ワシントンホテル(e22)",
+   "연동 방식": "스마트매트: 메일·FAX·타 시스템 API 자동 발주 / Bossard: 클라우드→ARIMS / FUTEK 설명: 재고관리 시스템→유통사 ERP 보충 주문 / Focal: 매장 재고 시스템 연동",
+   "안전·인증": "S-Mat는 ISO/IEC 27001:2013 인증 표기",
+   "위생": "",
+   "유지보수": "건전지 교체(스마트매트 3~5년)",
+   "가격": "스마트매트 요금 비공개(비교 사이트 '문의') / Simbe는 60일 내 3~4배 ROI 주장 / PAR Excellence·Bossard·Würth 가격 미공개 / 가격 참고: 디지털 마약 캐비닛·ADC 가격대는 C5:e18",
+   "리드타임": "",
+   "알려진 문제": "가벼운 품목은 공조 바람에 잘못 셀 수 있음, 빈 간격 필요(Vizient, 검색 요약). 정확도가 설치 환경에 따라 표기보다 나빠질 수 있음(S-Mat 단서). 월마트 미국은 진열 스캔 로봇을 중단(C7:e10).",
+   "evidence_refs": [
+    "e16",
+    "e17",
+    "e18",
+    "e19",
+    "e20",
+    "e21",
+    "e22",
+    "e23",
+    "e24",
+    "e25",
+    "e26",
+    "e27",
+    "e28",
+    "e29",
+    "D7:e7",
+    "e31",
+    "B5:e19",
+    "B5:e51",
+    "C5:e43",
+    "C5:e52",
+    "C7:e10"
+   ]
+  },
+  {
+   "item": "TE-D11",
+   "기능": "먼저 들어온 물품(또는 유효기간이 먼저 끝나는 물품)이 먼저 나가도록 보관 구조로 강제하는 선반: 경사(중력 흐름) 선반, 카톤 플로우 랙, 뒤에서 채우는 슬라이드 선반, 뒤쪽 적재 캐비닛.",
+   "작동 원리": "선반을 앞쪽 아래로 기울이고 롤러·저마찰 트랙·와이어 데크 위에 물품을 두어, 앞 물품을 꺼내면 뒤 물품이 미끄러져 내려온다. 보충은 뒤에서(또는 선반을 앞으로 빼서 뒤쪽에) 한다. 응급카트 교환에서는 가장 먼저 만료되는 품목 날짜를 카트 유효기간으로 게시해 교환 시점을 정한다(e10).",
+   "대표 제품·공급사": "[병원] Southwest Solutions Group 병원 약제부 경사 선반(캔틸레버, 칸막이, 아크릴 전면판, 뒤쪽 적재) / [창고·제조] Lyon 중력 흐름 랙, Unex Flow Cell, Global Industrial 카톤 플로우 랙, 일본 ヨシカワ SUS304 슬라이드 선반, MISUMI 경사 선반 사양 랙 / [소매] Specialty Equipment 중력 흐름 진열 선반(특허)",
+   "용량·처리량": "Lyon 4단 단당 1,000lb(고하중형 3,000lb) / Unex Flow Cell 3단 3,000lb / ヨシカワ 단당 90kg, 슬라이드 1곳 30kg, 컨테이너 12개",
+   "크기·설치 조건": "Lyon 36in D × 48in W × 72in H / Unex 이동식 36×48×54in / ヨシカワ H2,097×W1,738×D684mm, 바닥·벽 고정 필수, 한 번에 한 칸만 인출",
+   "다룰 수 있는 품목": "약병·약상자(병원 약제부), 카톤·토트(창고), 컨테이너(공장), 음료·진열 상품(소매)",
+   "적용 사례": "[병원] 미국 병원 약제부 경사 선반(공급사 설명, e32), 仙台市立病院 약품 카세트 선입선출 구조 요구(C6:e50), 미주리대 응급카트 최단 유효기간 게시·매일 점검(e10), 국내 병원 RFID 일련번호로 선입선출(B4:e38) / [제조·창고] 카톤 플로우 랙 상용 판매(e33, e34), 제약·식품 공장 SUS 슬라이드 선반(e35) / [키팅] Dexterity 키팅 특허의 중력 공급 경사 선반(C6:e40) / [소매] 중력 흐름 진열(e37)",
+   "연동 방식": "수동 구조. 유효기간 데이터는 RFID·바코드(TE-E02 등)로 따로 관리.",
+   "안전·인증": "ヨシカワ: 동시에 두 곳 이상 인출 금지, 고정 설치 필수(e35)",
+   "위생": "ヨシカワ 제품은 전체 스테인리스로 클린 환경용으로 소개(e35)",
+   "유지보수": "",
+   "가격": "[US] Lyon 36×48×72in $479.98부터, 고하중 $822.91부터, Global Industrial $829~$1,469부터, Unex Flow Cell $1,277.99(+배송 $130), Platforms and Ladders $1,826(일부 검색 요약) / [JP] MISUMI 경사 선반 랙 58,308~132,276엔(세별, 검색 요약), ヨシカワ SUS 슬라이드 선반 50만~100만엔 / 병원 약제부 경사 선반 가격 미공개",
+   "리드타임": "ヨシカワ 납기 협의, Lyon 화물 배송",
+   "알려진 문제": "경사 선반이 평 선반 대비 폐기를 줄이는지에 대한 독립 평가는 이번 검색에서 찾지 못함(이점 주장은 주로 선반 공급사).",
+   "evidence_refs": [
+    "e10",
+    "e32",
+    "e33",
+    "e34",
+    "e35",
+    "e36",
+    "e37",
+    "C6:e50",
+    "C6:e40",
+    "B4:e38"
+   ]
+  }
+ ],
+ "players": [
+  {
+   "name": "한국농어촌공사 안전진단본부",
+   "country": "KR",
+   "category": "PC24",
+   "product": "경량랙(보관용선반) 구매 발주 기관",
+   "url": "https://www.sankun.com/bid-info/SVzqMgPGdEK4nxtieMF7-Bzi-MKmfWgHZrRBlSp4xGM",
+   "medical_reference": "",
+   "api": "",
+   "note": "수요기관(구매자)",
+   "evidence_refs": [
+    "e1"
+   ]
+  },
+  {
+   "name": "Akro-Mils",
+   "country": "US",
+   "category": "PC15",
+   "product": "루버 패널, AkroBins·Insight 빈, 의료 수납",
+   "url": "https://www.cmecorp.com/akro-mils-30636-36-w-x-19-h-louvered-panel-gray-4-per-ctn.html",
+   "medical_reference": "의료시설용 카탈로그 운영(검색 결과). 특정 병원 사용처 미확인",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e2"
+   ]
+  },
+  {
+   "name": "CME Corp",
+   "country": "US",
+   "category": "PC19",
+   "product": "의료 장비·수납 유통",
+   "url": "https://www.cmecorp.com/",
+   "medical_reference": "",
+   "api": "",
+   "note": "C5:e8에도 등장",
+   "evidence_refs": [
+    "e2"
+   ]
+  },
+  {
+   "name": "AliMed",
+   "country": "US",
+   "category": "PC19",
+   "product": "의료용품·수납·운반 트럭 유통(카탈로그·온라인)",
+   "url": "https://alimed.com/nexel-wire-shelf-exchange-cart-with-5-open-shelves.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e3",
+    "e8"
+   ]
+  },
+  {
+   "name": "Nexel Industries",
+   "country": "US",
+   "category": "PC15",
+   "product": "밀폐형 교환·린넨 운반 트럭, 와이어 선반",
+   "url": "https://alimed.com/nexel-wire-shelf-exchange-cart-with-5-open-shelves.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "AliMed 유통 확인",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "name": "RS Components Korea",
+   "country": "KR",
+   "category": "PC15",
+   "product": "산업용 서랍 보관함 등 MRO 유통(Treston, Raaco, RS PRO)",
+   "url": "https://kr.rs-online.com/web/p/drawer-storage/2675625",
+   "medical_reference": "",
+   "api": "",
+   "note": "유통사",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "name": "Treston",
+   "country": "FI",
+   "category": "PC15",
+   "product": "서랍 보관 유닛, 작업대",
+   "url": "https://kr.rs-online.com/web/p/drawer-storage/2675625",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "name": "Raaco",
+   "country": "DK",
+   "category": "PC15",
+   "product": "스틸 프레임 다단 서랍 보관함",
+   "url": "https://kr.rs-online.com/web/p/drawer-storage/2549254",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "name": "タイホー株式会社(旧 大豊鋼器)",
+   "country": "JP",
+   "category": "PC15",
+   "product": "병원 수납장(혈관조영실 카테터 수납, 카트)",
+   "url": "https://www.ipros.com/product/detail/2000443662",
+   "medical_reference": "병원 수납 전문(구체 병원명 미기재)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e5"
+   ]
+  },
+  {
+   "name": "株式会社ケルン",
+   "country": "JP",
+   "category": "PC15",
+   "product": "병원 정수 트레이(テイスウトレー)·모듈 선반·보안박스",
+   "url": "https://www.city.chiba.jp/byoin/kikaku/documents/shiyousho_zairyouyakuhinndana.pdf",
+   "medical_reference": "千葉市立幕張海浜病院 사양서 참고품(2026)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "name": "サカセ化学工業株式会社",
+   "country": "JP",
+   "category": "PC15",
+   "product": "의료 수납 모듈·트레이(PT64 시리즈 등)",
+   "url": "https://www.city.chiba.jp/byoin/kikaku/documents/shiyousho_zairyouyakuhinndana.pdf",
+   "medical_reference": "千葉市立幕張海浜病院 사양서 참고품②(2026)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "name": "Omnicell",
+   "country": "US",
+   "category": "PC05",
+   "product": "자동 분배 캐비닛(1994년 특허에 교환 카트 방식 서술)",
+   "url": "https://patents.google.com/patent/US5745366A/en",
+   "medical_reference": "",
+   "api": "",
+   "note": "다른 묶음(C5 등)에 다수 등장",
+   "evidence_refs": [
+    "e7"
+   ]
+  },
+  {
+   "name": "Southwest Solutions Group",
+   "country": "US",
+   "category": "PC15",
+   "product": "의료 교환 카트, 병원 약제부 경사 선반, 수납 설계·설치",
+   "url": "https://www.southwestsolutions.com/divisions/healthcare/medication-storage/hospital-pharmacy-shelving/",
+   "medical_reference": "",
+   "api": "",
+   "note": "B4:e34에도 등장",
+   "evidence_refs": [
+    "e11",
+    "e32"
+   ]
+  },
+  {
+   "name": "Lean Enterprise Institute",
+   "country": "US",
+   "category": "PC20",
+   "product": "린 생산·물류 교육·사례 발행",
+   "url": "https://www.lean.org/common/display/?o=788",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "Creform",
+   "country": "US",
+   "category": "PC02",
+   "product": "AGV 터거, 파이프·조인트 키팅 카트",
+   "url": "https://news.thomasnet.com/fullstory/creform-bst-style-agv-and-flexible-kitting-cart-eliminates-line-side-assembly-storage-20004339",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "Topper Industrial",
+   "country": "US",
+   "category": "PC15",
+   "product": "터거 카트, 마더·도터 카트",
+   "url": "https://www.mmh.com/article/tuggers_carts_work_together_to_increase_productivity_and_ergonomics/other",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "name": "Hamilton Caster",
+   "country": "US",
+   "category": "PC15",
+   "product": "캐스터·산업용 카트",
+   "url": "https://www.mmh.com/article/tuggers_carts_work_together_to_increase_productivity_and_ergonomics/Nu-Star",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "name": "Vizient",
+   "country": "US",
+   "category": "PC19",
+   "product": "의료 GPO·공급망 자문",
+   "url": "https://newsroom.vizientinc.com/weighted-bin-technology-accurate-inventory-without-heavy-lifting.htm",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "PAR Excellence Systems",
+   "country": "US",
+   "category": "PC13",
+   "product": "가중 빈(로드셀) 기반 의료용품 재고 감시",
+   "url": "https://patents.justia.com/assignee/par-excellence-systems-inc",
+   "medical_reference": "",
+   "api": "",
+   "note": "홈페이지 접속 불가로 제품 정보 미확인",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "name": "FUTEK Advanced Sensor Technology",
+   "country": "US",
+   "category": "PC13",
+   "product": "LSM 시리즈 소형 로드셀(재고 빈용)",
+   "url": "https://www.futek.com/applications/Weight-Sensors-for-Inventory-Management",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "name": "株式会社エスマット(S-Mat)",
+   "country": "JP",
+   "category": "PC13",
+   "product": "스마트매트 클라우드(중량 매트 재고 관리·자동 발주)",
+   "url": "https://www.smartmat.io/hubfs/Document/SmartMatCloud_WebDoc.pdf",
+   "medical_reference": "社会医療法人頌徳会 日野病院(약 1,500대), 医療法人慶睦会 千手堂病院, 치과 의원 1곳(100대) - 2026-08 사례집 기준, 현재 운영 여부 미확인",
+   "api": "메일·FAX·타 시스템 API 자동 발주",
+   "note": "1,400사 넘게 도입 주장. ISO/IEC 27001 표기",
+   "evidence_refs": [
+    "e19",
+    "e20",
+    "e21",
+    "e22",
+    "e23"
+   ]
+  },
+  {
+   "name": "キヤノンマーケティングジャパン",
+   "country": "JP",
+   "category": "PC16",
+   "product": "스마트매트 클라우드 판매 페이지(사용 사례 포함)",
+   "url": "https://canon.jp/biz/product/ht-mobile/lineup/edge/smartmatcloud",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 결과에서만 확인, 원문 미열람. 판매 형태 미확인",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "name": "Focal Systems",
+   "country": "US",
+   "category": "PC13",
+   "product": "매장 선반 카메라 컴퓨터비전 결품 감지",
+   "url": "https://www.retailtouchpoints.com/topics/inventory-merchandising/walmart-canada-rolls-out-ai-powered-out-of-stock-detection-to-all-locations",
+   "medical_reference": "",
+   "api": "매장 재고 시스템 연동",
+   "note": "",
+   "evidence_refs": [
+    "e24"
+   ]
+  },
+  {
+   "name": "Simbe Robotics",
+   "country": "US",
+   "category": "PC13",
+   "product": "Tally 선반 스캔 로봇(카메라·컴퓨터비전)",
+   "url": "https://www.simberobotics.com/resources/insights/how-a-leading-grocer-improved-on-shelf-availability-and-drove-store-profitability",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e25",
+    "e26"
+   ]
+  },
+  {
+   "name": "Würth Industrie Service",
+   "country": "DE",
+   "category": "PC13",
+   "product": "iBin(카메라 빈), RFID 칸반, iDISPLAY, iPLACER, iSCALE pal 등 C-부품 관리",
+   "url": "https://www.wuerth-industrie.com/web/en/wuerthindustrie/cteile_management/kanban/kanban_steuerung/ibin_intelligenterbehaelter/ibin.php",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e27",
+    "e29"
+   ]
+  },
+  {
+   "name": "Bossard",
+   "country": "CH",
+   "category": "PC13",
+   "product": "SmartBin Cloud·SmartBin flex(무게 센서 빈), ARIMS",
+   "url": "https://www.bossard.com/ch-en/smart-factory-logistics/systems/smartbin-cloud",
+   "medical_reference": "",
+   "api": "ARIMS 클라우드 플랫폼",
+   "note": "",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "name": "Mettler Toledo",
+   "country": "CH",
+   "category": "PC13",
+   "product": "SmartShelf 저울 선반 재고 관리",
+   "url": "https://www.mt.com/kr/ko/home/products/Industrial_Weighing_Solutions/bench-scales/smartshelf-inventory-management-system.html",
+   "medical_reference": "",
+   "api": "클라우드로 재고 보고·자동 주문(검색 결과 요약)",
+   "note": "한국어 제품 페이지는 검색 결과에서 확인, 열기는 406. 이번 묶음 근거 없음(B5:e51 참고)",
+   "evidence_refs": [
+    "B5:e51"
+   ]
+  },
+  {
+   "name": "한미IT",
+   "country": "KR",
+   "category": "PC13",
+   "product": "RFID 선반 레일 스캐너 '프리즈마', 마약류 스마트 캐비닛",
+   "url": "https://www.dailypharm.com/user/news/160194",
+   "medical_reference": "스마트 캐비닛 프리미엄형이 도매·대형병원에 납품된다고 2012년 기사에 소개(병원명 미기재)",
+   "api": "웹·모바일 이력 조회",
+   "note": "같은 2012 데일리팜 기사는 D7:e7에 이미 있어 이번에 근거로 다시 기록하지 않음. C5:e22에도 등장",
+   "evidence_refs": [
+    "D7:e7"
+   ]
+  },
+  {
+   "name": "서울시립대학교 산업공학과",
+   "country": "KR",
+   "category": "PC22",
+   "product": "로드셀 자동 주문 시스템 캡스톤 과제",
+   "url": "https://capstone.uos.ac.kr/mie/images/0/0f/1%EC%A1%B0_5_%EC%B5%9C%EC%A2%85%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "학생 과제",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "name": "Lyon Workspace Products",
+   "country": "US",
+   "category": "PC15",
+   "product": "중력 흐름 랙, 선반",
+   "url": "https://www.shelving.com/products/lyon-gravity-flow-racks",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "Shelving.com",
+   "country": "US",
+   "category": "PC15",
+   "product": "선반·랙 온라인 유통",
+   "url": "https://www.shelving.com/products/lyon-gravity-flow-racks",
+   "medical_reference": "",
+   "api": "",
+   "note": "유통사",
+   "evidence_refs": [
+    "e33",
+    "e34"
+   ]
+  },
+  {
+   "name": "Unex Manufacturing",
+   "country": "US",
+   "category": "PC15",
+   "product": "Flow Cell 카톤 플로우 랙",
+   "url": "https://zoro.com/unex-flow-cell-gravity-flow-rack-36-in-w-3-shelves-fcm99sr36483/i/G4057037",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e34"
+   ]
+  },
+  {
+   "name": "Zoro",
+   "country": "US",
+   "category": "PC15",
+   "product": "MRO 온라인 유통",
+   "url": "https://zoro.com/unex-flow-cell-gravity-flow-rack-36-in-w-3-shelves-fcm99sr36483/i/G4057037",
+   "medical_reference": "",
+   "api": "",
+   "note": "유통사. B4·C5에도 등장",
+   "evidence_refs": [
+    "e34"
+   ]
+  },
+  {
+   "name": "Global Industrial",
+   "country": "US",
+   "category": "PC15",
+   "product": "카톤 플로우 랙 등 산업 설비 유통",
+   "url": "https://www.globalindustrial.com/c/storage/shelving/utility_racks/carton_flow_racks",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e34"
+   ]
+  },
+  {
+   "name": "Platforms and Ladders",
+   "country": "US",
+   "category": "PC15",
+   "product": "카톤 플로우 랙 유통",
+   "url": "https://www.platformsandladders.com/material-storage/carton-flow-racks",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e34"
+   ]
+  },
+  {
+   "name": "株式会社ヨシカワ 実現屋事業部",
+   "country": "JP",
+   "category": "PC15",
+   "product": "SUS304 슬라이드 기구 수납 선반, 스테인리스 이동 선반",
+   "url": "https://pr.mono.ipros.com/jitsugenya/product/detail/2001085996/",
+   "medical_reference": "",
+   "api": "",
+   "note": "식품·의약·제약·화학 고객, 클린룸·냉동창고 실적 표기",
+   "evidence_refs": [
+    "e35"
+   ]
+  },
+  {
+   "name": "ミスミ(MISUMI)",
+   "country": "JP",
+   "category": "PC21",
+   "product": "산업 부품·랙 통판(MISUMI-VONA)",
+   "url": "https://jp.misumi-ec.com/vona2/detail/223012815880/",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e36"
+   ]
+  },
+  {
+   "name": "Specialty Equipment Inc.",
+   "country": "US",
+   "category": "PC15",
+   "product": "중력 흐름 진열 선반(특허 US6273276B1 원출원인)",
+   "url": "https://patents.google.com/patent/US6273276B1/en",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e37"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "TE-D02",
+   "where": "[병원] 千葉市立幕張海浜病院(일본 치바시)",
+   "what": "재료·약품 선반: 톱·약제·베이스 모듈, 정수 트레이 S/M·칸막이, IC 이력 보안박스(ケルン 또는 サカセ化学工業 동등품)",
+   "period": "납입기한 2026-09-30",
+   "status": "불명",
+   "detail": "1~5층 구급외래 스태프스테이션, 초진실, 내시경실, 비뇨기과, 생리검사, 수술부 약제실, 중앙재료실 조립실, ME 인공심폐 준비실, 중증관리병동, NICU, 병동 약제·점적 준비 코너 등 44개 행에 배치하고 반입·설치·조립 공사비를 포함하는 특기사양서. 금액 미기재.",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "item": "TE-D02",
+   "where": "[공공기관 사무·자재] 한국농어촌공사 안전진단본부(한국)",
+   "what": "경량랙(보관용선반) 8개 구매",
+   "period": "2025-12 공고",
+   "status": "불명",
+   "detail": "추정가격 2,654,545원, 단가 365,000원. 규격은 규격서 참조.",
+   "evidence_refs": [
+    "e1"
+   ]
+  },
+  {
+   "item": "TE-D03",
+   "where": "[병원] University of Missouri Health Care(미국 미주리, MUPC·UH·WCH)",
+   "what": "응급카트·약물 트레이 교환 프로그램",
+   "period": "2012-08-08 개정본 기준",
+   "status": "불명",
+   "detail": "잠금 해제 또는 유효기간 도래 시 물류부서가 채운 카트를 배달하고 기존 카트를 회수·보충. 월간 내용물 점검을 없애고 매일 유효기간 점검. 가장 먼저 만료되는 품목 날짜를 카트 유효기간으로 게시. 외부 시설·UH 수술실 등은 제외.",
+   "evidence_refs": [
+    "e9",
+    "e10"
+   ]
+  },
+  {
+   "item": "TE-D03",
+   "where": "[병원] 일본 병원(1996 '看護管理' 논문, 병원명 초록에 없음)",
+   "what": "정수 카트 교환 방식(定数カート交換方式) 물품 관리",
+   "period": "1996년 이전 도입",
+   "status": "불명",
+   "detail": "주사약 개별 세트화, 클러크 도입과 함께 간호 업무 개선책으로 언급. 교환 주기·규모 미기재.",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "item": "TE-D03",
+   "where": "[제조] Delphi Delco Electronics 코코모 공장(미국 인디애나)",
+   "what": "터거 밀크런 카트 교환(부품 카트 5대/30분), 완제품 토트 교환(15분)",
+   "period": "2013 기사 시점",
+   "status": "불명",
+   "detail": "셀 앞 표시 구역에 가득 찬 카트를 두고 빈 카트 회수, 매니페스트 제출이 보충 신호. 완제품 토트는 셀 바깥 둘레에서 교환해 작업자 방해를 줄임.",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "item": "TE-D03",
+   "where": "[제조·항공] 미국 항공우주 부품 공급사(이름 미상)",
+   "what": "Creform 칸막이 키팅 카트 + AGV 터거 교환",
+   "period": "",
+   "status": "불명",
+   "detail": "슈퍼마켓에서 순서대로 키팅 카트를 채우고 AGV가 가득 찬 카트를 작업장에 가져가 빈 카트를 회수(검색 요약).",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "item": "TE-D10",
+   "where": "[병원] 社会医療法人頌徳会 日野病院(일본)",
+   "what": "스마트매트 클라우드 약 1,500대(의료재료·기저귀·린넨·복사용지·주방 식재료·청소용품)",
+   "period": "2026-08 사례집 게재",
+   "status": "불명",
+   "detail": "채용난·신인 교육 부담 속에 원내 재고를 가시화해 재고 확인·발주·재고조사 공수를 대폭 줄였다고 회사 사례집이 주장(수치 미기재).",
+   "evidence_refs": [
+    "e21"
+   ]
+  },
+  {
+   "item": "TE-D10",
+   "where": "[병원] 医療法人慶睦会 千手堂病院(일본)",
+   "what": "스마트매트 클라우드(매일 쓰는 위생 자재·소모품, 빨리 줄어드는 중요 물품)",
+   "period": "2026-08 사례집 게재",
+   "status": "불명",
+   "detail": "주 2~3회, 3~4명이 1시간 걸리던 정수 점검이 주 1회 정도로 줄고 과잉 발주·업무 떠넘기기가 줄었다고 회사 사례집이 주장.",
+   "evidence_refs": [
+    "e21"
+   ]
+  },
+  {
+   "item": "TE-D10",
+   "where": "[치과 의원] 일본 치과 의원 1곳(이름 비공개)",
+   "what": "스마트매트 100대",
+   "period": "",
+   "status": "불명",
+   "detail": "재고량 30% 감소(회사 소개 자료의 도입 효과 표).",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "item": "TE-D10",
+   "where": "[제조·제약·호텔] 일본 기업들(교세라 가고시마 고쿠부 공장, ISS山崎機械, 協和キリン, SG모터스, 東京電機, エフ・ジェイホテルズ 등)",
+   "what": "스마트매트 클라우드 중량 재고 관리·자동 발주",
+   "period": "2026-08 사례집 게재",
+   "status": "불명",
+   "detail": "재고 금액 약 6,000만엔 반년 감축(Tokyo Tea Trading), 재고관리·발주 월 105시간 감소(ISS山崎機械), 도입비 현장 운용만으로 회수(교세라), 호텔 재고조사 회당 5~6시간 대폭 감축 등 회사 주장.",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "item": "TE-D10",
+   "where": "[소매] Walmart Canada(캐나다)",
+   "what": "Focal Systems 선반 카메라 결품 감지",
+   "period": "70개 매장 시범 후 2022-09 전 매장 적용 발표",
+   "status": "불명",
+   "detail": "붐비는 구역에 카메라 설치, 정해진 간격으로 선반 촬영, 재고 시스템 연동으로 결품·저재고 실시간 표시. 성과·비용 미공개.",
+   "evidence_refs": [
+    "e24"
+   ]
+  },
+  {
+   "item": "TE-D10",
+   "where": "[소매] Wakefern Food(ShopRite, 미국 북동부)",
+   "what": "Simbe Tally 선반 스캔 로봇",
+   "period": "2023 기사 시점, 20여 개 넘는 매장 시험",
+   "status": "불명",
+   "detail": "카메라로 선반을 스캔해 진열 계획·가격표와 대조. ShopRite 매장 280개.",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "item": "TE-D10",
+   "where": "[소매] 미국 대형 식료품 소매사(이름 비공개)",
+   "what": "Simbe 선반 스캔",
+   "period": "2026-02 게재, 1단계 4개+2단계 35개 매장",
+   "status": "불명",
+   "detail": "매장당 연 매출 증가 20만 달러 이상, 6주 만에 OSA 약 30% 증가(공급사 주장).",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "item": "TE-D10",
+   "where": "[제조] Linde Hydraulics(국가는 페이지에 미기재)",
+   "what": "Würth iPLACER 작업장 C-부품 자동 재주문 모듈",
+   "period": "2023-07-21 성공 사례 게재",
+   "status": "불명",
+   "detail": "Würth 페이지 뉴스 항목에 성공 사례 제목만 확인. 규모·성과 미확인.",
+   "evidence_refs": [
+    "e29"
+   ]
+  }
+ ],
+ "collection_notes": [
+  "TE-D02·D03·D10·D11은 1~3차 원자료에 같은 item 카드가 없어 새 카드를 만들었다. 겹치는 관련 근거는 B4:e1~e12·e34(ISO 모듈 수납, TE-D01), B4:e22(par 카트→투빈 전환), B3:e25·C7:e27(삼성창원병원 로봇 카트 교환), B5:e19·B5:e51(중량 기반 재고), C5:e43·C5:e52(RFID 캐비닛), C6:e50(仙台市立病院 선입선출 카세트), C6:e40(중력 공급 경사 선반 키팅 특허), C7:e10(월마트 진열 스캔 로봇 중단)이다.",
+  "일본 병원 수납(타이호, 정수 트레이)은 가격이 대부분 '문의'이고, 가격이 붙은 공개 자료는 미국 의료 유통(CME, AliMed)·산업 유통(Shelving.com, Zoro, Global Industrial) 쪽에서 주로 나왔다. 일본 공립병원 사양서(치바시)는 품번·수량은 공개하지만 금액은 없다.",
+  "교환 카트는 병원에서는 응급카트·린넨·병동 소모품, 제조에서는 터거 밀크런·키팅 카트로 나타난다. 같은 개념을 Omnicell 1994년 특허는 배경 기술로 서술하고, Ohio State는 par 카트에서 투빈으로 옮겼다고 밝혀(B4:e22) 방향이 엇갈린다.",
+  "스마트 선반은 분야별로 감지 방식이 갈려 보인다: 병원 공개 사례는 중량(일본 스마트매트, 미국 가중 빈)과 RFID 캐비닛, 소매는 카메라(고정 카메라 Focal, 이동 로봇 Simbe), 제조 C-부품은 중량 빈(Bossard)·카메라 빈(Würth iBin)·RFID 칸반. 국내 무게 센서 선반 상용 도입 사례는 찾지 못했다.",
+  "스마트매트 소개 자료의 전지 수명 표기(5년 단3×4, 3년 단4×4, A3 W25 단3×8)는 모델과의 대응이 표에서 분명히 나뉘지 않는다. 사례집 수치는 모두 회사가 고른 공개 사례다.",
+  "Vizient 가중 빈 글, PAR Excellence 특허 목록, Würth iBin 브로슈어, Creform 보도자료는 리디렉트·403·이름 해석 실패로 원문을 열지 못해 검색 요약으로만 남겼다. PAR Excellence 홈페이지(parexcellencesystems.com)는 이 세션에서 ENOTFOUND였다.",
+  "Southwest Solutions Group 페이지는 WebFetch로는 본문이 잘려 HTML을 dl/E8에 내려받아 확인했다. PDF(치바 사양서, MU Health, 스마트매트 자료 2종, 아이치의대 SPD 팸플릿)는 텍스트 추출로 확인했다. 아이치의대 병원 팸플릿은 SPD 정수 배치·물류센터 설명이라 카트 교환 근거로는 쓰지 않았다.",
+  "더 훑을 만한 출처: 나라장터 종합쇼핑몰 '경량랙'·'서랍장' 등록 단가 직접 조회, 일본 '看護管理' 등에서 定数カート交換方式 운영 절차, 중국 병원 '智能耗材柜/智能货架' 조달 공고, 한국어 선입선출(플로우) 랙 가격(예산 소진으로 미검색).",
+  "한미IT 프리즈마(RFID 선반 레일 스캐너) 기사는 D7:e7에 이미 있어 근거로 다시 넣지 않고 TE-D10 카드에서 D7:e7로 연결했다(ref e30은 비워 둠)."
+ ]
+}

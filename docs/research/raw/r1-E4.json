@@ -1,0 +1,2349 @@
+{
+ "batch": "E4",
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "TE-O07",
+   "summary": "Hai Robotics 사례: 우한아동병원 완제 약품 창고의 약품 보충이 복잡하고 제때 이뤄지지 않아, 칭량 기능을 붙인 맞춤형 HAIPICK A42C 2대를 도입했다. 저장 위치 352개, 면적 183㎡, 저장 밀도 2 cases/㎡, 입출고 시간당 40~50박스이며 로봇이 토트를 로봇팔(조제)로 공급한다. (분야: 병원 약제부)",
+   "figure": "2 / 352 / 183 / 40-50",
+   "unit": "대 / 저장 위치 / ㎡ / 박스/시간",
+   "evidence_type": "주장",
+   "source_name": "casestudies.com (Hai Robotics 고객 사례)",
+   "source_type": "기업 자료",
+   "url": "https://www.casestudies.com/company/hai-robotics/case-study/wuhan-childrens-hospital-customer-case-study",
+   "location": "사례 본문",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "도입 시점 표기 없음"
+  },
+  {
+   "ref": "e2",
+   "item": "TE-O07",
+   "summary": "Hai Robotics 사례: 미국 St. Luke's 통합 서비스 센터(Consolidated Services Center)에 의료 물품용 ACR 28대, 저장 위치 18,600개 이상, 자동화 면적 14,000 sq ft, 출고 토트 시간당 최대 653개의 GTP 시스템을 Equipment Depot와 설계·구축했다. 세척 가능한 표준 토트와 인체공학 작업대 사용. (분야: 병원 공급 센터)",
+   "figure": "28 / 18,600+ / 14,000 / 653",
+   "unit": "대 / 저장 위치 / sq ft / 토트/시간",
+   "evidence_type": "주장",
+   "source_name": "Hai Robotics 사례 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.hairobotics.com/cases/st-lukes-consolidated-services-center",
+   "location": "통계 패널, Approach 섹션",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "도시·가동 시점 표기 없음. 검색 결과상 2026-05 사례로 소개된 제3자 페이지(warehouse-tech-navigator)는 402로 열리지 않음"
+  },
+  {
+   "ref": "e3",
+   "item": "TE-O07",
+   "summary": "Tech Briefs(2026-04-01): Zuellig Pharma Korea의 임상시험 물류(CTS Innovation Center)에 HaiPick System 1이 도입되었다. HaiPick A42T 4대(상온 2, 냉장 2), 상온·냉장 구역 저장 위치 6,500개, 시설 면적 3,800㎡, 선반 높이 7,350mm, 입고 2·출고 2 작업대. 처리량 수치는 없음. (분야: 의약품·임상시험 물류)",
+   "figure": "4 / 6,500 / 3,800 / 7,350",
+   "unit": "대 / 저장 위치 / ㎡ / mm",
+   "evidence_type": "주장",
+   "source_name": "Tech Briefs",
+   "source_type": "언론",
+   "url": "https://www.techbriefs.com/component/content/article/54886-elevating-clinical-trial-logistics-performance-through-automation",
+   "location": "본문",
+   "source_date": "2026-04",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "한국 내 사례. 도시 표기 없음"
+  },
+  {
+   "ref": "e4",
+   "item": "TE-O07",
+   "summary": "Hai Robotics 사례: 현대모비스가 현대차 수원 하이테크센터(경기 남부 최대 정비센터)를 지원하는 부품 창고에 HaiPick A42T(토트 반출)와 Fast-transit AMR K50H(작업대까지 부품 운반)를 함께 도입, 수천 SKU, 시스템 처리량 시간당 133토트. 대수 표기 없음. (분야: 자동차 정비 부품)",
+   "figure": "133",
+   "unit": "토트/시간",
+   "evidence_type": "주장",
+   "source_name": "Hai Robotics 사례 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.hairobotics.com/cases/hyundai-mobis",
+   "location": "사례 본문",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "도입 시점 명시 없음(이미지 경로상 2026-08 추정)"
+  },
+  {
+   "ref": "e5",
+   "item": "TE-O07",
+   "summary": "Robotics 24/7(2023-05-12): Hai Robotics가 미국 기업용 파일럿 시스템을 내놓았다. 로봇 1~2대, 랙, 토트, 작업대 1개로 구성되고 총액 25만 달러 미만, 6개월 이내 구축, 이후 확장 가능하다고 소개. (분야: 공통)",
+   "figure": "1-2 / <250,000 / ≤6",
+   "unit": "대 / USD / 개월",
+   "evidence_type": "주장",
+   "source_name": "Robotics 24/7",
+   "source_type": "언론",
+   "url": "https://www.robotics247.com/article/hai_robotics_offers_pilot_systems_to_help_u.s_businesses_adopt_automation_leapfrog_competition",
+   "location": "본문",
+   "source_date": "2023-05",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "저장 위치 수 미표기"
+  },
+  {
+   "ref": "e6",
+   "item": "TE-O07",
+   "summary": "로봇 비교 사이트 Robotomated의 HAIPICK A42T 목록: 'From $60K per unit', 텔레스코픽 암으로 한 번에 토트 8개, 랙 최대 10m 등반. 가격 출처는 표기되지 않고 현재가는 RFQ(제조사 문의). (분야: 공통)",
+   "figure": "60,000 / 8 / 10",
+   "unit": "USD/대 / 토트 / m",
+   "evidence_type": "추정",
+   "source_name": "Robotomated",
+   "source_type": "조달·가격 데이터",
+   "url": "https://robotomated.com/explore/warehouse/hai-haipick-a42t",
+   "location": "Overview, Specs",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "가격 출처 미표기 단일 자료"
+  },
+  {
+   "ref": "e7",
+   "item": "TE-O07",
+   "summary": "MONOist(2022-05-18): Hai Robotics는 일본 창고의 방화 셔터가 ACR 동선을 막는 문제에 대응해 신축 기능이 있는 HAIPICK A42T를 일본에 전개할 계획이며, 일본 수주 전망을 연간 600대 정도로 소개. 출고 스테이션 HAIPORT 크기 2310×1420×3575mm. (분야: 공통)",
+   "figure": "600 / 2310×1420×3575",
+   "unit": "대/년 / mm",
+   "evidence_type": "주장",
+   "source_name": "MONOist",
+   "source_type": "언론",
+   "url": "https://monoist.itmedia.co.jp/mn/spv/2205/18/news029_2.html",
+   "location": "2/2 페이지",
+   "source_date": "2022-05",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "페이지 일부 문자 깨짐"
+  },
+  {
+   "ref": "e8",
+   "item": "TE-O08",
+   "summary": "Geek+ 사례(2025-06-25): 의료기기 생산·유통과 재택 치료(산소, 인공호흡, 인공영양)를 하는 MedicAir의 창고에 P800 15대가 선반을 작업자에게 가져오는 shelf-to-person 방식을 쓰고, 피킹 스테이션 3개, 하루 600건 출하(환자 10만 명 이상), 스테이션당 동시 주문 90·작업 30, 시간당 최대 130 주문라인(피크 200). (분야: 의료기기·재택의료 물류)",
+   "figure": "15 / 3 / 600 / 130-200",
+   "unit": "대 / 스테이션 / 출하/일 / 라인/시간",
+   "evidence_type": "주장",
+   "source_name": "Geek+ 사례 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.geekplus.com/case-studies/geek-and-medicair-revolutionize-life-saving-operations-with-robotics",
+   "location": "본문",
+   "source_date": "2025-06",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "국가 미표기(로고 링크 medicair.it, 이탈리아)"
+  },
+  {
+   "ref": "e9",
+   "item": "TE-O08",
+   "summary": "Geek+ 사례(2020-06-29): 중국 최대 의약품 유통사 Sinopharm 물류의 1,500㎡ 창고에 Geek+ GTP 피킹 시스템, 선반 399개, 작업대 10개(광 지시 피킹)를 적용해 피킹 효율이 1인 시간당 30~40라인에서 80~120라인으로 늘었다고 소개. 로봇 대수 미표기. (분야: 의약품 유통)",
+   "figure": "1,500 / 399 / 10 / 80-120",
+   "unit": "㎡ / 선반 / 작업대 / 라인/시간/인",
+   "evidence_type": "주장",
+   "source_name": "Geek+ 사례 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.geekplus.com/case-studies/how-did-sinopharm-logistics-break-through-its-efficiency-bottleneck",
+   "location": "본문",
+   "source_date": "2020-06",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e10",
+   "item": "TE-O08",
+   "summary": "Geek+의 Health & Pharma 사례 목록에는 10건(Dr.Max 약국 체인 P40·P800·P500·RoboShuttle, Yifeng Pharma P800, MedicAir P800, Jointown P800, Sinopharm P800, 익명 제약사 RoboShuttle)이 있고 병원 사례로 명시된 것은 없다. (분야: 약국·의약품 유통)",
+   "figure": "10",
+   "unit": "건",
+   "evidence_type": "사실",
+   "source_name": "Geek+ 사례 목록",
+   "source_type": "기업 자료",
+   "url": "https://www.geekplus.com/case-studies/tag/health-pharma",
+   "location": "Health & Pharma 태그 목록",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "병원 쪽 사례 없음"
+  },
+  {
+   "ref": "e11",
+   "item": "TE-O08",
+   "summary": "샤프 AGV 사례: 鍋清グローリー 가니에 공장(아이치)이 2023-10 그리드형 반송 로봇(AGV) 3대와 수직 반송기 1대로 2층형 창고를 구성, AGV가 보관 선반을 피킹 작업자 스테이션으로 가져오는 GTP 방식. 효과는 재고조사 감소·발주 누락 방지로 정성 서술. (분야: 제조)",
+   "figure": "3 / 1",
+   "unit": "대 / 수직반송기",
+   "evidence_type": "주장",
+   "source_name": "SHARP 도입 사례",
+   "source_type": "기업 자료",
+   "url": "https://jp.sharp/business/case/agv/agv_detail_10.html",
+   "location": "사례 본문",
+   "source_date": "2023-10",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "선반 수·면적 미표기"
+  },
+  {
+   "ref": "e12",
+   "item": "TE-O08",
+   "summary": "히타치 사례: MonotaRO(산업용 간접자재 통판)가 2022-04 본격 가동한 이나가와 DC 재고 구역에서 층마다 선반 5,000개, 선반 반송 로봇 Racrew 400대 이상이 가동. 효과는 인원 감소·재고 품목 확대·리드타임 단축으로 정성 서술. (분야: 이커머스 풀필먼트)",
+   "figure": "400+ / 5,000",
+   "unit": "대 / 선반(층당)",
+   "evidence_type": "주장",
+   "source_name": "Hitachi 물류센터 사례",
+   "source_type": "기업 자료",
+   "url": "https://www.hitachi.co.jp/products/infrastructure/product_site/logistics_center/case/case-1.html",
+   "location": "case 1",
+   "source_date": "2022-04",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e13",
+   "item": "TE-D05",
+   "summary": "StoreMoreStore 판매 페이지: '멸균 보관 SPD 수술 세트용 수직 캐러셀'(이미지 파일명상 Kardex Remstar Megamat 350) 폭 121.1in·깊이 65.8in·높이 119.5in, 무게 6,082lbs, 캐리어 14개(피치 12in), 캐리어당 최대 772lbs, 가격 $106,915.03(정가 표시 $133,421.59). 장비만 포함, 운송·설치 별도. (분야: 병원 멸균물품)",
+   "figure": "106,915.03 / 14 / 772",
+   "unit": "USD / 캐리어 / lbs",
+   "evidence_type": "사실",
+   "source_name": "StoreMoreStore",
+   "source_type": "조달·가격 데이터",
+   "url": "https://storemorestore.com/vertical-carousel-storage-system-for-healthcare-and-sterile-storage-high-capacity/",
+   "location": "제품 페이지 사양·가격",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "제조사명 본문 미표기"
+  },
+  {
+   "ref": "e14",
+   "item": "TE-D05",
+   "summary": "VUMC Reporter(2008-08-15): 밴더빌트대학병원 중앙약국이 2007년 MedCarousel 자동 약품 반출 장치 3대(각 깊이 5ft·폭 11ft·높이 9ft)를 설치, 1년 가동 후 최근 6개월간 재고 감축 60만 달러, 장치 수용 공사비 약 100만 달러. (분야: 병원 약제부)",
+   "figure": "3 / 600,000 / 1,000,000",
+   "unit": "대 / USD / USD",
+   "evidence_type": "주장",
+   "source_name": "VUMC Reporter",
+   "source_type": "언론",
+   "url": "https://news.vumc.org/reporter-archive/automation-drives-central-pharmacys-efficiency/",
+   "location": "본문",
+   "source_date": "2008-08",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "병원 소식지. 운영 지속 여부 미확인"
+  },
+  {
+   "ref": "e15",
+   "item": "TE-D05",
+   "summary": "Kardex 블로그(2022-08-30): 수직 캐러셀은 높이 7ft 남짓~32ft, 바닥 폭 6~14ft·깊이 4~5ft, 캐리어 폭 49~144in, 캐리어당 최대 1,430lb. 수평 캐러셀은 최대 높이 13.5ft(2·3단 적층 가능), 길이 19~153ft, 캐리어당 최대 2,000lb, 저장 ft³당 가장 싼 방식이라고 설명. 2×2 포드 배치로 작업자 보행이 48ft에서 24ft로 준다고 함. (분야: 제조·유통)",
+   "figure": "7-32 / 1,430 / 13.5 / 2,000",
+   "unit": "ft / lb/캐리어 / ft / lb/캐리어",
+   "evidence_type": "주장",
+   "source_name": "Kardex 블로그",
+   "source_type": "기업 자료",
+   "url": "https://www.kardex.com/en-us/blog/vertical-vs-horizontal-carousels",
+   "location": "본문",
+   "source_date": "2022-08",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "처리량 수치 없음"
+  },
+  {
+   "ref": "e16",
+   "item": "TE-D05",
+   "summary": "DocShipper 용어집(2026-04-06): 수직 캐러셀 초기 투자 75,000~150,000달러(높이·용량에 따라), 수평 캐러셀 대당 50,000~100,000달러, 시간당 피킹 수평 250~350·수직 300~400, 제약 사례에서 작업자당 시간당 95→340라인이라고 적음. (분야: 공통)",
+   "figure": "75,000-150,000 / 50,000-100,000",
+   "unit": "USD",
+   "evidence_type": "추정",
+   "source_name": "DocShipper",
+   "source_type": "기업 자료",
+   "url": "https://docshipper.com/glossary/carousel-storage-definition-logistics/",
+   "location": "가격·비교표",
+   "source_date": "2026-04",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "근거 출처 표기 없음. 포워더의 해설 글"
+  },
+  {
+   "ref": "e17",
+   "item": "TE-D05",
+   "summary": "Cisco-Eagle 블로그(2012) 검색 요약: 수평 캐러셀 2~4대 포드는 시간당 최대 400라인, 수직 장치는 대당 약 75라인·2~3대 포드 125라인. (분야: 공통)",
+   "figure": "400 / 75 / 125",
+   "unit": "라인/시간",
+   "evidence_type": "주장",
+   "source_name": "Cisco-Eagle 블로그",
+   "source_type": "기업 자료",
+   "url": "https://www.cisco-eagle.com/blog/?p=2003",
+   "location": "",
+   "source_date": "2012",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "URL을 열면 블로그 목록이 나와 원문 미확인"
+  },
+  {
+   "ref": "e18",
+   "item": "TE-D06",
+   "summary": "Kardex 병원 부문 페이지: Kardex Shuttle VLM을 수술실 재보충, 약제 재고, 간호단위 물품 요청에 쓰는 용도로 소개하고, 사례로 Karlstad Hospital(피킹 효율 향상·공간 절약)과 Shanghai Hospital(클린룸 대응 방식으로 수술 도구 멸균물품 취급)을 든다. 자동 보관으로 바닥 면적을 최대 85% 줄일 수 있다고 주장. (분야: 병원)",
+   "figure": "85",
+   "unit": "% (면적 감소, 최대)",
+   "evidence_type": "주장",
+   "source_name": "Kardex Hospitals 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.kardex.com/en-us/industry-segments/hospitals",
+   "location": "Hospitals 산업 페이지",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "사례 대수·시점 미표기. B4 e33(Kardex 병원 부문 목록)과 관련"
+  },
+  {
+   "ref": "e19",
+   "item": "TE-D06",
+   "summary": "Bradford Systems(Modula 판매사) 멸균물품 수직 보관 페이지: Modula LIFT 높이 10~46ft(순적재 최대 132,486lbs), Sintes1 8~23ft, Modula Cube 높이 107.5in(낮은 천장용). 트레이당 최대 2,000lbs, 바닥 면적 최대 90% 절감 주장. Innomed(수술기구) 사례는 308 sq ft 바닥에 1,659 ft³ 저장, VLM 1대당 수술기구 약 2,400개. (분야: 병원 멸균물품·의료기기)",
+   "figure": "10-46 / 107.5 / 2,000 / 2,400",
+   "unit": "ft / in / lbs/트레이 / 기구/대",
+   "evidence_type": "주장",
+   "source_name": "Bradford Systems",
+   "source_type": "기업 자료",
+   "url": "https://bradfordsystems.com/healthcare/vertical-sterile-supply/",
+   "location": "제품·사례 섹션",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "가격·처리량 미표기. Innomed는 수술기구 제조·공급사로 보임"
+  },
+  {
+   "ref": "e20",
+   "item": "TE-D06",
+   "summary": "SSI SCHAEFER(영국 사이트): 일반 용도의 LOGIMAT 수직 리프트 모듈 가격은 설치 포함 £40,000~£75,000이며, 가격은 폭·높이, 트레이 수, 적재 능력, 옵션에 주로 좌우된다고 안내. (분야: 공통)",
+   "figure": "40,000-75,000",
+   "unit": "GBP(설치 포함)",
+   "evidence_type": "사실",
+   "source_name": "SSI SCHAEFER",
+   "source_type": "기업 자료",
+   "url": "https://www.ssi-schaefer.com/en-gb/products/storage/semi-automated-storage/vertical-lift-module-ssi-logimat/how-much-does-an-ssi-logimat-vertical-lift-module-cost--1142068",
+   "location": "가격 FAQ",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "검색 결과 요약에서는 다른 지역판이 35,000~65,000유로로 표기됨(미열람)"
+  },
+  {
+   "ref": "e21",
+   "item": "TE-D06",
+   "summary": "MH-USA(Vidir 판매사) 가격 안내표: VLM $40,000~$200,000+, 수직 캐러셀 종류별로 팬형 $15,000~$60,000+, 선반형 $15,000~$75,000+, 와이어형 $20,000~$80,000+, 타이어형 $25,000~$150,000+. 구성·높이·용량·설치 조건에 따라 다름. (분야: 공통)",
+   "figure": "40,000-200,000+ / 15,000-75,000+",
+   "unit": "USD",
+   "evidence_type": "주장",
+   "source_name": "MH-USA",
+   "source_type": "기업 자료",
+   "url": "https://mh-usa.com/vidir-vertical-storage-solutions/vertical-storage-cost-pricing-guide/",
+   "location": "가격표",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "TE-D05(캐러셀)에도 해당. 작성일 미표기"
+  },
+  {
+   "ref": "e22",
+   "item": "TE-D06",
+   "summary": "검색 요약: DirectIndustry의 Hänel 제품 목록은 한 병원이 새 멸균물품 보관 센터에 Hänel Lean-Lift 2대를 설치해 3개 층에서 접근하게 했고, 건물 내 기압 차 때문에 모든 접근구에 에어록을 달았다고 설명. (분야: 병원 멸균물품)",
+   "figure": "2 / 3",
+   "unit": "대 / 층",
+   "evidence_type": "주장",
+   "source_name": "DirectIndustry (Hänel)",
+   "source_type": "기업 자료",
+   "url": "https://directindustry.com/prod/hanel-systems/product-68743-2431239.html",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "원문 403으로 미열람. 병원명 미확인"
+  },
+  {
+   "ref": "e23",
+   "item": "TE-D07",
+   "summary": "CJ뉴스룸(2023-05-31): CJ올리브네트웍스가 양산부산대학교병원 병동 뒤 5,400㎡(공용 포함) 스마트 물류센터를 EPC 방식으로 맡아 2023-06 착수 예정. 의약품 11만 패키지 이상 보관 의약품 자동창고, 수술재료·의료소모품용 3D 큐브형 자동창고, 린넨 입출고 자동화, 병원 시스템 연동 물류관리 시스템을 포함. 큐브형 창고의 빈·로봇 수와 제품명은 미기재. (분야: 병원)",
+   "figure": "5,400 / 110,000+",
+   "unit": "㎡ / 패키지",
+   "evidence_type": "주장",
+   "source_name": "CJ뉴스룸",
+   "source_type": "기업 자료",
+   "url": "https://cjnews.cj.net/cj-%ec%98%ac%eb%a6%ac%eb%b8%8c%eb%84%a4%ed%8a%b8%ec%9b%8d%ec%8a%a4-%ec%96%91%ec%82%b0%eb%b6%80%ec%82%b0%eb%8c%80%ed%95%99%ea%b5%90%eb%b3%91%ec%9b%90-%ec%8a%a4%eb%a7%88%ed%8a%b8-%eb%ac%bc%eb%a5%98/",
+   "location": "보도자료 본문",
+   "source_date": "2023-05",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "같은 사업 보도 B4:e14(ITWorld). 완공·가동 여부 미확인"
+  },
+  {
+   "ref": "e24",
+   "item": "TE-D07",
+   "summary": "AutoStore 사례(2025-11-03 게시): 호주 빅토리아주 Warrnambool의 South West Healthcare 지역 물류배송센터(RLDC)가 2023년 신축으로 AutoStore를 가동, R5 로봇 10대, 빈 6,500개, CarouselPort 3개, Dematic 구축, Oracle WMS·ColbyRACK 연동. 린넨·의료물품을 지역 병원 13곳(다른 곳에선 14개 시설)에 공급하며 재고 보유가 1주에서 6~8주로(500%) 늘었다고 주장. (분야: 병원 지역 물류센터)",
+   "figure": "10 / 6,500 / 3 / 500",
+   "unit": "대 / 빈 / 포트 / %",
+   "evidence_type": "주장",
+   "source_name": "AutoStore 사례 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.autostoresystem.com/cases/inventory-capacity-increase-medical-logistics-centre?hsLang=en",
+   "location": "Solution, AutoStore's Impact",
+   "source_date": "2025-11",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "공급 병원 수 페이지 내 13/14로 다름"
+  },
+  {
+   "ref": "e25",
+   "item": "TE-D07",
+   "summary": "AutoStore 사례(2026-07-09): 국내 병원·의원·약국에 의약품·의료기기를 공급하고 제약사 3PL을 하는 JC Healthcare가 Asetec과 AutoStore를 구축, 로봇 27대, 작업대 6개, 빈 14,000개, 보관 면적 약 1,200㎡→약 390㎡(68% 감소), 하루 약 7,000 주문라인(피크 유지), 기존 ERP·WMS 연동, 빈 위치 표시·음성 안내 사용. 가동 시점 미표기. (분야: 의약품·의료기기 유통)",
+   "figure": "27 / 6 / 14,000 / 390 / 7,000",
+   "unit": "대 / 포트 / 빈 / ㎡ / 라인/일",
+   "evidence_type": "주장",
+   "source_name": "AutoStore 사례 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.autostoresystem.com/cases/building-a-scalable-pharmaceutical-supply-chain-with-autostore?hsLang=en",
+   "location": "본문",
+   "source_date": "2026-07",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "한국 사례. 지오영(B6:e26) 외 국내 의약품 유통 AutoStore 사례"
+  },
+  {
+   "ref": "e26",
+   "item": "TE-D07",
+   "summary": "AutoStore 사례(2026-07-27): 일본 의료·간호용품 제조·공급사 Osaki Medical(1936년 창업)의 중부일본 물류센터에 R5 로봇 34대, 빈 24,158개, CarouselPort 9개, 그리드 약 19m×41m·14단, 입고 계획 능력 시간당 1,170빈. GS1-128 바코드로 유효기한 추적, 낱개 재고의 98% 이상을 AutoStore에 보관, 저장 효율 6배·생산성 4배 주장. 파트너 오카무라. (분야: 의료용품 제조·유통)",
+   "figure": "34 / 24,158 / 9 / 1,170",
+   "unit": "대 / 빈 / 포트 / 빈/시간",
+   "evidence_type": "주장",
+   "source_name": "AutoStore 사례 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.autostoresystem.com/cases/osaki-medical-improves-traceability-and-supply-stability-with-autostore?hsLang=en",
+   "location": "본문",
+   "source_date": "2026-07",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "설치 연도 미표기"
+  },
+  {
+   "ref": "e27",
+   "item": "TE-D07",
+   "summary": "AutoStore 헬스케어 페이지의 사례 9건: Osaki Medical(일본), JC Healthcare(한국), The Stevens Company(캐나다), SK Pharma(독일, 온도 관리 시스템 2개, 작업대당 시간당 최대 600빈), South West Healthcare(호주), Aster Pharmacy(UAE, 시간당 3,000+ 주문라인), Medline(미국, AutoStore 시스템 20개), Apotea(스웨덴 온라인 약국). 병원 자체 설치 사례는 없음. (분야: 의료 유통·약국)",
+   "figure": "9 / 600 / 3,000+ / 20",
+   "unit": "건 / 빈/시간/포트 / 라인/시간 / 시스템",
+   "evidence_type": "주장",
+   "source_name": "AutoStore Healthcare 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.autostoresystem.com/industries/healthcare",
+   "location": "Cases 목록",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "병원 내부 설치 사례 미발견"
+  },
+  {
+   "ref": "e28",
+   "item": "TE-D07",
+   "summary": "검색 요약(Robotics 24/7 등): Medline은 2013년 Swisslog와 미국 첫 AutoStore를 도입했고, 일리노이 Libertyville DC(60만 sq ft)는 로봇 47대가 토트 27,570개·저장 위치 37,750개를 다루며 하루 최대 12,500 낱개 라인을 처리. Grayslake 신시설은 1억 4천만 달러 투자, GTP 작업대 13개, 온도 관리 그리드. 전 네트워크에서 약 1,500대 사용. (분야: 의료용품 유통)",
+   "figure": "47 / 27,570 / 12,500 / 1,500",
+   "unit": "대 / 토트 / 라인/일 / 대",
+   "evidence_type": "주장",
+   "source_name": "Robotics 24/7",
+   "source_type": "언론",
+   "url": "https://www.robotics247.com/article/medline_builds_on_success_with_mobile_robots",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "원문 미열람"
+  },
+  {
+   "ref": "e29",
+   "item": "TE-D07",
+   "summary": "Element Logic(AutoStore 통합사): 가장 작은 구성 중 하나가 빈 약 1,500개·로봇 3대·작업대 2개, 독일 Greendonkey는 빈 2,300개 미만·로봇 6대·캐러셀 포트 3개, 노르웨이 Jotron은 빈 1,500여 개(소형 선반 대비 면적 4~5배 절감), Viktoria는 빈 3,200개(인쇄소 옆 옛 정비소에 설치). 투자 회수 기간은 1년 미만~약 6년이라고 소개. (분야: 이커머스·제조·소매)",
+   "figure": "1,500 / 3 / 2 / 2,300 / 6",
+   "unit": "빈 / 대 / 포트 / 빈 / 대",
+   "evidence_type": "주장",
+   "source_name": "Element Logic",
+   "source_type": "기업 자료",
+   "url": "https://www.elementlogic.net/uk/?p=1481",
+   "location": "본문",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "작성일 미표기"
+  },
+  {
+   "ref": "e30",
+   "item": "TE-D07",
+   "summary": "AutoStore 보도자료(2023-01-10, 북미 출시): Pio는 중소기업 대상이며 소매업체가 피킹한 품목당 요금을 내고, 로봇·포트·소프트웨어는 Pio가 소유·유지하고 사용자는 빈과 그리드 프레임만 구매한다고 설명. 공간 활용 4배, 피킹·포장 최대 5배 빠름 주장. (분야: 이커머스·소매)",
+   "figure": "4 / 5",
+   "unit": "배",
+   "evidence_type": "주장",
+   "source_name": "Yahoo Finance UK(보도자료 전재)",
+   "source_type": "기업 자료",
+   "url": "https://uk.finance.yahoo.com/news/autostore-launches-pio-best-class-150200468.html",
+   "location": "보도자료 본문",
+   "source_date": "2023-01",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "B7:e11(월 구독 4,996달러~)·B7:e12(초기 85,999달러~)와 과금 방식 설명이 다름(출시 시점 차이)"
+  },
+  {
+   "ref": "e31",
+   "item": "TE-F08",
+   "summary": "Mecalux 고성능 피킹 스테이션: 1인·1스테이션 시간당 최대 1,000 피킹, 상단에 원천 토트가 오고 하단 주문 토트에 넣으며 최대 6개 주문을 동시 처리, 토트 최대 50kg, 작업자가 발판 높이 조절, 라이트 커튼·안전 경계, pick/put-to-light 선택, 화면으로 Easy WMS 지시, 피킹 후 토트를 AS/RS로 자동 반송, 컨베이어 최대 40m/min. (분야: 공통)",
+   "figure": "1,000 / 6 / 50",
+   "unit": "피킹/시간 / 주문 / kg",
+   "evidence_type": "주장",
+   "source_name": "Mecalux",
+   "source_type": "기업 자료",
+   "url": "https://mecalux.com/warehouse-automation/pick-station",
+   "location": "제품 페이지",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e32",
+   "item": "TE-F08",
+   "summary": "Swisslog 블로그(2024-09-19): GTP 작업대는 작업대의 열린 주문 수 N에 맞춘 1-to-N 설계(2-to-N, N-to-N로 확장)가 기본이고, 풋월 위·아래 조명(put-to-light)으로 주문 위치를 지시한다. 원천 빈 위치가 나쁘면 허리를 굽히게 되고 화면이 너무 높으면 고개를 젖히게 되므로 위치를 설계해야 하며, 화면에는 필요한 정보만, 상품 사진을 띄우면 속도·정확도가 오른다고 설명. GTP로 작업자 생산성 3~5배 주장. (분야: 이커머스·옴니채널 유통)",
+   "figure": "3-5",
+   "unit": "배",
+   "evidence_type": "주장",
+   "source_name": "Swisslog 블로그",
+   "source_type": "기업 자료",
+   "url": "https://www.swisslog.com/en-us/blog/g2p-workstation-design-for-omnichannel-distribution",
+   "location": "본문",
+   "source_date": "2024-09",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "수치 사양 없음"
+  },
+  {
+   "ref": "e33",
+   "item": "TE-F08",
+   "summary": "검색 요약: SSI SCHAEFER Advanced Pick Station 1단형은 주문 토트 4개(2~6 가능)에 병렬 피킹하며 시간당 800 피킹, pick-by-light와 라이트 그리드로 투입 위치 감시. TGW PickCenter One은 최대 1,000 피킹/시간(작업자가 짧게만 유지), 지속 600 피킹/시간. MMH 기사에서 Shimano는 작업대당 200~350 피킹/시간으로 설계됐고 일부 작업자가 500까지 냈다고 함. (분야: 공통)",
+   "figure": "800 / 1,000 / 600 / 200-350",
+   "unit": "피킹/시간",
+   "evidence_type": "주장",
+   "source_name": "SSI SCHAEFER, TGW, MMH",
+   "source_type": "기업 자료",
+   "url": "https://ssi-schaefer.com/en-de/products/picking-handling/semi-automated-picking/advanced-pick-station-3624",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "TGW 제품시트 URL은 404, MMH Shimano 기사 미열람"
+  },
+  {
+   "ref": "e34",
+   "item": "TE-F08",
+   "summary": "Swisslog Healthcare BoxPicker 사양서(BPS-200, 2021): 약제부용 자동 보관(상온·냉장·이중온도·저높이형), 최소 2모듈(이중온도 3모듈), 최소 시스템 길이 3,525mm(상온), 모듈 폭 1,230mm·깊이 1,602mm·높이 2,991mm(저높이형 2,361mm), 빈 상태 최소 시스템 1,384kg, 최소 시스템 박스 436개(모듈당 240, 작업대 모듈 196), 박스 내부 349×178×77mm·최대 3kg, 시간당 최대 220회 동작, 480V 3상, 압축공기 120psi, 소음 70dBA 미만, 출입 제한·스캔 입출고 검증, 클린룸 직접 연결 가능. (분야: 병원 약제부)",
+   "figure": "3,525 / 436 / 220 / 2,991",
+   "unit": "mm / 박스 / 동작/시간 / mm",
+   "evidence_type": "주장",
+   "source_name": "Swisslog Healthcare BoxPicker 사양서",
+   "source_type": "기업 자료",
+   "url": "https://www.swisslog-healthcare.com/-/media/swisslog-healthcare/documents/products-and-services/pharmacy-automation/boxpicker/bps-200-boxpicker-specification.pdf",
+   "location": "2쪽 사양표",
+   "source_date": "2021-04",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "작업대 모듈이 저장 장치에 내장된 GTP형 약품 보관 장치. TE-D06(VLM)과도 관련"
+  },
+  {
+   "ref": "e35",
+   "item": "TE-F08",
+   "summary": "HFM Magazine(2024-03-27): Northwell Health 소속 202병상 Cohen Children's Medical Center(뉴욕 퀸즈)가 5모듈·작업자 스테이션 3개·10ft 이중온도 BoxPicker를 도입해 피킹 오류 50% 이상 감소, 시간 30% 이상 절감, 설치 후 첫 재고 점검에서 보유 재고 금액 30% 감소, 위성 보관처 재고를 보안 구역 한 곳으로 모았다고 보도. 비용 수치 없음. (분야: 병원 약제부)",
+   "figure": "202 / 5 / 3 / 50 / 30",
+   "unit": "병상 / 모듈 / 스테이션 / % / %",
+   "evidence_type": "주장",
+   "source_name": "HFM Magazine",
+   "source_type": "언론",
+   "url": "https://www.hfmmagazine.com/articles/4953-automation-improves-med-distribution",
+   "location": "Field Report 본문",
+   "source_date": "2024-03",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "Swisslog 사례 PDF(BPS-301)는 텍스트 추출 실패"
+  },
+  {
+   "ref": "e36",
+   "item": "TE-O08",
+   "summary": "테크42(2022-01-11): CJ대한통운 군포 물류센터 10,000㎡ 중 8,300㎡를 Geek+ AMR 128대가 맡아 재고 선반을 피킹 스테이션으로 옮기는 GTP 방식으로 하루 3만 건 주문을 처리. (분야: 이커머스 풀필먼트)",
+   "figure": "128 / 8,300 / 30,000",
+   "unit": "대 / ㎡ / 건/일",
+   "evidence_type": "주장",
+   "source_name": "테크42",
+   "source_type": "언론",
+   "url": "https://www.tech42.co.kr/?p=37616",
+   "location": "본문",
+   "source_date": "2022-01",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "로봇 모델명 미표기"
+  },
+  {
+   "ref": "e37",
+   "item": "TE-O08",
+   "summary": "바이라인네트워크(2021-09-17): Geek+ AMR 판매의 약 80%가 GTP 피킹 로봇(P500·P800, P800 최대 적재 약 1,000kg)이며, 국내 진행 AMR 프로젝트 12개가 모두 GTP 피킹 로봇 기반, 유럽 SPA 브랜드 센터에 P 시리즈 약 500대, 누적 2만 대 이상 판매라고 소개. 해외 고객으로 일본 나이키, 호주 eStore Logistics, 디즈니, 월마트, 도요타, DHL 언급. (분야: 이커머스·리테일)",
+   "figure": "80 / 1,000 / 12 / 20,000+",
+   "unit": "% / kg / 프로젝트 / 대",
+   "evidence_type": "주장",
+   "source_name": "바이라인네트워크",
+   "source_type": "언론",
+   "url": "https://byline.network/2021/09/17-154",
+   "location": "본문",
+   "source_date": "2021-09",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "가격 언급 없음"
+  },
+  {
+   "ref": "e38",
+   "item": "TE-O08",
+   "summary": "유니콘팩토리(2024-03-19): 국내 스타트업 플로틱이 포스코DX와 물류센터 입출고 자동화 로봇 업무협약을 맺었고, 로봇 관제 플랫폼을 자체 WMS와 통합할 수 있으며 수작업 대비 작업 효율 약 3배, 작업자 불필요 이동 70% 이상 감소를 주장. 투자사로 네이버 D2SF, 카카오벤처스, 현대차그룹 제로원, KDB산업은행 등. (분야: 물류센터)",
+   "figure": "3 / 70",
+   "unit": "배 / %",
+   "evidence_type": "주장",
+   "source_name": "유니콘팩토리",
+   "source_type": "언론",
+   "url": "https://www.unicornfactory.co.kr/article/2024031816184449107",
+   "location": "본문",
+   "source_date": "2024-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "로봇 형태(선반 운반 여부)·고객 미표기. 회사 사이트(floatic.io)는 네트워크 차단으로 미열람"
+  },
+  {
+   "ref": "e39",
+   "item": "TE-O07",
+   "summary": "산업일보(2025-04-30): 엑소텍 코리아는 랙을 타고 올라가 토트를 운반·적재하는 모바일 로봇 AS/RS 기반 GTP 시스템(로봇, 랙, 스테이션, 소프트웨어)을 국내에 소개. 도입처·대수·가격 미표기. (분야: 물류센터 공통)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "산업일보",
+   "source_type": "언론",
+   "url": "https://kidd.co.kr/news/241416",
+   "location": "본문",
+   "source_date": "2025-04",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e40",
+   "item": "TE-O08",
+   "summary": "Geek+ 헬스케어·제약 산업 페이지: 전 세계 4만 대 이상 배치, 40여 개국, 통상 ROI 2년 미만 주장. 용도로 '병원 공급실·장비 창고', '병원 공급 허브', 병원 수요와 이커머스·약국 재보충을 한 배치에서 처리, GSP 추적하 냉동·냉장·상온 구역 이동을 든다. Tote-to-Person(RS Hyper)은 1,000㎡당 시간당 최대 6,000토트, 작업대 1개 최대 800토트/시간, 최대 15m 랙 등반. (분야: 병원 공급·약국·의약품 유통)",
+   "figure": "40,000+ / 6,000 / 800 / 15",
+   "unit": "대 / 토트/시간/1,000㎡ / 토트/시간 / m",
+   "evidence_type": "주장",
+   "source_name": "Geek+ Healthcare & Pharma 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.geekplus.com/industry/pharmaceutical?hsLang=en",
+   "location": "산업 페이지",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "병원 실제 설치 사례명은 없음. TE-O07에도 관련"
+  },
+  {
+   "ref": "e41",
+   "item": "TE-O08",
+   "summary": "Geek+ 사례(2025-06-25): 루마니아 약국 체인 Dr.Max 부쿠레슈티 창고에 GTP AMR 약 100대, SKU 25,000개 이상, 주문 정확도 99% 이상. 같은 고객의 다른 Geek+ 사례는 RoboShuttle 토트형(tote-to-person)도 소개. (분야: 약국 체인 이커머스)",
+   "figure": "~100 / 25,000+",
+   "unit": "대 / SKU",
+   "evidence_type": "주장",
+   "source_name": "Geek+ 사례 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.geekplus.com/case-studies/geek-and-dr.max-streamline-e-commerce-operations-with-robotics",
+   "location": "본문",
+   "source_date": "2025-06",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e42",
+   "item": "TE-O07",
+   "summary": "Brightpick 사례(2025-05-03 게시, 2026 내용 포함): 유럽 약국 체인 Dr. Max가 프라하 물류센터에서 느린 회전 SKU의 피킹·보관을 Autopicker로 자동화, 2023년 말 9대에서 2025~2026년 21대를 더해 30대, SKU 8,000개, 하루 20,000개 피킹, 피킹 인력 교대당 15명→0.5명(95% 감소), 같은 면적에서 처리량·보관 용량 40% 증가, 전국 약국과 병원을 보충한다고 주장. (분야: 약국·병원 보충 물류)",
+   "figure": "30 / 8,000 / 20,000 / 95",
+   "unit": "대 / SKU / 개/일 / %",
+   "evidence_type": "주장",
+   "source_name": "Brightpick 사례 페이지",
+   "source_type": "기업 자료",
+   "url": "https://brightpick.ai/resources/dr-max",
+   "location": "본문",
+   "source_date": "2025-05",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "검색 요약상 다른 자료는 19대·8대 등으로 대수가 다름. 게시일과 내용 시점이 어긋남"
+  },
+  {
+   "ref": "e43",
+   "item": "TE-O07",
+   "summary": "Robotics & Automation News(2026-08-18): Brightpick이 Dr. Max 그룹에 Autopicker 44대(Viapharma 오스트라바 22, Dr. Max 브라티슬라바 22)를 추가해 그룹 전체 74대가 되며, 2026년 하반기 완료 예정. 오스트라바 센터는 약국과 병원의 재고 보충·피킹을 맡는다. 프라하는 9대→30대. (분야: 약국·병원 보충 물류)",
+   "figure": "44 / 74 / 30",
+   "unit": "대",
+   "evidence_type": "주장",
+   "source_name": "Robotics & Automation News",
+   "source_type": "언론",
+   "url": "https://roboticsandautomationnews.com/2026/08/18/warehouse-robotics-company-brightpick-expands-partnership-with-dr-max-group/104241/",
+   "location": "본문",
+   "source_date": "2026-08",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e44",
+   "item": "TE-O07",
+   "summary": "Brightpick 의료 페이지: 의료 유통사용 다목적 로봇으로 보충·주문 피킹·버퍼·출고 정리를 자동화, RaaS 로봇당 월 2,190달러부터(일반 구매도 가능), SKU·배치별 추적과 특정 배치 격리·회수, FEFO/FIFO/LIFO 피킹, 비상시 수동 접근 가능. 이름이 공개된 의료 유통사는 Dr. Max뿐. (분야: 의료 유통)",
+   "figure": "2,190",
+   "unit": "USD/대/월",
+   "evidence_type": "주장",
+   "source_name": "Brightpick Medical 페이지",
+   "source_type": "기업 자료",
+   "url": "https://brightpick.ai/medical",
+   "location": "페이지 본문",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "가격은 B7:e14와 같은 수준. 최소 구성 미표기"
+  },
+  {
+   "ref": "e45",
+   "item": "TE-O08",
+   "summary": "히타치 사례: 의료기관에 소모품을 공급하는 小西医療器(코니시의료기)의 오사카 솔루션센터가 2021-06 간사이 거점으로 본격 가동, 멀티벤더 자동화 설비와 WCS, 자동창고, 피킹용 선반 반송 로봇 Racrew를 써서 보관 효율·피킹 효율이 약 2배(자동창고 미사용·수작업 피킹 기존 창고 대비 상정 비교)라고 소개. 대수·면적 미표기. (분야: 의료재료 유통·병원 공급)",
+   "figure": "2",
+   "unit": "배",
+   "evidence_type": "주장",
+   "source_name": "Hitachi 물류센터 사례",
+   "source_type": "기업 자료",
+   "url": "https://www.hitachi.co.jp/products/infrastructure/product_site/logistics_center/case/case-3.html",
+   "location": "case 3",
+   "source_date": "2021-06",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e46",
+   "item": "TE-F08",
+   "summary": "약사일보(2024-07-31): 第二大阪けいさつ病院 조제실에 약품 자동 입출고 로봇 BD Rowa Vmax가 2024-03 도입(병원 도입은 일본 첫 사례로 보도). 폭 약 1.6m·높이 약 2.5m·깊이 약 10m, 통합 후 100정 환산 상시 7,000~8,000박스, 최대 1만 박스 수납 상정. 입고 때 GS1 코드로 사용기한·로트 기록, 선입선출 출고, 회수 시 로트 판별, 보조원이 조작하도록 규칙 정비. 비용 미기재. (분야: 병원 약제부)",
+   "figure": "1.6×2.5×10 / 7,000-8,000 / 10,000",
+   "unit": "m / 박스 / 박스",
+   "evidence_type": "주장",
+   "source_name": "薬事日報",
+   "source_type": "언론",
+   "url": "https://www.yakuji.co.jp/entry112080.html",
+   "location": "기획 기사 본문",
+   "source_date": "2024-07",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "VLM과 다른 방식(그리퍼형 약품 자동 보관·반출)이나 사람에게 약이 오는 출고구 구조로 TE-D06에도 관련"
+  },
+  {
+   "ref": "e47",
+   "item": "TE-D05",
+   "summary": "Omnicell Pharmacy Carousel 제품 페이지: 수직 저장·반출 방식으로 약품을 더 작은 면적에 모으고, 모듈형으로 약국 공간에 맞추며, 반출 시 디지털 피킹 안내, Central Pharmacy Manager 소프트웨어와 연동. 수치 사양·고객 수치 없음. (분야: 병원 약제부)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Omnicell",
+   "source_type": "기업 자료",
+   "url": "https://www.omnicell.com/products/pharmacy-carousel",
+   "location": "제품 페이지",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "B7:e29(llms.txt)와 같은 제품"
+  },
+  {
+   "ref": "e48",
+   "item": "TE-D06",
+   "summary": "Kardex VLM 가격 가이드(2025-12-11): 표준 VLM 기준가 약 95,000달러, 시작점으로 수직 1ft당 약 6,000~8,000달러. 본문은 투자 회수 '12개월 미만', FAQ는 '18개월 미만'으로 다르게 적음. 반복성 긴장 손상을 줄이려 약 30만 달러를 자동화에 쓴 고객 예 언급. 설치·유지보수 금액 미표기(정비 연 2회). (분야: 공통)",
+   "figure": "95,000 / 6,000-8,000",
+   "unit": "USD / USD/수직ft",
+   "evidence_type": "주장",
+   "source_name": "Kardex 블로그",
+   "source_type": "기업 자료",
+   "url": "https://www.kardex.com/en-us/blog/how-much-does-a-vertical-lift-module-cost",
+   "location": "Introduction, FAQ",
+   "source_date": "2025-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "같은 글 안에서 회수 기간이 다름"
+  },
+  {
+   "ref": "e49",
+   "item": "TE-D06",
+   "summary": "산업일보(2021-01-12): 쉐퍼시스템즈(SSI SCHAEFER) 한국 측은 VLM 'SSI 로기마트'가 랙·피니언 구동으로 벨트 구동 대비 유지보수가 적고 SAP 연동이 된다고 소개. 국내 사례로 가구 기업 I사(전 지점, 반품·부품 수납), 플라스틱 사출 S사(금형 적재, WMS로 사용 기록), 3PL L사(2021-04 설치 예정, 항온항습기 동반, 고객 WMS 연동). 국내에는 경쟁사 수직 캐러셀이 먼저 들어와 VLM을 캐러셀로 아는 사람이 많다고 언급. 가격 미기재. (분야: 제조·3PL)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "산업일보",
+   "source_type": "언론",
+   "url": "https://kidd.co.kr/news/220358",
+   "location": "인터뷰 본문",
+   "source_date": "2021-01",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e50",
+   "item": "TE-D06",
+   "summary": "바이라인네트워크(2021-10-05, 일부 유료): SKU가 많고 부피가 작은 재고(산업용 부품, 도서, 화장품)를 가진 기업과 높은 랙 입출고를 부담스러워하는 가구 업체 등이 VLM을 도입하고 있다고 설명. 구체 사례·가격은 유료 구간. (분야: 제조·유통)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "의견",
+   "source_name": "바이라인네트워크",
+   "source_type": "언론",
+   "url": "https://byline.network/2021/10/5-100",
+   "location": "공개 본문",
+   "source_date": "2021-10",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "본문 일부만 공개"
+  },
+  {
+   "ref": "e51",
+   "item": "TE-D05",
+   "summary": "오카무라 사례: 의약품 도매 東邦薬品 TBC阪神에 케이스 자동창고 9기, 팔레트 자동창고 4기, 보냉품용 회전식 자동창고(로터리랙H) 3기, 출하 정렬용 로터리 소터 3기, 디팔레타이즈 로봇 4기, 방면별 분기 8, 거래처별 분기 5, 보냉품 디지털 표시기 48로케를 도입(발췌). 전 품목 로트·사용기한 관리, 바코드 검품. 치수·가격은 문의. (분야: 의약품 도매)",
+   "figure": "3 / 3 / 9 / 48",
+   "unit": "기(로터리랙) / 기(로터리소터) / 기(케이스 자동창고) / 로케",
+   "evidence_type": "주장",
+   "source_name": "오카무라 (iPROS)",
+   "source_type": "기업 자료",
+   "url": "https://pr.mono.ipros.com/okamura_logi/product/detail/2001007800/",
+   "location": "도입 사례 페이지",
+   "source_date": "",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "취재 당시 정보, 연도 미표기"
+  },
+  {
+   "ref": "e52",
+   "item": "TE-D07",
+   "summary": "LG CNS 보도자료(MODEX 2026): 랙 안을 상하좌우로 다니는 4방향 셔틀 'Mobile Shuttle'은 영하 26℃에서 24시간 운영, 최고 1.5m/s, 대당 적재 1,500kg, 2방향 방식 대비 보관 효율 30% 이상이라고 소개. 북미 LG 계열사 공장에서 수백 대 가동, Paris Baguette USA 텍사스 공장 계약. 토트·박스 취급 언급 없음. (분야: 제조·식품 냉동 물류)",
+   "figure": "-26 / 1.5 / 1,500 / 30",
+   "unit": "℃ / m/s / kg / %",
+   "evidence_type": "주장",
+   "source_name": "LG CNS 뉴스룸",
+   "source_type": "기업 자료",
+   "url": "https://www.lgcns.com/en/newsroom/press/detail.logistics-2604-2",
+   "location": "보도자료 본문",
+   "source_date": "2026-04",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "팔레트급 셔틀로 소형 큐브형과 규모가 다름. 국내 고객 미기재. 관련 D1:e22"
+  },
+  {
+   "ref": "e53",
+   "item": "TE-O07",
+   "summary": "Quicktron 홈페이지: AMR 설치 45,000대 이상, 고객 1,000곳 이상, 20여 개국, 특허 출원 600건 이상, 직원 700명 이상. 제품으로 Shelf-to-Person, Bin-to-Person, QuickBin, QuickBin Ultra, QuickCube를 나열하고 사례 분류에 Healthcare가 있음. (분야: 공통)",
+   "figure": "45,000+ / 1,000+ / 20+",
+   "unit": "대 / 고객 / 개국",
+   "evidence_type": "주장",
+   "source_name": "Quicktron",
+   "source_type": "기업 자료",
+   "url": "https://www.quicktron.com",
+   "location": "홈페이지",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "헬스케어 사례 내용은 미확인. TE-O08에도 해당"
+  },
+  {
+   "ref": "e54",
+   "item": "TE-O07",
+   "summary": "Mushiny 홈페이지: 2016년 창업, 50여 개국, 이커머스·콜드체인·의류·화장품·식품·제조 고객 500곳 이상, 제품으로 Shelf AMR, Shuttle AMR, Sortation AMR, 4-Way Shuttle, MIX Pro 고층 토트 솔루션, Totes to Person·Shelf to person 솔루션, 산업 메뉴에 Medical 항목. (분야: 공통)",
+   "figure": "500+ / 50+",
+   "unit": "고객 / 개국",
+   "evidence_type": "주장",
+   "source_name": "Mushiny",
+   "source_type": "기업 자료",
+   "url": "https://www.mushiny.com",
+   "location": "홈페이지",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "의료 사례 내용은 미확인. TE-O08에도 해당"
+  },
+  {
+   "ref": "e55",
+   "item": "TE-O08",
+   "summary": "Hikrobot 모바일 로봇 페이지는 제품군을 LMR, FMR, CMR, CTU로 나누고, 사내 물류 솔루션 기반으로 AMR, iWMS-1000, RCS-2000을 든다. 페이지에 하중·의료 사례 표기 없음. (분야: 공통)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Hikrobot",
+   "source_type": "기업 자료",
+   "url": "https://www.hikrobotics.com/en/mobilerobot",
+   "location": "제품 목록",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "세부 사양 미확인"
+  },
+  {
+   "ref": "e56",
+   "item": "TE-D06",
+   "summary": "Addverb 한국어 블로그(2024-09-05): VLM은 평행한 트레이 열 2개와 그 사이를 엘리베이터처럼 오르내리는 추출 장치로 구성되며, 최대 100ft 높이 공간을 쓰고 바닥 면적을 최대 90% 줄이며 전자 부품·의약품·공구 같은 소형 품목 보관·피킹에 쓰인다고 설명. 처리량·가격 수치 없음. (분야: 공통)",
+   "figure": "100 / 90",
+   "unit": "ft / %",
+   "evidence_type": "주장",
+   "source_name": "Addverb",
+   "source_type": "기업 자료",
+   "url": "https://addverb.com/ko/blog/what-are-vertical-lift-modules-and-how-can-they-fit-your-warehouse/",
+   "location": "본문",
+   "source_date": "2024-09",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e57",
+   "item": "TE-O07",
+   "summary": "Exotec 헬스케어 산업 페이지: Skypod는 0℃까지 작동하고 한 창고에 온도 구역을 섞을 수 있으며, 어떤 품목이든 2분 안에 접근, 랙·빈을 필요에 따라 추가한다고 설명. 의료 고객명·대수·최소 구성은 없음. (분야: 의료(사례 없음))",
+   "figure": "0 / 2",
+   "unit": "℃ / 분",
+   "evidence_type": "주장",
+   "source_name": "Exotec",
+   "source_type": "기업 자료",
+   "url": "https://www.exotec.com/industries/healthcare/",
+   "location": "산업 페이지",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "병원 사례 미발견"
+  },
+  {
+   "ref": "e58",
+   "item": "TE-O08",
+   "summary": "삼성SDS 첼로스퀘어 물류자동화 서비스 페이지: '자율주행 로봇과 협동하는 GTP시스템' 문구와 함께 무인지게차·드론·AGV·AMR·로봇셔틀을 나열. 로봇 제조사·고객·요금·사례는 미표기(상품 문의). (분야: 물류 서비스)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Cello Square",
+   "source_type": "기업 자료",
+   "url": "https://www.cello-square.com/kr/service/view-151.do",
+   "location": "서비스 소개 페이지",
+   "source_date": "2026-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e59",
+   "item": "TE-D07",
+   "summary": "Rapyuta Robotics 일본어 ASRS 페이지: 앵커 공사가 필요 없는 블록 구조로 기둥·방화설비 같은 건물 조건에 맞춰 신축·기존 시설에 설치, 현재 물량에 맞는 크기로 시작해 확장·재배치·이전 가능. 2023-08 출시, 2026-09 기준 30곳 이상 설치·10곳 이상 가동, 업종은 3PL·물류, 출판, 제조, 전자·정밀부품, 문구, 미용·EC, 식품(의료·의약품 언급 없음). 치수·대수·가격은 페이지에 없음. (분야: 3PL·EC·제조)",
+   "figure": "30+ / 10+",
+   "unit": "곳(설치) / 곳(가동)",
+   "evidence_type": "주장",
+   "source_name": "Rapyuta Robotics",
+   "source_type": "기업 자료",
+   "url": "https://www.rapyuta-robotics.com/ja/asrs/",
+   "location": "제품 소개 페이지",
+   "source_date": "2026-09",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "설치 수와 가동 수가 구분되어 표기됨"
+  }
+ ],
+ "not_found": [
+  {
+   "item": "TE-O07",
+   "queries": [
+    "ACR 케이스 핸들링 로봇 토트 국내 기업 물류센터 도입 소형",
+    "ACR 로봇 국산화 토트 피킹 로봇 개발 현대무벡스 OR LG CNS OR 트위니 물류센터 랙 오르는 로봇"
+   ],
+   "note": "국내 제조사의 토트 다중 적재 ACR(랙 등반형) 제품·사례 미발견. 국내 사례는 해외 제조사(Hai Robotics) 도입처(Zuellig Pharma Korea, 현대모비스)만 확인. HaiPick 공식 가격·최소 대수 미공개"
+  },
+  {
+   "item": "TE-O08",
+   "queries": [
+    "货到人 机器人 医院 药库 货架 搬运 极智嘉 海康 案例",
+    "Quicktron OR Hikrobot shelf-to-person robots pharmacy OR hospital OR medical distribution case number of robots",
+    "医院 物资中心库 料箱机器人 货到人 拣选 智慧仓储 快仓 海康机器人 医院案例"
+   ],
+   "note": "병원 쪽 미발견: 병원 건물 안에서 선반 이송형 GTP를 쓰는 사례 미발견(의약품·의료재료 유통, 재택의료 창고 사례만). Quicktron·Hikrobot 의료 사례 미발견. 국내 선반 이송형 GTP 제조사(플로틱)의 로봇 형태·고객 미확인. 랙 이송 GTP 로봇 공개 가격 미발견"
+  },
+  {
+   "item": "TE-D05",
+   "queries": [
+    "hospital pharmacy carousel installation cost Omnicell carousel Swisslog AutoCarousel purchase board approval",
+    "horizontal carousel vs vertical carousel picks per hour price range small parts warehouse e-commerce",
+    "수직 자동창고 VLM 국내 제조사 가격 회전식 수직 캐러셀 중소기업 공구 부품 보관"
+   ],
+   "note": "Omnicell·Swisslog 약제 캐러셀 가격 미발견. 병원 밖 쪽은 가격·사양 일반 자료만 있고 소규모 이커머스·제조 현장의 캐러셀 도입 사례(수치 포함)는 미발견. 국내 캐러셀 가격 미발견. MMH 'The case for carousels'는 403으로 미열람"
+  },
+  {
+   "item": "TE-D06",
+   "queries": [
+    "vertical lift module hospital central sterile supply case study Shuttle XP Modula hospital installed",
+    "how much does a vertical lift module cost price range smallest VLM throughput trays per hour",
+    "수직형 자동창고 VLM 병원 도입 약제부 중앙공급실 수직회전 보관"
+   ],
+   "note": "병원 쪽 국내 사례 미발견(국내 병원 약제부·중앙공급실 VLM). VLM 최소 크기 수치와 시간당 트레이 처리량 수치 미발견. modula.us 사례(Sante Service 등)는 403으로 미열람"
+  },
+  {
+   "item": "TE-D07",
+   "queries": [
+    "AutoStore hospital installation medical supplies grid robots bins healthcare system case",
+    "smallest AutoStore installation robots bins small business e-commerce case \"robots\" \"bins\" ports 2025"
+   ],
+   "note": "병원 건물 안에 직접 설치한 AutoStore·큐브형 사례 미발견(호주 병원 그룹 지역 물류센터, 국내 병원 3D 큐브형 자동창고 계획만 확인, 후자는 제품명·가동 여부 미확인). Pio 소형 고객 사례 수치 미발견"
+  },
+  {
+   "item": "TE-F08",
+   "queries": [
+    "goods-to-person workstation design picks per hour per port ergonomic pick-to-light AutoStore CarouselPort ConveyorPort specifications",
+    "hospital central pharmacy goods-to-person picking station BoxPicker Swisslog throughput boxes per hour hospital"
+   ],
+   "note": "AutoStore 포트(CarouselPort·ConveyorPort) 사양·처리량 미발견. 작업대 단독 가격 미발견. 국내 병원 GTP 스테이션 사례는 예산 소진으로 미실행"
+  },
+  {
+   "item": "PC28",
+   "queries": [
+    "tote-handling robot ACR manufacturers list Mushiny Libiao Quicktron Hikrobot Geek+ HAI Robotics Exotec Brightpick competitors",
+    "국내 GTP 로봇 스타트업 선반 들어올려 운반 랙 이송 로봇 물류센터 중소 이커머스 도입"
+   ],
+   "note": "국내 ACR·GTP 로봇 제조사는 플로틱, LG CNS(셔틀) 정도만 확인. Libiao는 분류 로봇 업체로 이번 자료에서 ACR 확인 안 됨. 플로틱 홈페이지(floatic.io)는 세션 네트워크 허용 목록 밖이라 열리지 않음"
+  }
+ ],
+ "tech_cards": [
+  {
+   "item": "TE-O07",
+   "기능": "랙에 보관된 토트·케이스를 로봇이 꺼내(여러 개 동시) 작업대·로봇팔·출고구로 가져오고 다시 넣는 GTP 보관·반출",
+   "작동 원리": "[HAI] 바닥 QR 등으로 주행하는 이동 로봇이 승강 기구와 텔레스코픽 암으로 최대 10m 랙에서 토트를 꺼내 몸체 선반에 한 번에 8개까지 싣고 작업대로 운반, HAIPORT가 다중 토트를 일괄 하역. [Exotec Skypod] 로봇이 랙을 타고 올라가 토트 반출. [Brightpick] AMR이 랙에서 토트를 꺼내고 탑재 로봇팔이 낱개 피킹까지 수행",
+   "대표 제품·공급사": "Hai Robotics HaiPick A42C·A42T·Climb(판매: Vanderlande, Honeywell Intelligrated), Exotec Skypod, Brightpick Autopicker, Geek+ RS Hyper(토트형), Quicktron QuickBin, Mushiny MIX Pro, Hikrobot CTU",
+   "용량·처리량": "우한아동병원 2대·352위치·40~50박스/시간(e1); St. Luke's 28대·18,600위치·최대 653토트/시간(e2); Zuellig Korea 4대·6,500위치(e3); 현대모비스 133토트/시간(e4); Dr. Max 프라하 Autopicker 30대·하루 20,000개(e42); Geek+ RS Hyper 작업대당 최대 800토트/시간(e40); Exotec 200개 이상 사이트(B7:e15)",
+   "크기·설치 조건": "우한아동병원 183㎡(e1); Zuellig 3,800㎡ 시설·선반 7,350mm(e3); St. Luke's 14,000 sq ft(e2); HAIPORT 2310×1420×3575mm(e7); 일본 창고 방화 셔터 대응 신축형 A42T 개발(e7); 파일럿은 로봇 1~2대·랙·토트·작업대 1개(e5); Exotec 0℃까지(e57)",
+   "다룰 수 있는 품목": "표준 토트·케이스 단위 물품(약품 박스, 의료 소모품, 부품, 의류 등). Zuellig 상온·냉장 구역 분리(e3)",
+   "적용 사례": "[병원] 우한아동병원 약품 창고(e1), St. Luke's 통합 서비스 센터 의료 물품(e2), Dr. Max/Viapharma 약국·병원 보충(e42, e43) / [의약품·임상] Zuellig Pharma Korea(e3) / [제조·부품] 현대모비스(e4) / [이커머스·3PL] Hai 사례 목록 MAIGE·LangZ·LPP 등(Hai cases 페이지)",
+   "연동 방식": "WMS 연동, 로봇 관제 소프트웨어. St. Luke's는 Equipment Depot와 설계(e2)",
+   "안전·인증": "",
+   "위생": "St. Luke's는 세척 가능한 표준 토트 사용(e2)",
+   "유지보수": "Brightpick RaaS 요금에 소프트웨어·원격 지원·현장 서비스·예방정비 포함(B7:e14)",
+   "가격": "HAI 파일럿 총액 25만 달러 미만(2023, e5); A42T 대당 'From $60K'(출처 미표기, e6); Brightpick 로봇당 월 1,900~2,190달러, 3년 약정(B7:e13, B7:e14, e44)",
+   "리드타임": "HAI 파일럿 6개월 이내(e5)",
+   "알려진 문제": "Dr. Max 로봇 대수가 자료마다 다름(e42 메모). 병원 사례 다수가 병원 안이 아니라 통합 서비스 센터·유통 창고",
+   "evidence_refs": [
+    "e1",
+    "e2",
+    "e3",
+    "e4",
+    "e5",
+    "e6",
+    "e7",
+    "e39",
+    "e42",
+    "e43",
+    "e44",
+    "e53",
+    "e54",
+    "e57",
+    "B7:e13",
+    "B7:e14",
+    "B7:e15",
+    "B7:e16"
+   ]
+  },
+  {
+   "item": "TE-O08",
+   "기능": "선반·랙 밑으로 들어가 통째로 들어 올려 피킹 스테이션으로 옮기고 다시 보관 위치로 되돌리는 GTP",
+   "작동 원리": "저상형 이동 로봇이 바닥 마커(QR 등)를 따라 선반 아래로 진입, 리프트로 선반을 들어 스테이션까지 운반, 작업자가 화면·광 지시에 따라 피킹 후 로봇이 선반을 반납. 관제 시스템(RMS 등)이 경로·선반 배치를 조정",
+   "대표 제품·공급사": "Geek+ P800·P500·P40, Hitachi Racrew, Sharp 그리드형 AGV, Quicktron Shelf-to-Person, Mushiny Shelf AMR, Hikrobot(LMR 등), 국내 플로틱(형태 미확인)",
+   "용량·처리량": "P800 최대 적재 약 1,000kg(e37); MedicAir 15대·스테이션 3·최대 130라인/시간(피크 200)(e8); Sinopharm 선반 399·작업대 10·1인 80~120라인/시간(e9); CJ대한통운 군포 128대·하루 3만 건(e36); MonotaRO 400대 이상·층당 선반 5,000(e12)",
+   "크기·설치 조건": "Sinopharm 1,500㎡(e9); CJ대한통운 8,300㎡(e36); 鍋清グローリー는 3대+수직 반송기 1대로 2층 구성(e11)",
+   "다룰 수 있는 품목": "이동식 선반에 놓을 수 있는 낱개·케이스(의약품, 의료기기·소모품, 산업재)",
+   "적용 사례": "[병원·의료] 병원 내부 설치 사례 미발견. 의료재료 유통 코니시의료기(Racrew, e45), 재택의료 MedicAir(e8), Geek+는 '병원 공급실·병원 공급 허브'를 용도로 제시(e40) / [약국·의약품 유통] Sinopharm(e9), Dr.Max(e41) / [이커머스] CJ대한통운(e36), MonotaRO(e12) / [제조] 鍋清グローリー(e11)",
+   "연동 방식": "WMS·WCS 연동(코니시 사례 WCS, e45); 플로틱 관제를 자체 WMS와 통합 주장(e38)",
+   "안전·인증": "",
+   "위생": "",
+   "유지보수": "",
+   "가격": "공개 가격 미발견. 업계 블로그는 AMR 기반 GTP 100만~300만 달러(중규모, B6:e5)",
+   "리드타임": "",
+   "알려진 문제": "",
+   "evidence_refs": [
+    "e8",
+    "e9",
+    "e10",
+    "e11",
+    "e12",
+    "e36",
+    "e37",
+    "e38",
+    "e40",
+    "e41",
+    "e45",
+    "e55",
+    "e58",
+    "B6:e5"
+   ]
+  },
+  {
+   "item": "TE-D05",
+   "기능": "선반(캐리어)이 수직 또는 수평으로 순환해 요청한 칸을 작업자 앞 개구부로 가져오는 회전식 보관",
+   "작동 원리": "[수직] 체인에 매달린 캐리어가 관람차처럼 회전해 요청 캐리어를 작업 높이 개구부로 이동. [수평] 빈·선반 열이 타원 궤도로 수평 회전, 2~4대 포드로 묶어 한 대가 회전하는 동안 다른 대에서 피킹",
+   "대표 제품·공급사": "Kardex Megamat(수직)·수평 캐러셀, Vidir(MH-USA), Hänel Rotomat, Modula HC, Omnicell Pharmacy Carousel(수직, 약제), Swisslog AutoCarousel·MedCarousel, 오카무라 로터리랙",
+   "용량·처리량": "수직 캐리어당 최대 1,430lb, 수평 최대 2,000lb(e15); 멸균 보관 구성 14캐리어·캐리어당 772lbs(e13); 수평 2~4대 포드 최대 400라인/시간, 수직 대당 약 75라인(e17, 2012); 수평 250~350·수직 300~400 피킹/시간(e16, 출처 미표기)",
+   "크기·설치 조건": "수직 높이 7ft~32ft, 폭 6~14ft·깊이 4~5ft; 수평 높이 최대 13.5ft, 길이 19~153ft(e15); 멸균 보관 구성 121.1×65.8×119.5in, 6,082lbs(e13); VUMC 대당 5×11×9ft(e14)",
+   "다룰 수 있는 품목": "약품, 멸균 수술 세트, 소형 부품, 공구, 의류",
+   "적용 사례": "[병원] VUMC 중앙약국 MedCarousel 3대(e14), 멸균 SPD 수술 세트용 수직 캐러셀 판매 구성(e13), Omnicell 약제 캐러셀(e47) / [의약품 도매] 東邦薬品 보냉품 로터리랙(e51) / [제조·유통] Kardex 일반 제조·유통(e15)",
+   "연동 방식": "Omnicell은 Central Pharmacy Manager 연동(e47)",
+   "안전·인증": "",
+   "위생": "",
+   "유지보수": "",
+   "가격": "멸균 보관 구성 $106,915.03(장비만, 운송·설치 별도, e13); 수직 75,000~150,000달러·수평 대당 50,000~100,000달러(e16, 출처 미표기); 수직 캐러셀 종류별 15,000~150,000달러+(e21); VUMC 공사비 약 100만 달러(e14)",
+   "리드타임": "",
+   "알려진 문제": "수직 캐러셀 처리량 수치는 오래된 자료·미표기 자료가 대부분. 국내에서는 VLM과 수직 캐러셀을 혼동한다는 업계 언급(e49)",
+   "evidence_refs": [
+    "e13",
+    "e14",
+    "e15",
+    "e16",
+    "e17",
+    "e21",
+    "e47",
+    "e51",
+    "B7:e22",
+    "B7:e29"
+   ]
+  },
+  {
+   "item": "TE-D06",
+   "기능": "앞뒤 두 열의 트레이 사이를 승강 추출기가 오르내리며 요청한 트레이를 작업 개구부로 가져오는 수직 보관",
+   "작동 원리": "추출기가 트레이를 꺼내 개구부로 이동, 트레이 높이를 측정해 빈 공간에 맞춰 재수납(높이 최적화). SSI LOGIMAT은 랙·피니언 구동(e49). 여러 층에 접근구를 두거나 에어록을 달 수 있음(e22)",
+   "대표 제품·공급사": "Kardex Shuttle, Modula LIFT·Sintes1·Cube, SSI SCHAEFER LOGIMAT, Hänel Lean-Lift, Vidir, Addverb Vertical Lifts",
+   "용량·처리량": "Modula LIFT 순적재 최대 132,486lbs, 트레이당 최대 2,000lbs(e19); Innomed 1대당 수술기구 약 2,400개(e19); 처리량(트레이/시간) 수치 미발견",
+   "크기·설치 조건": "Modula LIFT 10~46ft, Sintes1 8~23ft, Modula Cube 높이 107.5in(e19); 최대 100ft 공간(e56); Innomed 308 sq ft에 1,659 ft³(e19); 멸균 보관 3개 층 접근·에어록(e22)",
+   "다룰 수 있는 품목": "멸균 수술 세트·기구, 약품, 소형 부품, 공구, 금형, 반품",
+   "적용 사례": "[병원] Kardex Karlstad Hospital·Shanghai Hospital(e18), 멸균물품 센터 Hänel 2대(e22), 수술 장비 보관(e19) / [의료기기] Innomed(e19) / [제조·3PL] 국내 가구 I사·사출 S사·3PL L사 LOGIMAT(e49)",
+   "연동 방식": "SAP 연동(LOGIMAT, e49), 고객 WMS 연동(e49)",
+   "안전·인증": "",
+   "위생": "병원 멸균 보관에서 기압 차 대응 에어록(e22), 클린룸 대응(e18)",
+   "유지보수": "Kardex 정비 연 2회 언급(e48); 랙·피니언은 유지보수가 적다는 주장(e49)",
+   "가격": "LOGIMAT £40,000~£75,000 설치 포함(e20); VLM $40,000~$200,000+(e21); Kardex 기준가 약 95,000달러, 수직 ft당 6,000~8,000달러(e48)",
+   "리드타임": "",
+   "알려진 문제": "국내 병원 VLM 도입 사례 미발견. Kardex 글 안에서 투자 회수 기간이 12개월/18개월로 다름(e48)",
+   "evidence_refs": [
+    "e18",
+    "e19",
+    "e20",
+    "e21",
+    "e22",
+    "e48",
+    "e49",
+    "e50",
+    "e56",
+    "B7:e9",
+    "C8:e32"
+   ]
+  },
+  {
+   "item": "TE-D07",
+   "기능": "빈을 격자(그리드)로 쌓거나 랙 안 셔틀로 보관하고, 상부 로봇·셔틀이 빈을 꺼내 포트(작업대)로 보내는 고밀도 자동 보관",
+   "작동 원리": "[큐브형] 알루미늄 그리드 위를 로봇이 다니며 빈 더미를 파고들어 목표 빈을 꺼내 포트로 전달. 최소 포트 2개(B7:e10). [셔틀형] 랙 레벨마다 셔틀이 다니며 리프트와 연계(LG CNS 4방향 셔틀은 팔레트급, e52). [블록형] 앵커 없는 블록 구조로 기존 건물에 설치(Rapyuta, e59)",
+   "대표 제품·공급사": "AutoStore(통합: Swisslog, Dematic, Element Logic, Kardex, 오카무라, 아세테크), Pio, Rapyuta ASRS, LG CNS Mobile Shuttle, Exotec, Attabotics(파산 후 LaFayette Systems 인수, B7:e5·e6)",
+   "용량·처리량": "소형 구성 빈 약 1,500·로봇 3·작업대 2(e29); Greendonkey 빈 2,300·로봇 6·포트 3(e29); SWH 로봇 10·빈 6,500·포트 3(e24); JC Healthcare 로봇 27·빈 14,000·작업대 6·하루 약 7,000라인(e25); Osaki 로봇 34·빈 24,158·포트 9·입고 1,170빈/시간(e26); SK Pharma 작업대당 최대 600빈/시간(e27)",
+   "크기·설치 조건": "JC Healthcare 보관 면적 약 390㎡(e25); Osaki 그리드 약 19×41m·14단(e26); 양산부산대병원 물류센터 5,400㎡(e23)",
+   "다룰 수 있는 품목": "빈에 들어가는 소형 품목(약품, 의료기기·소모품, 화장품, 부품). 온도 관리 그리드(SK Pharma, Medline Grayslake)(e27, e28)",
+   "적용 사례": "[병원] 양산부산대병원 3D 큐브형 자동창고(e23), South West Healthcare 지역 물류센터(e24) / [의약품·의료 유통] JC Healthcare(e25), 지오영(B6:e26), Osaki Medical(e26), Medline(e28) / [이커머스·소매] Greendonkey·Jotron(e29), Pio(e30) / [3PL·제조·출판] Rapyuta ASRS(e59)",
+   "연동 방식": "ERP·WMS 연동(JC Healthcare, e25), Oracle WMS(SWH, e24), GS1-128 추적(Osaki, e26)",
+   "안전·인증": "",
+   "위생": "",
+   "유지보수": "Pio 구독에 로봇·소프트웨어·지원 포함(B7:e11)",
+   "가격": "소매점 뒤편 소형 AutoStore 약 100만 달러, 평균 300만~600만 달러(B7:e9); Pio 초기 85,999달러~ + 월 4,996달러~(B7:e11, B7:e12); 출시 때 피킹 건당 과금 설명(e30); Element Logic 투자 회수 1년 미만~약 6년(e29)",
+   "리드타임": "",
+   "알려진 문제": "병원 건물 안에 직접 설치한 AutoStore 사례는 미발견(지역·통합 물류센터 사례). Attabotics 파산·자산 매각(B7:e5), Takeoff 파산(B7:e3), Kroger·Ahold 시설 폐쇄(D7:e37, D7:e39)",
+   "evidence_refs": [
+    "e23",
+    "e24",
+    "e25",
+    "e26",
+    "e27",
+    "e28",
+    "e29",
+    "e30",
+    "e52",
+    "e59",
+    "B4:e14",
+    "B6:e26",
+    "B7:e5",
+    "B7:e9",
+    "B7:e10",
+    "B7:e11",
+    "B7:e12",
+    "D7:e37"
+   ]
+  },
+  {
+   "item": "TE-F08",
+   "기능": "AS/RS·VLM·로봇이 가져온 원천 용기에서 작업자가 주문 용기로 옮겨 담는 작업대(GTP 스테이션)",
+   "작동 원리": "원천 토트가 작업대 상단·전면에 도착하면 화면(상품 사진)과 pick/put-to-light가 수량·위치를 지시, 주문 토트 여러 개에 병렬로 담고, 라이트 그리드·스캔으로 검증한 뒤 원천 토트를 자동 반송. 1-to-N(열린 주문 N개) 설계가 기본(e32)",
+   "대표 제품·공급사": "Mecalux 피킹 스테이션, SSI SCHAEFER Advanced Pick Station, TGW PickCenter One, Swisslog 작업대, AutoStore CarouselPort, Swisslog Healthcare BoxPicker(작업대 모듈 내장), BD Rowa Vmax",
+   "용량·처리량": "Mecalux 최대 1,000피킹/시간·주문 6개 동시(e31); SSI 800피킹/시간·주문 토트 4개(e33); TGW 최대 1,000·지속 600피킹/시간(e33); Shimano 작업대당 설계 200~350피킹/시간(e33); BoxPicker 최대 220동작/시간(e34)",
+   "크기·설치 조건": "BoxPicker 최소 2모듈·길이 3,525mm·높이 2,991mm(저높이형 2,361mm), 480V 3상·압축공기(e34); BD Rowa Vmax 약 1.6×2.5×10m(e46)",
+   "다룰 수 있는 품목": "토트·박스 단위 원천 용기의 낱개 품목. BoxPicker 박스 349×178×77mm·최대 3kg(e34); Mecalux 토트 최대 50kg(e31)",
+   "적용 사례": "[병원] Cohen Children's BoxPicker 스테이션 3개(e35), 第二大阪けいさつ病院 BD Rowa Vmax(e46) / [의약품·의료 유통] JC Healthcare 작업대 6개(e25), Osaki CarouselPort 9개(e26) / [이커머스·제조] Mecalux·SSI·TGW·Shimano(e31, e33)",
+   "연동 방식": "WMS 지시(Easy WMS, e31), GS1 코드로 로트·기한 기록(e46)",
+   "안전·인증": "Mecalux 라이트 커튼·안전 경계(e31); BoxPicker 출입 제한·스캔 입출고 검증, 소음 70dBA 미만(e34)",
+   "위생": "BoxPicker 클린룸 직접 연결 가능(e34)",
+   "유지보수": "",
+   "가격": "작업대 단독 가격 미발견",
+   "리드타임": "",
+   "알려진 문제": "벤더 최대치와 지속 처리량이 다름(TGW 1,000 대 600, e33); 원천 빈·화면 위치가 나쁘면 허리 굽힘·고개 젖힘 발생(e32)",
+   "evidence_refs": [
+    "e31",
+    "e32",
+    "e33",
+    "e34",
+    "e35",
+    "e46",
+    "e25",
+    "e26"
+   ]
+  }
+ ],
+ "players": [
+  {
+   "name": "Hai Robotics(海柔创新)",
+   "country": "CN",
+   "category": "PC28",
+   "product": "HaiPick A42C·A42T(토트·케이스 다중 적재 ACR, 최대 10m 등반), HAIPORT, HaiPick System 1, HaiPick Climb, Fast-transit AMR K50H",
+   "url": "https://www.hairobotics.com/cases",
+   "medical_reference": "우한아동병원 완제 약품 창고(A42C 2대, 상태 불명), 미국 St. Luke's 통합 서비스 센터(ACR 28대, 2026 사례 게시), Zuellig Pharma Korea 임상시험 물류(A42T 4대, 2026-04 보도)",
+   "api": "",
+   "note": "Vanderlande(북미 Tote AV), Honeywell Intelligrated가 판매. 일본 수주 전망 연 600대(2022). 파일럿 1~2대 25만 달러 미만(2023)",
+   "evidence_refs": [
+    "e1",
+    "e2",
+    "e3",
+    "e4",
+    "e5",
+    "e6",
+    "e7"
+   ]
+  },
+  {
+   "name": "Geek+(极智嘉, Geekplus)",
+   "country": "CN",
+   "category": "PC28",
+   "product": "P800·P500·P40 shelf-to-person, RoboShuttle·RS Hyper tote-to-person, pallet-to-person",
+   "url": "https://www.geekplus.com/industry/pharmaceutical?hsLang=en",
+   "medical_reference": "병원 직접 설치 사례명 미확인. 의료기기·재택의료 MedicAir(P800 15대), Sinopharm 물류, Jointown, Yifeng Pharma, 약국 체인 Dr.Max(약 100대)",
+   "api": "",
+   "note": "전 세계 4만 대 이상, 국내 CJ대한통운 군포 128대(2022). 이전 묶음 C4·C8에 PC02로 기록",
+   "evidence_refs": [
+    "e8",
+    "e9",
+    "e10",
+    "e36",
+    "e37",
+    "e40",
+    "e41"
+   ]
+  },
+  {
+   "name": "Hitachi(日立製作所) 물류 솔루션",
+   "country": "JP",
+   "category": "PC28",
+   "product": "선반 반송 로봇 Racrew",
+   "url": "https://www.hitachi.co.jp/products/infrastructure/product_site/logistics_center/case/case-3.html",
+   "medical_reference": "의료재료 유통사 코니시의료기 오사카 솔루션센터(2021-06 가동, 현재 상태 불명)",
+   "api": "WCS와 연동(코니시 사례)",
+   "note": "MonotaRO 이나가와 DC 400대 이상",
+   "evidence_refs": [
+    "e12",
+    "e45"
+   ]
+  },
+  {
+   "name": "Sharp(シャープ) AGV",
+   "country": "JP",
+   "category": "PC28",
+   "product": "그리드형 반송 로봇(AGV), 수직 반송기와 2층형 GTP 창고",
+   "url": "https://jp.sharp/business/case/agv/agv_detail_10.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "제조 현장 3대 구성 사례",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "name": "Exotec(엑소텍, 엑소텍 코리아)",
+   "country": "FR",
+   "category": "PC28",
+   "product": "Skypod / Next Gen Skypod(랙 등반 토트 로봇 AS/RS)",
+   "url": "https://www.exotec.com/industries/healthcare/",
+   "medical_reference": "헬스케어 산업 페이지는 있으나 의료 고객명 미표기",
+   "api": "",
+   "note": "B7에 PC11로 기록(200개 이상 사이트). 한국 법인이 국내 영업(2025)",
+   "evidence_refs": [
+    "e39",
+    "e57"
+   ]
+  },
+  {
+   "name": "Brightpick",
+   "country": "SK",
+   "category": "PC28",
+   "product": "Autopicker(토트 반출+로봇팔 피킹 AMR), RaaS 로봇당 월 2,190달러~",
+   "url": "https://brightpick.ai/medical",
+   "medical_reference": "Dr. Max/Viapharma 프라하 30대(약국·병원 보충, 운영 중), 오스트라바·브라티슬라바 44대 2026 하반기 예정",
+   "api": "",
+   "note": "미국 법인 있음. B7에 PC09로 기록",
+   "evidence_refs": [
+    "e42",
+    "e43",
+    "e44"
+   ]
+  },
+  {
+   "name": "Quicktron(快仓, Wuxi Quicktron Intelligent Technology)",
+   "country": "CN",
+   "category": "PC28",
+   "product": "Shelf-to-Person, Bin-to-Person, QuickBin·QuickBin Ultra, QuickCube, QuickMix",
+   "url": "https://www.quicktron.com",
+   "medical_reference": "사례 분류에 Healthcare 있음(내용 미확인)",
+   "api": "",
+   "note": "AMR 설치 45,000대 이상 주장",
+   "evidence_refs": [
+    "e53"
+   ]
+  },
+  {
+   "name": "Mushiny(木蚁机器人)",
+   "country": "CN",
+   "category": "PC28",
+   "product": "Shelf AMR, Shuttle AMR, MIX Pro 고층 토트, 4-Way Shuttle, 3D Sorter",
+   "url": "https://www.mushiny.com",
+   "medical_reference": "산업 메뉴에 Medical(내용 미확인)",
+   "api": "",
+   "note": "2016년 창업, 고객 500곳 이상 주장",
+   "evidence_refs": [
+    "e54"
+   ]
+  },
+  {
+   "name": "Hikrobot(海康机器人)",
+   "country": "CN",
+   "category": "PC28",
+   "product": "모바일 로봇 LMR·FMR·CMR·CTU, iWMS-1000, RCS-2000",
+   "url": "https://www.hikrobotics.com/en/mobilerobot",
+   "medical_reference": "",
+   "api": "RCS-2000(로봇 제어 시스템)",
+   "note": "C4·C8에 PC02로 기록",
+   "evidence_refs": [
+    "e55"
+   ]
+  },
+  {
+   "name": "플로틱(Floatic)",
+   "country": "KR",
+   "category": "PC28",
+   "product": "물류센터 입출고 자동화 자율주행 로봇, 로봇 관제 플랫폼(WMS 통합)",
+   "url": "https://www.unicornfactory.co.kr/article/2024031816184449107",
+   "medical_reference": "",
+   "api": "자체 WMS와 관제 통합 주장",
+   "note": "로봇 형태(선반 이송 여부) 원문 미확인. 회사 사이트는 세션 네트워크에서 차단되어 미열람. 포스코DX와 협약(2024-03)",
+   "evidence_refs": [
+    "e38"
+   ]
+  },
+  {
+   "name": "LG CNS",
+   "country": "KR",
+   "category": "PC28",
+   "product": "Mobile Shuttle(4방향 랙 내 셔틀 로봇), 로봇 통합운영 플랫폼",
+   "url": "https://www.lgcns.com/en/newsroom/press/detail.logistics-2604-2",
+   "medical_reference": "",
+   "api": "오토스토어·AGV·AMR 연동 플랫폼(D1:e22)",
+   "note": "팔레트급 셔틀. 검색 요약상 로보셔틀과 소형 피킹로봇 연동 검증 계획 보도. D1에 PC17로 기록",
+   "evidence_refs": [
+    "e52"
+   ]
+  },
+  {
+   "name": "Addverb",
+   "country": "IN",
+   "category": "PC28",
+   "product": "Goods-to-Person, AMR, 4-Way·2-Way 팔레트 셔틀, Carton Shuttle, Multi Level Shuttle, Vertical Lifts, 로봇 소터",
+   "url": "https://addverb.com/",
+   "medical_reference": "제약 산업 페이지, J&J 로고 표기(사례 내용 미확인)",
+   "api": "",
+   "note": "로봇 4,500대 이상 배치 주장. 한국어 블로그 운영",
+   "evidence_refs": [
+    "e56"
+   ]
+  },
+  {
+   "name": "Vanderlande",
+   "country": "NL",
+   "category": "PC28",
+   "product": "Tote AV 제품군(Hai Robotics ACR 포함, 북미)",
+   "url": "https://www.roboticstomorrow.com/news/2024/10/08/vanderlande-expands-flexible-automation-offering-through-collaboration-with-hai-robotics/23303",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 결과 제목·요약으로만 확인(2024-10 제휴), 원문 미열람. 제조사라기보다 판매·통합",
+   "evidence_refs": []
+  },
+  {
+   "name": "Honeywell Intelligrated",
+   "country": "US",
+   "category": "PC20",
+   "product": "Hai Robotics ACR 판매·통합",
+   "url": "https://automation.honeywell.com/us/en/campaigns/warehouse-automation/hai-robotics",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 결과 요약으로만 확인",
+   "evidence_refs": []
+  },
+  {
+   "name": "Equipment Depot",
+   "country": "US",
+   "category": "PC20",
+   "product": "St. Luke's ACR GTP 설계·구축 파트너",
+   "url": "https://www.hairobotics.com/cases/st-lukes-consolidated-services-center",
+   "medical_reference": "St. Luke's 통합 서비스 센터",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e2"
+   ]
+  },
+  {
+   "name": "AutoStore",
+   "country": "NO",
+   "category": "PC11",
+   "product": "큐브형 AS/RS(R5 로봇, 빈, CarouselPort)",
+   "url": "https://www.autostoresystem.com/industries/healthcare",
+   "medical_reference": "병원 자체 설치 사례명 없음. South West Healthcare 지역 물류센터(호주, 2023~), JC Healthcare(한국), Osaki Medical(일본), Medline(미국), Aster Pharmacy, SK Pharma, Apotea, Stevens",
+   "api": "",
+   "note": "B6·B7·D7에 기록",
+   "evidence_refs": [
+    "e24",
+    "e25",
+    "e26",
+    "e27",
+    "e28",
+    "e29",
+    "e30"
+   ]
+  },
+  {
+   "name": "Pio(AutoStore)",
+   "country": "US",
+   "category": "PC11",
+   "product": "중소기업용 큐브 저장 시스템(P100 등)",
+   "url": "https://uk.finance.yahoo.com/news/autostore-launches-pio-best-class-150200468.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "2023 출시 때 피킹 건당 과금 설명, B7 자료는 월 구독",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "name": "Rapyuta Robotics(ラピュタロボティクス)",
+   "country": "JP",
+   "category": "PC11",
+   "product": "ラピュタASRS(블록 구조 소형 자동창고)",
+   "url": "https://www.rapyuta-robotics.com/ja/asrs/",
+   "medical_reference": "",
+   "api": "",
+   "note": "2023-08 출시, 30곳 이상 설치",
+   "evidence_refs": [
+    "e59"
+   ]
+  },
+  {
+   "name": "Kardex",
+   "country": "CH",
+   "category": "PC11",
+   "product": "Kardex Shuttle(VLM), Megamat(수직 캐러셀), 수평 캐러셀, AutoStore 통합",
+   "url": "https://www.kardex.com/en-us/industry-segments/hospitals",
+   "medical_reference": "Karlstad Hospital, Shanghai Hospital 사례 표기(시점·상태 불명)",
+   "api": "",
+   "note": "B4·B7에 기록",
+   "evidence_refs": [
+    "e13",
+    "e15",
+    "e18",
+    "e48"
+   ]
+  },
+  {
+   "name": "Modula",
+   "country": "IT",
+   "category": "PC11",
+   "product": "Modula LIFT, Sintes1, Modula Cube(VLM), Modula HC(수평 캐러셀)",
+   "url": "https://bradfordsystems.com/healthcare/vertical-sterile-supply/",
+   "medical_reference": "수술기구 업체 Innomed, 파리 Sante Service(검색 요약, VLM 2대)",
+   "api": "",
+   "note": "modula.us는 403. C8에 기록",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "Bradford Systems",
+   "country": "US",
+   "category": "PC20",
+   "product": "Modula VLM 판매·멸균물품 수직 보관",
+   "url": "https://bradfordsystems.com/healthcare/vertical-sterile-supply/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "SSI SCHAEFER(쉐퍼시스템즈)",
+   "country": "DE",
+   "category": "PC11",
+   "product": "LOGIMAT VLM, Advanced Pick Station, ORBITER, 미니로드, 캐러셀",
+   "url": "https://www.ssi-schaefer.com/en-gb/products/storage/semi-automated-storage/vertical-lift-module-ssi-logimat/how-much-does-an-ssi-logimat-vertical-lift-module-cost--1142068",
+   "medical_reference": "",
+   "api": "SAP 연동(국내 인터뷰)",
+   "note": "국내 가구·사출·3PL 사례(2021)",
+   "evidence_refs": [
+    "e20",
+    "e33",
+    "e49"
+   ]
+  },
+  {
+   "name": "MH-USA(Vidir Vertical Storage 판매)",
+   "country": "US",
+   "category": "PC11",
+   "product": "Vidir 수직 캐러셀(팬·선반·와이어·타이어·의류), VLM",
+   "url": "https://mh-usa.com/vidir-vertical-storage-solutions/vertical-storage-cost-pricing-guide/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e21"
+   ]
+  },
+  {
+   "name": "Hänel",
+   "country": "DE",
+   "category": "PC11",
+   "product": "Lean-Lift(VLM), Rotomat(수직 캐러셀)",
+   "url": "https://directindustry.com/prod/hanel-systems/product-68743-2431239.html",
+   "medical_reference": "병원 멸균물품 보관 센터 Lean-Lift 2대(병원명 미확인, 검색 요약)",
+   "api": "",
+   "note": "원문 403",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "name": "StoreMoreStore",
+   "country": "US",
+   "category": "PC11",
+   "product": "수직 캐러셀 온라인 판매(멸균 보관용 구성)",
+   "url": "https://storemorestore.com/vertical-carousel-storage-system-for-healthcare-and-sterile-storage-high-capacity/",
+   "medical_reference": "",
+   "api": "",
+   "note": "판매처",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "Swisslog Healthcare(KUKA)",
+   "country": "CH",
+   "category": "PC06",
+   "product": "BoxPicker 약제 자동 보관(작업대 모듈 내장)",
+   "url": "https://www.swisslog-healthcare.com/-/media/swisslog-healthcare/documents/products-and-services/pharmacy-automation/boxpicker/bps-200-boxpicker-specification.pdf",
+   "medical_reference": "Cohen Children's Medical Center(2024 보도)",
+   "api": "",
+   "note": "Swisslog(물류 부문)는 Medline AutoStore 통합. B3·B7·D7에 기록",
+   "evidence_refs": [
+    "e34",
+    "e35",
+    "e28"
+   ]
+  },
+  {
+   "name": "BD Rowa(Becton Dickinson)",
+   "country": "DE",
+   "category": "PC06",
+   "product": "BD Rowa Vmax 약품 자동 입출고 로봇",
+   "url": "https://www.yakuji.co.jp/entry112080.html",
+   "medical_reference": "第二大阪けいさつ病院 조제실(2024-03 도입)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e46"
+   ]
+  },
+  {
+   "name": "Omnicell",
+   "country": "US",
+   "category": "PC06",
+   "product": "Pharmacy Carousel(수직), Central Pharmacy Manager",
+   "url": "https://www.omnicell.com/products/pharmacy-carousel",
+   "medical_reference": "",
+   "api": "Central Pharmacy Manager 연동",
+   "note": "B7·C5·D8에 기록",
+   "evidence_refs": [
+    "e47"
+   ]
+  },
+  {
+   "name": "Mecalux",
+   "country": "ES",
+   "category": "PC14",
+   "product": "고성능 피킹 스테이션, Easy WMS",
+   "url": "https://mecalux.com/warehouse-automation/pick-station",
+   "medical_reference": "",
+   "api": "Easy WMS",
+   "note": "",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "name": "TGW",
+   "country": "AT",
+   "category": "PC14",
+   "product": "PickCenter One 작업대",
+   "url": "https://tgw-group.com/us/content/download/158700/file/Workstations_ProductSheet_FightGuide_EN_DM000505X6_V3.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "제품시트 URL 404, 검색 요약만",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "Dematic",
+   "country": "US",
+   "category": "PC20",
+   "product": "AutoStore 통합",
+   "url": "https://www.autostoresystem.com/cases/inventory-capacity-increase-medical-logistics-centre?hsLang=en",
+   "medical_reference": "South West Healthcare RLDC(호주)",
+   "api": "",
+   "note": "Aster Pharmacy(UAE)도 통합",
+   "evidence_refs": [
+    "e24",
+    "e27"
+   ]
+  },
+  {
+   "name": "Element Logic",
+   "country": "NO",
+   "category": "PC20",
+   "product": "AutoStore 통합(소형 설치 다수)",
+   "url": "https://www.elementlogic.net/uk/?p=1481",
+   "medical_reference": "Apotea(스웨덴 온라인 약국) 파트너",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e29",
+    "e27"
+   ]
+  },
+  {
+   "name": "아세테크(Asetec)",
+   "country": "KR",
+   "category": "PC20",
+   "product": "AutoStore 국내 통합",
+   "url": "https://www.autostoresystem.com/cases/building-a-scalable-pharmaceutical-supply-chain-with-autostore?hsLang=en",
+   "medical_reference": "JC Healthcare(의약품·의료기기 유통)",
+   "api": "ERP·WMS 연동",
+   "note": "",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "name": "오카무라(Okamura)",
+   "country": "JP",
+   "category": "PC11",
+   "product": "자동창고(케이스·팔레트), 로터리랙, 로터리 소터, AutoStore 파트너",
+   "url": "https://pr.mono.ipros.com/okamura_logi/product/detail/2001007800/",
+   "medical_reference": "Osaki Medical(AutoStore), 東邦薬品 TBC阪神(의약품 도매)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e26",
+    "e51"
+   ]
+  },
+  {
+   "name": "CJ올리브네트웍스",
+   "country": "KR",
+   "category": "PC20",
+   "product": "병원 스마트 물류센터 EPC(의약품 자동창고, 3D 큐브형 자동창고)",
+   "url": "https://cjnews.cj.net/cj-%ec%98%ac%eb%a6%ac%eb%b8%8c%eb%84%a4%ed%8a%b8%ec%9b%8d%ec%8a%a4-%ec%96%91%ec%82%b0%eb%b6%80%ec%82%b0%eb%8c%80%ed%95%99%ea%b5%90%eb%b3%91%ec%9b%90-%ec%8a%a4%eb%a7%88%ed%8a%b8-%eb%ac%bc%eb%a5%98/",
+   "medical_reference": "양산부산대학교병원(2023-06 착수 예정, 현재 상태 미확인)",
+   "api": "병원 기존 시스템 연동 물류관리 시스템",
+   "note": "B4에 관련 보도",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "name": "포스코DX",
+   "country": "KR",
+   "category": "PC20",
+   "product": "물류 자동화 SI(플로틱 협약)",
+   "url": "https://www.unicornfactory.co.kr/article/2024031816184449107",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e38"
+   ]
+  },
+  {
+   "name": "삼성SDS 첼로스퀘어",
+   "country": "KR",
+   "category": "PC20",
+   "product": "물류자동화 서비스(GTP 시스템 문구)",
+   "url": "https://www.cello-square.com/kr/service/view-151.do",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e58"
+   ]
+  },
+  {
+   "name": "Cisco-Eagle",
+   "country": "US",
+   "category": "PC20",
+   "product": "캐러셀·VLM 판매·설치",
+   "url": "https://www.cisco-eagle.com/blog/?p=2003",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "name": "DocShipper",
+   "country": "FR",
+   "category": "PC27",
+   "product": "포워딩·물류 서비스(용어집 게시)",
+   "url": "https://docshipper.com/glossary/carousel-storage-definition-logistics/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "CJ대한통운",
+   "country": "KR",
+   "category": "PC27",
+   "product": "풀필먼트센터(Geek+ GTP AMR 128대, 군포)",
+   "url": "https://www.tech42.co.kr/?p=37616",
+   "medical_reference": "",
+   "api": "",
+   "note": "C8에 PC26으로 기록",
+   "evidence_refs": [
+    "e36",
+    "e37"
+   ]
+  },
+  {
+   "name": "Zuellig Pharma Korea",
+   "country": "KR",
+   "category": "PC27",
+   "product": "임상시험 의약품 물류(CTS Innovation Center)",
+   "url": "https://www.techbriefs.com/component/content/article/54886-elevating-clinical-trial-logistics-performance-through-automation",
+   "medical_reference": "임상시험 물류(상온·냉장)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e3"
+   ]
+  },
+  {
+   "name": "JC Healthcare",
+   "country": "KR",
+   "category": "PC19",
+   "product": "의약품·의료기기 유통, 제약 3PL",
+   "url": "https://www.autostoresystem.com/cases/building-a-scalable-pharmaceutical-supply-chain-with-autostore?hsLang=en",
+   "medical_reference": "병원·의원·약국 공급",
+   "api": "",
+   "note": "PC27 성격도 있음(3PL)",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "name": "Sinopharm Logistics(国药物流)",
+   "country": "CN",
+   "category": "PC27",
+   "product": "의약품 3PL",
+   "url": "https://www.geekplus.com/case-studies/how-did-sinopharm-logistics-break-through-its-efficiency-bottleneck",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "name": "Medline",
+   "country": "US",
+   "category": "PC19",
+   "product": "의료용품 제조·유통(AutoStore 다수 운영)",
+   "url": "https://www.robotics247.com/article/medline_builds_on_success_with_mobile_robots",
+   "medical_reference": "병원 공급",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e27",
+    "e28"
+   ]
+  },
+  {
+   "name": "小西医療器(코니시의료기)",
+   "country": "JP",
+   "category": "PC19",
+   "product": "메디컬 서플라이(의료 소모품 공급)",
+   "url": "https://www.hitachi.co.jp/products/infrastructure/product_site/logistics_center/case/case-3.html",
+   "medical_reference": "의료기관 공급",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e45"
+   ]
+  },
+  {
+   "name": "東邦薬品(Toho Pharmaceutical)",
+   "country": "JP",
+   "category": "PC19",
+   "product": "의약품 도매(TBC阪神)",
+   "url": "https://pr.mono.ipros.com/okamura_logi/product/detail/2001007800/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e51"
+   ]
+  },
+  {
+   "name": "Osaki Medical(オオサキメディカル)",
+   "country": "JP",
+   "category": "PC19",
+   "product": "의료·간호용품 제조·공급",
+   "url": "https://www.autostoresystem.com/cases/osaki-medical-improves-traceability-and-supply-stability-with-autostore?hsLang=en",
+   "medical_reference": "의료기관 공급",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "name": "Jointown Pharmaceutical(九州通)·Yifeng Pharma(益丰)",
+   "country": "CN",
+   "category": "PC19",
+   "product": "의약품 유통·약국 체인",
+   "url": "https://www.geekplus.com/case-studies/tag/health-pharma",
+   "medical_reference": "",
+   "api": "",
+   "note": "Geek+ P800 사례 목록에만 확인",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "name": "Dr. Max(Viapharma)",
+   "country": "CZ",
+   "category": "PC26",
+   "product": "약국 체인·약품 도매(약국·병원 보충)",
+   "url": "https://brightpick.ai/resources/dr-max",
+   "medical_reference": "병원 보충 물류",
+   "api": "",
+   "note": "Geek+(루마니아)와 Brightpick(체코·슬로바키아) 모두 사용",
+   "evidence_refs": [
+    "e41",
+    "e42",
+    "e43"
+   ]
+  },
+  {
+   "name": "MedicAir",
+   "country": "IT",
+   "category": "PC26",
+   "product": "의료기기 생산·유통, 재택 치료",
+   "url": "https://www.geekplus.com/case-studies/geek-and-medicair-revolutionize-life-saving-operations-with-robotics",
+   "medical_reference": "재택 환자 10만 명 이상 공급",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "name": "MonotaRO",
+   "country": "JP",
+   "category": "PC27",
+   "product": "산업재 EC 자사 물류(이나가와 DC)",
+   "url": "https://www.hitachi.co.jp/products/infrastructure/product_site/logistics_center/case/case-1.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "Greendonkey",
+   "country": "DE",
+   "category": "PC26",
+   "product": "이커머스(소형 AutoStore 운영)",
+   "url": "https://www.elementlogic.net/uk/?p=1481",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e29"
+   ]
+  },
+  {
+   "name": "South West Healthcare",
+   "country": "AU",
+   "category": "PC26",
+   "product": "지역 병원 그룹 물류배송센터(RLDC)",
+   "url": "https://www.autostoresystem.com/cases/inventory-capacity-increase-medical-logistics-centre?hsLang=en",
+   "medical_reference": "지역 병원 13~14곳 공급, AutoStore 운영 중(2025 게시)",
+   "api": "Oracle WMS",
+   "note": "",
+   "evidence_refs": [
+    "e24"
+   ]
+  },
+  {
+   "name": "St. Luke's(미국 의료 시스템)",
+   "country": "US",
+   "category": "PC26",
+   "product": "통합 서비스 센터(의료 물품)",
+   "url": "https://www.hairobotics.com/cases/st-lukes-consolidated-services-center",
+   "medical_reference": "Hai Robotics ACR 28대",
+   "api": "",
+   "note": "소재 주 미표기",
+   "evidence_refs": [
+    "e2"
+   ]
+  },
+  {
+   "name": "현대모비스",
+   "country": "KR",
+   "category": "PC26",
+   "product": "정비 부품 창고(HaiPick)",
+   "url": "https://www.hairobotics.com/cases/hyundai-mobis",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "name": "우한아동병원(武汉儿童医院)",
+   "country": "CN",
+   "category": "PC26",
+   "product": "완제 약품 창고 HAIPICK A42C 2대",
+   "url": "https://www.casestudies.com/company/hai-robotics/case-study/wuhan-childrens-hospital-customer-case-study",
+   "medical_reference": "약제 창고 ACR(상태 불명)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e1"
+   ]
+  },
+  {
+   "name": "Vanderbilt University Medical Center 중앙약국",
+   "country": "US",
+   "category": "PC26",
+   "product": "MedCarousel 3대(2007)",
+   "url": "https://news.vumc.org/reporter-archive/automation-drives-central-pharmacys-efficiency/",
+   "medical_reference": "중앙약국 캐러셀(현재 상태 불명)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "Cohen Children's Medical Center(Northwell Health)",
+   "country": "US",
+   "category": "PC26",
+   "product": "BoxPicker 5모듈·3스테이션",
+   "url": "https://www.hfmmagazine.com/articles/4953-automation-improves-med-distribution",
+   "medical_reference": "약제부(2024 보도)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e35"
+   ]
+  },
+  {
+   "name": "第二大阪けいさつ病院",
+   "country": "JP",
+   "category": "PC26",
+   "product": "BD Rowa Vmax(2024-03)",
+   "url": "https://www.yakuji.co.jp/entry112080.html",
+   "medical_reference": "조제실(2024-07 보도)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e46"
+   ]
+  },
+  {
+   "name": "양산부산대학교병원",
+   "country": "KR",
+   "category": "PC26",
+   "product": "스마트 물류센터(의약품 자동창고, 3D 큐브형 자동창고)",
+   "url": "https://cjnews.cj.net/cj-%ec%98%ac%eb%a6%ac%eb%b8%8c%eb%84%a4%ed%8a%b8%ec%9b%8d%ec%8a%a4-%ec%96%91%ec%82%b0%eb%b6%80%ec%82%b0%eb%8c%80%ed%95%99%ea%b5%90%eb%b3%91%ec%9b%90-%ec%8a%a4%eb%a7%88%ed%8a%b8-%eb%ac%bc%eb%a5%98/",
+   "medical_reference": "2023-06 착수 예정(가동 미확인)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "name": "Karlstad Hospital",
+   "country": "SE",
+   "category": "PC26",
+   "product": "Kardex 사례(피킹 효율·공간)",
+   "url": "https://www.kardex.com/en-us/industry-segments/hospitals",
+   "medical_reference": "Kardex 사례 표기(상세 미확인)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "name": "鍋清グローリー",
+   "country": "JP",
+   "category": "PC26",
+   "product": "그리드형 AGV 3대 GTP 창고(가니에 공장)",
+   "url": "https://jp.sharp/business/case/agv/agv_detail_10.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "name": "Aster Pharmacy·SK Pharma Logistics·The Stevens Company·Apotea",
+   "country": "AE/DE/CA/SE",
+   "category": "PC19",
+   "product": "AutoStore 헬스케어 사례 고객",
+   "url": "https://www.autostoresystem.com/industries/healthcare",
+   "medical_reference": "약국·의약품 유통",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e27"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "TE-O07",
+   "where": "[병원 약제부] 우한아동병원 완제 약품 창고(중국)",
+   "what": "Hai Robotics HAIPICK A42C(칭량 기능) 2대, 토트를 조제 로봇팔로 공급",
+   "period": "미표기~",
+   "status": "불명",
+   "detail": "저장 위치 352개, 183㎡, 2 cases/㎡, 입출고 시간당 40~50박스. 수동 보충 지연 문제 해결 목적(업체 사례)",
+   "evidence_refs": [
+    "e1"
+   ]
+  },
+  {
+   "item": "TE-O07",
+   "where": "[병원 공급 센터] St. Luke's 통합 서비스 센터(미국)",
+   "what": "Hai Robotics ACR 28대 GTP(Equipment Depot 설계)",
+   "period": "미표기~(2026 사례 게시)",
+   "status": "불명",
+   "detail": "저장 위치 18,600개 이상, 자동화 면적 14,000 sq ft, 출고 최대 653토트/시간, 세척 가능한 표준 토트, 의료 물품",
+   "evidence_refs": [
+    "e2"
+   ]
+  },
+  {
+   "item": "TE-O07",
+   "where": "[임상시험 의약품 물류] Zuellig Pharma Korea CTS Innovation Center(한국)",
+   "what": "HaiPick System 1, A42T 4대(상온 2·냉장 2)",
+   "period": "~2026-04 보도",
+   "status": "운영 중",
+   "detail": "저장 위치 6,500개, 시설 3,800㎡, 선반 높이 7,350mm, 입고 2·출고 2 작업대. 처리량 수치 없음(2026-04 보도 기준 운영)",
+   "evidence_refs": [
+    "e3"
+   ]
+  },
+  {
+   "item": "TE-O07",
+   "where": "[자동차 정비 부품] 현대모비스 부품 창고(현대차 수원 하이테크센터 지원, 한국)",
+   "what": "HaiPick A42T + Fast-transit AMR K50H",
+   "period": "미표기~",
+   "status": "불명",
+   "detail": "수천 SKU, 시스템 처리량 시간당 133토트. 대수 미표기",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "item": "TE-O07",
+   "where": "[약국·병원 보충 물류] Dr. Max(Viapharma) 프라하 물류센터(체코)",
+   "what": "Brightpick Autopicker 30대(느린 회전 SKU 피킹·보관)",
+   "period": "2023 말 9대~2025·2026 21대 추가",
+   "status": "운영 중",
+   "detail": "SKU 8,000, 하루 20,000개 피킹, 피킹 인력 교대당 15→0.5명, 같은 면적에서 처리량·용량 40% 증가. 자료마다 대수 다름(8/9/19/30)",
+   "evidence_refs": [
+    "e42",
+    "e43"
+   ]
+  },
+  {
+   "item": "TE-O07",
+   "where": "[약국·병원 보충 물류] Viapharma 오스트라바(체코)·Dr. Max 브라티슬라바(슬로바키아)",
+   "what": "Brightpick Autopicker 44대(각 22대)",
+   "period": "2026 하반기 완료 예정",
+   "status": "불명",
+   "detail": "오스트라바는 약국과 병원 재고 보충·피킹 담당. 그룹 전체 74대",
+   "evidence_refs": [
+    "e43"
+   ]
+  },
+  {
+   "item": "TE-O08",
+   "where": "[의료기기·재택의료 물류] MedicAir 창고(이탈리아)",
+   "what": "Geek+ P800 15대 shelf-to-person, 피킹 스테이션 3개",
+   "period": "미표기~(2025-06 게시)",
+   "status": "불명",
+   "detail": "하루 600건 출하(환자 10만 명 이상), 스테이션당 동시 주문 90, 시간당 최대 130라인(피크 200)",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "item": "TE-O08",
+   "where": "[의약품 유통] Sinopharm Logistics 창고(중국)",
+   "what": "Geek+ GTP 피킹 시스템, 선반 399개, 작업대 10개",
+   "period": "미표기~(2020 게시)",
+   "status": "불명",
+   "detail": "1,500㎡, 1인 시간당 30~40→80~120라인",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "item": "TE-O08",
+   "where": "[약국 체인 이커머스] Dr.Max 부쿠레슈티 창고(루마니아)",
+   "what": "Geek+ GTP AMR 약 100대",
+   "period": "미표기~(2025-06 게시)",
+   "status": "불명",
+   "detail": "SKU 25,000 이상, 주문 정확도 99% 이상, 처리량 250% 증가(고객 인용)",
+   "evidence_refs": [
+    "e41",
+    "e40"
+   ]
+  },
+  {
+   "item": "TE-O08",
+   "where": "[이커머스 풀필먼트] CJ대한통운 군포 물류센터(한국)",
+   "what": "Geek+ AMR 128대 선반 이송 GTP",
+   "period": "~2022-01 보도",
+   "status": "불명",
+   "detail": "10,000㎡ 중 8,300㎡ 담당, 하루 3만 건",
+   "evidence_refs": [
+    "e36"
+   ]
+  },
+  {
+   "item": "TE-O08",
+   "where": "[이커머스(산업재)] MonotaRO 이나가와 DC(일본)",
+   "what": "Hitachi Racrew 400대 이상",
+   "period": "2022-04~",
+   "status": "불명",
+   "detail": "재고 구역 층당 선반 5,000개",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "item": "TE-O08",
+   "where": "[의료재료 유통·병원 공급] 코니시의료기 오사카 솔루션센터(일본)",
+   "what": "자동창고 + Hitachi Racrew 피킹 + WCS(멀티벤더)",
+   "period": "2021-06~",
+   "status": "불명",
+   "detail": "보관 효율·피킹 효율 약 2배(상정 비교)",
+   "evidence_refs": [
+    "e45"
+   ]
+  },
+  {
+   "item": "TE-O08",
+   "where": "[제조] 鍋清グローリー 가니에 공장(일본)",
+   "what": "Sharp 그리드형 AGV 3대 + 수직 반송기 1대, 2층 GTP 창고",
+   "period": "2023-10~",
+   "status": "불명",
+   "detail": "재고조사 감소·발주 누락 방지(정성)",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "item": "TE-D05",
+   "where": "[병원 약제부] 밴더빌트대학병원 중앙약국(미국)",
+   "what": "MedCarousel 3대",
+   "period": "2007~",
+   "status": "불명",
+   "detail": "각 5ft×11ft×9ft, 6개월 재고 감축 60만 달러, 수용 공사비 약 100만 달러(2008 보도)",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "item": "TE-D05",
+   "where": "[의약품 도매] 東邦薬品 TBC阪神(일본)",
+   "what": "오카무라 보냉품용 로터리랙H 3기, 로터리 소터 3기 등",
+   "period": "미표기",
+   "status": "불명",
+   "detail": "케이스 자동창고 9기, 팔레트 4기, 디팔레타이즈 로봇 4기, 로트·사용기한 관리",
+   "evidence_refs": [
+    "e51"
+   ]
+  },
+  {
+   "item": "TE-D06",
+   "where": "[병원 멸균물품] 병원명·국가 미상",
+   "what": "Hänel Lean-Lift 2대, 3개 층 접근구, 에어록",
+   "period": "미표기",
+   "status": "불명",
+   "detail": "건물 내 기압 차로 모든 접근구에 에어록(검색 요약)",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "item": "TE-D06",
+   "where": "[제조·3PL] 국내 가구 I사, 사출 S사, 3PL L사(한국)",
+   "what": "SSI LOGIMAT VLM",
+   "period": "~2021, L사 2021-04 설치 예정",
+   "status": "불명",
+   "detail": "반품·부품 수납, 금형 적재(WMS 기록), 항온항습기 동반·고객 WMS 연동",
+   "evidence_refs": [
+    "e49"
+   ]
+  },
+  {
+   "item": "TE-D07",
+   "where": "[병원] 양산부산대학교병원 스마트 물류센터(한국)",
+   "what": "의약품 자동창고(11만 패키지 이상), 수술재료·소모품 3D 큐브형 자동창고, 린넨 자동화",
+   "period": "2023-06 착수 예정",
+   "status": "불명",
+   "detail": "5,400㎡, CJ올리브네트웍스 EPC, 병원 시스템 연동. 큐브형 제품명·로봇 수 미기재. B4:e14 관련",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "item": "TE-D07",
+   "where": "[병원 지역 물류센터] South West Healthcare RLDC, Warrnambool(호주)",
+   "what": "AutoStore R5 10대, 빈 6,500, CarouselPort 3",
+   "period": "2023~",
+   "status": "운영 중",
+   "detail": "Dematic 구축, Oracle WMS, 지역 병원 13~14곳 공급, 재고 1주→6~8주(2025-11 게시)",
+   "evidence_refs": [
+    "e24"
+   ]
+  },
+  {
+   "item": "TE-D07",
+   "where": "[의약품·의료기기 유통·3PL] JC Healthcare(한국)",
+   "what": "AutoStore 로봇 27대, 작업대 6, 빈 14,000(Asetec)",
+   "period": "미표기~(2026-07 게시)",
+   "status": "운영 중",
+   "detail": "보관 면적 약 1,200→390㎡, 하루 약 7,000 주문라인, ERP·WMS 연동, 음성 안내",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "item": "TE-D07",
+   "where": "[의료·간호용품 제조·유통] Osaki Medical 중부일본 물류센터(일본)",
+   "what": "AutoStore R5 34대, 빈 24,158, CarouselPort 9(오카무라)",
+   "period": "미표기~(2026-07 게시)",
+   "status": "운영 중",
+   "detail": "그리드 약 19×41m·14단, 입고 계획 1,170빈/시간, GS1-128 유효기한 추적",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "item": "TE-D07",
+   "where": "[의료용품 유통] Medline Libertyville DC(미국)",
+   "what": "AutoStore 로봇 47대, 토트 27,570(Swisslog)",
+   "period": "2013~",
+   "status": "불명",
+   "detail": "하루 최대 12,500 낱개 라인, 네트워크 전체 약 1,500대(검색 요약)",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "item": "TE-D07",
+   "where": "[이커머스] Greendonkey(독일)",
+   "what": "AutoStore 빈 2,300 미만, 로봇 6, 캐러셀 포트 3(Element Logic)",
+   "period": "미표기",
+   "status": "불명",
+   "detail": "Element Logic가 소형 사례로 소개",
+   "evidence_refs": [
+    "e29"
+   ]
+  },
+  {
+   "item": "TE-F08",
+   "where": "[병원 약제부] Cohen Children's Medical Center, 뉴욕 퀸즈(미국)",
+   "what": "Swisslog BoxPicker 5모듈·작업자 스테이션 3·이중온도",
+   "period": "~2024-03 보도",
+   "status": "운영 중",
+   "detail": "피킹 오류 50% 이상 감소, 시간 30% 이상 절감, 보유 재고 금액 30% 감소(2024-03 보도 기준)",
+   "evidence_refs": [
+    "e35"
+   ]
+  },
+  {
+   "item": "TE-F08",
+   "where": "[병원 약제부] 第二大阪けいさつ病院 조제실(일본)",
+   "what": "BD Rowa Vmax 약품 자동 입출고",
+   "period": "2024-03~",
+   "status": "운영 중",
+   "detail": "약 1.6×2.5×10m, 상시 7,000~8,000박스·최대 1만 박스 상정, GS1으로 로트·기한 기록(2024-07 보도 기준)",
+   "evidence_refs": [
+    "e46"
+   ]
+  }
+ ],
+ "collection_notes": [
+  "병원 쪽 ACR·GTP·AutoStore 사례는 대부분 병원 건물 안이 아니라 병원 그룹의 통합 서비스 센터(St. Luke's), 지역 물류배송센터(South West Healthcare), 약국 체인의 병원 보충 창고(Dr. Max/Viapharma), 의료재료 유통사(코니시의료기, Medline, Osaki, JC Healthcare)에 있었다. 병원 건물 안 사례는 약제부 장비(BoxPicker, BD Rowa Vmax, MedCarousel, 우한아동병원 HAIPICK 2대) 쪽에서 확인됨.",
+  "Dr. Max 프라하의 Brightpick 대수가 자료마다 다르다: Robot Report 8대(검색 요약), casestudies 19대(검색 요약), Brightpick 페이지·2026-08 기사 30대(초기 9대).",
+  "South West Healthcare 사례 페이지 안에서 공급 병원 수가 13곳과 14개 시설로 다르게 적혀 있다. 보유 재고도 '최대 6주'와 '6~8주'가 섞여 있다.",
+  "Kardex VLM 가격 글 안에서 투자 회수 기간이 본문 12개월 미만, FAQ 18개월 미만으로 다르다. SSI SCHAEFER LOGIMAT 가격은 영국판 £40,000~£75,000, 검색 요약상 다른 지역판 35,000~65,000유로로 지역판마다 표기가 다르다.",
+  "Pio 과금 방식 설명이 시점마다 다르다: 2023-01 출시 보도자료는 피킹 건당 요금·로봇은 Pio 소유, B7 자료(2024~)는 초기 구매 + 월 구독.",
+  "열리지 않은 곳: modula.us(403), mmh.com(403), directindustry(403), sdcexec(403), automation.com(403), nkchealth.org(403), warehouse-tech-navigator(402), floatic.io(네트워크 허용 목록 밖). Swisslog BoxPicker 사례 PDF(Cohen)는 텍스트 추출 실패, 사양서 PDF는 dl/E4에 내려받아 추출.",
+  "더 훑을 만한 출처: Hai Robotics 사례 목록(10페이지 이상, Healthcare 필터), Quicktron·Mushiny 사이트의 Healthcare/Medical 사례 페이지, AutoStore 사례 목록의 병원 그룹 물류센터, Kardex Karlstad Hospital·Shanghai Hospital 사례 원문, Okamura·Rapyuta의 소형 자동창고 사양서, 북경시 '机器人+医疗' 응용 시나리오 문서(jxj.beijing.gov.cn docx, 미열람).",
+  "국내 자료: 의약품·의료 유통 쪽 큐브형(지오영 B6:e26, JC Healthcare)과 임상시험 물류 ACR(Zuellig Pharma Korea), 병원 3D 큐브형 계획(양산부산대병원)이 확인됐다. 국내 병원 약제부·중앙공급실의 VLM·캐러셀 사례와 국산 토트형 ACR 제조사는 이번에 확인되지 않았다.",
+  "새 조사 질문 후보: 병원 그룹 통합 서비스 센터(CSC)·지역 물류센터와 병원 내부 보관의 역할 나눔, 약국 체인 창고가 병원 보충을 함께 하는 구조(Dr. Max), 소형 ACR 파일럿(로봇 1~2대) 실제 도입처, 일본 Rapyuta ASRS 같은 블록형 소형 자동창고의 최소 구성 수치.",
+  "WebSearch 22회 사용(예산 22회 소진)."
+ ]
+}

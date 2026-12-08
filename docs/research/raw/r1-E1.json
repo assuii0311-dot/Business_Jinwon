@@ -1,0 +1,2071 @@
+{
+ "batch": "E1",
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "TE-J02",
+   "summary": "위키백과(영문) 'Euro container' 항목: 유로박스(Eurobox, KLT=Kleinladungsträger)는 독일자동차산업협회(VDA)가 정한 VDA 4500 표준을 따르는 산업용 적층 용기로, 600×400mm와 400×300mm가 가장 흔하며 둘을 조합해 1,200×800mm 유로팔레트를 채운다. 표준 높이는 147.5mm(증분 132.5mm)와 280mm(증분 265mm) 두 가지이고, 위 상자의 발이 아래 상자 테두리에 15mm 겹쳐 들어가 쌓인다. 접이식 F-KLT도 있다. (분야: 제조)",
+   "figure": "300×200(실치수 297×198, 내치수 243×162) / 400×300(396×297, 346×265) / 600×400(594×396, 544×364) / 800×600(800×600, 752×552); 높이 147.5·280; 적층 겹침 15",
+   "unit": "mm",
+   "evidence_type": "사실",
+   "source_name": "Wikipedia 'Euro container'",
+   "source_type": "커뮤니티",
+   "url": "https://en.wikipedia.org/wiki/Eurobox",
+   "location": "Dimensions 표, Types 절",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "위키 서술. 재질은 회색 폴리프로필렌 사출 성형이 일반적이라고 적음. 자전거 트레일러·신문 배달 등 산업 밖 사용 예도 적음."
+  },
+  {
+   "ref": "e2",
+   "item": "TE-J02",
+   "summary": "DE-PACK(독일) KLT 데이터시트: VDA-KLT는 자동차 산업 물류에 맞춘 풀링 가능한 표준 용기로, 바닥이 복합(Verbund) 구조인 R-KLT와 매끈한 바닥에 배수 구멍이 있는 RL-KLT, 각각의 ESD(전도성 PP) 형이 있다. 재질은 폴리프로필렌 코폴리머이며 RL-KLT는 매끈한 내벽으로 세척이 쉽다고 적는다. 600×400 계열 높이 147.5/213/280mm, 팔레트당 적재 수량(VE)이 표로 나온다. (분야: 제조)",
+   "figure": "RL-KLT 3147: 300×200×147.5(내 243×162×129.5), 256개/팔레트; RL-KLT 4147: 400×300×147.5(내 345×260×129.5), 128개; RL-KLT 6147: 600×400×147.5(내 544×359×129.5), 64개; RL-KLT 6280: 600×400×280(내 544×359×262), 32개; 1200×800 덮개판 A1208",
+   "unit": "mm, 개/팔레트",
+   "evidence_type": "주장",
+   "source_name": "DE-PACK 'VDA-Kleinladungsträger (KLT)' 데이터시트",
+   "source_type": "기업 자료",
+   "url": "https://de-pack.de/sites/default/files/2019-11/de-pack-kleinladungstraeger-klt.pdf",
+   "location": "VDA-R-KLT·VDA-RL-KLT·ESD 표",
+   "source_date": "2019-11",
+   "lang": "de",
+   "source_check": "원문 확인",
+   "note": "PDF 메타데이터 작성일 2019-11-07. 내치수 높이는 공급사마다 다르게 표기됨(e3과 비교)."
+  },
+  {
+   "ref": "e3",
+   "item": "TE-J02",
+   "summary": "Georg Utz AG 스위스 온라인숍: RL-KLT 600×400×147mm(주문번호 40-6147.5290.1210)는 내치수 544×359×144mm, 사용 높이 129mm, 25.2L, 자중 1.80kg, PP, 막힌 벽·바닥에 배수 구멍, VDA 4500 적층형, 신호청색(RAL 5005)으로 게시되며, 단가 17.45 CHF(부가세·배송비 별도), 최소 주문 1,000개, 납기 '추후 안내'. (분야: 제조)",
+   "figure": "17.45; 1,000; 25.2; 1.80",
+   "unit": "CHF/개(VAT 별도); 개(최소주문); L; kg",
+   "evidence_type": "사실",
+   "source_name": "Utz Group 온라인숍(스위스)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://utzgroup.ch/small-load-carrier-rl-klt-600-400-147-mm-21281707",
+   "location": "제품 상세 페이지",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "하중·적층 하중 칸은 비어 있음. 배송은 스위스·리히텐슈타인만."
+  },
+  {
+   "ref": "e4",
+   "item": "TE-O04",
+   "summary": "Infor 공급관리 문서(카트·par 위치)는 교환 카트(exchange cart)를 '완전히 채운 다른 카트와 맞바꿔 물품을 빠르게 보충하는 동일한 병동(floor)·보관 카트'로 정의하고, 재고 평가 시 교환 카트는 품목 수량을 두 배로 잡는다고 적는다. par level 카트는 par 수준까지 다시 채우는 카트로 구분된다. (분야: 병원)",
+   "figure": "수량 2배",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Infor Documentation Central (Infor Supply Management) 'Cart and par locations'",
+   "source_type": "기업 자료",
+   "url": "https://docs.infor.com/ifsm/2022.x/en-us/ifsmolh/ifsmrequg/cmo1450797959247.html",
+   "location": "Cart and par locations 정의",
+   "source_date": "2022",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "WebFetch 시 최신판으로 리디렉션되어 본문 미확인. 검색 결과 요약 문구를 옮김."
+  },
+  {
+   "ref": "e5",
+   "item": "TE-O01",
+   "summary": "로봇 정보 사이트 mobile-robots.com의 Aethon 제품 목록: TUG T3·T3XL은 카트·랙용 내장 리프팅 장치(T3XL 635kg, T3 653kg 게시), TUG Exchange는 카트 밑으로 들어가 아래에서 밀어 옮기는 방식(340kg), TUG Drawer·Door 모델은 서랍 캐비닛형(227kg)으로 정리되어 있다. 모두 최대 10시간 연속 운행으로 적혀 있다. (분야: 병원)",
+   "figure": "T3XL 635 / T3 653 / Exchange 340 / Drawer 227; 10",
+   "unit": "kg; 시간",
+   "evidence_type": "주장",
+   "source_name": "mobile-robots.com Aethon 제조사 페이지",
+   "source_type": "커뮤니티",
+   "url": "https://www.mobile-robots.com/manufacturer/aethon/",
+   "location": "제품 목록",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "제3자 목록. Aethon 공식 페이지 수치(T3 1,000lb, T3XL 1,400lb, 검색 요약)와 어긋남. T3·T3XL 수치 불일치는 사이트 자체 오기 가능성."
+  },
+  {
+   "ref": "e6",
+   "item": "TE-O01",
+   "summary": "Aethon 홈페이지 검색 결과 요약: TUG 2.5 750lb, T3 1,000lb, T3XL 1,400lb이며 T3XL은 자동 내려놓기·집기(drop-off·pickup)와 전방향 이동을 한다. 기존 카트를 쓰거나 T3·T3XL 호환 '로봇 대응 카트'를 조달하도록 돕고, 기존 카트는 표준 베이스에 고정해 쓴다. T3는 길이 44인치, T3XL은 56인치까지 카트를 다룬다. (분야: 병원·제조 공통)",
+   "figure": "750 / 1,000 / 1,400; 44 / 56",
+   "unit": "lb; inch(카트 길이)",
+   "evidence_type": "주장",
+   "source_name": "Aethon 홈페이지(manufacturing 페이지)",
+   "source_type": "기업 자료",
+   "url": "https://aethon.com/manufacturing-copy/",
+   "location": "제품 비교",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "WebFetch 시 404. 검색 요약은 T3 운행시간을 12시간/10시간으로 페이지마다 다르게 적는다고 함. aethon.com/t3/ 는 기존 묶음에 이미 있음."
+  },
+  {
+   "ref": "e7",
+   "item": "TE-O03",
+   "summary": "Aethon 헬스케어 페이지 검색 결과 요약: TUG가 폐기물 수거를 더 안전하고 효율적으로 하며, 자동 비움(dumping) 장비와 연동해 직원 도움 없이 카트를 비울 수 있다고 설명한다. 더러운 카트를 어디로 어떻게 되돌리는지(오염 처리실 복귀, 정기 작업 여부)는 확인되지 않았다. (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Aethon 홈페이지(healthcare-eu)",
+   "source_type": "기업 자료",
+   "url": "https://aethon.com/healthcare-eu/",
+   "location": "Waste 절",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "WebFetch 시 404."
+  },
+  {
+   "ref": "e8",
+   "item": "TE-O01",
+   "summary": "Electrodrive '견인기·무버 고르기' 안내서: 수동 조작 전동 견인기의 히치로 핀 히치, 자동 래칭 히치, 록토우(lock-tow) 히치를 제시하고, 바퀴 4개가 모두 회전 캐스터인 트롤리는 견인기를 따라가지 못하고 코너를 자르거나 좌우로 흔들리며 여러 대를 연결한 트레인에서 문제가 커진다고 적는다. 기존 트롤리의 캐스터 2개를 고정 바퀴로 바꾸기 어려우면 고정 바퀴 스케이트 히치 부속을 쓴다. 병원 린넨 카트가 실내 카펫과 경사 6도 옥외를 지나는 예를 든다. (분야: 병원·공통)",
+   "figure": "견인력(kg) = 출발 당김힘(kg) ÷ 0.04; Tug Compact 500kg; 8~14° 경사는 Tug Incliner만",
+   "unit": "kg, 도",
+   "evidence_type": "주장",
+   "source_name": "Electrodrive 'Choosing the right tug or mover'",
+   "source_type": "기업 자료",
+   "url": "https://cdn.shopify.com/s/files/1/0978/0498/files/Choosing_the_right_Tug_or_Mover.pdf",
+   "location": "1~4절(무게·경사, 협소 공간, 히치, 바퀴 구성)",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "자율주행이 아닌 사람 조작 전동 견인기 자료. 캐스터 구성 원리는 자율 견인에도 같은 문제로 쓰일 수 있는 기록으로 남김."
+  },
+  {
+   "ref": "e9",
+   "item": "TE-O01",
+   "summary": "LOGISTICS TODAY(2026-08-03): 소프트뱅크로보틱스와 모노리스가 공동 개발한 'Begin⁺ JIG for T300'을 2026-07-31 출시했다. 기존 카고대차(カゴ台車)에 지그를 달아 PUDU T300과 원터치로 연결하며 대차 개조가 필요 없고, 4바퀴 모두 회전 캐스터인 대차도 지원한다. 목적지에서 대차를 자동으로 떼어 놓고 로봇은 지정 대기 장소로 돌아갈 수 있다. 물류·제조 현장 도입을 상정한다. (분야: 물류·제조)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "LOGISTICS TODAY",
+   "source_type": "언론",
+   "url": "https://www.logi-today.com/984188",
+   "location": "본문",
+   "source_date": "2026-08",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "적재 하중·가격 미기재."
+  },
+  {
+   "ref": "e10",
+   "item": "TE-O01",
+   "summary": "LNEWS(2025-10-16): 로봇뱅크가 주력 AMR 시리즈에 견인 기능을 개발 중이라고 발표했다. 카고대차, 선반 카트, 6륜 카트에 간단한 부착구만 달아 연결하므로 대차 교체나 큰 설비 투자가 필요 없고, 기존 잠입식(潜り込み) AMR과 함께 써서 한 현장에서 다룰 수 있는 운반 작업을 넓힌다고 한다. 2026년 1월 서비스 개시 목표. (분야: 물류·공통)",
+   "figure": "2026-01",
+   "unit": "서비스 개시 목표",
+   "evidence_type": "주장",
+   "source_name": "LNEWS",
+   "source_type": "언론",
+   "url": "https://www.lnews.jp/2025/10/r1016604.html",
+   "location": "본문",
+   "source_date": "2025-10",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "가격·사양 미공개."
+  },
+  {
+   "ref": "e11",
+   "item": "TE-O01",
+   "summary": "LNEWS(2026-10-19): 일본AI센터홀딩스가 개발 파트너 しあわせもの工房이 만든 'Noruno Atlas'를 공개했다. 기존 카고차·선반에 자동으로 도킹해 자율 운반하며, 전용 대차나 견인 기구가 필요 없고 낮고 작은 차체로 선회 시 내륜 접촉 위험을 줄인다고 한다. 현재 마케팅·기술 검증 단계이고 일반 판매는 미정. (분야: 물류)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "LNEWS",
+   "source_type": "언론",
+   "url": "https://www.lnews.jp/2026/10/s1019602.html",
+   "location": "본문",
+   "source_date": "2026-10",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "시제품. 하중·치수 미기재."
+  },
+  {
+   "ref": "e12",
+   "item": "TE-O01",
+   "summary": "샤프 AGV 도입 사례 자료 검색 결과 요약: 트러스코나카야마 '플래닛 사이타마'(2018-04 도입)는 카고차·대차 밑으로 잠입해 견인하는 형과 팔레트를 실은 핸드리프트를 견인하는 형 두 종류 AGV를 상품 자동 운반에 쓰며, 카고차 견인형이 6대라고 한다. (분야: 물류센터)",
+   "figure": "6",
+   "unit": "대(카고차 견인형)",
+   "evidence_type": "주장",
+   "source_name": "샤프 AGV 도입 사례 PDF",
+   "source_type": "기업 자료",
+   "url": "https://cgi.jp.sharp/business/case/agv/pdf/agv_detail_3.pdf",
+   "location": "",
+   "source_date": "",
+   "lang": "ja",
+   "source_check": "검색 요약",
+   "note": "PDF 일본어 글꼴 문제로 본문 추출 실패. 검색 결과 요약만 옮김."
+  },
+  {
+   "ref": "e13",
+   "item": "TE-O05",
+   "summary": "EasyMile 밀크런 사용 사례 페이지: 자율 견인(EZTow)으로 생산 구역·창고·폐기물·더니지(dunnage) 구역 사이의 '고빈도·정시 물류 흐름'을 여러 정거장을 반복 순회하며 처리하고, 자동 연결(auto-hooking)로 트레일러 적재·하역을 이동과 분리해 연속 운영을 한다고 설명한다. 라인 공급, 부품 배송, 사내 폐기물 운반, 빈 용기 회수를 적용 예로 들고, 고객으로 BMW 딩골핑 공장, Daimler 트럭 조립 공장, Bosch 루마니아, Airbus를 든다. (분야: 제조)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "EasyMile 'Milk run' 사용 사례",
+   "source_type": "기업 자료",
+   "url": "https://easymile.com/en/use-cases/milk_run",
+   "location": "본문",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "견인 용량·속도·트레일러 수 수치 없음. 실내·옥외·혼합 경로, 게이트·철도 건널목 언급."
+  },
+  {
+   "ref": "e14",
+   "item": "TE-O05",
+   "summary": "뮌헨공대(TUM) 견인열차(tugger train) 조립 라인 공급 모델링·시뮬레이션 논문 검색 요약: 견인열차 운전자가 생산 지점에 가득 찬 적재 용기를 내려주고 같은 순회에서 비워진 용기를 거둬 오며, 드라이브스루 적재 스테이션에서 열차를 자동 적재하는 구성도 있다. BMW Group의 계획 시스템을 이산사건 시뮬레이션한 결과, 도로·교차로 혼잡, 추월 공간, 공급 지점당 열차 수가 성능의 주요 요인이었다. (분야: 제조)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "TUM mediaTUM 논문 PDF(견인열차 조립 라인 공급)",
+   "source_type": "학술",
+   "url": "https://mediatum.ub.tum.de/doc/1187874/1187874.pdf",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "WebFetch 429로 본문 미확인. 같은 주제 TUM 포털 항목: https://portal.fis.tum.de/en/publications/modelling-and-simulating-the-assembly-line-supply-by-tugger-train/"
+  },
+  {
+   "ref": "e15",
+   "item": "TE-O05",
+   "summary": "fabrico.io 블로그(견인열차 대 지게차) 검색 요약: 대부분 공장이 20~60분 순회 주기를 쓰며, 30분 전후로 시작해 결품(starvation) 발생을 측정하며 조정하라고 권한다. (분야: 제조)",
+   "figure": "20~60; 30",
+   "unit": "분(순회 주기)",
+   "evidence_type": "의견",
+   "source_name": "fabrico.io 블로그 'Tugger train vs forklift material transport'",
+   "source_type": "커뮤니티",
+   "url": "https://www.fabrico.io/blog/tugger-train-vs-forklift-material-transport/",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "단일 블로그의 경험칙."
+  },
+  {
+   "ref": "e16",
+   "item": "TE-O05",
+   "summary": "스위스 동부응용과학대(OST) 석사논문 초록 검색 요약: thyssenkrupp Presta 헝가리 공장에서 라인 옆 슈퍼마켓을 견인열차로 보충하는데, 운전자가 경로를 임의로 골라 편차가 컸고 논문은 고정 경로를 제안한다. (분야: 제조)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "OST 석사논문 초록",
+   "source_type": "학술",
+   "url": "https://www.ost.ch/fileadmin/dateiliste/97_daten/abstracts/6d9eb3e5-3ce1-4711-9656-81d3ae355c44.pdf",
+   "location": "초록",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "유인 견인열차 운영 문제 기록."
+  },
+  {
+   "ref": "e17",
+   "item": "TE-O05",
+   "summary": "MiR 고객 사례: 싱가포르 Sengkang General Hospital은 MiR250 37대를 2024년 초부터 배치해 2025-09 완료했다. 수술실의 오염 기구를 중앙멸균실(CSSU)로 보내고 멸균 기구를 되돌리며(간호사가 태블릿으로 호출), 약제부→병동 투약 배송, 정해진 식사 시간에 병동 식사 배송, 깨끗한 린넨 배송을 한다. 투약 트롤리·수술 기구 카트·식사·린넨 트롤리를 쓰고 RoMi-H 미들웨어와 연결하며 승강기를 탄다. (분야: 병원)",
+   "figure": "37",
+   "unit": "대(MiR250)",
+   "evidence_type": "주장",
+   "source_name": "Mobile Industrial Robots 고객 사례 'Sengkang General Hospital'",
+   "source_type": "기업 자료",
+   "url": "https://mobile-industrial-robots.com/cases/sengkang-general-hospital",
+   "location": "본문",
+   "source_date": "2025",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "정기 순회 경로·빈 카트 회수 방식·정량 성과는 페이지에 없음. 싱가포르 최대 규모 MiR 플릿이라고 주장."
+  },
+  {
+   "ref": "e18",
+   "item": "TE-O05",
+   "summary": "Relias Media 기사 'Automatic couriers revolutionize material transport at U.S. hospitals' 검색 요약: Danbury Hospital의 HelpMate 로봇은 유연한 일정 기능을 갖춘 완전 자율 장치로 수시(p.r.n.) 운반과 정기 순회(rounds)를 모두 한다고 기술된다. (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Relias Media(옛 AHC Media)",
+   "source_type": "언론",
+   "url": "https://www.reliasmedia.com/articles/39102-automatic-couriers-revolutionize-material-transport-at-u-s-hospitals",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "clinician.com으로 리디렉션 후 403. 같은 검색에서 Mercy Hospital Jefferson 로봇이 정기 정거장마다 최대 10분 기다린 뒤 다음 정거장으로 가고 기지로 돌아간다는 요약이 나왔음(Mercy Jefferson은 D7:e8에 이미 수록)."
+  },
+  {
+   "ref": "e19",
+   "item": "TE-O05",
+   "summary": "Fraunhofer IPA 보도자료 검색 요약: 의료용 운반 로봇은 정해진 시간표에 따른 정기 운반과 태블릿·스마트폰으로 요청하는 수시 운반을 모두 수행한다. (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Fraunhofer IPA 보도자료 'A new robot for the healthcare sector transports items to patients' rooms'",
+   "source_type": "기업 자료",
+   "url": "https://ipa.fraunhofer.de/en/press-media/press_releases/a-new-robot-for-the-healthcare.html",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "같은 로봇 관련 moez.fraunhofer.de 페이지가 기존 묶음에 있음."
+  },
+  {
+   "ref": "e20",
+   "item": "TE-O05",
+   "summary": "한국산업디지털(kidd, 2026-11-03): 클로봇 주관 산업통상부 과제 '복합제조공정 실내외 물류 이송을 위한 다중대차 견인형 자율주행 물류로봇 기술 개발 및 전기차 배터리팩 제조시설 실증사업'(2023~2026-12-31, 45개월; 공동 한국통합물류협회·가우리기술·한국로봇융합연구원·부경대 산학협력단·화신) 로봇은 최대 3톤, 대차 5대를 견인하고 최대 10° 경사로를 주행하며 공정과 작업장 간 이송을 자율 수행하도록 설계됐다. 개발 막바지 단계. (분야: 제조)",
+   "figure": "3; 5; 10",
+   "unit": "톤; 대(대차); 도(경사)",
+   "evidence_type": "주장",
+   "source_name": "kidd(한국산업디지털) 기사",
+   "source_type": "언론",
+   "url": "https://kidd.co.kr/news/247979",
+   "location": "본문",
+   "source_date": "2026-11",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "대차 연결 방식은 기사에 없음. 검색 요약은 270° 장애물 인식 범위도 언급."
+  },
+  {
+   "ref": "e21",
+   "item": "TE-O05",
+   "summary": "Rockwell Automation(한국어) 사례 페이지 검색 요약: 한 공장이 적재 카트 40대를 갖춘 OTTO 100 AMR 3대를 배치해 키팅 구역에서 조립 라인 4개로 원자재를 운반한다. (분야: 제조)",
+   "figure": "3; 40; 4",
+   "unit": "대(AMR); 대(카트); 개(조립 라인)",
+   "evidence_type": "주장",
+   "source_name": "Rockwell Automation 사례 'autonomous material movement'",
+   "source_type": "기업 자료",
+   "url": "https://www.rockwellautomation.com/ko-kr/company/news/case-studies/autonomous-material-movement.html",
+   "location": "",
+   "source_date": "",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "WebFetch 403. 고객명 미확인."
+  },
+  {
+   "ref": "e22",
+   "item": "TE-O03",
+   "summary": "Robotics 24/7(2022-11-20): 미네소타 Chanhassen의 전기 부품 유통사 Waytek은 Zebra(Fetch) CartConnect100 AMR 3대와 FetchCart 32대를 사흘 만에 설치했다. AMR은 20분마다 적재된 주문 카트를 집어 풋월로 옮기고 빈 카트를 캐러셀로 되돌린다. 2007년부터 쓰던 200피트 루프(주문 토트 100개 수용, 하루 800건 설계) 컨베이어 분류 시스템을 대체해 물류센터 바닥 면적 13%를 되찾고 하루 처리 주문이 기존 자동화보다 최대 25% 늘었다고 한다. (분야: 부품 유통 풀필먼트)",
+   "figure": "3; 32; 20; 200; 100; 800; 13; 25",
+   "unit": "대(AMR); 대(카트); 분(주기); ft; 토트; 건/일; %(면적); %(처리량)",
+   "evidence_type": "주장",
+   "source_name": "Robotics 24/7",
+   "source_type": "언론",
+   "url": "https://www.robotics247.com/article/waytek_gains_throughput_space_using_zebra_mobile_robots/news",
+   "location": "본문",
+   "source_date": "2022-11",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "입고 물품 운반, 더니지·재활용품 수거도 AMR로 대체."
+  },
+  {
+   "ref": "e23",
+   "item": "TE-O03",
+   "summary": "미국 특허 US11254513B2 'Conveyor and logic systems to return, balance, and buffer processed or empty totes'(Walmart Apollo, 우선일 2017-02-02, 등록 2022-02-22): 통합(consolidation) 구역에서 비운 토트를 회수 컨베이어로 피킹(채움) 구역에 되돌리고, 각 피킹 구역 근처 센서가 빈 토트를 더 받을 여유를 감지해 제어 회로가 이송 장치·버퍼를 설정한다. 기본 구역이 차면 다른 회수 라인으로 돌리고, 필요한 곳이 없으면 대체 목적지나 고밀도 보관으로 보냈다가 수요가 생기면 다시 내보내 구역 간 빈 토트 수를 맞춘다. (분야: 이커머스·유통 풀필먼트)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Google Patents US11254513B2",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/US11254513B2/en",
+   "location": "요약, 청구항 1",
+   "source_date": "2022-02",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "출원 2019-12-16(15/883,248의 계속출원)."
+  },
+  {
+   "ref": "e24",
+   "item": "TE-O03",
+   "summary": "Logistics Viewpoints(2018-09-10) NextShift Robotics 소개 검색 요약: 로봇이 투입 지점에서 빈 토트를 가져와 피킹 구역 선반 맨 아래 칸('nest')에 놓고, 피킹이 끝나면 로봇이 그 토트를 회수하는 순환으로 시작한다. (분야: 이커머스 풀필먼트)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Logistics Viewpoints",
+   "source_type": "언론",
+   "url": "https://logisticsviewpoints.com/2018/09/10/nextshift-robotics-an-autonomous-mobile-robot-that-optimizes-the-picking-process",
+   "location": "",
+   "source_date": "2018-09",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "NextShift의 현재 사업 상태는 확인하지 않음."
+  },
+  {
+   "ref": "e25",
+   "item": "TE-O03",
+   "summary": "Agility Robotics 'AMR load/unload' 솔루션 페이지 검색 요약: 휴머노이드 Digit이 AMR과 컨베이어 사이에서 토트를 옮기고, 별도 컨베이어에서 빈 토트를 꺼내 AMR에 다시 채워 AMR이 계속 운행하게 한다. (분야: 물류)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Agility Robotics",
+   "source_type": "기업 자료",
+   "url": "https://agilityrobotics.com/solutions/amr-load-unload",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": ""
+  },
+  {
+   "ref": "e26",
+   "item": "TE-O06",
+   "summary": "캘리포니아 OSHPD(현 HCAI) 정책의도고지 PIN 69 'Automated Guided Vehicle Systems'(2020-09-03 시행): AGVS는 깨끗한·오염 린넨, 쓰레기, 의료폐기물, 환자식과 퇴식 트레이를 주로 옮기고, 운반 카트는 보통 폭 36인치에 적재 시 1,000lb를 넘으며 문·승강기·리프트·카트 세척기·쓰레기 덤퍼를 자동 작동한다. 병원은 대체설계(AMC) 승인을 받아야 하며, AGVS는 출구 복도나 복도 알코브에 주차할 수 없고 출구 복도를 충전·대기(staging) 등 중·장시간 용도로 쓸 수 없다. 보관·충전 '홈룸'에는 자동 연기감지와 비상전원 연결 자동문을 두고, 화재 경보 시 카트는 연기감지·자동문이 있는 대기실(holding room)로 가도록 프로그램해야 한다. 출구 문을 지나는 카트는 개구 폭의 절반 넘게 막으면 안 된다. (분야: 병원)",
+   "figure": "36; 1,000; 10(방화문 폐쇄 지연 상한, 초); 20(조건부)",
+   "unit": "inch(카트 폭); lb(적재 중량); 초",
+   "evidence_type": "사실",
+   "source_name": "California OSHPD/HCAI Policy Intent Notice PIN 69",
+   "source_type": "공공·법령",
+   "url": "https://hcai.ca.gov/document/pin-69_automated-guided-vehicle-systems-agvs-090320-a",
+   "location": "Background, Policy A·F·H·I·J",
+   "source_date": "2020-09",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "ANSI/ITSDF B56.5-2019를 AMC 작성 지침으로 언급. 미국 VA 설계 매뉴얼은 C4:e35·e53·e60에 수록됨."
+  },
+  {
+   "ref": "e27",
+   "item": "TE-O04",
+   "summary": "OTTO Motors 블로그(2023-02-09): OTTO 100(최대 150kg)용 스테이징 카트는 로봇이 결합·분리하는 독립 부착물로 평판·선반형 등 4종이 있다. 라인 옆에 카트를 나란히 두면 작업자가 한 카트를 비우는 동안 OTTO 100이 다음 가득 찬 카트를 가져오고, 공간이 좁으면 앞뒤로 두어 수동 교환하거나 OTTO Fleet Manager가 FIFO 버퍼로 교환을 자동 지시한다. 작업자가 웹 화면에서 카트 상태를 '가득'에서 '빔'으로 바꾸면 플릿 관리자가 빈 카트 회수와 가득 찬 카트 배송을 보낸다. 중력식 랙에서는 카트가 도킹해 게이트를 내려 부품을 굴려 넣고 다시 채우러 돌아간다. (분야: 제조)",
+   "figure": "150; 4",
+   "unit": "kg(OTTO 100 적재); 종(카트 변형)",
+   "evidence_type": "주장",
+   "source_name": "OTTO Motors(Rockwell Automation) 블로그 'OTTO staging cart unlocks automotive productivity'",
+   "source_type": "기업 자료",
+   "url": "https://ottomotors.com/blog/otto-staging-cart-unlocks-automotive-productivity/",
+   "location": "본문(side-by-side, front-to-back, gravity rack 절)",
+   "source_date": "2023-02",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "TE-O06(스테이징 배치)에도 해당. 카트 치수·하중은 미기재."
+  },
+  {
+   "ref": "e28",
+   "item": "TE-O06",
+   "summary": "CRB 'Mobile robot 성능 향상을 위한 레이아웃 설계 규칙 4가지' 검색 요약: 스테이션에 명확한 접근 경로를 두고, 오래 걸리거나 재시도가 잦은 스테이션은 로봇끼리 비켜 갈 수 없는 구간에 두지 말며, 깊은 위치는 여유 공간이나 대체 접근로가 있을 때만 쓰라고 한다. 시뮬레이션으로 막힘·불안정한 피크가 반복되는 곳의 스테이션 배치를 고치라고 권한다. (분야: 공통)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "의견",
+   "source_name": "CRB Group 블로그",
+   "source_type": "기업 자료",
+   "url": "https://www.crbgroup.com/?p=29185",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": ""
+  },
+  {
+   "ref": "e29",
+   "item": "TE-O06",
+   "summary": "control.com 'Automating Pallet Staging During Peak Dispatch Hours' 검색 요약: 스테이징 구역은 하루 동안 레인이 차고 비면서 모양이 바뀌므로, 모든 레인이 가득 찼을 때도 로봇이 자기 위치를 인식할 수 있는지 확인하라고 한다. (분야: 물류)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "의견",
+   "source_name": "control.com",
+   "source_type": "언론",
+   "url": "https://control.com/industry-articles/automating-pallet-staging-during-peak-dispatch-hours/",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "팔레트 스테이징 사례지만 캐리어 대기열 일반에 해당하는 주의점."
+  },
+  {
+   "ref": "e30",
+   "item": "TE-J02",
+   "summary": "kaiserkraft(독일 수출 온라인숍): 유로박스 600×400×145mm(Ref. 848671 10)는 내치수 558×358×142mm, 26L, PP(재생 원료 10%), 최대 하중 20kg, 사용 온도 -10~+90°C, 막힌 벽·바닥, 4개 1팩 73.90유로(개당 18.48유로, 부가세 별도, 독일 창고 FCA), 최소 주문 순액 500유로, 납기 5~6주로 게시된다. (분야: 공통)",
+   "figure": "18.48; 20; 26; 5~6",
+   "unit": "EUR/개(VAT 별도); kg(최대 하중); L; 주(납기)",
+   "evidence_type": "사실",
+   "source_name": "kaiserkraft export 온라인숍",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.export.kaiserkraft.com/containers-for-storage/stacking-containers-and-boxes/euro-box-pallet/lxwxh-600-x-400-x-145-mm/p/M31950554",
+   "location": "제품 상세(사양 표, 가격)",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "페이지 표기 자중 6.6kg은 팩(4개) 무게로 보임(확인 안 됨). 적층 하중 미기재."
+  },
+  {
+   "ref": "e31",
+   "item": "TE-J02",
+   "summary": "RS Korea(kr.rs-online.com) 검색 결과 요약: 600×400 규격 RS PRO 65L 노란색 PP 부착 덮개 용기(600×400×365mm)가 49,725원, EUROSTAT 전도성 PP ESD 상자(600×400×100mm)가 55,516.50원으로 표시되고, RS PRO 30L(150×400×600mm)·40L(200×400×600mm) 회색 PP 유로 컨테이너, Schoeller Allibert 60L 적층 용기(319×600×400mm)도 국내 사이트에 올라와 있다. 국내 KLT 전문 제조·공급사의 단가는 이번 검색에서 확인되지 않았다. (분야: 공통)",
+   "figure": "49,725; 55,516.50",
+   "unit": "원(표시 가격, VAT 포함 여부 미확인)",
+   "evidence_type": "사실",
+   "source_name": "RS Components Korea",
+   "source_type": "조달·가격 데이터",
+   "url": "https://kr.rs-online.com/web/p/storage-boxes/1783352",
+   "location": "제품 페이지",
+   "source_date": "2026-12",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "WebFetch 403. ESD 상자 URL: https://kr.rs-online.com/web/p/products/2141097, 30L: https://kr.rs-online.com/web/p/storage-boxes/7259167"
+  },
+  {
+   "ref": "e32",
+   "item": "TE-J05",
+   "summary": "BITO 'U-Turn' 적층·네스팅 용기: 180° 돌려 놓으면 적층과 네스팅이 바뀌며, 네스팅 시 부피가 약 64%(다른 곳에서는 '64% 넘게') 줄고, 같은 외곽 치수의 원뿔형 적층 용기보다 내용적이 약 20% 크고 내부 길이가 60mm 길다고 한다. 빗금 표시 측면·손잡이로 적층·네스팅 상태를 구별하고, 네스팅 때 진공이 생기지 않게 설계했다. 적재 하중 20kg(다른 절에서는 변형에 따라 최대 50kg), 적층 하중 최대 300kg, 리브형·이중 바닥은 자동 창고용. (분야: 제조·물류)",
+   "figure": "64; 20; 60; 300",
+   "unit": "%(네스팅 부피 감소); %(내용적 증가); mm; kg(적층 하중)",
+   "evidence_type": "주장",
+   "source_name": "BITO 제품 페이지 'Stack and nest container'",
+   "source_type": "기업 자료",
+   "url": "https://www.bito.com/en-gb/solutions/new-products/stack-and-nest-container/",
+   "location": "본문",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "같은 페이지 안에서 적재 하중 표기가 20kg/50kg으로 엇갈림."
+  },
+  {
+   "ref": "e33",
+   "item": "TE-J05",
+   "summary": "ORBIS 사양서 SN3024-15(LEWISBins+ Stack-N-Nest): 내부 바닥 25.8×20.8in, 높이 15.1in, 네스팅 비율 4.5:1, 토트당 최대 70lb, 적층 시 맨 아래 용기 300lb 지지, 고밀도 폴리에틸렌, 일반 제조·식품 가공·유통용(청·회색은 FDA 식품 직접 접촉 승인). 같은 검색에서 ORBIS 부착 덮개형(덮개 닫으면 적층, 비면 네스팅)은 네스팅 비율 3.0:1로 요약됐다. (분야: 제조·식품 유통)",
+   "figure": "4.5:1; 3.0:1; 70; 300",
+   "unit": "네스팅 비율; lb",
+   "evidence_type": "주장",
+   "source_name": "ORBIS Corporation 사양서",
+   "source_type": "기업 자료",
+   "url": "https://www.orbiscorporation.com/en-us/spec-sheet/11330/",
+   "location": "사양 표",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "3.0:1 수치는 검색 요약(부착 덮개형 사양서, URL 미특정)."
+  },
+  {
+   "ref": "e34",
+   "item": "TE-J05",
+   "summary": "적층·네스팅 용기 공급사들의 공간 절감 주장 검색 요약: SSI Schaefer 네스팅 용기는 빈 상태에서 75% 공간 절감, Schoeller Allibert는 '가득 차면 적층, 비면 네스팅'으로 최대 81% 공간 절감을 내세우며, 탬퍼 확인형 Integra 부착 덮개 용기(ALC)와 적층·네스팅 위치를 색으로 구분하는 2색 180° 용기를 둔다. (분야: 공통)",
+   "figure": "75; 81",
+   "unit": "%(빈 용기 공간 절감)",
+   "evidence_type": "주장",
+   "source_name": "SSI Schaefer 'Nested Containers' / Schoeller Allibert 'Stack/Nest Containers'",
+   "source_type": "기업 자료",
+   "url": "https://schoellerallibert.com/se/products/stack-nest/",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "SSI Schaefer URL: https://ssi-schaefer.com/en-de/products/storage/containers/nested-containers. 공급사마다 절감률 수치 다름(e32 64%)."
+  },
+  {
+   "ref": "e35",
+   "item": "TE-J05",
+   "summary": "Racklify 용어 사전 'Nest and stack totes in automated distribution' 검색 요약: 부착 덮개 용기(ALC)는 측벽에 경첩으로 붙은 분할·맞물림 덮개를 갖고, 덮개를 열면 아래로 접혀 깊게 네스팅된다. 분류·임시 보관 중 내용물 보호가 필요한 곳에 흔하다. 네스팅 비율(단위 길이당 겹쳐 넣을 수 있는 빈 토트 수)이 회수 물류와 빈 용기 보관 용량 계획에 영향을 준다. 180° 회전 방식은 움직이는 부품 없이 비대칭 형상으로 적층·네스팅을 바꾼다. (분야: 물류)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "의견",
+   "source_name": "Racklify 용어 사전",
+   "source_type": "커뮤니티",
+   "url": "https://racklify.com/encyclopedia/nest-and-stack-totes-in-automated-distribution/",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": ""
+  },
+  {
+   "ref": "e36",
+   "item": "TE-J05",
+   "summary": "Boxic24 가이드 'Stack nest container' 검색 요약: 폐쇄 순환에서 용기는 갈 때 가득, 올 때 빈 채로 다니며 일반 적층 용기는 귀로에도 적재 공간을 그대로 차지한다. 빈 상자 4개가 가득 찬 상자 1개 높이에 들어가면 귀로 부피가 약 4분의 1로 준다는 경험칙을 든다. (분야: 공통)",
+   "figure": "1/4",
+   "unit": "귀로 부피 비율(경험칙)",
+   "evidence_type": "의견",
+   "source_name": "Boxic24 가이드",
+   "source_type": "기업 자료",
+   "url": "https://boxic24.com/english/ratgeber/stack-nest-container",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "TE-O03(빈 캐리어 회수)과도 연결."
+  },
+  {
+   "ref": "e37",
+   "item": "TE-O03",
+   "summary": "Bhosekar·Işık·Ekşioğlu·Gilstrap·Allen(arXiv:2006.10031, 2020): 미국 사우스캐롤라이나 Greenville Memorial Hospital(Prisma Health)은 FMC Technologies AGV로 깨끗한·오염 수술 케이스 카트를 옮긴다. 전날 오후 3시부터 자재부(MD)에서 카트를 채워 레일이 달린 적재 플랫폼(detent)에 손으로 밀어 두고 중앙 AGV 제어 시스템에 요청하면 가까운 AGV가 승강기 J로 2층 케이스카트 보관구역에 내려놓는다. 수술 후 오염 카트는 2층 detent로 옮겨 AGV를 요청해 중앙멸균실(CSSD)로 보내고, 카트 세척기(3대, 지연 20분)로 씻은 뒤 자동으로 AGV 요청이 나가 MD로 되돌아가며 이 순환이 매 영업일 반복된다. (분야: 병원)",
+   "figure": "3; 20; ≤11",
+   "unit": "대(카트 세척기); 분(세척 지연); 대(케이스 카트용 AGV, 일정 기반)",
+   "evidence_type": "사실",
+   "source_name": "arXiv:2006.10031 'Simulation-Optimization of Automated Material Handling Systems in a Healthcare Facility'",
+   "source_type": "학술",
+   "url": "https://arxiv.org/pdf/2006.10031",
+   "location": "2절 시스템 설명(5~6쪽), 표(입력 파라미터)",
+   "source_date": "2020-06",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "TE-O06(detent 대기)·TE-O04에도 해당. 오후 6시 이후 식이·린넨 카트가 우선순위를 가져 케이스 카트용 AGV가 부족해짐."
+  },
+  {
+   "ref": "e38",
+   "item": "TE-O06",
+   "summary": "같은 논문: 환자 증가에 따라 물리 기반 시설을 바꾸지 않고 AGV와 케이스 카트를 늘리자 케이스 카트를 실은 AGV가 메자닌 층에서 승강기 J를 오래 기다리고, AGV끼리 추월이 안 돼 한 대가 서면 뒤따르는 AGV도 멈춰 혼잡이 생겼다. 2층 detent 용량이 다 차면 AGV는 승강기에 타지 못한다. 오염 카트가 정체에 갇혀 세척 카트·깨끗한 기구가 부족해지고 CSSD 카트 세척기가 놀기도 했다. 하루 쓰는 AGV 수를 AGV 자체를 칸반 용기로 보고 제한하는 방식을 1주 파일럿한 결과 혼잡과 이동 시간이 줄었다고 보고한다. 이동의 93%가 특정 경로에 몰렸다. (분야: 병원)",
+   "figure": "93; 1; 3",
+   "unit": "%(경로 집중); 주(파일럿); ft(AGV 간 최소 간격)",
+   "evidence_type": "사실",
+   "source_name": "arXiv:2006.10031",
+   "source_type": "학술",
+   "url": "https://arxiv.org/pdf/2006.10031",
+   "location": "2절(6~7쪽), 4절 모형 규칙, 6.1절 파일럿",
+   "source_date": "2020-06",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "e37과 같은 문헌의 다른 절. 2017년 병원 측 의뢰로 연구 시작."
+  },
+  {
+   "ref": "e39",
+   "item": "TE-O03",
+   "summary": "Vanderbilt University Medical Center 수술실 'Case Cart Transport' 표준작업절차 검색 요약: 수술실 직원이 사용한 카트를 방 밖에 두고 디스패치에 수거를 요청하면 운반원이 VUHB 오염 전용 승강기 13번으로 옮기며, 그 승강기를 쓸 수 없으면 다른 승강기를 쓴다. (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "VUMC Periop Services SOP 'Case Cart Transport'",
+   "source_type": "기업 자료",
+   "url": "https://www.vumc.org/periop-services/sites/default/files/public_files/SOP%20Case%20Cart%20Transport.pdf",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "사람 운반 방식의 회수 절차."
+  },
+  {
+   "ref": "e40",
+   "item": "TE-O03",
+   "summary": "University of Toledo Medical Center 멸균처리 정책 SP2-3 'Decontamination of case carts' 검색 요약: 멸균처리부가 모든 케이스 카트를 케이스 사이마다 자동 카트 세척기로 오염 제거·소독하며, 세척기가 고장이면 손으로 닦는다. (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "University of Toledo Medical Center 정책 SP2-3",
+   "source_type": "기업 자료",
+   "url": "https://www.utoledo.edu/policies/utmc/sterile_processing/pdfs/SP2-3-decontamination-of-case-carts.pdf",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "회수된 캐리어를 재투입 전에 세척하는 단계."
+  },
+  {
+   "ref": "e41",
+   "item": "TE-O04",
+   "summary": "ABB 로보틱스 AMR 응용 '라인 운영(Line operations)' 페이지 검색 요약: 원자재·완제품·재공품을 컨베이어에 내려놓고 집어 오는 작업과 빈 팔레트 공급(empty pallet feeding)을 AMR 라인 운영 적용 예로 든다. (분야: 제조)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "ABB Robotics AMR applications 'Material handling / Line operations'",
+   "source_type": "기업 자료",
+   "url": "https://www.abb.com/global/en/areas/robotics/applications/amr-applications/material-handling",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "WebFetch 503. 만차·공차 교환 절차의 세부는 확인 안 됨."
+  },
+  {
+   "ref": "e42",
+   "item": "TE-O04",
+   "summary": "Pharmaceutical Commerce(2009-12-24): Cardinal Health는 대량 우편주문 약국용 'EZ-Cart' 프로그램에서 무작위로 쌓은 토트 수백 개 대신, 칸막이 용기에 미리 분류해 플라스틱 빈에 담고 빈을 이동 카트에 실어 트럭에 싣는다. 약국에서는 카트를 창고 위치로 밀고 가 위치별로 진열하며, 빈과 보관 위치에 맞춘 ID 태그가 필요하다. 빈 빈과 카트는 Cardinal 창고로 돌아간다. 재보충 공정 인건비 35~40% 절감, 입고·재보충 업무 3분의 1 이상 절감을 내세우며 협력 고객은 Prime Therapeutics(미네소타 Eagan). (분야: 의약품 유통·약국)",
+   "figure": "35~40; 1/3",
+   "unit": "%(재보충 인건비 절감); 비율(입고·재보충 업무 절감)",
+   "evidence_type": "주장",
+   "source_name": "Pharmaceutical Commerce",
+   "source_type": "언론",
+   "url": "https://www.pharmaceuticalcommerce.com/view/cardinal-health-tailors-pharma-deliveries-to-high-volume-mail-order-pharmacies",
+   "location": "본문",
+   "source_date": "2009-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "기사에 'cart exchange' 용어는 없음. 마약류 보안이 팔레트·지게차보다 낫다는 고객 측 발언 인용. 현재 운영 여부 미확인."
+  },
+  {
+   "ref": "e43",
+   "item": "TE-O03",
+   "summary": "스위스 우정(Post) 보건 물류 '의료기관 캐비닛 공급(Schrankversorgung)' 페이지: Post가 소비를 감시해 재고가 떨어지기 전에 재주문하고, 직원이 취출 칸이나 칸반 보드에서 재주문 필요를 확인해 물품을 병동으로 옮기고 보관·모듈 캐비닛을 채운다(간호 인력은 주문·피킹을 하지 않음). 운반 용기 등 빈 용기와 포장재는 Post의 Medical Service Center로 되돌려 보낸다. (분야: 병원·의료기관)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Die Post(스위스) Gesundheitslogistik 'Schrankversorgung im Gesundheitswesen'",
+   "source_type": "기업 자료",
+   "url": "https://www.post.ch/de/geschaeftsloesungen/gesundheitslogistik/schrankversorgung-im-gesundheitswesen",
+   "location": "본문",
+   "source_date": "2026",
+   "lang": "de",
+   "source_check": "원문 확인",
+   "note": "용기 규격·빈도·고객 수 없음. TE-O04(외부 위탁 보충)와도 연결."
+  },
+  {
+   "ref": "e44",
+   "item": "TE-O01",
+   "summary": "LOGISTICS TODAY(2026-07-08): 모레인코퍼레이션(도쿄 나카노구)은 싱가포르 OTSAW가 개발한 의료용 자동 반송 로봇 'TransCar'의 일본 대리점으로, 기존 주사약 카트·린넨 카트·급식 카트의 하부를 개조하면 로봇이 아래로 잠입해 들어 올려 운반하므로 전용 카트로 바꿀 필요가 없다고 소개한다. 최대 500kg, 레이저 스캐너·초음파 센서·접촉 감지 범퍼, 외부망에 연결하지 않는 원내 서버 온프레미스 제어. 신축·기존 병원 도입을 염두에 둔다. (분야: 병원)",
+   "figure": "500",
+   "unit": "kg(최대 적재)",
+   "evidence_type": "주장",
+   "source_name": "LOGISTICS TODAY",
+   "source_type": "언론",
+   "url": "https://www.logi-today.com/974628",
+   "location": "본문",
+   "source_date": "2026-07",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "도입 병원명·가격 없음. Swisslog TransCar 관련 기록은 B3:e11, B7:e24."
+  },
+  {
+   "ref": "e45",
+   "item": "TE-O01",
+   "summary": "파나소닉 'HOSPI Trail' 제품 페이지 검색 요약: 목적지에서 카트를 자동으로 떼어 놓고 로봇은 다음 장소로 이동하는 '두고 가기(置き配)' 방식이며, 분리 시 카트 캐스터가 자동으로 잠긴다. (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Panasonic 'HOSPI Trail(ホスピートレイル)'",
+   "source_type": "기업 자료",
+   "url": "https://www.panasonic.com/jp/company/ppe/hospitrail.html",
+   "location": "",
+   "source_date": "",
+   "lang": "ja",
+   "source_check": "검색 요약",
+   "note": "WebFetch 403. 적재량·카트 치수·빈 카트 회수 운영은 확인 안 됨. HOSPI 본 제품 페이지는 기존 묶음에 있음."
+  },
+  {
+   "ref": "e46",
+   "item": "TE-O01",
+   "summary": "헬로티(2026-08-28, 최재규): 약 1만 종(소형 소모품~수술 자재)을 다루는 양산부산대학교병원 자동창고(구축 CJ올리브네트웍스)는 엑소텍 '스카이팟'을 택해 물품 용기는 다양하게 두고 로봇·랙 사이 교환 규격만 통일했다. 종이 상자는 규격 트레이에 올려 보관하고 설비가 옮기는 운반 단위를 트레이로 일원화했으며, 로봇이 랙을 오르내리며 토트를 입출고한다. 엑소텍은 기존 모델 대비 처리 성능 50% 향상, 시간당 최대 600토트를 밝혔다. 기사는 아마존 'Sequoia'가 같은 토트로 재고를 주고받아 식별·보관 속도를 최대 75% 높였다는 발표도 함께 전한다. (분야: 병원, 이커머스 풀필먼트)",
+   "figure": "약 10,000; 50; 600; 75",
+   "unit": "종(품목); %(처리 성능); 토트/시간; %(아마존 주장)",
+   "evidence_type": "주장",
+   "source_name": "헬로티(HelloT)",
+   "source_type": "언론",
+   "url": "https://www.hellot.net/news/article.html?no=114626",
+   "location": "양산부산대병원 사례 단락",
+   "source_date": "2026-08",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "같은 병원 스마트 물류센터 구축 보도는 B4:e14. Skypod 일반 정보는 B7:e15·e16."
+  },
+  {
+   "ref": "e47",
+   "item": "TE-O01",
+   "summary": "삼성SDS 첼로스퀘어 물류 용어집(2022-06-29): 롤테이너(롤케이지·롤박스 파렛트)는 '파렛트에 바퀴가 부착되어 지게차나 파렛트 트럭이 없는 곳에서도 운반할 수 있게 한다'고 정의하고, 종류로 U형, L형, 수퍼, 시큐리티, 보냉용 롤테이너와 롤테이너 선반을 든다. 치수·하중·회수 방식은 나오지 않는다. (분야: 물류·유통)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Cello Square(삼성SDS) 물류 용어집",
+   "source_type": "기업 자료",
+   "url": "https://www.cello-square.com/kr/blog/view-185.do",
+   "location": "롤테이너 항목",
+   "source_date": "2022-06",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "국내 롤테이너 치수·하중 표준 자료는 이번 검색에서 확인 안 됨."
+  },
+  {
+   "ref": "e48",
+   "item": "TE-J05",
+   "summary": "AliMed(의료기관 구매자 전용 페이지) 'Quantum Stack and Nest Tote'(Quantum Storage Systems 제품): 7가지 크기(11×6×18in~19-1/2×15×29-1/2in)·2색이며, 표시 가격은 11×6×18in $197.58부터 19-1/2×15×29-1/2in $386.52까지이고 크기에 따라 3개 또는 6개 케이스 단위로 판다(가격이 개당인지 케이스당인지 불명확). 쓰지 않을 때 쌓아 공간을 줄인다고만 적고 네스팅 구조 설명은 없다. 해당 변형 7영업일 내 출고, 반품 불가, 캘리포니아 Prop 65(DEHP) 경고 표기. (분야: 병원)",
+   "figure": "197.58~386.52; 7; 3 또는 6",
+   "unit": "USD(표시 가격); 영업일(출고); 개/케이스",
+   "evidence_type": "사실",
+   "source_name": "AliMed 온라인 카탈로그",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.alimed.com/products/quantum-stack-and-nest-tote",
+   "location": "제품 페이지(크기·가격 선택)",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "하중·재질 미기재."
+  },
+  {
+   "ref": "e49",
+   "item": "TE-J05",
+   "summary": "Health Care Logistics 카탈로그(issuu 'Boxes, Totes, Cases') 검색 요약: 비면 네스팅되는 폴리프로필렌 토트(덮개 별매)를 약제부 조제 시 개인 물품 보관에도 쓴다고 소개하고, 뒤쪽 멈춤이 있는 미끄럼 덮개, 일련번호가 매겨진 탬퍼 확인 봉인, 덮개 색으로 크기 구별, 경첩 덮개를 맞물려 와이어 봉인·케이블 타이로 잠그는 토트, 전용 트롤리 카트·스테인리스 카트 선반에 맞는 토트를 싣는다. (분야: 병원·약제부)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Health Care Logistics 카탈로그(issuu)",
+   "source_type": "기업 자료",
+   "url": "https://issuu.com/healthcarelogistics/docs/boxes_totes_cases",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "병원 토트 세척·회수 카트 운영 자료는 찾지 못함."
+  },
+  {
+   "ref": "e50",
+   "item": "TE-O03",
+   "summary": "MONOist(2022-12-15): Mujin이 2022-11-29 아이신 공장에 지능 로봇 2대와 AGV 31대로 차세대 부품 공급 시스템을 구축했다고 발표했다. 조립 라인 가동 상태에 맞춰 입하·보관·공급·조립·빈 상자 회수 구역 사이를 적절한 시점에 운반하며, 조립 전후 운반 작업 대부분을 AGV가 맡는다. 해당 공정 작업자가 3분의 1로 줄고 지게차·전동 카트가 필요 없어졌으며, 로봇의 3D 비전이 50종 넘는 용기를 인식한다고 한다. (분야: 제조)",
+   "figure": "2; 31; 1/3; 50+",
+   "unit": "대(지능 로봇); 대(AGV); 비율(작업자); 종(용기)",
+   "evidence_type": "주장",
+   "source_name": "MONOist",
+   "source_type": "언론",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2212/15/news076.html",
+   "location": "본문",
+   "source_date": "2022-12",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "페이지 문자 인코딩이 깨져 읽힌 부분으로 재구성. 공장명 미기재."
+  },
+  {
+   "ref": "e51",
+   "item": "TE-O01",
+   "summary": "NEDO 사례 자료(얀마아그리 '5G를 활용한 다품종 변량 생산 공장의 유연·省力 반송 시스템 구축·실증'): 농기계 혼류 생산 공장(공장에 따라 100품목 이상)에서 공급사마다 부품 대차와 견인 훅 구멍 모양이 달라 운전자가 훅을 연결하는 데 숙련이 필요했다. AGV 견인 훅 끝 카메라 영상에서 AI가 대차 훅 구멍을 찾아 AGV 방향·위치를 맞춰 자동 연결하고, AGV에 UWB 태그, 대차·생산지시서에 RF 태그를 달아 '어느 대차에 무엇이 있는지'를 관리하며, 일일 생산순서 계획으로 배송 계획을 계산한다. 훅 연결이 필요 없는 저상 잠입형 AGV 등 작업 표준화를 우선하되 어려우면 단순한 경로부터 단계적으로 자동화하라는 점, 전파 간섭·금속 차폐, 주말에만 시험 가능한 제약도 적는다. (분야: 제조)",
+   "figure": "100+",
+   "unit": "품목(공장별 생산 품목 수)",
+   "evidence_type": "사실",
+   "source_name": "NEDO 사례집(얀마아그리 사례, 13~14쪽)",
+   "source_type": "공공·법령",
+   "url": "https://www.nedo.go.jp/content/800055031.pdf",
+   "location": "13~14쪽",
+   "source_date": "",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "NEDO 조성사업 결과보고서 발췌. 비용 대비 효과가 나기 쉬운 곳으로 '다품종 소량이고 대차 제약이 강하며 사람 운반 부하가 큰 직장'을 든다."
+  },
+  {
+   "ref": "e52",
+   "item": "TE-O04",
+   "summary": "미국 특허 US6876902B2 'Automated supply cart and system'(개인 발명자 Aleks D. Nikolich, 출원 2002-02-19, 등록 2005-04-05, 만료): 병동 근처 개방형 공급 카트의 각 칸에 버튼·라벨을 두고 간호사가 환자를 고르고 물품을 꺼내며 버튼을 누르면 청구·재고 시스템으로 전송된다. '빈 칸(empty bin)' 버튼과 표시등으로 빈 칸을 알리고, 서버가 카트별 par 수준·안전재고를 추적해 안전 수준에 이르면 재고관리 시스템에 알리거나 피킹 목록을 출력한다. 카트를 통째로 맞바꾸는 방식은 기술하지 않는다. (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Google Patents US6876902B2",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/US6876902B2/en",
+   "location": "요약·상세 설명",
+   "source_date": "2005-04",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "교환식이 아닌 제자리 보충(par) 카트의 빈 칸 신호 방식으로 대비 기록."
+  }
+ ],
+ "not_found": [
+  {
+   "item": "TE-J02",
+   "queries": [
+    "Eurobehälter Krankenhaus Stationsversorgung Apotheke Transportbehälter 600x400 AWT Modulversorgung Rücklauf Leerbehälter",
+    "hospital pharmacy ward delivery totes nestable stackable tote lid seal medication tote return cart washer hospital logistics"
+   ],
+   "note": "병원 쪽 미발견: 병원에서 VDA KLT·유로박스를 쓰는 사례·규격 자료는 찾지 못함(병원은 ISO 600×400 모듈 용기 중심, B4 TE-J01)."
+  },
+  {
+   "item": "TE-J02",
+   "queries": [
+    "유로박스 600x400 규격 KLT 플라스틱 박스 공급 가격 적재"
+   ],
+   "note": "국내 KLT 전문 제조·공급사와 단가는 미발견(RS Korea 유통 가격만 검색 요약)."
+  },
+  {
+   "item": "TE-O04",
+   "queries": [
+    "カート交換方式 病院 SPD 定数 補充 病棟",
+    "病院 搬送ロボット 物品カート 交換 空カート 回収 SPD 病棟 自動搬送 導入",
+    "hospital exchange cart system supply replenishment cart swap par level"
+   ],
+   "note": "병원 쪽 일부 미발견: 일본 'カート交換方式' 정의·운영 자료와, AMR로 병동 물품 카트를 만차·공차 교환하는 새 사례는 찾지 못함(교환 카트 정의는 검색 요약만)."
+  },
+  {
+   "item": "TE-O04",
+   "queries": [
+    "AMR 满料车 空料车 交换 产线 自动 换车 料架 顶升 线边 案例",
+    "AGV 実台車 空台車 入れ替え 工場 ライン 部品供給 自動 交換 事例"
+   ],
+   "note": "병원 밖 일부 미발견: 중국어 라인 사이드 만차·공차 교환 사례 없음. 일본어 검색은 빈 상자 회수(아이신) 사례만."
+  },
+  {
+   "item": "TE-O03",
+   "queries": [
+    "空コンテナ 回収 自動 搬送 AMR 空箱 返却 物流センター ピッキング 事例",
+    "医薬品卸 通い箱 オリコン 回収 病院 薬局 配送 折りたたみコンテナ",
+    "pharmacy wholesaler returnable tote hospital deliveries nestable tamper-evident tote return program"
+   ],
+   "note": "일본 물류센터 AMR 빈 컨테이너 회수 사례, 의약품 도매 통함(通い箱)의 병원·약국 회수 운영 자료는 미발견."
+  },
+  {
+   "item": "TE-O05",
+   "queries": [
+    "hospital \"milk run\" supply delivery route wards logistics robot scheduled rounds"
+   ],
+   "note": "병원 물류를 'milk run'이라는 용어로 기술한 자료는 미발견(정기 순회 사례로 대체 수집)."
+  },
+  {
+   "item": "TE-O01",
+   "queries": [
+    "롤테이너 규격 하중 회수 물류센터 롤컨테이너 자율주행 로봇 운반"
+   ],
+   "note": "롤테이너 치수·하중 표준과 빈 롤테이너 회수 방식 자료는 미발견(종류 목록만)."
+  },
+  {
+   "item": "TE-O06",
+   "queries": [
+    "AMR cart pickup drop-off station layout floor tape staging lanes queue positions cart docking station design guide",
+    "hospital AGV cart station parking area design floor marking cart staging queue soiled clean cart station"
+   ],
+   "note": "바닥 테이프 규칙, 대기열 번호, 도킹 정렬 공차를 정한 설계 지침은 미발견. 미국 VA 매뉴얼(C4:e53)은 기존 수록이라 재기록하지 않음."
+  }
+ ],
+ "tech_cards": [
+  {
+   "item": "TE-O01",
+   "기능": "사람 없이 옮길 캐리어(토트·트레이, 카트, 롤테이너·카고대차, 이동 선반·랙)와 로봇의 결합부(잠입 리프트, 잠입 밀기, 견인 훅·지그, 자동 도킹, 상부 컨베이어)를 정하는 것.",
+   "작동 원리": "① 잠입 리프트: 로봇이 카트 밑으로 들어가 들어 올림(Aethon T3·T3XL 내장 리프팅, TransCar는 기존 카트 하부 개조 후 잠입 리프트). ② 잠입 밀기: TUG Exchange는 카트 밑으로 들어가 아래에서 밂. ③ 견인: 기존 카고대차에 지그·부착구를 달아 원터치 연결(Begin⁺ JIG for T300, 로봇뱅크), 카메라·AI로 훅 구멍을 찾아 자동 연결(얀마아그리 NEDO 실증), 수동 견인기 히치(핀·자동 래칭·록토우). ④ 전용 대차 없이 기존 카고차·선반에 자동 도킹(Noruno Atlas 시제품). ⑤ 목적지 자동 분리 후 캐스터 자동 잠금(HOSPI Trail). ⑥ 토트·트레이 단위: 운반 단위를 규격 트레이로 일원화(양산부산대병원 Skypod). 상부 롤러 컨베이어 결합은 C4 TE-B01 카드 참조.",
+   "대표 제품·공급사": "Aethon TUG T3·T3XL·Exchange·Drawer, OTSAW TransCar(일본 대리점 모레인), Panasonic HOSPI Trail, SoftBank Robotics·모노리스 Begin⁺ JIG(PUDU T300), 로봇뱅크(견인 기능 개발), 일본AI센터HD Noruno Atlas(시제품), 샤프 잠입·견인 AGV, Electrodrive 수동 견인기·히치, Exotec Skypod(토트·트레이), 롤테이너 종류(U형·L형·수퍼·시큐리티·보냉·선반, 첼로스퀘어 용어집).",
+   "용량·처리량": "Aethon 공식 검색 요약: TUG 2.5 750lb, T3 1,000lb, T3XL 1,400lb(제3자 목록은 T3XL 635kg·Exchange 340kg·Drawer 227kg). TransCar 최대 500kg. 샤프 카고차 견인형(트러스코 6대). Skypod 시간당 최대 600토트(공급사 발표).",
+   "크기·설치 조건": "Aethon T3 카트 길이 44인치, T3XL 56인치까지. 병원 AGVS 운반 카트는 보통 폭 36인치, 적재 시 1,000lb 초과(HCAI PIN 69). 4륜 모두 회전 캐스터인 트롤리는 견인 시 코너를 자르고 흔들려 트레인에서 문제가 커짐(Electrodrive). Begin⁺ JIG는 4륜 회전 캐스터 대차도 지원. Noruno Atlas는 저상·소형으로 선회 시 내륜 접촉 위험 감소 주장.",
+   "다룰 수 있는 품목": "병원: 주사약·린넨·급식·폐기물 카트, 수술 케이스 카트, 의료 소모품 토트. 병원 밖: 카고대차 화물, 공장 부품 대차, 소형 부품 토트.",
+   "적용 사례": "[병원] 양산부산대병원 자동창고(운반 단위 트레이 일원화, CJ올리브네트웍스·Exotec) / TransCar 일본 판매(병원명 미공개) / Aethon TUG(Mercy Hospital Jefferson 등, D7:e8) / 쇼난카마쿠라종합병원 MiR100 약제 카트 견인 실증(D4:e58) / Swisslog TransCar(B3:e11). [물류센터] 트러스코나카야마 플래닛 사이타마 샤프 카고차 견인 AGV 6대(2018-04~). [제조] 얀마아그리 AGV 훅 자동 연결 실증(NEDO).",
+   "연동 방식": "TransCar 원내 서버 온프레미스 제어. 얀마아그리: AGV UWB 태그, 대차·생산지시서 RF 태그로 '어느 대차에 무엇이' 관리, 생산순서 계획 기반 배송 계획.",
+   "안전·인증": "TransCar: 레이저 스캐너·초음파 센서·접촉 감지 범퍼. HCAI PIN 69: 카트 하중이 승강기·바닥·경사로 한계를 넘지 않을 것.",
+   "위생": "",
+   "유지보수": "Aethon 운행 시간 10시간(제3자 목록), 12시간(공식 일부 페이지) 등 출처별 차이.",
+   "가격": "",
+   "리드타임": "",
+   "알려진 문제": "공급사별 대차·훅 구멍 형상이 제각각이면 연결에 숙련이 필요하고 자동화가 어려움(NEDO). 전파 간섭·금속 차폐, 시험이 주말에 한정되는 제약(NEDO). 캐스터 구성에 따라 견인 추종성이 달라짐(Electrodrive). 롤테이너 치수·하중의 국내 표준 자료는 확인 안 됨.",
+   "evidence_refs": [
+    "e5",
+    "e6",
+    "e8",
+    "e9",
+    "e10",
+    "e11",
+    "e12",
+    "e26",
+    "e44",
+    "e45",
+    "e46",
+    "e47",
+    "e51",
+    "D7:e8",
+    "D4:e58",
+    "B3:e11",
+    "C4:e1"
+   ]
+  },
+  {
+   "item": "TE-O03",
+   "기능": "비운 토트·트레이·카트를 모아 출발지(채움·보충 지점)로 되돌리는 회수 순환.",
+   "작동 원리": "① 정기 주기: AMR이 20분마다 적재 카트를 가져가며 빈 카트를 되돌림(Waytek). ② 호출: 수술 후 오염 카트를 detent에 두고 중앙 AGV 시스템에 요청(GMH), 사람 운반원 디스패치 호출(VUMC). ③ 이벤트 자동 요청: 카트 세척 완료 시 자동으로 AGV 요청(GMH). ④ 센서 감지·균형: 회수 컨베이어에서 피킹 구역별 여유를 센서로 감지해 빈 토트를 돌리고 남으면 버퍼·고밀도 보관(Walmart 특허). ⑤ 라인 가동 상태 연동: 조립 라인 상태에 맞춰 빈 상자 회수 구역까지 AGV 운반(아이신·Mujin). ⑥ 외부 위탁: 공급자가 병동 캐비닛 보충 후 빈 용기·포장재를 자기 센터로 회수(Swiss Post). ⑦ 로봇 간 보충: 휴머노이드가 컨베이어에서 빈 토트를 꺼내 AMR에 다시 채움(Agility).",
+   "대표 제품·공급사": "Zebra(Fetch) CartConnect100·FetchCart, FMC Technologies 병원 AGV, Walmart 회수 컨베이어 특허, Mujin·AGV, Aethon TUG(폐기물 카트 자동 비움 장비 연동), NextShift(빈 토트를 피킹 구역에 놓고 회수), Agility Digit, Swiss Post Medical Service Center.",
+   "용량·처리량": "Waytek: AMR 3대·카트 32대, 20분 주기, 기존 200ft 루프(토트 100개, 하루 800건 설계) 대체, 처리량 최대 25%↑, 면적 13% 회수(주장). GMH: 카트 세척기 3대, 세척 지연 20분, 케이스 카트용 AGV ≤11대. 아이신: AGV 31대, 작업자 1/3(발표).",
+   "크기·설치 조건": "병원 카트 세척기·오염 전용 승강기(VUMC 13번, GMH 승강기 G·K) 경로가 회수 순환에 포함됨.",
+   "다룰 수 있는 품목": "수술 케이스 카트, 폐기물·린넨 카트, 주문 토트·카트, 부품 빈 상자, 운반 용기.",
+   "적용 사례": "[병원] Greenville Memorial Hospital 케이스 카트 AGV 회수·세척·재투입 / VUMC 사람 운반 회수 SOP / UToledo 케이스 카트 세척 정책 / 스위스 Post 병동 캐비닛 공급 빈 용기 회수 / 삼성창원병원 로봇 빈 카트 회수(B3:e25, C7:e27). [풀필먼트] Waytek(전기 부품 유통) / Walmart 특허 / NextShift. [제조] 아이신 공장(Mujin).",
+   "연동 방식": "중앙 AGV 제어 시스템 요청(GMH), 세척기 완료 신호→AGV 자동 요청(GMH), 피킹 구역 센서→제어 회로(Walmart), 라인 가동 상태→운반 지시(아이신).",
+   "안전·인증": "",
+   "위생": "케이스 카트는 케이스 사이마다 자동 카트 세척기로 오염 제거·소독, 세척기 고장 시 손으로 닦음(UToledo). 오염 카트는 별도 승강기·경로 사용(VUMC, GMH).",
+   "유지보수": "",
+   "가격": "",
+   "리드타임": "Waytek AMR 플릿 사흘 만에 설치(기사).",
+   "알려진 문제": "GMH: AGV·카트를 늘리면서 시설을 바꾸지 않아 승강기 대기·추월 불가로 정체, 오염 카트가 갇혀 세척 카트·깨끗한 기구 부족, 세척기 유휴. 오후 6시 이후 식이·린넨 카트 우선으로 케이스 카트용 AGV 부족.",
+   "evidence_refs": [
+    "e7",
+    "e22",
+    "e23",
+    "e24",
+    "e25",
+    "e37",
+    "e39",
+    "e40",
+    "e43",
+    "e50",
+    "B3:e25",
+    "C7:e27"
+   ]
+  },
+  {
+   "item": "TE-O04",
+   "기능": "가득 찬 캐리어를 가져다 두고 빈 캐리어를 가져가는 한 번의 교환으로 보충하는 운영.",
+   "작동 원리": "① 교환 카트(병원): 같은 카트 2대를 두고 채운 카트와 통째로 맞바꿈, 재고 평가 시 수량 2배(Infor 정의). 대비 방식인 par 카트는 제자리에서 par까지 채움(특허 US6876902는 빈 칸 버튼·표시등으로 보충 신호). ② 2빈 방식은 B4 TE-D04 카드 참조. ③ AMR 교환: 작업자가 웹 화면에서 카트 상태를 '빔'으로 바꾸면 플릿 관리자가 빈 카트 회수와 가득 찬 카트 배송을 보냄. 나란히 배치하면 작업자가 하나를 비우는 동안 다음 카트 도착, 앞뒤 배치는 FIFO 버퍼로 자동 교환(OTTO). ④ 카트째 배송: 사전 분류 빈을 카트에 실어 배송하고 빈 빈·카트 회수(Cardinal EZ-Cart). ⑤ 빈 팔레트 공급(ABB 라인 운영).",
+   "대표 제품·공급사": "Infor Supply Management(교환 카트 관리), OTTO 100·스테이징 카트·OTTO Fleet Manager, Cardinal Health EZ-Cart, ABB AMR, Tecsys·Owens & Minor 2빈(B4).",
+   "용량·처리량": "OTTO 100 최대 150kg, 스테이징 카트 4종. Cardinal EZ-Cart 재보충 인건비 35~40% 절감(주장).",
+   "크기·설치 조건": "교환 카트는 같은 카트가 2배 필요(수량 2배). OTTO: 공간이 좁으면 앞뒤 배치.",
+   "다룰 수 있는 품목": "병동 소모품 카트, 라인 부품, 약국 입고 의약품.",
+   "적용 사례": "[병원] 교환 카트 정의(Infor) / GMH 케이스 카트(채운 카트 배송·오염 카트 회수, e37) / 삼성창원병원 카트형 물품장 배송·빈 카트 회수(B3:e25). [의약품 유통] Cardinal Health–Prime Therapeutics EZ-Cart(2009). [제조] OTTO 자동차 라인 사이드 카트 교환.",
+   "연동 방식": "OTTO Fleet Manager 웹 화면 상태 변경(오픈 API는 D2:e44). Cardinal: 빈과 보관 위치 ID 태그 대응.",
+   "안전·인증": "",
+   "위생": "",
+   "유지보수": "",
+   "가격": "",
+   "리드타임": "",
+   "알려진 문제": "병원 AMR이 병동에서 가득 찬 물품 카트와 빈 카트를 자동 교환하는 공개 사례는 이번 검색에서 삼성창원병원(기존 수록) 외 확인 안 됨. 일본 'カート交換方式' 정의 자료 미발견.",
+   "evidence_refs": [
+    "e4",
+    "e27",
+    "e41",
+    "e42",
+    "e52",
+    "e37",
+    "B3:e25",
+    "B4:e27",
+    "B4:e29",
+    "D2:e44"
+   ]
+  },
+  {
+   "item": "TE-O05",
+   "기능": "정해진 경로·시간에 여러 정거장을 돌며 가득 찬 캐리어를 내리고 빈 캐리어를 거두는 순회 운반.",
+   "작동 원리": "① 견인열차(tugger train) 밀크런: 한 번 순회에 가득 찬 용기를 내리고 빈 용기를 거둠, 드라이브스루 스테이션 자동 적재(TUM). ② 자율 견인: 자동 연결(auto-hooking)로 적재·하역과 이동 분리(EasyMile). ③ 다중 대차 견인 자율주행 로봇(클로봇 과제, 대차 5대). ④ 병원 정기 순회: 정해진 정거장마다 대기 후 다음 정거장, 기지 복귀(Mercy Jefferson, D7:e8), 정기 순회와 수시 호출 병행(HelpMate, Fraunhofer IPA), 정해진 식사 시간 배송(Sengkang).",
+   "대표 제품·공급사": "EasyMile EZTow, 클로봇 다중대차 견인 로봇(개발), OTTO 100, MiR250, Aethon TUG, HelpMate(과거), Fraunhofer IPA 운반 로봇.",
+   "용량·처리량": "클로봇: 최대 3톤·대차 5대·경사 10°. EasyMile: 수치 미공개. 순회 주기 20~60분, 30분 시작 권고(블로그 의견). Rockwell 사례: OTTO 100 3대·카트 40대·조립 라인 4개.",
+   "크기·설치 조건": "견인 트레인은 회전 캐스터 구성에 따라 코너 추종성 문제(Electrodrive, e8). EasyMile: 실내·옥외·혼합 경로, 게이트·철도 건널목.",
+   "다룰 수 있는 품목": "라인 부품 용기, 더니지·폐기물, 식사·린넨·약품·수술 기구 카트.",
+   "적용 사례": "[병원] Sengkang General Hospital MiR250 37대(정시 식사·린넨·투약·CSSU) / Danbury Hospital HelpMate 순회 / Mercy Hospital Jefferson TUG 정거장 순회(D7:e8). [제조] BMW 딩골핑·Daimler·Bosch 루마니아(EasyMile 고객 주장) / thyssenkrupp Presta 헝가리(유인 견인열차) / 전기차 배터리팩 공장 실증(클로봇) / Rockwell OTTO 키팅→조립 라인.",
+   "연동 방식": "Sengkang: RoMi-H 미들웨어, 승강기 탑승.",
+   "안전·인증": "",
+   "위생": "",
+   "유지보수": "",
+   "가격": "",
+   "리드타임": "",
+   "알려진 문제": "견인열차 시뮬레이션에서 도로·교차로 혼잡, 추월 공간, 공급 지점당 열차 수가 성능 요인(TUM). 유인 운전자가 경로를 임의로 골라 편차(OST 논문). 병원에서 'milk run' 용어로 기술한 자료는 찾지 못함.",
+   "evidence_refs": [
+    "e13",
+    "e14",
+    "e15",
+    "e16",
+    "e17",
+    "e18",
+    "e19",
+    "e20",
+    "e21",
+    "e8",
+    "D7:e8"
+   ]
+  },
+  {
+   "item": "TE-O06",
+   "기능": "출발·도착 지점에서 캐리어가 기다리는 구역(적재 스탠드, detent, 스테이징 레인, 대기실·홈룸)과 대기열 관리.",
+   "작동 원리": "① detent: 레일이 달린 적재·하역 플랫폼에 카트를 손으로 밀어 두고 AGV 요청(GMH). detent 용량이 다 차면 AGV가 승강기에 진입하지 못하게 하는 규칙. ② 라인 사이드 스테이징: 나란히(작업자가 비우는 동안 다음 카트 도착) 또는 앞뒤(FIFO 버퍼) 배치(OTTO). ③ 병원 홈룸·대기실: 보관·충전 홈룸과 화재 시 대기실(holding room)을 따로 두고 출구 복도·알코브에서 주차·충전·대기 금지(HCAI PIN 69). ④ 바닥 표시 경로·위험구역 표시는 VA 매뉴얼(C4:e53).",
+   "대표 제품·공급사": "OTTO 스테이징 카트·Fleet Manager, FMC Technologies AGV detent, CRB(레이아웃 컨설팅).",
+   "용량·처리량": "",
+   "크기·설치 조건": "HCAI: 카트 폭 보통 36인치, 출구 문 개구 폭 절반 초과 점유 금지, 방화문 폐쇄 지연 10초 이하(조건부 20초). GMH 모형: AGV 간 최소 3ft, 승강기당 최대 AGV 2대. VA: 장애물과 0.5m 이격(C4:e53).",
+   "다룰 수 있는 품목": "카트 전반(케이스 카트, 부품 카트), 팔레트(control.com).",
+   "적용 사례": "[병원] GMH 2층 detent·케이스카트 보관구역 / 캘리포니아 병원 AGVS 대체설계 승인 조건(HCAI). [제조] OTTO 자동차 라인 사이드 스테이징. [물류] 팔레트 스테이징 레인(control.com).",
+   "연동 방식": "OTTO: 웹 화면 상태 변경→자동 교환 지시. GMH: 중앙 AGV 제어 시스템.",
+   "안전·인증": "HCAI PIN 69(ANSI/ITSDF B56.5-2019 참고), VA PG 18-10(C4:e35·e53).",
+   "위생": "",
+   "유지보수": "",
+   "가격": "",
+   "리드타임": "",
+   "알려진 문제": "대기 구역 용량 부족이 승강기 대기·정체로 번짐(GMH). 레인이 모두 찬 상태에서 로봇 위치 인식 확인 필요(control.com, 의견). 재시도가 잦은 스테이션을 비켜 갈 수 없는 구간에 두지 말라는 권고(CRB, 의견). 바닥 테이프·대기열 번호 표준 자료는 찾지 못함.",
+   "evidence_refs": [
+    "e26",
+    "e27",
+    "e28",
+    "e29",
+    "e38",
+    "e37",
+    "C4:e35",
+    "C4:e53"
+   ]
+  },
+  {
+   "item": "TE-J02",
+   "기능": "VDA 4500 소형 적재 용기(KLT)와 유로박스(600×400 계열) 표준 토트.",
+   "작동 원리": "1,200×800 유로팔레트를 나누는 치수(600×400, 400×300, 300×200)로 만들고, 위 상자의 발이 아래 테두리에 15mm 겹쳐 적층. R-KLT(복합 바닥)·RL-KLT(매끈한 바닥+배수 구멍)·ESD형·접이식 F-KLT.",
+   "대표 제품·공급사": "DE-PACK, Georg Utz, kaiserkraft(유통), RS Components Korea(유통: RS PRO, EUROSTAT, Schoeller Allibert), BITO, IPL Schoeller·Schneider·Dräxlmaier(검색 결과 목록).",
+   "용량·처리량": "Utz RL-KLT 6147 25.2L, 사용 높이 129mm. kaiserkraft 600×400×145 26L, 최대 하중 20kg.",
+   "크기·설치 조건": "외곽 600×400×147.5(내 544×359×129.5) 등. 높이 147.5/213/280mm. 팔레트당 RL-KLT 3147 256개, 4147 128개, 6147 64개, 6280 32개(DE-PACK). 내부 높이는 공급사마다 다르게 표기(129.5 vs 144mm).",
+   "다룰 수 있는 품목": "자동차·제조 부품, 전자 부품(ESD형).",
+   "적용 사례": "[제조] 자동차 산업 공급망 표준 용기(풀링 가능). [병원] 병원에서 KLT·유로박스를 쓰는 사례는 이번 검색에서 확인 안 됨(병원 ISO 600×400 모듈 용기는 B4 TE-J01·TE-D01 참조).",
+   "연동 방식": "라벨 홀더(DE-PACK), 1,200×800 덮개판.",
+   "안전·인증": "VDA 4500 준거 표기.",
+   "위생": "RL-KLT 매끈한 내벽으로 세척 용이(DE-PACK 주장), 배수 구멍.",
+   "유지보수": "",
+   "가격": "Utz RL-KLT 600×400×147 17.45 CHF/개(VAT 별도, 최소 1,000개). kaiserkraft 유로박스 600×400×145 18.48 EUR/개(VAT 별도, 4개 1팩, 최소 순액 500 EUR). RS Korea 65L 부착 덮개 용기 49,725원, ESD 상자 55,516.50원(검색 요약).",
+   "리드타임": "kaiserkraft 5~6주. Utz '추후 안내'.",
+   "알려진 문제": "공칭 치수와 실치수(예: 600×400 → 594×396) 차이, 공급사별 내치수 차이. 국내 KLT 전문 공급사 단가 미확인.",
+   "evidence_refs": [
+    "e1",
+    "e2",
+    "e3",
+    "e30",
+    "e31",
+    "B4:e15",
+    "B4:e17"
+   ]
+  },
+  {
+   "item": "TE-J05",
+   "기능": "가득 찼을 때는 쌓고(적층) 비었을 때는 겹쳐 넣어(네스팅) 회수·보관 부피를 줄이는 용기 구조.",
+   "작동 원리": "① 180° 회전: 비대칭 형상으로 한 방향은 적층, 돌리면 네스팅(BITO U-Turn, ORBIS, Schoeller 2색 180°). ② 부착 덮개(ALC): 경첩 분할 덮개를 닫으면 적층, 열어 접으면 깊게 네스팅, 봉인 가능. ③ 원뿔형 적층 용기 대비 네스팅 시 진공 방지 설계(BITO). 빈 토트를 한 장씩 분리하는 디스태커는 B6 TE-G03 카드 참조.",
+   "대표 제품·공급사": "BITO U-Turn, ORBIS Stack-N-Nest·ALC, SSI Schaefer 네스팅 용기, Schoeller Allibert Stack/Nest·Integra ALC, Quantum Storage Systems(AliMed 판매), Health Care Logistics 토트.",
+   "용량·처리량": "BITO 적층 하중 최대 300kg, 적재 20kg(일부 50kg). ORBIS SN3024-15 토트당 70lb, 적층 시 300lb.",
+   "크기·설치 조건": "네스팅 비율: ORBIS 4.5:1, ALC 3.0:1(검색 요약). 공간 절감 주장: BITO 약 64%, SSI Schaefer 75%, Schoeller 최대 81%. 경험칙: 빈 상자 4개가 1개 높이에 들어가면 귀로 부피 약 1/4(Boxic24). BITO는 같은 외곽 원뿔형 대비 내용적 약 20%↑ 주장.",
+   "다룰 수 있는 품목": "제조 부품, 식품, 유통 주문품, 병원·약제부 물품(Health Care Logistics·AliMed).",
+   "적용 사례": "[병원] AliMed가 의료기관 구매자에게 Quantum Stack and Nest Tote 판매, Health Care Logistics 약제부용 네스팅 토트·탬퍼 봉인 / [제조·식품·유통] BITO·ORBIS·SSI Schaefer·Schoeller 공급.",
+   "연동 방식": "BITO 리브형·이중 바닥은 자동 창고용.",
+   "안전·인증": "ORBIS 청·회색 FDA 식품 직접 접촉 승인. AliMed 표기 Prop 65(DEHP) 경고.",
+   "위생": "",
+   "유지보수": "",
+   "가격": "AliMed Quantum Stack and Nest Tote $197.58~$386.52(크기별, 개당·케이스당 불명확, 3·6개 케이스).",
+   "리드타임": "AliMed 해당 변형 7영업일 출고.",
+   "알려진 문제": "공간 절감률이 공급사마다 다르고 모두 자사 주장. 같은 BITO 페이지 안에서 적재 하중 표기 불일치. 병원 토트 세척·회수 운영 자료는 찾지 못함.",
+   "evidence_refs": [
+    "e32",
+    "e33",
+    "e34",
+    "e35",
+    "e36",
+    "e48",
+    "e49",
+    "B6:e57",
+    "B6:e62"
+   ]
+  }
+ ],
+ "players": [
+  {
+   "name": "DE-PACK",
+   "country": "DE",
+   "category": "PC15",
+   "product": "VDA R-KLT·RL-KLT·ESD KLT 용기",
+   "url": "https://de-pack.de/sites/default/files/2019-11/de-pack-kleinladungstraeger-klt.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e2"
+   ]
+  },
+  {
+   "name": "Georg Utz AG (Utz Group)",
+   "country": "CH",
+   "category": "PC15",
+   "product": "RL-KLT·R-KLT 소형 적재 용기, 유로 용기",
+   "url": "https://utzgroup.ch/small-load-carrier-rl-klt-600-400-147-mm-21281707",
+   "medical_reference": "",
+   "api": "",
+   "note": "온라인숍 단가 게시",
+   "evidence_refs": [
+    "e3"
+   ]
+  },
+  {
+   "name": "Infor",
+   "country": "US",
+   "category": "PC16",
+   "product": "Infor Supply Management(카트·par 위치·교환 카트 관리)",
+   "url": "https://docs.infor.com/ifsm/2022.x/en-us/ifsmolh/ifsmrequg/cmo1450797959247.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "name": "Aethon (ST Engineering Aethon)",
+   "country": "US",
+   "category": "PC01",
+   "product": "TUG T3·T3XL·TUG Exchange·TUG Drawer",
+   "url": "https://www.mobile-robots.com/manufacturer/aethon/",
+   "medical_reference": "병원 물류(기존 묶음 B3 등 참조)",
+   "api": "",
+   "note": "카트 리프팅형·잠입 밀기형",
+   "evidence_refs": [
+    "e5",
+    "e6",
+    "e7"
+   ]
+  },
+  {
+   "name": "Electrodrive",
+   "country": "AU",
+   "category": "PC02",
+   "product": "Tug Compact·Tug Evo·Tug Classic 수동 전동 견인기, 히치",
+   "url": "https://cdn.shopify.com/s/files/1/0978/0498/files/Choosing_the_right_Tug_or_Mover.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "국가 표기는 자료에서 직접 확인 안 됨(추정)",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "name": "ソフトバンクロボティクス(SoftBank Robotics)",
+   "country": "JP",
+   "category": "PC01",
+   "product": "PUDU T300용 견인 지그 Begin⁺ JIG for T300",
+   "url": "https://www.logi-today.com/984188",
+   "medical_reference": "",
+   "api": "",
+   "note": "모노리스와 공동 개발",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "name": "モノリス(Monolith)",
+   "country": "JP",
+   "category": "PC03",
+   "product": "Begin⁺ JIG for T300 공동 개발",
+   "url": "https://www.logi-today.com/984188",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "name": "Pudu Robotics",
+   "country": "CN",
+   "category": "PC02",
+   "product": "PUDU T300 운반 로봇",
+   "url": "https://www.logi-today.com/984188",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "name": "ロボットバンク(Robot Bank)",
+   "country": "JP",
+   "category": "PC02",
+   "product": "잠입식 AMR, AMR 견인 기능(개발)",
+   "url": "https://www.lnews.jp/2025/10/r1016604.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "name": "日本AIセンターホールディングス",
+   "country": "JP",
+   "category": "PC02",
+   "product": "Noruno Atlas(카고차 자동 도킹 운반 로봇, 시제품)",
+   "url": "https://www.lnews.jp/2026/10/s1019602.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "개발: しあわせもの工房",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "name": "しあわせもの工房",
+   "country": "JP",
+   "category": "PC21",
+   "product": "Noruno Atlas 개발",
+   "url": "https://www.lnews.jp/2026/10/s1019602.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "name": "シャープ(Sharp)",
+   "country": "JP",
+   "category": "PC02",
+   "product": "잠입·견인형 AGV",
+   "url": "https://cgi.jp.sharp/business/case/agv/pdf/agv_detail_3.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "トラスコ中山(TRUSCO Nakayama)",
+   "country": "JP",
+   "category": "PC27",
+   "product": "물류센터 '플래닛 사이타마' 운영",
+   "url": "https://cgi.jp.sharp/business/case/agv/pdf/agv_detail_3.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "공구 도매 자사 물류센터",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "EasyMile",
+   "country": "FR",
+   "category": "PC02",
+   "product": "EZTow 자율 견인 차량",
+   "url": "https://easymile.com/en/use-cases/milk_run",
+   "medical_reference": "",
+   "api": "",
+   "note": "고객으로 BMW·Daimler·Bosch Romania·Airbus 제시",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "Technical University of Munich (TUM)",
+   "country": "DE",
+   "category": "PC22",
+   "product": "견인열차 라인 공급 모델링·시뮬레이션 연구",
+   "url": "https://mediatum.ub.tum.de/doc/1187874/1187874.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "Fabrico",
+   "country": "",
+   "category": "PC26",
+   "product": "제조 유지보수·운영 소프트웨어 블로그",
+   "url": "https://www.fabrico.io/blog/tugger-train-vs-forklift-material-transport/",
+   "medical_reference": "",
+   "api": "",
+   "note": "국가 미확인",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "name": "OST Ostschweizer Fachhochschule",
+   "country": "CH",
+   "category": "PC22",
+   "product": "견인열차 경로 고정화 석사논문",
+   "url": "https://www.ost.ch/fileadmin/dateiliste/97_daten/abstracts/6d9eb3e5-3ce1-4711-9656-81d3ae355c44.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "Mobile Industrial Robots (MiR)",
+   "country": "DK",
+   "category": "PC02",
+   "product": "MiR250 등 AMR",
+   "url": "https://mobile-industrial-robots.com/cases/sengkang-general-hospital",
+   "medical_reference": "Sengkang General Hospital(싱가포르) 37대, 2025-09 배치 완료",
+   "api": "RoMi-H 연결",
+   "note": "",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "name": "Sengkang General Hospital",
+   "country": "SG",
+   "category": "PC26",
+   "product": "병원(AMR 37대 운영)",
+   "url": "https://mobile-industrial-robots.com/cases/sengkang-general-hospital",
+   "medical_reference": "자체",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "name": "Fraunhofer IPA",
+   "country": "DE",
+   "category": "PC22",
+   "product": "의료용 운반 로봇 연구",
+   "url": "https://ipa.fraunhofer.de/en/press-media/press_releases/a-new-robot-for-the-healthcare.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "클로봇",
+   "country": "KR",
+   "category": "PC02",
+   "product": "다중대차 견인형 자율주행 물류로봇(개발 과제 주관)",
+   "url": "https://kidd.co.kr/news/247979",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "name": "한국통합물류협회",
+   "country": "KR",
+   "category": "PC24",
+   "product": "다중대차 견인 로봇 과제 공동연구",
+   "url": "https://kidd.co.kr/news/247979",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "name": "가우리기술",
+   "country": "KR",
+   "category": "PC21",
+   "product": "다중대차 견인 로봇 과제 공동연구",
+   "url": "https://kidd.co.kr/news/247979",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "name": "한국로봇융합연구원",
+   "country": "KR",
+   "category": "PC22",
+   "product": "다중대차 견인 로봇 과제 공동연구",
+   "url": "https://kidd.co.kr/news/247979",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "name": "부경대학교 산학협력단",
+   "country": "KR",
+   "category": "PC22",
+   "product": "다중대차 견인 로봇 과제 공동연구",
+   "url": "https://kidd.co.kr/news/247979",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "name": "화신",
+   "country": "KR",
+   "category": "PC26",
+   "product": "다중대차 견인 로봇 과제 공동연구(자동차 부품)",
+   "url": "https://kidd.co.kr/news/247979",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "name": "OTTO Motors (Rockwell Automation)",
+   "country": "CA",
+   "category": "PC02",
+   "product": "OTTO 100·1500·Lifter AMR, 스테이징 카트, OTTO Fleet Manager",
+   "url": "https://ottomotors.com/blog/otto-staging-cart-unlocks-automotive-productivity/",
+   "medical_reference": "",
+   "api": "OTTO Fleet Manager 웹 화면 카트 상태 변경(D2:e44에 오픈 API 기록)",
+   "note": "",
+   "evidence_refs": [
+    "e21",
+    "e27"
+   ]
+  },
+  {
+   "name": "Zebra Technologies (Fetch Robotics)",
+   "country": "US",
+   "category": "PC02",
+   "product": "CartConnect100 AMR, FetchCart",
+   "url": "https://www.robotics247.com/article/waytek_gains_throughput_space_using_zebra_mobile_robots/news",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "name": "Waytek",
+   "country": "US",
+   "category": "PC27",
+   "product": "전기 부품 유통·자사 풀필먼트 센터",
+   "url": "https://www.robotics247.com/article/waytek_gains_throughput_space_using_zebra_mobile_robots/news",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "name": "Walmart Apollo LLC",
+   "country": "US",
+   "category": "PC27",
+   "product": "빈 토트 회수·균형·버퍼 컨베이어 특허",
+   "url": "https://patents.google.com/patent/US11254513B2/en",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "name": "NextShift Robotics",
+   "country": "US",
+   "category": "PC28",
+   "product": "토트 운반 피킹 AMR",
+   "url": "https://logisticsviewpoints.com/2018/09/10/nextshift-robotics-an-autonomous-mobile-robot-that-optimizes-the-picking-process",
+   "medical_reference": "",
+   "api": "",
+   "note": "현재 사업 상태 미확인",
+   "evidence_refs": [
+    "e24"
+   ]
+  },
+  {
+   "name": "Agility Robotics",
+   "country": "US",
+   "category": "PC10",
+   "product": "휴머노이드 Digit(AMR 토트 적재·하역)",
+   "url": "https://agilityrobotics.com/solutions/amr-load-unload",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "name": "California HCAI (옛 OSHPD)",
+   "country": "US",
+   "category": "PC24",
+   "product": "PIN 69 AGVS 정책의도고지",
+   "url": "https://hcai.ca.gov/document/pin-69_automated-guided-vehicle-systems-agvs-090320-a",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "name": "CRB Group",
+   "country": "US",
+   "category": "PC20",
+   "product": "시설 설계·자동화 컨설팅",
+   "url": "https://www.crbgroup.com/?p=29185",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "name": "kaiserkraft (KAISER+KRAFT)",
+   "country": "DE",
+   "category": "PC15",
+   "product": "유로박스·적층 용기 온라인 판매",
+   "url": "https://www.export.kaiserkraft.com/containers-for-storage/stacking-containers-and-boxes/euro-box-pallet/lxwxh-600-x-400-x-145-mm/p/M31950554",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "name": "RS Components Korea",
+   "country": "KR",
+   "category": "PC15",
+   "product": "유로 컨테이너·ESD 상자 유통(RS PRO, EUROSTAT, Schoeller Allibert)",
+   "url": "https://kr.rs-online.com/web/p/storage-boxes/1783352",
+   "medical_reference": "",
+   "api": "",
+   "note": "글로벌 유통사의 한국 사이트",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "name": "BITO-Lagertechnik",
+   "country": "DE",
+   "category": "PC15",
+   "product": "U-Turn 적층·네스팅 용기, KLT",
+   "url": "https://www.bito.com/en-gb/solutions/new-products/stack-and-nest-container/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "ORBIS Corporation",
+   "country": "US",
+   "category": "PC15",
+   "product": "LEWISBins+ Stack-N-Nest, 부착 덮개 용기",
+   "url": "https://www.orbiscorporation.com/en-us/spec-sheet/11330/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "SSI Schaefer",
+   "country": "DE",
+   "category": "PC15",
+   "product": "네스팅 용기",
+   "url": "https://ssi-schaefer.com/en-de/products/storage/containers/nested-containers",
+   "medical_reference": "",
+   "api": "",
+   "note": "물류 자동화 전반 공급사이기도 함",
+   "evidence_refs": [
+    "e34"
+   ]
+  },
+  {
+   "name": "Schoeller Allibert",
+   "country": "NL",
+   "category": "PC15",
+   "product": "Stack/Nest 용기, Integra ALC, Maxinest",
+   "url": "https://schoellerallibert.com/se/products/stack-nest/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e34"
+   ]
+  },
+  {
+   "name": "Racklify",
+   "country": "",
+   "category": "PC26",
+   "product": "물류 용어 사전",
+   "url": "https://racklify.com/encyclopedia/nest-and-stack-totes-in-automated-distribution/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e35"
+   ]
+  },
+  {
+   "name": "Boxic24",
+   "country": "DE",
+   "category": "PC15",
+   "product": "적층·네스팅 용기 온라인 판매·가이드",
+   "url": "https://boxic24.com/english/ratgeber/stack-nest-container",
+   "medical_reference": "",
+   "api": "",
+   "note": "국가 추정",
+   "evidence_refs": [
+    "e36"
+   ]
+  },
+  {
+   "name": "FMC Technologies (AGV)",
+   "country": "US",
+   "category": "PC02",
+   "product": "병원 케이스 카트 운반 AGV",
+   "url": "https://arxiv.org/pdf/2006.10031",
+   "medical_reference": "Greenville Memorial Hospital(Prisma Health) 케이스 카트 AGV, 2017~2020 연구 시점 운영",
+   "api": "중앙 AGV 제어 시스템",
+   "note": "현재 AGV 사업 소속은 확인 안 함",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "name": "Prisma Health (Greenville Memorial Hospital)",
+   "country": "US",
+   "category": "PC26",
+   "product": "병원(케이스 카트 AGV 운영)",
+   "url": "https://arxiv.org/pdf/2006.10031",
+   "medical_reference": "자체",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e37",
+    "e38"
+   ]
+  },
+  {
+   "name": "Clemson University Department of Industrial Engineering",
+   "country": "US",
+   "category": "PC22",
+   "product": "병원 AGV 시뮬레이션·최적화 연구",
+   "url": "https://arxiv.org/pdf/2006.10031",
+   "medical_reference": "",
+   "api": "",
+   "note": "University of Arkansas 공동",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "name": "ABB Robotics",
+   "country": "CH",
+   "category": "PC02",
+   "product": "Flexley Tug·Mover AMR, AMR 라인 운영",
+   "url": "https://www.abb.com/global/en/areas/robotics/applications/amr-applications/material-handling",
+   "medical_reference": "",
+   "api": "",
+   "note": "Flexley Tug(옛 ASTI) 계열",
+   "evidence_refs": [
+    "e41"
+   ]
+  },
+  {
+   "name": "Cardinal Health",
+   "country": "US",
+   "category": "PC19",
+   "product": "EZ-Cart 사전 분류 카트 배송 프로그램(의약품 도매)",
+   "url": "https://www.pharmaceuticalcommerce.com/view/cardinal-health-tailors-pharma-deliveries-to-high-volume-mail-order-pharmacies",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e42"
+   ]
+  },
+  {
+   "name": "Prime Therapeutics",
+   "country": "US",
+   "category": "PC26",
+   "product": "우편주문 약국(EZ-Cart 협력 고객)",
+   "url": "https://www.pharmaceuticalcommerce.com/view/cardinal-health-tailors-pharma-deliveries-to-high-volume-mail-order-pharmacies",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e42"
+   ]
+  },
+  {
+   "name": "Die Post (Swiss Post) Gesundheitslogistik",
+   "country": "CH",
+   "category": "PC19",
+   "product": "의료기관 캐비닛 공급 위탁, Medical Service Center",
+   "url": "https://www.post.ch/de/geschaeftsloesungen/gesundheitslogistik/schrankversorgung-im-gesundheitswesen",
+   "medical_reference": "의료기관 병동 캐비닛 보충(기관명 미기재)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e43"
+   ]
+  },
+  {
+   "name": "モレーンコーポレーション(Moraine Corporation)",
+   "country": "JP",
+   "category": "PC01",
+   "product": "TransCar 일본 대리점",
+   "url": "https://www.logi-today.com/974628",
+   "medical_reference": "",
+   "api": "원내 서버 온프레미스 제어",
+   "note": "",
+   "evidence_refs": [
+    "e44"
+   ]
+  },
+  {
+   "name": "OTSAW",
+   "country": "SG",
+   "category": "PC01",
+   "product": "TransCar 의료용 자동 반송 로봇(잠입 리프트형)",
+   "url": "https://www.logi-today.com/974628",
+   "medical_reference": "",
+   "api": "",
+   "note": "Swisslog TransCar 사업 인수 관련 기록은 B3:e11",
+   "evidence_refs": [
+    "e44"
+   ]
+  },
+  {
+   "name": "パナソニック(Panasonic)",
+   "country": "JP",
+   "category": "PC01",
+   "product": "HOSPI Trail(카트 자동 분리 운반 로봇)",
+   "url": "https://www.panasonic.com/jp/company/ppe/hospitrail.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e45"
+   ]
+  },
+  {
+   "name": "CJ올리브네트웍스",
+   "country": "KR",
+   "category": "PC20",
+   "product": "병원 스마트 물류센터·자동창고 구축",
+   "url": "https://www.hellot.net/news/article.html?no=114626",
+   "medical_reference": "양산부산대학교병원 자동창고 구축",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e46"
+   ]
+  },
+  {
+   "name": "Exotec",
+   "country": "FR",
+   "category": "PC28",
+   "product": "Skypod 토트 이송 로봇·랙 시스템",
+   "url": "https://www.hellot.net/news/article.html?no=114626",
+   "medical_reference": "양산부산대학교병원 자동창고",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e46"
+   ]
+  },
+  {
+   "name": "양산부산대학교병원",
+   "country": "KR",
+   "category": "PC26",
+   "product": "병원(자동창고·트레이 운반 단위 일원화)",
+   "url": "https://www.hellot.net/news/article.html?no=114626",
+   "medical_reference": "자체",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e46"
+   ]
+  },
+  {
+   "name": "삼성SDS 첼로스퀘어",
+   "country": "KR",
+   "category": "PC27",
+   "product": "디지털 물류 플랫폼·물류 용어집",
+   "url": "https://www.cello-square.com/kr/blog/view-185.do",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e47"
+   ]
+  },
+  {
+   "name": "AliMed",
+   "country": "US",
+   "category": "PC15",
+   "product": "의료기관용 토트·수납 용품 판매",
+   "url": "https://www.alimed.com/products/quantum-stack-and-nest-tote",
+   "medical_reference": "의료기관 구매자 대상 판매",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e48"
+   ]
+  },
+  {
+   "name": "Quantum Storage Systems",
+   "country": "US",
+   "category": "PC15",
+   "product": "Stack and Nest Tote",
+   "url": "https://www.alimed.com/products/quantum-stack-and-nest-tote",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e48"
+   ]
+  },
+  {
+   "name": "Health Care Logistics",
+   "country": "US",
+   "category": "PC15",
+   "product": "병원·약제부용 토트·박스·케이스·카트 카탈로그",
+   "url": "https://issuu.com/healthcarelogistics/docs/boxes_totes_cases",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e49"
+   ]
+  },
+  {
+   "name": "Mujin",
+   "country": "JP",
+   "category": "PC09",
+   "product": "지능 로봇·부품 공급 시스템",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2212/15/news076.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e50"
+   ]
+  },
+  {
+   "name": "アイシン(Aisin)",
+   "country": "JP",
+   "category": "PC26",
+   "product": "자동차 부품 공장(AGV 31대 부품 공급·빈 상자 회수)",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2212/15/news076.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e50"
+   ]
+  },
+  {
+   "name": "ヤンマーアグリ(Yanmar Agri)",
+   "country": "JP",
+   "category": "PC26",
+   "product": "농기계 공장 AGV 자동 훅 연결 실증",
+   "url": "https://www.nedo.go.jp/content/800055031.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e51"
+   ]
+  },
+  {
+   "name": "NEDO(新エネルギー・産業技術総合開発機構)",
+   "country": "JP",
+   "category": "PC24",
+   "product": "조성사업·사례집",
+   "url": "https://www.nedo.go.jp/content/800055031.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e51"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "TE-O01",
+   "where": "트러스코나카야마 플래닛 사이타마(일본, 공구 도매 물류센터)",
+   "what": "샤프 AGV(카고차 잠입·견인형, 핸드리프트 견인형)로 상품 자동 운반",
+   "period": "2018-04~",
+   "status": "불명",
+   "detail": "검색 요약: 카고차 견인형 6대. 현재 운영 여부 확인 안 됨. (분야: 물류센터)",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "item": "TE-O05",
+   "where": "Sengkang General Hospital(싱가포르, 병원)",
+   "what": "MiR250 AMR 37대로 수술 기구(CSSU 왕복), 투약, 정시 식사, 린넨 운반",
+   "period": "2024 초~2025-09 배치 완료",
+   "status": "운영 중",
+   "detail": "투약 트롤리·수술 기구 카트·식사·린넨 트롤리 사용, RoMi-H 연동, 승강기 탑승. 정량 성과 비공개. (분야: 병원)",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "item": "TE-O05",
+   "where": "클로봇 외 컨소시엄 실증(한국, 전기차 배터리팩 제조시설)",
+   "what": "다중대차(5대) 견인형 자율주행 물류로봇 개발·실증",
+   "period": "2023~2026-12-31(과제 기간)",
+   "status": "불명",
+   "detail": "최대 3톤, 10° 경사. 2026-11 기준 개발 막바지. (분야: 제조)",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "item": "TE-O03",
+   "where": "Waytek 풀필먼트 센터(미국 미네소타 Chanhassen, 전기 부품 유통)",
+   "what": "Zebra CartConnect100 AMR 3대·FetchCart 32대로 주문 카트 운반과 빈 카트 회수",
+   "period": "2022 보도~",
+   "status": "불명",
+   "detail": "20분 주기로 적재 카트를 풋월로, 빈 카트를 캐러셀로 회수. 2007년식 200ft 분류 루프 대체, 면적 13% 회수, 처리량 최대 25% 증가(기업 주장). (분야: 부품 유통 풀필먼트)",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "item": "TE-O05",
+   "where": "미상 공장(Rockwell 사례, 제조)",
+   "what": "OTTO 100 3대·카트 40대로 키팅 구역→조립 라인 4개 공급",
+   "period": "",
+   "status": "불명",
+   "detail": "검색 요약만 확인. (분야: 제조)",
+   "evidence_refs": [
+    "e21"
+   ]
+  },
+  {
+   "item": "TE-O03",
+   "where": "Greenville Memorial Hospital, Prisma Health(미국 사우스캐롤라이나, 병원)",
+   "what": "FMC Technologies AGV로 수술 케이스 카트 순환(자재부→2층 보관→수술실→CSSD 세척→자재부)",
+   "period": "~2020(연구 시점, 도입 시점 미기재)",
+   "status": "불명",
+   "detail": "detent에서 AGV 요청, 세척 완료 시 자동 AGV 요청. 승강기 J 대기·추월 불가로 혼잡, 2층 detent 만차 시 승강기 진입 불가. 하루 AGV 수를 칸반식으로 제한한 1주 파일럿에서 혼잡·이동 시간 감소 보고. (분야: 병원)",
+   "evidence_refs": [
+    "e37",
+    "e38"
+   ]
+  },
+  {
+   "item": "TE-O04",
+   "where": "Prime Therapeutics 우편주문 약국(미국 미네소타 Eagan, 의약품 유통)",
+   "what": "Cardinal Health EZ-Cart: 사전 분류 빈을 이동 카트째 배송하고 빈 빈·카트 회수",
+   "period": "2009 보도~",
+   "status": "불명",
+   "detail": "재보충 인건비 35~40% 절감 주장. 다른 대량 고객 확대 검토 중이라고 보도. (분야: 의약품 유통·약국)",
+   "evidence_refs": [
+    "e42"
+   ]
+  },
+  {
+   "item": "TE-O01",
+   "where": "양산부산대학교병원(한국, 병원)",
+   "what": "Exotec Skypod 자동창고, 운반 단위를 규격 트레이로 일원화(구축 CJ올리브네트웍스)",
+   "period": "2026 보도",
+   "status": "불명",
+   "detail": "약 1만 종 취급, 종이 상자를 규격 트레이에 올려 보관. 처리 성능 수치는 공급사 발표. (분야: 병원)",
+   "evidence_refs": [
+    "e46"
+   ]
+  },
+  {
+   "item": "TE-O03",
+   "where": "아이신 공장(일본, 자동차 부품 제조)",
+   "what": "Mujin 지능 로봇 2대·AGV 31대로 부품 공급·보관·빈 상자 회수 자동화",
+   "period": "2022-11 발표~",
+   "status": "불명",
+   "detail": "라인 가동 상태에 맞춘 운반 지시, 작업자 1/3, 지게차·전동 카트 불필요(발표). (분야: 제조)",
+   "evidence_refs": [
+    "e50"
+   ]
+  },
+  {
+   "item": "TE-O01",
+   "where": "얀마아그리 공장(일본, 농기계 제조)",
+   "what": "AGV 견인 훅 카메라·AI로 대차 자동 연결, UWB·RF 태그 위치 관리(NEDO 조성 실증)",
+   "period": "",
+   "status": "불명",
+   "detail": "대차·훅 구멍 규격이 제각각인 혼류 생산 환경. 실험이 조업 없는 주말에 한정되는 등 제약 기록. (분야: 제조)",
+   "evidence_refs": [
+    "e51"
+   ]
+  },
+  {
+   "item": "TE-O03",
+   "where": "스위스 의료기관 병동(Post 위탁, 병원·의료기관)",
+   "what": "Post 직원이 캐비닛 보충, 빈 운반 용기·포장재를 Medical Service Center로 회수",
+   "period": "",
+   "status": "운영 중",
+   "detail": "서비스 페이지 게시 기준. 고객 기관명·규모 미기재. (분야: 병원·의료기관)",
+   "evidence_refs": [
+    "e43"
+   ]
+  }
+ ],
+ "collection_notes": [
+  "WebSearch 22회 사용(예산 22회 모두 소진). 이후 WebFetch로 이미 확인된 URL만 열었음.",
+  "교환 카트(exchange cart) 정의는 Infor 문서 검색 요약으로만 확인됨. Infor 문서 사이트가 JS 렌더링이라 WebFetch로 본문을 못 읽었고, Premier par level 페이지도 403.",
+  "Aethon 하중 수치가 출처마다 다름: 공식 검색 요약 T3 1,000lb·T3XL 1,400lb, 제3자 목록 T3XL 635kg·T3 653kg. 운행 시간도 10/12시간으로 엇갈림.",
+  "KLT 내치수가 공급사마다 다르게 표기됨(RL-KLT 6147 내부 높이 DE-PACK 129.5mm, Utz 144mm·사용 높이 129mm). 위키 표는 600×400 실치수 594×396.",
+  "적층·네스팅 공간 절감 수치는 BITO 64%, SSI Schaefer 75%, Schoeller Allibert 81%로 모두 공급사 주장이며 서로 다름.",
+  "일본어 PDF 두 건(샤프 AGV 사례, 가나자와대 주사약 카트 논문)은 글꼴·스캔 이미지 문제로 본문 추출 실패. 샤프 사례는 검색 요약만 기록.",
+  "GMH(arXiv:2006.10031)는 회수 순환(오염→세척→재투입), detent 대기, 승강기 병목, 칸반식 AGV 수 제한 파일럿까지 한 문헌에 담겨 있어 TE-O03·O04·O06에 걸쳐 인용함.",
+  "더 훑을 만한 출처: VA PG 18-10 매뉴얼의 카트 스테이션·카트 세척기 절(이미 C4에 다른 절 수록), Aethon 병원 설계 가이드(cart depot·washer 기준), METI 의약품 피지컬 인터넷 보고서(403으로 못 엶), 일본 의약품도매협회 자료.",
+  "새 조사 질문 후보: 병원 카트 세척기(cart washer) 규격·처리량과 로봇 연동, 국내 병원 물품 카트 교환식 운영 여부, 국내 KLT·유로박스 제조사 목록과 단가, 의약품 도매 통함 회수 관행(한국·일본)."
+ ]
+}

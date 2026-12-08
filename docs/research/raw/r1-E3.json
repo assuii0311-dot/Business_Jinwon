@@ -1,0 +1,1501 @@
+{
+ "batch": "E3",
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "TE-O10",
+   "summary": "Krummheuer·Tornbjerg Eriksen(ACM Interactions 32(2), 2025)은 덴마크 한 병원 지하에서 식기·컵·접시 카트를 옮기는 모바일 로봇 2대의 민족지 현장연구(Tornbjerg 외)를 소개한다. 주방 부책임자가 설명한 7단계 작업 흐름이 실제 운영에서는 28단계가 되었고, 좁은 복도, 물체 회피, 갑자기 나타난 사람에 막혀 경로를 다시 잡는 일, 로봇이 경로를 다시 잡는 동안 직원이 지나가지 못하고 기다리는 일, 포터가 작업 속도가 늦어진다며 화내는 일, 교차로 경고음·경광 등이 관찰되었다. (분야: 병원)",
+   "figure": "7→28",
+   "unit": "작업 흐름 단계 수(계획→실제)",
+   "evidence_type": "사실",
+   "source_name": "Krummheuer & Tornbjerg Eriksen, 'The Invisible Work of Human-Robot Collaboration', ACM Interactions (Aalborg Univ. 저장소 PDF)",
+   "source_type": "학술",
+   "url": "https://vbn.aau.dk/ws/files/770994090/3711940.pdf",
+   "location": "'Mobile robots and the invisible work of navigating hospital corridors' 절, Figure 1·2",
+   "source_date": "2025-03",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "질적 관찰 연구 소개 글. 로봇 제조사·모델은 원문에 없음. 같은 저장소의 다른 PDF(458075934)는 기존 묶음에 있음"
+  },
+  {
+   "ref": "e2",
+   "item": "TE-O10",
+   "summary": "arXiv 논문 'When Hospital Robots Ask Staff for Help: Forecasting Human Support in Robot Dispatch'(2026-11-27 제출)는 병원 배송 로봇이 여전히 사람이 싣고, 받고, 세척해 줘야 한다고 전제하고, 한 대학병원의 요청 기록 33,079건을 이산사건 시뮬레이션으로 재생했다. 사람 지원을 예측하는 배차는 지원을 빼먹는 배차보다 요청당 가중 지연을 0.163분 줄이고, 유휴 인력이 있을 때만 로봇을 출발시키는 게이트는 0.086분을 더 줄이며 직원 호출을 절반으로 줄였다고 보고한다. (분야: 병원)",
+   "figure": "33,079 / 0.163 / 0.086",
+   "unit": "요청 건수 / 요청당 가중 분",
+   "evidence_type": "추정",
+   "source_name": "arXiv 2611.37626 (Siwek & Świetlicka)",
+   "source_type": "학술",
+   "url": "https://arxiv.org/abs/2611.37626",
+   "location": "초록",
+   "source_date": "2026-11",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "시뮬레이션 결과. 병원명·로봇 기종·도움 요청 유형별 빈도는 초록에 없음"
+  },
+  {
+   "ref": "e3",
+   "item": "TE-O10",
+   "summary": "Exotec 블로그(2025-06-11)는 창고 자동화 KPI로 MMBI(Mean Missions Before Intervention, 사람이 시스템 리셋이나 로봇 문제 해결을 위해 개입하기 전까지 완료한 미션 수)와 MMBO(Mean Missions Before Obstruction)를 제시하고, MMBI 하락 원인으로 장비 마모·센서 보정 드리프트, 로봇에 맞지 않는 작업 배정, 소프트웨어 업데이트·운영 변경을 든다. 수치는 없다. (분야: 이커머스 풀필먼트·AS/RS)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Exotec, '3 Must-Track Warehouse Automation KPIs Explained'",
+   "source_type": "기업 자료",
+   "url": "https://www.exotec.com/?p=58262",
+   "location": "본문 MMBI·MMBO 절",
+   "source_date": "2025-06",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "Skypod 사용자의 수동 개입 감소를 주장하나 수치 없음"
+  },
+  {
+   "ref": "e4",
+   "item": "TE-O10",
+   "summary": "Wevolver 기사(2026-10-02, maxon 콘텐츠와 함께 게시)는 AGV 신뢰성 지표로 차량·플릿 가용도, MTBF, MTTR, 서비스 이벤트 수, 차량당 정비 시간, 계획·비계획 정비, 부품 소모, 운행 시간당·완료 미션당 비용을 들고, 99.9% 가용도는 일부 핵심 용도에 맞을 수 있으나 AGV 보편 기준이 아니라고 적는다. 모터·감속기·엔코더·브레이크·바퀴·케이블 같은 구동계 고장 징후(모터 전류 변화, 위치 오차)를 설명한다. (분야: 제조)",
+   "figure": "99.9",
+   "unit": "% 가용도(예시)",
+   "evidence_type": "의견",
+   "source_name": "Wevolver, 'The Reliability Imperative: Why the Next Generation of AGVs Will Be Measured in Uptime, Not Speed'",
+   "source_type": "언론",
+   "url": "https://www.wevolver.com/article/the-reliability-imperative-why-the-next-generation-of-agvs-will-be-measured-in-uptime-not-speed",
+   "location": "본문",
+   "source_date": "2026-10",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "MTBF·MTTR 실측값 없음. IEC 60300-3-10:2025, ISO 3691-4:2023 인용"
+  },
+  {
+   "ref": "e5",
+   "item": "TE-O09",
+   "summary": "Erasmus 대학 석사논문(Kuzucuoglu, 2012-08-16) 'RFID로 폐쇄 루프 공급망의 재사용 물품 관리' 중 Erasmus MC 수술기구 사례(Glorie 2008, Carrasco-Gallego 외 2012 인용): 기구 1개 약 €100, 1개 세트(net) 100개 €10,000, 연간 수술기구 손실은 5% 미만으로 여겨지고 순환 주기는 알 수 없으며, 사용 후 기구는 늘 중앙멸균부(CSD)로 돌아오는 별형 네트워크로 순환한다. 손실(shrinkage)을 도난·훼손·분실(misplacement)·열화로 나눈다. (분야: 병원)",
+   "figure": "<5",
+   "unit": "% 연간 손실(추정)",
+   "evidence_type": "추정",
+   "source_name": "Erasmus University Rotterdam 석사논문 (Kuzucuoglu)",
+   "source_type": "학술",
+   "url": "https://thesis.eur.nl/pub/12228/12228-Kuzucuoglu.1.pdf",
+   "location": "6장 'Generic case study: Surgical instruments at Erasmus MC' 6.2절",
+   "source_date": "2012-08",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "2차 인용 사례. PDF 텍스트를 pdftotext로 추출해 확인"
+  },
+  {
+   "ref": "e6",
+   "item": "TE-O09",
+   "summary": "같은 논문의 슈퍼마켓 쇼핑카트 사례: 네덜란드 슈퍼마켓 쇼핑카트 총 약 786,900대, 연간 약 20,000대 도난으로 매장당 추정 손실률 2.54%, 카트 1대 하루 사용 횟수 10.59회로 추정. 매장마다 카트 집결 지점(AP) 4곳이 있고 대부분 직원 시야 밖이라 회수를 확인하는 체계가 없다고 적는다. 같은 논문은 의료용 산소 실린더(MedGas) 사례에서 고객·유통사 단계의 실린더 손실을 통제하지 못한다고 적는다. (분야: 매장·의료가스 유통)",
+   "figure": "786,900 / 20,000 / 2.54",
+   "unit": "대 / 대·년 / %",
+   "evidence_type": "추정",
+   "source_name": "Erasmus University Rotterdam 석사논문 (Kuzucuoglu)",
+   "source_type": "학술",
+   "url": "https://thesis.eur.nl/pub/12228/12228-Kuzucuoglu.1.pdf",
+   "location": "5장 슈퍼마켓 사례 5.2·5.4절, 4장 MedGas 사례",
+   "source_date": "2012-08",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "수치는 논문 저자 추정(별표 표기)"
+  },
+  {
+   "ref": "e7",
+   "item": "TE-O09",
+   "summary": "검색 결과 요약: St. Gallen 대학 논문(Ilic 외, 2009)은 회수용 운송용기(RTI) 사례연구·시뮬레이션에서 2004·2007년 두 조사가 팔레트 연평균 손실을 약 9~10%로 보고했다고 인용하고, RFID로 RTI가 더 자주 순환해 풀 운영사의 보유 수량을 줄일 수 있다고 한다(Kuzucuoglu 논문은 이 연구를 1,200만 개 RTI 실사례와 시뮬레이션으로 소개). (분야: 물류 공통)",
+   "figure": "9~10",
+   "unit": "% 연간 팔레트 손실(조사 인용)",
+   "evidence_type": "사실",
+   "source_name": "Ilic et al. (2009), Univ. St. Gallen 저장소 PDF",
+   "source_type": "학술",
+   "url": "https://doc.rero.ch/record/316811/files/12525_2009_Article_11.pdf",
+   "location": "",
+   "source_date": "2009",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "PDF 열기 실패(HTTP 503). 수치는 검색 결과 요약과 Kuzucuoglu 논문 인용에서 옮김"
+  },
+  {
+   "ref": "e8",
+   "item": "TE-O09",
+   "summary": "RFID Journal(2009-03-23): Advocate Good Samaritan Hospital(일리노이 Downers Grove, 340병상)은 수술기구 트레이에 멸균 가능한 Awarepoint 능동 RFID 태그(2.48GHz ZigBee, 최대 135°C 오토클레이브 견딤, 1.5인치 미만)를 달고, 수술부에 리더 112개·브리지 7개를 설치해 1~3m 정확도로 트레이 위치를 추적한다. 트레이 조립→멸균·포장→멸균 카트 적재·멸균 승강기로 수술실 이동→사용 후 중앙멸균 복귀를 PCTS Amelior ORTracker로 추적하고, 고수요 트레이 감시 목록과 '오염 트레이가 청결 구역에 들어가면 경고' 기능을 계획했다. 초기 태그 150개(트레이)+약 40개(기타 장비). (분야: 병원)",
+   "figure": "150 / 112 / 1~3",
+   "unit": "태그 수 / 리더 수 / m 정확도",
+   "evidence_type": "사실",
+   "source_name": "RFID Journal",
+   "source_type": "언론",
+   "url": "https://www.rfidjournal.com/news/advocate-good-samaritan-hospital-tracks-trays-packed-with-surgical-instruments/81883/",
+   "location": "본문",
+   "source_date": "2009-03",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "설치 중 기사로 결과 수치 없음. 검색 화면은 '8피트 이내' 위치 표시라고 적어 정확도 표기와 차이"
+  },
+  {
+   "ref": "e9",
+   "item": "TE-O09",
+   "summary": "Lyngsoe Systems의 X-Tracking(GS1 승인)은 멸균 트레이와 케이스 카트에 RFID를 달고 병원 곳곳의 물류 병목 지점 천장에 안테나를 달아 통과를 기록하며, 휴대 RFID 단말로 케이스 카트 적재를 처리하고 직원이 트레이·카트 위치와 상태를 수동 등록·갱신할 수 있다. T-DOC·Canexis 같은 멸균 관리 시스템과 연동하며, 고객으로 NHS Lothian과 2016년 Scan4Safety 시범 6개 NHS 트러스트 중 하나인 Royal Cornwall Hospitals를 든다. (분야: 병원)",
+   "figure": "6",
+   "unit": "Scan4Safety 시범 트러스트 수(2016)",
+   "evidence_type": "주장",
+   "source_name": "Lyngsoe Systems, 'Sterile goods tracking in hospitals'",
+   "source_type": "기업 자료",
+   "url": "https://lyngsoesystems.com/logistics/hospitals/sterile-goods-tracking",
+   "location": "본문",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "성과 수치 없음"
+  },
+  {
+   "ref": "e10",
+   "item": "TE-O09",
+   "summary": "Midmark 사례집: Johns Hopkins Hospital은 2012년 개원한 신관에 CareFlow RTLS(적외선+RF)를 깔아 자산 태그 14,000개 이상, 직원 배지 4,000개 이상, 20개 건물 센서 5,100개를 운용한다. 환경미화(EVS) 서비스 카트는 이전에 8시간 한 교대 전체를 카트 30대를 찾아 채우는 데 썼으나, 카트에 RTLS 태그를 단 뒤 같은 8시간에 60대 넘게 채우게 되었다고 한다. 심장 수술실은 2016년부터 밤마다 펌프 위치를 확인해 다음 날 수술 장비를 준비해 정시 시작이 25% 늘었다고 한다. (분야: 병원)",
+   "figure": "30→60+ / 14,000+ / 5,100",
+   "unit": "카트·8시간 교대 / 자산 태그 / 센서",
+   "evidence_type": "주장",
+   "source_name": "Midmark RTLS, 'The Johns Hopkins Hospital Enterprise Case Study'",
+   "source_type": "기업 자료",
+   "url": "https://www.midmark.com/docs/default-source/documents/midmark_rtls_the_johns_hopkins_hospital_case_study.pdf",
+   "location": "'EVS doubles productivity for service carts' 상자",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "PDF 텍스트 추출로 확인. HTML 사례 페이지는 404"
+  },
+  {
+   "ref": "e11",
+   "item": "TE-O09",
+   "summary": "LNEWS(2013-08-09): 紀文産業은 약 5년 전 카고 대차(カゴ台車) 관리를 재검토해 EPC 기준 RFID를 넣었다. 기존 대차 파이프에 RF 태그를 넣은 장착 지그 '輸きち'를 달고 휴대 단말이나 게이트 안테나로 읽으며, 업계에서는 대차가 연 1할 정도 분실되는 것이 일반적이라고 하는데 자사는 분실이 1%로 줄었다고 한다. 2011년 특허 취득. (분야: 식품 물류)",
+   "figure": "10 → 1",
+   "unit": "% 연간 분실(업계 통설→자사)",
+   "evidence_type": "주장",
+   "source_name": "LNEWS(物流ニュース)",
+   "source_type": "언론",
+   "url": "https://www.lnews.jp/2013/08/f080901.html",
+   "location": "본문",
+   "source_date": "2013-08",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "도입 전 자사 수치와 대차 대수는 없음. PR성 기사"
+  },
+  {
+   "ref": "e12",
+   "item": "TE-O09",
+   "summary": "@IT(2006-08-10, NTT데이터 집필 연재 3회): 통함·통용기(通い箱)는 분실, 반납 지연, 고객처 체류가 잦아 물류·재고 비용을 키운다. RFID 태그(13.56MHz)를 붙여 출하·입하 지점에서 읽고 데이터센터 서버가 용기별 위치·상태, 순환·체류 시간을 관리하는 시스템을 2004년 6~7월 공장 1곳·공급사 1곳 시범, 2005년 4월 공급사 5곳 운영, 2006년 4월 확대(로트 관리·충돌 방지 추가) 순서로 적용했다. 관리 대상은 약 3,000개. (분야: 제조)",
+   "figure": "3,000",
+   "unit": "개(용기, 원문 일부 깨짐)",
+   "evidence_type": "사실",
+   "source_name": "@IT(ITmedia) RFID 연재",
+   "source_type": "언론",
+   "url": "https://atmarkit.itmedia.co.jp/frfid/rensai/rfid/rfid03/rfid02.html",
+   "location": "본문",
+   "source_date": "2006-08",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "손실률·절감액 수치 없음. 원문 일부 문자 깨짐"
+  },
+  {
+   "ref": "e13",
+   "item": "TE-O10",
+   "summary": "Fragapane 외(IFAC-PapersOnLine 51(11), 2018) 노르웨이 한 병원 사례: 2009년 AGV 시스템을 가동해 현재 레이저 유도 AGV 21대가 주당 약 50~70톤을 여러 건물·층의 픽업·배송 스테이션 114곳 사이로 나른다. 주문은 가장 가까운 AGV에 배차한다. AGV는 월~금 6:30~19:30만 운행하고 그 밖의 시간에는 모든 물품을 직원이 수동(전동 견인차 포함)으로 옮긴다. 빈 왜건 반송, 멸균품·오염품 이동은 'AGV 또는 수동'이고, 약품은 안전·보안상 늘 수동으로 옮긴다. 정보 공유·통합이 여전히 주요 문제라고 결론짓는다. (분야: 병원)",
+   "figure": "21 / 50~70 / 114",
+   "unit": "대 / 톤·주 / 스테이션",
+   "evidence_type": "사실",
+   "source_name": "Fragapane, Bertnum, Hvolby, Strandhagen, 'Material Distribution and Transportation in a Norwegian Hospital: A Case Study' (Aalborg Univ. 저장소 PDF)",
+   "source_type": "학술",
+   "url": "https://vbn.aau.dk/ws/files/320129116/1_s2.0_S240589631831440X_main.pdf",
+   "location": "4장 Control Model, 표 1(물류 흐름), 6장 결론",
+   "source_date": "2018",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "병원명 비공개. PDF 텍스트를 pdftotext로 추출해 확인"
+  },
+  {
+   "ref": "e14",
+   "item": "TE-O09",
+   "summary": "같은 노르웨이 병원 논문: 창고에서 트럭으로 온 왜건을 입고장에서 AGV 픽업 스테이션에 두면, AGV에 달린 RFID 리더가 왜건의 RFID 태그를 읽어 AGV 시스템에 정보를 보내고 AGV가 최종 목적지로 옮긴다. 트럭은 돌아갈 때 빈 왜건을 창고로 가져간다. (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Fragapane 외, IFAC-PapersOnLine 51(11) (Aalborg Univ. 저장소 PDF)",
+   "source_type": "학술",
+   "url": "https://vbn.aau.dk/ws/files/320129116/1_s2.0_S240589631831440X_main.pdf",
+   "location": "4장 Control Model 사례 설명",
+   "source_date": "2018",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e15",
+   "item": "TE-O10",
+   "summary": "arXiv 2006.10031(시뮬레이션-최적화 논문) Greenville Memorial Hospital(Prisma Health, 사우스캐롤라이나): FMC Technologies AGV 11대가 매일 수술 케이스 카트 110대를 옮기고, 청결 카트용 승강기 J(용량 2), 오염 카트용 승강기 G·K(용량 3), 카트 세척기 3대가 있다. 케이스 카트를 실은 AGV가 중층에서 승강기 J를 기다리며 멈춰 있고, AGV끼리 추월할 수 없어 한 대가 서면 뒤가 모두 서며, 혼잡으로 오염 카트가 늦어져 세척 카트·청결 기구가 늦고 세척기가 오래 놀기도 한다. 15~19시 자재부→케이스카트 보관 경로 1,416회(평균 8.94분). 하루 AGV 수를 칸반으로 제한한 시범 주간에 평균 이동 시간이 월 9.07→5.50분, 화 17.13→9.53분 등으로 줄었다. (분야: 병원)",
+   "figure": "11 / 110 / 1,416",
+   "unit": "AGV 대수 / 케이스 카트 / 회(15~19시)",
+   "evidence_type": "사실",
+   "source_name": "arXiv 2006.10031, 'Simulation-Optimization of Automated Material Handling Systems in a Healthcare Facility'",
+   "source_type": "학술",
+   "url": "https://ar5iv.labs.arxiv.org/html/2006.10031",
+   "location": "2장, 3장 표 1, 5.1절 표 3, 6.1절 시범 주간",
+   "source_date": "2020",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "식이·린넨 카트도 같은 AGV를 쓰며 18시 이후 우선. 보행자 위험도 언급(7장)"
+  },
+  {
+   "ref": "e16",
+   "item": "TE-O10",
+   "summary": "정보처리학회지(情報処理) Vol.63 No.5(2022-05) 초청논문: 名古屋大学医学部附属病院은 SICU에서 약품고→침대 약품 운반(하루 평균 오더 약 600건, 담당 간호사 하루 약 4,200보·약 3km·약 40분 이동)을 temi로 시험했다. 3회 연속 운반 중 2회차는 적재 한계에 가까운 약 5kg을 싣고 좌우로 흔들리며 달렸으나 사람 도움 없이 완료했다. 실험 중 입회자가 따라다녔고 충돌 등 문제는 없었다. 지도 정확도를 위해 인식 가능한 벽 재질·형상이 필요하고, 다가오는 사람·다른 로봇을 피하기 어렵고, 햇빛·바닥 반사광을 장애물로 오인할 수 있어 경로 우회, 응급 승강기 주변 지오펜스, 로봇 여러 대는 구역 분리로 대처한다고 적는다. (분야: 병원)",
+   "figure": "600 / 5",
+   "unit": "오더·일 / kg(적재 한계 근처)",
+   "evidence_type": "사실",
+   "source_name": "情報処理 Vol.63 No.5 デジタルプラクティス 招待論文 'スマートホスピタル構想における汎用型多目的ロボットの活用'(大山 외, 名古屋大学医学部附属病院·大成建設·モノプラス)",
+   "source_type": "학술",
+   "url": "https://ipsj.ixsq.nii.ac.jp/record/217682/files/IPSJ-DP630501.pdf",
+   "location": "2장 SICU 약품 운반 실증, 3.3절 제약과 대처",
+   "source_date": "2022-05",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "PDF 텍스트를 pdftotext로 추출해 확인"
+  },
+  {
+   "ref": "e17",
+   "item": "TE-B09",
+   "summary": "같은 名古屋大学 논문: 침대 옆처럼 temi의 자율 주행이 어려운 곳은 사람 개입 운영(추종 기능, 사람이 temi를 물리적으로 밀기)으로 적절한 위치·각도에 세우는 방안을 검토하고, 지도 학습 대상에서 빼는 편이 낫다고 적는다. 병실에서의 수령 장면(그림 19)과 홈 포지션 복귀가 운반 절차에 포함된다. (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "情報処理 Vol.63 No.5 招待論文(名古屋大学医学部附属病院 외)",
+   "source_type": "학술",
+   "url": "https://ipsj.ixsq.nii.ac.jp/record/217682/files/IPSJ-DP630501.pdf",
+   "location": "3.4.3절 대안 검토, 그림 19~21",
+   "source_date": "2022-05",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e18",
+   "item": "TE-O10",
+   "summary": "데일리안(2026-04-19): 한림대성심병원(안양)은 2022년 8월부터 로봇 12종 78대를 들여 활용 시나리오를 약 30개로 넓혔고 10개 넘게 운영 중이며, 이용 건수가 2022년 약 3,000건에서 연 2만~3만 건 수준으로 늘어 2026년 1월 누적 8만 건을 넘었다. 약제 운반 로봇은 승강기와 연동해 목적층·경로를 인식하며, 병원은 로봇이 먼저 내리도록 안내 방송을 한다. 로봇 오류·운영 대응을 위해 경남직업능력개발원과 함께 직원을 '병원 로봇 통합관제사'로 교육하고 있다. 현대자동차·블루로빈과 병원 최적화 로봇 기술을 개발 중이다. (분야: 병원)",
+   "figure": "12 / 78 / 80,000+",
+   "unit": "종 / 대 / 누적 이용 건(2026-01)",
+   "evidence_type": "주장",
+   "source_name": "데일리안",
+   "source_type": "언론",
+   "url": "https://m.dailian.co.kr/news/view/1634837",
+   "location": "본문",
+   "source_date": "2026-04",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "고장·오류 빈도 수치는 기사에 없음"
+  },
+  {
+   "ref": "e19",
+   "item": "TE-O10",
+   "summary": "Walmart 특허 US11254513B2 'Conveyor and logic systems to return, balance, and buffer processed or empty totes'(우선일 2017-02-02, 등록 2022-02-22): 배경에서 빈 토트를 쌓아 사람이 들거나 지게차로 원래 자리로 되돌리는 방식이 일반적이라 한 피킹 구역은 빈 토트가 모자라고 다른 곳은 남는 문제가 생기며, 필요에 따라 빈 토트를 자동 분배하는 알려진 시스템이 없다고 적는다. 센서로 구역별 수요를 읽어 빈 토트를 1·2·3차 경로로 보내고, 목적지가 차면 다른 충전 구역이나 고밀도 보관으로 돌려 균형·버퍼링한다. (분야: 이커머스·유통 풀필먼트)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Google Patents US11254513B2 (Walmart Apollo LLC)",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/US11254513B2/en",
+   "location": "배경기술, 요약",
+   "source_date": "2022-02",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "특허 출원인의 배경 서술"
+  },
+  {
+   "ref": "e20",
+   "item": "TE-B09",
+   "summary": "검색 결과 요약: 미국 특허 12617616 'Artificial intelligence bin recovery technique and downtime mitigation'은 로봇 피킹 설비에서 빈(bin) 관련 고장이 나면 보통 사람이 작업 구역에 들어가 빈을 빼거나 다시 놓아야 해 생산 중단과 위험이 생긴다고 적고, 카메라로 빈 상태를 판단해 집을 수 없는 빈을 사람 작업자나 다른 로봇에게 보내 재정리하게 하는 방식을 청구한다. 같은 검색의 다른 특허(12521880)는 로봇이 떨어뜨린 물체 위치를 원격 작업자가 영상 화면에서 지정해 다시 집게 하는 방식을 적는다. (분야: 창고·피킹)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "USPTO 특허 PDF 12617616",
+   "source_type": "특허",
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12617616",
+   "location": "배경기술(검색 요약)",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "원문 열기 실패(HTTP 403). 출원인·일자 미확인"
+  },
+  {
+   "ref": "e21",
+   "item": "TE-B09",
+   "summary": "Magazino SOTO 사용자 교육 매뉴얼 '04 Recovery'(2024-05 v1.2): 라인 공급용 이동 로봇 SOTO의 오류와 복구 절차. 'Docking failed'(인계 스테이션 앞 장애물 또는 도킹 형상 미인식→장애물 제거·도킹 형상 위치·파손 확인), 'Item unreachable'/'Item no graspable'(그리퍼가 적재 용기를 못 잡음→칸에 끝까지 넣었는지 확인·재배치 후 Retry), 'Load carrier not found on gripper'(취급 중 사람이 용기를 빼냈을 가능성), 'Blocked with item in gripper'(그리퍼 위 용기 위치 불량), 'Gripper violates light curtain'(비상정지 후 그리퍼를 밀어 넣고 용기를 가운데 두며 롤러 컨베이어 간격 유지), 'Overcurrent'(그리퍼 충돌), 'Robot delocalized'(수동으로 충전기까지 몰고 가 재위치 추정). (분야: 제조 라인 공급)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Magazino Training, SOTO Manual 04-recovery",
+   "source_type": "기업 자료",
+   "url": "https://training.magazino.eu/en/user-training/SOTO-2024-05-v1.2/Manual/04-recovery",
+   "location": "04 Recovery 절",
+   "source_date": "2024-05",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "발생 빈도 수치는 없음"
+  },
+  {
+   "ref": "e22",
+   "item": "TE-B09",
+   "summary": "Valner 외(Frontiers in Robotics and AI, 2022-08-23) 타르투 대학병원(에스토니아) 검체 운반 현장 시험: 중환자실→검사실로 시간이 중요한 검체(혈액 등)를 PAL Robotics TIAGo(통, 터치스크린 장착)로 옮겼다. 배송 절차 13단계 중 적재(dispenser)·수령(ingestor)은 사람이 통에 검체를 넣고 터치스크린으로 확인하는 방식이고, 검사실 직원이 검체를 받으러 검사실 밖으로 나와야 해 저자들이 보완 과제로 적었다. 반자동 문 2개를 서보 기반 임시 장치로 제어했는데 전원이 떨어져 '지속 가능하지 않았다'고 적는다. (분야: 병원)",
+   "figure": "13",
+   "unit": "배송 절차 단계(표 1)",
+   "evidence_type": "사실",
+   "source_name": "Valner et al., 'Scalable and heterogenous mobile robot fleet-based task automation in crowded hospital environments—a field test', Frontiers in Robotics and AI (PMC)",
+   "source_type": "학술",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9445435/",
+   "location": "표 1, 결과·교훈 절",
+   "source_date": "2022-08",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "시험 기간·과업 수·성공률 수치는 없음"
+  },
+  {
+   "ref": "e23",
+   "item": "TE-B05",
+   "summary": "IEEE Spectrum(2018-09-18): Diligent Robotics Moxi 시제품은 Fetch F100 Freight 베이스에 Kinova Jaco2 팔, Robotiq Adaptive Gripper, Velodyne VLP-16, Intel RealSense를 얹었다. 통(bin)에서 물품을 집어 베이스의 칸막이에 넣고, 몇 시간 전에 알 수 있는 업무(퇴원 후 입원 준비 등)의 물품을 준비하며, 잡기 실패를 확인하고 다시 시도할 수 있다고 한다. 밀리미터 수준 정밀 주행은 '해결되지 않아' 비전으로 반복 조작 정확도를 확보하고, 응급실처럼 수요 예측이 어려운 곳에는 맞지 않으며 양 끝단 인계 방식은 분명하지 않다고 기자가 적었다. (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "IEEE Spectrum (Evan Ackerman)",
+   "source_type": "언론",
+   "url": "https://spectrum.ieee.org/moxi-prototype-from-diligent-robotics-starts-helping-out-in-hospitals",
+   "location": "본문",
+   "source_date": "2018-09",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "시범 병원명·성공률 수치 없음"
+  },
+  {
+   "ref": "e24",
+   "item": "TE-B05",
+   "summary": "Diligent Robotics Moxi 제품 페이지: Moxi는 순응형(compliant) 팔과 손으로 물체를 잡고, 당기고, 열고, 안내할 수 있고, 승강기와 문을 스스로 연다고 주장한다. 환자 물품 운반, 검체 배송, 중앙공급실 물품 가져오기, 개인보호구 배포, 약품 배송을 맡고, 도입은 '빠르면 12주'라고 적는다. 적재 하중·그리퍼 사양은 없다. (분야: 병원)",
+   "figure": "12",
+   "unit": "주(도입 최단)",
+   "evidence_type": "주장",
+   "source_name": "Diligent Robotics, Moxi 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.diligentrobots.com/moxi",
+   "location": "본문",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "CS-03(D7:e12)에 MultiCare 철수 사례 있음"
+  },
+  {
+   "ref": "e25",
+   "item": "TE-B05",
+   "summary": "ORB(Operating Room Bot, arXiv 2509.15600, CMU Robotics Institute, IEEE CASE 2025 채택): Fetch 모바일 매니퓰레이터(7자유도 팔, CZ EVS01 흡착 그리퍼, Jetson AGX Orin, ROS2)로 모의 병원 물품실에서 상자·병 3종을 다뤘다. 회수 16/20(80%), 재입고 48/50(96%), 연속 루프 11/12(92%), 평균 소요 회수 3분·재입고 2분·연속 12분. 회수 실패 4건 중 3건은 물체 변형에 따른 흡착 실패였고, Nav2 주행은 약 10cm 위치 오차를 보였으며, 동작 계획 실패 12건 중 6건은 해를 찾지 못한 경우였다. (분야: 병원 수술실 물류, 모의 환경)",
+   "figure": "80 / 96 / 92",
+   "unit": "% 성공률(회수/재입고/연속)",
+   "evidence_type": "사실",
+   "source_name": "arXiv 2509.15600 'ORB: Operating Room Bot'",
+   "source_type": "학술",
+   "url": "https://arxiv.org/html/2509.15600v1",
+   "location": "실험 결과 표, 실패 분석",
+   "source_date": "2025-09",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "실제 수술실이 아닌 통제된 모의 환경"
+  },
+  {
+   "ref": "e26",
+   "item": "TE-B05",
+   "summary": "People's Daily 영문판(2026-04-08): 베이징 안전(安貞)병원 통저우 원구 약제부에 국산 로봇 10대(조제 로봇 4대, 대형 창고 로봇 2대, 소형 이송 로봇 4대)가 선반 사이를 오가며, 약제부 인건비가 기존 방식보다 3분의 1 줄었다고 한다. 정맥주사 조제 로봇은 팔 3개로 라벨·약 꺼내기·주사기 선택·소독·혼합을 하며 최대 시간당 180도즈를 조제하고, 수술기구 자동 포장 로봇이 하루 200~300세트를 포장하며, AGV 4대(오염 구역 2, 청결 구역 2)가 기구를 나른다. 로봇팔은 고정형이고 이동은 별도 이송 로봇이 맡는 구성이다. (분야: 병원 약제·멸균)",
+   "figure": "10 / 180 / 200~300",
+   "unit": "대 / 도즈·시간 / 세트·일",
+   "evidence_type": "주장",
+   "source_name": "People's Daily Online (English)",
+   "source_type": "언론",
+   "url": "https://en.people.cn/n3/2026/0408/c98649-20444343.html",
+   "location": "본문",
+   "source_date": "2026-04",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "이동형 매니퓰레이터 사례 아님(대조 자료). 제조사명 없음"
+  },
+  {
+   "ref": "e27",
+   "item": "TE-B05",
+   "summary": "FANUC America 글(2023-02-16 게시, 2026-08-25 갱신): 통합사 Capriol이 FANUC CRX-20iA/L 협동로봇을 플랫폼에 얹고 OTTO 100 AMR이 그 아래로 들어가 들어 옮기는 시스템으로 부품 키팅·세척·공작기계 투입을 시연했다. 스테이션마다 카메라 보정 격자를 두고 도착 시 2D 카메라로 여러 장 찍어 위치·자세를 계산해 티칭 동작을 보정한다. 모바일 도킹 반복 정밀도는 수 cm 달라질 수 있고 바닥 요철도 공구 위치를 바꾼다. OTTO 런타임 약 2시간마다 충전된 AMR로 교체하며 UPS로 팔 사이클을 유지한다. 스테이션별 고정 로봇+이동 운반이 더 경제적일 수 있다고도 적는다. (분야: 제조)",
+   "figure": "2",
+   "unit": "시간(AMR 런타임)",
+   "evidence_type": "주장",
+   "source_name": "FANUC America, 'Have you considered mobile cobots for machine tending?'",
+   "source_type": "기업 자료",
+   "url": "https://www.fanucamerica.com/articles/have-you-considered-mobile-cobots-for-machine-tending",
+   "location": "본문",
+   "source_date": "2026-08",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "시연 시스템. 고객 운영 수치 없음"
+  },
+  {
+   "ref": "e28",
+   "item": "TE-B05",
+   "summary": "KUKA 보도(2026-04-28): Anton Paar 자동 레오미터 HTR 7000 안에 KUKA KR AGILUS(6축, 가반하중 6kg, 도달 726mm)가 실험 보조로 들어가 고체·페이스트·액체 시료 용기 분류, 측정 장치 위치 지정·세척, 보고서 생성, 시료 폐기를 맡아 작업 단계 14개를 없앴고, 장비 1대당 최대 60개 시료를 24시간 처리하며, 최종 고객에게 약 10대가 쓰이고 있다고 한다. 이동형이 아닌 장비 내장형 팔이다. (분야: 실험실)",
+   "figure": "6 / 726 / 60 / 10",
+   "unit": "kg / mm / 시료 / 대",
+   "evidence_type": "주장",
+   "source_name": "KUKA 보도자료(폴란드어 사이트)",
+   "source_type": "기업 자료",
+   "url": "https://www.kuka.com/pl-pl/firma/prasa/news/2026/04/anton-paar-collaboration",
+   "location": "본문",
+   "source_date": "2026-04",
+   "lang": "pl",
+   "source_check": "원문 확인",
+   "note": "이동형 매니퓰레이터 아님(대조 자료)"
+  },
+  {
+   "ref": "e29",
+   "item": "TE-B05",
+   "summary": "검색 결과 요약: ARChemist 논문(arXiv 2204.13571, ICRA 2022)은 KUKA KMR(모바일 매니퓰레이터)을 주로 실험실 곳곳의 스테이션 사이 시료 운반에 썼다고 적고, MATTERIX 논문(arXiv 2601.13232)은 KMR iiwa를 7자유도 팔을 가진 모바일 매니퓰레이터로 광촉매 '모바일 로봇 화학자' 등 소재 탐색 실험에 쓰였다고 소개한다. 가동 시간·성공률 수치는 검색 결과에 없었다. (분야: 실험실)",
+   "figure": "7",
+   "unit": "자유도(팔)",
+   "evidence_type": "사실",
+   "source_name": "arXiv 2204.13571 (ARChemist) PDF",
+   "source_type": "학술",
+   "url": "https://arxiv.org/pdf/2204.13571",
+   "location": "본문(검색 요약)",
+   "source_date": "2022-04",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "초록 페이지에는 로봇 기종이 없어 본문 미확인"
+  },
+  {
+   "ref": "e30",
+   "item": "TE-A15",
+   "summary": "MiR Fleet 제품 페이지: 작업 우선순위를 자동으로 정하고 위치·실시간 가용성에 따라 가장 알맞은 AMR을 골라 배정하며, 한 지점에서 플릿 전체 교통 흐름을 관리해 대기 시간·충돌 위험을 줄인다고 주장한다. 산업용 승강기와 층·출입 지점 설정으로 연동하고, 웹 인터페이스로 로봇 상태를 실시간 모니터링하며 장애물·경로 차단을 알린다. ERP·MES·WMS 연동용 REST API를 제공하고, FAQ는 최대 100대를 지원한다고 하나 Enterprise 절은 '100대 넘는 배치'를 언급한다. Enterprise는 Windows Server·가상화·클라우드에서 돈다. 충전 관리는 페이지에 없다. (분야: 제조·물류 공통)",
+   "figure": "100",
+   "unit": "대(지원 플릿 규모, FAQ)",
+   "evidence_type": "주장",
+   "source_name": "Mobile Industrial Robots, MiR Fleet 페이지",
+   "source_type": "기업 자료",
+   "url": "https://mobile-industrial-robots.com/products/software/mir-fleet",
+   "location": "본문, FAQ",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "페이지 안에서 최대 대수 표현이 엇갈림"
+  },
+  {
+   "ref": "e31",
+   "item": "TE-A15",
+   "summary": "OMRON 발표(2024-04-30): FLOW Core 4.0은 LD·MD·HD 시리즈 AMR의 작업 배정과 충전 일정을 한 묶음으로 조정하고, 응용에 맞춰 도킹(충전) 전략을 사용자 정의하는 도구, 고급 주행·교통 제어, 로봇이 보는 무선망 배치를 보여주고 무선 진단을 하는 FLOW iQ를 더했다. Fleet Manager는 하이퍼바이저에서 돌도록 바뀌어 고가용성·장애 허용 옵션을 쓸 수 있고 MES·ERP·WMS와 연동한다. 우선순위·최대 대수는 발표에 없다. (분야: 제조)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "OMRON Industrial Automation Europe 뉴스",
+   "source_type": "기업 자료",
+   "url": "https://industrial.omron.eu/en/news-events/news/omron-announces-flow-core-4-0-and-virtual-fleet-manager",
+   "location": "본문",
+   "source_date": "2024-04",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "D1:e42(FLOW Core 라이선스)와 연결"
+  },
+  {
+   "ref": "e32",
+   "item": "TE-A15",
+   "summary": "Bluewhale Robot(深圳 龍崗) Lagrange 교통관제 시스템(TCS) 페이지: 여러 로봇이 같은 구역에서 서로 방해하지 않게 관리하고, 높은 우선순위 작업이 낮은 우선순위 작업을 선점하며, 배터리가 낮으면 자동으로 충전기로 돌려보내고, 그래픽 화면에서 작업 발행·시작·일시정지·취소를 하며, API로 고객 관리 시스템과 연결된다고 적는다. 지원 대수·적용 분야·가격은 없다. (분야: 공통)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Bluewhale Robot (bwbot.org), Lagrange TCS",
+   "source_type": "기업 자료",
+   "url": "https://www.bwbot.org/en/products/lagrange",
+   "location": "본문",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e33",
+   "item": "TE-A15",
+   "summary": "검색 결과 요약: 重慶市로봇학회 단체표준 T/CRSS 0010—2023 '공업 응용 이동로봇 스케줄링 시스템 기술 요구'는 주문 관리, 작업 관리, 차량 통신, 교통 관제, 충전 관리, 휴식(대기) 관리 등을 기능 지표로 든다. (분야: 제조)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "全国团体标准信息平台(ttbz.org.cn) T/CRSS 0010—2023 PDF",
+   "source_type": "공공·법령",
+   "url": "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTAwNjQy",
+   "location": "기능 지표(검색 요약)",
+   "source_date": "2023",
+   "lang": "zh",
+   "source_check": "검색 요약",
+   "note": "PDF 열기 실패(HTTP 504). 성능 수치 미확인"
+  },
+  {
+   "ref": "e34",
+   "item": "TE-A15",
+   "summary": "Aethon 'Delivery Robot Platform' 페이지: 시설 전체 로봇을 관리하고 산출을 측정하는 소프트웨어 묶음, 로봇을 실시간 감시하고 필요할 때 개입하는 Command Center와 '24 X 7 CONNECTED SUPPORT', 문·화재경보 등 건물 시스템 연동, 개조 없이 승강기를 쓰게 하는 ReadyElevator(타사 로봇 회사에 라이선스), 자동 적재되는 운영체제 정기 업데이트, LIDAR 시설 지도화와 부서별 필요 대수를 계획하는 선택형 시뮬레이션 서비스를 적는다. 작업 배차·우선순위·API·EHR 연동은 페이지에 없다. (분야: 병원·호텔)",
+   "figure": "24x7",
+   "unit": "원격 지원",
+   "evidence_type": "주장",
+   "source_name": "Aethon, Delivery Robot Platform 페이지",
+   "source_type": "기업 자료",
+   "url": "https://aethon.com/delivery-robot-platform/",
+   "location": "본문",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "D2:e56(TUG Home Base Server 취약점 권고)과 연결"
+  },
+  {
+   "ref": "e35",
+   "item": "TE-O09",
+   "summary": "Aethon Carrello 페이지: 천장·벽 카메라가 카트 주차 칸 여러 곳을 동시에 보며 배송할 카트나 '칸반 규칙'에 따라 다시 채워야 할 빈칸을 찾고, 시각 처리 장치가 카트(번호판 인식)와 정확한 위치를 식별해 Carrello에 보내면 워크플로 규칙에 따라 로봇이 자동 배차되어 카트를 집어 배송하고, 같은 운행에서 반송할 카트를 집기도 한다. 적용 업무로 물자 배송·용기 반송, 깨끗한 린넨 보충·오염 린넨 카트 수거·빈 카트 보충, 가득 찬 쓰레기통 수거·빈 통 보충, 식사 카트 배송·식판 카트 반송을 든다. Oracle Fusion Cloud SCM Advanced Inventory와 연동해 배송 후 재고 거래를 완료한다. (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Aethon, Carrello 페이지",
+   "source_type": "기업 자료",
+   "url": "https://aethon.com/carrello/",
+   "location": "본문",
+   "source_date": "2023",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "적재·정확도 수치 없음. Oracle 협업 보도는 기존 묶음에 있음"
+  },
+  {
+   "ref": "e36",
+   "item": "TE-A15",
+   "summary": "Valner 외(2022) 타르투 대학병원 시험의 플릿 소프트웨어: 오픈소스 RMF(Robotics Middleware Framework)로 작업 요청·스케줄링, 교통·인프라(문) 관리, 작업 분배·시각화를 하고, 자체 플릿 관리자가 없는 로봇은 FreeFleet(중앙 서버+로봇별 클라이언트)로 RMF에 붙이며, Traffic Editor로 지도를 주석하고 RMF Web으로 태블릿에서 감시·제어한다. RMF는 높은 우선순위 작업에 길을 양보하게 할 수 있으나 당시 좁은 복도 혼잡을 기다려 넘기는 기능은 지원하지 않았다. 시험에는 TIAGo를 썼고 MiR100+UR5e 조합을 계획했다. 교훈으로 공용 Wi-Fi 회피와 4G 음영 점검, DDS 설정, 지도 분할 작성·잡음 점검, 승강기·벽 근처 회피와 일방통행 차선을 든다. (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Valner et al., Frontiers in Robotics and AI (PMC)",
+   "source_type": "학술",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9445435/",
+   "location": "시스템 구성, 교훈 절",
+   "source_date": "2022-08",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "D2:e1~e4(Open-RMF 자료)와 연결"
+  },
+  {
+   "ref": "e37",
+   "item": "TE-A15",
+   "summary": "Guzmán Ortiz 외 'Fleet management system for mobile robots in healthcare environments'(Journal of Industrial Engineering and Management 14(1), 2021): 병원 물류 작업을 로봇 집단에 계획·통제하는 FMS를 라우팅 엔진, 작업 스케줄러, Endorse Broker(로봇-FMS 보안 메시지 교환), 컨트롤러, 백엔드 API로 구성한다. 소규모 플릿은 정수선형계획(ILP)으로 작업 배정·트롤리 적재를, 큰 문제는 유전 알고리즘으로 풀고, 사건에 따라 계획을 동적으로 재계산하며 현재 교대에 새 작업을 추가할 수 있다. 계산 분석은 가상 병원 평면도로 했다. (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Journal of Industrial Engineering and Management (JIEM)",
+   "source_type": "학술",
+   "url": "http://www.jiem.org/index.php/jiem/article/view/3284",
+   "location": "초록",
+   "source_date": "2021",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "정량 결과는 초록에 없음"
+  },
+  {
+   "ref": "e38",
+   "item": "TE-B09",
+   "summary": "Aethon 병원 약제 로봇 페이지: 배송물은 칸마다 강철 문 뒤에 잠기고 간호사 등은 권한 있는 칸만 열 수 있으며, PIN 필수·지문 선택의 2요소 인증을 쓴다. 용량은 10,000입방인치 이상, 4칸에 바구니 최대 16개(미리 채워 교체 가능)이고, '모든 배송을 잠그고 시각을 기록·로그로 남긴다'고 주장한다. 수령자 알림, 미수령 시 대기 시간·반송·상부 보고 절차는 페이지에 없다. (분야: 병원)",
+   "figure": "10,000 / 16 / 4",
+   "unit": "입방인치 / 바구니 / 칸",
+   "evidence_type": "주장",
+   "source_name": "Aethon, 'Mobile robots for hospital pharmacy' 페이지",
+   "source_type": "기업 자료",
+   "url": "https://aethon.com/mobile-robots-for-hospital-pharmacy/",
+   "location": "본문",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "미수령 처리 방식은 미확인"
+  }
+ ],
+ "not_found": [
+  {
+   "item": "TE-O10",
+   "queries": [
+    "AMR warehouse deployment \"interventions\" per robot per shift mean time between failure mobile robots field data"
+   ],
+   "note": "병원 밖 쪽: 창고 AMR의 MTBF·교대당 개입 횟수 실측 공개 수치 미발견(제조사 지표 정의와 CMMS 업체 마케팅 수치만 나옴). FDA MAUDE·리콜 DB의 병원 배송 로봇 보고 검색은 예산 소진으로 미실행"
+  },
+  {
+   "item": "TE-O09",
+   "queries": [
+    "returnable container tracking RFID tote loss rate study reusable transport items shrinkage",
+    "通い箱 RFID 管理 紛失 削減 事例 回収率"
+   ],
+   "note": "토트 단위 손실률의 RFID 도입 전후 실측 자료 미발견(팔레트·대차·쇼핑카트·기구 수치만). Zebra 블로그는 406, Atlas RFID는 403으로 열지 못함"
+  },
+  {
+   "item": "TE-B09",
+   "queries": [
+    "AMR load transfer failure tote fell off conveyor handoff misalignment docking error causes troubleshooting roller top",
+    "料箱机器人 取放箱失败 掉箱 异常处理 人工干预 原因 仓库 现场",
+    "病院 搬送ロボット 実証 課題 受け渡し 停止 エレベーター 人の介入 回数",
+    "병원 물류로봇 실증 문제점 엘리베이터 오류 수령 지연 사람 개입 운영 결과"
+   ],
+   "note": "병원 쪽: 인계 실패(낙하·걸림·미수령) 유형별 발생 빈도 수치 미발견. 병원 밖 쪽: 토트 낙하율 수치 미발견, 중국어 현장 자료는 나오지 않고 미국 특허만 나옴"
+  },
+  {
+   "item": "TE-B05",
+   "queries": [
+    "mobile manipulator robot arm hospital deployment pick and deliver supplies grasp success rate nurses pilot study",
+    "复合机器人 移动机械臂 应用案例 上下料 料箱 抓取 定位精度 节拍 医院",
+    "mobile manipulator AMR cobot case study machine tending tote picking deployment repeatability cycle time customer results",
+    "mobile manipulator laboratory automation autonomous mobile robot chemist sample handling deployment hours experiments KUKA KMR"
+   ],
+   "note": "병원 쪽: 실제 병원 운영 중 잡기 성공률 공개 수치 미발견(모의 환경 ORB만). 병원 밖 쪽: 고객 현장 반복 정밀도·사이클 타임 수치, 실험실 KMR 가동 시간 수치 미발견. 중국 복합로봇 무균 공장 기사(CSDN)는 404"
+  },
+  {
+   "item": "TE-A15",
+   "queries": [
+    "hospital delivery robot fleet management software features priority dispatch remote monitoring command center TUG Relay Swisslog",
+    "AMR fleet manager software features mission priority queue automatic charging traffic control dashboard MiR Fleet OMRON FLOW Core Locus",
+    "机器人调度系统 RCS 功能 任务优先级 自动充电策略 交通管制 医院物流机器人 多机调度 平台"
+   ],
+   "note": "병원 쪽: Relay·Swisslog·Diligent의 플릿 SW 기능 공개 자료 미발견, 중국 병원 물류 로봇 스케줄링 자료 미발견. 병원 밖 쪽: Locus·GTP 제조사 기능 페이지는 검색에 나오지 않음. T/CRSS 0010—2023 원문은 504로 열지 못함"
+  }
+ ],
+ "tech_cards": [
+  {
+   "item": "TE-O09",
+   "기능": "캐리어(트레이·카트·왜건·대차·통용기·쇼핑카트)의 위치, 상태(빈·찬·오염·세척·멸균), 순환·체류 시간, 분실을 기록·관리",
+   "작동 원리": "(1) 수동형 RFID 태그+병목 지점 고정 안테나·게이트·휴대 단말(Lyngsoe X-Tracking, 紀文産業 '輸きち', NTT데이터 통용기 시스템) (2) 능동 RFID·IR/RF RTLS로 실내 위치 추정(Awarepoint 1~3m, Midmark CareFlow 병상 단위) (3) 운반 차량에 리더를 달아 캐리어 태그로 목적지 결정(노르웨이 병원 AGV) (4) 천장·벽 카메라가 주차 칸의 카트·빈칸을 보고 칸반 규칙으로 로봇 배차(Aethon Carrello) (5) 바코드·레이저 각인으로 기구 단위 스캔 후 멸균 관리 SW와 연동",
+   "대표 제품·공급사": "Lyngsoe X-Tracking, Midmark CareFlow RTLS, Awarepoint+PCTS Amelior ORTracker, Aethon Carrello, NTT데이터 통용기 관리, 紀文産業 輸きち",
+   "용량·처리량": "Johns Hopkins 자산 태그 14,000+·센서 5,100개, EVS 카트 보충 8시간당 30→60대+(주장) / Advocate 트레이 태그 150·리더 112 / 노르웨이 병원 왜건 주 50~70톤·스테이션 114 / NTT데이터 용기 약 3,000개",
+   "크기·설치 조건": "병목 지점 천장 안테나 또는 리더 112개(수술부)·브리지 7개 수준의 인프라, 카메라 방식은 주차 칸이 보이는 천장·벽 설치",
+   "다룰 수 있는 품목": "멸균 기구 트레이·케이스 카트, EVS·서비스 카트, 왜건(린넨·식사·폐기물), 카고 대차, 통용기, 쇼핑카트, 의료가스 실린더",
+   "적용 사례": "[병원] Johns Hopkins EVS 카트 RTLS, Advocate Good Samaritan 트레이 RFID(2009), NHS Lothian·Royal Cornwall(Lyngsoe), 노르웨이 병원 AGV 왜건 RFID, Erasmus MC 기구 순환(연 손실 <5%), Aethon Carrello 카트 칸반 / [식품 물류] 紀文産業 카고 대차(분실 1%) / [제조] NTT데이터 통용기(2004~) / [매장] 네덜란드 슈퍼마켓 쇼핑카트 손실 추정 2.54% / [물류 공통] 팔레트 연 손실 9~10%(조사 인용)",
+   "연동 방식": "멸균 관리 SW(T-DOC, Canexis), 수술 일정 시스템(계획), Oracle Fusion Cloud SCM(Carrello), 데이터센터 서버(NTT데이터), AGV 시스템(왜건 태그)",
+   "안전·인증": "GS1 기준(Lyngsoe, Scan4Safety), EPC 기준(紀文産業)",
+   "위생": "오토클레이브 견디는 능동 태그(최대 135°C, Awarepoint 주장), 오염 트레이의 청결 구역 진입 경고(계획 기능)",
+   "유지보수": "",
+   "가격": "",
+   "리드타임": "",
+   "알려진 문제": "카트 위치를 찾는 데 교대 시간 전체를 쓰던 사례(Johns Hopkins 이전), 표기 정확도(1~3m)와 실제 검색 화면(8피트 이내) 차이, 용기 분실·반납 지연·고객처 체류(통용기), 카트 집결지가 직원 시야 밖(쇼핑카트), 공식 수치 없는 업계 통설(대차 연 1할 분실)",
+   "evidence_refs": [
+    "e5",
+    "e6",
+    "e7",
+    "e8",
+    "e9",
+    "e10",
+    "e11",
+    "e12",
+    "e14",
+    "e35"
+   ]
+  },
+  {
+   "item": "TE-O10",
+   "기능": "사람 없이 캐리어를 옮기고 빈 것을 회수·재배치하는 순환 운영에서 생기는 예외(대기·적체·정지·위치 추정 실패·사람 개입)와 대처",
+   "작동 원리": "예외 대처 방식: 칸반으로 하루 투입 대수 제한(Greenville), 유휴 인력이 있을 때만 로봇 출발(arXiv 2611.37626 시뮬레이션), 운행 시간대 제한과 시간 외 수동 운반(노르웨이 병원), 센서 기반 빈 토트 경로 분배·버퍼(Walmart 특허), 지오펜스·구역 분리·경로 우회(名古屋大学), 통합관제 인력 교육(한림대성심병원), 사용량 기반 정비(Exotec)",
+   "대표 제품·공급사": "Aethon TUG·T3, FMC Technologies AGV, temi, Exotec Skypod, Walmart 컨베이어 특허",
+   "용량·처리량": "Greenville AGV 11대·케이스 카트 110대·15~19시 1,416회 / 노르웨이 AGV 21대·주 50~70톤 / 한림대성심병원 78대·누적 8만 건 / 대학병원 요청 기록 33,079건(시뮬레이션)",
+   "크기·설치 조건": "승강기 수·용량(청결 2, 오염 3)이 병목, 추월 불가 경로, 좁은 복도",
+   "다룰 수 있는 품목": "케이스 카트, 식기 카트, 왜건, 약품, 토트",
+   "적용 사례": "[병원] 덴마크 병원 카트 로봇(계획 7단계→실제 28단계), Greenville Memorial AGV 승강기 대기·연쇄 정지, 노르웨이 병원 AGV 운행 시간 외 수동, 名古屋大学 temi 실증, 한림대성심병원 통합관제사, D7:e12 MultiCare Moxi 철수(층간 길 잃음·충전 위치 막힘), B3:e21 고대구로병원 승강기 혼잡 실패 / [풀필먼트] Exotec MMBI·MMBO 지표, Walmart 빈 토트 수동 반송·구역별 부족 / [제조] AGV 신뢰성 지표(가용도·MTBF·MTTR)",
+   "연동 방식": "승강기·문·청소기(세척기) 연동, 상위 지시 시스템",
+   "안전·인증": "ISO 3691-4:2023, IEC 60300-3-10:2025 인용(Wevolver)",
+   "위생": "청결·오염 카트 경로 공유(Greenville)",
+   "유지보수": "구동계(모터·감속기·엔코더·바퀴·케이블) 상태 감시, 사용량 기반 정비",
+   "가격": "",
+   "리드타임": "",
+   "알려진 문제": "승강기 대기, 추월 불가 연쇄 정지, 좁은 복도에서 사람과 충돌·대기, 햇빛·반사광 장애물 오인, 다가오는 사람 회피 어려움, 빈 토트 구역별 불균형, 로봇 싣기·받기·세척에 사람 필요, MTBF·개입 빈도 실측 공개 자료 부족",
+   "evidence_refs": [
+    "e1",
+    "e2",
+    "e3",
+    "e4",
+    "e13",
+    "e15",
+    "e16",
+    "e18",
+    "e19"
+   ]
+  },
+  {
+   "item": "TE-B09",
+   "기능": "로봇과 사람·스테이션·컨베이어 사이 인계에서 생기는 실패(도킹 실패, 잡기 실패, 위치 오차, 낙하·걸림, 미수령)의 유형과 복구",
+   "작동 원리": "오류 코드별 복구 절차(Magazino SOTO: Docking failed, Item unreachable, Load carrier not found on gripper, Blocked with item in gripper, Gripper violates light curtain, Overcurrent, Robot delocalized), 카메라로 빈 상태 판단 후 사람·다른 로봇에 재정리 배정, 원격 작업자가 떨어진 물체 위치 지정(특허), 스테이션 보정 격자로 도착 후 위치 보정(FANUC), 잠금 칸+PIN·지문 인증과 시각 기록(Aethon), 사람 터치스크린 확인(Tartu)",
+   "대표 제품·공급사": "Magazino SOTO, Aethon T3·TUG, PAL TIAGo, FANUC CRX+OTTO 100(Capriol), Fetch(ORB), temi",
+   "용량·처리량": "Aethon 약제 로봇 10,000입방인치+, 4칸 16바구니 / ORB 흡착 회수 실패 4건 중 3건 변형",
+   "크기·설치 조건": "인계 스테이션 앞 장애물 제거·도킹 형상 유지, 롤러 컨베이어 간격 일정, 스테이션별 보정 격자",
+   "다룰 수 있는 품목": "KLT 적재 용기, 검체 통, 약품 바구니, 상자·병",
+   "적용 사례": "[병원] Tartu 검사실 직원이 검체 받으러 나옴, 名古屋大学 침대 옆 위치 맞춤 사람 개입, Aethon 약제 잠금 칸 인계, ORB 모의 수술실 회수 실패 유형, B3:e21 고대구로병원 승강기 진입 방해 / [제조] Magazino SOTO 라인 공급 오류·복구, FANUC 모바일 도킹 반복 정밀도 수 cm 차이 / [창고] 빈 복구 특허(사람 진입 시 정지·위험)",
+   "연동 방식": "인계 스테이션 신호(도킹 인정·이송 허가, C4:e19), 터치스크린 확인",
+   "안전·인증": "라이트 커튼 위반 시 비상정지 후 수동 복구(SOTO)",
+   "위생": "",
+   "유지보수": "",
+   "가격": "",
+   "리드타임": "",
+   "알려진 문제": "미수령 시 대기·반송 절차는 공개 자료에서 미확인, 사람이 설비 구역에 들어가 빈을 정리할 때의 중단·위험, 유형별 발생 빈도 수치 부족",
+   "evidence_refs": [
+    "e17",
+    "e20",
+    "e21",
+    "e22",
+    "e38",
+    "e25",
+    "e27"
+   ]
+  },
+  {
+   "item": "TE-B05",
+   "기능": "이동 베이스에 로봇팔·그리퍼를 얹어 선반·통에서 물품을 집고 다른 장소에 놓거나 문·승강기를 조작",
+   "작동 원리": "AMR/모바일 베이스+다관절 팔(6~7자유도)+그리퍼(평행·흡착·적응형)+비전. 도착 위치 오차(수 cm, Nav2 약 10cm)를 스테이션 보정 격자나 비전으로 보정",
+   "대표 제품·공급사": "Diligent Moxi(Kinova Jaco2+Robotiq+Fetch Freight, 2018 시제품), Fetch 모바일 매니퓰레이터, PAL TIAGo, MiR100+UR5e(계획), FANUC CRX-20iA/L+OTTO 100(Capriol), KUKA KMR iiwa, Magazino SOTO",
+   "용량·처리량": "ORB 회수 평균 3분·재입고 2분, 성공률 80%/96%/92%(모의) / OTTO 런타임 약 2시간 / 비교: 안전병원 고정 3팔 조제 로봇 시간당 180도즈, Anton Paar 장비 내장 팔 최대 60시료",
+   "크기·설치 조건": "스테이션마다 보정 격자, 평탄한 바닥(요철이 공구 위치를 바꿈), 충전·배터리 교체 체계",
+   "다룰 수 있는 품목": "상자·병(흡착), 통 속 물품, 문·승강기 버튼, 적재 용기(KLT), 시료 용기",
+   "적용 사례": "[병원] Moxi(2018 시범 시작, D7에 MacNeal 시범·MultiCare 철수), ORB 모의 수술실 물품실, Tartu TIAGo 검체 운반 / [병원 대조] 베이징 안전병원 약제부는 고정 팔+별도 이송 로봇 / [제조] FANUC CRX+OTTO 키팅·세척·공작기계 투입 시연, Magazino SOTO 라인 공급 / [실험실] KUKA KMR 스테이션 간 시료 운반(ARChemist), Anton Paar 장비 내장 팔(대조)",
+   "연동 방식": "ROS/ROS2, RMF(Tartu), 비전 기반 CNC 통신(FANUC 시연)",
+   "안전·인증": "전력·힘 제한 협동로봇은 저위험 작업에서 스캐너 없이, 고속·위험 작업은 모서리 레이저 스캐너 2개로 360도 감시(FANUC)",
+   "위생": "",
+   "유지보수": "",
+   "가격": "",
+   "리드타임": "Moxi 도입 '빠르면 12주'(제조사 주장)",
+   "알려진 문제": "밀리미터 정밀 주행 미해결(2018), 응급실처럼 예측 어려운 수요에는 맞지 않음, 흡착 잡기 실패(물체 변형), 분할 마스크 오류, 동작 계획 해 없음, 도킹 반복 정밀도 수 cm 편차, 실제 병원 운영 성공률 공개 수치 부족",
+   "evidence_refs": [
+    "e23",
+    "e24",
+    "e25",
+    "e26",
+    "e27",
+    "e28",
+    "e29",
+    "e22"
+   ]
+  },
+  {
+   "item": "TE-A15",
+   "기능": "로봇 플릿에 작업을 배정·우선순위화하고, 교통·충전·승강기·문을 조정하며, 상태를 모니터링·원격 지원",
+   "작동 원리": "위치·가용성 기반 최적 로봇 선택(MiR Fleet), 고우선 작업의 저우선 선점과 저전력 자동 충전 복귀(Lagrange), 충전 도킹 전략 사용자 정의(FLOW Core 4.0), ILP·유전 알고리즘 배정과 동적 재계획(JIEM 병원 FMS), 다중 벤더 플릿 어댑터·우선 양보(RMF), 원격 Command Center 실시간 감시·개입(Aethon), 카메라 칸반 규칙 자동 배차(Carrello)",
+   "대표 제품·공급사": "MiR Fleet/Enterprise, OMRON FLOW Core 4.0, Bluewhale Lagrange TCS, Aethon Command Center·ReadyElevator·Carrello, Open-RMF·FreeFleet",
+   "용량·처리량": "MiR Fleet 최대 100대(FAQ, 다른 절은 100대+ 언급)",
+   "크기·설치 조건": "Windows Server·가상화·클라우드(MiR Enterprise), 하이퍼바이저 고가용성(OMRON), 공용 Wi-Fi 회피·4G 음영 점검(Tartu 교훈)",
+   "다룰 수 있는 품목": "",
+   "적용 사례": "[병원] Aethon 24x7 원격 지원, Tartu University Hospital RMF 시험, JIEM 병원 FMS(가상 평면도), 한림대성심병원 통합관제사 운영 / [제조·물류] MiR Fleet, OMRON FLOW Core, Lagrange TCS, T/CRSS 0010—2023 기능 지표(주문·작업·통신·교통·충전·휴식 관리)",
+   "연동 방식": "REST API(MiR), MES·ERP·WMS(OMRON), API(Lagrange), Oracle SCM(Carrello), RMF 플릿·승강기 어댑터, VDA 5050(D1:e27, D2:e5~e8 참조)",
+   "안전·인증": "",
+   "위생": "",
+   "유지보수": "운영체제 자동 업데이트(Aethon), 무선 진단 FLOW iQ(OMRON)",
+   "가격": "D1:e40~e42(KINEXON 연 €29,000부터, FLOW Core 기간제 라이선스) 참조",
+   "리드타임": "",
+   "알려진 문제": "RMF는 당시 좁은 복도 혼잡 대기 미지원, 임시 문 제어 장치 전원 소진(Tartu), 제조사 페이지의 최대 대수 표기 불일치(MiR), 병원 제조사 SW의 배차·우선순위·EHR 연동은 공개 페이지에 없음(Aethon), TUG Home Base Server 취약점(D2:e56)",
+   "evidence_refs": [
+    "e30",
+    "e31",
+    "e32",
+    "e33",
+    "e34",
+    "e35",
+    "e36",
+    "e37",
+    "e18"
+   ]
+  }
+ ],
+ "players": [
+  {
+   "name": "Aalborg University",
+   "country": "DK",
+   "category": "PC22",
+   "product": "병원 모바일 로봇 현장연구(Krummheuer·Tornbjerg Eriksen), 노르웨이 병원 AGV 사례연구(Fragapane 외) 저장소",
+   "url": "https://vbn.aau.dk/ws/files/770994090/3711940.pdf",
+   "medical_reference": "덴마크 병원 지하 카트 운반 로봇 관찰 연구",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e1",
+    "e13"
+   ]
+  },
+  {
+   "name": "Exotec",
+   "country": "FR",
+   "category": "PC28",
+   "product": "Skypod(토트 AS/RS 로봇), MMBI·MMBO KPI",
+   "url": "https://www.exotec.com/?p=58262",
+   "medical_reference": "",
+   "api": "",
+   "note": "MMBI 수치 미공개",
+   "evidence_refs": [
+    "e3"
+   ]
+  },
+  {
+   "name": "maxon",
+   "country": "CH",
+   "category": "PC21",
+   "product": "AGV 구동 부품(모터·감속기·엔코더)",
+   "url": "https://www.wevolver.com/article/the-reliability-imperative-why-the-next-generation-of-agvs-will-be-measured-in-uptime-not-speed",
+   "medical_reference": "",
+   "api": "",
+   "note": "Wevolver 기사에 함께 게시된 회사",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "name": "Erasmus University Rotterdam (Erasmus School of Economics)",
+   "country": "NL",
+   "category": "PC22",
+   "product": "재사용 물품 RFID 관리 석사논문(2012)",
+   "url": "https://thesis.eur.nl/pub/12228/12228-Kuzucuoglu.1.pdf",
+   "medical_reference": "Erasmus MC 수술기구 순환 사례(2차 인용)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e5",
+    "e6"
+   ]
+  },
+  {
+   "name": "University of St. Gallen",
+   "country": "CH",
+   "category": "PC22",
+   "product": "RTI 순환·손실 사례연구·시뮬레이션(Ilic 외 2009)",
+   "url": "https://doc.rero.ch/record/316811/files/12525_2009_Article_11.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "원문 미열람(503)",
+   "evidence_refs": [
+    "e7"
+   ]
+  },
+  {
+   "name": "Awarepoint",
+   "country": "US",
+   "category": "PC25",
+   "product": "능동 RFID RTLS(2.48GHz ZigBee, 오토클레이브 태그)",
+   "url": "https://www.rfidjournal.com/news/advocate-good-samaritan-hospital-tracks-trays-packed-with-surgical-instruments/81883/",
+   "medical_reference": "Advocate Good Samaritan Hospital 수술기구 트레이 추적(2009 설치 중), 현재 운영 여부 불명",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "name": "Patient Care Technology Systems (PCTS)",
+   "country": "US",
+   "category": "PC25",
+   "product": "Amelior ORTracker 워크플로·추적 소프트웨어",
+   "url": "https://www.rfidjournal.com/news/advocate-good-samaritan-hospital-tracks-trays-packed-with-surgical-instruments/81883/",
+   "medical_reference": "Advocate Good Samaritan Hospital(2009)",
+   "api": "수술 일정 시스템 연동 계획",
+   "note": "",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "name": "Lyngsoe Systems",
+   "country": "DK",
+   "category": "PC13",
+   "product": "X-Tracking(멸균 트레이·케이스 카트 RFID 추적)",
+   "url": "https://lyngsoesystems.com/logistics/hospitals/sterile-goods-tracking",
+   "medical_reference": "NHS Lothian, Royal Cornwall Hospitals NHS Trust(2016 Scan4Safety 시범)",
+   "api": "T-DOC, Canexis 멸균 관리 시스템 연동",
+   "note": "",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "name": "Midmark RTLS",
+   "country": "US",
+   "category": "PC25",
+   "product": "CareFlow RTLS(IR+RF 자산·인원 추적)",
+   "url": "https://www.midmark.com/docs/default-source/documents/midmark_rtls_the_johns_hopkins_hospital_case_study.pdf",
+   "medical_reference": "Johns Hopkins Hospital(2012 신관 개원 시 설치, 자산 태그 14,000+)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "name": "紀文産業",
+   "country": "JP",
+   "category": "PC27",
+   "product": "RFID 카고 대차 관리(장착 지그 '輸きち')",
+   "url": "https://www.lnews.jp/2013/08/f080901.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "식품 물류",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "name": "NTTデータ",
+   "country": "JP",
+   "category": "PC16",
+   "product": "RFID 통용기(通い箱) 순환 관리 시스템",
+   "url": "https://atmarkit.itmedia.co.jp/frfid/rensai/rfid/rfid03/rfid02.html",
+   "medical_reference": "",
+   "api": "데이터센터 서버 집중형",
+   "note": "2004~2006 단계 적용",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "FMC Technologies (AGV)",
+   "country": "US",
+   "category": "PC02",
+   "product": "병원 케이스 카트 AGV",
+   "url": "https://ar5iv.labs.arxiv.org/html/2006.10031",
+   "medical_reference": "Greenville Memorial Hospital(Prisma Health) AGV 11대(논문 시점)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "name": "名古屋大学医学部附属病院 メディカルITセンター",
+   "country": "JP",
+   "category": "PC22",
+   "product": "스마트 호스피털 로봇 실증(temi)",
+   "url": "https://ipsj.ixsq.nii.ac.jp/record/217682/files/IPSJ-DP630501.pdf",
+   "medical_reference": "자원 병원 SICU 약품 운반 실증(2022 보고)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e16",
+    "e17"
+   ]
+  },
+  {
+   "name": "大成建設",
+   "country": "JP",
+   "category": "PC20",
+   "product": "스마트 호스피털 실증 공동 연구(시설 계획)",
+   "url": "https://ipsj.ixsq.nii.ac.jp/record/217682/files/IPSJ-DP630501.pdf",
+   "medical_reference": "名古屋大学医学部附属病院 실증 공동 저자",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "モノプラス",
+   "country": "JP",
+   "category": "PC20",
+   "product": "로봇 실증 공동 연구",
+   "url": "https://ipsj.ixsq.nii.ac.jp/record/217682/files/IPSJ-DP630501.pdf",
+   "medical_reference": "名古屋大学医学部附属病院 실증 공동 저자",
+   "api": "",
+   "note": "사업 내용 미확인",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "temi",
+   "country": "",
+   "category": "PC01",
+   "product": "temi 개인용·서비스 로봇",
+   "url": "https://ipsj.ixsq.nii.ac.jp/record/217682/files/IPSJ-DP630501.pdf",
+   "medical_reference": "名古屋大学医学部附属病院 SICU 실증(2022 보고)",
+   "api": "",
+   "note": "국가 미확인",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "한림대성심병원",
+   "country": "KR",
+   "category": "PC26",
+   "product": "병원 로봇 12종 78대 운영(2022-08~)",
+   "url": "https://m.dailian.co.kr/news/view/1634837",
+   "medical_reference": "자체 운영 중(2026-04 보도)",
+   "api": "",
+   "note": "사용처이자 공동 개발 주체",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "name": "블루로빈",
+   "country": "KR",
+   "category": "PC01",
+   "product": "병원 최적화 로봇 공동 개발",
+   "url": "https://m.dailian.co.kr/news/view/1634837",
+   "medical_reference": "한림대성심병원 공동 개발",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "name": "현대자동차",
+   "country": "KR",
+   "category": "PC01",
+   "product": "병원 최적화 로봇 공동 개발",
+   "url": "https://m.dailian.co.kr/news/view/1634837",
+   "medical_reference": "한림대성심병원 공동 개발",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "name": "경남직업능력개발원",
+   "country": "KR",
+   "category": "PC24",
+   "product": "병원 로봇 통합관제사 교육",
+   "url": "https://m.dailian.co.kr/news/view/1634837",
+   "medical_reference": "한림대성심병원 직원 교육",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "name": "Walmart (Walmart Apollo LLC)",
+   "country": "US",
+   "category": "PC27",
+   "product": "빈 토트 반송·균형·버퍼 컨베이어 특허",
+   "url": "https://patents.google.com/patent/US11254513B2/en",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "Magazino",
+   "country": "DE",
+   "category": "PC02",
+   "product": "SOTO(라인 공급용 적재 용기 이송 로봇, 그리퍼 내장)",
+   "url": "https://training.magazino.eu/en/user-training/SOTO-2024-05-v1.2/Manual/04-recovery",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e21"
+   ]
+  },
+  {
+   "name": "University of Tartu, Intelligent Materials and Systems Lab",
+   "country": "EE",
+   "category": "PC22",
+   "product": "RMF 기반 병원 검체 운반 현장 시험",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9445435/",
+   "medical_reference": "Tartu University Hospital(2022 시험)",
+   "api": "RMF, FreeFleet",
+   "note": "",
+   "evidence_refs": [
+    "e22",
+    "e36"
+   ]
+  },
+  {
+   "name": "PAL Robotics",
+   "country": "ES",
+   "category": "PC01",
+   "product": "TIAGo(모바일 매니퓰레이터)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9445435/",
+   "medical_reference": "Tartu University Hospital 검체 운반 시험(2022)",
+   "api": "ROS",
+   "note": "",
+   "evidence_refs": [
+    "e22",
+    "e36"
+   ]
+  },
+  {
+   "name": "Diligent Robotics",
+   "country": "US",
+   "category": "PC01",
+   "product": "Moxi(팔 달린 병원 배송 로봇)",
+   "url": "https://www.diligentrobots.com/moxi",
+   "medical_reference": "D7:e9·e12 참조(MacNeal 등 시범, MultiCare 철수)",
+   "api": "",
+   "note": "2026-01 Serve Robotics 인수(D7:e13)",
+   "evidence_refs": [
+    "e23",
+    "e24"
+   ]
+  },
+  {
+   "name": "Kinova",
+   "country": "CA",
+   "category": "PC10",
+   "product": "Jaco2 로봇팔",
+   "url": "https://spectrum.ieee.org/moxi-prototype-from-diligent-robotics-starts-helping-out-in-hospitals",
+   "medical_reference": "Moxi 시제품 팔(2018)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "name": "Robotiq",
+   "country": "CA",
+   "category": "PC10",
+   "product": "Adaptive Gripper",
+   "url": "https://spectrum.ieee.org/moxi-prototype-from-diligent-robotics-starts-helping-out-in-hospitals",
+   "medical_reference": "Moxi 시제품 그리퍼(2018)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "name": "Fetch Robotics",
+   "country": "US",
+   "category": "PC02",
+   "product": "Freight F100 베이스, Fetch 모바일 매니퓰레이터",
+   "url": "https://arxiv.org/html/2509.15600v1",
+   "medical_reference": "Moxi 시제품 베이스(2018), CMU ORB 모의 병원 실험",
+   "api": "ROS",
+   "note": "",
+   "evidence_refs": [
+    "e23",
+    "e25"
+   ]
+  },
+  {
+   "name": "Carnegie Mellon University Robotics Institute",
+   "country": "US",
+   "category": "PC22",
+   "product": "ORB(수술실 물류 모바일 매니퓰레이션)",
+   "url": "https://arxiv.org/html/2509.15600v1",
+   "medical_reference": "모의 병원 물품실 실험",
+   "api": "ROS2",
+   "note": "",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "name": "首都医科大学附属北京安贞医院(통저우 원구)",
+   "country": "CN",
+   "category": "PC26",
+   "product": "약제부 로봇 10대, 정맥주사 조제 로봇, 기구 포장 로봇, AGV 4대",
+   "url": "https://en.people.cn/n3/2026/0408/c98649-20444343.html",
+   "medical_reference": "운영 중(2026-04 보도)",
+   "api": "",
+   "note": "제조사명 미기재",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "name": "FANUC America",
+   "country": "US",
+   "category": "PC10",
+   "product": "CRX-20iA/L 협동로봇(모바일 시연)",
+   "url": "https://www.fanucamerica.com/articles/have-you-considered-mobile-cobots-for-machine-tending",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e27"
+   ]
+  },
+  {
+   "name": "Capriol",
+   "country": "US",
+   "category": "PC20",
+   "product": "모바일 협동로봇 시스템 통합",
+   "url": "https://www.fanucamerica.com/articles/have-you-considered-mobile-cobots-for-machine-tending",
+   "medical_reference": "",
+   "api": "",
+   "note": "West Bloomfield, MI",
+   "evidence_refs": [
+    "e27"
+   ]
+  },
+  {
+   "name": "OTTO Motors (Rockwell Automation)",
+   "country": "CA",
+   "category": "PC02",
+   "product": "OTTO 100 AMR",
+   "url": "https://www.fanucamerica.com/articles/have-you-considered-mobile-cobots-for-machine-tending",
+   "medical_reference": "",
+   "api": "D2:e44 참조",
+   "note": "",
+   "evidence_refs": [
+    "e27"
+   ]
+  },
+  {
+   "name": "KUKA",
+   "country": "DE",
+   "category": "PC10",
+   "product": "KR AGILUS, KMR iiwa(모바일 매니퓰레이터)",
+   "url": "https://www.kuka.com/pl-pl/firma/prasa/news/2026/04/anton-paar-collaboration",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e28",
+    "e29"
+   ]
+  },
+  {
+   "name": "Anton Paar",
+   "country": "AT",
+   "category": "PC26",
+   "product": "HTR 7000 자동 레오미터(로봇 내장)",
+   "url": "https://www.kuka.com/pl-pl/firma/prasa/news/2026/04/anton-paar-collaboration",
+   "medical_reference": "",
+   "api": "",
+   "note": "실험실 장비",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "name": "Mobile Industrial Robots (MiR)",
+   "country": "DK",
+   "category": "PC17",
+   "product": "MiR Fleet / MiR Fleet Enterprise",
+   "url": "https://mobile-industrial-robots.com/products/software/mir-fleet",
+   "medical_reference": "",
+   "api": "REST API(ERP/MES/WMS)",
+   "note": "",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "name": "OMRON",
+   "country": "JP",
+   "category": "PC17",
+   "product": "FLOW Core 4.0, 가상 Fleet Manager, FLOW iQ",
+   "url": "https://industrial.omron.eu/en/news-events/news/omron-announces-flow-core-4-0-and-virtual-fleet-manager",
+   "medical_reference": "",
+   "api": "MES/ERP/WMS 연동",
+   "note": "",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "name": "Bluewhale Robot",
+   "country": "CN",
+   "category": "PC17",
+   "product": "Lagrange 교통관제 시스템(TCS)",
+   "url": "https://www.bwbot.org/en/products/lagrange",
+   "medical_reference": "",
+   "api": "API 제공",
+   "note": "深圳",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "重庆市机器人学会",
+   "country": "CN",
+   "category": "PC24",
+   "product": "T/CRSS 0010—2023 이동로봇 스케줄링 시스템 단체표준",
+   "url": "https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTAwNjQy",
+   "medical_reference": "",
+   "api": "",
+   "note": "원문 미열람",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "Aethon (ST Engineering)",
+   "country": "US",
+   "category": "PC01",
+   "product": "T3, ZenaRx, Carrello, Command Center, ReadyElevator",
+   "url": "https://aethon.com/delivery-robot-platform/",
+   "medical_reference": "AdventHealth, Allegheny Health Network, Scripps, UPMC Williamsport 등 고객 표기(홈페이지)",
+   "api": "Oracle Fusion Cloud SCM 연동(Carrello)",
+   "note": "",
+   "evidence_refs": [
+    "e34",
+    "e35",
+    "e38"
+   ]
+  },
+  {
+   "name": "Oracle",
+   "country": "US",
+   "category": "PC16",
+   "product": "Oracle Fusion Cloud SCM Advanced Inventory",
+   "url": "https://aethon.com/carrello/",
+   "medical_reference": "",
+   "api": "Carrello 연동",
+   "note": "",
+   "evidence_refs": [
+    "e35"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "TE-O10",
+   "where": "덴마크 한 병원 지하 주방·복도(분야: 병원)",
+   "what": "식기·컵·접시 서비스 카트를 갈고리로 끌어 옮기는 모바일 로봇 2대",
+   "period": "2025 이전(관찰 시점 미기재)~",
+   "status": "불명",
+   "detail": "계획상 7단계 흐름이 실제 28단계로 관찰됨. 좁은 복도에서 경로 재계산 중 직원 대기, 포터 작업 지연과 분노, 교차로 경고음. 카트 접근·결합이 계획보다 늦게(12단계) 일어남.",
+   "evidence_refs": [
+    "e1"
+   ]
+  },
+  {
+   "item": "TE-O10",
+   "where": "노르웨이 한 병원(분야: 병원)",
+   "what": "레이저 유도 AGV 21대로 소모품·린넨·식사·멸균품·폐기물 왜건 운반, 왜건 RFID 태그를 AGV 리더가 읽어 목적지 결정",
+   "period": "2009~",
+   "status": "불명",
+   "detail": "주당 약 50~70톤, 스테이션 114곳, 월~금 6:30~19:30만 AGV 운행하고 그 외 시간·약품은 수동. 빈 왜건 반송은 AGV 또는 수동. 2018 논문 시점 운영.",
+   "evidence_refs": [
+    "e13",
+    "e14"
+   ]
+  },
+  {
+   "item": "TE-O10",
+   "where": "Greenville Memorial Hospital, Prisma Health(미국 사우스캐롤라이나)(분야: 병원)",
+   "what": "FMC Technologies AGV 11대로 수술 케이스 카트 110대(청결·오염·세척) 순환, 식이·린넨 카트 병행",
+   "period": "2018년 데이터 기준~",
+   "status": "불명",
+   "detail": "승강기 J 대기, AGV 추월 불가로 줄줄이 정지, 오염 카트 지연이 세척·청결 기구 공급 지연으로 이어짐. 칸반으로 하루 AGV 투입 수를 제한한 시범 주간에 평균 이동 시간 감소(예: 화 17.13→9.53분).",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "item": "TE-O10",
+   "where": "名古屋大学医学部附属病院 SICU(일본)(분야: 병원)",
+   "what": "temi로 약품고→침대 약품 운반 실증",
+   "period": "2022 보고",
+   "status": "불명",
+   "detail": "하루 약 600 오더. 3회 연속 운반 성공(약 5kg 적재 포함), 입회자 동행. 햇빛·반사광 장애물 오인, 다가오는 사람 회피 어려움, 침대 옆 위치 맞춤은 사람 개입 운영 검토.",
+   "evidence_refs": [
+    "e16",
+    "e17"
+   ]
+  },
+  {
+   "item": "TE-O10",
+   "where": "한림대성심병원(경기 안양)(분야: 병원)",
+   "what": "로봇 12종 78대(안내·약제 운반·교육 등), 승강기 연동 약제 운반",
+   "period": "2022-08~",
+   "status": "운영 중",
+   "detail": "누적 이용 8만 건 초과(2026-01). 로봇 오류 대응을 위해 직원을 '병원 로봇 통합관제사'로 교육. 승강기에서 로봇 먼저 내리도록 안내 방송.",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "item": "TE-O09",
+   "where": "Johns Hopkins Hospital(미국)(분야: 병원)",
+   "what": "Midmark CareFlow RTLS로 자산·EVS 서비스 카트 위치 추적",
+   "period": "2012~",
+   "status": "불명",
+   "detail": "자산 태그 14,000+, 센서 5,100개. EVS 카트 보충이 8시간 교대당 30대→60대 이상(제조사 사례집 주장).",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "item": "TE-O09",
+   "where": "Advocate Good Samaritan Hospital(미국 일리노이, 340병상)(분야: 병원)",
+   "what": "Awarepoint 능동 RFID와 PCTS Amelior ORTracker로 수술기구 트레이 멸균 순환 추적",
+   "period": "2009(설치 중)~",
+   "status": "불명",
+   "detail": "트레이 태그 150개, 리더 112개, 브리지 7개, 1~3m 정확도. 오염 트레이의 청결 구역 진입 경고 기능 계획.",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "item": "TE-O09",
+   "where": "Erasmus MC(네덜란드 로테르담)(분야: 병원)",
+   "what": "수술기구 세트(net) 중앙멸균부 별형 순환",
+   "period": "2008 사례(2012 논문 인용)",
+   "status": "불명",
+   "detail": "기구 1개 약 €100, 세트 100개 €10,000, 연간 손실 5% 미만으로 여겨짐, 순환 주기 미파악.",
+   "evidence_refs": [
+    "e5"
+   ]
+  },
+  {
+   "item": "TE-O09",
+   "where": "紀文産業(일본, 분야: 식품 물류)",
+   "what": "카고 대차에 RFID 장착 지그를 달아 휴대 단말·게이트로 관리",
+   "period": "2008년경~(기사 '5년 전')",
+   "status": "불명",
+   "detail": "업계 통설 연 1할 분실 대비 자사 분실 1%로 감소했다고 보도(2013).",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "item": "TE-O09",
+   "where": "일본 제조업체 1곳과 공급사들(NTT데이터 시스템, 분야: 제조)",
+   "what": "13.56MHz RFID 통용기 순환 관리",
+   "period": "2004-06~2006-04 단계 확대",
+   "status": "불명",
+   "detail": "약 3,000개 용기, 공장 1곳·공급사 1곳 시범→공급사 5곳 운영→추가 확대(로트 관리·충돌 방지).",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "item": "TE-B09",
+   "where": "Tartu University Hospital(에스토니아)(분야: 병원)",
+   "what": "TIAGo로 중환자실→검사실 검체 운반, RMF·FreeFleet·RMF Web, 반자동 문 2개 제어",
+   "period": "2022 시험",
+   "status": "불명",
+   "detail": "적재·수령은 사람이 터치스크린으로 확인, 검사실 직원이 받으러 나와야 함. 임시 서보 문 장치 전원 소진. 시험 기간·성공률 미보고.",
+   "evidence_refs": [
+    "e22",
+    "e36"
+   ]
+  },
+  {
+   "item": "TE-B05",
+   "where": "首都医科大学附属北京安贞医院 통저우 원구(중국)(분야: 병원 약제·멸균)",
+   "what": "약제부 조제 로봇 4·대형 창고 로봇 2·소형 이송 로봇 4대, 3팔 정맥주사 조제 로봇, 기구 포장 로봇, 기구 운반 AGV 4대",
+   "period": "2026-04 보도",
+   "status": "운영 중",
+   "detail": "조제 로봇 최대 시간당 180도즈, 기구 포장 하루 200~300세트, 약제부 인건비 3분의 1 감소(보도). 팔은 고정형, 이동은 별도 로봇.",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "item": "TE-B05",
+   "where": "Anton Paar 장비 최종 고객(분야: 실험실)",
+   "what": "HTR 7000 자동 레오미터 내장 KUKA KR AGILUS 시료 취급",
+   "period": "2026-04 보도",
+   "status": "운영 중",
+   "detail": "약 10대 사용, 장비당 최대 60개 시료 24시간 처리, 작업 14단계 제거(제조사 주장). 이동형 아님.",
+   "evidence_refs": [
+    "e28"
+   ]
+  }
+ ],
+ "collection_notes": [
+  "웹 검색 18회 사용(예산 18회). 나머지는 WebFetch와 내려받은 PDF의 pdftotext 추출로 확인했다(덴마크·노르웨이 병원 논문, 名古屋大学 논문, Erasmus 석사논문, Johns Hopkins 사례집). 내려받은 파일은 /tmp/claude-0/s/375383048799/scratchpad/r1/dl/E3/ 아래에 있다.",
+  "무인 순환의 예외 자료는 병원 쪽이 학술 현장 연구(덴마크·노르웨이·미국 Greenville·에스토니아·일본)로 비교적 많고, 병원 밖 쪽은 제조사 KPI 정의, 특허 배경 서술, 매뉴얼 오류표가 대부분이며 MTBF·개입 빈도 실측치는 공개 자료에서 거의 보이지 않았다.",
+  "Advocate Good Samaritan 기사 안에서 RTLS 정확도 표기(1~3m)와 화면 표시('8피트 이내')가 다르다. MiR Fleet 페이지 안에서도 최대 대수(100대 / 100대 넘는 배치) 표현이 다르다.",
+  "캐리어 손실률 수치는 출처마다 대상이 다르다: 팔레트 연 9~10%(2004·2007 조사 인용), 카고 대차 업계 통설 연 1할→도입사 1%, 쇼핑카트 2.54%(논문 저자 추정), 수술기구 5% 미만(병원 인식). 토트 단위 수치는 찾지 못했다.",
+  "병원 배송 로봇의 인계(수령) 실패에 대해 Aethon 공개 페이지는 잠금·인증·로그만 적고 미수령 시 처리(대기 시간, 반송, 보고)는 적지 않는다. 제조사 매뉴얼이나 병원 운영 절차서를 더 찾아볼 만하다.",
+  "더 훑을 만한 출처: FDA MAUDE·리콜 DB의 병원 배송 로봇·AGV 보고, OSHA AGV 사고 기록, Tornbjerg 외 원 논문(덴마크 병원), Erasmus MC 원 사례(Glorie 2008), Ilic 외(2009) 원문, T/CRSS 0010—2023 원문, Magazino·Locus·Geek+ 운영 매뉴얼.",
+  "새 조사 질문 후보: 병원 배송 로봇의 미수령·반송 처리 규칙과 빈도, 작은 시설에서 캐리어(카트·토트) 몇 개를 순환시키는지와 손실 관리 방법, 모바일 매니퓰레이터의 실제 운영 성공률·개입 빈도."
+ ]
+}

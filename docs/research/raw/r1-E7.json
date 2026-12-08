@@ -1,0 +1,1485 @@
+{
+ "batch": "E7",
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "TE-A02",
+   "summary": "Pudu BellaBot 공식 제품 페이지 사양: 크기 56.5×53.7×129cm, 무게 55kg, 트레이 크기 41.00×50.01cm, 트레이당 10kg·최대 40kg, 트레이 높이 4단(23.01/19.99/19.99/18.01cm), 속도 0.5~1.2m/s(조정), 충전 4.5시간, 운용 13시간(무부하), 등판 5° 이하. 위치 추정은 라이다·비주얼 SLAM 이중 방식이며 마커 방식은 천장 높이 최대 8m, 레이저 방식은 코드 없이 높이 제한 없음이라고 적음. 페이지에 의료 용도 언급 없음(분야: 식당·소매)",
+   "figure": "56.5×53.7×129 / 55 / 41.00×50.01 / 10 / 40 / 0.5~1.2 / 4.5 / 13 / 5",
+   "unit": "cm / kg / cm / kg/트레이 / kg / m/s / h / h / °",
+   "evidence_type": "주장",
+   "source_name": "Pudu Robotics BellaBot 제품 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.pudurobotics.com/en/products/bellabot",
+   "location": "Specifications 섹션",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "가나가와현 자료(e5)는 같은 기종을 516×537×1290mm·59kg으로 적어 수치가 다름"
+  },
+  {
+   "ref": "e2",
+   "item": "TE-A02",
+   "summary": "Keenon DINERBOT T10 공식 페이지 사양: 48.6×55.5×139.9cm, 58kg, 총 적재 40kg, 최고 1m/s, 최소 통과 폭 59cm, 운용 9~12.5시간, 충전 5.5시간(전원 켠 상태로 15%→100% 기준), 경사 5°. 센서는 스테레오 비전 센서 4개+VSLAM+RGB 카메라 1개로 360° 인식이라고 적음. 트레이 수·트레이당 하중은 페이지에 없음(분야: 식당)",
+   "figure": "48.6×55.5×139.9 / 58 / 40 / 1 / 59 / 9~12.5 / 5.5 / 5",
+   "unit": "cm / kg / kg / m/s / cm / h / h / °",
+   "evidence_type": "주장",
+   "source_name": "KEENON Robotics T10 제품 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.keenon.com/en/product/T10",
+   "location": "Product Parameters",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e3",
+   "item": "TE-A02",
+   "summary": "Keenon DINERBOT T8 공식 페이지 사양: 38.4×46.8×111.1cm, 34kg, 총 적재 20kg, 1.0m/s, 최소 통과 폭 55cm, 운용 최대 15시간, 충전 4시간, 경사 5°. 스테레오 비전 센서 3개로 높은 장애물과 5cm 미만 장애물을 감지한다고 적음(분야: 식당)",
+   "figure": "38.4×46.8×111.1 / 34 / 20 / 1.0 / 55 / 15 / 4 / 5",
+   "unit": "cm / kg / kg / m/s / cm / h / h / °",
+   "evidence_type": "주장",
+   "source_name": "KEENON Robotics T8 제품 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.keenon.com/en/product/T8",
+   "location": "사양표, Safety 섹션",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "1차 B7:e74(모치즈키안과 T8 도입, 폭 55cm 통로)와 같은 기종"
+  },
+  {
+   "ref": "e4",
+   "item": "TE-A02",
+   "summary": "Keenon 헬스케어 솔루션 페이지는 의료용 X101·M102 두 기종을 싣고 중앙약제부·검체 이송·수술센터·CSSD·소모품 물류에 배치하는 병원 전체 물류 체계, 피크 시간 대량 물자 배송, 의료폐기물·린넨 운반, 바닥 청소, 배차·운영 관리 플랫폼을 소개. 기종 사양·고객 병원·대수는 없음(분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "KEENON Robotics Healthcare 솔루션·M102 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.keenon.com/en/solution/healthcare",
+   "location": "솔루션 본문",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "M102 제품 페이지(https://www.keenon.com/en/product/M102)에도 사양표 없음. 사이트 메뉴에 'Smart Nursing Home' 솔루션 항목이 있으나 페이지 주소를 확인하지 못함"
+  },
+  {
+   "ref": "e5",
+   "item": "TE-A02",
+   "summary": "가나가와현 로봇 도입 핸드북 사례(아리오 하시모토 푸드코트, BellaBot): 사양 폭 516×길이 537×높이 1290mm, 59kg, 최대 적재 40kg, 최고속도 '1.2 Km/h', 최소 선회반경 0m로 기재. 영업시간과 연속 가동·충전 시간을 확인해 운용 시간을 평일 11~18시, 휴일 10~19시(그 외는 충전)로 정함. 실증 중 248회(하루 16회, 1회 약 1분 주행) 배송(분야: 상업시설 푸드코트)",
+   "figure": "516×537×1290 / 59 / 40 / 1.2 / 248 / 16",
+   "unit": "mm / kg / kg / Km/h(원문 표기) / 회 / 회/일",
+   "evidence_type": "사실",
+   "source_name": "가나가와현 '로봇 도입 핸드북' 제3장 케이스 스터디(상업 배선)",
+   "source_type": "공공·법령",
+   "url": "https://sagamirobot.pref.kanagawa.jp/documents/71550/robohon3-shougyou-haizen.pdf",
+   "location": "3-1(3쪽), 3-2(4쪽), 3-7(10쪽)",
+   "source_date": "",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "속도 단위 Km/h는 원문 그대로. 제조사 페이지(e1)는 0.5~1.2m/s. 발행 연도는 PDF 본문에서 확인 못함. 같은 시리즈 의료 반송편은 D4:e59"
+  },
+  {
+   "ref": "e6",
+   "item": "TE-A02",
+   "summary": "같은 핸드북의 준비·위험성 평가: 로봇 사업자가 주행 영역을 수동으로 끌고 다니며 지도를 기억시키고 목적지 경로를 설정(반입·매핑·조작 설명 6주차, 실증 9~12주차). 위험 대책으로 단차 주행 금지, 감속, 주행 중 안내음, 센서가 인식하기 어려운 돌출 형상·간판·의자가 놓이기 쉬운 구역 주행 금지. 운용 중 불량은 없었고 개선점으로 높은 맥주잔 등 운반 시 흘림 방지 주행 설정·진동 저감, 혼잡 시 주행 시간·적재 수고, 식기 회수 요구가 적히고, 결론에서 푸드코트 환경 특성상 운반 요리에 덮개를 씌우는 등 안전·위생 대책도 필요하다고 적음(분야: 상업시설 푸드코트)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "가나가와현 '로봇 도입 핸드북' 제3장 케이스 스터디(상업 배선)",
+   "source_type": "공공·법령",
+   "url": "https://sagamirobot.pref.kanagawa.jp/documents/71550/robohon3-shougyou-haizen.pdf",
+   "location": "3-4(6쪽), 3-5(7쪽), 3-6(9쪽), 3-7(10~12쪽), 결론과 제언(12쪽)",
+   "source_date": "",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "e5와 같은 문서"
+  },
+  {
+   "ref": "e7",
+   "item": "TE-A02",
+   "summary": "알지티가 2022-06 프리미엄 노인요양시설 KB골든라이프케어 위례·서초 빌리지에 서빙로봇 '써봇'을 공급. 식사 시간 주방→어르신 테이블 배식, 식후 빈 그릇을 퇴식구로 운반, 미술·원예 프로그램 물품 전달. 라이다와 3D 카메라로 주변을 인식한다고 소개. 대수·트레이 사양은 기사에 없음(분야: 요양시설)",
+   "figure": "2",
+   "unit": "개 시설",
+   "evidence_type": "주장",
+   "source_name": "머니투데이방송(MTN)",
+   "source_type": "언론",
+   "url": "https://news.mtn.co.kr/news-detail/2022061409390466543",
+   "location": "본문",
+   "source_date": "2022-06",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "현재 운영 여부 미확인"
+  },
+  {
+   "ref": "e8",
+   "item": "TE-A02",
+   "summary": "베어로보틱스 서비 플러스 출시 기사(2023-03-06): 4단 트레이로 접시 약 16개, 최대 40kg 운반. 같은 회사 라인업으로 방역 로봇 서비 에어, 승강기를 타고 층간 이동하는 서비 리프트를 소개하고, 서빙·방역 로봇 10대 이상이 동시에 함께 작동할 수 있다고 적음(분야: 식당)",
+   "figure": "4 / 16 / 40 / 10",
+   "unit": "단 / 개(접시) / kg / 대 이상",
+   "evidence_type": "주장",
+   "source_name": "ITWorld Korea",
+   "source_type": "언론",
+   "url": "https://www.itworld.co.kr/news/280627",
+   "location": "본문",
+   "source_date": "2023-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "서비 플러스 16개 접시는 B7:e83과 같은 내용(다른 URL). 여기서는 서비 리프트·다수 동시 운영만 새로 기록"
+  },
+  {
+   "ref": "e9",
+   "item": "TE-A02",
+   "summary": "Bear Robotics 병원·의료 페이지: Servi로 비대면 환자 식사 배송, 의료 소모품·의약품 운반, 부서 간 장비 이동, 행정 배송을 제시. LiDAR·SLAM 매핑, A→B 배송 후 자동 복귀, 음료 운반·ADA 경사로 주행용 서스펜션, 자동문 개폐기 연동, FAQ에서 NSF 인증을 적음. Sodexo가 Bear Robotics와 협력을 넓힌다고 적음. 대수·사양 수치 없음(분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Bear Robotics Healthcare & Medical Services 페이지",
+   "source_type": "기업 자료",
+   "url": "https://bearrobotics.ai/hospitals",
+   "location": "본문·FAQ",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "승강기 연동은 이 페이지에 언급 없음"
+  },
+  {
+   "ref": "e10",
+   "item": "TE-A02",
+   "summary": "Scripps Memorial Hospital La Jolla는 TUG 10대로 환자 식사 트레이를 운반. TUG가 복도와 승강기를 스스로 이용하고 직원은 아이패드로 감시하며, 도착층 승강기 홀에서 직원이 받아 환자에게 전달. 도입 배경으로 주방~승강기 거리가 미식축구장 2개 이상, 카트 최대 300파운드, 경사 복도, 직원 하루 최대 13마일 보행을 적고, 올해 도착한 신형 TUG는 전방향 바퀴와 전 방위 센서를 갖췄다고 적음(분야: 병원 급식)",
+   "figure": "10 / 300 / 13",
+   "unit": "대 / lb / 마일/일",
+   "evidence_type": "주장",
+   "source_name": "Scripps Health 뉴스",
+   "source_type": "기업 자료",
+   "url": "https://www.scripps.org/news_items/8066-robotic-carts-help-scripps-hospital-deliver-meals",
+   "location": "본문",
+   "source_date": "2025-11",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "서빙 로봇이 아닌 카트 견인형(TUG) 급식 사례. 충전·운행 횟수 언급 없음"
+  },
+  {
+   "ref": "e11",
+   "item": "TE-A02",
+   "summary": "OrionStar 배송 로봇 비교표: LuckiBot 530×500×1320mm·39kg·트레이 3~4단(500×430mm, 하단 480×400mm), LuckiBot Pro 558×525×1375mm·59kg·3~4단(500×420mm), LuckiBot Pro Autodoor 558×525×1375mm·69kg·2단(410×480mm). 속도 모두 0.5~1.2m/s(조정). 센서 LuckiBot 라이다1+IMU1+깊이 카메라1+적외선 카메라1, Pro·Autodoor 라이다1+깊이 카메라3+어안 카메라2+적외선 카메라2+오도메터+IMU1, 위치 정확도 '센티미터 수준'. 트레이당·총 적재 수치는 표에 값이 보이지 않음(분야: 식당·호텔 공통)",
+   "figure": "530×500×1320 / 558×525×1375 / 39 / 59 / 69 / 3~4 / 2 / 0.5~1.2",
+   "unit": "mm / mm / kg / kg / kg / 단 / 단 / m/s",
+   "evidence_type": "주장",
+   "source_name": "OrionStar Delivery Robot Family 비교 페이지",
+   "source_type": "기업 자료",
+   "url": "https://en.orionstar.com/pro_compare.html",
+   "location": "비교표",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "Autodoor 상세(칸 69L·20kg)는 C4:e23"
+  },
+  {
+   "ref": "e12",
+   "item": "TE-A03",
+   "summary": "Savioke Relay 인포시트(2017): 물류·호텔·병원·고층 아파트·사무실용 자율 실내 배송 로봇. 잠금 칸에 물건을 넣고 목적지 입력 후 'go'를 누르면 좁은 복도·장애물을 피해 가고 승강기를 스스로 탐. 승강기 제어기와 통합해 무선으로 카 호출·층 지정·상태 수집. 목적지에서 수령인에게 알리고 칸을 열어 물건을 꺼내게 한 뒤 도킹 스테이션으로 복귀. 2014년 첫 상업 배치, 구매 불가·리스만(설치·24시간 서비스·교육·업그레이드 포함). FedEx 멤피스 수리센터에서 부품을 1분 안에 기술자에게 배달한다는 인용 수록(분야: 호텔·병원·사무실·아파트·물류)",
+   "figure": "2014 / 1",
+   "unit": "년(첫 상업 배치) / 분 미만(FedEx 부품 배송)",
+   "evidence_type": "주장",
+   "source_name": "Savioke Infosheet(영문)",
+   "source_type": "기업 자료",
+   "url": "https://cdn.shopify.com/s/files/1/2682/7072/files/savioke_infosheet_english_02.pdf",
+   "location": "1쪽 본문, 2쪽 FAQ(How does Relay work / operate the elevators / cost)",
+   "source_date": "2017",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "Savioke는 이후 Relay Robotics로 사명 변경(C7:e8, D7:e18 참조)"
+  },
+  {
+   "ref": "e13",
+   "item": "TE-A03",
+   "summary": "Relay Robotics가 2023-06 호텔 배송 로봇 Relay2를 공개: 수납 10갤런(41리터)으로 이전 모델의 2배, OTIS·Schindler·TK·Mitsubishi·KONE 등 주요 승강기 제조사 승강기와 자사 승강기 기술로 연동, 프런트·주방→객실 평균 4분, 8인치 화면, 와인병 등 맞춤 액세서리, 월 구독 또는 RaaS 판매. 전 세계 누적 100만 건 이상 배송, 고객 호텔로 Hilton·Hyatt·IHG·Marriott 등 명시(분야: 호텔)",
+   "figure": "41 / 4 / 1,000,000",
+   "unit": "L / 분(평균 배송) / 건(누적)",
+   "evidence_type": "주장",
+   "source_name": "Robotics Tomorrow(보도자료 게재)",
+   "source_type": "언론",
+   "url": "https://roboticstomorrow.com/news/2023/06/05/relay-robotics-introduces-relay2-the-new-high-capacity-hotel-delivery-robot/20662",
+   "location": "본문",
+   "source_date": "2023-06",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "병원 고객 수·로봇 대수는 기사에 없음. 한 집계 사이트는 적재 9kg·45kg·높이 1016mm·배터리 8시간을 적었으나(검색 요약) 기종 미상이라 기록하지 않음"
+  },
+  {
+   "ref": "e14",
+   "item": "TE-A03",
+   "summary": "과기일보(2026-10-17): 윈지커지(云迹科技)와 타오바오 산거우(淘宝闪购)가 아파트·호텔 등 폐쇄 공간 배송 로봇 전략 협력 체결. 라이더는 로비 인계 지점까지 배달하고 건물 안 배송은 로봇이 맡아 자율 수령→승강기 탑승→세대 문 앞 배송→수령 통지. 윈지는 호텔 장면에서 승강기 협동, 출입통제 연동, 다중 로봇 배차 능력을 쌓았다고 적음. UP 플랫폼·HDOS 시스템이 배송·청소·순찰을 지원(분야: 아파트·호텔)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "科技日报(stdaily.com)",
+   "source_type": "언론",
+   "url": "https://www.stdaily.com/web/gdxw/2026-10/17/content_597949.html",
+   "location": "본문",
+   "source_date": "2026-10",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "기종명·대수·도시 미기재"
+  },
+  {
+   "ref": "e15",
+   "item": "TE-A03",
+   "summary": "세계일보(2026-11-25): 우아한형제들이 고급 주거 관리업체 타워피엠씨와 MOU. 공동현관·승강기·로봇 대기 공간을 연동해 로봇 딜리가 스스로 공동현관을 통과하고 승강기를 타 세대 문 앞까지 배송, 주민은 앱 알림을 받고 적재함에서 꺼냄. 최신 기종 딜리 X3-R 1.4: 적재함 2L 생수 18병, 무게 100kg 미만, 최고 15km/h, 독립 서스펜션 바퀴 6개, 카메라·라이다, 배터리 교체로 빠른 재투입. 운영 20여 대, 배달 반경 2.5km, 평균 25분, 배달 가능 주소 6,500곳 이상, 누적 자율주행 4만km 이상. 서울 시범 단지 후 강남·서초 확대 예정(분야: 아파트·도심 배달)",
+   "figure": "18 / 100 / 15 / 20 / 2.5 / 25 / 6,500 / 40,000",
+   "unit": "병(2L) / kg 미만 / km/h / 대 / km / 분 / 곳 / km",
+   "evidence_type": "주장",
+   "source_name": "세계일보",
+   "source_type": "언론",
+   "url": "https://www.segye.com/newsView/20261125507901?OutUrl=naver",
+   "location": "본문",
+   "source_date": "2026-11",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "타워피엠씨 관리 단지 약 100곳(타워팰리스·한남더힐 등). 시범 단지명 미기재"
+  },
+  {
+   "ref": "e16",
+   "item": "TE-A03",
+   "summary": "세계일보(2024-10-24): 현대건설이 스타트업 모빈의 실외 자율주행 배송로봇으로 고양 힐스테이트 라피아노 삼송(단독형 타운하우스)에서 커뮤니티 물류센터→세대 현관 D2D 실증(2024-11까지, 계단·연석 주행, 적재함 수평 유지). 같은 기사: 삼성물산·뉴빌리티는 서초 래미안 리더스원에서 2024-06부터 실증, 9월까지는 공동현관까지만, 10월부터 세대 현관까지 배송(2025-01까지)(분야: 아파트)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "세계일보",
+   "source_type": "언론",
+   "url": "https://www.segye.com/newsView/20241023520590",
+   "location": "본문",
+   "source_date": "2024-10",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "수령 방식(인증·알림)은 기사에 없음"
+  },
+  {
+   "ref": "e17",
+   "item": "TE-A03",
+   "summary": "가와사키중공업 반송 서비스 로봇 FORRO 2대가 2025-07-22 요코하마(시립)미나토적십자병원에서 운용 시작: 의약품·검사 관련 물품을 24시간 반송, 짐칸 95L·보안 잠금(용도별 맞춤 가능), 승강기·보안 도어와 연동해 병동·수술실·검사실 등 7개 층(최대 1~8층)을 정시·수시 경로로 자율주행, 문 개폐·침대 유무 같은 환경 변화에 대응한다고 보도(분야: 병원)",
+   "figure": "2 / 95 / 7 / 24",
+   "unit": "대 / L / 개 층 / 시간 운용",
+   "evidence_type": "주장",
+   "source_name": "MONOist(ITmedia) 의료기기 뉴스",
+   "source_type": "언론",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2508/04/news010.html",
+   "location": "본문",
+   "source_date": "2025-08",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "페이지 일부 글자 깨짐으로 병원명 표기 확인 필요. 1차 B7:e76(후지타의과대 FORRO), B8:e29(니혼의과대 FORRO)와 같은 제품"
+  },
+  {
+   "ref": "e18",
+   "item": "TE-A03",
+   "summary": "한국경제(2025-03-17): LG유플러스가 HS오퍼레이션과 손잡고 아늑호텔 인천 구월점에 'U+실내배송로봇'(2024-02 출시) 공급. 이동통신으로 연결돼 호텔 승강기와 연동해 어메니티·룸서비스를 전달하고, 투숙객은 QR코드로 주문. 연내 HS오퍼레이션 전국 120여 개 호텔 전 지점 확대 계획. 서울 경찰병원이 같은 로봇으로 검체·의약품을 운반 중이라고 적음(분야: 호텔·병원)",
+   "figure": "120",
+   "unit": "개 호텔(확대 계획 대상)",
+   "evidence_type": "주장",
+   "source_name": "한국경제",
+   "source_type": "언론",
+   "url": "https://www.hankyung.com/article/202503179494g",
+   "location": "본문",
+   "source_date": "2025-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "하드웨어 제조사 미기재. 실제 확대 여부 미확인"
+  },
+  {
+   "ref": "e19",
+   "item": "TE-A03",
+   "summary": "지디넷코리아(2022-07-27): 국내 호텔 로봇 현황 — 로보티즈 실내 배송로봇 '집개미'는 파라다이스시티·메이필드호텔·오크우드 프리미어 등 15곳 이상 호텔에 공급, KT는 기가지니로 주문을 받아 객실·로봇·로비·승강기 시스템을 연동(웨스틴조선, 노보텔 앰배서더, 메리어트 대구 등), LG전자 클로이 서브봇은 코트야드 메리어트 수원. 일반 절차는 ①객실 주문·호출 인지 ②물품 적재·승강기 이동 ③객실 도착 알림 ④비밀번호·객실 번호 입력 시 전달 ⑤복귀(분야: 호텔)",
+   "figure": "15",
+   "unit": "개 호텔 이상(로보티즈)",
+   "evidence_type": "주장",
+   "source_name": "지디넷코리아",
+   "source_type": "언론",
+   "url": "https://zdnet.co.kr/view/?no=20220727161655",
+   "location": "본문",
+   "source_date": "2022-07",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "검색 요약에는 KT 로봇 객실 용품 배달을 노보텔 앰배서더 서울 동대문이 종료했다는 다른 기사 문구가 나왔으나 해당 기사를 열지 못해 기록하지 않음(collection_notes 참조)"
+  },
+  {
+   "ref": "e20",
+   "item": "TE-A13",
+   "summary": "건강계(cn-healthcare, 2025-10-17) 기사: 현재 주류 병원 배송 로봇은 궤도식(미리 깐 자기 테이프·궤도를 따라 고정 노선 주행)과 무궤도 자율주행식(환경을 스스로 감지해 경로 계획)으로 나뉜다고 정리. 상하이 런지병원의 약국→병동 궤도 배송 시스템이 '95% 이상 정시 배송률'을 낸다고 적고, 승강기 혼잡 데이터를 결합해 경로를 최적화한다고 서술(분야: 병원)",
+   "figure": "95",
+   "unit": "% 이상(정시 배송률)",
+   "evidence_type": "주장",
+   "source_name": "动脉网·健康界(cn-healthcare.com)",
+   "source_type": "언론",
+   "url": "https://www.cn-healthcare.com/articlewm/20251017/content-1659218.html",
+   "location": "공개 본문(전체의 약 30%, 나머지는 로그인 필요)",
+   "source_date": "2025-10",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "수치 출처 미기재. 레이저 SLAM·QR 등 세부 기술 언급 없음"
+  },
+  {
+   "ref": "e21",
+   "item": "TE-A13",
+   "summary": "MHI 모바일 자동화 그룹 블로그(SICK·Align Productions 제공, 2025-09-11): 바닥 기반 방식(자기 테이프·매립 자석 봉·자석 퍽, RFID 태그·QR·바코드 앵커)은 저비용이나 사전 인프라가 필요하고 바닥 상태·배치 변경에 취약해 지속 유지보수가 필요. 반사판 방식은 작업 공간에 반사 마커 설치 필요. 자연 윤곽 라이다는 반사판이 필요 없고 정확도 10mm 미만까지 가능하나 초기 비용이 높음. 라이다는 먼지·유리·반사면 환경에서 어려움이 있고 광학부 청소·환경 보호가 필요하며, 먼지·결로·고르지 않은 바닥은 두 방식 모두를 방해한다고 적음(분야: 공통·제조·물류)",
+   "figure": "10",
+   "unit": "mm 미만(자연 윤곽 라이다 정확도)",
+   "evidence_type": "주장",
+   "source_name": "MHI Blog 'AGV/AMR Navigation Systems: Floor-Based vs Lidar'",
+   "source_type": "업계 보고서",
+   "url": "https://www.mhi.org/blog/126126/agv-amr-navigation-systems-floor-based-vs-lidar",
+   "location": "본문",
+   "source_date": "2025-09",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "센서 제조사 SICK 제공 자료"
+  },
+  {
+   "ref": "e22",
+   "item": "TE-A13",
+   "summary": "AGV 내비게이션 7종 비교(深圳市日金精科技 원문 전재, 2026-08-14): 자기 테이프 ±10mm·저비용·유연성 낮음·'테이프 손상 쉽고 금속에 약함', 전자기 매설선 ±5~10mm·고비용(토목 포함)·바닥 훼손, QR코드 ±5mm·중간 비용·'라벨 청소 필요, 가림에 약함', 반사판 레이저 ±5~10mm·중간·'반사판 전문 교정 필요', 레이저 SLAM ±10~20mm·비교적 높음·유연성 좋음·반사·유리 구역에서 성능 저하, 비주얼 SLAM ±10~30mm·중간(카메라 저가)·조명 의존(분야: 공통·산업 AGV)",
+   "figure": "±10 / ±5~10 / ±5 / ±5~10 / ±10~20 / ±10~30",
+   "unit": "mm(자기 테이프/매설선/QR/반사판/레이저 SLAM/비주얼 SLAM)",
+   "evidence_type": "주장",
+   "source_name": "CSDN DAMO 개발자 매트릭스(RJJ_Robots, 日金精 전재)",
+   "source_type": "커뮤니티",
+   "url": "https://damodev.csdn.net/6a7e875a662f9a54cb9c9056.html",
+   "location": "표 2개(标记式·自主定位)",
+   "source_date": "2026-08",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "자료마다 정확도 수치가 다름(e21은 자연 윤곽 10mm 미만, 다른 편집 기사는 SLAM ±10~25mm·QR ±5~15mm로 검색 요약)"
+  },
+  {
+   "ref": "e23",
+   "item": "TE-A13",
+   "summary": "실내 서비스 로봇 내비게이션 현장 적용 블로그(2026-07-17): 쇼핑몰·전시장처럼 사람이 많은 곳에서는 라이다가 보행자를 많이 잡아 점군 매칭이 흐트러져 위치가 표류함(의미 분할로 동적 물체 제거, IMU 단기 추정). 순수 레이저 방식은 유리 커튼월 앞에서 거의 '실명'(시각 특징점 보조 제약, 배치 단계에서 금지 구역 수동 지정). 긴 직선 복도는 특징이 적어 누적 오차(UWB 또는 QR 앵커로 전역 보정)(분야: 상업시설)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "의견",
+   "source_name": "CSDN DAMO 개발자 매트릭스 블로그",
+   "source_type": "커뮤니티",
+   "url": "https://damodev.csdn.net/6a599f2f10ee7a33f28e58f9.html",
+   "location": "본문 '三大坑与解法'",
+   "source_date": "2026-07",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "병원·호텔·식당은 언급 없음. 승강기 언급 없음"
+  },
+  {
+   "ref": "e24",
+   "item": "TE-A13",
+   "summary": "카네기멜런대 GlassGuard 논문(arXiv 2610.02110, 2026-10-01): 레이저가 유리를 투과·정반사하거나 약하게 돌아와 지도에 충돌 경계가 빠지는 것이 라이다 SLAM의 근본 문제이며 905nm 소형 라이다에서 특히 해당된다고 적음. 비전 모델로 유리를 찾고 라이다 구조 단서로 유리 평면을 복원하는 방법을 9개 건물 규모 장면(1시간 이상, 2.1km 주행)에서 평가해 파노라마판 유리 85% 복원, 같은 입력에서 82% 대 기존 방법 최대 61%(분야: 공통)",
+   "figure": "905 / 9 / 2.1 / 85 / 82 / 61",
+   "unit": "nm / 개 장면 / km / % / % / %",
+   "evidence_type": "사실",
+   "source_name": "arXiv(Guo·Lin·Xie·Zhang, Carnegie Mellon University)",
+   "source_type": "학술",
+   "url": "https://arxiv.org/pdf/2610.02110",
+   "location": "초록, 1장 서론",
+   "source_date": "2026-10",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "IEEE 투고 전 사전공개본"
+  },
+  {
+   "ref": "e25",
+   "item": "TE-A13",
+   "summary": "격륭회(gelonghui) 게재 기사: 신정원로봇(新正源机器人, 쑤저우, 2018 설립) 의료 배송 로봇은 레이저 SLAM과 양안·다안 비전, 360° 레이더, 초음파를 쓰고 '±8mm 위치 정확도'를 내며, 사물인터넷으로 승강기 제어 시스템과 직접 연결해 호출하고 레이저로 문틀 위치를 재고 카메라로 문이 완전히 열렸는지 확인한다고 주장. 빛이 부족하거나 변하는 환경에서도 안정 작동한다고 적음. 이리주 우의병원(伊犁州友谊医院)에 12대, 하루 평균 200회 이상 배송, 오류율 0.05% 미만이라고 적음(분야: 병원)",
+   "figure": "±8 / 12 / 200 / 0.05",
+   "unit": "mm / 대 / 회/일 이상 / % 미만",
+   "evidence_type": "주장",
+   "source_name": "格隆汇(gelonghui) 기업 기사",
+   "source_type": "기업 자료",
+   "url": "https://m.gelonghui.com/p/3210040",
+   "location": "본문",
+   "source_date": "",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "페이지에 '1년 전'으로만 표시되어 정확한 날짜 미상. 홍보성 기사"
+  },
+  {
+   "ref": "e28",
+   "item": "TE-A13",
+   "summary": "Ibrayev 외 연구진(arXiv 2411.04797, 2024-11-07)의 재활의학 병원용 서비스 로봇: 3D 라이다와 실내용으로 조정한 NDT(정규분포변환) 매칭 기반 SLAM을 써서 Autoware 3D SLAM과 비교하고, 병원 환경에서 항법 정확도·운용 신뢰성이 크게 개선됐다고 초록에 적음. 정량 수치는 초록에 없음(분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "arXiv(Ibrayev 외)",
+   "source_type": "학술",
+   "url": "https://arxiv.org/abs/2411.04797",
+   "location": "초록",
+   "source_date": "2024-11",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "소속 국가는 초록 페이지에 미기재(저자명 기준 추정은 하지 않음)"
+  },
+  {
+   "ref": "e30",
+   "item": "TE-A13",
+   "summary": "Aethon TUG 특허(US7894939B2, 우선일 2005-10-14, 등록 2011-02-22): 건물 CAD 도면을 축척 비트맵 지도로 바꿔 목적지·경로·문·승강기를 표시하고, 주 위치 센서는 적외선 거리 센서 열(측면은 벽까지 거리, 전방은 장애물), 전방 장애물용 소나, 바퀴 엔코더, 벽·모서리 같은 가상 체크포인트로 위치를 보정. 스캐닝 레이저는 선택 사항으로만 언급(분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Google Patents US7894939B2(Aethon Inc.)",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/US7894939B2/en",
+   "location": "상세한 설명(앞부분 100,000자 범위)",
+   "source_date": "2011-02",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "구형 TUG 기준. 현행 T3 주행 센서 구성은 확인 못함"
+  },
+  {
+   "ref": "e26",
+   "item": "TE-A14",
+   "summary": "OrionStar 비교표의 배터리·충전 항목: LuckiBot 15.15Ah/25.2V·일반 주행 10시간·충전 4.5시간(전원 끈 상태)·'케이블 충전', LuckiBot Pro·Pro Autodoor 24.3Ah/25.55V·12시간·4.5시간·'자동 충전 도크+케이블 두 방식 지원'(분야: 식당·호텔 공통)",
+   "figure": "15.15/25.2 / 24.3/25.55 / 10 / 12 / 4.5",
+   "unit": "Ah/V / Ah/V / h / h / h",
+   "evidence_type": "주장",
+   "source_name": "OrionStar Delivery Robot Family 비교 페이지",
+   "source_type": "기업 자료",
+   "url": "https://en.orionstar.com/pro_compare.html",
+   "location": "비교표 Battery·Charging 행",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "e11과 같은 페이지(항목별로 나눠 기록)"
+  },
+  {
+   "ref": "e27",
+   "item": "TE-A14",
+   "summary": "Savioke Relay 인포시트 FAQ: 배터리로 4시간 연속 운용하고 그 절반 시간에 재충전되며, 배송 사이 충전 시간이 늘 충분해 하루 24시간 서비스가 가능하다고 주장. 임무 후 도킹 스테이션으로 복귀(분야: 호텔·병원·사무실)",
+   "figure": "4 / 2 / 24",
+   "unit": "h(연속 운용) / h(재충전, 절반) / h/일",
+   "evidence_type": "주장",
+   "source_name": "Savioke Infosheet(영문)",
+   "source_type": "기업 자료",
+   "url": "https://cdn.shopify.com/s/files/1/2682/7072/files/savioke_infosheet_english_02.pdf",
+   "location": "2쪽 FAQ 'How long is Relay battery life?'",
+   "source_date": "2017",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "재충전 2시간은 원문 'half that time'을 환산한 값. e12와 같은 문서"
+  },
+  {
+   "ref": "e29",
+   "item": "TE-A14",
+   "summary": "Aethon TUG 특허(US7894939B2): 밀폐형 무보수 납축전지 24V DC 체계로 쌍둥이 24VDC 모터와 전자장치를 완충 시 6시간 구동, 쓰지 않거나 배터리가 낮으면 스스로 충전·도킹 스테이션에 도킹, 완충은 4시간 이내, 운행 사이 최소 5분 충전하도록 프로그램(분야: 병원)",
+   "figure": "24 / 6 / 4 / 5",
+   "unit": "V / h(완충 운용) / h 이내(완충) / 분(운행 간 최소 충전)",
+   "evidence_type": "사실",
+   "source_name": "Google Patents US7894939B2(Aethon Inc.)",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/US7894939B2/en",
+   "location": "상세한 설명(배터리·충전 단락)",
+   "source_date": "2011-02",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "구형 TUG 기준. 한 유지보수 업체 블로그는 TUG T3를 VRLA 10시간으로 적었다(검색 요약, 미기록)"
+  },
+  {
+   "ref": "e31",
+   "item": "TE-A03",
+   "summary": "Pudu FlashBot 공식 문서(Overview): 건물 배송 로봇, 53.9×51.5×105cm, 칸 1개 또는 2개(세로 칸막이 탈착, 1칸 21.9×41.0×28.6cm·2칸 합 43.8×41.0×28.6cm), 총 30kg·칸당 15kg, 0.5~1.5m/s, 배터리 15.6Ah(396.396Wh)·12시간·충전 4.5시간(충전 잭·충전 전극판), PUDU SLAM(라이다, 상·하향 RGBD 카메라), 최소 주행 폭 70cm·회전 폭 75cm, 넘을 수 있는 높이 20mm·틈 35mm·등판 8°, 운전 0~40°C, 승강기 이용 설계(분야: 호텔·사무실 건물 배송)",
+   "figure": "53.9×51.5×105 / 30 / 15 / 0.5~1.5 / 396.396 / 12 / 4.5 / 70 / 75 / 20 / 35 / 8",
+   "unit": "cm / kg / kg/칸 / m/s / Wh / h / h / cm / cm / mm / mm / °",
+   "evidence_type": "주장",
+   "source_name": "PUDU Academy FlashBot 제품 개요",
+   "source_type": "기업 자료",
+   "url": "https://academy.pudutech.com/en/docs/chan-pin-jian-jie-D00k",
+   "location": "Overview·사양 항목",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "1차 리셀러 표기(B3:e17) 538×534×1052mm·층당 10kg과 수치가 다름. 세대(모델 연식) 차이 가능성, 확인 못함"
+  },
+  {
+   "ref": "e32",
+   "item": "TE-A03",
+   "summary": "Keenon BUTLERBOT W3 공식 페이지('W3 Hotel Room Service & Delivery Robot'): 45.9×54.9×108.1cm, 48kg, 칸 최대 4개(각각 독립 접근), 총 20kg, 0.8m/s, 최소 통과 폭 70cm, 경사 7°, 운용 최대 12시간, 충전 6.5시간. 'IoT Elevator Rider'로 승강기 탑승, 자동문·환기로 비접촉 위생 배송, '1회 출발 4곳 배송'. 액세서리로 충전 파일, E-Box·T-Box·G-BOX·Air Box, 로봇 출입통제 모듈, 알림 벨. 병원 용도 언급 없음(분야: 호텔)",
+   "figure": "45.9×54.9×108.1 / 48 / 4 / 20 / 0.8 / 70 / 7 / 12 / 6.5",
+   "unit": "cm / kg / 칸 / kg / m/s / cm / ° / h / h",
+   "evidence_type": "주장",
+   "source_name": "KEENON Robotics W3 제품 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.keenon.com/en/product/W3",
+   "location": "Product Parameters·Accessories",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "카탈로그(C4:e25) 칸 39.0×38.5×30.0cm, 리셀러(B3:e16) 90L와 함께 볼 것. 수령 인증 방식은 페이지에 없음"
+  },
+  {
+   "ref": "e33",
+   "item": "TE-A14",
+   "summary": "HOJ Innovations 기고(RoboticsTomorrow, 2026-08-17): AMR 충전 방식을 기회충전(작업 틈 짧은 보충, 실제 유휴 시간과 정차 지점 충전기 필요), 예약 충전(긴 충전으로 대수 추가 필요), 배터리 교체(몇 분 내 교체, 예비 팩·교체 스테이션·인력 필요)로 구분. LFP 등 리튬은 잦은 부분 충전을 견디나 초기 비용·열관리 필요, 납축은 잦은 부분 충전 시 황산화로 수명 단축. 충전기 다수는 회로 신설·분전반·변압기 증설, 인허가 리드타임, 동시 충전 피크 요금 문제가 있고, 팩 용량이 10~20% 줄면 초기 기준으로 정한 대수가 모자라 수명 말기 용량으로 산정해야 한다고 적음(분야: 물류창고)",
+   "figure": "10~20",
+   "unit": "%(배터리 용량 감소)",
+   "evidence_type": "의견",
+   "source_name": "RoboticsTomorrow(HOJ Innovations 기고)",
+   "source_type": "업계 보고서",
+   "url": "https://www.roboticstomorrow.com/story/2026/08/charging-is-the-amr-decision-nobody-models-until-its-too-late-how-to-get-fleet-charging-right-before-it-costs-you/26950/",
+   "location": "본문",
+   "source_date": "2026-08",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "충전기 대 로봇 비율·C-rate 수치 없음"
+  },
+  {
+   "ref": "e34",
+   "item": "TE-A14",
+   "summary": "머니투데이(2026-05-07): 앤로보틱스(옛 나이콤 계열)가 로봇 배터리 자동 교체 시스템 상용화를 발표. 서비스 모듈 배터리가 설정값 아래로 떨어지면 구동부가 모듈을 배터리 스테이션으로 옮겨 방전 배터리를 빼고 충전 배터리를 끼운 뒤 원위치로 돌려보내고, 뺀 배터리는 스테이션에서 충전. 중앙 관제가 전 로봇 배터리를 실시간 감시해 충전·교체 명령과 대체 투입을 자동 지시. 회전 슬롯형·레일 슬롯형 두 방식 특허 출원. 공장·병원·물류센터·공항의 24시간 365일 무인 운영을 대상으로 제시(분야: 공통·병원 포함)",
+   "figure": "24 / 365",
+   "unit": "시간 / 일",
+   "evidence_type": "주장",
+   "source_name": "머니투데이",
+   "source_type": "언론",
+   "url": "https://www.mt.co.kr/article/2026050713195422016",
+   "location": "본문",
+   "source_date": "2026-05",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "교체 소요 시간·배터리 사양·고객 미기재"
+  },
+  {
+   "ref": "e35",
+   "item": "TE-A14",
+   "summary": "중국 국가인터넷정보판공실 사이트 게재 사례(2022-06): 루이진병원(瑞金医院)이 IPv6+5G 의료 전용망 위에서 운반 로봇 2대로 9동 병동 약품을 배송(2020-06 시범 시작). 정맥 조제센터가 수액을 상자에 담아 시스템으로 로봇을 호출하면 승강기를 타고 자동문을 열어 병동에 도착하며, '전력이 부족하거나 퇴근 후에는 지정 장소로 스스로 가서 충전·보관'. 2021-06까지 출발 2,384회, 누적 14,060건 운송(분야: 병원)",
+   "figure": "2 / 2,384 / 14,060",
+   "unit": "대 / 회(출발) / 건(운송)",
+   "evidence_type": "사실",
+   "source_name": "中国网信网(cac.gov.cn) 'IPv6+5G 기반 병원 물류 로봇 운송 플랫폼 탐색—루이진병원 사례'",
+   "source_type": "공공·법령",
+   "url": "https://www.cac.gov.cn/2022-06/07/c_1656239237921047.htm",
+   "location": "본문",
+   "source_date": "2022-06",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "로봇 제조사 미기재"
+  },
+  {
+   "ref": "e36",
+   "item": "TE-A14",
+   "summary": "Siwek·Świetlicka(arXiv 2610.05971, 2026-10-05) 병원 배송 로봇 배차 연구: 픽업 이동과 사람 지원을 일정에 넣지 않으면 운송 능력이 과대평가된다고 보고, 승강기·충전·청소·운반원 지원을 공유 자원으로 묶은 위치 기반 배차 모델로 실제 병원 요청 33,079건을 재현. 한 고인력 조건에서 승강기 가정 용량을 2→4로 늘리면 사람만의 지연률이 55.11%→3.18%로 줄어 배차 방식 간 차이보다 컸다고 적음. 결과는 '조건부 비교'이며 병원 편익 추정이 아니라고 명시(분야: 병원)",
+   "figure": "33,079 / 55.11 / 3.18",
+   "unit": "건 / % / %",
+   "evidence_type": "사실",
+   "source_name": "arXiv(Siwek·Świetlicka)",
+   "source_type": "학술",
+   "url": "https://arxiv.org/abs/2610.05971",
+   "location": "초록",
+   "source_date": "2026-10",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "충전 임계값·배터리 용량 같은 시뮬레이션 변수(검색 요약상 25%, 2~4kWh, 1~2kW)는 초록에서 확인 못해 수치 미기록"
+  },
+  {
+   "ref": "e37",
+   "item": "TE-A03",
+   "summary": "건강계(2026-08-05) '병원 물류 로봇이 선택에서 표준으로' 기사: 층간 운행을 하려면 로봇이 승강기·출입통제·빌딩 제어와 협동해야 하며 '많은 프로젝트가 막히는 마지막 1km는 사실 승강기 1km'라고 적음. 다중 장면 배송, 우선순위 배차, 권한 관리, 운송 칸 격리, 이상 경보, 전 과정 기록을 기능으로 들고 ROI 산정 틀(업무량×평균 소요시간×인건비)을 제시(분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "의견",
+   "source_name": "健康界(cn-healthcare.com)",
+   "source_type": "언론",
+   "url": "https://www.cn-healthcare.com/articlewm/20260805/content-1675737.html",
+   "location": "공개 본문(약 30%)",
+   "source_date": "2026-08",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "병원명·업체·수치 없음"
+  }
+ ],
+ "not_found": [
+  {
+   "item": "TE-A02",
+   "queries": [
+    "의원 치과 피부과 서빙로봇 도입 진료실 차트 물품 운반 병원 서빙로봇 활용"
+   ],
+   "note": "병원 쪽 일부 미발견: 한국 의원급(치과·피부과 등)에서 서빙로봇을 쓴 사례는 찾지 못함(일본 의원 사례는 B7:e74, B8:e28에 있음)"
+  },
+  {
+   "item": "TE-A02",
+   "queries": [
+    "配膳ロボット 病院 介護施設 導入事例 BellaBot Servi 病棟",
+    "医院 病区 送餐机器人 配送机器人 托盘 应用案例 养老院",
+    "serving robot hospital nursing home meal tray delivery deployment BellaBot KettyBot Servi senior living"
+   ],
+   "note": "병원 쪽 일부 미발견: 일본 개호시설, 중국 병동·양로원의 트레이형 서빙 로봇 배식 사례, BellaBot·KettyBot의 의료기관 사용 사례는 찾지 못함. 아이리스오야마 사례 목록 페이지는 403"
+  },
+  {
+   "item": "TE-A03",
+   "queries": [
+    "Relay robot specifications bin capacity PIN code hotel hospital elevator integration datasheet",
+    "云迹 润 酒店送物机器人 参数 仓体 容积 乘梯 取物 通知 电话"
+   ],
+   "note": "Relay·윈지 '润' 공식 사양서(크기·적재·배터리·수령 인증 방식) 미발견. 리셀러 W3 데이터시트 PDF(robotshop)는 403"
+  },
+  {
+   "item": "TE-A03",
+   "queries": [
+    "호텔 룸서비스 배송로봇 객실 도착 전화 알림 엘리베이터 연동 도입 호텔 어메니티 로봇"
+   ],
+   "note": "한국 호텔 로봇 서비스 종료(검색 요약상 노보텔 앰배서더 서울 동대문의 KT 로봇 서비스 종료) 원문 미확인(inews24 403). 객실 전화 알림 방식(LG 서브봇·딜리타워)도 검색 요약으로만 봄. 사무실 사례는 FedEx(2017) 외 미발견, 한국 사무실 대상 검색은 예산 부족으로 미실행"
+  },
+  {
+   "item": "TE-A13",
+   "queries": [
+    "hospital autonomous mobile robot navigation lidar map corridors glass walls sunlight problems TUG HOSPI navigation method installation mapping",
+    "医院物流机器人 导航方式 激光SLAM 视觉 二维码 磁条 对比 玻璃 光照 通道宽度 环境要求"
+   ],
+   "note": "병원 쪽 일부 미발견: 현행 TUG T3·HOSPI의 주행 센서·지도 방식 공식 자료, 병원 통로 폭·조도의 정량 요구 기준을 찾지 못함(HOSPI FAQ 페이지 403)"
+  },
+  {
+   "item": "TE-A13",
+   "queries": [
+    "送餐机器人 天花板 视觉标签 贴码 激光SLAM 区别 部署 玻璃 镜子 阳光 定位丢失",
+    "AGV AMR navigation methods comparison magnetic tape QR code reflector laser natural contour navigation accuracy infrastructure"
+   ],
+   "note": "병원 밖 쪽 일부 미발견: 서빙 로봇의 천장 마커 방식과 레이저 SLAM 방식을 수치로 비교한 자료, 직사광선 영향 시험 결과는 찾지 못함. Leuze 내비게이션 기술 PDF는 403"
+  },
+  {
+   "item": "TE-A14",
+   "queries": [
+    "hospital delivery robot charging dock battery runtime hours battery swap TUG Moxi HOSPI charging station requirements",
+    "医院 物流机器人 自动充电 续航 小时 自主回充 换电 24小时运行 参数"
+   ],
+   "note": "병원 쪽 일부 미발견: 병원 배송 로봇의 배터리 교체 운용 사례, Moxi·HOSPI·현행 TUG T3의 운용·충전 시간 공식 수치, 충전 스테이션 전력 사양을 찾지 못함"
+  },
+  {
+   "item": "TE-A14",
+   "queries": [
+    "서빙로봇 배터리 교체 비용 수명 충전 시간 자동충전 스테이션 운영 시간 사장님 후기",
+    "AMR opportunity charging vs battery swap warehouse runtime charging station automatic battery exchange robot specifications"
+   ],
+   "note": "병원 밖 쪽 일부 미발견: 서빙로봇 배터리 교체 비용·수명 실사용 후기, 자동 배터리 교체 스테이션의 교체 시간·사양 수치를 찾지 못함. Conductix-Wampfler 충전 전략 기사(sdcexec)는 403"
+  }
+ ],
+ "tech_cards": [
+  {
+   "item": "TE-A02",
+   "기능": "다단 개방형 트레이에 음식·음료·식기를 싣고 지정 테이블·지점까지 자율주행으로 운반하고 빈 그릇을 회수(퇴식)하는 로봇. 의료·요양 현장에서는 환자 식사·약·비품·차트 운반에 전용된 사례가 있음",
+   "작동 원리": "사전 지도 작성 후 목적지 지정 주행. 지도는 사업자가 로봇을 수동으로 끌고 다니며 기억시킨 뒤 경로를 설정(e6). 위치 추정: Pudu BellaBot 라이다·비주얼 SLAM 이중(천장 마커 방식은 최대 8m, 레이저 방식은 코드 불필요)(e1), Keenon T10 스테레오 비전 4개+VSLAM+RGB(e2), T8 스테레오 비전 3개(5cm 미만 장애물 감지)(e3), OrionStar 라이다+깊이·어안·적외선 카메라(e11), 알지티 써봇 라이다+3D 카메라(e7), Bear Robotics LiDAR·SLAM(e9). 화면에서 '출발'·'완료'를 누르는 방식(e5)",
+   "대표 제품·공급사": "Pudu BellaBot(e1, e5), KEENON DINERBOT T8·T10(e2, e3), OrionStar LuckiBot·LuckiBot Pro(e11), Bear Robotics Servi·Servi Plus·Servi Lift(e8, e9), 알지티 써봇(e7). 1차: Servi 아이리스 에디션(B8:e15, B8:e27), Keenbot(B8:e17), LG 클로이 서브봇(B8:e6)",
+   "용량·처리량": "BellaBot 트레이 4단·트레이당 10kg·최대 40kg(e1). T10 총 40kg(e2), T8 총 20kg(e3). Servi Plus 4단·접시 약 16개·40kg(e8). LuckiBot 3~4단, Pro Autodoor 2단(e11). 속도: BellaBot 0.5~1.2m/s(e1), T10·T8 1m/s(e2, e3), LuckiBot 0.5~1.2m/s(e11). 처리량: 푸드코트 실증 248회·하루 16회·1회 약 1분 주행(e5)",
+   "크기·설치 조건": "BellaBot 56.5×53.7×129cm·55kg(e1) / 가나가와 자료 516×537×1290mm·59kg(e5). T10 48.6×55.5×139.9cm·58kg·최소 통과 폭 59cm(e2). T8 38.4×46.8×111.1cm·34kg·최소 통과 폭 55cm(e3). LuckiBot 530×500×1320mm·39kg, Pro 558×525×1375mm·59kg(e11). 등판 5°(e1~e3). 문턱·통로 폭 수치는 C4:e49(Pudu 브로슈어 5~20mm·52~80cm) 참조",
+   "다룰 수 있는 품목": "음식·음료·식기(e5, e8), 요양시설 배식·퇴식·프로그램 물품(e7), 환자 식사·의료 소모품·의약품(Bear 병원 페이지 주장, e9), 약·비품(B8:e27), 진료 차트(B7:e74)",
+   "적용 사례": "[병원] 니혼의대 지바호쿠소병원 코로나 병동 Servi(B8:e27), Bear Robotics 병원 페이지·Sodexo 협력 언급(e9), Keenon 헬스케어 솔루션(중앙약제부·검체·CSSD, e4), Scripps Memorial La Jolla TUG 10대 급식 트레이(카트형, e10) / [의원] 모치즈키안과 T8 차트 운반(B7:e74), 치과 클리닉 Servi(B8:e28) / [요양] KB골든라이프케어 위례·서초 써봇(e7) / [상업시설] 아리오 하시모토 푸드코트 BellaBot 실증(e5, e6) / [식당] Servi Plus(e8), 국내 보급·사용 중단 조사(C7:e4~e6)",
+   "연동 방식": "일반 서빙 기종 페이지에는 승강기 연동 기재 없음(e1~e3). Servi Lift는 승강기 탑승 층간 이동(e8), Bear는 자동문 개폐기 연동(e9). 10대 이상 동시 운영(e8)",
+   "안전·인증": "Bear Robotics NSF 인증 주장(e9). 실증 위험성 평가 대책: 단차 주행 금지, 감속, 주행 중 안내음, 센서가 인식하기 어려운 돌출물·간판·의자 구역 주행 금지(e6)",
+   "위생": "개방형 트레이. 푸드코트 실증 결론에서 운반 요리 덮개 등 안전·위생 대책 필요(e6)",
+   "유지보수": "",
+   "가격": "1차 수집 참조: BellaBot 구매 $14,500~·RaaS 월 $409~(B8:e7), Servi $11,990~(B8:e9), 국내 월 29만9천원 요금제(B8:e1, B8:e30), 일본 월 3만~10만엔(B8:e16)",
+   "리드타임": "가나가와 실증: 첫 협의(1주차)→운용 합의→반입·매핑·조작 설명(6주차)→실증(9~12주차)(e6)",
+   "알려진 문제": "높은 잔 흘림·진동, 혼잡 시 주행 시간·적재 수고, 식기 회수 수요(e6). 같은 기종 수치가 자료마다 다름(BellaBot e1 vs e5, 속도 단위 표기 포함). 국내 사용 경험 업주의 57.7%가 현재 미사용(C7:e5)",
+   "evidence_refs": [
+    "e1",
+    "e2",
+    "e3",
+    "e4",
+    "e5",
+    "e6",
+    "e7",
+    "e8",
+    "e9",
+    "e10",
+    "e11",
+    "B8:e27",
+    "B8:e28",
+    "B7:e74",
+    "C4:e49",
+    "C7:e5"
+   ]
+  },
+  {
+   "item": "TE-A03",
+   "기능": "잠금·밀폐 칸에 물품을 넣어 승강기를 스스로 타고 객실·세대·병동 문 앞까지 배송한 뒤, 수령인에게 알리고 인증 후 칸을 열어 건네는 실내 배송 로봇. 수령 방식: 도착 알림 후 칸 개방(e12), 비밀번호·객실 번호 입력(e19), 앱 알림 후 적재함에서 꺼냄(e15), 수령 통지(e14)",
+   "작동 원리": "물품 적재→목적지 입력·출발→좁은 복도·장애물 회피 주행→승강기 제어기와 무선으로 카 호출·층 지정·상태 수집→도착 알림→칸 개방→도킹 스테이션 복귀(e12). 국내 호텔 일반 절차: 주문 인지→적재·승강기 이동→객실 도착 알림→비밀번호·객실 번호 입력 시 전달→복귀(e19). 위치 추정: FlashBot PUDU SLAM(라이다·상하향 RGBD)(e31), 딜리 카메라·라이다(e15)",
+   "대표 제품·공급사": "Relay·Relay2(Relay Robotics, 구 Savioke)(e12, e13), KEENON BUTLERBOT W3(e32), Pudu FlashBot(e31), OrionStar LuckiBot Pro Autodoor(C4:e23), 윈지커지(e14), 우아한형제들 딜리(e15), 로보티즈 집개미·KT·LG 클로이 서브봇(e19), LG유플러스 U+실내배송로봇(e18), 가와사키중공업 FORRO(e17), 뉴빌리티·모빈(e16)",
+   "용량·처리량": "Relay2 41L(이전 모델의 2배)(e13). W3 칸 최대 4개·총 20kg(e32). FlashBot 1~2칸·총 30kg·칸당 15kg(e31). FORRO 짐칸 95L(e17). 딜리 2L 생수 18병(e15). 처리량: Relay 평균 4분·누적 100만 건 이상(e13), W3 1회 출발 4곳(e32)",
+   "크기·설치 조건": "W3 45.9×54.9×108.1cm·48kg·최소 통과 폭 70cm·경사 7°(e32). FlashBot 53.9×51.5×105cm·최소 주행 폭 70cm·회전 폭 75cm·문턱 20mm·틈 35mm·등판 8°·0~40°C(e31). 공동현관·승강기·로봇 대기 공간 연동 인프라(e15). 이동통신망(e18)",
+   "다룰 수 있는 품목": "어메니티·룸서비스·음식(e13, e18, e19), 수리 부품(e12), 의약품·검사 물품(e17), 검체·의약품(e18), 생수 등 장보기 상품·배달 음식(e14, e15)",
+   "적용 사례": "[호텔] Relay 고객 Hilton·Hyatt·IHG·Marriott 등(e13), 아늑호텔 인천 구월점(e18), 파라다이스시티·메이필드·오크우드 프리미어 등 15곳 이상(e19), Sudima Hotels Flashbot-KONE(C4:e45) / [병원] 요코하마시립미나토적십자병원 FORRO 2대(e17), 경찰병원 U+로봇(e18), 후지타의대·니혼의대 FORRO(B7:e76, B8:e29), 루이진병원 2대(e35) / [아파트] 타워피엠씨 단지 딜리(e15), 래미안 리더스원·힐스테이트 라피아노 삼송(e16), 중국 아파트(e14) / [사무실·물류] FedEx 멤피스 수리센터 Relay(e12)",
+   "연동 방식": "승강기 제어기 무선 연동(e12), OTIS·Schindler·TK·Mitsubishi·KONE 승강기 지원(e13), IoT Elevator Rider·로봇 출입통제 모듈(e32), 보안 도어 연동(e17), 출입통제 연동·다중 로봇 배차(e14), 공동현관 자동문·승강기 연동(e15), 기가지니·QR 주문(e18, e19). 1차·2차: KONE API(C4:e46), 현대엘리베이터 미리 API(C8:e34)",
+   "안전·인증": "잠금 칸(e12), 보안 잠금 짐칸(e17), 추적 가능한 인계 기록(chain of custody)(e12)",
+   "위생": "W3 자동문·환기 기능으로 비접촉 배송(e32)",
+   "유지보수": "Relay 24시간·365일 원격 감시, 국내외 서비스 인력(e12)",
+   "가격": "Relay는 리스 전용(설치·24시간 서비스·교육·업그레이드 포함)(e12), Relay2 월 구독·RaaS(e13). 가격 수치는 1차 B8:e10(W3), B8:e13(Relay) 참조",
+   "리드타임": "",
+   "알려진 문제": "병원 프로젝트가 막히는 '마지막 1km'는 승강기라는 서술(e37), 병원 배차 연구에서 승강기 가정 용량에 따라 지연률이 크게 바뀜(e36). 같은 FlashBot의 치수·적재 수치가 자료마다 다름(e31 vs B3:e17). 한국 호텔 로봇 서비스 종료 사례는 검색 요약으로만 봄(collection_notes)",
+   "evidence_refs": [
+    "e12",
+    "e13",
+    "e14",
+    "e15",
+    "e16",
+    "e17",
+    "e18",
+    "e19",
+    "e31",
+    "e32",
+    "e35",
+    "e36",
+    "e37",
+    "C4:e23",
+    "C4:e45",
+    "C4:e46",
+    "C8:e34",
+    "B7:e76",
+    "B8:e29"
+   ]
+  },
+  {
+   "item": "TE-A13",
+   "기능": "이동 로봇이 위치를 추정하고 경로를 따라가는 방식. 크게 바닥·벽 마커형(궤도식)과 자연 지형 인식형(무궤도 자율주행)으로 나뉨(e20, e21)",
+   "작동 원리": "[마커·궤도형] 자기 테이프·매설 자석 봉·자석 퍽, RFID·QR·바코드 바닥 앵커(e21), 전자기 매설선, 바닥 QR 라벨을 카메라로 읽음, 벽 반사판을 레이저로 삼각 측위(e22), 바닥 DataMatrix 테이프(C4:e14). [자연 지형형] 자연 윤곽 라이다 SLAM(e21), 비주얼 SLAM(카메라·깊이 카메라)(e22), 라이다+비전+IMU+휠 오도메터 융합(e23, e25), 3D 라이다 NDT 매칭(e28). [혼합] 천장 마커+라이다(BellaBot, e1), 긴 복도에 UWB·QR 앵커로 전역 보정(e23), 정밀 정지 구간 보조 마커(C4:e13, C4:e15). [구형 병원 로봇] CAD 도면을 비트맵 지도로 바꾸고 적외선 거리 센서·소나·바퀴 엔코더·가상 체크포인트로 위치 보정(TUG 특허, e30)",
+   "대표 제품·공급사": "Pudu(라이다·비주얼 SLAM 이중, e1; PUDU SLAM, e31), KEENON(스테레오 비전+VSLAM, e2, e3), OrionStar(라이다+다중 카메라, e11), 신정원로봇(레이저 SLAM+비전, e25), SICK(라이다 센서, e21), Aethon(구형 TUG 적외선 방식, e30). 1차·2차: Pepperl+Fuchs safePGV(C4:e14), MiR VL-마커(C4:e15), 아이리스오야마 Keenbot '자기 테이프 설치 불필요'(B8:e17)",
+   "용량·처리량": "정확도(자료별): 자기 테이프 ±10mm, 매설선 ±5~10mm, QR ±5mm, 반사판 레이저 ±5~10mm, 레이저 SLAM ±10~20mm, 비주얼 SLAM ±10~30mm(e22). 자연 윤곽 라이다 10mm 미만(e21). 신정원 ±8mm(업체 주장, e25). OrionStar '센티미터 수준'(e11). MiR250 일반 이동 ±60/85mm·VL-마커 ±3mm(C4:e15), safePGV 0.2mm(C4:e14)",
+   "크기·설치 조건": "[인프라] 마커형은 테이프·코드·반사판 설치와 반사판 교정이 필요(e21, e22), SLAM형은 매핑 작업 필요(e6, C4:e59). 천장 마커는 천장 높이 최대 8m(e1). [바닥] 먼지·결로·고르지 않은 바닥은 마커형·라이다형 모두 방해(e21), 물·기름·먼지 없는 바닥(C4:e42). [조명] 비주얼 SLAM은 조명 의존(e22), 레이저 SLAM은 빛 부족·변화에도 안정하다는 업체 주장(e25). [통로 폭] 서빙·배송 기종 최소 55~80cm(e2, e3, e31, e32, C4:e49). [유리·반사] 레이저가 유리를 투과·정반사해 충돌 경계가 지도에서 빠짐(e24), 유리·반사면 어려움(e21), 유리 커튼월 앞 '실명'으로 금지 구역 수동 지정(e23), 병원 실증에서 유리벽 주변 주행 금지(D4:e58). [동적 환경] 군중 속 위치 표류, 긴 직선 복도 누적 오차(e23)",
+   "다룰 수 있는 품목": "",
+   "적용 사례": "[병원] 상하이 런지병원 약국→병동 궤도식(e20), 이리주 우의병원 레이저 SLAM 배송 로봇 12대(e25), 재활의학 병원 3D 라이다 NDT 연구(e28), 구형 TUG 적외선·CAD 지도(e30), 쇼난카마쿠라종합병원 MiR 유리벽 주행 금지(D4:e58) / [상업시설] 쇼핑몰·전시장 레이저·비전 융합(e23), 푸드코트 BellaBot 수동 매핑(e6) / [제조·물류] 바닥 기반 방식이 개방형 대형 산업시설·중장비 환경에서 흔히 쓰임(e21), 컨베이어 정밀 정지에 자기 테이프·마커 보조(C4:e13)",
+   "연동 방식": "VDA 5050 3.0이 자유 주행 로봇 특성을 처음 다룸(D2:e6)",
+   "안전·인증": "",
+   "위생": "",
+   "유지보수": "바닥 기반 방식은 바닥 상태·배치 변경 때문에 지속 유지보수, 라이다는 광학부 정기 청소·압축공기 등(e21). QR 라벨 청소, 자기 테이프 손상(e22)",
+   "가격": "상대 비용: 자기 테이프 저, 매설선 고(토목 포함), QR 중, 반사판 중, 레이저 SLAM 비교적 높음, 비주얼 SLAM 중(카메라 저가)(e22). 자연 윤곽 라이다 초기 비용 높음(e21)",
+   "리드타임": "",
+   "알려진 문제": "유리·거울·반사면(e21~e24, D4:e58), 조명 변화(비주얼, e22), 사람 많은 곳 위치 표류·긴 복도 누적 오차(e23), 자기 테이프 손상·금속 간섭, 매설선 바닥 훼손(e22). 정확도 수치가 자료마다 다름(e21, e22, 검색 요약의 다른 편집 기사)",
+   "evidence_refs": [
+    "e1",
+    "e2",
+    "e3",
+    "e6",
+    "e11",
+    "e20",
+    "e21",
+    "e22",
+    "e23",
+    "e24",
+    "e25",
+    "e28",
+    "e30",
+    "e31",
+    "e32",
+    "C4:e13",
+    "C4:e14",
+    "C4:e15",
+    "C4:e42",
+    "C4:e49",
+    "C4:e59",
+    "B8:e17",
+    "D2:e6",
+    "D4:e58"
+   ]
+  },
+  {
+   "item": "TE-A14",
+   "기능": "이동 로봇의 배터리 운용·충전. 자동 도킹 충전, 케이블 충전, 기회충전, 예약 충전, 배터리 교체(수동·자동)로 나뉨(e26, e33, e34)",
+   "작동 원리": "자동 도킹: 쓰지 않거나 배터리가 낮으면 스스로 충전 스테이션에 도킹(TUG, e29), 임무 후 도킹 스테이션 복귀(Relay, e12, e27), 저전력·퇴근 후 지정 장소로 자동 귀환 충전(루이진병원, e35), 자동 충전 도크+케이블 병행(OrionStar Pro, e26), 충전 파일 액세서리(W3, e32), 충전 파일 별매·매핑 때 위치 지정(Pudu SwiftBot, C4:e59). 케이블만(LuckiBot, e26). 기회충전: 작업 틈 짧게 보충, 정차 지점에 충전기(e33), VA 지침도 기회충전(C4:e60). 배터리 교체: 몇 분 내 교체·예비 팩·스테이션·인력 필요(e33), 딜리 배터리 교체(e15), 앤로보틱스 자동 교체 스테이션(회전 슬롯형·레일 슬롯형)(e34)",
+   "대표 제품·공급사": "Pudu(e1, e31), KEENON(e2, e3, e32), OrionStar(e26), Relay Robotics(e27), ST Engineering Aethon TUG(e29), 우아한형제들 딜리(e15), 앤로보틱스(e34)",
+   "용량·처리량": "운용·충전 시간(제조사 표기): BellaBot 13h(무부하)·4.5h(e1), T10 9~12.5h·5.5h(15%→100%)(e2), T8 최대 15h·4h(e3), W3 최대 12h·6.5h(e32), FlashBot 15.6Ah(396.396Wh)·12h·4.5h(e31), LuckiBot 15.15Ah/25.2V·10h·4.5h, Pro 24.3Ah/25.55V·12h·4.5h(e26), Relay 4h 연속·그 절반 시간에 재충전(e27), 구형 TUG 24V 납축 6h·완충 4h 이내·운행 간 최소 5분 충전(e29), LG LDLIM31 1,150Wh·12h·수동 8h/자동 6h(C4:e43). 운용 일정 예: 푸드코트 평일 11~18시·휴일 10~19시 외 충전(e5), Relay 24시간(e27), 앤로보틱스 24시간 365일 주장(e34)",
+   "크기·설치 조건": "충전 입력 AC 100~240V(C4:e50, C4:e56), Aethon T3 충전기 8A 벽 콘센트(C4:e51). 충전·보관 장소: 병원 실증에서 직원 구역에 확보 못해 내원자 통로 한쪽(입간판 뒤) 사용(D4:e59), 루이진병원 지정 장소(e35). 다수 충전기는 회로 신설·분전반·변압기 증설, 인허가 리드타임, 동시 충전 피크 요금(e33). 충전기는 픽업·하차 등 정차 지점에 배치(e33)",
+   "다룰 수 있는 품목": "",
+   "적용 사례": "[병원] 루이진병원 운반 로봇 2대 자동 귀환 충전(e35), TUG 자동 도킹(e29), 쇼난카마쿠라종합병원 충전 장소 확보 문제(D4:e59), 병원 배차 연구에서 충전을 승강기·청소와 함께 공유 자원으로 모델링(e36) / [상업시설·식당] 푸드코트 영업시간과 연속 가동·충전 시간으로 운용 시간 설정(e5) / [호텔] Relay 24시간 운용(e27) / [도심·아파트 배달] 딜리 배터리 교체로 빠른 재투입(e15) / [물류창고·공장] 기회충전·예약 충전·배터리 교체 비교(e33), 앤로보틱스 자동 교체(e34)",
+   "연동 방식": "MassRobotics 2.0이 충전·전력을 다룰 예정이라는 보도(D2:e11). 중앙 관제가 배터리를 실시간 감시해 충전·교체 명령과 대체 투입(e34)",
+   "안전·인증": "LG LDLIM31 배터리 UL2271(C4:e43)",
+   "위생": "",
+   "유지보수": "리튬(LFP)은 잦은 부분 충전을 견디고 열관리 필요, 납축은 부분 충전 시 황산화로 수명 단축·환기·급수 필요(침수형)(e33). 팩 용량 10~20% 감소를 고려해 대수 산정(e33). Pudu 업그레이드 전 배터리 30% 이상(C4:e59)",
+   "가격": "",
+   "리드타임": "충전 설비 전기 공사·인허가·개폐기 리드타임이 공급사 일정에 빠지기 쉽다는 서술(e33)",
+   "알려진 문제": "제조사 운용 시간의 조건이 서로 다름(무부하 e1, 15%→100% 충전 e2, 전원 끈 상태 충전 e26). TUG 운용 시간이 자료마다 다름(특허 6h e29, 유지보수 업체 블로그 10h는 검색 요약). 병원에서 충전·보관 장소 확보 어려움(D4:e59)",
+   "evidence_refs": [
+    "e1",
+    "e2",
+    "e3",
+    "e5",
+    "e12",
+    "e15",
+    "e26",
+    "e27",
+    "e29",
+    "e31",
+    "e32",
+    "e33",
+    "e34",
+    "e35",
+    "e36",
+    "C4:e43",
+    "C4:e50",
+    "C4:e51",
+    "C4:e56",
+    "C4:e59",
+    "C4:e60",
+    "D2:e11",
+    "D4:e59"
+   ]
+  }
+ ],
+ "players": [
+  {
+   "name": "Pudu Robotics(普渡科技)",
+   "country": "CN",
+   "category": "PC01",
+   "product": "BellaBot, KettyBot, FlashBot 등 서빙·배송 로봇",
+   "url": "https://www.pudurobotics.com/en/products/bellabot",
+   "medical_reference": "",
+   "api": "",
+   "note": "BellaBot 라이다·비주얼 SLAM 이중 방식",
+   "evidence_refs": [
+    "e1",
+    "e5",
+    "e31"
+   ]
+  },
+  {
+   "name": "KEENON Robotics(擎朗智能)",
+   "country": "CN",
+   "category": "PC01",
+   "product": "DINERBOT T8·T10 서빙 로봇, BUTLERBOT W3, 의료용 X101·M102",
+   "url": "https://www.keenon.com/en/",
+   "medical_reference": "헬스케어 솔루션 페이지에 중앙약제부·검체·CSSD 배치 소개, 고객 병원명 없음",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e2",
+    "e3",
+    "e4",
+    "e32"
+   ]
+  },
+  {
+   "name": "알지티(RGT)",
+   "country": "KR",
+   "category": "PC01",
+   "product": "서빙로봇 써봇",
+   "url": "https://news.mtn.co.kr/news-detail/2022061409390466543",
+   "medical_reference": "노인요양시설 KB골든라이프케어 위례·서초(2022-06 공급, 현재 운영 여부 미확인)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e7"
+   ]
+  },
+  {
+   "name": "Bear Robotics(베어로보틱스)",
+   "country": "KR",
+   "category": "PC01",
+   "product": "Servi, Servi Plus, Servi Lift, Carti",
+   "url": "https://bearrobotics.ai/hospitals",
+   "medical_reference": "병원용 페이지 운영, Sodexo 협력 언급(병원명 없음)",
+   "api": "자동문 개폐기 연동(제조사 주장)",
+   "note": "한미 기업",
+   "evidence_refs": [
+    "e8",
+    "e9"
+   ]
+  },
+  {
+   "name": "KB골든라이프케어",
+   "country": "KR",
+   "category": "PC26",
+   "product": "노인요양시설 운영",
+   "url": "https://news.mtn.co.kr/news-detail/2022061409390466543",
+   "medical_reference": "",
+   "api": "",
+   "note": "서빙로봇 도입처",
+   "evidence_refs": [
+    "e7"
+   ]
+  },
+  {
+   "name": "Sodexo",
+   "country": "FR",
+   "category": "PC26",
+   "product": "급식·시설 운영 서비스",
+   "url": "https://bearrobotics.ai/hospitals",
+   "medical_reference": "Bear Robotics 병원 페이지에 협력사로 언급",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "name": "株式会社エリアカザン",
+   "country": "JP",
+   "category": "PC20",
+   "product": "서빙 로봇 도입 제안·운용",
+   "url": "https://sagamirobot.pref.kanagawa.jp/documents/71550/robohon3-shougyou-haizen.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "가나가와현 핸드북 사례 제안자",
+   "evidence_refs": [
+    "e5"
+   ]
+  },
+  {
+   "name": "가나가와현",
+   "country": "JP",
+   "category": "PC24",
+   "product": "로봇 도입 핸드북·실증 지원",
+   "url": "https://sagamirobot.pref.kanagawa.jp/documents/71550/robohon3-shougyou-haizen.pdf",
+   "medical_reference": "같은 시리즈에 의료 반송편(D4:e59)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e5",
+    "e6"
+   ]
+  },
+  {
+   "name": "Scripps Health",
+   "country": "US",
+   "category": "PC26",
+   "product": "병원 운영(Scripps Memorial Hospital La Jolla)",
+   "url": "https://www.scripps.org/news_items/8066-robotic-carts-help-scripps-hospital-deliver-meals",
+   "medical_reference": "TUG 10대 급식 운반, 운영 중(2025-11 기사)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "name": "OrionStar(猎户星空)",
+   "country": "CN",
+   "category": "PC01",
+   "product": "LuckiBot·LuckiBot Pro·Pro Autodoor 배송 로봇",
+   "url": "https://en.orionstar.com/pro_compare.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "자동 충전 도크+케이블 충전 병행(Pro)",
+   "evidence_refs": [
+    "e11",
+    "e26"
+   ]
+  },
+  {
+   "name": "Relay Robotics(구 Savioke)",
+   "country": "US",
+   "category": "PC01",
+   "product": "Relay, Relay2 실내 배송 로봇",
+   "url": "https://roboticstomorrow.com/news/2023/06/05/relay-robotics-introduces-relay2-the-new-high-capacity-hotel-delivery-robot/20662",
+   "medical_reference": "병원을 대상 분야로 명시(병원명은 D7:e18 로고 참조)",
+   "api": "승강기 제어기 무선 연동(OTIS·Schindler·TK·Mitsubishi·KONE)",
+   "note": "리스·RaaS",
+   "evidence_refs": [
+    "e12",
+    "e13",
+    "e27"
+   ]
+  },
+  {
+   "name": "FedEx",
+   "country": "US",
+   "category": "PC26",
+   "product": "TechConnect 수리센터(멤피스)",
+   "url": "https://cdn.shopify.com/s/files/1/2682/7072/files/savioke_infosheet_english_02.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "Relay 부품 배송 사용(2017 인포시트 인용)",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "윈지커지(云迹科技, Yunji Technology)",
+   "country": "CN",
+   "category": "PC01",
+   "product": "호텔·아파트 배송 로봇, UP 플랫폼·HDOS",
+   "url": "https://www.stdaily.com/web/gdxw/2026-10/17/content_597949.html",
+   "medical_reference": "",
+   "api": "승강기·출입통제 연동",
+   "note": "",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "淘宝闪购(Taobao Shangou)",
+   "country": "CN",
+   "category": "PC27",
+   "product": "즉시 배송 플랫폼",
+   "url": "https://www.stdaily.com/web/gdxw/2026-10/17/content_597949.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "윈지커지와 건물 내 로봇 배송 협력",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "우아한형제들(배달의민족)",
+   "country": "KR",
+   "category": "PC01",
+   "product": "배송로봇 딜리(X3-R 1.4), 딜리타워",
+   "url": "https://www.segye.com/newsView/20261125507901?OutUrl=naver",
+   "medical_reference": "",
+   "api": "공동현관·승강기 연동",
+   "note": "배터리 교체 방식",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "name": "타워피엠씨",
+   "country": "KR",
+   "category": "PC26",
+   "product": "고급 주거 단지 관리",
+   "url": "https://www.segye.com/newsView/20261125507901?OutUrl=naver",
+   "medical_reference": "",
+   "api": "",
+   "note": "관리 단지 약 100곳",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "name": "모빈",
+   "country": "KR",
+   "category": "PC01",
+   "product": "계단 주행 실외 배송로봇",
+   "url": "https://www.segye.com/newsView/20241023520590",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "현대건설",
+   "country": "KR",
+   "category": "PC26",
+   "product": "아파트 로봇 배송 실증",
+   "url": "https://www.segye.com/newsView/20241023520590",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "뉴빌리티",
+   "country": "KR",
+   "category": "PC01",
+   "product": "자율주행 배달로봇(뉴비)",
+   "url": "https://www.segye.com/newsView/20241023520590",
+   "medical_reference": "",
+   "api": "",
+   "note": "삼성물산 래미안 리더스원 실증",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "삼성물산",
+   "country": "KR",
+   "category": "PC26",
+   "product": "아파트 로봇 배송 실증",
+   "url": "https://www.segye.com/newsView/20241023520590",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "가와사키중공업(川崎重工業)",
+   "country": "JP",
+   "category": "PC01",
+   "product": "반송 서비스 로봇 FORRO",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2508/04/news010.html",
+   "medical_reference": "요코하마미나토적십자병원 2대(2025-07~, 운영 중 보도), 후지타의과대(B7:e76), 니혼의과대(B8:e29)",
+   "api": "승강기·보안 도어 연동",
+   "note": "",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "name": "LG유플러스",
+   "country": "KR",
+   "category": "PC01",
+   "product": "U+실내배송로봇",
+   "url": "https://www.hankyung.com/article/202503179494g",
+   "medical_reference": "경찰병원 검체·의약품 운반(2025-03 기사)",
+   "api": "이동통신 기반 승강기 연동",
+   "note": "하드웨어 제조사 미기재",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "name": "HS오퍼레이션",
+   "country": "KR",
+   "category": "PC26",
+   "product": "호텔 위탁운영(아늑호텔)",
+   "url": "https://www.hankyung.com/article/202503179494g",
+   "medical_reference": "",
+   "api": "",
+   "note": "전국 120여 개 호텔",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "name": "로보티즈(ROBOTIS)",
+   "country": "KR",
+   "category": "PC01",
+   "product": "실내 배송로봇 집개미",
+   "url": "https://zdnet.co.kr/view/?no=20220727161655",
+   "medical_reference": "",
+   "api": "",
+   "note": "호텔 15곳 이상(2022)",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "KT",
+   "country": "KR",
+   "category": "PC01",
+   "product": "호텔 AI 서비스·실내 배송로봇",
+   "url": "https://zdnet.co.kr/view/?no=20220727161655",
+   "medical_reference": "",
+   "api": "기가지니·승강기 연동",
+   "note": "",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "LG전자",
+   "country": "KR",
+   "category": "PC01",
+   "product": "클로이 서브봇",
+   "url": "https://zdnet.co.kr/view/?no=20220727161655",
+   "medical_reference": "1차 B3:e13 용인세브란스",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "SICK AG",
+   "country": "DE",
+   "category": "PC13",
+   "product": "라이다·안전 레이저 스캐너(내비게이션 센서)",
+   "url": "https://www.mhi.org/blog/126126/agv-amr-navigation-systems-floor-based-vs-lidar",
+   "medical_reference": "",
+   "api": "",
+   "note": "MHI 블로그 자료 제공",
+   "evidence_refs": [
+    "e21"
+   ]
+  },
+  {
+   "name": "MHI(Material Handling Institute)",
+   "country": "US",
+   "category": "PC24",
+   "product": "물류 산업협회, Mobile Automation Group",
+   "url": "https://www.mhi.org/blog/126126/agv-amr-navigation-systems-floor-based-vs-lidar",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e21"
+   ]
+  },
+  {
+   "name": "深圳市日金精科技(RJJ)",
+   "country": "CN",
+   "category": "PC02",
+   "product": "AGV 내비게이션 관련 기술 자료",
+   "url": "https://damodev.csdn.net/6a7e875a662f9a54cb9c9056.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "제품군 미확인",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "name": "熙慧科技",
+   "country": "CN",
+   "category": "PC02",
+   "product": "레이저·비전 융합 내비게이션 방안(상업 임대 고객)",
+   "url": "https://damodev.csdn.net/6a599f2f10ee7a33f28e58f9.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "블로그 본문에 언급만",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "name": "Carnegie Mellon University",
+   "country": "US",
+   "category": "PC22",
+   "product": "GlassGuard 유리 평면 지도화 연구",
+   "url": "https://arxiv.org/pdf/2610.02110",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e24"
+   ]
+  },
+  {
+   "name": "新正源机器人(苏州)有限公司",
+   "country": "CN",
+   "category": "PC01",
+   "product": "의료 배송 로봇(레이저 SLAM+비전)",
+   "url": "https://m.gelonghui.com/p/3210040",
+   "medical_reference": "이리주 우의병원 12대(현재 운영 여부 미상)",
+   "api": "IoT 승강기 직접 연동(주장)",
+   "note": "",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "name": "ST Engineering Aethon",
+   "country": "US",
+   "category": "PC01",
+   "product": "TUG 병원 운반 로봇",
+   "url": "https://patents.google.com/patent/US7894939B2/en",
+   "medical_reference": "Scripps Memorial La Jolla 10대(e10), 1차 B3 참조",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e10",
+    "e29",
+    "e30"
+   ]
+  },
+  {
+   "name": "HOJ Innovations",
+   "country": "US",
+   "category": "PC20",
+   "product": "창고·물류 시스템 통합",
+   "url": "https://www.roboticstomorrow.com/story/2026/08/charging-is-the-amr-decision-nobody-models-until-its-too-late-how-to-get-fleet-charging-right-before-it-costs-you/26950/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "앤로보틱스",
+   "country": "KR",
+   "category": "PC02",
+   "product": "모바일 로봇 배터리 자동 교체 시스템",
+   "url": "https://www.mt.co.kr/article/2026050713195422016",
+   "medical_reference": "병원을 대상 현장으로 제시(사례 없음)",
+   "api": "",
+   "note": "옛 나이콤 계열 합병",
+   "evidence_refs": [
+    "e34"
+   ]
+  },
+  {
+   "name": "瑞金医院(루이진병원)",
+   "country": "CN",
+   "category": "PC26",
+   "product": "병원(물류 로봇 운용)",
+   "url": "https://www.cac.gov.cn/2022-06/07/c_1656239237921047.htm",
+   "medical_reference": "운반 로봇 2대 약품 배송(2020-06~, 2021-06 기준 14,060건)",
+   "api": "IPv6+5G 의료 전용망, 승강기·자동문 연동",
+   "note": "",
+   "evidence_refs": [
+    "e35"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "TE-A02",
+   "where": "[상업시설 푸드코트] 아리오 하시모토(일본 가나가와현)",
+   "what": "BellaBot 서빙 로봇 1대, 무거운 요리를 파는 1개 점포에서 좌석 구역까지 배송",
+   "period": "실증(연도 미표기, 12주 일정)",
+   "status": "불명",
+   "detail": "평일 11~18시·휴일 10~19시 운용, 248회(하루 16회) 배송, 운용 중 불량 없음. 높은 잔 흘림, 혼잡 시 주행·적재 수고, 식기 회수 수요가 과제로 적힘",
+   "evidence_refs": [
+    "e5",
+    "e6"
+   ]
+  },
+  {
+   "item": "TE-A02",
+   "where": "[요양시설] KB골든라이프케어 위례·서초 빌리지(한국)",
+   "what": "알지티 서빙로봇 써봇, 배식·퇴식·프로그램 물품 전달",
+   "period": "2022-06~",
+   "status": "불명",
+   "detail": "라이다·3D 카메라 자율주행. 대수 미표기",
+   "evidence_refs": [
+    "e7"
+   ]
+  },
+  {
+   "item": "TE-A02",
+   "where": "[병원 급식] Scripps Memorial Hospital La Jolla(미국)",
+   "what": "TUG 10대로 환자 식사 트레이 운반, 승강기 자율 이용",
+   "period": "불명~2025-11 기사 시점",
+   "status": "운영 중",
+   "detail": "직원이 도착층 승강기 홀에서 받아 전달. 2025년 신형 TUG(전방향 바퀴) 도입",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "item": "TE-A03",
+   "where": "[호텔] Hilton·Hyatt·IHG·Marriott 등 다수 호텔(전 세계)",
+   "what": "Relay·Relay2 객실 배송 로봇",
+   "period": "2014(첫 상업 배치)~",
+   "status": "운영 중",
+   "detail": "누적 100만 건 이상(2023-06 발표), 평균 4분 배송, 승강기 자율 탑승",
+   "evidence_refs": [
+    "e12",
+    "e13"
+   ]
+  },
+  {
+   "item": "TE-A03",
+   "where": "[물류·수리센터] FedEx TechConnect(미국 멤피스)",
+   "what": "Relay 부품 배송",
+   "period": "2017 인포시트 시점",
+   "status": "불명",
+   "detail": "부품을 1분 안에 기술자에게 배달(CEO 인용)",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "item": "TE-A03",
+   "where": "[아파트·호텔] 중국(윈지커지·타오바오 산거우 협력)",
+   "what": "로비→세대 문 앞 로봇 배송",
+   "period": "2026-10 협력 체결~",
+   "status": "불명",
+   "detail": "로봇이 자율 수령·승강기 탑승·문 앞 배송·통지. 규모 미기재",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "item": "TE-A03",
+   "where": "[아파트] 서울 시범 단지(타워피엠씨 관리 단지), 강남구 논현·역삼(한국)",
+   "what": "딜리 공동현관·승강기 연동 세대 문 앞 배송",
+   "period": "2026-11 MOU, 시범 단지 선정 예정",
+   "status": "불명",
+   "detail": "딜리는 강남 논현·역삼에서 B마트 상품을 건물 로비까지 배송 중(20여 대)",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "item": "TE-A03",
+   "where": "[아파트] 래미안 리더스원(서울 서초), 힐스테이트 라피아노 삼송(고양)",
+   "what": "뉴빌리티·모빈 배송로봇 세대 현관 배송 실증",
+   "period": "2024-06~2025-01 / ~2024-11",
+   "status": "불명",
+   "detail": "래미안은 2024-10부터 세대 현관까지 확대. 힐스테이트는 단독형 타운하우스 계단 주행",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "item": "TE-A03",
+   "where": "[병원] 요코하마시립미나토적십자병원(일본)",
+   "what": "가와사키중공업 FORRO 2대, 의약품·검사 물품 24시간 반송",
+   "period": "2025-07-22~",
+   "status": "운영 중",
+   "detail": "95L 잠금 짐칸, 승강기·보안 도어 연동, 7개 층",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "item": "TE-A03",
+   "where": "[호텔] 아늑호텔 인천 구월점(한국)",
+   "what": "LG유플러스 U+실내배송로봇, 어메니티·룸서비스",
+   "period": "2025-03~",
+   "status": "불명",
+   "detail": "QR 주문, 승강기 연동. HS오퍼레이션 120여 호텔 확대 계획",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "item": "TE-A03",
+   "where": "[병원] 경찰병원(서울)",
+   "what": "U+실내배송로봇 검체·의약품 운반",
+   "period": "~2025-03 기사 시점",
+   "status": "불명",
+   "detail": "기사 한 줄 언급",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "item": "TE-A03",
+   "where": "[호텔] 파라다이스시티·메이필드호텔·오크우드 프리미어 등(한국)",
+   "what": "로보티즈 집개미 실내 배송",
+   "period": "2022~",
+   "status": "불명",
+   "detail": "15곳 이상 호텔(2022-07 기사)",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "item": "TE-A13",
+   "where": "[병원] 상하이 런지병원(上海仁济医院, 중국)",
+   "what": "약국→병동 궤도식 배송 시스템",
+   "period": "불명",
+   "status": "불명",
+   "detail": "95% 이상 정시 배송률(기사 주장, 출처 미기재)",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "item": "TE-A13",
+   "where": "[병원] 이리주 우의병원(伊犁州友谊医院, 중국 신장)",
+   "what": "신정원로봇 의료 배송 로봇 12대",
+   "period": "불명",
+   "status": "불명",
+   "detail": "하루 평균 200회 이상 배송, 오류율 0.05% 미만(업체 기사)",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "item": "TE-A14",
+   "where": "[병원] 루이진병원(瑞金医院, 중국)",
+   "what": "운반 로봇 2대, 정맥 조제센터→9동 병동 수액·약품 배송, 저전력·퇴근 후 자동 귀환 충전",
+   "period": "2020-06~(2021-06 기준)",
+   "status": "불명",
+   "detail": "출발 2,384회, 누적 14,060건(2021-06까지). IPv6+5G 전용망, 승강기·자동문 연동",
+   "evidence_refs": [
+    "e35"
+   ]
+  }
+ ],
+ "collection_notes": [
+  "같은 기종 수치가 자료마다 다름: BellaBot은 Pudu 페이지 56.5×53.7×129cm·55kg·0.5~1.2m/s(e1), 가나가와현 핸드북 516×537×1290mm·59kg·'1.2 Km/h'(e5). FlashBot은 Pudu Academy 53.9×51.5×105cm·30kg(e31), 1차 리셀러 538×534×1052mm·층당 10kg(B3:e17)",
+  "내비게이션 정확도 수치가 출처마다 다름: 日金精 표(e22)는 레이저 SLAM ±10~20mm·QR ±5mm, MHI 블로그(e21)는 자연 윤곽 라이다 10mm 미만, 검색 요약의 한 편집 기사는 SLAM ±10~25mm·QR ±5~15mm·반사판 ±1~2mm",
+  "제조사 운용 시간은 조건 표기가 제각각임(무부하, 15%→100% 충전, 전원 끈 상태 충전 등). 비교할 때 조건을 같이 봐야 함",
+  "검색 요약에서 'KT 실내 배송로봇으로 객실 용품을 전달하던 노보텔 앰배서더 서울 동대문이 서비스를 종료했다'는 문구를 봤으나 어느 기사인지 열어 확인하지 못함(inews24 403). 국내 호텔 로봇 서비스 종료 사례로 더 확인할 만함",
+  "Keenon 사이트 메뉴에 'Smart Nursing Home' 솔루션이 있으나 주소를 찾지 못함. Keenon·Pudu 공식 페이지의 서빙 기종 사양표에는 의료 용도 언급이 없고, Keenon은 의료용(X101·M102)을 따로 두지만 사양 공개가 없음",
+  "Pudu Academy(academy.pudutech.com)는 기종별 사양·운영 문서를 구조적으로 공개함(FlashBot e31, SwiftBot C4:e50·e59). 다른 기종 문서도 더 훑을 만함",
+  "403으로 열지 못한 곳: 파나소닉 HOSPI FAQ, 아이리스오야마 로보틱스 사례 목록, robotshop의 Keenon W3 데이터시트 PDF, Leuze 내비게이션 기술 PDF, sdcexec 충전 전략 기사, inews24",
+  "병원 배송 로봇 배차 시뮬레이션 연구(e36)는 승강기 용량 가정이 배차 방식 차이보다 지연률에 크게 작용한다고 보고함. 승강기 연동 항목(TE-C02)과 함께 볼 자료",
+  "추가 조사 질문 후보: 개방형 트레이 서빙 로봇을 의료기관에서 약·검체 운반에 쓸 때 적용되는 보안·위생 관련 지침이 나라별로 있는지, 서빙 로봇 배터리 교체 주기·비용이 렌탈 요금에 포함되는지",
+  "검색 18회 사용(예산 18회). WebFetch로 제조사 공식 페이지(Pudu, Keenon, OrionStar, Bear Robotics)와 PDF(가나가와현 핸드북, Savioke 인포시트, GlassGuard 논문)를 직접 열어 수치를 옮김"
+ ]
+}
