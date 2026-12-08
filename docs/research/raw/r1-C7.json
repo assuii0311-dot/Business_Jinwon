@@ -1,0 +1,1695 @@
+{
+ "batch": "C7",
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "CS-10",
+   "summary": "일본 '変なホテル'(HIS 계열)은 로봇을 80대로 시작해 243대까지 늘렸다가 약 절반을 '해고'했다고 기즈모도 재팬이 WSJ 보도를 인용해 전했다. 사와다 히데오 회장은 쓰지 않는 로봇을 보관할 장소가 필요하고 그렇지 않으면 손님을 짜증나게 한다고 말한 것으로 소개된다.",
+   "figure": "80 → 243 → 약 절반 감축",
+   "unit": "대",
+   "evidence_type": "사실",
+   "source_name": "GIZMODO JAPAN(원 출처 Wall Street Journal)",
+   "source_type": "언론",
+   "url": "https://www.gizmodo.jp/2019/01/robots-ruin-robot-hotel.html",
+   "location": "본문",
+   "source_date": "2019-01",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "2차 보도(WSJ 재인용). 2019년 이후 운영 현황은 이 기사로 확인 불가"
+  },
+  {
+   "ref": "e2",
+   "item": "CS-10",
+   "summary": "같은 기사는 로봇별 문제를 적는다: 객실 음성 비서 '추리'가 코골이에 반응해 손님을 깨우고 조명 조작 등 기본 요청을 못 함, 컨시어지 로봇은 간단한 관광 질문에 답하지 못함, 공룡 체크인 로봇은 여권 스캔을 못 해 사람이 대응, 짐 운반(버틀러) 로봇은 객실 수에 비해 대수가 적고 평탄한 길만 가며 느리고 시끄럽고 복도에서 서로 비켜 가지 못해 멈춤.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "GIZMODO JAPAN(원 출처 Wall Street Journal)",
+   "source_type": "언론",
+   "url": "https://www.gizmodo.jp/2019/01/robots-ruin-robot-hotel.html",
+   "location": "본문 로봇별 문제 서술",
+   "source_date": "2019-01",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "투숙객 경험담 포함(2016·2017년 투숙객 언급)"
+  },
+  {
+   "ref": "e3",
+   "item": "CS-10",
+   "summary": "외식업체가 서빙로봇·태블릿·키오스크 등 무인화 기기를 렌탈했다가 폐업 등으로 중도 해지할 때 과도한 위약금, 설치비·할인금 반환 요구로 분쟁이 생긴다는 기사. 한국공정거래조정원 약관분쟁조정협의회가 지난 1년간 처리한 분쟁 조정 442건 중 렌탈 계약 분쟁이 124건(28.1%)이고 그중 93건이 외식업 분야였다.",
+   "figure": "442 / 124(28.1%) / 93",
+   "unit": "건",
+   "evidence_type": "사실",
+   "source_name": "SBS Biz",
+   "source_type": "언론",
+   "url": "https://biz.sbs.co.kr/amp/article/20000285668",
+   "location": "본문",
+   "source_date": "2026-01",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "개별 사례의 계약 기간·월 렌탈료·위약금 금액은 기사에 없음. 통계 시점은 '작년 1년'(2025년으로 보임)"
+  },
+  {
+   "ref": "e4",
+   "item": "CS-10",
+   "summary": "국내 서빙로봇은 2019년 상용화 후 2021년 약 3,200대 규모, 2022년 국내 누적 판매 추정 5,300여 대로 늘었고, 상당수가 3년 약정 렌털이어서 2023년부터 반환되는 중고 물량이 크게 늘 수 있다는 기사. 비로보틱스(우아한형제들 분사)는 통상 36개월 계약 이후 처분·재정비를 위해 인증 중고 프로그램을 준비했고, 빅웨이브로보틱스는 중고 로봇 마켓플레이스 '마이로봇솔루션'을 운영한다.",
+   "figure": "약 3,200(2021) / 5,300여(2022 누적 추정) / 36",
+   "unit": "대 / 대 / 개월(약정)",
+   "evidence_type": "추정",
+   "source_name": "아시아경제",
+   "source_type": "언론",
+   "url": "https://view.asiae.co.kr/article/2023031308184485911",
+   "location": "본문",
+   "source_date": "2023-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "보급 대수는 업계 추정. 중고 시장 연평균 성장률 40% 전망(유진투자증권 인용)도 실림"
+  },
+  {
+   "ref": "e5",
+   "item": "CS-10",
+   "summary": "한국경제가 알바천국에 의뢰한 자영업자 114명 조사에서 서빙 로봇 사용 경험은 45.6%였고, 그중 57.7%가 지금은 사용하지 않는다고 답했다. 중단 이유로 상당수가 기기 오류로 인한 장애를 꼽았고, 서빙 로봇 도입 후 운영비가 늘었다는 응답이 68.2%였다(조리 로봇 중단 69.0%, 운영비 증가 76.9%; 키오스크는 이용 중 74.2%, 운영비 감소 48.6%).",
+   "figure": "45.6 / 57.7 / 68.2",
+   "unit": "%",
+   "evidence_type": "사실",
+   "source_name": "한국경제(조사: 알바천국)",
+   "source_type": "언론",
+   "url": "https://www.hankyung.com/article/2026042674661",
+   "location": "본문",
+   "source_date": "2026-04",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "표본 114명으로 작음. 중단 이유별 비율은 기사에 없음. 같은 기사에 키오스크 도입 매장 아르바이트생 601명 조사(고객 도움 경험 84.9%, 항의 경험 43.7%)도 실림"
+  },
+  {
+   "ref": "e6",
+   "item": "CS-10",
+   "summary": "뉴시스는 통계청·업계를 인용해 국내 서빙로봇 보급이 2022년 5,000대, 2023년 약 11,000대(추산)라고 적었다. 2023년 전국 외식업체 3,077곳 조사에서 로봇 사용 업체의 평균 보유 대수는 서빙로봇 1.7대, 도입 후 효과를 봤다는 비율 69.7%, 로봇 사용 이유 '인건비 절감' 99.8%, 도입 의향은 합계 6.3%(희망 종류 서빙로봇 53.2%)였다.",
+   "figure": "5,000(2022) / 약 11,000(2023) / 1.7 / 69.7 / 6.3",
+   "unit": "대 / 대 / 대(업체 평균) / % / %",
+   "evidence_type": "사실",
+   "source_name": "뉴시스",
+   "source_type": "언론",
+   "url": "https://mobile.newsis.com/view/NISX20250219_0003070457",
+   "location": "본문",
+   "source_date": "2025-02",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "2023년 수치는 추산. 업주 조사의 주관 기관은 기사에 명시되지 않음(외식업체 경영실태조사로 보이나 미확인)"
+  },
+  {
+   "ref": "e7",
+   "item": "CS-10",
+   "summary": "엠브레인 트렌드모니터의 '외식 로봇 관련 사용 태도 조사'(전국 만 13~59세 1,000명, 9월 28~30일)에서 로봇이 있는 식당·카페 방문 경험 80.4%(서빙·회수 로봇 이용 경험 89.3%), 로봇 서비스 만족도 50.6%였다. 불편 사항은 음식을 직접 테이블로 옮겨야 함 39.2%, 문제 발생 시 대처 어려움 28.6%, 충돌·쏟음 불안 27.7%, 속도 느림 27.1%였고, 가격이 같다면 사람이 조리하는 매장을 고르겠다는 응답이 62.2%였다.",
+   "figure": "80.4 / 50.6 / 39.2 / 28.6 / 27.7 / 62.2",
+   "unit": "%",
+   "evidence_type": "사실",
+   "source_name": "위키트리(조사: 엠브레인 트렌드모니터)",
+   "source_type": "언론",
+   "url": "https://www.wikitree.co.kr/articles/1171423",
+   "location": "본문",
+   "source_date": "2026-11",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "조사 원문(엠브레인 리포트)은 열지 않음"
+  },
+  {
+   "ref": "e8",
+   "item": "CS-10",
+   "summary": "워싱턴대 연구(Chung·Cakmak, 2018)는 Savioke Relay가 2018년 1월 기준 약 70개 호텔에 배치돼 있다고 적고, 2016년 Relay를 이미 쓰던 5개 호텔의 관리직 직원 5명을 인터뷰했으며 3개 호텔에서 3개월간 고객 피드백 수집 소프트웨어를 시험 배치했다. Relay는 프런트 직원이 수납함에 물건을 넣고 객실을 지정하면 엘리베이터를 타고 이동해 객실로 전화를 걸어 알리고, 직원은 웹 인터페이스로 배송 지시·위치 확인·배송 이력을 내려받는다.",
+   "figure": "약 70 / 5 / 3(3개월)",
+   "unit": "개 호텔 / 개 호텔(인터뷰) / 개 호텔(시험 배치)",
+   "evidence_type": "사실",
+   "source_name": "University of Washington HCR Lab, IEEE RO-MAN 2018 논문",
+   "source_type": "학술",
+   "url": "https://hcrlab.cs.washington.edu/assets/pdfs/2018/chung2018roman.pdf",
+   "location": "Abstract, Sec. III, Sec. IV",
+   "source_date": "2018",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "약 70개 호텔 수치는 회사 발표 인용(주장 성격). 연구 주제는 고객 피드백 수집이며 호텔 철수 여부는 다루지 않음"
+  },
+  {
+   "ref": "e9",
+   "item": "CS-10",
+   "summary": "LG전자는 조선호텔앤리조트와 서비스 로봇 개발 MOU를 맺고 물류 로봇 '클로이 캐리봇'을 응용한 카트형 로봇을 웨스틴 조선 서울에 맞춰 개발·공급한다고 발표했다. 객실 정비 카트 대체, 미니바 물품·식자재·웨딩물품·베이커리 무인 배송, 호텔 관리 앱 연동, 관제 시스템(LG CLOi Station) 원격 위치 확인·호출을 내세운다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "LG전자 보도자료",
+   "source_type": "기업 자료",
+   "url": "https://www.lg.co.kr/media/release/27351",
+   "location": "본문",
+   "source_date": "2024-02",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "대수·운영 실적 수치 없음. 이후 운영 여부 미확인. 검색 요약상 LG 클로이는 2020-11 곤지암리조트(서브봇 3대 등 5대), 2022-03 코트야드 메리어트 수원(2단 서랍형 서브봇) 공급 이력이 있으나 해당 보도자료는 열지 않음"
+  },
+  {
+   "ref": "e10",
+   "item": "CS-10",
+   "summary": "월마트가 약 500개 매장에 배치했던 Bossa Nova Robotics의 진열대 스캔 로봇과의 관계를 끝내고 해당 작업을 사람이 맡게 됐다는 CBS 보도. 기사에는 이유가 적혀 있지 않다.",
+   "figure": "약 500",
+   "unit": "매장",
+   "evidence_type": "사실",
+   "source_name": "CBS News Texas",
+   "source_type": "언론",
+   "url": "https://cbsnews.com/texas/news/walmart-lays-off-robots-humans-do-the-work",
+   "location": "본문",
+   "source_date": "2020-11",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "서빙·호텔 로봇이 아닌 매장 서비스 로봇의 철수 사례. Grocery Dive(2022-10)는 이 종료가 확대 발표 후 1년이 안 돼 있었다고 적음"
+  },
+  {
+   "ref": "e11",
+   "item": "CS-12",
+   "summary": "대법원 1996. 8. 23. 선고 96다16650 판결: 보일러 내통 용접공정을 자동화하는 로봇 용접 시스템을 설계·제작·설치·시험·성능보장까지 수급인이 맡는 턴키(설계시공일괄) 방식으로 1988-12-10 도급계약했고, 1일 8시간 가동 기준 500대 이상 생산을 약정했으며, 로봇·용접기 공장 반입 시 도급금액의 60%를 중도금으로 주기로 했다. 대법원은 자동화설비에 중대한 하자가 있어 시운전 성공이 불투명하면 도급인이 시운전 성공 시까지 중도금 지급을 거절할 수 있고, 계약 목적을 달성할 수 없으면 바로 해제할 수 있다고 보았다.",
+   "figure": "500 / 60",
+   "unit": "대(1일 8시간 생산 약정) / %(반입 시 중도금)",
+   "evidence_type": "사실",
+   "source_name": "korea.legal 판례 위키(대법원 96다16650)",
+   "source_type": "공공·법령",
+   "url": "https://korea.legal/wiki/96%eb%8b%a416650/",
+   "location": "판시사항 [1][2], 판결요지",
+   "source_date": "1996-08",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "원심 서울고법 1996. 2. 28. 선고 92나24044. 전체 도급금액은 원문에 없음. law.go.kr 원문은 열지 않음"
+  },
+  {
+   "ref": "e12",
+   "item": "CS-12",
+   "summary": "대법원 1994. 12. 22. 선고 93다60632(본소)·93다60649(반소) 판결: 압력여과기 4세트 제작·설치 도급에서 공장 반입 시 도급대금 40%를 중간기성금으로, 설치 후 시운전·성능검사가 끝나면 잔금을 주기로 했다. 1988-06-09 반입·설치 후 시운전에서 계약 성능이 나오지 않아 보수·시운전을 거듭하다 도급인이 1990-03-12 해제했다. 대법원은 하자담보 제척기간 1년(민법 제670조 제1항)의 기산점이 설치일이 아니라 시운전을 거쳐 성능검사가 끝난 날이라고 보았고, 계약서의 해제 조항은 법정해제권을 구체화한 것이어서 해제와 함께 손해배상을 청구할 수 있다고 했다.",
+   "figure": "4 / 40 / 1",
+   "unit": "세트 / %(반입 시 기성금) / 년(제척기간)",
+   "evidence_type": "사실",
+   "source_name": "korea.legal 판례 위키(대법원 93다60632)",
+   "source_type": "공공·법령",
+   "url": "https://korea.legal/wiki/93%eb%8b%a460632/",
+   "location": "쟁점 1~4, 결론",
+   "source_date": "1994-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "원고 대한제작소, 피고 유진화학공업. 반입부터 해제까지 약 1년 9개월"
+  },
+  {
+   "ref": "e13",
+   "item": "CS-12",
+   "summary": "Grocery Dive에 따르면 월마트는 2016년 Alert Innovation과 협업을 시작해 2019년 뉴햄프셔 세일럼 슈퍼센터에 붙은 20,000제곱피트 창고에서 자율 카트형 시스템(Alphabot) 시험을 시작했고, '여러 해에 걸친 파일럿' 뒤 2022-10-06 인수 계약을 발표했다. 기사는 고가의 자동 풀필먼트 센터 기술이 대부분 소매업체에게 '팔기 어려웠다'고 적는다.",
+   "figure": "2016 / 2019 / 20,000",
+   "unit": "년 / 년 / sq ft",
+   "evidence_type": "사실",
+   "source_name": "Grocery Dive",
+   "source_type": "언론",
+   "url": "https://www.grocerydive.com/news/walmart-to-buy-alert-innovation/633520/",
+   "location": "본문",
+   "source_date": "2022-10",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "지연·분쟁 서술은 없음. 이후 월마트 로봇 사업부의 Symbotic 매각은 1차(B 묶음)에 therobotreport 기사로 기록됨"
+  },
+  {
+   "ref": "e14",
+   "item": "CS-12",
+   "summary": "미국 SI Conveyco의 블로그는 창고 자동화 실패 원인으로 계획·데이터 부족(운영 분석보다 기술 열의로 시작), 경영진의 이해 부족(공급사 약속과 비현실적 ROI 수용), 조직 불일치(현장 저항, 교육·변화관리 부재)를 든다. 가상 사례로 수백만 달러 시스템이 약속 처리량의 60% 미만을 낸 상황을 제시하고, 업계 조사라며 향후 자동화 장애물로 예산 41%, 비용·ROI 40%를 적는다.",
+   "figure": "60 미만 / 41 / 40",
+   "unit": "%(약속 대비 처리량, 가상) / % / %",
+   "evidence_type": "의견",
+   "source_name": "Conveyco 블로그",
+   "source_type": "기업 자료",
+   "url": "https://www.conveyco.com/news/when-warehouse-automation-fails-how-to-avoid/",
+   "location": "본문",
+   "source_date": "2026-03",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "구체 회사명·소송 사례 없음. 41%·40% 수치의 원 조사 출처는 밝히지 않음"
+  },
+  {
+   "ref": "e15",
+   "item": "CS-10",
+   "summary": "変なホテル 공식 예약 사이트는 운영사 HIS호텔홀딩스 아래 26개 호텔(해외 2곳 포함)을 싣고, 기술 소개에서 공룡 로봇 9개 호텔, 휴머노이드 로봇(체크인 응대) 5개 호텔, 홀로그램 비대면 체크인 4개 호텔, RoBoHoN 3개 호텔, LG 스타일러 약 14개 호텔 등을 표기한다.",
+   "figure": "26 / 9 / 5 / 4 / 3",
+   "unit": "개 호텔",
+   "evidence_type": "주장",
+   "source_name": "変なホテル 공식 사이트(HIS Hotel Holdings)",
+   "source_type": "기업 자료",
+   "url": "https://www.hennnahotel.com/",
+   "location": "Technology 섹션, 호텔 목록",
+   "source_date": "2026-12",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "페이지 최근 공지 갱신일 2026-12-06. 로봇 대수와 가동 상태는 적혀 있지 않음. 2019년 약 절반 감축 보도 이후에도 일부 호텔에서 로봇 응대를 계속 표기"
+  },
+  {
+   "ref": "e16",
+   "item": "CS-10",
+   "summary": "Business Insider Japan(2021-05)은 사이제리야가 소프트뱅크로보틱스의 'Servi'를 2021년 2월부터 본격 도입했지만 정식 도입은 1개 점포이고 연간 약 50개 점포 도입을 검토 중이며, 물어 코퍼레이션(焼肉きんぐ 등)이 Servi 전 443대, とんでんHD가 23대를 도입했다고 적었다. 사이제리야는 配膳 2·下げ膳 8 비율로 운용해 홀 직원 이동 거리가 절반이 됐고 피크 시간 회전율이 4% 오른 때가 있었다고 말한다.",
+   "figure": "443 / 23 / 4 / 약 50",
+   "unit": "대 / 대 / %(회전율) / 점포/년(검토)",
+   "evidence_type": "주장",
+   "source_name": "Business Insider Japan",
+   "source_type": "언론",
+   "url": "https://www.businessinsider.jp/article/235521/",
+   "location": "본문",
+   "source_date": "2021-05",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "효과 수치는 도입 기업 담당자 발언. 이후 유지·철수 여부는 이 기사로 확인 불가"
+  },
+  {
+   "ref": "e17",
+   "item": "CS-10",
+   "summary": "Pudu 판매대리점 DFA Robotics가 의뢰한 인터넷 조사(配膳 로봇과 함께 일하는 일본 음식점 홀 직원 101명, 2024-04-24~25)에서 도입 전 불안이 있었다는 응답 63.4%(주된 불안: 직접 하는 편이 빠르지 않을까 57.8%), 도입 후 配膳·下げ膳 부담 감소 66.3%, 만족 86.1%, 앞으로도 로봇이 있는 가게에서 일하고 싶다 81.2%였다.",
+   "figure": "101 / 63.4 / 66.3 / 86.1 / 81.2",
+   "unit": "명 / %",
+   "evidence_type": "주장",
+   "source_name": "라이브도어 뉴스(원 기사 로보스타, 조사: DFA Robotics·IDEATECH)",
+   "source_type": "언론",
+   "url": "https://news.livedoor.com/article/detail/26485977/",
+   "location": "본문",
+   "source_date": "2024-05",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "판매사 의뢰 조사라 주장으로 분류. 도입 대수 1대 37.6%, 2대 30.7%, 3대 12.9%. 불만 항목 비율은 기사에 없음"
+  },
+  {
+   "ref": "e18",
+   "item": "CS-10",
+   "summary": "에히메대 농학부 학생 연구 발표 자료는 스카이락 그룹의 配膳 로봇 도입을 2021년 약 150개 점포(약 180대), 2022년 약 2,100개 점포(약 3,000대)로 인용하고, 학생 100명 설문에서 94%가 配膳 로봇 매장을 이용해 봤으며 자유 응답의 부정 의견으로 통로가 좁아짐, 받기 어려움, 로봇 도착 시 절차를 모름, 비위생적으로 느낌, 차가운 인상을 정리했다. 과제로 통로 폭·전용 동선 확보, 위생(청소·문 달린 적재부), 사용법 게시를 든다.",
+   "figure": "150(180) / 2,100(3,000) / 100 / 94",
+   "unit": "점포(대) / 점포(대) / 명 / %",
+   "evidence_type": "의견",
+   "source_name": "愛媛大学 農学部 アグリビジネス研究室(학생 연구 발표)",
+   "source_type": "학술",
+   "url": "https://www.ehime-u.ac.jp/wp-content/uploads/2023/03/agr2605.pdf",
+   "location": "01 연구배경, 04 조사개요, 08 자유기술, 09 과제",
+   "source_date": "2025-12",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "URL 경로는 2023/03이지만 본문 조사 기간은 2025-11-25·12-03. 스카이락 수치는 2차 인용. 표본이 대학생 100명으로 한정"
+  },
+  {
+   "ref": "e19",
+   "item": "CS-12",
+   "summary": "비즈한국에 따르면 한진은 대전 스마트 메가허브 물류센터(연면적 약 15만㎡, 하루 120만 박스 처리) 시공사 삼성물산을 상대로 지체상금 156억 원을 청구했으나, 서울중앙지법 제23민사부는 2026-07-01 2022년 12월 변경계약으로 준공기한이 2023-10-31로 연장됐고 그 안에 공사를 마쳤다며 기각하고, 공기 연장 비용 97억 5,091만 원과 지연손해금을 한진이 지급하라고 했다. 삼성물산의 물가상승분 195억 원 청구는 코로나19·전쟁이 계약상 불가항력이 아니고 물가변동 배제특약이 유효하다며 기각했다. 양측 모두 항소했다.",
+   "figure": "1,554 / 156 / 97.5091 / 195",
+   "unit": "억원(최초 공사비) / 억원(청구 지체상금) / 억원(인정 추가 공사비) / 억원(기각 물가상승분)",
+   "evidence_type": "사실",
+   "source_name": "비즈한국",
+   "source_type": "언론",
+   "url": "https://bizhankook.com/articles/139334.html",
+   "location": "본문",
+   "source_date": "2026-07",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "건축 공사 분쟁이며 자동화 설비 공급 계약은 아님(물류설비 공사는 별도 발주로만 언급). 지체상금률은 최종 계약금액의 10%로 산정됐다고 기사에 적힘. 사건번호는 기사에 없음"
+  },
+  {
+   "ref": "e20",
+   "item": "CS-12",
+   "summary": "Assembly Magazine 기사에서 SI들은 범위가 잘 정의되면 확정 고정가를 주지만 견적 가정이 틀리면 변경 주문(change order) 권리를 유보하고, 정보가 부족하면 확정가가 아닌 예산가(budgetary price)를 내며, 검증되지 않은 부품(예: 3D 프린팅 부품)이 들어가는 프로젝트는 위험 공유가 필요하다고 말한다. 시제품·불량 부품이 아닌 양산 품질 부품을 SI에 주지 않는 것이 '최악'이라는 발언도 있다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "의견",
+   "source_name": "Assembly Magazine",
+   "source_type": "언론",
+   "url": "https://www.assemblymag.com/articles/93271-working-with-systems-integrators",
+   "location": "본문(계약·범위 관련 인용)",
+   "source_date": "2016-03",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "SI 담당자 발언 인용. 구체적인 인수 기준은 기사에 없음"
+  },
+  {
+   "ref": "e21",
+   "item": "EC-04",
+   "summary": "한국로봇산업진흥원 '2025년 첨단제조로봇 실증사업' 공고(KIRIA-PMS-2025-009호)는 예산을 총 12,500백만원 내외(공정모델형 민간 105억원, 공공 10억원, 수출지원형 10억원)로 두고, 세부주관기관(수요기업)에 국비를 공정모델형 민간은 최대 10억, 공공·수출지원형은 최대 5억까지 지원한다. 정부출연금 비율은 중소·중견 50%, 대기업 30%(수출지원형 50%)이고 수행기간은 협약일~2025-12-31이다.",
+   "figure": "12,500 / 10 / 5 / 50 / 30",
+   "unit": "백만원 / 억원(세부과제 국비 상한) / 억원 / % / %",
+   "evidence_type": "사실",
+   "source_name": "한국로봇산업진흥원 공고 KIRIA-PMS-2025-009호(KITECH 게시 첨부 HWP)",
+   "source_type": "공공·법령",
+   "url": "https://www.kitech.re.kr/api/v1/attachment/2536d142-a89f-4906-9a8d-e5aabf2e23b0/download",
+   "location": "2. 예산규모 및 기간, 4. 지원규모, 5. 사업비 편성",
+   "source_date": "2025-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "HWP 파일을 직접 텍스트로 변환해 확인. 공고기간 2025-03-12~04-10. 실증수요에 따라 175억원 이내에서 조정 가능하다고 적힘"
+  },
+  {
+   "ref": "e22",
+   "item": "EC-04",
+   "summary": "같은 공고는 '공정모델도입비' 구성을 로봇시스템(로봇+주변장치+기타 설비·장치), SI비용(SI기업 인건비성 경비, 사업비의 15% 이내), 사업비 정산 수수료로 정하고, 실증기준 밖 설비·잡자재는 민간부담금으로, 부가세는 수요기업 부담으로, KPI 감리·안전인증 수수료는 진흥원이 부담한다고 적는다. 총사업비 예시로 중소·중견 수요기업 공정모델 1건 5억원(국비 2.5억·민간 2.5억), 대기업 1건 4억원(국비 1.2억·민간 2.8억), 총괄기관 사업운영관리비는 세부 정부출연금의 15% 이내를 든다.",
+   "figure": "15 / 5 / 4",
+   "unit": "%(SI비 상한) / 억원(예시) / 억원(예시)",
+   "evidence_type": "사실",
+   "source_name": "한국로봇산업진흥원 공고 KIRIA-PMS-2025-009호",
+   "source_type": "공공·법령",
+   "url": "https://www.kitech.re.kr/api/v1/attachment/2536d142-a89f-4906-9a8d-e5aabf2e23b0/download",
+   "location": "5. 사업비 편성, <로봇공정모델 도입비 구성내역>, <지원유형별 총사업비 구성(예)>",
+   "source_date": "2025-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "제조 공정 로봇 도입 실증 기준이며 개발비(NRE)가 아니라 도입비 구성"
+  },
+  {
+   "ref": "e23",
+   "item": "EC-04",
+   "summary": "같은 공고 붙임 '2025년 로봇공정모델 단가표(189개)'는 2019~2024년 개발된 공정모델별 총도입비를 2025년 기준 백만원으로 싣고(누적 물가상승률 반영), 표에 적힌 값은 156~750백만원 범위, 중앙값 약 265백만원이다(예: 직물직조 원단 롤 이송 공정 161, 금속자동차부품 머신텐딩 287, 반도체 소자 쏘잉 공정(로봇-장비) 750).",
+   "figure": "156~750 / 약 265",
+   "unit": "백만원(공정모델당 총도입비)",
+   "evidence_type": "추정",
+   "source_name": "한국로봇산업진흥원 공고 KIRIA-PMS-2025-009호 붙임 단가표",
+   "source_type": "공공·법령",
+   "url": "https://www.kitech.re.kr/api/v1/attachment/2536d142-a89f-4906-9a8d-e5aabf2e23b0/download",
+   "location": "붙임 2025년 로봇공정모델 단가표",
+   "source_date": "2025-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "개별 단가는 공고 원문 수치(사실). 범위·중앙값은 표의 값 198개(모델1·모델2 중복 표기 포함)를 직접 집계한 것이라 추정으로 분류"
+  },
+  {
+   "ref": "e24",
+   "item": "EC-04",
+   "summary": "산업통상부 공고 제2025-007호(2025년도 자율형소프트로봇핵심기술 국제공동연구(2차)·로봇산업기술개발(2차) 신규지원 대상과제)는 과제별 지원규모를 500백만원(48개월, 원천기술 총괄), 250백만원(48개월, 그리퍼 개발·실증), 400백만원(48개월, 로봇 제품 개발·실증), 900백만원(39개월, 호텔 서비스업 특화 휴머노이드 개발)으로 싣는다. 중소기업의 정부지원 상한은 원천기술형 연구개발비의 75%, 혁신제품형 67%이고, 영리기관 기관부담 중 현금 비율은 중소 10%, 중견 13%, 그 외 15% 이상이다.",
+   "figure": "500 / 250 / 400 / 900 / 75 / 67",
+   "unit": "백만원(과제 지원규모) / %(정부지원 상한)",
+   "evidence_type": "사실",
+   "source_name": "산업통상부(motir.go.kr) 공고 제2025-007호",
+   "source_type": "공공·법령",
+   "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/70611/view",
+   "location": "공고 본문 과제 목록 표, 지원 비율",
+   "source_date": "2025-10",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "지원규모가 연간인지 총액인지는 본문 표기만으로 불분명(공고예산 1,150백만원=국제공동 3개 과제 합계와 일치)"
+  },
+  {
+   "ref": "e25",
+   "item": "EC-04",
+   "summary": "용인특례시는 산업통상자원부 '2025년도 서비스로봇 실증 공모사업'에 선정돼 국비 1억 8,300만원, 민간부담금 5,100만원 등 총사업비 3억 6,600만원으로 용인농촌테마파크에서 자율주행로봇 5대를 2025년부터 2028년까지 운영한다고 밝혔다.",
+   "figure": "1.83 / 0.51 / 3.66 / 5",
+   "unit": "억원 / 억원 / 억원 / 대",
+   "evidence_type": "사실",
+   "source_name": "데일리안",
+   "source_type": "언론",
+   "url": "https://www.dailian.co.kr/news/view/1525444/",
+   "location": "본문",
+   "source_date": "2025-07",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "총사업비에 시 예산 포함(시비 금액은 계산상 1.32억원으로 보이나 기사에 명시 없음)"
+  },
+  {
+   "ref": "e26",
+   "item": "EC-04",
+   "summary": "과학기술정보통신부 'XaaS 선도 프로젝트'(2024)는 총 76억원으로 기획과제 20개에 20억원, 개발과제 5개에 56억원을 배정했고, 개발과제 중 로봇·의료 분야는 빅웨이브로보틱스 주관, 한림대 성심병원 수요기관 컨소시엄이다.",
+   "figure": "76 / 20(20개) / 56(5개)",
+   "unit": "억원",
+   "evidence_type": "사실",
+   "source_name": "대한민국 정책브리핑(korea.kr)",
+   "source_type": "공공·법령",
+   "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148930502",
+   "location": "본문",
+   "source_date": "2024-06",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "과제별 개별 금액은 기사에 없음(개발과제 평균은 계산상 약 11.2억원)"
+  },
+  {
+   "ref": "e27",
+   "item": "EC-04",
+   "summary": "성균관대 삼성창원병원은 한국로봇산업진흥원 '2024 서비스로봇 실증사업'에 선정돼 2024년 6월부터 12월까지 약 7개월간 대규모 물류 이송 로봇, 카트형 물품장, 스마트 통합관제센터를 구축하고, 로봇을 야간에만 운영해 주사기·반창고·거즈 등 치료재료 카트를 병동까지 옮기고 빈 카트를 회수한다고 밝혔다.",
+   "figure": "7",
+   "unit": "개월",
+   "evidence_type": "사실",
+   "source_name": "데일리메디",
+   "source_type": "언론",
+   "url": "https://www.dailymedi.com/news/news_view.php?wr_id=913505",
+   "location": "본문",
+   "source_date": "2024-06",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "사업비는 기사에 없음. 협력사로 스튜디오쓰리에스코리아, 유엔에스네트윅스 언급(역할 미기재). 코메디닷컴(kormedi.com/1700553) 같은 내용"
+  },
+  {
+   "ref": "e28",
+   "item": "EC-04",
+   "summary": "Assembly Magazine 기사는 SI 인용으로 단순 프로젝트 12~14주, 복잡한 프로젝트 48~52주, 대형 프로젝트 시간 배분을 설계·장납기 품목 약 25%, 제작 25%, 디버깅 25%, 최종 런오프·해체·운송·설치·교육 25%로 적는다. 4~6스테이션 로터리 인덱싱 시스템은 약 30만 달러, 다수 조립·시험 스테이션 직선형 시스템은 100만 달러를 넘고 1년이 걸릴 수 있으며, 대금은 착수 약 30%, 엔지니어링 완료 30%, 초기 런오프 후 30%, 최종 설치·인수 후 10%로 나눈다.",
+   "figure": "12~14 / 48~52 / 25×4 / 300,000 / 1,000,000+ / 30-30-30-10",
+   "unit": "주 / 주 / %(시간 배분) / US$ / US$ / %(대금 단계)",
+   "evidence_type": "의견",
+   "source_name": "Assembly Magazine",
+   "source_type": "언론",
+   "url": "https://www.assemblymag.com/articles/93271-working-with-systems-integrators",
+   "location": "본문",
+   "source_date": "2016-03",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "SI 담당자 발언. 2016년 자료"
+  },
+  {
+   "ref": "e29",
+   "item": "EC-04",
+   "summary": "미국 SI Matrix Technologies는 커스텀 기계 설계·제작을 1단계 프로젝트 정의(개념 배치도·기능 사양, 예산 견적), 2단계 엔지니어링 설계(기구·전기 설계, BOM, 제작 도면), 3단계 제작(구매·가공·조립, PLC·HMI 프로그래밍, 런오프·FAT), 4단계 설치·시운전·교육으로 나누고, 2단계 뒤 구매·제작·프로그래밍은 확정 견적, 현장 설치·시운전은 예산 견적 후 별도 견적으로 낸다고 설명한다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Matrix Technologies",
+   "source_type": "기업 자료",
+   "url": "https://www.matrixti.com/article/custom-machines-a-cost-effective-design-and-build-process",
+   "location": "Phase One~Four",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "금액·기간 수치 없음. 게시일 표기 없음(© 2026)"
+  },
+  {
+   "ref": "e30",
+   "item": "EC-04",
+   "summary": "커스텀 자동화 컨설턴트 Sean Dotson은 견적 작성을 사양·규제 요건 확인(의료·제약·항공 등), 기계를 기능 영역(프레임·가드, 공압, 전기함, 각 스테이션)과 하위 조립(로봇, 피더, 툴링, 지그)으로 분해, 항목별 자재비와 기구·전기·제어(프로그래밍) 인건 시간 집계(조립·가공 포함), 마진·간접비 적용, 예산 대비 실적 추적 순으로 설명한다. 사례로 '10만 달러·300시간 초과', 일정 '20/30/40주 이상'을 언급한다.",
+   "figure": "100,000 / 300 / 20~40+",
+   "unit": "US$(초과) / 시간(초과) / 주",
+   "evidence_type": "의견",
+   "source_name": "The Automation Navigator(Substack)",
+   "source_type": "커뮤니티",
+   "url": "https://automationnavigator.substack.com/p/zen-and-the-art-of-quoting-custom",
+   "location": "본문",
+   "source_date": "2023-10",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "원래 2022-04 LinkedIn 게시. 비율·시간당 단가는 없음"
+  },
+  {
+   "ref": "e31",
+   "item": "EC-04",
+   "summary": "Vention 블로그는 전통 방식 컨베이어 프로젝트가 착수부터 주문 충족까지 18~40주 걸린다고 하고, 프로젝트 규모별 전통 방식 리드타임을 소형 18주, 중형 30주, 대형 40주로 적는다(자사 1·4·6주와 비교). 가상 대형 프로젝트(설비투자 70만 달러)에서 전통 공급사 방식의 최대 누적 현금 유출이 9개월째 -132만 달러, 손익분기 33개월로 그린다.",
+   "figure": "18~40 / 700,000 / -1,320,000 / 33",
+   "unit": "주 / US$ / US$ / 개월",
+   "evidence_type": "주장",
+   "source_name": "Vention 블로그",
+   "source_type": "기업 자료",
+   "url": "https://vention.com/blogs/end-of-line/true-cost-of-custom-integration-1111",
+   "location": "본문, 차트",
+   "source_date": "2026-06",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "자사 비교 홍보. '전통 자동화 프로젝트의 거의 절반이 원래 목표를 완전히 달성하지 못한다'는 문장은 출처 없음"
+  },
+  {
+   "ref": "e32",
+   "item": "EC-04",
+   "summary": "크몽의 '자동화 설계 2D/3D' 서비스(판매자 AUTODESIGN)는 부품도 1품 5,000원(1일), JIG·UNIT 조립도·부품도 100,000원(3일), 2파트 이상 기계 설비 설계 1,000,000원(10일) 패키지를 게시하고, 설계 방향·요구사항 변경 시 추가 비용과 일정이 생긴다고 적는다.",
+   "figure": "5,000 / 100,000 / 1,000,000",
+   "unit": "원",
+   "evidence_type": "사실",
+   "source_name": "크몽(kmong.com)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://kmong.com/gig/823046",
+   "location": "패키지 가격표",
+   "source_date": "2026-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "개인 판매자 게시가. 결제 수수료 4.5% 별도. 제작·조립·시운전은 범위에 없음"
+  },
+  {
+   "ref": "e33",
+   "item": "EC-04",
+   "summary": "제품화 컨설턴트 오다 아츠시(ロジ)는 닛칸공업신문 '기계설계' 연재에서 부품·금형 비용 견적을 설계 구상, 초회 시작품, 양산 동등 시작품의 3단계로 받고, 견적 명세서(재료비·가공비·불량률·이익률·특별비)를 반드시 받으며 금형비를 부품 단가와 함께 따져야 한다고 쓴다.",
+   "figure": "3",
+   "unit": "단계(견적 시점)",
+   "evidence_type": "의견",
+   "source_name": "ニュースイッチ(日刊工業新聞社)",
+   "source_type": "언론",
+   "url": "https://newswitch.jp/p/29641",
+   "location": "본문",
+   "source_date": "2021-12",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "양산 부품 견적 일반론. 자동화 설비 NRE 수치 없음"
+  },
+  {
+   "ref": "e34",
+   "item": "EC-03",
+   "summary": "중소기업중앙회 '2024년 소상공인 키오스크 활용현황 및 정책발굴 실태조사'(키오스크를 쓰는 식당·카페·PC방 등 402개사)에서 기기 평균 구입비는 스탠드형 약 356만원, 테이블형 약 133만원, 월 평균 렌탈비는 스탠드형 약 10만원, 테이블형 약 19만원이었다. 설치·운영비 부담을 느낀다는 응답은 61.4%, 운영 애로 경험 29.6%(주문 오류 등 기술 문제 46.2%, 심야 고객센터 연락 불가 37.8%)였다.",
+   "figure": "356 / 133 / 10 / 19 / 61.4",
+   "unit": "만원/대 / 만원/대 / 만원/월 / 만원/월 / %",
+   "evidence_type": "사실",
+   "source_name": "아이뉴스24(다음 뉴스 게재), 조사: 중소기업중앙회",
+   "source_type": "언론",
+   "url": "https://v.daum.net/v/20241225162257933",
+   "location": "본문",
+   "source_date": "2024-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "인건비 절감 응답 294개사 기준 월 약 138만원 절감·종업원 1.2명 감소도 실림"
+  },
+  {
+   "ref": "e35",
+   "item": "EC-03",
+   "summary": "음식점 키오스크 도입 비용 글은 2026년 5월 기준 추정으로 스탠드형 250만~350만원(설치비·카드리더기 포함, 36개월 약정 렌탈 월 7만~12만원), 벽걸이형 180만~250만원(월 6만~9만원), 태블릿형 30만~80만원(POS 앱 별도, 앱 구독 월 2만~5만원)을 적고, 매장 면적·결제 기능·서비스 사용료에 따라 ±20% 달라진다고 한다.",
+   "figure": "250~350 / 180~250 / 30~80",
+   "unit": "만원/대",
+   "evidence_type": "추정",
+   "source_name": "tilnote(작성자 knarchive)",
+   "source_type": "커뮤니티",
+   "url": "https://tilnote.io/pages/6ab2a68ff1c8b22ee4844d90",
+   "location": "가격표",
+   "source_date": "2026-09",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "유통사 공시가·견적 평균을 종합한 추정이라고 글에 적힘"
+  },
+  {
+   "ref": "e36",
+   "item": "EC-03",
+   "summary": "경향신문(2026-02)은 개정 장애인차별금지법 시행 한 달 시점에 일반 키오스크 가격이 200만~300만원, 배리어프리 키오스크는 400만~700만원이고 정부 지원금은 최대 70%라고 보도했다. 정당한 사유 없이 의무를 이행하지 않으면 3,000만원 이하 과태료가 부과되며 소상공인은 면제 규정이 있다.",
+   "figure": "200~300 / 400~700 / 70 / 3,000",
+   "unit": "만원/대 / 만원/대 / %(지원 상한) / 만원(과태료 상한)",
+   "evidence_type": "사실",
+   "source_name": "경향신문",
+   "source_type": "언론",
+   "url": "https://www.khan.co.kr/article/202602261747001/",
+   "location": "본문",
+   "source_date": "2026-02",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "가격은 기사 서술(출처 미기재)"
+  },
+  {
+   "ref": "e37",
+   "item": "EC-03",
+   "summary": "세계일보(2025-02)는 중소벤처기업부 관계자를 인용해 배리어프리 키오스크 설치 비용이 평균 500만원가량으로 일반형(평균 200만원)의 두 배 이상이고, 정부가 설치 비용의 70~80%를 지원한다고 보도했다.",
+   "figure": "500 / 200 / 70~80",
+   "unit": "만원/대 / 만원/대 / %",
+   "evidence_type": "주장",
+   "source_name": "세계일보",
+   "source_type": "언론",
+   "url": "https://www.segye.com/newsView/20250218514867",
+   "location": "본문",
+   "source_date": "2025-02",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "기관 관계자 발언 인용. 경향신문(400만~700만원)과 범위가 다름"
+  },
+  {
+   "ref": "e38",
+   "item": "EC-03",
+   "summary": "경기도 성남시 수정구 '무인정보안내단말기(키오스크) 구매'(공고번호 R26BK01435413-000, 2026-04-01 공고)는 소액수의견적으로 추정가격 80,000,000원, 기초금액 88,000,000원, 품목분류 무인안내시스템 수량 4대, 단가 22,000,000원이고 낙찰업체는 (주)샘물정보통신이다.",
+   "figure": "80,000,000 / 88,000,000 / 4 / 22,000,000",
+   "unit": "원 / 원 / 대 / 원/대",
+   "evidence_type": "사실",
+   "source_name": "산군(나라장터 입찰정보 재게시)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.sankun.com/bid-info/YfWUl53PsOIMRNCAbXfM4TIm8jxZaLQTAepgjv5mvwg",
+   "location": "공고 상세, 물품 상세",
+   "source_date": "2026-04",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "낙찰금액은 페이지에서 가려져 있음. 규격은 과업지시서 참조로만 표기. 단가는 기초금액÷수량(부가세 포함 추정)"
+  },
+  {
+   "ref": "e39",
+   "item": "EC-03",
+   "summary": "고양도시관리공사 '고양어울림누리 무인발권기 구매'(R26BK01553227-000, 2026-06-01 공고)는 제한경쟁 적격심사로 추정가격 30,000,000원, 기초금액 33,000,000원, 수량 2대, 단가 16,500,000원이고, 주식회사 케이에스비가 28,977,300원(낙찰률 96.59%)에 낙찰받았다.",
+   "figure": "30,000,000 / 33,000,000 / 2 / 16,500,000 / 28,977,300",
+   "unit": "원 / 원 / 대 / 원/대 / 원",
+   "evidence_type": "사실",
+   "source_name": "산군(나라장터 입찰정보 재게시)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.sankun.com/bid-info/ByEqJBdSRYesFQ05k0dzQ9cOwpZF9gTsZ-u1uD8EN08",
+   "location": "공고 상세, 개찰 결과, 물품 상세",
+   "source_date": "2026-06",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "품목분류 무인안내시스템. 사양서·과업지시서 미열람"
+  },
+  {
+   "ref": "e40",
+   "item": "EC-03",
+   "summary": "부산광역시 남구시설관리공단 '무인발권기(KIOSK) 구매'(20241205655-00, 2024-12-04 공고)는 제한(총액) 중기간 경쟁물품 계약이행능력심사로 추정가격 45,000,000원, 기초금액 49,500,000원(부가세 4,500,000원 포함), 수량 3대다.",
+   "figure": "45,000,000 / 49,500,000 / 3",
+   "unit": "원 / 원 / 대",
+   "evidence_type": "사실",
+   "source_name": "산군(나라장터 입찰정보 재게시)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.sankun.com/bid-info/Iunso3h49yPgnRuzXVFA4g",
+   "location": "공고 상세, 물품 상세",
+   "source_date": "2024-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "개찰 결과 미공개. 대당 금액은 계산상 기초금액 기준 1,650만원"
+  },
+  {
+   "ref": "e41",
+   "item": "EC-03",
+   "summary": "한성쇼케이스 블로그(2026-11)는 맞춤(주문 제작) 쇼케이스 가격을 가로 900mm 입문형 110만~180만원대, 1200mm 중형 130만~200만원대, 1800mm 이상 대형 210만~300만원대로 적고, 사양 확정 후 제작·배송에 평균 2~4주가 걸리며 유리 구성(겹유리·히터), 내장 소재(스테인리스), 배수 장치, 조명·단별 온도 제어 옵션, 설치 환경(사다리차), 발주 후 사양 변경이 비용을 올린다고 설명한다.",
+   "figure": "110~180 / 130~200 / 210~300 / 2~4",
+   "unit": "만원 / 만원 / 만원 / 주",
+   "evidence_type": "주장",
+   "source_name": "한성쇼케이스 블로그",
+   "source_type": "기업 자료",
+   "url": "https://blog.hansungshowcase.kr/2026-1106015221",
+   "location": "본문",
+   "source_date": "2026-11",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "자판기가 아닌 맞춤 쇼케이스 가격. 1년 무상 보증 후 출장 수리는 출장비·기술료·부품비 합산 청구"
+  },
+  {
+   "ref": "e42",
+   "item": "EC-03",
+   "summary": "같은 회사 블로그(2026-01)는 저가형 냉장 자판기(스프링 배출, 수동 관리, 카드 결제, 수명 3~5년)와 스마트 솔루션(엘리베이터 배출, ±1도 정온, 앱으로 매출·재고·온도·오류 원격 확인, 간편·QR 결제, 10년 이상 운영)을 비교하지만 가격은 적지 않는다.",
+   "figure": "3~5 / 10+",
+   "unit": "년(수명 주장)",
+   "evidence_type": "주장",
+   "source_name": "한성쇼케이스 블로그",
+   "source_type": "기업 자료",
+   "url": "https://blog.hansungshowcase.kr/%EB%83%89%EC%9E%A5%EC%9E%90%ED%8C%90%EA%B8%B0-%EC%84%A0%ED%83%9D-%EA%B0%80%EC%9D%B4%EB%93%9C-%EC%A0%80%EA%B0%80%ED%98%95-%EB%AA%A8%EB%8D%B8-vs-%EC%8A%A4%EB%A7%88%ED%8A%B8-%EC%86%94%EB%A3%A8%EC%85%98-%EA%B2%B0%EC%A0%95%EC%A0%81-%EC%B0%A8%EC%9D%B4-90747",
+   "location": "비교표",
+   "source_date": "2026-01",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "가격 미기재"
+  },
+  {
+   "ref": "e43",
+   "item": "EC-03",
+   "summary": "프레시고는 자회사 '준비운동'이 제조·개발하는 IoT 기반 스마트 무인 자판기 '프레시고24'(앱 원격 제어, 본사 실시간 재고·주문·리필 관리, 음료·도시락·샐러드·냉동식품 진열)를 직접 제작·납품·A/S하며 2021년 7월 전국 50개 점포를 넘었고, 땅스부대찌개와 매월 10개 이상 점포 공급 계약을 맺었다고 보도됐다.",
+   "figure": "50 / 10+",
+   "unit": "점포 / 점포/월",
+   "evidence_type": "주장",
+   "source_name": "MTN 머니투데이방송",
+   "source_type": "언론",
+   "url": "https://news.mtn.co.kr/news-detail/2021070211041254274",
+   "location": "본문",
+   "source_date": "2021-07",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "가격·렌탈료 미기재. 2021년 이후 현황 미확인"
+  }
+ ],
+ "not_found": [
+  {
+   "item": "CS-10",
+   "queries": [
+    "호텔 배송로봇 객실 배달 운영 중단 도입 몇 년 LG 클로이 호텔",
+    "hotel delivery robot Savioke Relay hotels stopped using robot study staff"
+   ],
+   "note": "국내 호텔 배송로봇의 운영 중단·철수 기록과 Savioke Relay 도입 호텔의 철수 기록은 찾지 못함(도입 발표만 확인). 한국노동연구원 노동리뷰 2026.2(서비스 로봇과 외식업 직무) PDF는 403으로 열리지 않음. 국내 서빙로봇 중고 매물 가격(마이로봇솔루션 등)은 페이지 URL을 확보하지 못해 미수집"
+  },
+  {
+   "item": "CS-12",
+   "queries": [
+    "warehouse automation system integrator lawsuit breach of contract failed to perform delayed go-live",
+    "自動倉庫 マテハン システム 納入 稼働遅延 損害賠償 判決 検収",
+    "물류센터 자동화 설비 납품 지연 소송 손해배상 판결 자동창고 시스템 업체",
+    "Walmart Alert Innovation Alphabot shut down lawsuit automation project delays"
+   ],
+   "note": "자동창고·AS/RS·물류 자동화 설비 공급 계약 자체를 다룬 국내·일본 판결과 미국 소송 원문은 찾지 못함. Intelligrated v. Hy-Tek(S.D. Ohio) law.com 페이지는 본문이 비어 있었고, law360 기사는 유료. automation.com 기사는 403. 대전고법 2023나14504(주문 제작 설비 잔금) 판결 해설은 lawtalk 403으로 확인 못 함"
+  },
+  {
+   "item": "EC-04",
+   "queries": [
+    "custom automation machine cost breakdown engineering design percentage build integration testing NRE",
+    "자동화 설비 제작 견적 설계비 비율 제작비 시운전비 전용기 견적서 구성",
+    "専用機 見積 設計費 割合 部品費 組立調整費 立上げ 費用 内訳"
+   ],
+   "note": "커스텀 설비 NRE를 설계·시제품·시험·인증 비율로 나눈 자료는 찾지 못함(시간 배분 25%×4와 대금 단계만 확인). 인증(KC·안전인증) 비용 실례는 이번 검색에서 다루지 못함(예산 소진으로 미실행). 2026년 서비스로봇 실증사업 공고 원문의 과제당 국비는 미확인"
+  },
+  {
+   "item": "EC-03",
+   "queries": [
+    "조달청 종합쇼핑몰 키오스크 단가 무인정보단말기 계약 가격 대당",
+    "스마트 자판기 가격 판매가 만원 냉장 무인 자판기 제작 업체 국내",
+    "자판기 주문제작 가격 맞춤형 자판기 제작 비용 원 OEM 무인판매기",
+    "배리어프리 키오스크 가격 대당 조달청 등록 우수조달 키오스크 가격",
+    "무인민원발급기 키오스크 구매 계약 1대당 가격 나라장터 종합쇼핑몰 지자체"
+   ],
+   "note": "조달청 종합쇼핑몰의 등록 단가 자체는 찾지 못함(지자체 입찰 기록의 단가로 대신 확보). 국내 스마트 자판기의 원화 판매가와 주문 제작 자판기의 추가 비용 자료는 찾지 못함(맞춤 쇼케이스 가격만 확보)"
+  }
+ ],
+ "tech_cards": [],
+ "players": [
+  {
+   "name": "HIS Hotel Holdings(変なホテル)",
+   "country": "JP",
+   "category": "PC26",
+   "product": "로봇 응대 호텔 체인 '変なホテル'(26개 호텔)",
+   "url": "https://www.hennnahotel.com/",
+   "medical_reference": "",
+   "api": "",
+   "note": "2019년 로봇 약 절반 감축 보도, 2026-12 사이트에 공룡·휴머노이드 로봇 호텔 표기",
+   "evidence_refs": [
+    "e1",
+    "e2",
+    "e15"
+   ]
+  },
+  {
+   "name": "비로보틱스(우아한형제들 분사)",
+   "country": "KR",
+   "category": "PC01",
+   "product": "서빙로봇 '딜리' 렌털, 인증 중고 프로그램",
+   "url": "https://view.asiae.co.kr/article/2023031308184485911",
+   "medical_reference": "",
+   "api": "",
+   "note": "통상 36개월 계약",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "name": "우아한형제들",
+   "country": "KR",
+   "category": "PC26",
+   "product": "배달 플랫폼(비로보틱스 모회사)",
+   "url": "https://view.asiae.co.kr/article/2023031308184485911",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "name": "브이디컴퍼니",
+   "country": "KR",
+   "category": "PC01",
+   "product": "서빙로봇 유통·렌털",
+   "url": "https://view.asiae.co.kr/article/2023031308184485911",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "name": "빅웨이브로보틱스",
+   "country": "KR",
+   "category": "PC17",
+   "product": "중고 로봇 마켓플레이스 '마이로봇솔루션', 로봇 서비스 플랫폼",
+   "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148930502",
+   "medical_reference": "한림대 성심병원과 과기정통부 XaaS 선도 프로젝트 로봇·의료 개발과제 컨소시엄(2024), 현재 상태 미확인",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e4",
+    "e26"
+   ]
+  },
+  {
+   "name": "유진투자증권",
+   "country": "KR",
+   "category": "PC26",
+   "product": "증권사(중고 서빙로봇 시장 전망 인용)",
+   "url": "https://view.asiae.co.kr/article/2023031308184485911",
+   "medical_reference": "",
+   "api": "",
+   "note": "업계 참여자가 아닌 전망 인용처",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "name": "한국공정거래조정원(약관분쟁조정협의회)",
+   "country": "KR",
+   "category": "PC24",
+   "product": "약관·렌탈 분쟁 조정",
+   "url": "https://biz.sbs.co.kr/amp/article/20000285668",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e3"
+   ]
+  },
+  {
+   "name": "알바천국",
+   "country": "KR",
+   "category": "PC26",
+   "product": "구인 플랫폼(자영업자·아르바이트생 조사 수행)",
+   "url": "https://www.hankyung.com/article/2026042674661",
+   "medical_reference": "",
+   "api": "",
+   "note": "조사 수행처",
+   "evidence_refs": [
+    "e5"
+   ]
+  },
+  {
+   "name": "엠브레인 트렌드모니터",
+   "country": "KR",
+   "category": "PC26",
+   "product": "소비자 조사(외식 로봇 사용 태도 조사)",
+   "url": "https://www.wikitree.co.kr/articles/1171423",
+   "medical_reference": "",
+   "api": "",
+   "note": "조사 수행처",
+   "evidence_refs": [
+    "e7"
+   ]
+  },
+  {
+   "name": "통계청",
+   "country": "KR",
+   "category": "PC24",
+   "product": "통계(서빙로봇 보급 수치 인용처)",
+   "url": "https://mobile.newsis.com/view/NISX20250219_0003070457",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "name": "Savioke(현 Relay Robotics)",
+   "country": "US",
+   "category": "PC01",
+   "product": "호텔·병원 배송 로봇 Relay",
+   "url": "https://hcrlab.cs.washington.edu/assets/pdfs/2018/chung2018roman.pdf",
+   "medical_reference": "",
+   "api": "웹 인터페이스로 배송 지시·위치 확인·배송 이력 다운로드(2018 논문 서술)",
+   "note": "2018-01 약 70개 호텔",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "name": "University of Washington Human-Centered Robotics Lab",
+   "country": "US",
+   "category": "PC22",
+   "product": "Relay 호텔 배치 연구(Chung·Cakmak 2018)",
+   "url": "https://hcrlab.cs.washington.edu/assets/pdfs/2018/chung2018roman.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "name": "LG전자(LG 클로이)",
+   "country": "KR",
+   "category": "PC01",
+   "product": "클로이 캐리봇·서브봇 등 배송·서비스 로봇, 관제 LG CLOi Station",
+   "url": "https://www.lg.co.kr/media/release/27351",
+   "medical_reference": "",
+   "api": "호텔 관리 앱 연동, 관제 시스템(보도자료 서술)",
+   "note": "웨스틴 조선 서울용 카트형 로봇 개발 MOU(2024-02)",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "name": "조선호텔앤리조트(웨스틴 조선 서울)",
+   "country": "KR",
+   "category": "PC26",
+   "product": "호텔 운영(LG 로봇 도입처)",
+   "url": "https://www.lg.co.kr/media/release/27351",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "name": "Bossa Nova Robotics",
+   "country": "US",
+   "category": "PC26",
+   "product": "매장 진열대 스캔 로봇",
+   "url": "https://cbsnews.com/texas/news/walmart-lays-off-robots-humans-do-the-work",
+   "medical_reference": "",
+   "api": "",
+   "note": "2020-11 월마트 관계 종료",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "name": "Walmart",
+   "country": "US",
+   "category": "PC26",
+   "product": "소매(Bossa Nova 로봇 철수, Alert Innovation 파일럿·인수)",
+   "url": "https://www.grocerydive.com/news/walmart-to-buy-alert-innovation/633520/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e10",
+    "e13"
+   ]
+  },
+  {
+   "name": "Alert Innovation",
+   "country": "US",
+   "category": "PC11",
+   "product": "Alphabot 자율 카트형 식료품 풀필먼트 시스템",
+   "url": "https://www.grocerydive.com/news/walmart-to-buy-alert-innovation/633520/",
+   "medical_reference": "",
+   "api": "",
+   "note": "2016 협업 시작, 2019 세일럼 파일럿, 2022 월마트 인수 발표",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "Conveyco",
+   "country": "US",
+   "category": "PC20",
+   "product": "창고 자동화 SI(코네티컷 브리스톨)",
+   "url": "https://www.conveyco.com/news/when-warehouse-automation-fails-how-to-avoid/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "대한제작소",
+   "country": "KR",
+   "category": "PC21",
+   "product": "압력여과기 제작·설치(93다60632 원고)",
+   "url": "https://korea.legal/wiki/93%eb%8b%a460632/",
+   "medical_reference": "",
+   "api": "",
+   "note": "1990 계약 해제 사건 당사자",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "유진화학공업",
+   "country": "KR",
+   "category": "PC26",
+   "product": "압력여과기 도급인(93다60632 피고)",
+   "url": "https://korea.legal/wiki/93%eb%8b%a460632/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "한진",
+   "country": "KR",
+   "category": "PC26",
+   "product": "대전 스마트 메가허브 물류센터 발주자",
+   "url": "https://bizhankook.com/articles/139334.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "지체상금 156억 청구 1심 기각, 항소",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "삼성물산",
+   "country": "KR",
+   "category": "PC26",
+   "product": "물류센터 시공",
+   "url": "https://bizhankook.com/articles/139334.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "한국로봇산업진흥원",
+   "country": "KR",
+   "category": "PC24",
+   "product": "첨단제조로봇 실증사업·서비스로봇 실증사업 전담기관, 로봇공정모델 단가표",
+   "url": "https://www.kitech.re.kr/api/v1/attachment/2536d142-a89f-4906-9a8d-e5aabf2e23b0/download",
+   "medical_reference": "삼성창원병원 2024 서비스로봇 실증사업 주관",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e21",
+    "e22",
+    "e23",
+    "e27"
+   ]
+  },
+  {
+   "name": "산업통상부(구 산업통상자원부)",
+   "country": "KR",
+   "category": "PC24",
+   "product": "로봇산업기술개발 등 R&D 공고, 서비스로봇 실증 공모",
+   "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/70611/view",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e24",
+    "e25"
+   ]
+  },
+  {
+   "name": "과학기술정보통신부",
+   "country": "KR",
+   "category": "PC24",
+   "product": "XaaS 선도 프로젝트",
+   "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148930502",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "name": "용인특례시",
+   "country": "KR",
+   "category": "PC24",
+   "product": "2025 서비스로봇 실증(용인농촌테마파크 자율주행로봇 5대)",
+   "url": "https://www.dailian.co.kr/news/view/1525444/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "name": "한림대학교 성심병원",
+   "country": "KR",
+   "category": "PC26",
+   "product": "XaaS 로봇·의료 개발과제 수요기관",
+   "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148930502",
+   "medical_reference": "수요기관(2024)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "name": "성균관대학교 삼성창원병원",
+   "country": "KR",
+   "category": "PC26",
+   "product": "2024 서비스로봇 실증(물류 이송 로봇·카트형 물품장·통합관제)",
+   "url": "https://www.dailymedi.com/news/news_view.php?wr_id=913505",
+   "medical_reference": "2024-06~12 실증, 이후 운영 여부 미확인",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e27"
+   ]
+  },
+  {
+   "name": "스튜디오쓰리에스코리아",
+   "country": "KR",
+   "category": "PC20",
+   "product": "스마트 로봇물류(삼성창원병원 실증 참여)",
+   "url": "https://www.dailymedi.com/news/news_view.php?wr_id=913505",
+   "medical_reference": "삼성창원병원 2024 실증 참여(역할 미기재)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e27"
+   ]
+  },
+  {
+   "name": "유엔에스네트윅스",
+   "country": "KR",
+   "category": "PC20",
+   "product": "삼성창원병원 실증 참여사",
+   "url": "https://www.dailymedi.com/news/news_view.php?wr_id=913505",
+   "medical_reference": "삼성창원병원 2024 실증 참여(역할 미기재)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e27"
+   ]
+  },
+  {
+   "name": "Matrix Technologies",
+   "country": "US",
+   "category": "PC20",
+   "product": "커스텀 기계 설계·제작, 자동화 SI",
+   "url": "https://www.matrixti.com/article/custom-machines-a-cost-effective-design-and-build-process",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e29"
+   ]
+  },
+  {
+   "name": "Vention",
+   "country": "CA",
+   "category": "PC21",
+   "product": "모듈형 자동화 설계·조립 플랫폼",
+   "url": "https://vention.com/blogs/end-of-line/true-cost-of-custom-integration-1111",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "name": "The Automation Navigator(Sean Dotson)",
+   "country": "US",
+   "category": "PC20",
+   "product": "커스텀 자동화 견적·사업 컨설팅 글",
+   "url": "https://automationnavigator.substack.com/p/zen-and-the-art-of-quoting-custom",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "name": "크몽(AUTODESIGN 판매자)",
+   "country": "KR",
+   "category": "PC21",
+   "product": "자동화 설비 2D/3D 설계 외주 패키지",
+   "url": "https://kmong.com/gig/823046",
+   "medical_reference": "",
+   "api": "",
+   "note": "개인 판매자",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "ロジ(小田淳)",
+   "country": "JP",
+   "category": "PC21",
+   "product": "제품화·설계 컨설팅",
+   "url": "https://newswitch.jp/p/29641",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "중소기업중앙회",
+   "country": "KR",
+   "category": "PC24",
+   "product": "소상공인 키오스크 활용현황 실태조사(2024)",
+   "url": "https://v.daum.net/v/20241225162257933",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e34"
+   ]
+  },
+  {
+   "name": "중소벤처기업부",
+   "country": "KR",
+   "category": "PC24",
+   "product": "배리어프리 키오스크 설치 지원",
+   "url": "https://www.segye.com/newsView/20250218514867",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "name": "한국지능정보사회진흥원",
+   "country": "KR",
+   "category": "PC24",
+   "product": "키오스크 보급 통계(기사 인용)",
+   "url": "https://www.segye.com/newsView/20250218514867",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "name": "소상공인연합회",
+   "country": "KR",
+   "category": "PC24",
+   "product": "소상공인 단체(키오스크 설문)",
+   "url": "https://www.segye.com/newsView/20250218514867",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "name": "(주)샘물정보통신",
+   "country": "KR",
+   "category": "PC08",
+   "product": "무인정보안내단말기(키오스크) 납품",
+   "url": "https://www.sankun.com/bid-info/YfWUl53PsOIMRNCAbXfM4TIm8jxZaLQTAepgjv5mvwg",
+   "medical_reference": "",
+   "api": "",
+   "note": "성남시 수정구 4대 낙찰(2026-04)",
+   "evidence_refs": [
+    "e38"
+   ]
+  },
+  {
+   "name": "주식회사 케이에스비",
+   "country": "KR",
+   "category": "PC08",
+   "product": "무인발권기 납품",
+   "url": "https://www.sankun.com/bid-info/ByEqJBdSRYesFQ05k0dzQ9cOwpZF9gTsZ-u1uD8EN08",
+   "medical_reference": "",
+   "api": "",
+   "note": "고양도시관리공사 2대 낙찰(2026-06)",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "name": "경기도 성남시 수정구",
+   "country": "KR",
+   "category": "PC24",
+   "product": "키오스크 구매 수요기관",
+   "url": "https://www.sankun.com/bid-info/YfWUl53PsOIMRNCAbXfM4TIm8jxZaLQTAepgjv5mvwg",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e38"
+   ]
+  },
+  {
+   "name": "고양도시관리공사",
+   "country": "KR",
+   "category": "PC24",
+   "product": "무인발권기 구매 수요기관",
+   "url": "https://www.sankun.com/bid-info/ByEqJBdSRYesFQ05k0dzQ9cOwpZF9gTsZ-u1uD8EN08",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "name": "부산광역시남구시설관리공단",
+   "country": "KR",
+   "category": "PC24",
+   "product": "무인발권기 구매 수요기관",
+   "url": "https://www.sankun.com/bid-info/Iunso3h49yPgnRuzXVFA4g",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e40"
+   ]
+  },
+  {
+   "name": "한성쇼케이스",
+   "country": "KR",
+   "category": "PC08",
+   "product": "맞춤 쇼케이스·냉장 자판기 제조",
+   "url": "https://blog.hansungshowcase.kr/2026-1106015221",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e41",
+    "e42"
+   ]
+  },
+  {
+   "name": "프레시고",
+   "country": "KR",
+   "category": "PC08",
+   "product": "스마트 무인 자판기 '프레시고24' 제작·납품·A/S",
+   "url": "https://news.mtn.co.kr/news-detail/2021070211041254274",
+   "medical_reference": "",
+   "api": "",
+   "note": "2021-07 전국 50개 점포",
+   "evidence_refs": [
+    "e43"
+   ]
+  },
+  {
+   "name": "준비운동",
+   "country": "KR",
+   "category": "PC08",
+   "product": "스마트 자판기 제조·개발(프레시고 자회사)",
+   "url": "https://news.mtn.co.kr/news-detail/2021070211041254274",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e43"
+   ]
+  },
+  {
+   "name": "サイゼリヤ",
+   "country": "JP",
+   "category": "PC26",
+   "product": "외식 체인(Servi·BellaBot 도입)",
+   "url": "https://www.businessinsider.jp/article/235521/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "ソフトバンクロボティクス",
+   "country": "JP",
+   "category": "PC01",
+   "product": "서빙 로봇 Servi 판매",
+   "url": "https://www.businessinsider.jp/article/235521/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "物語コーポレーション",
+   "country": "JP",
+   "category": "PC26",
+   "product": "외식 체인(焼肉きんぐ·ゆず庵), Servi 443대",
+   "url": "https://www.businessinsider.jp/article/235521/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "とんでんホールディングス",
+   "country": "JP",
+   "category": "PC26",
+   "product": "외식 체인(和食処とんでん), Servi 23대",
+   "url": "https://www.businessinsider.jp/article/235521/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "Pudu Robotics",
+   "country": "CN",
+   "category": "PC01",
+   "product": "서빙 로봇 BellaBot",
+   "url": "https://www.businessinsider.jp/article/235521/",
+   "medical_reference": "",
+   "api": "",
+   "note": "사이제리야 舞浜イクスピアリ店 도입(2021 기사)",
+   "evidence_refs": [
+    "e16",
+    "e17"
+   ]
+  },
+  {
+   "name": "DFA Robotics",
+   "country": "JP",
+   "category": "PC01",
+   "product": "Pudu 서빙 로봇 일본 판매대리점",
+   "url": "https://news.livedoor.com/article/detail/26485977/",
+   "medical_reference": "",
+   "api": "",
+   "note": "직원 만족도 조사 의뢰",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "name": "IDEATECH",
+   "country": "JP",
+   "category": "PC26",
+   "product": "리서치 PR '리사피'(조사 수행)",
+   "url": "https://news.livedoor.com/article/detail/26485977/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "name": "すかいらーくグループ",
+   "country": "JP",
+   "category": "PC26",
+   "product": "외식 체인(配膳 로봇 약 3,000대, 2022)",
+   "url": "https://www.ehime-u.ac.jp/wp-content/uploads/2023/03/agr2605.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "수치는 학생 연구 자료의 2차 인용",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "name": "愛媛大学 農学部 アグリビジネス研究室",
+   "country": "JP",
+   "category": "PC22",
+   "product": "配膳 로봇 이용자 의식 조사(학생 연구)",
+   "url": "https://www.ehime-u.ac.jp/wp-content/uploads/2023/03/agr2605.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "name": "Roundyedge",
+   "country": "JP",
+   "category": "PC01",
+   "product": "문 달린 配膳·下げ膳 로봇 SwiftBot",
+   "url": "https://www.ehime-u.ac.jp/wp-content/uploads/2023/03/agr2605.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "에히메대 자료에 위생 대책 예시로 인용",
+   "evidence_refs": [
+    "e18"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "CS-10",
+   "where": "変なホテル(일본, HIS 계열)",
+   "what": "접수·짐 운반·객실 음성 비서 등 로봇 응대 호텔",
+   "period": "2015~(80대로 시작, 243대까지 확대, 2019 약 절반 감축)",
+   "status": "운영 중",
+   "detail": "2019년 WSJ 보도: 객실 비서 '추리'가 코골이에 반응, 공룡 체크인 로봇 여권 스캔 실패, 짐 운반 로봇은 대수 부족·평지 한정·느림·복도 교행 불가로 사람이 대응. 2026-12 공식 사이트는 26개 호텔 중 공룡 로봇 9곳, 휴머노이드 체크인 5곳, 홀로그램 체크인 4곳 등을 표기(대수·가동 상태 미기재).",
+   "evidence_refs": [
+    "e1",
+    "e2",
+    "e15"
+   ]
+  },
+  {
+   "item": "CS-10",
+   "where": "국내 식당(한국)",
+   "what": "서빙로봇 렌탈·구매(비로보틱스, 브이디컴퍼니 등)",
+   "period": "2019 상용화~",
+   "status": "불명",
+   "detail": "보급: 2021년 약 3,200대, 2022년 누적 판매 추정 5,300여 대(아시아경제) 또는 2022년 5,000대·2023년 약 11,000대(뉴시스, 통계청·업계 인용). 3년(36개월) 약정 렌탈 반납분이 중고로 나오며 인증 중고 프로그램·중고 마켓플레이스 등장. 자영업자 114명 조사에서 사용 경험자의 57.7%가 사용 중단(기기 오류가 주된 이유), 68.2%가 운영비 증가 응답. 2023 외식업체 조사에선 사용 업체 평균 1.7대, 효과 봤다 69.7%. 공정거래조정원 렌탈 분쟁 124건 중 93건이 외식업(서빙로봇·태블릿·키오스크 중도 해지 위약금).",
+   "evidence_refs": [
+    "e4",
+    "e6",
+    "e5",
+    "e3",
+    "e7"
+   ]
+  },
+  {
+   "item": "CS-10",
+   "where": "미국 호텔(약 70곳, 2018-01 기준)",
+   "what": "Savioke Relay 객실 배송 로봇(임대형)",
+   "period": "~2016 이전부터",
+   "status": "불명",
+   "detail": "프런트 직원이 수납함에 물건을 넣고 객실 지정 → 엘리베이터 이용 이동 → 객실 전화 알림 → 손님 수령 확인 후 복귀. 2016년 사용 호텔 5곳 관리직 인터뷰, 3개 호텔 3개월 시험 배치(고객 피드백 수집). 호텔별 지속·철수 여부는 자료에서 확인 못 함.",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "item": "CS-10",
+   "where": "웨스틴 조선 서울(한국)",
+   "what": "LG 클로이 캐리봇 응용 카트형 호텔 로봇(객실 정비 카트, 미니바·식자재·웨딩물품 배송)",
+   "period": "2024-02 MOU~",
+   "status": "불명",
+   "detail": "조선호텔앤리조트와 개발 협력 MOU. 대수·운영 실적 미기재. 관제 LG CLOi Station, 호텔 관리 앱 연동을 내세움.",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "item": "CS-10",
+   "where": "Walmart 약 500개 매장(미국)",
+   "what": "Bossa Nova Robotics 진열대 스캔 로봇",
+   "period": "~2020-11",
+   "status": "중단",
+   "detail": "2020-11 관계 종료, 작업을 사람이 맡음. Grocery Dive는 확대 발표 후 1년이 안 돼 종료됐다고 적음. 이유는 CBS 기사에 없음.",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "item": "CS-10",
+   "where": "サイゼリヤ(일본)",
+   "what": "Servi(소프트뱅크로보틱스), BellaBot(Pudu) 서빙 로봇",
+   "period": "2021-02~",
+   "status": "불명",
+   "detail": "2021-05 기준 정식 도입 1개 점포(千葉富士見店), 연간 약 50개 점포 검토. 配膳2·下げ膳8 비율 운용, 홀 직원 이동 거리 절반, 피크 회전율 4% 향상 시기 있었다는 회사 측 발언.",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "item": "CS-10",
+   "where": "物語コーポレーション·とんでんHD(일본)",
+   "what": "Servi 서빙 로봇",
+   "period": "~2021",
+   "status": "불명",
+   "detail": "物語コーポレーション 전 443대(焼肉きんぐ·ゆず庵 등), とんでんHD 23대(2021-05 기사). とんでんHD는 스태프 홀 체류 시간이 약 2배가 됐다고 함.",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "item": "CS-10",
+   "where": "すかいらーくグループ(일본)",
+   "what": "配膳 로봇",
+   "period": "2021~",
+   "status": "불명",
+   "detail": "2021년 약 150개 점포(약 180대), 2022년 약 2,100개 점포(약 3,000대)(에히메대 학생 연구 자료의 2차 인용). 대학생 100명 설문 자유 응답에 통로 협소, 받기 어려움, 절차 모름, 위생 우려.",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "item": "CS-12",
+   "where": "보일러 제조사 인천공장(한국)",
+   "what": "보일러 내통 용접공정 로봇 용접 자동화 시스템(턴키)",
+   "period": "1988-12 계약~해제",
+   "status": "중단",
+   "detail": "설계·제작·설치·시험·성능보장 일괄도급, 1일 8시간 500대 이상 생산 약정, 반입 시 60% 중도금 조건. 약정 생산량 미달 중대 하자로 도급인이 중도금을 주지 않고 해제, 대법원 96다16650(1996-08-23)이 해제를 인정.",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "item": "CS-12",
+   "where": "유진화학공업 공장(한국)",
+   "what": "압력여과기 4세트 제작·설치(대한제작소)",
+   "period": "1988-06 반입~1990-03 해제",
+   "status": "중단",
+   "detail": "반입 시 40% 기성금, 시운전·성능검사 후 잔금 조건. 시운전에서 계약 성능 미달, 보수·시운전 반복 후 해제. 대법원 93다60632(1994-12-22): 하자담보 1년 기산점은 성능검사 종료일, 해제와 손해배상 함께 청구 가능.",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "item": "CS-12",
+   "where": "한진 대전 스마트 메가허브 물류센터(한국)",
+   "what": "대형 물류센터 신축(시공 삼성물산, 하루 120만 박스 처리)",
+   "period": "최초 준공기한 2022-12 → 변경계약으로 2023-10-31 준공",
+   "status": "불명",
+   "detail": "한진이 지체상금 156억 원 청구(2024-01 제소), 서울중앙지법 2026-07-01 기각(변경계약으로 기한 연장, 기한 내 완공), 공기 연장 비용 97.5억 원 한진 지급 판결, 물가상승분 195억 원 청구 기각. 양측 항소. 물류설비 공사는 별도 발주.",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "item": "CS-12",
+   "where": "Walmart 세일럼 슈퍼센터 연결 창고(미국 뉴햄프셔)",
+   "what": "Alert Innovation Alphabot 자율 카트형 식료품 풀필먼트(20,000 sq ft)",
+   "period": "2016 협업, 2019 파일럿~2022 인수",
+   "status": "불명",
+   "detail": "여러 해 파일럿 뒤 월마트가 2022-10 인수 발표. 이후 Symbotic 매각은 1차 B7 묶음에 기록.",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "item": "EC-04",
+   "where": "용인농촌테마파크(한국 용인시)",
+   "what": "자율주행로봇 5대 서비스로봇 실증",
+   "period": "2025~2028",
+   "status": "운영 중",
+   "detail": "총사업비 3.66억원(국비 1.83억, 민간 0.51억, 시비 포함).",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "item": "EC-04",
+   "where": "성균관대 삼성창원병원(한국)",
+   "what": "물류 이송 로봇·카트형 물품장·스마트 통합관제센터(2024 서비스로봇 실증)",
+   "period": "2024-06~2024-12",
+   "status": "불명",
+   "detail": "야간에만 운영, 치료재료 카트를 병동까지 이송하고 빈 카트 회수. 사업비 미공개. 실증 후 운영 여부 미확인.",
+   "evidence_refs": [
+    "e27"
+   ]
+  },
+  {
+   "item": "EC-03",
+   "where": "경기도 성남시 수정구(한국)",
+   "what": "무인정보안내단말기(키오스크) 4대 구매",
+   "period": "2026-04",
+   "status": "불명",
+   "detail": "소액수의견적, 기초금액 8,800만원, 단가 2,200만원, 낙찰 (주)샘물정보통신.",
+   "evidence_refs": [
+    "e38"
+   ]
+  },
+  {
+   "item": "EC-03",
+   "where": "고양도시관리공사 고양어울림누리(한국)",
+   "what": "무인발권기 2대 구매",
+   "period": "2026-06",
+   "status": "불명",
+   "detail": "제한경쟁 적격심사, 기초금액 3,300만원, 낙찰 28,977,300원(96.59%), 단가 1,650만원, 낙찰 케이에스비.",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "item": "EC-03",
+   "where": "프레시고24 설치처(한국, 서울먹거리창업센터·신한대 기숙사·땅스부대찌개 등)",
+   "what": "IoT 스마트 무인 자판기",
+   "period": "~2021-07(50개 점포)",
+   "status": "불명",
+   "detail": "자회사 준비운동 제조, 본사 원격 재고·리필 관리. 가격 미공개.",
+   "evidence_refs": [
+    "e43"
+   ]
+  }
+ ],
+ "collection_notes": [
+  "1차에서 CS-10·CS-12·EC-04는 검색 한도 소진으로 사실상 비어 있었고 EC-03은 렌탈료·해외가만 있었다. 이번에는 22회 예산을 CS-10 5회, CS-12 4회, EC-04 4회, EC-03 5회, 보충 4회(일본 配膳 로봇, 한국 물류센터 소송, 배리어프리 키오스크, 지자체 키오스크 입찰)로 썼다. 1차와 같은 URL은 다시 기록하지 않았다(예: dailymedi 941000 충남대병원, soomgo 자판기 가격 페이지).",
+  "서빙로봇 보급 대수가 자료마다 다르다: 아시아경제(2023-03)는 2021년 약 3,200대·2022년 누적 판매 추정 5,300여 대, 뉴시스(2025-02)는 2022년 5,000대·2023년 약 11,000대(통계청·업계 인용).",
+  "서빙로봇 지속 사용 여부를 보여 주는 조사들이 표본·주체가 다르다: 한경-알바천국 자영업자 114명(사용 경험자 57.7% 중단), 2023 외식업체 3,077곳 조사(효과 봤다 69.7%, 주관 기관 기사에 미기재), 일본 DFA Robotics(판매대리점) 의뢰 홀 직원 101명(만족 86.1%), 엠브레인 소비자 1,000명(만족 50.6%). 국내 공식 기관의 서빙로봇 유지·철수 실태조사는 찾지 못했다.",
+  "変なホテル은 2019년 로봇 약 절반 감축 보도가 널리 인용되지만, 2026-12 공식 사이트는 26개 호텔 중 다수에 공룡·휴머노이드 로봇과 홀로그램 체크인을 계속 표기한다. 현재 로봇 대수는 공개되지 않았다.",
+  "검색 요약에 충남대병원 2026 서비스로봇 실증(뉴비 2대) 사업비 1억 3천만원이 나왔지만 원문 위치가 1차 기록 URL(dailymedi 941000)과 같고 메디포뉴스 기사엔 금액이 없어 근거로 기록하지 않았다. 한림대성심병원 컨소시엄 '국비 19억+지방비 2억' 수치도 검색 요약에만 있고 smartcity.go.kr 페이지는 해당 내용이 없었다.",
+  "대전고법 2023나14504(주문 제작 마스크 설비 공급, 납품완료확인서 서명 후 잔금 청구 인정, 하자이행보증증권 미제출분만 동시이행 거절 인정)는 검색 요약에만 나왔고 lawtalk 페이지가 403이라 근거로 기록하지 않았다. 대법원 판례는 korea.legal 위키에서 확인했으며 law.go.kr 판례 원문은 열지 않았다.",
+  "한진-삼성물산 판결은 물류센터 건축 공사 분쟁이며 자동화 설비 공급 계약이 아니다. 자동창고·AS/RS 공급 계약의 국내 판결은 찾지 못했다. 미국 Intelligrated v. Hy-Tek(설치 하도급, 청구액 약 320만 달러로 검색 요약에 나옴)은 law.com 페이지 본문이 비어 확인하지 못했다.",
+  "KIRIA 첨단제조로봇 실증 공고는 kitech.re.kr에 HWP로 첨부돼 있어 olefile로 직접 텍스트를 뽑았다. 로봇공정모델 단가표 189개 모델의 범위·중앙값은 직접 집계값이다. 이 사업은 제조 공정 로봇 '도입비'(로봇시스템+SI비 15% 이내)를 다루며 커스텀 개발 NRE와 구성이 다르다.",
+  "조달청 종합쇼핑몰은 JS 화면이라 단가를 직접 조회하지 못했고, 대신 나라장터 입찰을 재게시한 산군(sankun.com)에서 지자체·공기업 키오스크(무인안내시스템) 구매 건의 단가를 확인했다(대당 약 1,650만~2,200만원, 기초금액 기준). 이는 소상공인용 키오스크 시세(스탠드형 평균 356만원, 중기중앙회)와 차이가 크며 규격(과업지시서)은 열지 않았다.",
+  "배리어프리 키오스크 가격이 보도마다 다르다: 세계일보(2025-02) 평균 500만원가량(중기부 관계자), 경향신문(2026-02) 400만~700만원. 정부 지원 비율도 70~80%와 최대 70%로 다르게 적혀 있다.",
+  "더 훑을 만한 출처: law.go.kr 판례 원문(96다16650, 93다60632), KIRIA 2026 서비스로봇 실증사업 공고 원문(과제당 국비), 나라장터 종합쇼핑몰 '무인안내시스템'·'자동판매기' 품목 단가, 마이로봇솔루션 중고 서빙로봇 매물가, 한국노동연구원 노동리뷰 2026.2, 디지털산업정보학회 서빙로봇 서비스품질 논문(koreascience JAKO202411343255269)."
+ ]
+}

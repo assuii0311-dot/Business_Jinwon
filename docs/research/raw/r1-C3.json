@@ -1,0 +1,1719 @@
+{
+ "batch": "C3",
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "RS-01",
+   "summary": "Mir·Nishwa·Lee의 체계적 문헌고찰(Healthcare, 2026-02)은 PRISMA 2020을 따르고 PROSPERO(CRD420261285936)에 사전 등록했으며, PubMed/MEDLINE·Scopus·Web of Science·IEEE Xplore·ACM DL 5개 DB에서 2020-01~2025-08 연구를 찾아 2,847건 중 17편을 포함했다. 17편 중 병원 물류 연구는 3편(Rondoni 등 HOSBOT·TIAGo, Nam 등 Vibot-2 AMR 5대 격리구역, Tamantini 등 COVID-19 병원 AMR)이다.",
+   "figure": "2847→17(물류 3)",
+   "unit": "건(문헌)",
+   "evidence_type": "사실",
+   "source_name": "Healthcare (Basel) 14(5):572, Mir et al. 'Embodied Artificial Intelligence in Healthcare: A Systematic Review...'",
+   "source_type": "학술",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12985249/",
+   "location": "Abstract, 2.2~2.3, 3, Table 3",
+   "source_date": "2026-02",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "대상 병원 규모(병상 수)는 본문·표에 보고되지 않음"
+  },
+  {
+   "ref": "e2",
+   "item": "RS-01",
+   "summary": "같은 리뷰의 물류 영역 결과: 사람 개입 없는 주행 성공률 94~98%(Rondoni 등, 기술 검증 수준 '중간')로 보고됐다. 다만 시험이 장애물 배치를 미리 정한 통제된 병원 복도, 사람 통행을 제한한 격리구역에서 이루어졌고, 승강기 이용·자동문 호환·병원정보시스템 연동은 연구 전반에서 체계적으로 평가되지 않았다고 적었다. 물류·원격현전 도입의 주 장애는 기술보다 조직(업무흐름 통합, 직원 수용)이라고 서술한다.",
+   "figure": "94~98",
+   "unit": "%(주행 성공률)",
+   "evidence_type": "사실",
+   "source_name": "Healthcare (Basel) 14(5):572, Mir et al.",
+   "source_type": "학술",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12985249/",
+   "location": "Table 3, Table 4, 3.4, 5.1, 6",
+   "source_date": "2026-02",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "출판 편향·포함 연구의 높은 비뚤림 위험을 저자가 한계로 적음"
+  },
+  {
+   "ref": "e3",
+   "item": "RS-01",
+   "summary": "Baykal 등 'Clinical Logistics Robots: Architecture, HIS Integration, and Operational Safety'(JSTER, 2026-04-30)는 PRISMA 틀 안에서 2015~2025 문헌을 정성 종합한 리뷰로, 자율성이 높은 로봇이 병원정보시스템(HIS)과 깊게 연동되지 못해 업무흐름에서 떨어진 '디지털 섬'으로 남는 'high intelligence, low integration' 역설과 직원에게 전가되는 '보이지 않는 업무량'을 지적한다. 정량 효과는 제시하지 않는다.",
+   "figure": "2015~2025",
+   "unit": "문헌 기간",
+   "evidence_type": "사실",
+   "source_name": "Journal of Science, Technology and Engineering Research (JSTER) 2026 No.1, DOI 10.53525/jster.1862265",
+   "source_type": "학술",
+   "url": "https://dergipark.org.tr/en/pub/jster/article/1862265",
+   "location": "Abstract",
+   "source_date": "2026-04",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "검색 DB, 포함 문헌 수, 포함 연구 설계, 병원 규모는 페이지에 없음(참고문헌 45건)"
+  },
+  {
+   "ref": "e4",
+   "item": "RS-01",
+   "summary": "Vera Cruz·Oliveira·Correia 'Robotics Applications in the Hospital Domain: A Literature Review'(Applied System Innovation 7(6):125, 2024-12)는 PubMed·IEEE Xplore·MDPI·ScienceDirect·ACM·BMC·Springer 등에서 59편을 골라 서술형으로 검토했다(PRISMA·품질평가 도구 언급 없음). 물류 로봇으로 Omron LD 시리즈(약 4만 유로), Aethon TUG(약 1.3만 유로), Robotnik RB-1(약 4.4만 유로)을 들었으나 물류 로봇 효과 수치는 없고, 장애로 높은 도입·유지 비용, 전문 교육 필요, 인프라 개조를 적었다.",
+   "figure": "59",
+   "unit": "편(포함 문헌)",
+   "evidence_type": "사실",
+   "source_name": "Applied System Innovation (MDPI) 7(6):125",
+   "source_type": "학술",
+   "url": "https://www.mdpi.com/2571-5577/7/6/125",
+   "location": "Section 2, Table 1, 3.3, 4.5, Table 4, 6",
+   "source_date": "2024-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "본문(1단계 936건 선별)과 표 1(349건 검색)의 숫자가 어긋남. 로봇 가격은 저자 근사치이며 TUG 가격은 다른 자료(구매가 10만 달러대)와 크게 다름. 같은 논문 저장본: https://repositorio.iscte-iul.pt/bitstream/10071/32836/1/article_107161"
+  },
+  {
+   "ref": "e5",
+   "item": "RS-01",
+   "summary": "Fragapane 등 'Autonomous Mobile Robots in Hospital Logistics'(APMS 2020, Springer, pp.672-679)는 사례연구 2건과 문헌 예시 3건으로 병원 AMR 적용을 기술한다. 사례 1(멸균 기구 운반)은 5개 층 10개 픽업·배송 스테이션을 오가며 문 열기·승강기 이용을 하는 AMR이 하루 약 60개 왜건을 배송해 정규직 1명을 대체했고, 사례 2(맞춤 항암제 운반)는 잠금 서랍 AMR로 초기 투자를 1년 안에 회수했다고 적는다.",
+   "figure": "60 / 1 / 1년",
+   "unit": "왜건/일, FTE 대체, 투자회수",
+   "evidence_type": "사실",
+   "source_name": "Fragapane, Hvolby, Sgarbossa, Strandhagen (2020) APMS 2020 Proceedings, Aalborg University 저장본",
+   "source_type": "학술",
+   "url": "https://vbn.aau.dk/ws/files/458075934/Autonomous_mobile_robots_in_hospital_logistics_31052020.pdf",
+   "location": "3.1 Case 1, 3.2 Case 2",
+   "source_date": "2020",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "사례 병원 이름·병상 수는 밝히지 않음. 사례 2의 투자회수는 병원측 결과를 저자가 옮긴 것. 문헌고찰이 아닌 사례·예시 기술 논문"
+  },
+  {
+   "ref": "e6",
+   "item": "RS-01",
+   "summary": "같은 논문 표 1은 병원 자동 반송 설비 특성을 비교한다: AGV 적재 1~500kg·1~2km/h·고정 경로, AMR 1~100kg·3~4km/h·유연한 픽업/배송 지점, 진공 수거 1~50kg(반송 전용), 천장 반송 1~15kg·2~3km/h, 기송관 최대 2kg·10~25km/h. 또 미국·캐나다·독일 대규모 조사에서 간호사의 비부가가치·비간호 활동이 근무시간의 약 40%라고 인용한다.",
+   "figure": "AMR 1~100 / 기송관 ≤2",
+   "unit": "kg(적재)",
+   "evidence_type": "사실",
+   "source_name": "Fragapane et al. (2020) APMS 2020",
+   "source_type": "학술",
+   "url": "https://vbn.aau.dk/ws/files/458075934/Autonomous_mobile_robots_in_hospital_logistics_31052020.pdf",
+   "location": "1 Introduction, 2.1 Table 1",
+   "source_date": "2020",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "표 수치는 범위로 제시된 일반값"
+  },
+  {
+   "ref": "e7",
+   "item": "RS-01",
+   "summary": "Marmaglio 등 'Autonomous Vehicles for Healthcare Applications: A Review on Mobile Robotic Systems and Drones in Hospital and Clinical Environments'(Electronics 12(23):4791, 2023-11)는 Scopus 단일 DB 검색(2023-04-12 갱신) 333건에서 45편을 포함했다. 지상 자율주행 차량을 다룬 문헌은 18%이고 물류 과업 비중은 4~6%(그림과 본문이 다름)이며, 확인된 장치 대부분이 TRL 4~7이고 TRL 9는 3편이었다. Pathfinder AGV는 여러 층 주행에 광범위한 지도 관리가 필요했다고 적는다.",
+   "figure": "333→45",
+   "unit": "건(문헌)",
+   "evidence_type": "사실",
+   "source_name": "Electronics (MDPI) 12(23):4791",
+   "source_type": "학술",
+   "url": "https://mdpi.com/2079-9292/12/23/4791",
+   "location": "2.1~2.2, 3, 4.1.2, 4.2, 4.2.2, Figure 11",
+   "source_date": "2023-11",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "체계적 문헌고찰·PRISMA 표방 없음. 드론 연구 비중이 큼"
+  },
+  {
+   "ref": "e8",
+   "item": "RS-01",
+   "summary": "Rasmussen 등 'New colleague or gimmick hurdle? A user-centric scoping review of the barriers and facilitators of robots in hospitals'(PLOS Digital Health 3(11):e0000660, 2024-11)는 PRISMA-ScR·JBI 지침, GRADE-CERQual로 Web of Science 단일 DB(2009 이후, 2023-05 최종 검색) 501건 중 40편을 포함했다. 포함 연구 설계는 질적 20, 양적 4, 혼합 4, 리뷰 9, 입장·조사 논문 2, 파일럿 1이다. 장애 요인 7개(사용자 인식 11편, 지식·지원 부족 14편, 진료 영향 부족 10편, 기능·설계 한계 10편, 직장 역학 6편, 업무흐름 적용 7편, 통제력 상실 4편)와 촉진 요인 7개를 도출했고, 장애 7개 중 6개가 조직 영역에 걸친다고 했다.",
+   "figure": "501→40",
+   "unit": "건(문헌)",
+   "evidence_type": "사실",
+   "source_name": "PLOS Digital Health 3(11):e0000660",
+   "source_type": "학술",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11554139/",
+   "location": "Abstract, 2.2, 2.5, 3, 3.3, Table 1",
+   "source_date": "2024-11",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "물류·배송 로봇 관련 포함 연구는 표 1 제목 기준 약 4편(약품 배송 로봇 쿠리어, ICU 약제 배송 로봇, 노르웨이 병원 AGV, 병원 AMR)으로 보이나 본문 확인은 못 함. 병원 규모 미보고"
+  },
+  {
+   "ref": "e9",
+   "item": "RS-01",
+   "summary": "Babalola 등 'A systematic review of collaborative robots for nurses'(Frontiers in Robotics and AI 11:1398140, 2024-06)는 PRISMA에 따라 ACM·IEEE Xplore·PubMed·Web of Science에서 2018년 이후 문헌 28편을 포함했다. 서비스·물류 범주가 23편이나, TUG·Moxi 같은 상용 배송 로봇을 평가한 동료심사 연구는 포함 문헌에 없었고 저자는 그 사용·효과에 대한 동료심사 근거를 찾지 못했다고 적었다. 간호사 보조형 설계는 9편(32.14%), TRL은 2~9로 대부분 4~5였다.",
+   "figure": "28",
+   "unit": "편(포함 문헌)",
+   "evidence_type": "사실",
+   "source_name": "Frontiers in Robotics and AI 11:1398140 (PMID 38899066)",
+   "source_type": "학술",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11186321/",
+   "location": "Abstract, 1, 3.2.1, 4.1.2, 4.2",
+   "source_date": "2024-06",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "정량 효과 보고 없음, 병원 규모 미보고. 인도 연구 비중 수치가 절마다 다름(21.4% vs 6편)"
+  },
+  {
+   "ref": "e10",
+   "item": "RS-01",
+   "summary": "Song 등 'Nursing Robots Can Reduce Nursing Workload in General Adult Wards: A Two-Phase Study'(Journal of Nursing Management, 2025-06)는 1단계 스코핑 리뷰(Arksey·O'Malley, 중국어 4·영어 6개 DB, 1985~2023-06, 199편)와 2단계 횡단 조사(중국 1,000병상 이상 공공 3차병원 6곳, 병동 72개, 환자 7,073명, 2016년 24시간 직접 관찰)를 결합했다. 로봇 26종이 1인당 간호 업무량의 62.37%(24시간당 2.32시간 중 1.44시간)를 대체할 '잠재력'이 있다고 추정했고, 약품·물품 배송은 두 번째로 많이 연구된 기능(45편, 22.61%)이지만 조사에서 환자 1인당 24시간 평균 1.90분(내과 2.70, 외과 1.10분)이었다.",
+   "figure": "62.37 / 1.90",
+   "unit": "% / 분(환자·24시간)",
+   "evidence_type": "추정",
+   "source_name": "Journal of Nursing Management 2025, doi:10.1155/jonm/9096837",
+   "source_type": "학술",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12158590/",
+   "location": "Abstract, 2.1, 2.2, 3.1 Table 2, 3.2.2, Table 5",
+   "source_date": "2025-06",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "62.37%는 회진 업무(환자당 31.79분)가 대부분을 차지하는 잠재 추정치. 식별 로봇의 71.9% 설계 단계, 12.6% 시험 중, 15.6% 사용 중. 조사 자료(2016)와 리뷰 기간(~2023)이 다름"
+  },
+  {
+   "ref": "e11",
+   "item": "RS-01",
+   "summary": "김선희·조용진 '의료서비스 로봇의 개발 동향 및 활용 사례: 물류, 안내, 약제처리 로봇을 중심으로'(디지털융복합연구 19(2):523-529, 2021-02)는 국내외 개발 동향과 활용 사례를 검토한 국내 리뷰로, 물류·안내 로봇은 국내 개발이 많고 상용화가 비교적 쉽다고 보았으나 병원에서 쓰는 약제처리 로봇은 수입품이었으며, 수요예측 등 체계적 후속 연구가 필요하다고 적었다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "디지털융복합연구 19(2), DOI 10.14400/JDC.2021.19.2.523",
+   "source_type": "학술",
+   "url": "https://koreascience.or.kr/article/JAKO202110650791412.do",
+   "location": "초록",
+   "source_date": "2021-02",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "페이지에 검색 DB·포함 문헌 수·사례 병원명 없음(본문 미공개). 참고문헌에 Swisslog-Healthcare, 유진로봇, NT로봇, K-robo 등"
+  },
+  {
+   "ref": "e12",
+   "item": "RS-01",
+   "summary": "Bisogni 'Smart Solutions for Hospital Logistics: State of the Art and Trends'(IntechOpen 'Smart Supply Chain' 챕터, 2026-09)는 참고문헌 7건의 개념·관리 리뷰로, 원내 반송(AMR·AGV·기송관·천장 레일), 자동 보관(그리드·미니로드·셔틀·VLM), 약제 불출, 소프트웨어 계층을 묶어 보고 5단계 설계 결정 모델을 제안한다. 병원 물류를 '반구조화 환경'으로 규정하고, 기술적으로 앞서도 일상 운영에 통합되지 않은 해법은 성과가 낮을 수 있으며 공급사가 파편화돼 통합 책임이 SI나 병원에 돌아간다고 서술한다.",
+   "figure": "7",
+   "unit": "건(참고문헌)",
+   "evidence_type": "사실",
+   "source_name": "IntechOpen, Smart Supply Chain, DOI 10.5772/intechopen.1016155",
+   "source_type": "학술",
+   "url": "https://www.intechopen.com/chapters/1252107",
+   "location": "Abstract, 2.2, 3.4, 3.5, 4.5, 5.2",
+   "source_date": "2026-09",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "실증 수치 없음(WHO 2030년 보건인력 1,110만 명 부족 추정만 인용)"
+  },
+  {
+   "ref": "e13",
+   "item": "LG-02",
+   "summary": "BD 3mL Luer-Lok 주사기 단품(카탈로그 309657)은 쉘프팩 200개, 케이스 800개 단위이며 박스 17.3×30×19cm(높이×길이×폭), 케이스 34.6×30×38cm로 게시돼 있다. 중량은 게시되지 않았다.",
+   "figure": "200 / 800",
+   "unit": "개(쉘프팩/케이스)",
+   "evidence_type": "사실",
+   "source_name": "BD 제품 페이지 309657",
+   "source_type": "기업 자료",
+   "url": "https://www.bd.com/en-us/products-and-solutions/products/product-page.309657",
+   "location": "Packaging 항목",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "미국 사이트 기준"
+  },
+  {
+   "ref": "e14",
+   "item": "LG-02",
+   "summary": "BD 3mL Luer-Lok 주사기 25G×1in 니들 일체형(309581)은 쉘프팩 100개, 케이스 800개이며 박스 17×21×18.8cm, 케이스 33×41.4×38cm로 게시돼 있다. 중량은 없다.",
+   "figure": "100 / 800",
+   "unit": "개(쉘프팩/케이스)",
+   "evidence_type": "사실",
+   "source_name": "BD 제품 페이지 309581",
+   "source_type": "기업 자료",
+   "url": "https://www.bd.com/en-us/products-and-solutions/products/product-page.309581",
+   "location": "Packaging 항목",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e15",
+   "item": "LG-02",
+   "summary": "BD코리아 페이지의 1mL Luer-Lok 주사기(309628)는 낱개 1, 쉘프팩 100, 케이스 800 단위로 게시돼 있고 박스·케이스 치수와 중량은 없다.",
+   "figure": "100 / 800",
+   "unit": "개(쉘프팩/케이스)",
+   "evidence_type": "사실",
+   "source_name": "BD 한국 제품 페이지 309628",
+   "source_type": "기업 자료",
+   "url": "https://www.bd.com/ko-kr/products-and-solutions/products/product-page.309628",
+   "location": "포장 항목",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e16",
+   "item": "LG-02",
+   "summary": "미국 FDA GUDID 등록 침술침 Acufast(Eastern Currents Distributing, 0.30×40mm, 스프링 손잡이)는 10개씩 진공 밀봉 파우치로 포장되고 기기 DI당 1,000개, 상위 포장은 케이스(하위 10개 포함)와 카톤(케이스 10개 포함) 계층으로 등록돼 있다. 멸균 포장 제품이다.",
+   "figure": "10 / 1000",
+   "unit": "개(파우치/기기 DI)",
+   "evidence_type": "사실",
+   "source_name": "AccessGUDID (NLM) DI 00754028830407",
+   "source_type": "공공·법령",
+   "url": "https://accessgudid.nlm.nih.gov/devices/00754028830407",
+   "location": "Device Count, Packaging 표",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "박스 치수·중량은 GUDID에 없음"
+  },
+  {
+   "ref": "e17",
+   "item": "LG-02",
+   "summary": "Hwato(중국) Singles Long 침은 100개 박스로 팔리며 침마다 개별 블리스터 포장·개별 PP 가이드튜브가 들어 있다. 판매처는 100mm 항목 11.95달러, 125mm 10.95달러로 게시하고 '디자인 변경으로 포장이 다를 수 있다'고 적었다.",
+   "figure": "100 / 11.95",
+   "unit": "개(박스) / USD",
+   "evidence_type": "사실",
+   "source_name": "Lhasa OMS 판매 페이지",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.lhasaoms.com/hwato-singles-long-acupuncture-needles",
+   "location": "상품 상세",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "가격 표기 단위가 페이지에서 'per needle'로 읽히나 박스(100개) 상품 가격으로 보임. 박스 치수·중량 없음"
+  },
+  {
+   "ref": "e18",
+   "item": "LG-02",
+   "summary": "Seirin J-ProPak 0.20×30mm 침은 100개/박스, 21.58달러로 게시된다. 같은 페이지 사양표는 블리스터당 5개, 본문은 블리스터당 10개로 서로 다르게 적었다.",
+   "figure": "100 / 21.58",
+   "unit": "개(박스) / USD",
+   "evidence_type": "사실",
+   "source_name": "CME Corp 판매 페이지",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.cmecorp.com/catalog/product/view/id/171320/s/lhasa-sj10-20x30-3-0-20-x-30-mm-seirin-propak-100-per-box",
+   "location": "Specifications, Details",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "박스 치수·중량 없음"
+  },
+  {
+   "ref": "e19",
+   "item": "LG-02",
+   "summary": "AmerCareRoyal Black Widow 니트릴 검사용 장갑(M)은 100매/박스, 10박스/케이스로 판매되며 중량 1.226 lbs로 게시된다(박스 기준인지 명시 없음). 가격은 박스당 11.48달러(30박스 이상 9.758달러).",
+   "figure": "100 / 10 / 1.226",
+   "unit": "매/박스, 박스/케이스, lbs",
+   "evidence_type": "사실",
+   "source_name": "U.S. Plastic Corp. 판매 페이지",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.usplastic.com/catalog/item.aspx?itemid=152454",
+   "location": "상품 사양",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "박스 치수 없음"
+  },
+  {
+   "ref": "e20",
+   "item": "LG-02",
+   "summary": "Nice-Pak/PDI 알코올 솜(200매/박스)은 박스 약 4×2.5×6in·1.35lbs, 20박스 들이 카톤 12.63×6.81×16.81in·13.5lbs로 판매처에 표기된다고 검색 결과에 나왔다.",
+   "figure": "1.35 / 13.5",
+   "unit": "lbs(박스/카톤)",
+   "evidence_type": "사실",
+   "source_name": "OnTime Supplies 판매 페이지",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.ontimesupplies.com/nice-pak-pdi-alcohol-prep-pads.html",
+   "location": "검색 결과 발췌",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "페이지 열기 403으로 원문 미확인"
+  },
+  {
+   "ref": "e21",
+   "item": "LG-02",
+   "summary": "식약처 의약품안전나라의 '뉴수성멸균거즈-엔'(수성위생재료공업사)은 사각형·볼형·Y/I 절단형·붕대형으로 구분되며, 저장방법 밀폐용기 실온(1~30℃), 사용기간 제조일로부터 36개월, 포장단위는 '제조원 포장단위'로만 적혀 있다.",
+   "figure": "1~30 / 36",
+   "unit": "℃ / 개월",
+   "evidence_type": "사실",
+   "source_name": "식약처 의약품안전나라 품목 상세(itemSeq 202601612)",
+   "source_type": "공공·법령",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202601612",
+   "location": "성상, 저장방법, 사용기간, 포장정보",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "구체 입수량·박스 치수 없음"
+  },
+  {
+   "ref": "e22",
+   "item": "LG-02",
+   "summary": "식약처 '대영멸균거즈'(태명헬스케어)는 원료 기준 단위가 '1포당(10cm×10cm)'이고 기밀용기, 사용기간 36개월, 포장단위 '자사포장단위'로 등록돼 있다.",
+   "figure": "10×10 / 36",
+   "unit": "cm / 개월",
+   "evidence_type": "사실",
+   "source_name": "식약처 의약품안전나라 품목 상세(itemSeq 200604133)",
+   "source_type": "공공·법령",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200604133",
+   "location": "원료약품, 저장방법, 포장정보",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "입수량·치수 없음"
+  },
+  {
+   "ref": "e23",
+   "item": "LG-02",
+   "summary": "SKINFOOD 샤인머스캣 시카 시트마스크 10매입 상품은 총 용량 24ml(10片 24毫升)로 표기된다. 포장 치수는 없다.",
+   "figure": "10 / 24",
+   "unit": "매 / ml",
+   "evidence_type": "사실",
+   "source_name": "Weee! 판매 페이지",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.weee.com/zh/product/SKINFOOD-Shine-Muscat-Cica-Mask-Sheet-10ea/3009536",
+   "location": "상품 정보",
+   "source_date": "2026",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "소매 페이지. 1매 중량·카톤 규격 없음"
+  },
+  {
+   "ref": "e24",
+   "item": "LG-13",
+   "summary": "지오영 계열 케어캠프는 병원 대신 진료재료·의료기기·시약을 구매하고 창고 보관·재고 관리, 원내 진료 부서까지 공급을 맡는 GPO 사업을 하며 김포에 전용 물류센터를 둔다. 2026년 상반기 매출 7,291억원(전년 동기 6,293억원), 영업이익 127억원, 2025년 매출 1조3,185억원, 취급 품목 8만여 종, 전국 30곳 이상 대형 병원(건국대병원·경희의료원·삼성서울병원·영남대의료원·인하대병원 등)에 서비스한다고 보도됐다.",
+   "figure": "7291",
+   "unit": "억원(2026 상반기 매출)",
+   "evidence_type": "사실",
+   "source_name": "비즈워치",
+   "source_type": "언론",
+   "url": "https://news.bizwatch.co.kr/article/healthcare/2026/09/08/0005",
+   "location": "본문",
+   "source_date": "2026-09",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "매출은 금감원 공시 기반(사실), 고객·품목 수는 회사 설명(주장 성격). 의원급 대상 서비스 언급 없음"
+  },
+  {
+   "ref": "e25",
+   "item": "LG-13",
+   "summary": "2005년 일산 동국대병원이 의료장비를 제외한 의약품 등 전 품목을 이지메디컴에 위탁구매하는 계약을 추진했고, 이지메디컴 직원이 병원에 상주하며 'Mdvan' 시스템을 구축 중이라고 보도됐다. 병원은 인건비 절감·업무 효율화를 이유로 들었다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "데일리팜",
+   "source_type": "언론",
+   "url": "https://m.dailypharm.com/user/news/262412",
+   "location": "본문",
+   "source_date": "2005-06",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "계약 조건·수수료·절감 수치 미공개, 당시 계약 단계"
+  },
+  {
+   "ref": "e26",
+   "item": "LG-13",
+   "summary": "이지메디컴은 병원·의료기관 대상 헬스케어 B2B e-Commerce와 SCM 솔루션을 제공하고, 경매·입찰·공동구매 등 구매기법을 지원하는 의료 전자상거래 플랫폼을 운영한다고 소개된다(병원 및 클리닉 고객 대상 B2B 언급).",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "자소설닷컴 기업 정보(이지메디컴)",
+   "source_type": "기업 자료",
+   "url": "https://jasoseol.com/companies/350/insights",
+   "location": "검색 결과 발췌",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "페이지 열기 403. 의원급 전용 서비스 여부는 확인 못 함"
+  },
+  {
+   "ref": "e27",
+   "item": "LG-13",
+   "summary": "바로팜이 2026-10 병의원 전용 의약품 주문 플랫폼 '바로MD'를 열었다. 요양기관으로 등록된 병의원만 의료기관 확인을 거쳐 이용하며 전문의약품·의약외품·소모품을 한곳에서 통합 주문하고 주문 내역을 관리한다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "데일리팜",
+   "source_type": "언론",
+   "url": "https://m.dailypharm.com/user/news/343534",
+   "location": "본문",
+   "source_date": "2026-10",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "배송 방식·입점 도매상 수·품목 수 미기재"
+  },
+  {
+   "ref": "e28",
+   "item": "LG-13",
+   "summary": "플라이닥터는 의약품·소모품 전용 재고관리 플랫폼으로 '구매부터 입고·보관·사용·폐기까지 자동화·데이터화'를 내세우며, 대한미용성형레이저학회 2025 추계학술대회(2025-10-11~12, 코엑스) 부스에서 구매 연동 재고 자동 입고, 바코드 스캔 등록, 유통기한 자동 인식, 실시간 재고 대시보드를 시연했다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "메디포뉴스",
+   "source_type": "언론",
+   "url": "https://www.medifonews.com/news/article.html?no=207548",
+   "location": "본문",
+   "source_date": "2025-10",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "도입 기관 수 등 수치 없음"
+  },
+  {
+   "ref": "e29",
+   "item": "LG-13",
+   "summary": "플랜닥스는 성형외과·피부과 등 미용 병원 대상 B2B 의료 유통 플랫폼으로, 구매 데이터를 분석해 자주 쓰는 품목을 추천하고 재고 부족 전 알림·자동 주문을 지원한다고 소개된다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "잡플래닛 기업 뉴스",
+   "source_type": "언론",
+   "url": "https://www.jobplanet.co.kr/contents/news-7991",
+   "location": "검색 결과 발췌",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "페이지 열기 403"
+  },
+  {
+   "ref": "e30",
+   "item": "LG-13",
+   "summary": "메디굿파트너스는 진료재료·의료소모품 구매대행, 통합물류, 재고관리를 제공하는 기업으로 소개된다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "THE VC 기업 정보",
+   "source_type": "기업 자료",
+   "url": "https://thevc.kr/medigoodpartners/products",
+   "location": "검색 결과 발췌",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "페이지 열기 403. 대상 의료기관 규모 미확인"
+  },
+  {
+   "ref": "e31",
+   "item": "LG-13",
+   "summary": "일본 SPD 해설 기사: SPD는 발주·검품·보관·재고·불출·사용실적을 일원 관리하는 구조이며, 재고 보관 장소가 병원 내 창고면 '院内供給型', SPD 업자 창고·물류센터면 '院外供給型'으로 구분한다. 운영 형태는 자주관리·원내보관, 외부위탁·원내보관, 외부위탁·원외보관, 하이브리드 4가지이고, 업자 업무는 원내 반송, 정수(定数) 보충, 재고조사, 구매 지원, 마스터 관리, 원외 센터 정기 배송 등이다. 2023년 DPC 대상 병원 설문에서 응답 병원의 78.3%가 SPD 업무를 위탁했다고 인용한다.",
+   "figure": "78.3",
+   "unit": "%(응답 DPC 병원 중 SPD 위탁)",
+   "evidence_type": "사실",
+   "source_name": "キャククル(Zenken) '院内SPDと院外SPDの違いは?'",
+   "source_type": "언론",
+   "url": "https://www.shopowner-support.net/attracting_customers/medical/dispensary/in-hospital-out-of-hospital-spd/",
+   "location": "SPD 정의, 운용 패턴, FAQ",
+   "source_date": "2026-07",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "78.3%는 2차 인용(원 설문 미확인). 진료소(診療所)·클리닉 직접 언급 없음, 소규모 병원 FAQ만 있음. 尾道市立市民病院 원내형 물류관리 위탁 사양서를 사례로 소개"
+  },
+  {
+   "ref": "e32",
+   "item": "LG-13",
+   "summary": "일본 SPD 업자 비교 기사(PR 표기)는 22개사를 소개한다: DALI, エム・シー・ヘルスケア, スズケン(SSⅡ), ムトウ(MASTY), メディアスソリューション, 辻本メディカル, エア・ウォーター・メディエイチ, ティーエスアルフレッサ, 鴻池メディカル, 日本ステリ, メディセオ(ALC), F&S UNI MANAGEMENT(HOSPi 로봇 포함 종합 지원), キシヤ, プラス ロジスティクス, サクラヘルスケアサポート, メディテイク, マック, エヌジェイアイ, 石黒メディカルシステム, ソクナ, エスコム, 東邦薬品. 중소병원 대상은 辻本メディカル, 병·의원(病医院) 언급은 エヌジェイアイ뿐이고 고객 병원 수는 제시되지 않는다.",
+   "figure": "22",
+   "unit": "개사",
+   "evidence_type": "주장",
+   "source_name": "キャククル(Zenken) 'SPDサービス・SPD業者22選を比較!'",
+   "source_type": "언론",
+   "url": "https://www.shopowner-support.net/attracting_customers/medical/dispensary/spd-service/",
+   "location": "업자 목록",
+   "source_date": "2026-12",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "PR 기사. DALI는 월 1~2회 방문·연 3회 정수 재검토라고 소개"
+  },
+  {
+   "ref": "e33",
+   "item": "LG-13",
+   "summary": "일본 ASP·SaaS 협회(ASPIC) 목록의 '院内物流管理システム(SPD)' 분류에는 Mediboard(サザンウィッシュ: 의료·개호시설용 구매·재고·전자결재·계약·자산관리 통합)와 Medilia(ホスネット・ジャパン: 발주·확인·입고 중심 물품관리) 2개 서비스가 올라 있다.",
+   "figure": "2",
+   "unit": "개 서비스",
+   "evidence_type": "주장",
+   "source_name": "ASPIC 서비스 목록",
+   "source_type": "기업 자료",
+   "url": "https://www.aspicjapan.org/asu/service/list/spd",
+   "location": "목록",
+   "source_date": "2025",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "대상 시설 규모·가격 미표기"
+  },
+  {
+   "ref": "e34",
+   "item": "LG-13",
+   "summary": "쇼케이스 판매업체 블로그의 병원 소모품 구매 가이드는 진료 재료비가 매출의 15%를 넘으면 위험 신호, 적정 재고는 주간 평균 사용량의 1.5배, 품목별 거래처 2곳 이상, 약 5% 비싸도 익일 도착 보장 업체를 주력으로 두라고 권하고, 단일 업체 턴키 구매는 가격 경쟁력이 떨어진다고 쓴다.",
+   "figure": "15 / 1.5",
+   "unit": "%(매출 대비 재료비) / 배(주간 사용량)",
+   "evidence_type": "의견",
+   "source_name": "한성쇼케이스 블로그",
+   "source_type": "커뮤니티",
+   "url": "https://blog.hansungshowcase.kr/30-2026-80995239",
+   "location": "본문",
+   "source_date": "2026-02",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "홍보성 글, 작성자 경력 자가 주장"
+  },
+  {
+   "ref": "e35",
+   "item": "LG-15",
+   "summary": "Medline Kitting 도움말 문서는 맞춤 시술 트레이가 표준 키트보다 리드타임이 길고 생산이 고객별 계약에 묶이며, 가용성이 원자재와 조립 일정에 달려 있다고 적는다. 표준 키트는 중앙 관리 재고로 빨리 공급하기 쉽다고 구분한다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Medline Kitting Help Center(Zendesk) 'How are custom procedure trays different from standard kits?'",
+   "source_type": "기업 자료",
+   "url": "https://z3n-kmw-ext.zendesk.com/hc/en-us/articles/40648452236948",
+   "location": "본문",
+   "source_date": "2025-08",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "리드타임 주 수·최소 주문량 수치는 없음. Medline 내부 또는 거래처용 도움말로 보임"
+  },
+  {
+   "ref": "e36",
+   "item": "LG-15",
+   "summary": "Medline 맞춤 시술 트레이 페이지는 자사·타사 브랜드 구성품 35,000종 이상, 전 세계 9개 조립 거점에서 '하루 600,000팩을 숙련 기술자가 10단계 검사로 수작업 조립', 자체 멸균 시설, 북미 물류센터 50곳 이상·트럭 1,500대 이상, 미국 95%에 1일 배송, 팩 구성품을 실시간 조회하는 MedPack Online, 소시술 키트·비멸균 키트 제공을 내세운다.",
+   "figure": "600000 / 35000",
+   "unit": "팩/일, 구성품 종",
+   "evidence_type": "주장",
+   "source_name": "Medline Custom Procedure Trays 페이지",
+   "source_type": "기업 자료",
+   "url": "https://meddevod.wpdev.medline.com/?p=4941",
+   "location": "본문",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "도메인이 개발용(wpdev) 사이트. 1차 자료의 'medline.eu: 하루 125,000개 이상'과 수치가 다름. 리드타임·최소 주문량 미기재"
+  },
+  {
+   "ref": "e37",
+   "item": "LG-15",
+   "summary": "Cardinal Health 캐나다의 Presource 맞춤 시술 팩은 임상팀이 시설의 현재 실무와 피킹 리스트를 평가해 키트 조합을 정하고, 시설별로 만들어 바로 쓸 수 있는 상태로 배송한다고 소개한다. 여러 키트를 한 묶음으로 배송하는 PBDS 모듈, 멸균·비멸균 품목을 한 SKU로 묶는 비멸균 키트도 있다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Cardinal Health Canada Presource 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.cardinalhealth.ca/en/products/presource/",
+   "location": "본문",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "리드타임·최소 주문 미기재. 맞춤 팩 약관은 별도 문서"
+  },
+  {
+   "ref": "e38",
+   "item": "LG-15",
+   "summary": "Cardinal Health 캐나다의 맞춤 팩 견적 요청 양식은 시설 정보와 함께 '요청 구성품(브랜드, 수량, 크기)'과 '월간 맞춤 팩 물량'을 입력받는다. 최소 물량이나 리드타임은 게시되지 않았다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Cardinal Health Canada 'Request a custom procedure pack'",
+   "source_type": "기업 자료",
+   "url": "https://www.cardinalhealth.ca/en/request-a-custom-procedure-pack/",
+   "location": "양식 항목",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e39",
+   "item": "LG-15",
+   "summary": "ICIJ 의료기기 DB에는 Cardinal Health(McGaw Park, IL)의 Presource 맞춤 멸균 수술·시술 키트 리콜이 있다. 사유는 키트 안 구성품(유아 줄자, 실리콘 튜브, Triple Dye, 면장갑, 자 등)의 FD&C법 502(o) 준수를 확인할 수 없었다는 것이며, 약 190개 키트 카탈로그 번호의 최근 전 로트가 대상이고 미국 전국 유통이다.",
+   "figure": "190",
+   "unit": "개(키트 카탈로그 번호)",
+   "evidence_type": "사실",
+   "source_name": "ICIJ International Medical Devices Database",
+   "source_type": "공공·법령",
+   "url": "https://medicaldevices.icij.org/devices/usa-general-and-plastic-surgery-devices-presource-custom-sterile-surgical-and-procedure-kits",
+   "location": "기기 상세",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "리콜 날짜·대상 수량은 페이지에 표시되지 않음(FDA 원 기록 미확인)"
+  },
+  {
+   "ref": "e40",
+   "item": "LG-15",
+   "summary": "Mölnlycke ProcedurePak 맞춤 시술 팩은 시술에 필요한 일회용 제품을 한 팩에 묶고 전문가가 고객과 구성을 정한다. 같은 페이지에 준비 시간이 '절반 넘게 줄 수 있다'와 '최대 40% 줄인다'가 함께 있고, 독일 수술실 수간호사 후기로 '시술 건수 18% 증가, 전체 흐름에서 1,060시간 절감'(2010년 포스터 인용)을 싣는다.",
+   "figure": "18 / 1060",
+   "unit": "% / 시간",
+   "evidence_type": "주장",
+   "source_name": "Mölnlycke 호주 ProcedurePak 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.molnlycke.com/en-au/products/or-solutions/packs/",
+   "location": "본문",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "팩 생산량·고객 수·리드타임·최소 주문량 미기재"
+  },
+  {
+   "ref": "e41",
+   "item": "LG-15",
+   "summary": "Mölnlycke Portal 브로슈어(호주·뉴질랜드, 2025)는 팩 구매를 만들고·분석하고·변경하고·예측하는 디지털 도구로, 팩별 구성·변경 이력·통계·주문 정보 조회, 공급사·시술별 구성품 검색, 주문·배송 추적, 팩 변경 승인, 엑셀 내보내기 기능을 소개한다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Mölnlycke Portal brochure AU_002076",
+   "source_type": "기업 자료",
+   "url": "https://www.molnlycke.com/globalassets/local/anz/campaigns/ors-and-gloves/molnlycke-procedurepak-portal-brochure.pdf",
+   "location": "1~2쪽",
+   "source_date": "2025",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e42",
+   "item": "LG-15",
+   "summary": "Owens & Minor의 HALYARD 맞춤 시술 트레이(CPT)는 평가·시제품, 계약, 표준화, 구현, 배송·고객 서비스, 보고·데이터, 고객 관리, 가치 분석의 8단계로 진행하고 전담 CPT 전문팀이 지원하며, 조립은 온두라스 Villanueva 키팅 센터 한 곳에서 한다. 요청 양식은 북미 고객 전용이다.",
+   "figure": "8",
+   "unit": "단계",
+   "evidence_type": "주장",
+   "source_name": "HALYARD (Owens & Minor) Custom Procedure Trays 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.halyardhealth.com/products/custom-procedure-trays",
+   "location": "본문",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "리드타임·최소 주문·가격 미기재"
+  },
+  {
+   "ref": "e43",
+   "item": "LG-15",
+   "summary": "호기메디칼 수술 키트 페이지는 키트에 쓰는 인허가 품목이 약 7,300종이며 질환·수술별로 조합하고, 자동화 생산·청정 환경·전자선(EB) 멸균, 드레이프 자동 접기·소품 자동 포장을 한다고 소개한다. 키트 판매 경력은 20년 이상이라고 적는다.",
+   "figure": "7300",
+   "unit": "종(구성 품목)",
+   "evidence_type": "주장",
+   "source_name": "HOGY MEDICAL Surgical Kit Products(영문)",
+   "source_type": "기업 자료",
+   "url": "https://hogy.co.jp/english/product/premiumkit_kit.html",
+   "location": "본문",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "도입 시설 수, 주문 단위, 리드타임 미기재. 일본 의료인 대상 페이지"
+  },
+  {
+   "ref": "e44",
+   "item": "LG-15",
+   "summary": "호기메디칼 통합보고서 2025는 1990년대 수술 재료 일체를 한 팩에 담은 키트와 '커스텀 키트'·'풀 키트', 2000년대 키트·물류·정보를 일체화한 '오페라마스터', 2020년대 고도 수술에서 수백 점의 기구·재료 준비에 수 시간 걸리던 것을 병원·의사별 맞춤으로 갖춘 '프리미엄 키트'를 연혁으로 제시한다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "ホギメディカル レポート2025(統合報告書)",
+   "source_type": "기업 자료",
+   "url": "https://hogy.co.jp/ir/integrated_report/2025ar_j_06.pdf",
+   "location": "11쪽 '市場創造の歩み'",
+   "source_date": "2025",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "도입 시설 수·준비 시간 절감 수치 없음"
+  }
+ ],
+ "not_found": [
+  {
+   "item": "LG-02",
+   "queries": [
+    "일회용 멸균 침 포장단위 1박스 100쌈 규격 중량",
+    "acupuncture needles box of 100 carton dimensions weight Dongbang OR Seirin OR Hwato packaging specification"
+   ],
+   "note": "국내 침(동방침 등) 박스 치수·중량은 찾지 못함. 쇼핑몰(쿠팡·G마켓·11번가) 상세 페이지는 403/응답 없음으로 열지 못함"
+  },
+  {
+   "item": "LG-02",
+   "queries": [
+    "약침 바이알 포장 단위 1박스 앰플 20ml 원외탕전 공급"
+   ],
+   "note": "약침 바이알·앰플 포장 단위 자료 없음(규제 기사만 나옴)"
+  },
+  {
+   "item": "LG-02",
+   "queries": [
+    "멸균거즈 포장단위 1박스 입수 카톤 규격 중량 의원용 소독솜 알콜솜 100매",
+    "시트마스크 1매 중량 g 10매입 박스 사이즈 카톤 입수 OEM 규격",
+    "nitrile exam gloves 100 per box 10 boxes per case case dimensions inches weight lbs specification sheet",
+    "BD 주사기 3ml 포장단위 100개 박스 크기 cm 중량 kg 카톤"
+   ],
+   "note": "거즈·알코올솜 국내 박스 치수·중량, 시트마스크 카톤 규격, 장갑 케이스 치수, 주사기 박스 중량은 미확인. 식약처 품목 정보는 포장단위를 '제조원/자사 포장단위'로만 표기. 멸균 포장 키트(일회용 시술 세트) 포장 치수는 검색하지 못함(예산 소진으로 미실행)"
+  },
+  {
+   "item": "LG-13",
+   "queries": [
+    "케어캠프 구매대행 서비스 의원 개원 소모품",
+    "이지메디컴 의원급 구매대행 온라인 쇼핑몰 개원의 진료재료",
+    "의원 전용 의료소모품 구매 플랫폼 정기배송 재고관리 서비스 개원의"
+   ],
+   "note": "케어캠프·이지메디컴의 의원급 대상 서비스(조건·최소 주문·수수료)는 찾지 못함. 의원 대상 정기배송형 서비스도 미확인"
+  },
+  {
+   "item": "LG-13",
+   "queries": [
+    "SPD 院内物流管理 診療所 クリニック 向け サービス",
+    "SPD 業者 一覧 院内物流 委託 シェア 大手 エフエスユニマネジメント 日本ステリ"
+   ],
+   "note": "일본 진료소(診療所)·클리닉 대상 SPD 서비스와 사례는 찾지 못함. SPD 업자 점유율 자료 없음. 豊中市 2025 SPD 공모 사양서 PDF는 404"
+  },
+  {
+   "item": "LG-15",
+   "queries": [
+    "Mölnlycke ProcedurePak minimum order lead time customisation service",
+    "Medline custom procedure trays minimum order quantity lead time weeks new tray build",
+    "Cardinal Health Presource custom procedure kits service lead time standardization minimum annual volume",
+    "ホギメディカル プレミアムキット オペラマスター 導入施設数 キット 納期 ロット"
+   ],
+   "note": "4개 사업자 모두 최소 주문량·신규 트레이 리드타임(주 단위) 수치를 공개 페이지에 싣지 않음"
+  },
+  {
+   "item": "LG-15",
+   "queries": [
+    "시술 키트 조립 납품 의료기기 유통 국내 병원 커스텀 팩 수술 키트 멸균 키트 제조",
+    "국내 멸균 시술키트 병원 맞춤 키트 제조 납품 업체 드레싱 세트 의원 공급"
+   ],
+   "note": "국내 의료 유통사의 시술 키트 조립 납품 사례·업체는 찾지 못함(해외 시장보고서·중국 공장 목록만 나옴)"
+  },
+  {
+   "item": "RS-01",
+   "queries": [
+    "병원 물류 로봇 문헌고찰 OR 체계적 문헌고찰 자율주행 운반로봇 병원"
+   ],
+   "note": "KCI에서 병원 물류 로봇 체계적 문헌고찰은 찾지 못함(2021 국내 서술 리뷰 1편만)"
+  }
+ ],
+ "tech_cards": [],
+ "players": [
+  {
+   "name": "NTNU 기계·산업공학과(Fragapane 등)",
+   "country": "NO",
+   "category": "PC22",
+   "product": "병원 AMR 물류 사례연구",
+   "url": "https://vbn.aau.dk/ws/files/458075934/Autonomous_mobile_robots_in_hospital_logistics_31052020.pdf",
+   "medical_reference": "사례 병원 2곳(이름 미공개)",
+   "api": "",
+   "note": "Aalborg University 물류센터 공저",
+   "evidence_refs": [
+    "e5",
+    "e6"
+   ]
+  },
+  {
+   "name": "University of Brescia(Marmaglio 등)",
+   "country": "IT",
+   "category": "PC22",
+   "product": "병원·임상 자율주행 차량·드론 리뷰",
+   "url": "https://mdpi.com/2079-9292/12/23/4791",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e7"
+   ]
+  },
+  {
+   "name": "SUNY Binghamton(Babalola 등)",
+   "country": "US",
+   "category": "PC22",
+   "product": "간호사용 협동로봇 체계적 문헌고찰",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11186321/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "name": "Nanjing University of Chinese Medicine 간호대학(Song 등)",
+   "country": "CN",
+   "category": "PC22",
+   "product": "간호 로봇 스코핑 리뷰 + 업무량 조사",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12158590/",
+   "medical_reference": "중국 1,000병상 이상 3차병원 6곳 조사(2016)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "name": "Rasmussen·Schneider-Kamp·Hyrup·Godono 연구진",
+   "country": "",
+   "category": "PC22",
+   "product": "병원 로봇 장애·촉진 요인 스코핑 리뷰",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11554139/",
+   "medical_reference": "",
+   "api": "",
+   "note": "소속 기관은 열람 범위에서 확인 못 함",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "name": "Mir·Nishwa·Lee 연구진",
+   "country": "",
+   "category": "PC22",
+   "product": "의료 체화 AI 로봇 체계적 문헌고찰",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12985249/",
+   "medical_reference": "",
+   "api": "",
+   "note": "소속 미확인",
+   "evidence_refs": [
+    "e1",
+    "e2"
+   ]
+  },
+  {
+   "name": "Baykal·Çiçek·Ak·Tanrıver 연구진",
+   "country": "TR",
+   "category": "PC22",
+   "product": "임상 물류 로봇 리뷰(HIS 연동·운영 안전)",
+   "url": "https://dergipark.org.tr/en/pub/jster/article/1862265",
+   "medical_reference": "",
+   "api": "HIS 연동 논의",
+   "note": "",
+   "evidence_refs": [
+    "e3"
+   ]
+  },
+  {
+   "name": "Vera Cruz·Oliveira·Correia 연구진(ISCTE)",
+   "country": "PT",
+   "category": "PC22",
+   "product": "병원 로봇 응용 문헌 리뷰",
+   "url": "https://www.mdpi.com/2571-5577/7/6/125",
+   "medical_reference": "",
+   "api": "",
+   "note": "저장소가 iscte-iul.pt",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "name": "호남대 간호학과·조선대 의대(김선희·조용진)",
+   "country": "KR",
+   "category": "PC22",
+   "product": "의료서비스 로봇(물류·안내·약제) 동향 리뷰",
+   "url": "https://koreascience.or.kr/article/JAKO202110650791412.do",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "name": "Catholic University of the Sacred Heart(Bisogni)",
+   "country": "IT",
+   "category": "PC22",
+   "product": "병원 물류 스마트 솔루션 개념 리뷰",
+   "url": "https://www.intechopen.com/chapters/1252107",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "Omron",
+   "country": "JP",
+   "category": "PC02",
+   "product": "LD 시리즈 모바일 로봇",
+   "url": "https://www.mdpi.com/2571-5577/7/6/125",
+   "medical_reference": "",
+   "api": "",
+   "note": "리뷰에서 약 4만 유로로 근사",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "name": "Robotnik",
+   "country": "ES",
+   "category": "PC02",
+   "product": "RB-1 모바일 로봇",
+   "url": "https://www.mdpi.com/2571-5577/7/6/125",
+   "medical_reference": "",
+   "api": "",
+   "note": "리뷰에서 약 4.4만 유로로 근사",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "name": "Aethon (ST Engineering)",
+   "country": "US",
+   "category": "PC01",
+   "product": "TUG",
+   "url": "https://www.mdpi.com/2571-5577/7/6/125",
+   "medical_reference": "",
+   "api": "",
+   "note": "리뷰는 약 1.3만 유로로 근사, 협동로봇 리뷰는 TUG 동료심사 평가 연구를 찾지 못했다고 적음",
+   "evidence_refs": [
+    "e4",
+    "e9"
+   ]
+  },
+  {
+   "name": "BD (Becton Dickinson)",
+   "country": "US",
+   "category": "PC19",
+   "product": "주사기(Luer-Lok 1mL·3mL)",
+   "url": "https://www.bd.com/en-us/products-and-solutions/products/product-page.309657",
+   "medical_reference": "",
+   "api": "",
+   "note": "의료 소모품 제조사(카테고리 코드 해당 없음, PC19로 분류). 제품 페이지에 쉘프팩·케이스 수량·치수 게시",
+   "evidence_refs": [
+    "e13",
+    "e14",
+    "e15"
+   ]
+  },
+  {
+   "name": "Eastern Currents Distributing (Acufast)",
+   "country": "CA",
+   "category": "PC19",
+   "product": "Acufast 침술침",
+   "url": "https://accessgudid.nlm.nih.gov/devices/00754028830407",
+   "medical_reference": "",
+   "api": "",
+   "note": "침 유통사, GUDID 등록",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "Hwato(蘇州医療用品廠)",
+   "country": "CN",
+   "category": "PC19",
+   "product": "Hwato 침술침",
+   "url": "https://www.lhasaoms.com/hwato-singles-long-acupuncture-needles",
+   "medical_reference": "",
+   "api": "",
+   "note": "제조사명은 판매 페이지 표기 'Hwato'",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "name": "Lhasa OMS",
+   "country": "US",
+   "category": "PC19",
+   "product": "침술 용품 유통",
+   "url": "https://www.lhasaoms.com/hwato-singles-long-acupuncture-needles",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e17",
+    "e18"
+   ]
+  },
+  {
+   "name": "SEIRIN",
+   "country": "JP",
+   "category": "PC19",
+   "product": "J-Type·ProPak 침",
+   "url": "https://www.cmecorp.com/catalog/product/view/id/171320/s/lhasa-sj10-20x30-3-0-20-x-30-mm-seirin-propak-100-per-box",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "name": "CME Corp",
+   "country": "US",
+   "category": "PC19",
+   "product": "의료 장비·소모품 유통",
+   "url": "https://www.cmecorp.com/catalog/product/view/id/171320/s/lhasa-sj10-20x30-3-0-20-x-30-mm-seirin-propak-100-per-box",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "name": "AmerCareRoyal",
+   "country": "US",
+   "category": "PC19",
+   "product": "니트릴 검사용 장갑",
+   "url": "https://www.usplastic.com/catalog/item.aspx?itemid=152454",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "Nice-Pak (PDI)",
+   "country": "US",
+   "category": "PC19",
+   "product": "알코올 솜",
+   "url": "https://www.ontimesupplies.com/nice-pak-pdi-alcohol-prep-pads.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "name": "수성위생재료공업사",
+   "country": "KR",
+   "category": "PC19",
+   "product": "멸균거즈(뉴수성멸균거즈-엔)",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=202601612",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e21"
+   ]
+  },
+  {
+   "name": "태명헬스케어",
+   "country": "KR",
+   "category": "PC19",
+   "product": "멸균거즈(대영멸균거즈)",
+   "url": "https://nedrug.mfds.go.kr/pbp/CCBBB01/getItemDetail?itemSeq=200604133",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "name": "SKINFOOD",
+   "country": "KR",
+   "category": "PC26",
+   "product": "시트마스크",
+   "url": "https://www.weee.com/zh/product/SKINFOOD-Shine-Muscat-Cica-Mask-Sheet-10ea/3009536",
+   "medical_reference": "",
+   "api": "",
+   "note": "화장품 제조사(코드 해당 없음)",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "name": "케어캠프",
+   "country": "KR",
+   "category": "PC19",
+   "product": "병원 GPO(구매대행·창고·재고관리·원내 공급)",
+   "url": "https://news.bizwatch.co.kr/article/healthcare/2026/09/08/0005",
+   "medical_reference": "건국대병원·경희의료원·삼성서울병원·영남대의료원·인하대병원 등 30곳 이상(2026-09 보도, 운영 중)",
+   "api": "",
+   "note": "지오영 계열, 김포 물류센터",
+   "evidence_refs": [
+    "e24"
+   ]
+  },
+  {
+   "name": "지오영",
+   "country": "KR",
+   "category": "PC19",
+   "product": "의약품 유통(케어캠프 모회사 그룹)",
+   "url": "https://news.bizwatch.co.kr/article/healthcare/2026/09/08/0005",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e24"
+   ]
+  },
+  {
+   "name": "이지메디컴",
+   "country": "KR",
+   "category": "PC19",
+   "product": "병원 구매대행, 의료 B2B e-Commerce·SCM",
+   "url": "https://m.dailypharm.com/user/news/262412",
+   "medical_reference": "일산 동국대병원 위탁구매 추진(2005), 현재 상태 불명",
+   "api": "Mdvan 시스템(2005 보도)",
+   "note": "",
+   "evidence_refs": [
+    "e25",
+    "e26"
+   ]
+  },
+  {
+   "name": "바로팜",
+   "country": "KR",
+   "category": "PC19",
+   "product": "병의원 전용 주문 플랫폼 바로MD",
+   "url": "https://m.dailypharm.com/user/news/343534",
+   "medical_reference": "",
+   "api": "",
+   "note": "2026-10 출시, 요양기관 등록 병의원 대상",
+   "evidence_refs": [
+    "e27"
+   ]
+  },
+  {
+   "name": "플라이닥터(FlyDoctor Solution)",
+   "country": "KR",
+   "category": "PC16",
+   "product": "의약품·소모품 재고관리 플랫폼",
+   "url": "https://www.medifonews.com/news/article.html?no=207548",
+   "medical_reference": "",
+   "api": "구매 연동 자동 입고(기사 표현)",
+   "note": "미용성형레이저학회 부스 시연",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "name": "플랜닥스",
+   "country": "KR",
+   "category": "PC19",
+   "product": "미용 병원 대상 B2B 의료 유통 플랫폼",
+   "url": "https://www.jobplanet.co.kr/contents/news-7991",
+   "medical_reference": "",
+   "api": "",
+   "note": "재고 알림·자동 주문(소개 문구)",
+   "evidence_refs": [
+    "e29"
+   ]
+  },
+  {
+   "name": "메디굿파트너스",
+   "country": "KR",
+   "category": "PC19",
+   "product": "진료재료 구매대행·통합물류·재고관리",
+   "url": "https://thevc.kr/medigoodpartners/products",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "name": "DALI株式会社",
+   "country": "JP",
+   "category": "PC19",
+   "product": "SPD 운영 지원·재료비 컨설팅(물품 판매 없음)",
+   "url": "https://www.shopowner-support.net/attracting_customers/medical/dispensary/spd-service/",
+   "medical_reference": "",
+   "api": "",
+   "note": "PR 비교기사 22選에 수록",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "エム・シー・ヘルスケア",
+   "country": "JP",
+   "category": "PC19",
+   "product": "원외 공급센터형 SPD",
+   "url": "https://www.shopowner-support.net/attracting_customers/medical/dispensary/spd-service/",
+   "medical_reference": "",
+   "api": "",
+   "note": "PR 비교기사 22選에 수록",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "スズケン",
+   "country": "JP",
+   "category": "PC19",
+   "product": "의약품·재료 SPD(SSⅡ)",
+   "url": "https://www.shopowner-support.net/attracting_customers/medical/dispensary/spd-service/",
+   "medical_reference": "",
+   "api": "",
+   "note": "PR 비교기사 22選에 수록",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "ムトウ",
+   "country": "JP",
+   "category": "PC19",
+   "product": "전국 SPD·수술실·중앙재료 지원(MASTY)",
+   "url": "https://www.shopowner-support.net/attracting_customers/medical/dispensary/spd-service/",
+   "medical_reference": "",
+   "api": "",
+   "note": "PR 비교기사 22選에 수록",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "メディアスソリューション",
+   "country": "JP",
+   "category": "PC19",
+   "product": "SPD·가격 벤치마크(メッカル分析)",
+   "url": "https://www.shopowner-support.net/attracting_customers/medical/dispensary/spd-service/",
+   "medical_reference": "",
+   "api": "",
+   "note": "PR 비교기사 22選에 수록",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "辻本メディカル",
+   "country": "JP",
+   "category": "PC19",
+   "product": "중소병원 대상 원외 SPD·위탁재고",
+   "url": "https://www.shopowner-support.net/attracting_customers/medical/dispensary/spd-service/",
+   "medical_reference": "",
+   "api": "",
+   "note": "PR 비교기사 22選에 수록",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "エア・ウォーター・メディエイチ",
+   "country": "JP",
+   "category": "PC19",
+   "product": "SPD·구매 지원·멸균",
+   "url": "https://www.shopowner-support.net/attracting_customers/medical/dispensary/spd-service/",
+   "medical_reference": "",
+   "api": "",
+   "note": "PR 비교기사 22選에 수록",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "ティーエスアルフレッサ",
+   "country": "JP",
+   "category": "PC19",
+   "product": "주고쿠 지역 SPD",
+   "url": "https://www.shopowner-support.net/attracting_customers/medical/dispensary/spd-service/",
+   "medical_reference": "",
+   "api": "",
+   "note": "PR 비교기사 22選에 수록",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "鴻池メディカル",
+   "country": "JP",
+   "category": "PC19",
+   "product": "SPD·멸균 일체, GS1 추적",
+   "url": "https://www.shopowner-support.net/attracting_customers/medical/dispensary/spd-service/",
+   "medical_reference": "",
+   "api": "",
+   "note": "PR 비교기사 22選에 수록",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "日本ステリ",
+   "country": "JP",
+   "category": "PC19",
+   "product": "멸균·원외 SPD",
+   "url": "https://www.shopowner-support.net/attracting_customers/medical/dispensary/spd-service/",
+   "medical_reference": "",
+   "api": "",
+   "note": "PR 비교기사 22選에 수록",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "メディセオ",
+   "country": "JP",
+   "category": "PC19",
+   "product": "의약품 SPD(ALC 센터)",
+   "url": "https://www.shopowner-support.net/attracting_customers/medical/dispensary/spd-service/",
+   "medical_reference": "",
+   "api": "",
+   "note": "PR 비교기사 22選에 수록",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "エフエスユニマネジメント(F&S UNI MANAGEMENT)",
+   "country": "JP",
+   "category": "PC19",
+   "product": "재료·약품·멸균·ME·린넨 종합 지원, HOSPi 로봇",
+   "url": "https://www.shopowner-support.net/attracting_customers/medical/dispensary/spd-service/",
+   "medical_reference": "",
+   "api": "",
+   "note": "PR 비교기사 22選에 수록",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "キシヤ",
+   "country": "JP",
+   "category": "PC19",
+   "product": "규슈 지역 SPD",
+   "url": "https://www.shopowner-support.net/attracting_customers/medical/dispensary/spd-service/",
+   "medical_reference": "",
+   "api": "",
+   "note": "PR 비교기사 22選에 수록",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "プラス カーゴサービス(プラス ロジスティクス)",
+   "country": "JP",
+   "category": "PC19",
+   "product": "물류 주도 SPD",
+   "url": "https://www.shopowner-support.net/attracting_customers/medical/dispensary/spd-service/",
+   "medical_reference": "",
+   "api": "",
+   "note": "PR 비교기사 22選에 수록",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "サクラヘルスケアサポート",
+   "country": "JP",
+   "category": "PC19",
+   "product": "SPD·세척·멸균·내시경 세척",
+   "url": "https://www.shopowner-support.net/attracting_customers/medical/dispensary/spd-service/",
+   "medical_reference": "",
+   "api": "",
+   "note": "PR 비교기사 22選에 수록",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "メディテイク",
+   "country": "JP",
+   "category": "PC19",
+   "product": "원외 창고 SPD",
+   "url": "https://www.shopowner-support.net/attracting_customers/medical/dispensary/spd-service/",
+   "medical_reference": "",
+   "api": "",
+   "note": "PR 비교기사 22選에 수록",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "マック",
+   "country": "JP",
+   "category": "PC19",
+   "product": "단계별 SPD 도입 지원",
+   "url": "https://www.shopowner-support.net/attracting_customers/medical/dispensary/spd-service/",
+   "medical_reference": "",
+   "api": "",
+   "note": "PR 비교기사 22選에 수록",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "エヌジェイアイ",
+   "country": "JP",
+   "category": "PC19",
+   "product": "공급·SPD 일체(病医院 언급)",
+   "url": "https://www.shopowner-support.net/attracting_customers/medical/dispensary/spd-service/",
+   "medical_reference": "",
+   "api": "",
+   "note": "PR 비교기사 22選에 수록",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "石黒メディカルシステム",
+   "country": "JP",
+   "category": "PC19",
+   "product": "맞춤 SPD 위탁·클라우드 재료관리",
+   "url": "https://www.shopowner-support.net/attracting_customers/medical/dispensary/spd-service/",
+   "medical_reference": "",
+   "api": "",
+   "note": "PR 비교기사 22選에 수록",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "ソクナ",
+   "country": "JP",
+   "category": "PC19",
+   "product": "약제·재료 SPD·원내 보조업무",
+   "url": "https://www.shopowner-support.net/attracting_customers/medical/dispensary/spd-service/",
+   "medical_reference": "",
+   "api": "",
+   "note": "PR 비교기사 22選에 수록",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "エスコム",
+   "country": "JP",
+   "category": "PC19",
+   "product": "재료·정보 통합 관리",
+   "url": "https://www.shopowner-support.net/attracting_customers/medical/dispensary/spd-service/",
+   "medical_reference": "",
+   "api": "",
+   "note": "PR 비교기사 22選에 수록",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "東邦薬品",
+   "country": "JP",
+   "category": "PC19",
+   "product": "의약품·재료 유통·SPD 구축 지원",
+   "url": "https://www.shopowner-support.net/attracting_customers/medical/dispensary/spd-service/",
+   "medical_reference": "",
+   "api": "",
+   "note": "PR 비교기사 22選에 수록",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "システムアーツ(Mr.SPD)",
+   "country": "JP",
+   "category": "PC16",
+   "product": "SPD 시스템 Mr.SPD",
+   "url": "https://www.shopowner-support.net/attracting_customers/medical/dispensary/in-hospital-out-of-hospital-spd/",
+   "medical_reference": "",
+   "api": "",
+   "note": "관련 기사 제목에서만 확인",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "name": "ゼロシステム(ZERO Supply)",
+   "country": "JP",
+   "category": "PC16",
+   "product": "SPD 시스템 ZERO Supply",
+   "url": "https://www.shopowner-support.net/attracting_customers/medical/dispensary/in-hospital-out-of-hospital-spd/",
+   "medical_reference": "",
+   "api": "",
+   "note": "관련 기사 제목에서만 확인",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "name": "サザンウィッシュ(Mediboard)",
+   "country": "JP",
+   "category": "PC16",
+   "product": "의료·개호시설 구매·재고 통합 플랫폼",
+   "url": "https://www.aspicjapan.org/asu/service/list/spd",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "ホスネット・ジャパン(Medilia)",
+   "country": "JP",
+   "category": "PC16",
+   "product": "물품관리 시스템",
+   "url": "https://www.aspicjapan.org/asu/service/list/spd",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "한성쇼케이스",
+   "country": "KR",
+   "category": "PC08",
+   "product": "쇼케이스 판매(병원 소모품 구매 가이드 블로그 운영)",
+   "url": "https://blog.hansungshowcase.kr/30-2026-80995239",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e34"
+   ]
+  },
+  {
+   "name": "Medline",
+   "country": "US",
+   "category": "PC19",
+   "product": "맞춤 시술 트레이·표준 키트·MedPack Online",
+   "url": "https://meddevod.wpdev.medline.com/?p=4941",
+   "medical_reference": "",
+   "api": "MedPack Online(팩 구성 실시간 조회)",
+   "note": "리드타임·최소주문 미공개",
+   "evidence_refs": [
+    "e35",
+    "e36"
+   ]
+  },
+  {
+   "name": "Cardinal Health",
+   "country": "US",
+   "category": "PC19",
+   "product": "Presource 맞춤 시술 팩·PBDS",
+   "url": "https://www.cardinalhealth.ca/en/products/presource/",
+   "medical_reference": "",
+   "api": "",
+   "note": "Presource 키트 리콜 기록(ICIJ DB)",
+   "evidence_refs": [
+    "e37",
+    "e38",
+    "e39"
+   ]
+  },
+  {
+   "name": "Mölnlycke Health Care",
+   "country": "SE",
+   "category": "PC19",
+   "product": "ProcedurePak 맞춤 시술 팩, Mölnlycke Portal",
+   "url": "https://www.molnlycke.com/en-au/products/or-solutions/packs/",
+   "medical_reference": "독일 수술실 후기(기관명 미기재)",
+   "api": "Mölnlycke Portal(주문 추적·엑셀 내보내기)",
+   "note": "",
+   "evidence_refs": [
+    "e40",
+    "e41"
+   ]
+  },
+  {
+   "name": "Owens & Minor (HALYARD)",
+   "country": "US",
+   "category": "PC19",
+   "product": "HALYARD 맞춤 시술 트레이",
+   "url": "https://www.halyardhealth.com/products/custom-procedure-trays",
+   "medical_reference": "",
+   "api": "",
+   "note": "온두라스 Villanueva 키팅 센터",
+   "evidence_refs": [
+    "e42"
+   ]
+  },
+  {
+   "name": "호기메디칼(HOGY MEDICAL)",
+   "country": "JP",
+   "category": "PC19",
+   "product": "수술 키트·프리미엄 키트·오페라마스터",
+   "url": "https://hogy.co.jp/english/product/premiumkit_kit.html",
+   "medical_reference": "",
+   "api": "오페라마스터(키트·물류·정보 일체 시스템)",
+   "note": "",
+   "evidence_refs": [
+    "e43",
+    "e44"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "RS-01",
+   "where": "사례 병원(논문에 기관명 미기재, 저자 소속 노르웨이 NTNU)",
+   "what": "AMR 멸균 기구 왜건 순환 운반(태블릿 요청·추적, 문·승강기 이용)",
+   "period": "2020년 이전~",
+   "status": "불명",
+   "detail": "5개 층 10개 스테이션, 하루 약 60개 왜건 배송, 정규직 1명 대체(2020 논문 기준)",
+   "evidence_refs": [
+    "e5"
+   ]
+  },
+  {
+   "item": "RS-01",
+   "where": "사례 병원(논문에 기관명 미기재)",
+   "what": "잠금 서랍 AMR로 지하 약제부→병동 맞춤 항암제 운반",
+   "period": "2020년 이전~",
+   "status": "불명",
+   "detail": "초기 투자를 1년 안에 회수했다고 기술(2020 논문)",
+   "evidence_refs": [
+    "e5"
+   ]
+  },
+  {
+   "item": "RS-01",
+   "where": "중국 1,000병상 이상 공공 3차병원 6곳(동·중·서부)",
+   "what": "간호 업무량 24시간 직접 관찰 조사(로봇 대체 잠재력 추정용)",
+   "period": "2016-01~2016-12 조사",
+   "status": "불명",
+   "detail": "병동 72개, 환자 7,073명. 약품·물품 배송 업무는 환자당 24시간 평균 1.90분",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "item": "LG-13",
+   "where": "건국대병원·경희의료원·삼성서울병원·영남대의료원·인하대병원 등 대형 병원 30곳 이상(한국)",
+   "what": "케어캠프 GPO(진료재료·의료기기·시약 구매, 창고·재고 관리, 원내 공급)",
+   "period": "~2026-09 보도 시점",
+   "status": "운영 중",
+   "detail": "취급 품목 8만여 종, 2026 상반기 매출 7,291억원",
+   "evidence_refs": [
+    "e24"
+   ]
+  },
+  {
+   "item": "LG-13",
+   "where": "일산 동국대병원(한국)",
+   "what": "이지메디컴 위탁구매(의료장비 제외 전 품목), 직원 상주·Mdvan 시스템",
+   "period": "2005-06 계약 추진",
+   "status": "불명",
+   "detail": "인건비 절감·업무 효율화 목적, 계약 조건 미공개",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "item": "LG-13",
+   "where": "尾道市立市民病院(일본)",
+   "what": "원내형 물류관리(SPD) 업무위탁 사양서",
+   "period": "",
+   "status": "불명",
+   "detail": "SPD 해설 기사가 위탁 사양서 PDF를 사례로 소개(사양서 원문 미열람)",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "item": "LG-15",
+   "where": "독일 한 병원 수술실(기관명 미기재)",
+   "what": "Mölnlycke ProcedurePak 맞춤 시술 팩",
+   "period": "2010년 포스터 인용",
+   "status": "불명",
+   "detail": "수간호사 후기: 시술 건수 18% 증가, 전체 흐름 1,060시간 절감(제조사 페이지 게재)",
+   "evidence_refs": [
+    "e40"
+   ]
+  },
+  {
+   "item": "LG-15",
+   "where": "미국 전국(캘리포니아·플로리다·일리노이 등)",
+   "what": "Cardinal Health Presource 맞춤 멸균 키트 리콜",
+   "period": "날짜 미표시",
+   "status": "불명",
+   "detail": "약 190개 키트 카탈로그 번호의 최근 전 로트, 구성품 502(o) 준수 미확인 사유",
+   "evidence_refs": [
+    "e39"
+   ]
+  }
+ ],
+ "collection_notes": [
+  "WebSearch 22회 예산을 모두 사용함(RS-01 3, LG-02 8, LG-13 5, LG-15 6). 이후는 WebFetch로만 진행.",
+  "RS-01: 병원 물류·배송 로봇만 다룬 PRISMA형 체계적 문헌고찰은 Baykal 2026(JSTER)이 유일하게 확인됐고 포함 문헌 수가 공개되지 않음. 나머지는 의료 로봇 전반 리뷰 속 물류 하위 집합(Mir 2026 3편, Babalola 2024 23편 서비스·물류 범주, Rasmussen 2024 약 4편, Marmaglio 2023 4~6%)이다. 리뷰들 대부분이 대상 병원 병상 수를 보고하지 않으며, 병상 수가 나온 것은 Song 2025의 조사 단계(1,000병상 이상)뿐이다.",
+  "RS-01: Babalola 2024는 TUG·Moxi의 효과를 평가한 동료심사 연구를 찾지 못했다고 적었으나, Vera Cruz 2024는 St. Olav's 병원 사례를 서술로만 언급한다. 리뷰 간 TUG 가격 근사치(약 1.3만 유로)는 1차 수집의 구매가(10만 달러대)와 크게 어긋난다.",
+  "RS-01 추가로 열어볼 만한 리뷰: MDPI Robotics 14(12):179(2025, 병원 내 환자 이송 로봇 리뷰), BMC Nursing 2023 간호 보조 로봇 리뷰(PMC10024291), Springer s41315-024-00324-3(로그인 리다이렉트로 못 엶), arXiv 2505.20503(이동 서비스 로봇 체화 AI 리뷰), International Journal of Social Robotics s12369-025-01299-2(병원 사회적 로봇 리뷰).",
+  "LG-02: 국내 쇼핑몰은 열리지 않았다. 검색 요약에는 '동방침 0.25×40mm 1Box(1000pcs) 스프링쌈지', 'KM침 0.20×30mm 3000쌈(30,000개입)'(1쌈=10개로 읽힘)이 보였으나 어느 URL의 내용인지 특정할 수 없어 근거로 넣지 않았다.",
+  "LG-02: BD 제품 페이지는 쉘프팩·케이스 수량과 치수를 주지만 중량은 없다. 같은 3mL라도 니들 일체형(309581) 박스 17×21×18.8cm, 단품(309657) 박스 17.3×30×19cm로 쉘프팩 수량(100 vs 200)과 치수가 다르다.",
+  "LG-02: Seirin ProPak 판매 페이지가 블리스터당 침 수를 5개와 10개로 다르게 적는다. Hwato 판매 페이지는 가격 단위 표기가 모호하다.",
+  "LG-13: 이지메디컴 관련 검색 요약(울산대병원 진료재료 구매대행 수주, 강원도재활병원 위생치료재료 127종 입찰로 구매예산 28% 절감, 서울아산병원 전환 초기 시스템 문제)은 메디칼타임즈 기사(ID 1128472, 1117249, 1105172, 1111258 등)에서 나온 것으로 보이나 메디칼타임즈가 503을 반환해 URL과 내용을 짝지을 수 없어 근거로 넣지 않았다.",
+  "LG-13: 열지 못한 사이트: carecamp.com(403), jasoseol.com(403), kukinews.com(403), jobplanet.co.kr(403), thevc.kr(403), medicaltimes.com(503), cdn.hpnonline.com(호스트 해석 실패: 세션 네트워크 허용 목록 밖일 수 있음).",
+  "LG-13: 일본 SPD 자료는 대부분 병원(특히 DPC 병원) 대상이고 진료소 대상 SPD 서비스는 확인하지 못했다. キャククル 기사는 PR 매체다. 78.3% 위탁률은 2023년 DPC 병원 설문의 2차 인용이라 원 설문을 찾아볼 만하다.",
+  "LG-13: 국내 의원급에서는 GPO형 구매대행보다 온라인 주문 플랫폼(바로MD), 미용 병원 대상 B2B 유통(플랜닥스), 재고관리 SaaS(플라이닥터) 형태가 보였다. 정기배송형 의원 서비스는 확인되지 않았다.",
+  "LG-15: Medline 일일 생산량이 출처마다 다르다: medline.eu(1차) '하루 125,000개 이상 맞춤 트레이', 미국 페이지(wpdev 도메인) '하루 600,000팩, 9개 조립 거점'. 정의(트레이 vs 팩 전체) 차이 여부는 미확인.",
+  "LG-15: Mölnlycke 한 페이지 안에서 준비 시간 단축이 '절반 이상'과 '최대 40%'로 다르게 적혀 있다.",
+  "LG-15: Cardinal Health 견적 양식은 물량을 '월간 맞춤 팩 물량'으로 받는다. 최소 물량은 공개되지 않았고 별도 'Custom Packs Terms and Conditions' 문서에 있을 수 있다.",
+  "LG-15 추가 출처 후보: 일본 후생노동성 회수(リコール) 공지의 키트 품목·출하 수량(kaisyuu2021-2-10245, kaisyuu2023-2-11319), FDA 리콜 DB(res.cfm?id=103974 등)의 Presource 키트 리콜 원기록, AORN Outpatient Surgery 'A review of procedure packs'(2003, 403으로 못 엶)."
+ ]
+}

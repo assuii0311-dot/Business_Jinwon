@@ -1,0 +1,3729 @@
+{
+ "batch": "C8",
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "RS-11",
+   "summary": "AW 2027(스마트팩토리+오토메이션월드) 공식 홈페이지는 2027년 3월 3~5일 코엑스 전관(A,B,C,D홀), 로비, The PLATZ, 그랜드볼룸 개최를 안내하고, 'AW 2027 참가기업 리스트' PDF와 '참가기업 디렉토리'(/company-directories) 링크를 게시함.",
+   "figure": "2027-03-03~05",
+   "unit": "개최일",
+   "evidence_type": "사실",
+   "source_name": "AW 2027 공식 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.automationworld.co.kr",
+   "location": "메인 페이지 일정 배너·참관 메뉴",
+   "source_date": "2026-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "디렉토리 페이지(/company-directories)는 동적 로딩이라 WebFetch로 목록이 보이지 않음. 2026 개요의 EXHIBITORS 0 등은 빈 자리표시자로 보임"
+  },
+  {
+   "ref": "e2",
+   "item": "RS-11",
+   "summary": "AW 2027 참가기업 리스트 PDF는 aimex 117개사, Korea Vision Show 108개사, Smart Factory Expo/Smart Logistics Zone 152개사, AI 팩토리 특별관 36개사를 부스번호·품목(대분류/중분류)과 함께 공개함(합계 413개 항목).",
+   "figure": "117; 108; 152; 36",
+   "unit": "개사(전시관별 게재 수)",
+   "evidence_type": "사실",
+   "source_name": "AW 2027 참가기업 리스트(코엑스 EMS 게시 PDF)",
+   "source_type": "기업 자료",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "location": "PDF 1쪽(세로 긴 이미지형) 전시관별 표",
+   "source_date": "2026-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "PDF가 이미지형이라 렌더링해 육안으로 읽음. PDF 메타데이터 생성일 2026-12-01. 개최 전 명단이라 변동 가능"
+  },
+  {
+   "ref": "e3",
+   "item": "RS-11",
+   "summary": "KOREA MAT 공식 홈페이지는 다음 전시를 2027년 4월 20일(화)~23일(금) KINTEX로 안내하고, '참가업체 검색' 페이지에 '2026년 참가업체 리스트' 제목과 'COMING SOON'만 표시함. 검색 필터에 AGV·AMR, 피킹·핸들링 로봇, 컨베이어 & 소터, 반송로봇 등 품목 분류가 있음.",
+   "figure": "2027-04-20~23",
+   "unit": "개최일",
+   "evidence_type": "사실",
+   "source_name": "KOREA MAT 공식 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.koreamat.org/kor/about/company_search.asp",
+   "location": "참가업체 검색 페이지; 메인 페이지 일정 배너",
+   "source_date": "2026-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "운영사 표기 (주)케이와이엑스포(KY EXPOSITION). 2026 브로슈어 PDF 링크(/data/KOREAMAT2026_Brochure(kor).pdf) 있음"
+  },
+  {
+   "ref": "e4",
+   "item": "RS-11",
+   "summary": "한국통합물류협회 KOREA MAT 소개 페이지는 2026년 제17회 결과를 30개국 1,455개사(국내 895/해외 560), 4,926부스, 62개국 63,368명 방문, 전시면적 95,922㎡로 게시하고, 2027년 4월 20~23일 일산 킨텍스 제1전시장 개최, 주최 한국통합물류협회·경연전람, 후원 국토교통부로 안내함.",
+   "figure": "1455; 4926; 63368; 95922",
+   "unit": "개사; 부스; 명; ㎡ (2026년)",
+   "evidence_type": "주장",
+   "source_name": "한국통합물류협회",
+   "source_type": "공공·법령",
+   "url": "https://www.koila.or.kr/contents.php?con_id=busi02_k-mat",
+   "location": "2026 Show Report 섹션",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "주최 측 집계. source_type은 협회 자료"
+  },
+  {
+   "ref": "e5",
+   "item": "RS-11",
+   "summary": "ProMat 2027은 2027년 4월 19~21일 시카고 McCormick Place에서 MHI 주최로 열리며, 홈페이지는 'more than 1,250 exhibits'라고 소개하고 'Exhibitor Directory'(/directory) 링크를 게시함.",
+   "figure": "2027-04-19~21; 1250",
+   "unit": "개최일; exhibits(이상)",
+   "evidence_type": "주장",
+   "source_name": "ProMat 공식 홈페이지(MHI)",
+   "source_type": "기업 자료",
+   "url": "https://www.promatshow.com",
+   "location": "메인 페이지 Attend/Exhibit 메뉴",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "1,250은 exhibits 수로 표기되어 출품사 수와 다를 수 있음"
+  },
+  {
+   "ref": "e6",
+   "item": "RS-11",
+   "summary": "MODEX 공식 홈페이지는 'MODEX 2028' 제목만 표시하고 일정·장소·출품사 목록은 WebFetch로 읽히지 않음.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "MODEX 공식 홈페이지(MHI)",
+   "source_type": "기업 자료",
+   "url": "https://www.modexshow.com",
+   "location": "메인 페이지",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "동적 로딩 페이지. MODEX 2026(애틀랜타) 실제 일정은 이 페이지에서 확인하지 못함"
+  },
+  {
+   "ref": "e7",
+   "item": "RS-11",
+   "summary": "LogiMAT 독일어 공식 홈페이지는 LogiMAT 2027을 2027년 3월 16~18일(9~17시) Messe Stuttgart 개최로 안내하고, 'Ausstellerliste' 링크를 게시하며 EUROEXPO와 Messe Stuttgart의 협력 연장을 언급함.",
+   "figure": "2027-03-16~18",
+   "unit": "개최일",
+   "evidence_type": "사실",
+   "source_name": "LogiMAT 공식 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.logimat-messe.de/de",
+   "location": "메인 페이지",
+   "source_date": "2026-12",
+   "lang": "de",
+   "source_check": "원문 확인",
+   "note": "출품사 목록 URL: https://www.logimat-messe.de/de/die-messe/ausstellerliste_offline (경로명에 offline 포함). 영어 페이지는 503"
+  },
+  {
+   "ref": "e8",
+   "item": "RS-11",
+   "summary": "MEDICA 공식 홈페이지는 MEDICA 2027을 2027년 11월 15~18일 뒤셀도르프 개최로 안내하고, 'All Exhibitors & Products 2026'·'Exhibitor index' 검색 페이지(/vis/v1/en/search)를 공개함. 운영사 표기는 Messe Düsseldorf GmbH.",
+   "figure": "2027-11-15~18",
+   "unit": "개최일",
+   "evidence_type": "사실",
+   "source_name": "MEDICA 공식 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.medica-tradefair.com",
+   "location": "메인 페이지, 푸터",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "2026 일정은 'THIS WAS MEDICA 2026'만 표시. 출품사 검색 https://www.medica-tradefair.com/vis/v1/en/search?f_type=profile&_query="
+  },
+  {
+   "ref": "e9",
+   "item": "RS-11",
+   "summary": "automatica 공식 홈페이지는 다음 전시를 2027년 6월 22~25일 뮌헨 개최로 안내하고 'Exhibitor directory'(/en/trade-fair/exhibitor-directory/) 링크를 게시함. 저작권 표기는 Messe München GmbH.",
+   "figure": "2027-06-22~25",
+   "unit": "개최일",
+   "evidence_type": "사실",
+   "source_name": "automatica 공식 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://automatica-munich.com/en/",
+   "location": "메인 페이지, 내비게이션·푸터",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "출품사 수 미표기"
+  },
+  {
+   "ref": "e10",
+   "item": "RS-11",
+   "summary": "CMEF 공식 홈페이지는 주최를 国药励展展览有限责任公司(Reed Sinopharm)로 표기하고 展商名录 페이지(exhibitorlist)를 공개하며, 업종 필터에 '医院建设及后勤'(병원 건설·후방지원)이 있고 전시 회차 필터 첫 항목이 제94회 추계전임.",
+   "figure": "94",
+   "unit": "회(추계전 회차)",
+   "evidence_type": "사실",
+   "source_name": "CMEF 공식 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.cmef.com.cn/exhibitorlist?type=1&cid=18",
+   "location": "展商名录 페이지 필터",
+   "source_date": "2026-12",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "목록이 템플릿 자리표시자로만 읽혀 회사명은 못 봄. 2027 춘계 일정은 이 페이지에 없음"
+  },
+  {
+   "ref": "e11",
+   "item": "RS-11",
+   "summary": "코엑스 전시 일정 페이지는 '제42회 국제 의료기기 및 병원설비 전시회'(KIMES)를 2027년 3월 18~21일 코엑스 전관 개최로, 주최를 한국이앤엑스·한국의료기기협동조합·한국의료기기산업협회로 게시함.",
+   "figure": "2027-03-18~21",
+   "unit": "개최일",
+   "evidence_type": "사실",
+   "source_name": "코엑스(COEX) 전시 일정",
+   "source_type": "기업 자료",
+   "url": "https://www.coex.co.kr/exhibitions/%EC%A0%9C42%ED%9A%8C-%EA%B5%AD%EC%A0%9C-%EC%9D%98%EB%A3%8C%EA%B8%B0%EA%B8%B0-%EB%B0%8F-%EB%B3%91%EC%9B%90%EC%84%A4%EB%B9%84-%EC%A0%84%EC%8B%9C%ED%9A%8C/",
+   "location": "전시 상세",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "KIMES 공식 사이트(kimes.kr)는 동적 페이지라 내용이 읽히지 않음. 검색 요약상 규모는 출처마다 다름(전시면적 22,782㎡, 약 1,200개사 등, exposale·jufair)"
+  },
+  {
+   "ref": "e12",
+   "item": "RS-11",
+   "summary": "K-HOSPITAL FAIR(KHF) 2027은 2027년 8월 24~26일 코엑스 개최로 전시 일정 사이트(showsbee)에 게재되어 있으나 같은 사이트 다른 페이지는 TBD로 표시함. 주최 대한병원협회, 주관 메쎄이상, 공식 사이트 khospital.org로 검색됨. 2026년 예상 출품사 159개로 집계된 자료가 있음.",
+   "figure": "2027-08-24~26; 159",
+   "unit": "개최일; 개사(2026 예상)",
+   "evidence_type": "주장",
+   "source_name": "Showsbee 전시 일정 DB",
+   "source_type": "업계 보고서",
+   "url": "https://www.showsbee.com/fairs/103835-K-Hospital-Fair-2027.html",
+   "location": "전시 상세",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "공식 사이트 khospital.org는 제목('KHF - 국내 최대 디지털 헬스케어 박람회 & 서밋')만 읽힘. 일정 미확정 가능. 참가업체 목록 공개 여부 미확인"
+  },
+  {
+   "ref": "e13",
+   "item": "RS-11",
+   "summary": "2026 로보월드는 11월 4~7일 일산 킨텍스에서 17개국 390개사 1,150부스 규모로 열릴 예정이라고 보도됨. 전년은 13개국 365개사. 전시 분야에 자율주행 물류로봇(AGV·AMR), 전문·개인 서비스 로봇이 포함되고 특별관 6개(휴머노이드, 푸드테크, 헬스케어 등)를 운영.",
+   "figure": "390; 1150; 17",
+   "unit": "개사; 부스; 개국(2026 예정)",
+   "evidence_type": "주장",
+   "source_name": "산업일보(kidd)",
+   "source_type": "언론",
+   "url": "https://kidd.co.kr/news/247753",
+   "location": "기사 본문(2026-10-16)",
+   "source_date": "2026-10",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "기사 내 IFR 인용: 2024년 운송·물류 로봇 10만2,900대 판매(14% 증가)"
+  },
+  {
+   "ref": "e14",
+   "item": "RS-11",
+   "summary": "2026 로보월드 개막 시점 산업통상부 보도자료는 402개 기업(1,198부스) 참가로 역대 최대 규모라고 밝힌 것으로 검색됨. 공동주관은 한국AI·로봇산업협회, 한국로봇산업진흥원, 제어·로봇·시스템학회, 장소는 킨텍스 1전시장 3~5홀.",
+   "figure": "402; 1198",
+   "unit": "개사; 부스(2026 개막 발표)",
+   "evidence_type": "주장",
+   "source_name": "산업통상부 보도자료(검색 결과)",
+   "source_type": "공공·법령",
+   "url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/199b5796298c13a9c9c7011389030913/9a9db098b587ee18b321c826f3707a49",
+   "location": "보도자료 첨부",
+   "source_date": "2026-11",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "사전 발표(390개사·1,150부스)와 수치가 다름. 로보월드 공식 사이트(robotworld.or.kr)는 503·빈 페이지로 열리지 않음. 검색 요약에서 수치와 URL의 대응이 확실하지 않음"
+  },
+  {
+   "ref": "e15",
+   "item": "RS-11",
+   "summary": "2026 로보월드 부대행사 기사: 11월 4일 제조 AX 세션에 퀄컴코리아, DN솔루션즈, 레인보우로보틱스, 어드밴텍, 브릴스, 11월 5일 휴머노이드 세션에 엔비디아, 로보티즈, 에이로봇, 모빌리티 트랙에 현대자동차, 카카오모빌리티가 참여한다고 보도됨.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "산업일보(kidd)",
+   "source_type": "언론",
+   "url": "https://kidd.co.kr/news/247876",
+   "location": "기사 본문(2026-10-26)",
+   "source_date": "2026-10",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "돌봄로봇 사용성 심포지엄(11/5~6) 언급"
+  },
+  {
+   "ref": "e16",
+   "item": "PL-15",
+   "summary": "캐파(CAPA)는 제조가 필요한 고객사와 공장을 연결하는 온라인 제조 플랫폼으로, CNC 가공·3D프린팅·판금·사출 견적, 제품개발, 부품 제작·완제품 위탁생산을 안내하고 '국내외 1만여 고객사'를 내세우며 '캐파 인증 파트너' 검색과 회원 전용 소모품 몰(팩토리마켓)을 운영함.",
+   "figure": "10000",
+   "unit": "고객사(약, 자사 표기)",
+   "evidence_type": "주장",
+   "source_name": "CAPA 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.capa.ai",
+   "location": "메인 페이지",
+   "source_date": "2026-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "파트너 공장 수, 수수료, 견적 소요시간은 페이지에 없음"
+  },
+  {
+   "ref": "e17",
+   "item": "PL-15",
+   "summary": "Xometry는 CNC 가공, 3D프린팅, 판재·튜브 가공, 사출, 다이캐스팅, 스탬핑, 우레탄 캐스팅, 압출을 다루는 온라인 제조 플랫폼으로 공급사 5,000곳, 구매자 90,000곳, 누적 1억6,500만+ 부품 출하를 내세우고 CAD 업로드 즉시견적과 'no minimums required'를 안내함.",
+   "figure": "5000; 90000; 165000000",
+   "unit": "공급사; 구매자; 부품(누적)",
+   "evidence_type": "주장",
+   "source_name": "Xometry 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.xometry.com",
+   "location": "메인 페이지",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "가격 공개 없음. 2026 연말 프로모션(다음 주문 50% 할인, 최대 $400) 게시"
+  },
+  {
+   "ref": "e18",
+   "item": "PL-15",
+   "summary": "Protolabs는 사출(최소주문수량 없음), CNC 가공(최단 1일, 공차 ±0.001in), 3D프린팅 7종 공정, 판금(최대 500개, 수일 납품)을 제공하고 ISO 9001·ISO 13485·AS9100D 인증을 표기하며, 즉시견적은 실시간 가격을 보여준다고 안내함.",
+   "figure": "1; 500",
+   "unit": "일(CNC 최단 납기); 개(판금 상한)",
+   "evidence_type": "주장",
+   "source_name": "Protolabs 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.protolabs.com",
+   "location": "메인 페이지 서비스 섹션",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "공개 가격표 없음. 네트워크 서비스는 hubs.com(Protolabs Network)로 연결"
+  },
+  {
+   "ref": "e19",
+   "item": "PL-15",
+   "summary": "Hubs(Protolabs Network)는 3D프린팅(FDM·SLA·SLS·MJF), CNC 밀링·선삭, 판금, 사출을 'hundreds of manufacturers' 네트워크로 제공하며 납기를 CNC 5영업일부터, 3D프린팅 1영업일부터로 안내함. 사출은 '1 to 1M parts'.",
+   "figure": "5; 1",
+   "unit": "영업일(CNC 최단); 영업일(3D프린팅 최단)",
+   "evidence_type": "주장",
+   "source_name": "Hubs 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.hubs.com",
+   "location": "메인 페이지(앞 100,000자)",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "공개 가격표 없음, 즉시 온라인 견적. 협력 공장 예시 국가: 네덜란드, 미국(텍사스), 영국, 인도, 중국"
+  },
+  {
+   "ref": "e20",
+   "item": "PL-15",
+   "summary": "크몽 가격 가이드 '제품·기구 설계' 글은 외주 가격을 최저 3만 원, 평균 30만 원, 최고 92만 원으로 제시하고, 예산은 보통 10~50만 원이며 시제품 제작·FEM 해석·금형 설계 컨설팅이 포함되면 단가가 오른다고 설명함. 견적 요소로 제품 복잡성, 결과물 범위(3D 모델·조립도면·BOM), 사용 툴(SolidWorks·CATIA 등)을 듦.",
+   "figure": "30000; 300000; 920000",
+   "unit": "원(최저; 평균; 최고)",
+   "evidence_type": "주장",
+   "source_name": "크몽 가격 가이드(제품기구 설계)",
+   "source_type": "기업 자료",
+   "url": "https://kmong.com/prices/%EC%A0%9C%ED%92%88%EA%B8%B0%EA%B5%AC-%EC%84%A4%EA%B3%84",
+   "location": "본문 그래프 대체텍스트, '견적을 결정하는 요소' 섹션",
+   "source_date": "2025-09",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "플랫폼 자체 집계로 집계 기간·표본 미표기. 글 게시일 2025-09-17"
+  },
+  {
+   "ref": "e21",
+   "item": "PL-15",
+   "summary": "크몽 가격 가이드 '제품제작' 글은 최저 5천 원부터, 평균 약 5만 원, 최고 10만 원 이상으로 제시하나, 예시 품목이 스티커·뱃지·머그컵·에코백 등 굿즈 소량 제작이고, 가격 요인으로 제작 방식(3D프린팅·목공·조립), 수량, 소재·후가공, 도면 유무, 납기를 듦.",
+   "figure": "5000; 50000; 100000",
+   "unit": "원(최저; 평균; 최고 이상)",
+   "evidence_type": "주장",
+   "source_name": "크몽 가격 가이드(제품제작)",
+   "source_type": "기업 자료",
+   "url": "https://kmong.com/prices/%EC%A0%9C%ED%92%88%EC%A0%9C%EC%9E%91",
+   "location": "요약 섹션, '외주 비용은 얼마일까' 섹션",
+   "source_date": "2025-09",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "기구 시제품과 범주가 다름(굿즈 제작 중심). 크몽 검색 결과 페이지(기구설계)는 동적 로딩이라 개별 상품 가격은 못 봄. 개별 상품 예: https://kmong.com/gig/738276 (검색 결과로만 확인)"
+  },
+  {
+   "ref": "e22",
+   "item": "PL-15",
+   "summary": "마포 3D-FAB(3D프린팅혁신성장센터, 과기정통부·정보통신산업진흥원 산하, 운영 쓰리디프린팅연구조합)이 2026년 1월 1일~12월 31일 예비창업자·스타트업·중소기업 대상으로 3D모델링-3D프린팅-후가공 시제품 제작 전주기를 지원하는 '3D프린팅 전문기술 활용지원' 사업을 공고함. 장비는 MJF, SLA(대형·투명), MJP, FDM, PolyJet 6종.",
+   "figure": "6",
+   "unit": "종(산업용 3D프린터)",
+   "evidence_type": "사실",
+   "source_name": "벤처스퀘어 공고 게재(3D프린팅혁신성장센터 공고)",
+   "source_type": "공공·법령",
+   "url": "https://www.venturesquare.net/announcement/1041056",
+   "location": "공고 본문(2026-02-26 게재)",
+   "source_date": "2026-02",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "지원금액·자부담 비율은 첨부파일에 있어 미확인. 문의 https://3d-fab.kr"
+  },
+  {
+   "ref": "e23",
+   "item": "PL-15",
+   "summary": "한국생산기술연구원은 중소기업 테크컨택센터에서 제품설계·생산공정·시뮬레이션·시제품 제작 애로를 무료 상담하고 40여 개 개방형 실험실에서 시험·검사·시제품 제작을 지원한다고 검색됨. 울산기술실용화본부 2025년 공고는 뿌리기술 중소·중견기업에 2,000만원(부가세 포함) 상당 현물 시제품 제작 지원을, 진주뿌리기술지원센터 2026년 사업은 장비 사용료 90% 이내·기업당 최대 100만원 지원을 안내함.",
+   "figure": "40; 20000000; 1000000",
+   "unit": "개(개방형 실험실, 약); 원(울산 현물지원 상당); 원(진주 기업당 상한)",
+   "evidence_type": "사실",
+   "source_name": "한국생산기술연구원 공고·자료(검색 결과)",
+   "source_type": "공공·법령",
+   "url": "https://www.kitech.re.kr/api/v1/attachment/4e37260f-6810-402e-9da8-5bef8acdd168/download",
+   "location": "2025년 울산기술실용화본부 기술지원사업 시행 공고",
+   "source_date": "2025",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "공고 원문이 HWP라 WebFetch로 판독 불가. 진주 내용은 다른 첨부(검색 결과)에서 나온 것으로 URL 대응 불확실. 파트너 사이트 https://partner.kitech.re.kr"
+  },
+  {
+   "ref": "e24",
+   "item": "PL-15",
+   "summary": "정책브리핑 기사(2026-06-11)는 중기부 메이커 스페이스를 일반 랩(생활밀착형 창작공간)과 전문 랩(전문 제조 창업 지원 공간)으로 나누고, 통합 포털 메이크올(makeall.com)에서 지역·장비별로 찾고 예약하며, 3D프린터·레이저 커터·CNC 라우터 등을 갖추고 대부분 일반 랩 장비는 무료(출력물 재료비 정도 부담)라고 소개함.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "대한민국 정책브리핑(정책기자단)",
+   "source_type": "공공·법령",
+   "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148966002",
+   "location": "기사 본문",
+   "source_date": "2026-06",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "전문랩 이용료 정보 없음. makeall.com은 WebFetch로 내용이 읽히지 않음"
+  },
+  {
+   "ref": "e25",
+   "item": "PL-15",
+   "summary": "메이커스페이스 운영 수가 2018년 65곳, 2022년 227곳(최대)에서 2026년 47곳으로 4년간 180곳(79.3%) 줄었고, 그중 일반랩은 9곳이며 2026년 예산은 일반랩 8억, 전문랩 44억, 제조전문형 협업랩 85억원, 2026년 9월 기준 유휴장비 700대라고 보도됨. 신규 장비 구축 지원은 2023년부터 중단.",
+   "figure": "65; 227; 47; 700",
+   "unit": "곳(2018); 곳(2022); 곳(2026); 대(유휴장비)",
+   "evidence_type": "사실",
+   "source_name": "머니투데이",
+   "source_type": "언론",
+   "url": "https://www.mt.co.kr/future/2026/09/17/2026091613145797945",
+   "location": "기사 본문·표(2026-09-17)",
+   "source_date": "2026-09",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "중기부는 사업 축소가 아니라 방향 전환이라고 설명. 2018~2026 누적 예산 2,394억원"
+  },
+  {
+   "ref": "e26",
+   "item": "PL-15",
+   "summary": "중기부는 2026년부터 메이커 스페이스에 시제품부터 초도양산까지 지원하는 '제조전문형 모델'을 도입하고 주관기관을 전년 8개에서 13개 내외(기관당 7억원 내외)로 늘려 모집한다고 검색됨.",
+   "figure": "13; 700000000",
+   "unit": "개 기관; 원(기관당 내외)",
+   "evidence_type": "사실",
+   "source_name": "창업진흥원 사업 안내(검색 결과)",
+   "source_type": "공공·법령",
+   "url": "https://www.kised.or.kr/menu.es?mid=a10211010000",
+   "location": "메이커 스페이스 사업 안내",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "검색 요약에서 문장과 URL 대응이 확실하지 않음(한경 https://www.hankyung.com/amp/202601124967i 도 같은 내용 결과로 노출)"
+  },
+  {
+   "ref": "e27",
+   "item": "PL-15",
+   "summary": "한국디자인진흥원과 산업통상부가 '2026년 디자인-온라인제조플랫폼서비스 사업' 플랫폼기업을 2026년 2월 26일~3월 11일 모집하며, 아이디어는 있으나 제조 기반이 없는 기업에 디자인 개발·시제품 제작 등 제조기술 서비스를 연결하는 것이 목적이라고 공고함.",
+   "figure": "2026-02-26~03-11",
+   "unit": "모집 기간",
+   "evidence_type": "사실",
+   "source_name": "벤처스퀘어 공고 게재(한국디자인진흥원 공고 제2026-19호)",
+   "source_type": "공공·법령",
+   "url": "https://www.venturesquare.net/announcement/1042626",
+   "location": "공고 본문",
+   "source_date": "2026-02",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "검색 요약상 신청 자격: 온라인 제조 서비스 전담인력 5명 이상, 플랫폼 운영 1년 이상, 산업디자인전문회사 등록. 지원액·선정 수는 첨부파일에 있어 미확인"
+  },
+  {
+   "ref": "e28",
+   "item": "PL-15",
+   "summary": "Wikifactory의 온라인 제조사 10곳 정리 글은 Wikifactory(24시간 내 무료 견적), Xometry, Protolabs(8개국 시설), Hubs, Geomiq(영국), Stratasys, Weerg(이탈리아, 유럽 1~3일 배송), MFG(미국, '1,000s of suppliers'), Shapeways, Proto&Go(스페인, 24시간 내 견적)를 소개함.",
+   "figure": "10",
+   "unit": "개사",
+   "evidence_type": "주장",
+   "source_name": "Wikifactory 블로그",
+   "source_type": "기업 자료",
+   "url": "https://wikifactory.com/platform/digital-manufacturing/",
+   "location": "본문 목록",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "게시일 미표기(이미지 경로상 2022-07 무렵). 각 사 수치는 작성 시점 기준"
+  },
+  {
+   "ref": "e29",
+   "item": "RS-11",
+   "summary": "KOREA MAT 2026 브로슈어는 '제16회 국제물류산업대전'을 2026년 3월 31일~4월 3일 킨텍스 2전시장 9~10홀에서 KOREA PACK·ICPI WEEK와 동시 개최하고, 주최 한국통합물류협회·(주)케이와이엑스포, 후원 국토교통부로 안내함. 전시품목에 Automation & Robot, AGV/AMR, DPS/DAS, Conveyor Belt, RFID 등이 있음.",
+   "figure": "2026-03-31~04-03",
+   "unit": "개최일",
+   "evidence_type": "사실",
+   "source_name": "KOREA MAT 2026 브로슈어(국문)",
+   "source_type": "기업 자료",
+   "url": "https://www.koreamat.org/data/KOREAMAT2026_Brochure(kor).pdf",
+   "location": "2쪽 전시회 개요·전시품목",
+   "source_date": "2025-11",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "PDF 텍스트가 윤곽선이라 이미지로 렌더링해 읽음. 한국통합물류협회 페이지(e4)는 2026년을 제17회, 주최를 한국통합물류협회·경연전람으로 표기해 회차·주최 표기가 서로 다름"
+  },
+  {
+   "ref": "e30",
+   "item": "RS-11",
+   "summary": "KOREA MAT 2026 참가비는 독립부스 2,500,000원(1부스 3m×3m, 9㎡), 조립부스 3,000,000원(VAT 별도)이고, 조기신청 할인 부스당 20만원, 재참가 할인 부스당 5만원, 신청마감 2026년 1월 30일로 게시됨.",
+   "figure": "2500000; 3000000",
+   "unit": "원/부스(VAT 별도; 독립; 조립)",
+   "evidence_type": "사실",
+   "source_name": "KOREA MAT 2026 브로슈어(국문)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.koreamat.org/data/KOREAMAT2026_Brochure(kor).pdf",
+   "location": "5쪽 전시회 참가신청·참가비용",
+   "source_date": "2025-11",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "한국통합물류협회 회원사 참가비 혜택 언급"
+  },
+  {
+   "ref": "e31",
+   "item": "PL-02",
+   "summary": "AW 2027 참가기업 리스트의 Smart Factory Expo/Smart Logistics Zone에는 두산로보틱스, 레인보우로보틱스, 로보티즈, 한국야스카와전기, 한국화낙, 원익로보틱스, 클레로보틱스, 트윔, 티로보틱스, 티엑스알로보틱스, 프리모 로보틱스, 맥파이온, 케이씨인더스트리얼, 암바플렉스 코리아, 카덱스코리아, Geekplus, Hikrobot, JAKA, Multiway Robotics Korea, Standard Robots, VisionNav Robotics, Winroller 등이 품목(산업용 로봇, 물류 자동화 장치, 물류이송시스템)과 함께 실려 있음. aimex 구역에는 테크맨로봇, 스토브리코리아, 토요로보틱스 코리아, 한국엡손, TERADYNE ROBOTICS, 반도하이텍, 스피드플로어, 투테크, 흥진에이티 등이 있음.",
+   "figure": "413",
+   "unit": "개 항목(4개 구역 합계)",
+   "evidence_type": "사실",
+   "source_name": "AW 2027 참가기업 리스트",
+   "source_type": "기업 자료",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "location": "aimex 표(1~117), Korea Vision Show 표(1~108), Smart Factory Expo/Smart Logistics Zone 표(1~152), AI 팩토리 특별관 표(1~36)",
+   "source_date": "2026-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "players에서 이 목록을 근거로 든 회사의 url은 회사 홈페이지를 따로 확인하지 않아 목록 PDF URL을 적음. 품목은 목록의 대분류/중분류 표기"
+  },
+  {
+   "ref": "e32",
+   "item": "PL-02",
+   "summary": "MiR Go(Mobile Industrial Robots 파트너 제품 마켓) 페이지는 약 111개 파트너 제품을 게시하며, 상부 모듈·컨베이어·리프트·카트(ROEQ, Nord Modules, Interroll, Hyperion, Link Devices, OliRobot, Black Controls Company, NONEAD, Robotic Innovation, Enabled Robotics 등), 엘리베이터·자동문 연동(Ai Automation AI Door·AI Elevator System, RoboConnect Rocon Elevator Interface Panel), 무선 호출 버튼(DYNAMOTION), 플릿·운영 소프트웨어(Meili FMS, InOrbit, Sorion Fleetware, Konica Minolta sWorkflow 등)를 포함함. 페이지는 MiR Go 애플리케이션이 'over 160'개라고 표기.",
+   "figure": "111; 160",
+   "unit": "개 제품(페이지 게재); 개(전체, 이상)",
+   "evidence_type": "사실",
+   "source_name": "Mobile Industrial Robots - MiR Go",
+   "source_type": "기업 자료",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "location": "MiR Go 제품 목록",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "MiR는 파트너 제품에 책임지지 않으며 딜러 파트너가 책임진다고 명시"
+  },
+  {
+   "ref": "e33",
+   "item": "PL-02",
+   "summary": "Omron MD 시리즈 AMR에 ROEQ의 리프터·롤러 모듈(대형 TR600/TR700 롤러로 최대 675kg)을 통합한 제품이 출시되었고, ROEQ TMC300 상부 모듈·카트·도킹스테이션이 TE Esztergom 공장에서 MiR AMR과 쓰인다고 검색됨. Interroll LCP AMR Top Module은 50kg 이하 경량 화물용 벨트·롤러형이며 MiR250이 엘리베이터를 이용해 다층 이동한 사례가 소개됨. Nord Modules는 KUKA KMP 1500P용 팔레트 상부 모듈을 공급.",
+   "figure": "675; 50",
+   "unit": "kg(ROEQ 대형 롤러 최대); kg(Interroll LCP 상한)",
+   "evidence_type": "주장",
+   "source_name": "Robotics 24/7, Control.com, Interroll 등(검색 결과)",
+   "source_type": "언론",
+   "url": "https://www.robotics247.com/article/omron_launches_new_integrated_amr_offerings_with_lifter_roller_modules_from_roeq/omron",
+   "location": "기사 본문",
+   "source_date": "2024",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "Interroll 제품 페이지 https://www.interroll.com/products/lcp/lcp-amr-top-module , Nord Modules 기사 https://control.com/news/nord-modules-supports-kuka-amrs-with-top-modules-for-pallet-handling/ . 병원 카트 이송 특화 자료는 검색 결과에 없음"
+  },
+  {
+   "ref": "e34",
+   "item": "PL-02",
+   "summary": "현대엘리베이터는 로봇·스마트기기·빌딩 플랫폼을 승강기와 잇는 클라우드 기반 '미리 API'에 60개 이상 로봇 제조사가 계정 등록을 마쳤고, 병원·호텔·아파트·빌딩 20여 곳에서 로봇 50대 이상이 운영 중이며 연내 약 40곳으로 늘 것이라고 밝힘. 용인세브란스병원에서는 LG전자·SK텔레콤·트위니의 의료 서비스 로봇 11대가 혈액·검체·의료물품을 운반함.",
+   "figure": "60; 20; 50; 11",
+   "unit": "개 로봇 제조사; 곳; 대; 대(용인세브란스)",
+   "evidence_type": "주장",
+   "source_name": "헤럴드경제",
+   "source_type": "언론",
+   "url": "https://www.heraldk.com/article/2026040216572543326",
+   "location": "기사 본문(2026-04-02)",
+   "source_date": "2026-04",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "검색 요약에는 ILEK 전시회에서 '미리 로봇 서비스'가 국내 약 91대 엘리베이터·70여 대 로봇에 적용됐다는 다른 수치가 있었으나 이 기사 원문에는 없음(출처 kidd.co.kr/news/248131 추정, 미확인)"
+  },
+  {
+   "ref": "e35",
+   "item": "PL-02",
+   "summary": "빅웨이브로보틱스(마로솔)가 SaaS 관제 플랫폼 '솔링크'에 엘리베이터 연동 미들웨어 '솔링크 링커'를 더해 2024 스마트공장·자동화산업전에서 로봇 엘리베이터 탑승을 시연했고, 기존에는 엘리베이터 제조사·모델에 따라 연동이 오래 걸리고 실패하기도 했다고 보도됨. 네이버·클로봇도 로봇-엘리베이터 연동 분야에 진출한 회사로 언급됨.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "바이라인네트워크",
+   "source_type": "언론",
+   "url": "https://byline.network/2024/03/28-367/",
+   "location": "기사 본문(2024-03-28)",
+   "source_date": "2024-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "테크42 기사(https://www.tech42.co.kr/?p=81848)는 연동 작업이 최대 1개월에서 1일 내로 줄어든다는 회사 설명을 전함(검색 요약). 기사에 표준(KS 등) 언급 없음"
+  },
+  {
+   "ref": "e36",
+   "item": "PL-02",
+   "summary": "2026년 3분기 두산로보틱스 매출 162억원(전년 102억원 대비 59% 증가)·영업손실 134억원, 레인보우로보틱스 매출 139억원(29.9% 증가)·영업손실 18억원, 뉴로메카 매출 28억원(37.8% 감소)으로 3사 모두 적자가 이어졌다고 보도됨.",
+   "figure": "162; 139; 28",
+   "unit": "억원(2026년 3분기 매출)",
+   "evidence_type": "사실",
+   "source_name": "지디넷코리아",
+   "source_type": "언론",
+   "url": "https://zdnet.co.kr/view/?no=20261117142241",
+   "location": "기사 본문(2026-11-17)",
+   "source_date": "2026-11",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "한화로보틱스·HD현대로보틱스 등은 이 기사에 없음"
+  },
+  {
+   "ref": "e37",
+   "item": "PL-02",
+   "summary": "에어키가 삼성서울병원에 Wi-Fi 기반 RTLS·IoT '스마트 스페이스' 솔루션(위치추적 엔진, 대시보드, 태그 700여 개)을 구축해 수액펌프·산소포화도 측정기·방광스캐너·초음파기 등 병동 이동자산의 위치·사용·대여·반납 상태를 관리하며, 주요 구역 99% 이상 정확도라고 밝힘. 서울아산병원·한림대의료원도 고객으로 언급.",
+   "figure": "700; 99",
+   "unit": "개(태그, 약); %(정확도, 이상)",
+   "evidence_type": "주장",
+   "source_name": "바이라인네트워크",
+   "source_type": "언론",
+   "url": "https://byline.network/2022/03/15-171",
+   "location": "기사 본문(2022-03-15)",
+   "source_date": "2022-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e38",
+   "item": "PL-02",
+   "summary": "용인세브란스병원이 의료기관 중 국내 처음으로 RTLS를 도입해 환자·의료진 동선을 파악하고 코로나19 접촉자 파악에 활용했으며, 위치 공유에 대한 직원 불안 때문에 전 직원 설명회를 반복하고 열람 조건 규정을 만들어 노조가 서명했다고 보도됨. 공급사명은 기사에 없음.",
+   "figure": "700",
+   "unit": "병상",
+   "evidence_type": "사실",
+   "source_name": "데일리메디",
+   "source_type": "언론",
+   "url": "https://www.dailymedi.com/detail.php?number=876406",
+   "location": "기사 본문(2021-11-08)",
+   "source_date": "2021-11",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "태그 기술(BLE/UWB)과 규모는 기사에 없음"
+  },
+  {
+   "ref": "e39",
+   "item": "PL-02",
+   "summary": "일본 IPROS 너스콜 시스템 분류 페이지(2026-12-02 갱신)는 ジーコム(Coco Helper 시리즈, 무선·스마트폰 연동), パシフィック湘南(무선 간이 너스콜), エクセルエンジニアリング(Watchman 3, 920MHz LoRa 무선), 平和テクノシステム, 名電通, テクノスジャパン, ヤマダデンキ 법인사업부(영상통화 너스콜 앱) 등 8개 항목을 게재함.",
+   "figure": "8",
+   "unit": "개사(게재)",
+   "evidence_type": "사실",
+   "source_name": "IPROS",
+   "source_type": "기업 자료",
+   "url": "https://www.ipros.com/en/cg2/Nurse Call System/",
+   "location": "Nurse Call System 분류 목록",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "한국 너스콜 제조사는 이번 검색에서 확인하지 못함. 8개 중 1개(マーケットリサーチセンター)는 시장보고서 판매처"
+  },
+  {
+   "ref": "e40",
+   "item": "PL-02",
+   "summary": "CARECOM BCAC 디지털형 너스콜은 일반·긴급 호출 구분, 코드 이탈·수액 종료 표시, 불기·말하기·접촉 등으로 호출하는 케어 센서, 이상(離床) 매트 센서, 호출 이력 분석, 의료기기 연동을 안내하고 JCI·TEMOS 인증 취득에 기여할 수 있다고 소개함.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "CARECOM",
+   "source_type": "기업 자료",
+   "url": "https://www.carecom.jp/global/solutions/nurse-call-bcac/",
+   "location": "제품 페이지",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "도입 병원 수 미표기. PHS·스마트폰 연동은 이 페이지에 없음"
+  },
+  {
+   "ref": "e41",
+   "item": "PL-02",
+   "summary": "KT와 DB손해보험이 국내 첫 AI 서비스 로봇 전용 보험을 위한 MOU를 맺고, 첫 상품으로 'AI 서빙로봇 서비스형 상품'(영업배상 보험)을 2021년 6월 말 출시하며 KT가 1년간 로봇 운영 사고 데이터를 모아 로봇 특화 보험을 공동 개발한다고 보도됨.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "테크42",
+   "source_type": "언론",
+   "url": "https://www.tech42.co.kr/?p=2606",
+   "location": "기사 본문(2021-05-26)",
+   "source_date": "2021-05",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "보험료 미공개. 뉴빌리티-DB손해보험 실내외 자율주행 로봇 종합보험 협약(https://byline.network/?p=9004111222486244), 현대차·기아-현대해상 로보틱스 보험·금융 협력(https://www.inews24.com/view/1910307)도 검색됨(검색 요약)"
+  },
+  {
+   "ref": "e42",
+   "item": "PL-02",
+   "summary": "SK인텔릭스는 AI 웰니스 로봇 '나무엑스'를 상용화해 공공 실증을 넓히고 있고, 코웨이는 2026년 3월 주총에서 로봇 제조·판매·임대·서비스를, 쿠쿠홈시스는 프랜차이즈·외식업 로봇 솔루션과 조리로봇 판매·설치·유지보수를 정관 사업목적에 추가했으나 아직 본격 사업 전이라고 보도됨.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "데일리안",
+   "source_type": "언론",
+   "url": "https://www.dailian.co.kr/news/view/1678469",
+   "location": "기사 본문(2026-08-16)",
+   "source_date": "2026-08",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "가격 정보 없음. 롯데렌탈은 기사에 없음"
+  },
+  {
+   "ref": "e43",
+   "item": "PL-02",
+   "summary": "헬로티의 KOREA MAT 2026 현장 기사는 CJ대한통운(휴머노이드 피킹 시연), 쿠팡(AGV·ACR·오토배거), 코그넥스 코리아(In-Sight 3800), 윌로그(물류 IoT·'Willog Insurance' 물류 전용 보험 출시), 니어솔루션(WES), 스피드플로어(차량 탑재형 컨베이어, AMR 탑재형 컨베이어 모듈 신제품), 위밋모빌리티(배차 플랫폼 루티 프로), 고박스, 딥파인(스마트글라스 피킹)을 소개함.",
+   "figure": "9",
+   "unit": "개사(기사 소개)",
+   "evidence_type": "주장",
+   "source_name": "헬로티",
+   "source_type": "언론",
+   "url": "https://www.hellot.net/news/article.html?no=111955",
+   "location": "기사 본문(2026-04-08)",
+   "source_date": "2026-04",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "폴라리스쓰리디가 같은 전시에서 반도체·전자 공정용 AMR '이레온 M3'(그리퍼·포크·컨베이어 통합)를 처음 공개했다는 기사도 검색됨(https://www.hellot.net/news/article.html?no=111995, 검색 요약)"
+  },
+  {
+   "ref": "e44",
+   "item": "PL-02",
+   "summary": "SCM FAIR 2026은 9월 9~11일 일산 킨텍스 1전시장 5홀에서 6회째로 열렸고, 관련 기사 제목상 오우만오토메이션코리아(4-Way 셔틀·AGV·AMR 물류 자동화 라인업), XYZ로보틱스코리아(AI 물체 인식·멀티 그리퍼 상하차 로봇), 딥파인, 스피드플로어(무빙 플로어)가 참가함.",
+   "figure": "6",
+   "unit": "회",
+   "evidence_type": "사실",
+   "source_name": "헬로티",
+   "source_type": "언론",
+   "url": "https://hellot.net/news/article.html?no=114291",
+   "location": "기사 본문 및 관련기사 제목(2026-08-12)",
+   "source_date": "2026-08",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "기사 인용 해외 리서치 추정 물류 자동화 시장 2025년 826억9천만 달러, 2026년 907억8천만 달러(추정)"
+  },
+  {
+   "ref": "e45",
+   "item": "RS-11",
+   "summary": "iREX(국제로봇전)는 1974년부터 격년 개최되며 2025년 제26회가 12월 3~6일 도쿄 빅사이트에서 열려 출전 673개사·단체(국내 533, 해외 140)로 역대 최다였다고 검색됨. 2027년 회기는 검색 결과에서 확인되지 않음.",
+   "figure": "673; 533; 140",
+   "unit": "개사·단체(2025; 국내; 해외)",
+   "evidence_type": "주장",
+   "source_name": "iREX 사무국 뉴스 자료(검색 결과)",
+   "source_type": "기업 자료",
+   "url": "https://irex.nikkan.co.jp/datas/news/10000/news_18843254c4dd13b3a47c21f834543a07eff4cd2d0fd1260216113424.pdf",
+   "location": "뉴스 PDF",
+   "source_date": "2026-02",
+   "lang": "ja",
+   "source_check": "검색 요약",
+   "note": "공식 사이트(irex.nikkan.co.jp)는 403으로 열리지 않음. 구 주소(biz.nikkan.co.jp/eve/irex/)는 주소 변경 안내만 표시. 검색 요약에서 수치와 URL 대응이 확실하지 않음"
+  },
+  {
+   "ref": "e46",
+   "item": "RS-11",
+   "summary": "전시 정보 사이트 jufair는 2027 춘계 CMEF를 2027년 4월 9~12일 상하이 국가회전중심(青浦区崧泽大道333号), 주최 国药励展으로 안내하고 규모를 약 5,000개사, 32만㎡, 관람객 20만 명으로 적으며, 유료 참가사 명단(会刊) 구매 링크를 게시함. 같은 페이지 사이드바에는 2027.04.07~04.10으로 다르게 표기됨.",
+   "figure": "5000; 320000; 200000",
+   "unit": "개사; ㎡; 명",
+   "evidence_type": "주장",
+   "source_name": "聚展网(jufair)",
+   "source_type": "업계 보고서",
+   "url": "https://www.jufair.com/information/294125.html",
+   "location": "본문 전시 개요, 사이드바(2026-08-06 게시)",
+   "source_date": "2026-08",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "제3자 사이트. 검색 요약상 2026 추계(제94회)는 2026년 10월 21~24일"
+  },
+  {
+   "ref": "e47",
+   "item": "RS-11",
+   "summary": "MODEX 2026은 2026년 4월 13~16일 애틀랜타 Georgia World Congress Center에서 열렸고, 출품사 수는 MHI 보도자료 1,000개 이상, MMH 프리뷰 1,200개 이상(전시면적 60만 sq ft)으로 출처마다 다르게 검색됨. MODEX 2024는 등록 48,733명, 출품 1,200개사로 검색됨. MODEX 2028 일정은 기사 제목만 검색됨.",
+   "figure": "1000; 1200; 48733",
+   "unit": "개사(MHI); 개사(MMH); 명(2024 등록)",
+   "evidence_type": "주장",
+   "source_name": "Robotics Tomorrow(MHI 보도자료 게재) 외",
+   "source_type": "언론",
+   "url": "https://www.roboticstomorrow.com/news/2025/11/11/modex-the-biggest-manufacturing-and-supply-chain-event-of-2026-is-coming-to-atlanta-april-13-16/25791/",
+   "location": "보도자료 본문",
+   "source_date": "2025-11",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "MMH 'Dates set for MODEX 2028' 기사 https://www.mmh.com/article/dates_set_for_modex_2026 (403으로 열리지 않음). Kardex의 MODEX 2026 가이드 https://www.kardex.com/en-us/blog/modex-2026-attendee-and-exhibitor-guide 도 검색됨"
+  },
+  {
+   "ref": "e48",
+   "item": "RS-11",
+   "summary": "KHF 2026(K-HOSPITAL+ HEALTH TECH FAIR)은 2026년 8월 19~21일 코엑스 C·D홀에서 대한병원협회 주최로 400개 이상 기업이 참가해 역대 최대 규모로 열렸고, 디지털 병리, 병원 자동화·로보틱스, 병원 AI·보안, 디지털 헬스케어, 이노헬스랩 등 5개 특별관을 운영했다고 보도됨.",
+   "figure": "400; 5",
+   "unit": "개사(이상); 개 특별관",
+   "evidence_type": "주장",
+   "source_name": "데일리팜",
+   "source_type": "언론",
+   "url": "https://www.dailypharm.com/user/news/341576",
+   "location": "기사 본문(2026-08-20)",
+   "source_date": "2026-08",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "주제는 'The Intelligent Hospital'(medtechspectrum 2026-08-19, https://medtechspectrum.com/news/3/25923/khf-2026-opens-in-seoul-with-focus-on-ai-robotics-and-intelligent-hospitals.html). 병원 자동화·로보틱스관 참가사 명단과 물류 로봇 출품 내용은 확인하지 못함. 검색 요약상 주관 메쎄이상·미래의료산업협의회"
+  },
+  {
+   "ref": "e49",
+   "item": "PL-02",
+   "summary": "현대엘리베이터가 ILEK 2026(킨텍스)에서 로봇 관제시스템(VCS)과 엘리베이터 제어반 사이를 API로 중계해 사람 개입·별도 물리 장치 없이 통신만으로 로봇이 승강기를 호출·탑승하는 '미리(MIRI) 로봇 서비스'를 선보였고, 현대무벡스 AGV로 호출·탑승을 시연함. 국내 약 91대 엘리베이터와 70여 대 로봇에 적용됐다고 밝힘.",
+   "figure": "91; 70",
+   "unit": "대(엘리베이터, 약); 대(로봇, 여)",
+   "evidence_type": "주장",
+   "source_name": "산업일보(kidd)",
+   "source_type": "언론",
+   "url": "https://kidd.co.kr/news/248131",
+   "location": "기사 본문(2026-11-12)",
+   "source_date": "2026-11",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "2026-04 헤럴드경제(e34)는 20여 곳·로봇 50대 이상으로 보도해 시점·단위가 다름. 현대무벡스 관계자는 타사 로봇과도 연동 가능하다고 함"
+  },
+  {
+   "ref": "e50",
+   "item": "PL-15",
+   "summary": "크몽 판매자 '3D로봇'의 '제품설계.3D설계.로봇피규어 디자인.기구설계' 상품은 STANDARD 660,000원(5일), DELUXE 2,200,000원(10일), PREMIUM 5,500,000원(40일, 가동구조 포함 대형·복잡 제품) 패키지를 게시하고 수정 2회, STL·STEP 등 원본 제공을 포함하며 난이도에 따라 금액 협의라고 적음. 리뷰 0건, 세금계산서 발행 불가.",
+   "figure": "660000; 2200000; 5500000",
+   "unit": "원(패키지별)",
+   "evidence_type": "사실",
+   "source_name": "크몽 상품 페이지",
+   "source_type": "조달·가격 데이터",
+   "url": "https://kmong.com/gig/775551",
+   "location": "패키지 가격표",
+   "source_date": "2026-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "개인 판매자 1곳 게시가. 3D프린팅 출력·시제품 제작비는 별도 표기 없음"
+  },
+  {
+   "ref": "e51",
+   "item": "PL-02",
+   "summary": "한국통합물류협회 '협회회원사' 게시판은 21쪽(쪽당 8곳)으로 회원사명·소재지·대표자를 공개하며, 1쪽에는 테크타카, 파인허브로지스, 콜로세움코퍼레이션, 파스토로보틱스, 시스윈로보틱스, 동은전지, 타타대우모빌리티, 다이렉티드코리아가 실려 있음. 업종 항목은 없음.",
+   "figure": "21; 8",
+   "unit": "쪽; 곳/쪽",
+   "evidence_type": "사실",
+   "source_name": "한국통합물류협회 협회회원사",
+   "source_type": "공공·법령",
+   "url": "https://www.koila.or.kr/board/board_list.php?board_id=mem_li_regular",
+   "location": "협회회원사 게시판 1쪽",
+   "source_date": "2026-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "2쪽 이후는 열지 않음(URL 패턴 &page=N). 한국로봇산업협회(korearobot.or.kr) 사이트는 빈 페이지로 읽혀 회원사 목록을 확인하지 못함"
+  }
+ ],
+ "not_found": [
+  {
+   "item": "RS-11",
+   "queries": [
+    "2027国際ロボット展 iREX2027 会期 東京ビッグサイト 出展者"
+   ],
+   "note": "iREX 2027 회기는 검색 결과에 없음(2025 결과만). 공식 사이트 403"
+  },
+  {
+   "item": "RS-11",
+   "queries": [
+    "MODEX 2026 Atlanta dates exhibitors number MODEX 2028 dates Georgia World Congress Center"
+   ],
+   "note": "MODEX 2028 일정은 기사 제목만 보였고 본문(mmh.com)은 403"
+  },
+  {
+   "item": "RS-11",
+   "queries": [
+    "K-HOSPITAL FAIR 2027 국제병원의료산업박람회 일정 킨텍스 참가업체",
+    "KHF 2026 K-HOSPITAL HEALTH TECH FAIR 코엑스 개막 참가기업 병원 물류 로봇 전시"
+   ],
+   "note": "KHF 2027 공식 일정과 참가업체 목록 공개 페이지를 확인하지 못함(khospital.org 제목만 읽힘). 로보월드 2027 일정·참가업체 목록은 예산 소진으로 미실행"
+  },
+  {
+   "item": "PL-15",
+   "queries": [
+    "국내 제조 매칭 플랫폼 비교 캐파 모두의공장 메이커스 시제품 외주 공장 연결"
+   ],
+   "note": "'메이커스', '모두의공장', '크몽 제조' 서비스의 실체·수수료를 확인하지 못함"
+  },
+  {
+   "item": "PL-15",
+   "queries": [
+    "메이커 스페이스 전문랩 시제품 제작 지원 장비 이용료 전국 개소"
+   ],
+   "note": "전문랩 장비 이용료 자료를 찾지 못함"
+  },
+  {
+   "item": "PL-15",
+   "queries": [
+    "로봇 기구설계 제어설계 외주 개발 전문기업 시제품 제작 하드웨어 개발 용역 업체"
+   ],
+   "note": "법인 기구·제어 설계 용역사 목록을 찾지 못함(검색 결과는 크몽 개별 상품 위주). 검색 요약의 'CONTROL X'는 URL 대응을 확인하지 못해 players에 넣지 않음. 테크노파크 개별 시제품 지원(광주TP 등) 공고 원문은 예산 소진으로 미확인"
+  },
+  {
+   "item": "PL-02",
+   "queries": [
+    "너스콜 시스템 제조사 병원 호출 무선호출벨 국내 업체 의원 호출 알림",
+    "병원 RTLS 실시간 위치추적 솔루션 국내 기업 간호사 호출 너스콜 시스템 업체"
+   ],
+   "note": "한국 너스콜·호출벨 제조사는 검색 결과에서 확인하지 못함"
+  },
+  {
+   "item": "PL-02",
+   "queries": [
+    "서비스로봇 렌탈 리스 로봇 보험 상품 보험사 렌탈사 2026 배상책임 로봇보험 지원"
+   ],
+   "note": "로봇 전용 리스·할부 금융사(캐피탈사) 상품은 확인하지 못함"
+  },
+  {
+   "item": "PL-02",
+   "queries": [
+    "국내 협동로봇 제조사 뉴로메카 한화로보틱스 두산로보틱스 레인보우로보틱스 점유율 2026"
+   ],
+   "note": "국내 협동로봇 점유율 수치와 한화로보틱스 관련 자료는 검색 결과에 없음. 한국AI·로봇산업협회(구 한국로봇산업협회) 회원사 목록은 사이트가 빈 페이지로 읽혀 확인하지 못함"
+  }
+ ],
+ "tech_cards": [],
+ "players": [
+  {
+   "name": "(주)교은테크",
+   "country": "KR",
+   "category": "PC10",
+   "product": "로봇/RPA - 산업용 로봇",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 LB210). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "주식회사 멘토티앤씨",
+   "country": "KR",
+   "category": "PC10",
+   "product": "로봇/RPA - 기타",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 A420). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "(주)반도하이텍",
+   "country": "KR",
+   "category": "PC02",
+   "product": "물류 시스템 - 물류이송시스템",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 A820). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "슈말츠(주)",
+   "country": "KR",
+   "category": "PC09",
+   "product": "로봇/RPA - 로봇 프로세스 자동화",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 A854). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "스토브리코리아 주식회사",
+   "country": "KR",
+   "category": "PC10",
+   "product": "로봇/RPA - 산업용 로봇",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 A432). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "(주)아스토",
+   "country": "KR",
+   "category": "PC10",
+   "product": "로봇/RPA - 산업용 로봇",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 LB313). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "(주)아이뎀",
+   "country": "KR",
+   "category": "PC10",
+   "product": "로봇/RPA - 산업용 로봇",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 LB112). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "(주)아이에이코리아",
+   "country": "KR",
+   "category": "PC10",
+   "product": "로봇/RPA - 산업용 로봇",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 A918). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "주식회사 에이딘로보틱스",
+   "country": "KR",
+   "category": "PC10",
+   "product": "로봇/RPA - 산업용 로봇",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 A800). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "(주)엑소",
+   "country": "KR",
+   "category": "PC10",
+   "product": "로봇/RPA - 산업용 로봇",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 A850). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "크리버코리아",
+   "country": "KR",
+   "category": "PC10",
+   "product": "로봇/RPA - 기타",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 LB304). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "테크맨로봇",
+   "country": "TW",
+   "category": "PC10",
+   "product": "로봇/RPA - 산업용 로봇",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 A700). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "토요로보틱스 코리아 주식회사",
+   "country": "KR",
+   "category": "PC10",
+   "product": "로봇/RPA - 산업용 로봇",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 LB300). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "투테크주식회사",
+   "country": "KR",
+   "category": "PC02",
+   "product": "물류 시스템 - 물류 자동화 장치",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 A616). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "한국엡손(주)",
+   "country": "KR",
+   "category": "PC10",
+   "product": "로봇/RPA - 산업용 로봇",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 A410). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "(주)흥진에이티",
+   "country": "KR",
+   "category": "PC02",
+   "product": "물류 시스템 - 물류 자동화 장치",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 A821). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "TERADYNE ROBOTICS",
+   "country": "US",
+   "category": "PC10",
+   "product": "로봇/RPA - 산업용 로봇",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 A812). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "대신정보통신(주)",
+   "country": "KR",
+   "category": "PC02",
+   "product": "물류 시스템 - 물류 자동화 장치",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 B751). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "(주)독미엔지니어링",
+   "country": "KR",
+   "category": "PC10",
+   "product": "로봇/RPA - 산업용 로봇",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 B205). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "주식회사 비파워",
+   "country": "KR",
+   "category": "PC10",
+   "product": "로봇/RPA - 기타",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 B506). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "(주)알파테크",
+   "country": "KR",
+   "category": "PC02",
+   "product": "물류 시스템 - 물류 자동화 장치",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 B520). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "주식회사 와이피시스템",
+   "country": "KR",
+   "category": "PC10",
+   "product": "로봇/RPA - 산업용 로봇",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 B374). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "(주)큐인탑",
+   "country": "KR",
+   "category": "PC02",
+   "product": "기계 인프라 - 4축캐스터, AI캐스터, AMR/AGV캐스터 등",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 B368). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "한버트 감속기 코리아",
+   "country": "KR",
+   "category": "PC10",
+   "product": "로봇/RPA - 산업용 로봇",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 B942). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "두산로보틱스 주식회사",
+   "country": "KR",
+   "category": "PC10",
+   "product": "로봇/RPA - 산업용 로봇",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 D200). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기. 2026년 3분기 매출 162억원(e36)",
+   "evidence_refs": [
+    "e2",
+    "e31",
+    "e36"
+   ]
+  },
+  {
+   "name": "주식회사 레인보우로보틱스",
+   "country": "KR",
+   "category": "PC10",
+   "product": "로봇/RPA - 산업용 로봇",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 C280). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기. 2026 로보월드 제조 AX 세션 참여, 2026년 3분기 매출 139억원(e36)",
+   "evidence_refs": [
+    "e2",
+    "e31",
+    "e36",
+    "e15"
+   ]
+  },
+  {
+   "name": "(주)랩투마켓",
+   "country": "KR",
+   "category": "PC17",
+   "product": "물류 시스템 - 물류 자동화 소프트웨어",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 C750). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "주식회사 맥파이온",
+   "country": "KR",
+   "category": "PC02",
+   "product": "물류 시스템 - 물류이송시스템",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 C532). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "주식회사 미르",
+   "country": "KR",
+   "category": "PC02",
+   "product": "물류 시스템 - 물류 자동화 장치",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 C614). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "(주)미켈로로보틱스",
+   "country": "KR",
+   "category": "PC17",
+   "product": "제조 소프트웨어 및 IT - 계획 및 엔지니어링 소프트웨어",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 D588). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "브라토주식회사",
+   "country": "KR",
+   "category": "PC10",
+   "product": "로봇/RPA - 기타(서보 모터용 유성치차 감속기)",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 D604). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "서림산업에스알아이 주식회사",
+   "country": "KR",
+   "category": "PC02",
+   "product": "물류 시스템 - 기타",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 C620). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "세이프틱스",
+   "country": "KR",
+   "category": "PC10",
+   "product": "로봇/RPA - 산업용 로봇",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 D300). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "씨메스로보틱스 주식회사",
+   "country": "KR",
+   "category": "PC09",
+   "product": "제조 소프트웨어 및 IT - 인공지능",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 C232). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "아미쿠스 (AMICUS)",
+   "country": "KR",
+   "category": "PC10",
+   "product": "로봇/RPA - 산업용 로봇",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 D436). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "암바플렉스 코리아",
+   "country": "KR",
+   "category": "PC14",
+   "product": "물류 시스템 - 물류이송시스템",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 D606). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "(주)에이치알티로보틱스",
+   "country": "KR",
+   "category": "PC21",
+   "product": "가공절삭기계 - 3D프린팅/적층제조(서비스)",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 D608). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "(주)원익로보틱스",
+   "country": "KR",
+   "category": "PC10",
+   "product": "로봇/RPA - 산업용 로봇",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 D316). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "위드로봇(주)",
+   "country": "KR",
+   "category": "PC10",
+   "product": "로봇/RPA - 로봇 프로세스 자동화",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 D302). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "(주)제이이엔지",
+   "country": "KR",
+   "category": "PC02",
+   "product": "물류 시스템 - 물류 자동화 장치",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 LB417). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "케이씨인더스트리얼",
+   "country": "KR",
+   "category": "PC02",
+   "product": "물류 시스템 - 물류이송시스템",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 C258). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "클레로보틱스",
+   "country": "KR",
+   "category": "PC10",
+   "product": "로봇/RPA - 산업용 로봇",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 LB424). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "주식회사타보스",
+   "country": "KR",
+   "category": "PC09",
+   "product": "로봇/RPA - 주변기기/부착기",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 C508). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "트로악스세이프티시스템즈 주식회사",
+   "country": "KR",
+   "category": "PC20",
+   "product": "물류 시스템 - 기타(산업용 안전펜스)",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 D308). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "주식회사 트윔",
+   "country": "KR",
+   "category": "PC10",
+   "product": "로봇/RPA - 산업용 로봇",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 LB413). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "(주)티로보틱스",
+   "country": "KR",
+   "category": "PC10",
+   "product": "로봇/RPA - 산업용 로봇",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 D525). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "주식회사 티엑스알로보틱스",
+   "country": "KR",
+   "category": "PC02",
+   "product": "물류 시스템 - 물류 자동화 장치",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 D500). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "(주)푸른로보틱스",
+   "country": "KR",
+   "category": "PC10",
+   "product": "로봇/RPA - 산업용 로봇",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 D328). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "주식회사 프리모 로보틱스(PREMO ROBOTICS Inc.)",
+   "country": "KR",
+   "category": "PC02",
+   "product": "물류 시스템 - 물류이송시스템",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 D344). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "(주)피아이",
+   "country": "KR",
+   "category": "PC10",
+   "product": "로봇/RPA - 로봇 프로세스 자동화",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 D418). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "한국야스카와전기(주)",
+   "country": "KR",
+   "category": "PC10",
+   "product": "로봇/RPA - 산업용 로봇",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 LB400). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "한국화낙주식회사",
+   "country": "KR",
+   "category": "PC10",
+   "product": "로봇/RPA - 산업용 로봇",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 D110). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기. 화낙(일본)은 2026 로보월드 참가로 보도(e13)",
+   "evidence_refs": [
+    "e2",
+    "e31",
+    "e13"
+   ]
+  },
+  {
+   "name": "DEGSON TECHNOLOGY CO.,LTD.",
+   "country": "CN",
+   "category": "PC10",
+   "product": "로봇/RPA - 산업용 로봇",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 C425). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "Geekplus",
+   "country": "CN",
+   "category": "PC02",
+   "product": "로봇/RPA - 산업용 로봇",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 D248). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "Hangzhou Hikrobot Intelligent Technology Co., Ltd.",
+   "country": "CN",
+   "category": "PC02",
+   "product": "물류 시스템 - 로봇 프로세스 자동화",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 D710). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "JAKA ROBOTICS CO.LTD",
+   "country": "CN",
+   "category": "PC10",
+   "product": "로봇/RPA - 산업용 로봇",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 D100). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "Mech-Mind Robotics Technologies Ltd.",
+   "country": "CN",
+   "category": "PC09",
+   "product": "센서 기술 - 식별 센서 및 시스템",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 C300). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "Multiway Robotics Korea Co., Ltd.",
+   "country": "KR",
+   "category": "PC02",
+   "product": "물류 시스템 - 물류 자동화 장치",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 C200). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "Standard Robots Co.,Ltd",
+   "country": "CN",
+   "category": "PC02",
+   "product": "로봇/RPA - 로봇 프로세스 자동화",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 D336). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "Suzhou Jodell Robotics Co., Ltd.",
+   "country": "CN",
+   "category": "PC09",
+   "product": "드라이브 시스템 및 구성 요소 - 드라이브, 시스템, 모션 제어",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 D363). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "VisionNav Robotics (Shenzhen) Co., Ltd.",
+   "country": "CN",
+   "category": "PC02",
+   "product": "로봇/RPA - 산업용 로봇",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 D436). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "Winroller",
+   "country": "CN",
+   "category": "PC14",
+   "product": "물류 시스템 - 물류 자동화 장치",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 C428). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "ZHEJIANG MAIRUI ROBOT CO.,LTD",
+   "country": "CN",
+   "category": "PC10",
+   "product": "로봇/RPA - 산업용 로봇",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 D356). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "쓰리디시스템즈코리아",
+   "country": "KR",
+   "category": "PC21",
+   "product": "AI 팩토리 특별관 - Physical AI & Execution",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 참가기업 리스트 게재(부스 P230). url은 목록 PDF(회사 홈페이지 미확인). 품목은 목록 분류 표기",
+   "evidence_refs": [
+    "e2",
+    "e31"
+   ]
+  },
+  {
+   "name": "주식회사 스피드플로어",
+   "country": "KR",
+   "category": "PC03",
+   "product": "차량 탑재형 컨베이어 모듈(무빙 플로어), AMR 탑재형 컨베이어 모듈(2026 신제품)",
+   "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 목록(부스 LB100, 물류 자동화 장치). KOREA MAT 2026에서 AMR 탑재형 컨베이어 모듈 공개, SCM FAIR 2026 참가(헬로티). 상차 시간 평균 1시간30분→5분은 회사 주장",
+   "evidence_refs": [
+    "e31",
+    "e43",
+    "e44"
+   ]
+  },
+  {
+   "name": "오우만오토메이션코리아",
+   "country": "KR",
+   "category": "PC02",
+   "product": "4-Way 셔틀·AGV·AMR 물류 자동화 라인업",
+   "url": "https://hellot.net/news/article.html?no=114291",
+   "medical_reference": "",
+   "api": "",
+   "note": "AW 2027 AI 팩토리 특별관(부스 P232, Physical AI & Execution) 게재. SCM FAIR 2026 참가(관련기사 제목)",
+   "evidence_refs": [
+    "e2",
+    "e44"
+   ]
+  },
+  {
+   "name": "뉴로메카",
+   "country": "KR",
+   "category": "PC10",
+   "product": "협동로봇(용접 특화 '옵티' 등), 액추에이터 '뉴로드라이브'",
+   "url": "https://zdnet.co.kr/view/?no=20261117142241",
+   "medical_reference": "",
+   "api": "",
+   "note": "2026년 3분기 매출 28억원(37.8% 감소). 검색 요약상 HD현대삼호에 용접 협동로봇 12대 공급",
+   "evidence_refs": [
+    "e36"
+   ]
+  },
+  {
+   "name": "ROEQ",
+   "country": "DK",
+   "category": "PC03",
+   "product": "AMR 상부 모듈·카트·도킹(TML200, TML150, TMC300, TR125/TR1000 Auto, TLR750 Lift 'n' Roll, S-Cart300, PR250, TMS-C1500 등)",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지. MiR Go 게재 제품 다수. Omron MD 시리즈용 리프터·롤러 모듈(대형 롤러 최대 675kg) 공급으로 검색됨",
+   "evidence_refs": [
+    "e32",
+    "e33"
+   ]
+  },
+  {
+   "name": "Nord Modules",
+   "country": "DK",
+   "category": "PC03",
+   "product": "팔레트 무버(PM800, PM1000), 팔레트 리프트, Quick Mover, 게이트, Cobot Tower CT155",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지. KUKA KMP 1500P용 팔레트 상부 모듈도 공급(검색 요약)",
+   "evidence_refs": [
+    "e32",
+    "e33"
+   ]
+  },
+  {
+   "name": "Enabled Robotics",
+   "country": "DK",
+   "category": "PC03",
+   "product": "MC600, MC250(AMR+로봇팔 모바일 매니퓰레이터), ER-ABILITY",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지. 제품명은 MiR Go 페이지 URL에서 회사명 추정",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "item",
+   "country": "DE",
+   "category": "PC15",
+   "product": "MiR250 Shelf Carrier용 Base Cart",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "Palomat",
+   "country": "",
+   "category": "PC03",
+   "product": "PALOMAT AMR",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "Interroll",
+   "country": "DE",
+   "category": "PC03",
+   "product": "LCP AMR Top Module(50kg 이하 경량 화물용 벨트·롤러형)",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지. MiR250이 엘리베이터로 다층 이동한 사례 소개(검색 요약)",
+   "evidence_refs": [
+    "e32",
+    "e33"
+   ]
+  },
+  {
+   "name": "Hyperion",
+   "country": "",
+   "category": "PC03",
+   "product": "팔레트 핸들링 컨베이어, 멀티존 컨베이어, MiR250용 롤러 컨베이어, 팔레트 스탠드",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "Link Devices",
+   "country": "",
+   "category": "PC03",
+   "product": "팔레트 랙, TP250CF, 팔레트 리프트 스테이션",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "cts",
+   "country": "",
+   "category": "PC03",
+   "product": "RG-TLA-LP, RGMZ-LP, RG-LP 등",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "Mossman Tebbs",
+   "country": "GB",
+   "category": "PC15",
+   "product": "Modular Cart",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "NovaticLab",
+   "country": "",
+   "category": "PC03",
+   "product": "NOVAMove Porter",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "EsyPro",
+   "country": "",
+   "category": "PC15",
+   "product": "Esyair Mobile Cart",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "MTS",
+   "country": "",
+   "category": "PC03",
+   "product": "Roll Conveyor, Pallet Lifter, TEMBO",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "Noll",
+   "country": "DE",
+   "category": "PC03",
+   "product": "PCB Magazine Feeder, 이동형 공기살균 상부 모듈, 리프팅 유닛, 박스 이송 스테이션",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "OliRobot",
+   "country": "",
+   "category": "PC03",
+   "product": "Dual Tote Conveyor, 팔레트 랙, 로봇 컨베이어 도킹 스테이션",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "TruPhysics",
+   "country": "DE",
+   "category": "PC03",
+   "product": "TruLifter Mobile",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "IDEC",
+   "country": "JP",
+   "category": "PC03",
+   "product": "MT1A-W250",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "KK-tech",
+   "country": "",
+   "category": "PC03",
+   "product": "PS1 Pallet Fork",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "Vention",
+   "country": "CA",
+   "category": "PC21",
+   "product": "Next-day custom top modules(맞춤 상부 모듈)",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "Autotec",
+   "country": "",
+   "category": "PC03",
+   "product": "Stub Shaft Interface Conveyor",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "Melton Machine",
+   "country": "US",
+   "category": "PC03",
+   "product": "AMR Conveyor Interface, Heavy Duty Lift Station",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "Robotic Innovation",
+   "country": "",
+   "category": "PC03",
+   "product": "SMART Pallet Rack, SMART Pallet Station Lift 600/1250",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "SOCO",
+   "country": "",
+   "category": "PC03",
+   "product": "Pallet Magazine PalManager Fixed",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "Automated Motion",
+   "country": "",
+   "category": "PC03",
+   "product": "Conveyor Dock, Pallet Stand",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "NONEAD",
+   "country": "",
+   "category": "PC03",
+   "product": "Lift Top System CB3, Shelf Carrier System CB5, nCobot2510e(모바일 코봇)",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "Element Innovation",
+   "country": "",
+   "category": "PC03",
+   "product": "회전 팔레트·카트·제품 스탠드",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "Black Controls Company",
+   "country": "US",
+   "category": "PC03",
+   "product": "Conveyor Top Module(MiR 600/1350용 구동 롤러)",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32",
+    "e33"
+   ]
+  },
+  {
+   "name": "Omni",
+   "country": "",
+   "category": "PC03",
+   "product": "Cart, TMPE",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "Fine Robot Modules",
+   "country": "",
+   "category": "PC03",
+   "product": "TP250SL",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "Astech Projects",
+   "country": "GB",
+   "category": "PC09",
+   "product": "Robotic Lab Assistant",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "Gibas",
+   "country": "",
+   "category": "PC03",
+   "product": "Rewind",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "Modula",
+   "country": "IT",
+   "category": "PC11",
+   "product": "VLM & AMR Integration",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "Ai Automation",
+   "country": "",
+   "category": "PC04",
+   "product": "AI Door, AI Elevator System with OPC UA, AI Button, AI Presence Sensor, AI Smart Fire Alarm Module",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "RoboConnect",
+   "country": "",
+   "category": "PC04",
+   "product": "Rocon Elevator Interface Panel",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "DYNAMOTION",
+   "country": "",
+   "category": "PC25",
+   "product": "Wireless & Battery-less Buttons(무선·무배터리 호출 버튼)",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "Sorion",
+   "country": "",
+   "category": "PC17",
+   "product": "Fleetware",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "Meili Robots",
+   "country": "DK",
+   "category": "PC17",
+   "product": "Meili FMS(멀티벤더 플릿 관리)",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "InOrbit",
+   "country": "US",
+   "category": "PC17",
+   "product": "Robot Operations Platform",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "Konica Minolta",
+   "country": "JP",
+   "category": "PC17",
+   "product": "sWorkflow, sConnect",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "Locixx",
+   "country": "",
+   "category": "PC17",
+   "product": "ConnectedThinks",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "Intelligent Systems",
+   "country": "",
+   "category": "PC17",
+   "product": "Next Step",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "Flexware",
+   "country": "",
+   "category": "PC17",
+   "product": "LIFT",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "SVT",
+   "country": "",
+   "category": "PC17",
+   "product": "SoftBot Platform",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "Trio Mobil",
+   "country": "TR",
+   "category": "PC17",
+   "product": "AMR Safety Solutions",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "Alfa Test",
+   "country": "",
+   "category": "PC17",
+   "product": "Relative Markers",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/",
+   "medical_reference": "",
+   "api": "",
+   "note": "MiR Go 파트너 제품 게재. url은 MiR Go 목록 페이지.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "Omron(오므론)",
+   "country": "JP",
+   "category": "PC02",
+   "product": "MD 시리즈 AMR(ROEQ 리프터·롤러 모듈 통합형)",
+   "url": "https://www.robotics247.com/article/omron_launches_new_integrated_amr_offerings_with_lifter_roller_modules_from_roeq/omron",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "현대엘리베이터",
+   "country": "KR",
+   "category": "PC04",
+   "product": "미리(MIRI) API·미리 로봇 서비스(로봇-승강기 연동 클라우드 플랫폼)",
+   "url": "https://kidd.co.kr/news/248131",
+   "medical_reference": "용인세브란스병원: LG전자·SK텔레콤·트위니 의료 서비스 로봇 11대가 승강기 연동으로 혈액·검체·의료물품 운반(2026-04 보도, 운영 중)",
+   "api": "미리 API: VCS(로봇 관제)와 엘리베이터 제어반 사이 중계, 출발·목적층 전달→호출→탑승 준비 신호→탑승 명령",
+   "note": "60개 이상 로봇 제조사 계정 등록, 국내 약 91대 엘리베이터·70여 대 로봇 적용(회사 주장). KT·LG전자와 2023년 로봇-승강기 연계 협약(검색 요약)",
+   "evidence_refs": [
+    "e34",
+    "e49"
+   ]
+  },
+  {
+   "name": "현대무벡스",
+   "country": "KR",
+   "category": "PC02",
+   "product": "AGV(엘리베이터 호출·탑승 시연)",
+   "url": "https://kidd.co.kr/news/248131",
+   "medical_reference": "",
+   "api": "",
+   "note": "ILEK 2026에서 현대엘리베이터 미리 API로 AGV 승강기 탑승 시연",
+   "evidence_refs": [
+    "e49"
+   ]
+  },
+  {
+   "name": "SK텔레콤",
+   "country": "KR",
+   "category": "PC01",
+   "product": "의료 서비스 로봇 운영(용인세브란스병원)",
+   "url": "https://www.heraldk.com/article/2026040216572543326",
+   "medical_reference": "용인세브란스병원(2026-04 보도 시점 운영 중)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e34"
+   ]
+  },
+  {
+   "name": "클로봇",
+   "country": "KR",
+   "category": "PC17",
+   "product": "로봇-엘리베이터 연동, 청소로봇",
+   "url": "https://byline.network/2024/03/28-367/",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약상 청소로봇 2종이 한국로봇산업진흥원 엘리베이터 탑승용 청소로봇 안전성 평가를 국내 최초 통과",
+   "evidence_refs": [
+    "e35"
+   ]
+  },
+  {
+   "name": "네이버",
+   "country": "KR",
+   "category": "PC26",
+   "product": "로봇-엘리베이터 연동 분야 진출(기사 언급)",
+   "url": "https://byline.network/2024/03/28-367/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e35"
+   ]
+  },
+  {
+   "name": "에어키",
+   "country": "KR",
+   "category": "PC25",
+   "product": "Wi-Fi 기반 RTLS·IoT '스마트 스페이스'(위치추적 엔진, 대시보드, 자산 태그)",
+   "url": "https://byline.network/2022/03/15-171",
+   "medical_reference": "삼성서울병원 병동 이동자산 위치관리(2022 보도, 현재 상태 불명). 서울아산병원·한림대의료원도 고객으로 언급",
+   "api": "",
+   "note": "2002년 설립 유무선 네트워크 통합 기업",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "name": "ジーコム(G-COM)",
+   "country": "JP",
+   "category": "PC25",
+   "product": "Coco Helper 시리즈 무선 너스콜(스마트폰 연동, 영상 확인형)",
+   "url": "https://www.ipros.com/en/cg2/Nurse Call System/",
+   "medical_reference": "",
+   "api": "",
+   "note": "IPROS 너스콜 분류 게재",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "name": "パシフィック湘南",
+   "country": "JP",
+   "category": "PC25",
+   "product": "간이 무선 너스콜 'Sonnet-kun'",
+   "url": "https://www.ipros.com/en/cg2/Nurse Call System/",
+   "medical_reference": "",
+   "api": "",
+   "note": "IPROS 게재",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "name": "エクセルエンジニアリング",
+   "country": "JP",
+   "category": "PC25",
+   "product": "Watchman 3 무선 너스콜(920MHz LoRa)",
+   "url": "https://www.ipros.com/en/cg2/Nurse Call System/",
+   "medical_reference": "",
+   "api": "",
+   "note": "IPROS 게재",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "name": "平和テクノシステム",
+   "country": "JP",
+   "category": "PC25",
+   "product": "Yui Station 너스콜 중앙관리 시스템",
+   "url": "https://www.ipros.com/en/cg2/Nurse Call System/",
+   "medical_reference": "",
+   "api": "",
+   "note": "IPROS 게재",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "name": "名電通",
+   "country": "JP",
+   "category": "PC25",
+   "product": "Nurse Ecall(전화 통합형 너스콜)",
+   "url": "https://www.ipros.com/en/cg2/Nurse Call System/",
+   "medical_reference": "",
+   "api": "",
+   "note": "IPROS 게재",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "name": "テクノスジャパン",
+   "country": "JP",
+   "category": "PC25",
+   "product": "Kana Call(간이 단방향 너스콜, PC 연결)",
+   "url": "https://www.ipros.com/en/cg2/Nurse Call System/",
+   "medical_reference": "",
+   "api": "",
+   "note": "IPROS 게재",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "name": "ヤマダデンキ 법인사업부",
+   "country": "JP",
+   "category": "PC25",
+   "product": "영상통화 너스콜 앱(Android·iOS)",
+   "url": "https://www.ipros.com/en/cg2/Nurse Call System/",
+   "medical_reference": "",
+   "api": "",
+   "note": "IPROS 게재",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "name": "CARECOM(ケアコム)",
+   "country": "JP",
+   "category": "PC25",
+   "product": "BCAC 디지털형 너스콜·케어관리 시스템",
+   "url": "https://www.carecom.jp/global/solutions/nurse-call-bcac/",
+   "medical_reference": "",
+   "api": "의료기기 연동 언급",
+   "note": "JCI·TEMOS 인증 기여 주장",
+   "evidence_refs": [
+    "e40"
+   ]
+  },
+  {
+   "name": "Honeywell(Intelligent Life Care)",
+   "country": "US",
+   "category": "PC25",
+   "product": "병원·요양시설용 호출 시스템, RTLS",
+   "url": "https://automation.honeywell.com/kr/ko/products/sensing-solutions/intelligent-life-care/call-systems",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 결과로만 확인. 국내 판매 여부 미확인",
+   "evidence_refs": []
+  },
+  {
+   "name": "DB손해보험",
+   "country": "KR",
+   "category": "PC23",
+   "product": "서비스 로봇 전용 보험(AI 서빙로봇 영업배상, 2021), 실내외 자율주행 로봇 종합보험(뉴빌리티 협약)",
+   "url": "https://www.tech42.co.kr/?p=2606",
+   "medical_reference": "",
+   "api": "",
+   "note": "보험료 미공개",
+   "evidence_refs": [
+    "e41"
+   ]
+  },
+  {
+   "name": "현대해상",
+   "country": "KR",
+   "category": "PC23",
+   "product": "로보틱스 기반 보험·금융 연계 모델(현대차·기아 협력)",
+   "url": "https://www.inews24.com/view/1910307",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e41"
+   ]
+  },
+  {
+   "name": "SK인텔릭스",
+   "country": "KR",
+   "category": "PC23",
+   "product": "AI 웰니스 로봇 '나무엑스' 렌탈·서비스",
+   "url": "https://www.dailian.co.kr/news/view/1678469",
+   "medical_reference": "",
+   "api": "",
+   "note": "강남구 로봇 테스트베드, 2026 대규모 융합로봇 실증 참여",
+   "evidence_refs": [
+    "e42"
+   ]
+  },
+  {
+   "name": "코웨이",
+   "country": "KR",
+   "category": "PC23",
+   "product": "렌탈(2026년 3월 정관에 로봇 제조·판매·임대·서비스 추가)",
+   "url": "https://www.dailian.co.kr/news/view/1678469",
+   "medical_reference": "",
+   "api": "",
+   "note": "로봇 사업 준비 단계",
+   "evidence_refs": [
+    "e42"
+   ]
+  },
+  {
+   "name": "쿠쿠홈시스",
+   "country": "KR",
+   "category": "PC23",
+   "product": "렌탈(2026년 3월 정관에 외식업 로봇 솔루션·조리로봇 판매·설치·유지보수 추가)",
+   "url": "https://www.dailian.co.kr/news/view/1678469",
+   "medical_reference": "",
+   "api": "",
+   "note": "본격 사업 전(1분기 보고서 기준)",
+   "evidence_refs": [
+    "e42"
+   ]
+  },
+  {
+   "name": "윌로그",
+   "country": "KR",
+   "category": "PC23",
+   "product": "물류 IoT 센서 '윌로그 인텔리전스', 물류 전용 보험 'Willog Insurance'(KOREA MAT 2026 출시)",
+   "url": "https://www.hellot.net/news/article.html?no=111955",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e43"
+   ]
+  },
+  {
+   "name": "니어솔루션",
+   "country": "KR",
+   "category": "PC17",
+   "product": "WES(창고실행시스템, DPS/DAS 전환 카트), AI Execution Intelligence",
+   "url": "https://www.hellot.net/news/article.html?no=111955",
+   "medical_reference": "",
+   "api": "",
+   "note": "KOREA MAT 2026 참가",
+   "evidence_refs": [
+    "e43"
+   ]
+  },
+  {
+   "name": "딥파인",
+   "country": "KR",
+   "category": "PC12",
+   "product": "스마트글라스 핸즈프리 피킹, 가상 DAS 피킹 시스템",
+   "url": "https://www.hellot.net/news/article.html?no=111955",
+   "medical_reference": "",
+   "api": "",
+   "note": "피킹 생산성 58% 이상 향상·재고조사 정확도 99% 이상은 회사 주장. SCM FAIR 2026 참가",
+   "evidence_refs": [
+    "e43",
+    "e44"
+   ]
+  },
+  {
+   "name": "코그넥스 코리아",
+   "country": "KR",
+   "category": "PC13",
+   "product": "스마트 비전 'In-Sight 3800'(분당 최대 2,500개 검사, OCR)",
+   "url": "https://www.hellot.net/news/article.html?no=111955",
+   "medical_reference": "",
+   "api": "",
+   "note": "KOREA MAT 2026 참가",
+   "evidence_refs": [
+    "e43"
+   ]
+  },
+  {
+   "name": "쿠팡",
+   "country": "KR",
+   "category": "PC26",
+   "product": "물류센터 AGV·ACR·오토배거 운영",
+   "url": "https://www.hellot.net/news/article.html?no=111955",
+   "medical_reference": "",
+   "api": "",
+   "note": "KOREA MAT 2026 참가",
+   "evidence_refs": [
+    "e43"
+   ]
+  },
+  {
+   "name": "CJ대한통운",
+   "country": "KR",
+   "category": "PC26",
+   "product": "휴머노이드 피킹 실증, 풀필먼트",
+   "url": "https://www.hellot.net/news/article.html?no=111955",
+   "medical_reference": "",
+   "api": "",
+   "note": "KOREA MAT 2026 참가. 휴머노이드 협력사 표기가 기사 내 엇갈림(로보티즈/레인보우로보틱스)",
+   "evidence_refs": [
+    "e43"
+   ]
+  },
+  {
+   "name": "위밋모빌리티",
+   "country": "KR",
+   "category": "PC26",
+   "product": "배차 플랫폼 '루티 프로', 저온 물류 '루티 콜드아이'",
+   "url": "https://www.hellot.net/news/article.html?no=111955",
+   "medical_reference": "",
+   "api": "",
+   "note": "KOREA MAT 2026 참가",
+   "evidence_refs": [
+    "e43"
+   ]
+  },
+  {
+   "name": "고박스",
+   "country": "KR",
+   "category": "PC26",
+   "product": "짐 배송 '스팟', 삼륜 전기 상용차 '트리고', 분류 시스템 'AiPort'",
+   "url": "https://www.hellot.net/news/article.html?no=111955",
+   "medical_reference": "",
+   "api": "",
+   "note": "KOREA MAT 2026 참가",
+   "evidence_refs": [
+    "e43"
+   ]
+  },
+  {
+   "name": "XYZ로보틱스코리아",
+   "country": "KR",
+   "category": "PC09",
+   "product": "AI 물체 인식·멀티 그리퍼 기반 상하차 로봇",
+   "url": "https://hellot.net/news/article.html?no=114291",
+   "medical_reference": "",
+   "api": "",
+   "note": "SCM FAIR 2026 참가(관련기사 제목)",
+   "evidence_refs": [
+    "e44"
+   ]
+  },
+  {
+   "name": "캐파(CAPA)",
+   "country": "KR",
+   "category": "PC21",
+   "product": "온라인 제조 플랫폼(CNC·3D프린팅·판금·사출 견적, 제품개발, 위탁생산), 팩토리마켓",
+   "url": "https://www.capa.ai",
+   "medical_reference": "",
+   "api": "",
+   "note": "국내외 1만여 고객사(자사 표기)",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "Xometry",
+   "country": "US",
+   "category": "PC21",
+   "product": "온라인 제조 마켓플레이스(CNC, 3D프린팅, 판재, 사출, 다이캐스팅 등), 즉시견적",
+   "url": "https://www.xometry.com",
+   "medical_reference": "",
+   "api": "",
+   "note": "공급사 5,000, 구매자 90,000(자사 표기)",
+   "evidence_refs": [
+    "e17",
+    "e28"
+   ]
+  },
+  {
+   "name": "Protolabs",
+   "country": "US",
+   "category": "PC21",
+   "product": "디지털 제조(사출, CNC, 3D프린팅, 판금), 즉시견적",
+   "url": "https://www.protolabs.com",
+   "medical_reference": "",
+   "api": "",
+   "note": "ISO 13485 등 인증 표기",
+   "evidence_refs": [
+    "e18",
+    "e28"
+   ]
+  },
+  {
+   "name": "Hubs(Protolabs Network)",
+   "country": "NL",
+   "category": "PC21",
+   "product": "제조 네트워크(3D프린팅, CNC, 판금, 사출)",
+   "url": "https://www.hubs.com",
+   "medical_reference": "",
+   "api": "",
+   "note": "'hundreds of manufacturers'",
+   "evidence_refs": [
+    "e19",
+    "e28"
+   ]
+  },
+  {
+   "name": "크몽",
+   "country": "KR",
+   "category": "PC21",
+   "product": "프리랜서 마켓(제품·기구 설계, 제품제작 외주) 및 가격 가이드",
+   "url": "https://kmong.com/prices/%EC%A0%9C%ED%92%88%EA%B8%B0%EA%B5%AC-%EC%84%A4%EA%B3%84",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e20",
+    "e21",
+    "e50"
+   ]
+  },
+  {
+   "name": "3D로봇(크몽 판매자)",
+   "country": "KR",
+   "category": "PC21",
+   "product": "제품설계·3D설계·기구설계 외주(66만~550만원 패키지)",
+   "url": "https://kmong.com/gig/775551",
+   "medical_reference": "",
+   "api": "",
+   "note": "개인 판매자, 리뷰 0건",
+   "evidence_refs": [
+    "e50"
+   ]
+  },
+  {
+   "name": "Wikifactory",
+   "country": "GB",
+   "category": "PC21",
+   "product": "온라인 제조 서비스·제품개발 커뮤니티",
+   "url": "https://wikifactory.com/platform/digital-manufacturing/",
+   "medical_reference": "",
+   "api": "",
+   "note": "커뮤니티 14만 명 이상(자사 표기)",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "name": "Geomiq",
+   "country": "GB",
+   "category": "PC21",
+   "product": "온라인 제조(사출, CNC, 3D프린팅, 판금)",
+   "url": "https://wikifactory.com/platform/digital-manufacturing/",
+   "medical_reference": "",
+   "api": "",
+   "note": "Wikifactory 정리 글 기준(작성 시점 불명)",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "name": "Stratasys",
+   "country": "US",
+   "category": "PC21",
+   "product": "3D프린팅·CNC·우레탄 캐스팅·사출 서비스",
+   "url": "https://wikifactory.com/platform/digital-manufacturing/",
+   "medical_reference": "",
+   "api": "",
+   "note": "Wikifactory 정리 글 기준(작성 시점 불명)",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "name": "Weerg",
+   "country": "IT",
+   "category": "PC21",
+   "product": "온라인 3D프린팅·CNC(유럽 1~3일 배송)",
+   "url": "https://wikifactory.com/platform/digital-manufacturing/",
+   "medical_reference": "",
+   "api": "",
+   "note": "Wikifactory 정리 글 기준(작성 시점 불명)",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "name": "MFG",
+   "country": "US",
+   "category": "PC21",
+   "product": "제조 소싱 마켓플레이스('1,000s of suppliers')",
+   "url": "https://wikifactory.com/platform/digital-manufacturing/",
+   "medical_reference": "",
+   "api": "",
+   "note": "Wikifactory 정리 글 기준(작성 시점 불명)",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "name": "Shapeways",
+   "country": "US",
+   "category": "PC21",
+   "product": "온라인 3D프린팅 및 2차 가공 서비스",
+   "url": "https://wikifactory.com/platform/digital-manufacturing/",
+   "medical_reference": "",
+   "api": "",
+   "note": "Wikifactory 정리 글 기준(작성 시점 불명)",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "name": "Proto&Go",
+   "country": "ES",
+   "category": "PC21",
+   "product": "CNC·진공주형·3D프린팅(24시간 내 견적)",
+   "url": "https://wikifactory.com/platform/digital-manufacturing/",
+   "medical_reference": "",
+   "api": "",
+   "note": "Wikifactory 정리 글 기준(작성 시점 불명)",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "name": "모노스케일",
+   "country": "KR",
+   "category": "PC21",
+   "product": "지역 제조기업 매칭 플랫폼(기술제조·3D프린터 아웃소싱)",
+   "url": "https://thevc.kr/monosacle/products",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약으로만 확인",
+   "evidence_refs": []
+  },
+  {
+   "name": "마포 3D-FAB(3D프린팅혁신성장센터)",
+   "country": "KR",
+   "category": "PC24",
+   "product": "3D모델링-3D프린팅-후가공 시제품 제작 지원(산업용 3D프린터 6종)",
+   "url": "https://www.venturesquare.net/announcement/1041056",
+   "medical_reference": "",
+   "api": "",
+   "note": "운영 쓰리디프린팅연구조합, 과기정통부·정보통신산업진흥원 산하. https://3d-fab.kr",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "name": "쓰리디프린팅연구조합",
+   "country": "KR",
+   "category": "PC24",
+   "product": "3D프린팅 전문기술 활용지원 사업 운영",
+   "url": "https://www.venturesquare.net/announcement/1041056",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "name": "정보통신산업진흥원(NIPA)",
+   "country": "KR",
+   "category": "PC24",
+   "product": "3D-FAB 소관 기관",
+   "url": "https://www.venturesquare.net/announcement/1041056",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "name": "한국생산기술연구원(KITECH)",
+   "country": "KR",
+   "category": "PC22",
+   "product": "중소기업 테크컨택센터(설계·공정·시제품 애로 상담), 개방형 실험실 40여 개, 지역본부 시제품 제작 지원",
+   "url": "https://partner.kitech.re.kr",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약 기준",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "name": "중소벤처기업부",
+   "country": "KR",
+   "category": "PC24",
+   "product": "메이커 스페이스 사업(일반랩·전문랩, 2026 제조전문형 모델)",
+   "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148966002",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e24",
+    "e25",
+    "e26"
+   ]
+  },
+  {
+   "name": "창업진흥원",
+   "country": "KR",
+   "category": "PC24",
+   "product": "메이커 스페이스·제조창업 지원 사업 운영",
+   "url": "https://www.kised.or.kr/menu.es?mid=a10211010000",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "name": "메이크올(makeall)",
+   "country": "KR",
+   "category": "PC24",
+   "product": "전국 메이커 스페이스 통합 포털(공간·장비 검색, 예약)",
+   "url": "https://www.makeall.com",
+   "medical_reference": "",
+   "api": "",
+   "note": "WebFetch로 내용이 읽히지 않음",
+   "evidence_refs": [
+    "e24"
+   ]
+  },
+  {
+   "name": "한국디자인진흥원",
+   "country": "KR",
+   "category": "PC24",
+   "product": "디자인-온라인제조플랫폼서비스 사업(디자인 개발·시제품 제작 연결)",
+   "url": "https://www.venturesquare.net/announcement/1042626",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e27"
+   ]
+  },
+  {
+   "name": "MHI",
+   "country": "US",
+   "category": "PC24",
+   "product": "ProMat·MODEX 주최(미국 물류·자재취급 협회)",
+   "url": "https://www.promatshow.com",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e5",
+    "e6",
+    "e47"
+   ]
+  },
+  {
+   "name": "Messe Düsseldorf GmbH",
+   "country": "DE",
+   "category": "PC24",
+   "product": "MEDICA 주최",
+   "url": "https://www.medica-tradefair.com",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "name": "Messe München GmbH",
+   "country": "DE",
+   "category": "PC24",
+   "product": "automatica 운영(저작권 표기)",
+   "url": "https://automatica-munich.com/en/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "name": "EUROEXPO",
+   "country": "DE",
+   "category": "PC24",
+   "product": "LogiMAT 관련(Messe Stuttgart와 협력)",
+   "url": "https://www.logimat-messe.de/de",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e7"
+   ]
+  },
+  {
+   "name": "Messe Stuttgart",
+   "country": "DE",
+   "category": "PC24",
+   "product": "LogiMAT 개최 장소",
+   "url": "https://www.logimat-messe.de/de",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e7"
+   ]
+  },
+  {
+   "name": "国药励展展览有限责任公司(Reed Sinopharm)",
+   "country": "CN",
+   "category": "PC24",
+   "product": "CMEF 주최",
+   "url": "https://www.cmef.com.cn/exhibitorlist?type=1&cid=18",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e10",
+    "e46"
+   ]
+  },
+  {
+   "name": "한국이앤엑스",
+   "country": "KR",
+   "category": "PC24",
+   "product": "KIMES 주최",
+   "url": "https://www.coex.co.kr/exhibitions/%EC%A0%9C42%ED%9A%8C-%EA%B5%AD%EC%A0%9C-%EC%9D%98%EB%A3%8C%EA%B8%B0%EA%B8%B0-%EB%B0%8F-%EB%B3%91%EC%9B%90%EC%84%A4%EB%B9%84-%EC%A0%84%EC%8B%9C%ED%9A%8C/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "name": "한국의료기기협동조합",
+   "country": "KR",
+   "category": "PC24",
+   "product": "KIMES 공동 주최",
+   "url": "https://www.coex.co.kr/exhibitions/%EC%A0%9C42%ED%9A%8C-%EA%B5%AD%EC%A0%9C-%EC%9D%98%EB%A3%8C%EA%B8%B0%EA%B8%B0-%EB%B0%8F-%EB%B3%91%EC%9B%90%EC%84%A4%EB%B9%84-%EC%A0%84%EC%8B%9C%ED%9A%8C/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "name": "한국의료기기산업협회",
+   "country": "KR",
+   "category": "PC24",
+   "product": "KIMES 공동 주최",
+   "url": "https://www.coex.co.kr/exhibitions/%EC%A0%9C42%ED%9A%8C-%EA%B5%AD%EC%A0%9C-%EC%9D%98%EB%A3%8C%EA%B8%B0%EA%B8%B0-%EB%B0%8F-%EB%B3%91%EC%9B%90%EC%84%A4%EB%B9%84-%EC%A0%84%EC%8B%9C%ED%9A%8C/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "name": "코엑스(COEX)",
+   "country": "KR",
+   "category": "PC24",
+   "product": "전시장(KIMES, AW, KHF)",
+   "url": "https://www.coex.co.kr/exhibitions/%EC%A0%9C42%ED%9A%8C-%EA%B5%AD%EC%A0%9C-%EC%9D%98%EB%A3%8C%EA%B8%B0%EA%B8%B0-%EB%B0%8F-%EB%B3%91%EC%9B%90%EC%84%A4%EB%B9%84-%EC%A0%84%EC%8B%9C%ED%9A%8C/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e11",
+    "e1"
+   ]
+  },
+  {
+   "name": "(주)케이와이엑스포(KY EXPOSITION)",
+   "country": "KR",
+   "category": "PC24",
+   "product": "KOREA MAT 주최·운영",
+   "url": "https://www.koreamat.org/kor/about/company_search.asp",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e3",
+    "e29",
+    "e30"
+   ]
+  },
+  {
+   "name": "경연전람",
+   "country": "KR",
+   "category": "PC24",
+   "product": "KOREA MAT 공동 주최(한국통합물류협회 페이지 표기)",
+   "url": "https://www.koila.or.kr/contents.php?con_id=busi02_k-mat",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "name": "한국통합물류협회",
+   "country": "KR",
+   "category": "PC24",
+   "product": "KOREA MAT 주최, 협회회원사 목록 공개",
+   "url": "https://www.koila.or.kr/contents.php?con_id=busi02_k-mat",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e4",
+    "e29",
+    "e51"
+   ]
+  },
+  {
+   "name": "대한병원협회",
+   "country": "KR",
+   "category": "PC24",
+   "product": "K-HOSPITAL FAIR(KHF) 주최",
+   "url": "https://www.dailypharm.com/user/news/341576",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e12",
+    "e48"
+   ]
+  },
+  {
+   "name": "메쎄이상",
+   "country": "KR",
+   "category": "PC24",
+   "product": "KHF 주관(검색 요약)",
+   "url": "https://www.showsbee.com/fairs/103835-K-Hospital-Fair-2027.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "한국AI·로봇산업협회",
+   "country": "KR",
+   "category": "PC24",
+   "product": "로보월드 공동주관(검색 요약상 협회명)",
+   "url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/199b5796298c13a9c9c7011389030913/9a9db098b587ee18b321c826f3707a49",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "제어·로봇·시스템학회",
+   "country": "KR",
+   "category": "PC24",
+   "product": "로보월드 공동주관",
+   "url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/199b5796298c13a9c9c7011389030913/9a9db098b587ee18b321c826f3707a49",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "퀄컴코리아",
+   "country": "KR",
+   "category": "PC26",
+   "product": "2026 로보월드 제조 AX 세션",
+   "url": "https://kidd.co.kr/news/247876",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "name": "DN솔루션즈",
+   "country": "KR",
+   "category": "PC26",
+   "product": "2026 로보월드 제조 AX 세션",
+   "url": "https://kidd.co.kr/news/247876",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "name": "브릴스",
+   "country": "KR",
+   "category": "PC17",
+   "product": "2026 로보월드 제조 AX 세션(AW 2027 AI 팩토리 특별관 P100, Orchestration & Operation)",
+   "url": "https://kidd.co.kr/news/247876",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "name": "엔비디아",
+   "country": "US",
+   "category": "PC26",
+   "product": "2026 로보월드 휴머노이드·피지컬 AI 세션",
+   "url": "https://kidd.co.kr/news/247876",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "name": "에이로봇",
+   "country": "KR",
+   "category": "PC10",
+   "product": "2026 로보월드 휴머노이드·피지컬 AI 세션",
+   "url": "https://kidd.co.kr/news/247876",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "name": "현대자동차",
+   "country": "KR",
+   "category": "PC26",
+   "product": "2026 로보월드 모빌리티 트랙",
+   "url": "https://kidd.co.kr/news/247876",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "name": "Booster Robotics(부스터로보틱스)",
+   "country": "CN",
+   "category": "PC10",
+   "product": "2026 로보월드 참가(기사상 출품 품목 미기재, 휴머노이드 기업)",
+   "url": "https://kidd.co.kr/news/247753",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "Pasini(파시니)",
+   "country": "CN",
+   "category": "PC10",
+   "product": "2026 로보월드 참가(기사상 출품 품목 미기재, 휴머노이드 기업)",
+   "url": "https://kidd.co.kr/news/247753",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "Unitree(유니트리)",
+   "country": "CN",
+   "category": "PC10",
+   "product": "2026 로보월드 참가(기사상 출품 품목 미기재, 휴머노이드 기업)",
+   "url": "https://kidd.co.kr/news/247753",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "이지케어텍",
+   "country": "KR",
+   "category": "PC18",
+   "product": "KHF 2026 참가(의료정보 시스템)",
+   "url": "https://news.mtn.co.kr/news-detail/2026081914085992188",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e48"
+   ]
+  },
+  {
+   "name": "레몬헬스케어",
+   "country": "KR",
+   "category": "PC18",
+   "product": "KHF 2026 참가(디지털 헬스케어)",
+   "url": "https://news.mtn.co.kr/news-detail/2026081914085992188",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e48"
+   ]
+  },
+  {
+   "name": "대웅제약",
+   "country": "KR",
+   "category": "PC26",
+   "product": "KHF 2026 대웅 얼라이언스관(12개사, 약 20부스) 운영",
+   "url": "https://www.dailypharm.com/user/news/341576",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e48"
+   ]
+  },
+  {
+   "name": "휴로틱스",
+   "country": "KR",
+   "category": "PC26",
+   "product": "웨어러블 보행 재활 로봇(KHF 2026 로봇관 별도 부스)",
+   "url": "https://www.dailypharm.com/user/news/341576",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e48"
+   ]
+  },
+  {
+   "name": "뷰웍스",
+   "country": "KR",
+   "category": "PC26",
+   "product": "디지털 병리 슬라이드 스캐너(KHF 2026)",
+   "url": "https://www.dailypharm.com/user/news/341576",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e48"
+   ]
+  },
+  {
+   "name": "한국로슈진단",
+   "country": "KR",
+   "category": "PC18",
+   "product": "NAVIFY Digital Pathology·Clinical Hub(구독형, KHF 2026)",
+   "url": "https://www.dailypharm.com/user/news/341576",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e48"
+   ]
+  },
+  {
+   "name": "주식회사 테크타카",
+   "country": "KR",
+   "category": "PC26",
+   "product": "",
+   "url": "https://www.koila.or.kr/board/board_list.php?board_id=mem_li_regular",
+   "medical_reference": "",
+   "api": "",
+   "note": "한국통합물류협회 협회회원사 목록 1쪽 게재. 목록에 업종 표기 없어 제품 미확인, category는 이름 기준 임시 분류",
+   "evidence_refs": [
+    "e51"
+   ]
+  },
+  {
+   "name": "주식회사 파인허브로지스",
+   "country": "KR",
+   "category": "PC26",
+   "product": "",
+   "url": "https://www.koila.or.kr/board/board_list.php?board_id=mem_li_regular",
+   "medical_reference": "",
+   "api": "",
+   "note": "한국통합물류협회 협회회원사 목록 1쪽 게재. 목록에 업종 표기 없어 제품 미확인, category는 이름 기준 임시 분류",
+   "evidence_refs": [
+    "e51"
+   ]
+  },
+  {
+   "name": "주식회사 콜로세움코퍼레이션",
+   "country": "KR",
+   "category": "PC26",
+   "product": "",
+   "url": "https://www.koila.or.kr/board/board_list.php?board_id=mem_li_regular",
+   "medical_reference": "",
+   "api": "",
+   "note": "한국통합물류협회 협회회원사 목록 1쪽 게재. 목록에 업종 표기 없어 제품 미확인, category는 이름 기준 임시 분류",
+   "evidence_refs": [
+    "e51"
+   ]
+  },
+  {
+   "name": "주식회사 파스토로보틱스",
+   "country": "KR",
+   "category": "PC02",
+   "product": "",
+   "url": "https://www.koila.or.kr/board/board_list.php?board_id=mem_li_regular",
+   "medical_reference": "",
+   "api": "",
+   "note": "한국통합물류협회 협회회원사 목록 1쪽 게재. 목록에 업종 표기 없어 제품 미확인, category는 이름 기준 임시 분류",
+   "evidence_refs": [
+    "e51"
+   ]
+  },
+  {
+   "name": "주식회사 시스윈로보틱스",
+   "country": "KR",
+   "category": "PC02",
+   "product": "",
+   "url": "https://www.koila.or.kr/board/board_list.php?board_id=mem_li_regular",
+   "medical_reference": "",
+   "api": "",
+   "note": "한국통합물류협회 협회회원사 목록 1쪽 게재. 목록에 업종 표기 없어 제품 미확인, category는 이름 기준 임시 분류",
+   "evidence_refs": [
+    "e51"
+   ]
+  },
+  {
+   "name": "(주)동은전지",
+   "country": "KR",
+   "category": "PC26",
+   "product": "",
+   "url": "https://www.koila.or.kr/board/board_list.php?board_id=mem_li_regular",
+   "medical_reference": "",
+   "api": "",
+   "note": "한국통합물류협회 협회회원사 목록 1쪽 게재. 목록에 업종 표기 없어 제품 미확인, category는 이름 기준 임시 분류",
+   "evidence_refs": [
+    "e51"
+   ]
+  },
+  {
+   "name": "타타대우모빌리티 주식회사",
+   "country": "KR",
+   "category": "PC26",
+   "product": "",
+   "url": "https://www.koila.or.kr/board/board_list.php?board_id=mem_li_regular",
+   "medical_reference": "",
+   "api": "",
+   "note": "한국통합물류협회 협회회원사 목록 1쪽 게재. 목록에 업종 표기 없어 제품 미확인, category는 이름 기준 임시 분류",
+   "evidence_refs": [
+    "e51"
+   ]
+  },
+  {
+   "name": "다이렉티드코리아 유한책임회사",
+   "country": "KR",
+   "category": "PC26",
+   "product": "",
+   "url": "https://www.koila.or.kr/board/board_list.php?board_id=mem_li_regular",
+   "medical_reference": "",
+   "api": "",
+   "note": "한국통합물류협회 협회회원사 목록 1쪽 게재. 목록에 업종 표기 없어 제품 미확인, category는 이름 기준 임시 분류",
+   "evidence_refs": [
+    "e51"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "PL-02",
+   "where": "용인세브란스병원(한국)",
+   "what": "현대엘리베이터 미리 API 연동 의료 서비스 로봇 11대(LG전자·SK텔레콤·트위니)로 혈액·검체·의료물품 운반",
+   "period": "~2026-04 보도 시점",
+   "status": "운영 중",
+   "detail": "현대엘리베이터는 미리 API가 병원·호텔·아파트·빌딩 20여 곳, 로봇 50대 이상에 운영 중이라고 밝힘(2026-04). 2026-11에는 국내 약 91대 엘리베이터·70여 대 로봇 적용으로 발표",
+   "evidence_refs": [
+    "e34",
+    "e49"
+   ]
+  },
+  {
+   "item": "PL-02",
+   "where": "용인세브란스병원(한국)",
+   "what": "환자·의료진 동선 RTLS(의료기관 국내 첫 도입으로 보도)",
+   "period": "2020-03 개원~",
+   "status": "불명",
+   "detail": "코로나19 접촉자 파악에 활용, CCTV 확인 대비 시간·인력 절약 발표. 직원 위치 공유 불안으로 설명회·열람 규정 마련, 노조 서명(2021-08). 공급사·규모 미기재",
+   "evidence_refs": [
+    "e38"
+   ]
+  },
+  {
+   "item": "PL-02",
+   "where": "삼성서울병원(한국)",
+   "what": "에어키 Wi-Fi 기반 RTLS '스마트 스페이스'로 병동 이동 의료자산(수액펌프, 산소포화도 측정기, 방광스캐너, 초음파기) 위치·사용·대여·반납 관리",
+   "period": "2022-03 보도~",
+   "status": "불명",
+   "detail": "태그 700여 개, 주요 구역 정확도 99% 이상(회사 주장). 근무 교대 시 건물·병동·층별 자산 현황 확인",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "item": "PL-02",
+   "where": "현대엘리베이터 충주 본사(한국)",
+   "what": "1층 카페 음료를 로봇이 승강기를 타고 사무실로 배달",
+   "period": "~2026-04",
+   "status": "운영 중",
+   "detail": "미리 API 시연 사례로 보도(의료기관 아님)",
+   "evidence_refs": [
+    "e34"
+   ]
+  },
+  {
+   "item": "PL-02",
+   "where": "TE Connectivity Esztergom 공장(헝가리)",
+   "what": "MiR AMR + ROEQ TMC300 상부 모듈 3대, 300E 카트 15대, 도킹 스테이션 10개",
+   "period": "불명",
+   "status": "불명",
+   "detail": "검색 요약으로만 확인(의료기관 아님)",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "item": "PL-02",
+   "where": "KT 운영 서빙로봇(한국)",
+   "what": "KT·DB손해보험 서비스 로봇 전용 보험(AI 서빙로봇 영업배상) 출시와 1년간 사고 데이터 수집",
+   "period": "2021-06~",
+   "status": "불명",
+   "detail": "보험료 미공개. 이후 로봇 특화 보험 공동 개발 계획",
+   "evidence_refs": [
+    "e41"
+   ]
+  },
+  {
+   "item": "PL-15",
+   "where": "전국 메이커스페이스(한국, 중기부)",
+   "what": "일반랩·전문랩·제조전문형 협업랩 운영",
+   "period": "2018~",
+   "status": "운영 중",
+   "detail": "2018년 65곳→2022년 227곳→2026년 47곳(일반랩 9곳). 2026년 9월 유휴장비 700대. 2026년 제조전문형 모델 도입",
+   "evidence_refs": [
+    "e25",
+    "e26"
+   ]
+  }
+ ],
+ "collection_notes": [
+  "WebSearch 20회 모두 사용(예산 20회). 나머지는 WebFetch로 수집함.",
+  "KOREA MAT 회차·주최 표기가 자료마다 다름: 2026 브로슈어는 제16회·주최 한국통합물류협회·(주)케이와이엑스포, 한국통합물류협회 소개 페이지는 제17회·주최 한국통합물류협회·경연전람. 같은 페이지의 2026 결과(1,455개사·4,926부스)와 메트로서울 기사(182개 기업·860부스, 행사명 불명확, 검색 요약)도 크게 다름",
+  "2026 로보월드 참가 규모: 사전 발표 17개국 390개사·1,150부스(산업일보) vs 개막 발표 402개사·1,198부스(산업통상부 보도자료, 검색 요약). 한국로봇산업협회는 검색 결과에서 '한국AI·로봇산업협회'로 표기됨",
+  "현대엘리베이터 미리 API 적용 규모: 2026-04 기사 20여 곳·로봇 50대 이상, 60개 이상 로봇 제조사 등록 vs 2026-11 기사 엘리베이터 약 91대·로봇 70여 대. 단위(현장/엘리베이터)가 달라 직접 비교 어려움",
+  "CMEF 2027 춘계 일정이 같은 jufair 페이지 안에서도 04.09~04.12와 04.07~04.10으로 다르게 표기됨. MODEX 2026 출품사 수도 1,000개 이상(MHI)과 1,200개 이상(MMH)으로 다름",
+  "공식 전시회 사이트 중 KIMES(kimes.kr), 로보월드(robotworld.or.kr, 503), iREX(irex.nikkan.co.jp, 403), KHF(khospital.org), CMEF 목록, AW 디렉토리, MODEX는 동적 로딩·차단으로 WebFetch에서 본문이 읽히지 않음. AW 2027 참가기업 리스트와 KOREA MAT 2026 브로슈어는 이미지·윤곽선 PDF라 렌더링해 육안으로 읽음",
+  "참가사 목록 공개 상태(2026-12-08 확인): AW 2027 PDF 공개(413개 항목), KOREA MAT 참가업체 검색 'COMING SOON', MEDICA 2026 출품사 검색 공개, LogiMAT Ausstellerliste 링크 있음(미열람), automatica·ProMat 디렉토리 링크 있음(미열람), CMEF 展商名录 페이지 있음(목록 미판독)·유료 会刊 판매(jufair), KIMES·KHF·로보월드 목록은 확인 못함",
+  "MiR Go 페이지는 약 111개 제품을 보여주나 'over 160' 애플리케이션이라고 해 전체 목록이 아님. 상부 모듈·인계 장치·엘리베이터/자동문 인터페이스·호출 버튼 공급사가 한 페이지에 모여 있어 PC03·PC04·PC17 보강에 쓸 수 있음. 병원 카트 이송 특화 상부 모듈 자료는 찾지 못함",
+  "KHF 2026에 '병원 자동화·로보틱스' 특별관이 있었으나 기사에는 참가사 명단이 없음. KHF 2026 특별관 참가사, 로보월드 2026 헬스케어 특별관 참가사, KIMES 2027 병원설비 분야 참가사가 병원 물류 공급사 보강에 쓸 만한 출처로 남음",
+  "한국통합물류협회 회원사 게시판은 21쪽이며 업종 표기가 없어 1쪽만 기록함. 2~21쪽(…&page=N)을 더 훑을 수 있음",
+  "크몽 '제품제작' 가격 가이드는 굿즈 소량 제작 중심이라 기구 시제품 비용과 범주가 다름. 기구 설계 패키지 게시가(66만~550만원)는 리뷰 0건 개인 판매자 1곳 자료임",
+  "한국생산기술연구원 지역본부 공고 첨부는 HWP라 WebFetch로 판독되지 않음. 메이커스페이스는 2022년 227곳에서 2026년 47곳으로 줄었다는 보도가 있어, 메이크올 포털의 현재 공간 목록과 대조할 필요가 있음",
+  "AW 2027 목록에서 players로 옮긴 회사는 로봇·물류 관련 품목(산업용 로봇, 로봇 프로세스 자동화, 물류 자동화 장치, 물류이송시스템 등) 위주이며, 비전·센서·드라이브 등 나머지 약 300개 항목은 옮기지 않음. url은 목록 PDF이고 회사별 홈페이지는 확인하지 않음",
+  "더 훑을 만한 질문: 로봇-엘리베이터 연동 표준(국내 KS·단체표준) 유무, 국내 너스콜·호출벨 제조사, 로봇 전용 리스·할부 상품, KHF 병원 자동화·로보틱스관 출품사"
+ ]
+}

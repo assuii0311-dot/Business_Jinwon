@@ -1,0 +1,1856 @@
+{
+ "batch": "C5",
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "TE-D08",
+   "summary": "질병관리청 「백신 보관 및 관리 가이드라인(접종기관용)」 2025.10판은 백신 전용 냉장·냉동고가 디지털 온도제어, 자동 온도 기록, 온도 이탈 알람, 문 잠금 경보 기능을 갖추고 팬 순환으로 온도를 균일하게 유지해야 한다고 적는다. 문이 하나인 냉장·냉동 일체형(기숙사형) 냉장고는 동결 우려로 백신 보관용으로 쓸 수 없고, 유리문 제품은 생백신 직사광선 노출에 주의하라고 한다. 설치 권장 조건은 벽과 10cm 이상, 바닥과 2.5~5cm 간격, 실내 20~25℃다.",
+   "figure": "2~8(평균 5); 10; 2.5~5; 20~25",
+   "unit": "℃; cm; cm; ℃",
+   "evidence_type": "사실",
+   "source_name": "질병관리청 백신 보관 및 관리 가이드라인(접종기관용) 2025.10 (발간번호 11-1790387-100568-14, 군산시 게시 파일)",
+   "source_type": "공공·법령",
+   "url": "https://www.gunsan.go.kr/_cms/board/eFileDownload/155/6736362/91df2c74ca3c583e6dd105349750578e",
+   "location": "3.5.1 백신 보관 장비의 선택, 3.5.2 설치 (본문 10~12쪽)",
+   "source_date": "2025-10",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "가이드라인 스스로 '법적 구속력은 없으므로 ~하여야 한다 표현도 반드시 지켜야 할 의무는 아님'이라고 명시. 개정 업무는 대한민국의학한림원 담당. 1차 B1 e27은 같은 사이트의 다른 파일(이전판 추정)."
+  },
+  {
+   "ref": "e2",
+   "item": "TE-D08",
+   "summary": "같은 가이드라인 3.6.1은 백신 보관 장비에 자동온도기록장치(Digital Data Logger, DDL)를 쓰도록 하며, DDL은 일정 간격 자동 기록, 최고/최저 온도, 설정범위 이탈시간, 경보 알람 기능을 포함하고 냉장고·온도계와 별도 전원을 써야 한다고 적는다. 기록 데이터는 매주 다운로드·검토해 일일 수동 기록과 비교하고, 이탈 즉시 담당자에게 알람이 가야 한다. DDL이 없으면 최고/최저 표시 디지털 온도기록기를 쓰고, 일반 온도계면 매일 2회 이상 점검·기록하며, 온도 기록은 최소 5년 보관한다.",
+   "figure": "2; 5",
+   "unit": "회/일; 년",
+   "evidence_type": "사실",
+   "source_name": "질병관리청 백신 보관 및 관리 가이드라인(접종기관용) 2025.10",
+   "source_type": "공공·법령",
+   "url": "https://www.gunsan.go.kr/_cms/board/eFileDownload/155/6736362/91df2c74ca3c583e6dd105349750578e",
+   "location": "3.6 백신 보관 온도 관리, 3.6.1 온도관리 (본문 12~14쪽), 부록 점검표",
+   "source_date": "2025-10",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "부록 점검표에는 데이터 로거 정확성 최소 연 1회 점검, 배터리 교체 여부 항목이 있다. 업체 블로그(e4)는 자동 기록 데이터 최소 2년 보관을 '원칙'이라고 적어 가이드라인(5년)과 다르다."
+  },
+  {
+   "ref": "e3",
+   "item": "TE-D08",
+   "summary": "질병관리청·식약처의 「국가예방접종 백신 품질관리 및 안전접종 강화방안」 보도자료(2026-09-30)는 콜드체인 관리체계 강화, 조달·위탁유통업체와 의료기관 현장점검·교육 강화, 자동온도기록장치 활용 확대, 의료기관 온도이탈 발생 시 해당 백신 즉시 격리·관할 보건소 보고 절차 마련을 밝혔다. 온도 관련 수치(건수·예산)는 없다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "질병관리청 보도자료(백신수급과)",
+   "source_type": "공공·법령",
+   "url": "https://www.kdca.go.kr/bbs/kdca/41/312800/artclView.do",
+   "location": "보도자료 본문(콜드체인 항목)",
+   "source_date": "2026-09",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "2027년 피접종자 QR 확인·백신 대조 기능 도입 예정은 온도 관리와 별개 항목."
+  },
+  {
+   "ref": "e4",
+   "item": "TE-D08",
+   "summary": "국내 쇼케이스 판매사 블로그(2026-03-18)는 백신냉장고 가격(VAT 별도)을 소형 50~150L(개인 의원·약국) 150만~300만원, 중형 200~500L 300만~700만원, 대형 600L 이상 800만원 이상으로 제시하고, 같은 용량에서도 데이터로거·원격(SMS) 알람 유무로 100만원 이상 차이 날 수 있다고 적는다. 밸리데이션은 1대당 30만~80만원으로 별도 청구되는 경우가 많고, 체크리스트로 저장 간격 10분 이하, 저장 용량 1년 이상, USB/Wi-Fi/유선랜 추출을 든다.",
+   "figure": "150~300; 300~700; 800+; 100+; 30~80",
+   "unit": "만원(VAT 별도)",
+   "evidence_type": "주장",
+   "source_name": "한성쇼케이스 블로그 '백신냉장고 2026년 구매 가이드'",
+   "source_type": "기업 자료",
+   "url": "https://blog.hansungshowcase.kr/baeksinnaetjatgo-2026nyeon-gumae-gaideu-jeonmungaga-bakhineun-gsp-injeutgwa-gagy",
+   "location": "가격표, GSP 인증 항목, 체크리스트",
+   "source_date": "2026-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "판매사 홍보 글. 제조사·모델명 없음. 잠금 기능 언급 없음."
+  },
+  {
+   "ref": "e5",
+   "item": "TE-D08",
+   "summary": "같은 판매사의 약국냉장고 글(2026-03-20)은 국산 150만원대부터 수입 브랜드 400만원 이상으로 적고, 소형 100~250L 150만~250만원, 중형 300~600L 200만~350만원, 대형·수입 400만원 이상, 일반 업소용 냉장고 30만~100만원대와 비교한다. 온도 편차는 약국냉장고 ±1℃ 이내, 일반 냉장고 ±3~5℃로 적고, KGSP(의약품 유통관리기준) 인증을 기준으로 든다.",
+   "figure": "150~250; 200~350; 400+; ±1; ±3~5",
+   "unit": "만원; ℃",
+   "evidence_type": "주장",
+   "source_name": "한성쇼케이스 블로그 '약국냉장고 2026년 구매 가이드'",
+   "source_type": "기업 자료",
+   "url": "https://blog.hansungshowcase.kr/yakguknaetjatgo-2026nyeon-gumae-gaideu-gagyeok-kgsp-injeut-silsu-top-3",
+   "location": "요약·가격 구간·비교표",
+   "source_date": "2026-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "e4와 용량 구간·가격대가 서로 다르다. 약사법·KGSP 조항 번호는 제시하지 않음. 검색 요약에서는 같은 블로그가 하이얼·일신바이오베이스와 비교한다고 나왔으나 연 두 글에는 없었다."
+  },
+  {
+   "ref": "e6",
+   "item": "TE-D08",
+   "summary": "LK Labkorea 카탈로그(886쪽)는 의약품 냉장고(MRG/MRS 시리즈)를 '의료기기 신고한 제품으로 의료기관에서 이용 가능(제신 21-385호)'으로 표기한다. 560L 1도어 MRG1000(유리문) 7,205,200원·MRS1000(스테인리스문) 7,007,700원, 1040L 2도어 MRG2000 10,341,300원·MRS2000 10,032,100원(VAT·배송비 별도). 0~10℃, 5℃에서 균일도 ±3.0℃, 강제 순환·자동 제상, 고온·저온·문 열림 알람, 컨트롤러 잠금, 도어 잠금, 페이퍼 레코더·Wi-Fi 온도 모니터링(이탈 시 스마트폰 알람) 옵션, IQ/OQ 밸리데이션 서비스가 있다.",
+   "figure": "560; 1040; 7,007,700~7,205,200; 10,032,100~10,341,300; ±3.0",
+   "unit": "L; L; 원; 원; ℃",
+   "evidence_type": "사실",
+   "source_name": "LK Labkorea(랩코리아) 2023 카탈로그 886쪽 의약품 냉장고",
+   "source_type": "기업 자료",
+   "url": "https://www.lklab.com/images/catalog_images_2023/pdf/886.pdf",
+   "location": "886쪽 가격표·사양표",
+   "source_date": "2023",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "외형 MRG1000 w740×d803×h1910mm, MRG2000 w1260×d803×h1910mm, 220V 60Hz, 292/368 W/h. 가격은 게시가로 변동 가능 표기."
+  },
+  {
+   "ref": "e7",
+   "item": "TE-D08",
+   "summary": "Summit Appliance(Accucold Pharma-Vac) ARS1PVDL2B는 1 cu ft(28L), +2~+8℃ 소형 백신 냉장고로 DL2B 데이터로거(ISO/IEC 17025 실험실 NIST 교정, 10초부터 간격 설정, 내부 32,000건+USB 4GB, 비밀번호 보호, 2년 교정 인증서)를 포함한다. 고·저온, 정전(배터리), 문 열림(4분, 1~99분 조정), 센서 고장 알람과 무전압 원격 알람 접점, 공장 장착 키 잠금(배터리식 키패드 잠금 KAL 옵션)이 있다. 이 모델은 NSF/ANSI 456 인증 모델('456' 접미사)이 아니라고 페이지가 적는다.",
+   "figure": "28; 2~8; 32,000; 55×44×50",
+   "unit": "L; ℃; 건; cm",
+   "evidence_type": "주장",
+   "source_name": "Summit Appliance 제품 페이지 ARS1PVDL2B",
+   "source_type": "기업 자료",
+   "url": "https://www.summitappliance.com/catalog/model/ARS1PVDL2B",
+   "location": "제품 사양·알람·잠금 항목",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "CDC·VFC 백신 보관 지침 지원용이라고 주장. 가격 미표시."
+  },
+  {
+   "ref": "e8",
+   "item": "TE-D08",
+   "summary": "의료 유통사 CME Corp은 Summit ARG12PV456(12 cu ft, NSF/ANSI 456 백신 보관 표준 인증, ETL-S to NSF 456)을 $3,723.55에 게시한다. 온도·정전·문 열림·센서 고장 알람, 원격 알람 접점, 공장 장착 키 잠금(키 2개), 설정 변경 비밀번호 보호가 있고 데이터로거 언급은 없다.",
+   "figure": "3,723.55; 12",
+   "unit": "USD; cu ft",
+   "evidence_type": "사실",
+   "source_name": "CME Corp 판매 페이지 ARG12PV456",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.cmecorp.com/arg12pv456-performance-series-pharma-vac-all-refrigerator-certified-to-the-nsf-456-vaccine-storage-standard.html",
+   "location": "가격·사양",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "검색 요약에서는 같은 모델이 $3,622.64로 나와 열어 본 페이지 가격과 다르다. 외형 23.38×24.38×61.75in."
+  },
+  {
+   "ref": "e9",
+   "item": "TE-D08",
+   "summary": "미국 리테일 목록에서 NSF/ANSI 456 인증 Summit/Accucold 의료용 냉장고 할인가가 19인치 ACR32GNSF456 $1,069.45, 1 cu ft ARS1PV456 $1,547.68, 24인치 ACR1011WNSF456 $2,146.00, ACR1321WNSF456 $2,230.74~2,695.00로 나왔다. 일부 목록은 2~4영업일 출고, 일부는 백오더로 표시됐다. Wi-Fi 데이터로거 키트(DL11BWIFIKIT)는 가격 문의다.",
+   "figure": "1,069.45; 1,547.68; 2,146.00; 2,230.74~2,695.00",
+   "unit": "USD",
+   "evidence_type": "사실",
+   "source_name": "Park Ave Appliance 등 리테일 판매 목록(검색 결과)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.parkaveappliance.com/products/sum-acr32gnsf456",
+   "location": "검색 결과 요약",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "여러 리테일 페이지를 종합한 검색 요약으로, 금액과 개별 URL의 대응은 확인하지 않았다."
+  },
+  {
+   "ref": "e10",
+   "item": "TE-D08",
+   "summary": "Thermo Fisher 한국 카탈로그의 TSX5005PV(TSX 고성능 약국용 냉장고)는 1447L(51.1 cu ft), 설정 3~7℃(5℃)이며 표준 도어 잠금과 E-Lock 어댑터 키트 옵션, 원격 알람 접점·4-20mA 트랜스미터 옵션, 차트 레코더 옵션, DeviceLink Connect·Smart-Vue Pro 무선 모니터링 호환을 적는다. 스펙 표에 UL·cUL·CE, 본문에 NSF/ANSI 456 인증이 있고 가격은 견적 요청이다.",
+   "figure": "1447; 3~7; 96×143.5×199.4",
+   "unit": "L; ℃; cm",
+   "evidence_type": "주장",
+   "source_name": "Thermo Fisher Scientific 한국 카탈로그 TSX5005PV",
+   "source_type": "기업 자료",
+   "url": "https://www.thermofisher.com/order/catalog/product/kr/ko/TSX5005PV",
+   "location": "제품 사양 표",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "본문은 2~8℃ 보관을 언급하나 스펙 표는 3~7℃."
+  },
+  {
+   "ref": "e11",
+   "item": "TE-D09",
+   "summary": "「마약류 관리에 관한 법률 시행규칙」 제26조(마약류의 저장): 저장장소는 취급자 업소·사무소 안에 두고 저장시설은 일반인이 쉽게 발견할 수 없는 장소에 이동할 수 없도록 설치(1호), 마약은 이중으로 잠금장치가 설치된 철제금고(동등 이상 견고한 재질 포함)에 저장(2호), 향정신성의약품·임시마약류는 잠금장치가 설치된 장소에 저장하되 업무시간 중 조제대 비치 향정은 제외(3호), 대마 저장장소 잠금·출입제한(4호).",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "국가법령정보센터 마약류 관리에 관한 법률 시행규칙(총리령 제2170호, 2026-11-10 일부개정, 2026-11-12 시행)",
+   "source_type": "공공·법령",
+   "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=291867&chrClsCd=010202&urlMode=lsInfoP&efYd=20261112&ancYnChk=0",
+   "location": "제26조 제1호~제4호 [전문개정 2003.11.17.]",
+   "source_date": "2026-11",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "2차 C1 묶음(RG-05)에도 같은 조문이 기록됨(다른 URL). 이 묶음에서는 보관 장비 요건 근거로 기록."
+  },
+  {
+   "ref": "e12",
+   "item": "TE-D09",
+   "summary": "같은 시행규칙 제21조 제3항은 영 제12조의2 제2호에 따른 점검부를 별지 제24호서식으로 정하며, 별지 제24호서식 명칭은 '의료용 마약류 저장시설 점검부'다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "국가법령정보센터 마약류 관리에 관한 법률 시행규칙",
+   "source_type": "공공·법령",
+   "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=291867&chrClsCd=010202&urlMode=lsInfoP&efYd=20261112&ancYnChk=0",
+   "location": "제21조 제3항, 별지 제24호서식",
+   "source_date": "2026-11",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "점검 주기(주 1회 이상)·보존 기간(2년)은 1차 B1 e22(군산시 안내문) 참조."
+  },
+  {
+   "ref": "e13",
+   "item": "TE-D09",
+   "summary": "메디게이트뉴스(2026-12-04)에 따르면 마약 저장 이중잠금 기준은 그동안 2개의 견고한 문에 각각 잠금장치가 있는 금고를 원칙으로 해 왔으나, 최근 식약처가 1개의 견고한 문에 디지털과 수동 방식 잠금장치를 각각 적용하는 형태도 기준에 부합한다는 의견을 냈다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "메디게이트뉴스 '제이브이엠, 스마트 마약보관함 출시 2027년 상반기로 조정'",
+   "source_type": "언론",
+   "url": "https://www.medigatenews.com/news/1954765419",
+   "location": "기사 본문",
+   "source_date": "2026-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "식약처 의견 원문(회신문)은 확인하지 못함. 보도 내용."
+  },
+  {
+   "ref": "e14",
+   "item": "TE-D09",
+   "summary": "제이브이엠(한미사이언스 계열)의 스마트 마약보관함 D-Station은 ID·비밀번호, 사원증 바코드, 지정맥, 가상키패드 인증과 디지털+수동 결합 이중잠금, 약품별 개별 잠금 셀(병원별 셀 구성 변경), 처방 연계 불출, 사용자·환자·약품별 이력 조회와 영상 기반 추적, 비상 시 일괄 해제, 최대 3대 연동을 갖춘다고 보도됐다. 높이를 낮췄고 하프사이즈 모델을 개발 중이며, 출시는 2026년 하반기 목표에서 2027년 상반기로 조정됐다.",
+   "figure": "3",
+   "unit": "대(연동)",
+   "evidence_type": "주장",
+   "source_name": "메디게이트뉴스(2026-12-04)",
+   "source_type": "언론",
+   "url": "https://www.medigatenews.com/news/1954765419",
+   "location": "기사 본문",
+   "source_date": "2026-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "물리 잠금 추가는 디지털 방식 해킹 등 보안 취약점 보완 목적이라고 기사에 적힘. 가격·도입 병원 언급 없음."
+  },
+  {
+   "ref": "e15",
+   "item": "TE-D09",
+   "summary": "딜사이트 기사는 제이브이엠이 '지난 6월' 이중 잠금장치를 적용하고 마약류 불출·재고를 실시간 관리하는 마약보관함을 출시했다고 적는다. 가격·도입 병원 언급은 없다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "딜사이트 기사(제이브이엠)",
+   "source_type": "언론",
+   "url": "https://dealsite.co.kr/articles/169898",
+   "location": "기사 본문",
+   "source_date": "",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "기사 연도 미표기. 메디게이트뉴스(e14, 2026-12)의 '출시 2027년 상반기로 조정'과 어긋난다. 2차 C1(RG-05)에도 같은 URL이 기록됨."
+  },
+  {
+   "ref": "e16",
+   "item": "TE-D09",
+   "summary": "11번가에 'BS-TD750 마약 병원약국금고 내화 이중금고' 상품이 판매가 780,000원으로 등록돼 있고, 같은 목록에 BS-TD500 이중문 병원 약품 금고(부일금고 표기)도 보인다.",
+   "figure": "780,000",
+   "unit": "원",
+   "evidence_type": "사실",
+   "source_name": "11번가 상품 목록",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.11st.co.kr/products/199009534",
+   "location": "검색 결과 요약",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "페이지가 응답하지 않아 잠금 방식(디지털/열쇠)·크기 미확인. 제조사 '부일'은 검색 요약 추정."
+  },
+  {
+   "ref": "e17",
+   "item": "TE-D09",
+   "summary": "WebstaurantStore는 Omnimed 181487 마약 캐비닛(스테인리스 벽걸이, 16×8×24in, 내부 15.5×7.5×22.5in, 알루미늄 선반 4단, 프로그래머블 키패드+HID 근접 리더, 1문 1잠금)을 $1,239.00에 게시한다. 감사(audit) 소프트웨어 패키지 181490은 $899.00 별매이고 AA 배터리 6개가 필요하며, 2027-01-01 제조사 가격 6% 인상 예고가 있다.",
+   "figure": "1,239.00; 899.00; 6",
+   "unit": "USD; USD; %",
+   "evidence_type": "사실",
+   "source_name": "WebstaurantStore 판매 페이지 Omnimed 181487",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.webstaurantstore.com/narcotic-cabinet-w-audit-lock-and-hd-prox-reader/292181487.html",
+   "location": "가격·사양",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "저장 가능한 감사 이벤트 수·사용자 수는 페이지에 없음."
+  },
+  {
+   "ref": "e18",
+   "item": "TE-D09",
+   "summary": "디지털 마약 캐비닛 판매사 MedServe의 구매 가이드는 가격대를 키 잠금 캐비닛 $100~3,500(대부분 $250~1,500), 전자 키관리 시스템 $1,000~4,500, 디지털 마약 캐비닛 $4,000~7,000, 자동 분배 캐비닛(ADC) 5년 기준 대당 $30,000~100,000로 제시한다. DEA 준수를 위해 이중 잠금이 필요하다고 적고, 일부 전자 키관리 시스템은 사용자 수 제한이 있거나 기록을 약 한 달 뒤 지운다고 쓴다.",
+   "figure": "100~3,500; 1,000~4,500; 4,000~7,000; 30,000~100,000",
+   "unit": "USD",
+   "evidence_type": "주장",
+   "source_name": "MedServe(CareDirect Solutions) 'The Locking Medicine Cabinet Buyer's Guide'",
+   "source_type": "기업 자료",
+   "url": "https://flower-greyhound-2ccz.squarespace.com/narcotic-cabinet-buyers-guide",
+   "location": "가격 범주 표",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "자사 제품군(디지털 마약 캐비닛)을 파는 업체의 비교 자료. 게시일 미표기(© 2026)."
+  },
+  {
+   "ref": "e19",
+   "item": "TE-D09",
+   "summary": "검색 결과에서 Harloff NC16C12-SE1-AVD 중형 마약 캐비닛(시청각 경보, 외문 전자잠금)은 Zoro $1,259.99로 나오며 잠금은 기본 전자잠금(McKesson 표기 푸시버튼 조합)으로 감사 기록 기능이 없다. Omnimed 감사 모델은 공급처별 약 $1,136.09~$1,270.99, 대형 Citadel Nex Gen $2,298.99, 기본 전자잠금 레귤레이터 캐비닛 $605.00로 나왔고, CompX 기반 마약 박스는 최근 15,000회 접근 시도 감사 기록을 제공한다고 나왔다.",
+   "figure": "1,259.99; 1,136.09~1,270.99; 2,298.99; 605.00; 15,000",
+   "unit": "USD; USD; USD; USD; 회",
+   "evidence_type": "사실",
+   "source_name": "Zoro·McKesson·Global Industrial 등 판매 목록(검색 결과)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.zoro.com/harloff-medium-narcotics-cabinet-with-audiovisual-alarm-electronic-locking-outer-door-nc16c12-se1-avd/i/G021856973/",
+   "location": "검색 결과 요약",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "Zoro·Global Industrial은 403으로 열리지 않음. Omnimed Citadel: https://www.zoro.com/omnimed-citadel-nex-gen-narcotic-cabinet-with-audit-digital-lock-24-h-x-16-w-x-8-d-181496/i/G322871088"
+  },
+  {
+   "ref": "e20",
+   "item": "TE-D09",
+   "summary": "Healthcare Purchasing News(2019-01-23)는 Carstens WALLAroo RFID Lock 벽걸이 캐비닛이 직원 배지 태그로 문을 열고 사용자명·시각을 기록해 Wi-Fi로 관리자에게 보내며, 관리자가 원격으로 권한을 부여·회수하고 Wi-Fi가 있으면 데이터 배선이 필요 없다고 소개한다. Capsa N-Sight는 카트 서랍을 배지·근접 센서·SSO·EMR·환자 팔찌 스캔으로 열고 Active Directory로 사용자를 관리하며, Metro는 무선 전자잠금으로 원격 사용자 갱신을 한다. 보관 장비는 보통 15~20년 쓰인다는 업계 발언도 있다.",
+   "figure": "1,000 미만; 15~20",
+   "unit": "USD(Carstens 워크스테이션); 년",
+   "evidence_type": "주장",
+   "source_name": "Healthcare Purchasing News 'When storing is PAR for the course'",
+   "source_type": "언론",
+   "url": "https://www.hpnonline.com/sourcing-logistics/article/13001532/when-storing-is-par-for-the-course",
+   "location": "기사 본문(업체별 소개)",
+   "source_date": "2019-01",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "QC Storage 관계자 발언(15~20년). DSI Modu-Cell 교환 카트(전자잠금·유리문)도 소개."
+  },
+  {
+   "ref": "e21",
+   "item": "TE-D09",
+   "summary": "데일리팜 기사는 향정신성의약품도 마약과 같이 이중잠금 금고 보관이 의무화되어 약국·의료기관 향정약 철제금고 보관이 의무화될 것이라고 전망했다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "데일리팜 '향정의약품 금고 보관 의무화 전망'",
+   "source_type": "언론",
+   "url": "https://m.dailypharm.com/user/news/287787",
+   "location": "기사 본문",
+   "source_date": "2002-11",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "메타데이터 날짜 2002-11-11. 현행 시행규칙 제26조 3호는 향정을 '잠금장치가 설치된 장소'에 저장하도록 하고 있어 전망과 다르다(1차 B1 e20·e21의 2003년 개정 보도 참조)."
+  },
+  {
+   "ref": "e22",
+   "item": "TE-D09",
+   "summary": "검색 결과 요약에 따르면 한미IT가 마약류·향정약을 관리하는 스마트 캐비닛을 선보인 바 있다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "메디칼타임즈 기사(검색 결과)",
+   "source_type": "언론",
+   "url": "https://www.medicaltimes.com/Users/News/NewsView.html?ID=1108909",
+   "location": "검색 결과 요약",
+   "source_date": "",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "페이지 503으로 미열람. 제품명·시점 미확인."
+  },
+  {
+   "ref": "e23",
+   "item": "TE-E01",
+   "summary": "BD Pyxis MedStation ES 브로셔(호주, 2022)는 메인 캐비닛을 6서랍(57.9×67.8×138.2cm), 4서랍+빈(같은 크기), 2서랍(높이 70.9cm), 0서랍(높이 37.3cm, 모듈 캐비닛 연결)으로, 보조(aux)를 7서랍(57.9×68.6×119.4cm), 반높이 컬럼 2문(78.7×71.1×109.2cm), 싱글 컬럼 4문(78.7×71.1×201.9cm), 더블 컬럼 8문(132.1×71.1×201.9cm)으로 제시한다. 서랍은 반높이·전체높이 CUBIE 포켓, MiniDrawer(I-6, I-18), 리턴 빈 옵션 매트릭스 서랍이 있고 2D 바코드 스캐너를 포함한다. Enterprise Server(VMware), 약제정보시스템(PIS) 단일 처방집, Active Directory 사용자 관리 연동을 내세운다.",
+   "figure": "57.9×67.8×138.2; 132.1×71.1×201.9",
+   "unit": "cm",
+   "evidence_type": "주장",
+   "source_name": "BD Pyxis MedStation ES System 브로셔(BD-48054)",
+   "source_type": "기업 자료",
+   "url": "https://pages.bd.com/rs/825-YNO-689/images/BD%20Pyxis%20ES%20Medstation.pdf",
+   "location": "typical configuration 면(메인·보조·서랍)",
+   "source_date": "2022",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "가격 없음. 제품 사양은 모델·국가별 상이 표기."
+  },
+  {
+   "ref": "e24",
+   "item": "TE-E01",
+   "summary": "Omnicell 웹사이트는 Titan XT를 OmniSphere 클라우드에 연결된 신규 ADC로 소개하며 HITRUST 인증 플랫폼, LASA(유사 외관·발음) 경고, 오버라이드 관리 경고, Linux 기반 클라우드 관리·자동 업데이트, 재고 위험 예측을 내세운다. 카메라 기반 책임 추적 기능 Titan Vision은 '개발 중, 일반 출시 전'이라고 적는다. 같은 사이트 제품 목록에 MedChill(추적형 냉장 보관), XT Anesthesia Workstation, XT Controlled Substance Manager, Diversion Management가 있다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Omnicell Titan XT 제품 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.omnicell.com/points-of-care/titan-xt/",
+   "location": "제품 설명",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "출시일·구성·치수 미표기. 기존 XT ADC 페이지(/points-of-care/xt-automated-dispensing-cabinets/)는 404."
+  },
+  {
+   "ref": "e25",
+   "item": "TE-E01",
+   "summary": "Omnicell 제품 장비 사양서(67-2031 AR, 2015)는 1·2·3셀, 반셀, 이동 소모품 카트, OmniRx, OmniTT·Anesthesia TT, Anesthesia Workstation 등 캐비닛 유형과, 사용자 화면 없이 메인에 연결되는 보조 캐비닛을 적는다. 1셀 보조는 104~1,752품목, 26.75×77.56×24.47in, 빈 상태 500lb다. 고보안 잠금 빈 서랍은 한 번에 선택된 약 하나만 열리고(6·12·24빈, 금속 뚜껑, 최대 24품목), 저보안 조명 매트릭스는 최대 24빈, 매트릭스 서랍은 최대 96빈이다. 약품 서랍 모듈과 소모품 구역을 한 캐비닛에 섞을 수 있고, 캐비닛 주위 4in 이격, 실내 22℃ 이하, 내장 UPS를 요구한다.",
+   "figure": "104~1,752; 500; 24; 96; 4",
+   "unit": "품목; lb; 품목/서랍; 빈; in",
+   "evidence_type": "주장",
+   "source_name": "Omnicell Product Equipment Specifications 67-2031 AR (Infrastructure BC 게시)",
+   "source_type": "기업 자료",
+   "url": "https://www.infrastructurebc.com/wp-content/uploads/2019/09/Omnicell-Product-Equipment-Specifications.pdf",
+   "location": "OmniCenter/Color Touch 장, Table 13·17, 50·91·93쪽",
+   "source_date": "2015",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "구형(Color Touch/G4) 세대 사양. SecureVault는 CSM으로 대체됐다고 적힘. AWS·Supply Mobile Cart는 CSA·CE 의료 전기기기 인증."
+  },
+  {
+   "ref": "e26",
+   "item": "TE-E01",
+   "summary": "샌프란시스코 보건국(SFDPH) 보건위원회 계약 요약(2022-09-06 회의)은 Zuckerberg SF General(ZSFG)과 Laguna Honda(LHH)가 리스해 쓰던 Omnicell 캐비닛·포장기·캐러셀과 라이선스·지원을 사들이는 5년(2022-06-30~2027-06-30) $3,334,120 계약을 적는다. 일회성 장비 구매 ZSFG $2,503,134·LHH $104,748, 연간 지원 ZSFG $453,012·LHH $44,340, 연간 추정 $655,892이고, 이전 리스 계약 최종가는 $9,881,201, 이전 유지보수 계약은 $2,169,510이었다. 새 Omnicell 장비로 전환하는 동안 운영 유지 목적이며 GPO Vizient를 통해 선정됐다.",
+   "figure": "3,334,120; 2,503,134; 104,748; 453,012; 44,340; 9,881,201; 2,169,510",
+   "unit": "USD",
+   "evidence_type": "사실",
+   "source_name": "SFDPH Summary of Contract Request to the Health Commission (Contract ID 1000025857)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.sf.gov/sites/default/files/2022-09/HC%20Memo%20-%20Omnicell.cleaned.pdf",
+   "location": "1~2쪽 계약 정보 표",
+   "source_date": "2022-08",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "캐비닛 대수는 적혀 있지 않아 대당 가격은 산출 불가."
+  },
+  {
+   "ref": "e27",
+   "item": "TE-E01",
+   "summary": "데일리팜(2022-11-27)은 병원약사회 설문에 응답한 101개 병원 중 37.6%가 ADC를 운영한다고 답했고, ADC 도입 37개 병원 실태조사에서 약사 처방감사 없이 약이 사용된 병원이 11곳이었다고 보도했다. 응급실 설치율은 90% 이상, 한 병원 수술실 관련 업무 시간이 하루 10.2시간에서 3.1시간으로 줄었고, 국내 도입 역사는 5~6년, 미국 ADC 이용률은 2002년 22.3%에서 2020년 74.5%(600병상 이상 78%)라고 적는다.",
+   "figure": "101; 37.6; 11/37; 90+; 10.2→3.1; 22.3→74.5; 78",
+   "unit": "개; %; 곳; %; 시간/일; %; %",
+   "evidence_type": "사실",
+   "source_name": "데일리팜 '응급실 등에 설치, 적시 투약 가능...이제는 ADC시대'",
+   "source_type": "언론",
+   "url": "https://m.dailypharm.com/user/news/33943",
+   "location": "기사 본문",
+   "source_date": "2022-11",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "제품·제조사·가격 언급 없음. 병원약사회가 충진주기·처방감사 완료 절차·바코드 이용을 담은 활용 가이드라인 권고안을 냈다는 내용은 검색 요약."
+  },
+  {
+   "ref": "e28",
+   "item": "TE-E01",
+   "summary": "데일리팜(2024-03-24)은 병원약사회 표준화이사 발표를 인용해 ADC 이용 병원이 2022년 조사 38곳에서 2023년 말 61곳 이상으로 늘었다고 보도했다. 보라매병원은 2023년 3월 조제실에 ADC를 도입했고 병동·응급실 등 3곳에도 설치돼 있으며, 철제금고 2대가 1대로 줄어 공간이 절반으로 줄었다고 밝혔다. 병원약사회는 충진·식별·배출까지 자동화 기기 지침을 만들 계획이다.",
+   "figure": "38→61+; 3; 2→1",
+   "unit": "곳; 곳; 대(금고)",
+   "evidence_type": "사실",
+   "source_name": "데일리팜 '약사업무 대체하는 로봇...\"잘 쓰면 약, 아니면 독\"'",
+   "source_type": "언론",
+   "url": "https://m.dailypharm.com/user/news/18610",
+   "location": "기사 본문",
+   "source_date": "2024-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "검색 요약에서 '지방 중소병원 중심 ADC 급증, 인력난 요인' 문구는 다른 기사(dailypharm 310064 추정)에서 나온 것으로 이 기사에는 없었다."
+  },
+  {
+   "ref": "e29",
+   "item": "TE-E01",
+   "summary": "제이브이엠 IR 자료는 ADC 'INTIPharm'을 '세계 최초 개발'이라 칭하며, 승인된 권한자가 처방에 따라 의약품 또는 진료 재료를 자동/수동 인출·관리하는 시스템으로 지정맥 권한 인증, 정확한 약품 인식, 환자별 자동 취합·불출, 영상 추적관리를 내세운다. 서울성모병원 약제부 2015 ADC 운용 보고서와 미국 ADC 도입률 92%(Pharmacy Purchasing & Products 2018)를 인용한다.",
+   "figure": "92",
+   "unit": "%(미국 도입률, 인용)",
+   "evidence_type": "주장",
+   "source_name": "제이브이엠 Investor Relations 자료",
+   "source_type": "기업 자료",
+   "url": "https://file.irgo.co.kr/data/BOARD/ATTACH_PDF/K5HN36YTEFBCFNAZ2CYSPS2273QJB4PS202022513017.pdf",
+   "location": "18~21쪽(ADC 면)",
+   "source_date": "2020",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "자료 연도 미표기(파일명·발행주식수 6,330,908주로 2020년 전후 추정). 서랍 구조·가격 없음."
+  },
+  {
+   "ref": "e30",
+   "item": "TE-E01",
+   "summary": "iM증권 리서치(2026-05-04)는 제이브이엠 1분기 연결 매출 455억원(+6.2% YoY), 영업이익 93억원, 내수 218억원, 수출 237억원과 4월 20일 국내 소모품 가격 20% 인상을 적고, 그림12에 '전자동 약품 분배 캐비넷 시스템(ADC) 인티팜(INTIPharm)'을 싣는다.",
+   "figure": "455; 93; 218; 237; 20",
+   "unit": "억원; 억원; 억원; 억원; %",
+   "evidence_type": "사실",
+   "source_name": "iM증권 Company Brief 제이브이엠(054950)",
+   "source_type": "업계 보고서",
+   "url": "https://stock.pstatic.net/stock-research/company/61/20260504_company_318495000.pdf",
+   "location": "1쪽 실적, 5쪽 그림12",
+   "source_date": "2026-05",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "ADC 매출·도입 병원 수는 없음."
+  },
+  {
+   "ref": "e31",
+   "item": "TE-E01",
+   "summary": "펜실베이니아 환자안전보고시스템 권고(ECRI·ISMP 제작, 2005-09)는 약물오류 보고의 약 15%가 ADC를 약의 출처로 적고 그중 23%가 고위험 약물이라고 적는다. 우회 사례로 과다 오버라이드, 재고 확인용 'inventory' 기능으로 약사 검토 전 약 인출, 처방보다 많은 양 인출, 캐비닛이 열린 동안 여러 환자 약 인출을 들고, 오버라이드를 응급 상황으로 제한·오버라이드 보고서 정기 분석·바코드 보충을 권고한다.",
+   "figure": "15; 23",
+   "unit": "%",
+   "evidence_type": "사실",
+   "source_name": "PA-PSRS Patient Safety Advisory Vol.2 No.3 'Problems Associated with Automated Dispensing Cabinets'",
+   "source_type": "공공·법령",
+   "url": "https://collections.nlm.nih.gov/master/borndig/101727379/200509_21.pdf",
+   "location": "1~4쪽",
+   "source_date": "2005-09",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "보충(restocking) 후 확인 절차가 약국 확인만큼 중요할 수 있다고 적음."
+  },
+  {
+   "ref": "e32",
+   "item": "TE-E01",
+   "summary": "Lichtner 등(Eur J Hosp Pharm 2023;30:17–23)은 시드니 아동병원 중환자실에 2019-03-26 도입된 Omnicell ADC의 마약류 관리를 관찰 54시간·면담(간호사 19명 등)·감사로 분석했다. ADC는 거래 자동 기록, 블라인드 카운트, 자동 불일치 점검, 원격 보고로 관리를 바꿨지만 모든 마약류에 맞지 않아 우회와 금고+종이 장부 병행이 생겼고, ADC 냉장고 속 마약류는 증인 없이 접근할 수 있어 종이 장부 기록 우회가 필요했다. ADC에서 꺼낸 마약류 2,632건 중 64%에 폐기량이 기록됐고, 금고 보관 마약류에서 6개월간 불일치 54건이 나왔으며, 불일치 해소 사유로 일반적 'error'를 입력하는 일이 많았다.",
+   "figure": "54; 19; 2,632; 64; 81; 54",
+   "unit": "시간; 명; 건; %; %; 건",
+   "evidence_type": "사실",
+   "source_name": "Lichtner V et al., European Journal of Hospital Pharmacy 2023;30:17–23",
+   "source_type": "학술",
+   "url": "https://eprints.whiterose.ac.uk/id/eprint/174023/6/17.full.pdf",
+   "location": "Abstract, Methods(setting), Results",
+   "source_date": "2021-05",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "온라인 선공개 2021-05-11. 저자 1인이 Omnicell 연구비를 받은 이해상충 공시."
+  },
+  {
+   "ref": "e33",
+   "item": "TE-E01",
+   "summary": "미국 보훈부 감찰관실(VA OIG) 보고서(2025-08-20)는 외래(피부과·정신건강·정형외과 등)에서 쓰는 비프로파일 ADC가 약사 검증 없이 인출을 허용하고 환자 대신 가명·위치·'Floor Stock' 같은 일반 정보 입력을 허용한다고 적는다. 2024 회계연도 캐비닛 A에서 일반 정보로 인출한 23,500건 중 약 10,900건(46%)을 환자까지 추적하지 못했고(프로포폴 최다), 지역 지침 137건 중 121건에 일반 정보 인출 모니터링 절차가 없었으며, 마약류 일반 정보 인출 40건 중 1건이 추적 불가였다. 발단은 한 시설이 연 160,000회분 이상 추적을 잃었다는 제보였다.",
+   "figure": "23,500; 10,900; 46; 121/137; 1/40; 160,000",
+   "unit": "건; 건; %; 건; 건; 회분/년",
+   "evidence_type": "사실",
+   "source_name": "VA OIG 'Pharmacy Automated Dispensing Cabinets Need Improved Monitoring for Accountability over High-Risk Medications' (24-00765-184)",
+   "source_type": "공공·법령",
+   "url": "https://www.vaoig.gov/sites/default/files/reports/2025-08/vaoig-24-00765-184_final.pdf",
+   "location": "Executive Summary i~ii쪽",
+   "source_date": "2025-08",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "VA 시설은 주로 두 브랜드 캐비닛을 쓰며 보고서는 브랜드를 A/B로 익명 처리. 직원들은 일반 정보 인출이 더 효율적·편리하다고 답함."
+  },
+  {
+   "ref": "e34",
+   "item": "TE-E01",
+   "summary": "ECRI 뉴스 요약(2022-03-24)은 간호사 형사재판 관련 기사에서 ISMP 명예회장 Michael Cohen이 ADC 오버라이드가 얼마나 자주 일어나는지를 지적하고, 오버라이드 시 약 이름 검색에 최대 5글자 입력을 요구하는 소프트웨어 수정을 시스템 대책으로 제시했다고 전한다.",
+   "figure": "5",
+   "unit": "글자",
+   "evidence_type": "의견",
+   "source_name": "ECRI ISMP News 'Reckless or routine? Workarounds point of debate in nurse's trial'",
+   "source_type": "업계 보고서",
+   "url": "https://home.ecri.org/blogs/ismp-news/reckless-or-routine-workarounds-point-of-debate-in-nurses-trial",
+   "location": "요약 본문",
+   "source_date": "2022-03",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "원 기사는 Becker's Health IT. 병원·약물명은 이 요약에 없음."
+  },
+  {
+   "ref": "e35",
+   "item": "TE-E01",
+   "summary": "American Nurse 게재 소아 병원 시스템 사례는 ISMP 2019년 권고에 따라 ADC 오버라이드에 약 이름 5글자 이상 입력을 도입했고, 시험에서 간호사 오버라이드 1건당 평균 11초, 65%가 철자 도움 없이 완료했다고 보고한다.",
+   "figure": "5; 11; 65",
+   "unit": "글자; 초; %",
+   "evidence_type": "사실",
+   "source_name": "American Nurse 'Successful implementation of a five-character override in automatic dispensing cabinets'",
+   "source_type": "학술",
+   "url": "https://myamericannurse.com/?p=395885",
+   "location": "검색 결과 요약",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "원문 미열람."
+  },
+  {
+   "ref": "e36",
+   "item": "TE-E01",
+   "summary": "사우디아라비아 3차 병원의 프로파일 ADC 오버라이드 분석에서 오버라이드 거래 664건을 검토했고 전체 오버라이드율 1.9%로 허용 범위였으나 부적절한 오버라이드 관행이 여러 건 나왔으며, 허용 오버라이드율에 대한 국가 기준이 없다고 적었다.",
+   "figure": "664; 1.9",
+   "unit": "건; %",
+   "evidence_type": "사실",
+   "source_name": "Analyzing override patterns in profiled automated dispensing cabinets at a tertiary care hospital in Saudi Arabia (도서관 서지 레코드)",
+   "source_type": "학술",
+   "url": "https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_3054433617",
+   "location": "검색 결과 요약",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "원문 미열람, 연도 미확인."
+  },
+  {
+   "ref": "e37",
+   "item": "TE-E01",
+   "summary": "검색 결과 요약에 따르면 Mount Sinai Beth Israel의 EHR·ADC 일일 감사 후향 연구에서 마약류 거래 대비 불일치 비율이 약 4개월 동안 월 33%에서 13%로 줄었고, 1,179건 중 45건의 불일치가 기록 오류와 부적절 폐기로 나뉘었다.",
+   "figure": "33→13; 45/1,179",
+   "unit": "%; 건",
+   "evidence_type": "사실",
+   "source_name": "NADDI 게시 기사(검색 결과)",
+   "source_type": "언론",
+   "url": "https://www.naddi.org/?p=115711",
+   "location": "검색 결과 요약",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "URL을 열면 NADDI 홈페이지만 나와 원문 확인 실패. 수치는 검색 요약에만 근거."
+  },
+  {
+   "ref": "e38",
+   "item": "TE-E01",
+   "summary": "PHC(PHCbi) 사례 자료: 柏厚生総合病院(지바현, 322병상, 8병동) 약제과가 주사약 불출 시스템 '컴팩트 시리즈'(트레이 공급, 앰플·바이알 불출 143카세트, 라벨 구분, 주사전 불출, 트레이 자동 수납 유닛)를 도입해 하루 700~800건 처방의 조제 종료 시각이 약 2시간 앞당겨지고 약 취급 착오(取り間違え)가 거의 없어졌다고 적는다. 메이커 실적값으로 시간당 700시용 이상, 파손률 5만 개에 1개 이하를 든다.",
+   "figure": "322; 143; 700~800; 2; 700; 1/50,000",
+   "unit": "병상; 카세트; 건/일; 시간; 시용/시간; 파손률",
+   "evidence_type": "주장",
+   "source_name": "PHC 사례 'PHCbiの注射薬払出システムの導入で薬剤の取り間違え防止と調剤業務の効率化を実現'",
+   "source_type": "기업 자료",
+   "url": "https://www.phchd.com/jp/biomedical/case-studies/p005",
+   "location": "사례 본문·각주",
+   "source_date": "2024",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "병동 ADC가 아니라 약제부 중앙형 주사약 불출 장치. 일본 병동형 ADC 사례는 이번 검색에서 확인되지 않음. 2024년 여름 신병동 후 420병상 확대 계획."
+  },
+  {
+   "ref": "e39",
+   "item": "TE-E01",
+   "summary": "Advantech 사례(2025-06-26)는 자사 ADC AMiS-870(기본 96개 RFID 약품 빈, 중앙 키+RFID 빈별 전자잠금 이중 잠금, 통제·일반·소모품용 서랍 구성, medTRx 웹 소프트웨어, Open API)을 간호 스테이션에 설치한 병원에서 약 전달 시간이 90분에서 10분으로 줄었다고 적는다. 병원·국가는 밝히지 않았다.",
+   "figure": "96; 90→10",
+   "unit": "빈; 분",
+   "evidence_type": "주장",
+   "source_name": "Advantech case study 'Transforming Medication Management with Advantech's Automated Dispensing Cabinet'",
+   "source_type": "기업 자료",
+   "url": "https://www.advantech.com/ko-kr/resources/case-study/transforming-medication-management-with-advantech%E2%80%99s-automated-dispensing-cabinet",
+   "location": "사례 본문",
+   "source_date": "2025-06",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "수술실용으로도 제시. 사용자 인증 방식은 미기재."
+  },
+  {
+   "ref": "e40",
+   "item": "TE-E01",
+   "summary": "메인주 조달 공고는 두 정신병원의 구형 장비를 BD Pyxis MedStation ES로 교체하는 계약으로, 가격은 공급자·부서가 주 IT국 도움으로 협상했고 할인 가격은 2030년에 끝나는 7년 장비 기간을 전제로 한다고 적는다. 네브래스카 Pyxis ES 운영 리스 입찰은 2년+2년×2회 갱신 구조로 나왔다.",
+   "figure": "7; 2030",
+   "unit": "년; 연도",
+   "evidence_type": "사실",
+   "source_name": "Maine DAFS Notice of Intent NOI 0920231068 / Nebraska 6097 입찰 응답(검색 결과)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.maine.gov/dafs/bbm/procurementservices/sites/maine.gov.dafs.bbm.procurementservices/files/noi-docs/NOI%200920231068.pdf",
+   "location": "검색 결과 요약",
+   "source_date": "2023",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "maine.gov는 403으로 미열람. 대수·금액 미확인. 네브래스카: https://das.nebraska.gov/materiel/purchasing/6097/6097 Z1 Netsmart Bid Response.pdf"
+  },
+  {
+   "ref": "e41",
+   "item": "TE-E01",
+   "summary": "미국 보훈부(VA)의 Omnicell ADC 관련 발주가 검색 결과에 금액 합계로만 나왔다: 인디애나폴리스 기존 시스템 부속·서비스 $230,972, 머스코지 기본+옵션 총액 $358,686.43, 앵커리지 발주는 Omnicell NAC FSS 계약 고정가에서 할인 적용.",
+   "figure": "230,972; 358,686.43",
+   "unit": "USD",
+   "evidence_type": "사실",
+   "source_name": "HigherGov 연방 계약 기록(검색 결과)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.highergov.com/contract-opportunity/6530-automated-disp-36c25025n0995-award-36f79723d007336c25025n0995-omnicell-inc-2d16e",
+   "location": "검색 결과 요약",
+   "source_date": "2025",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "금액과 개별 URL의 대응은 확인하지 않음. 다른 기록: https://www.highergov.com/contract/36C24926P0205"
+  },
+  {
+   "ref": "e42",
+   "item": "TE-E02",
+   "summary": "Terso Solutions FAQ는 UHF RFID를 쓰며 모든 장치가 인터넷 연결이 필요하고, 사이트 적격성 방문(공간·전원·네트워크 포트·방화벽)이 2~4시간 걸린다고 적는다. 태그는 Terso에서 살 필요가 없고 대부분 재사용 불가 1회용이며, 설치는 Terso 또는 인증 설치자가 한다. 재고 소프트웨어 Stratosphere와 기기 연결 클라우드 Jetstream은 오픈 API(docs.tersosolutions.com)를 제공하고 API로 원격 문 열림도 된다. 가격은 고객 요구별 '유연한 가격 모델'로 영업 문의다.",
+   "figure": "2~4",
+   "unit": "시간(사이트 점검)",
+   "evidence_type": "주장",
+   "source_name": "Terso Solutions FAQ",
+   "source_type": "기업 자료",
+   "url": "https://www.tersosolutions.com/faq",
+   "location": "FAQ 전체",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "대상: 병원, 외래수술센터, 제약, 의료기기 제조사, 치과. 지원 서비스 Terso Assure(내용 미기재). 판독 정확도 수치 없음."
+  },
+  {
+   "ref": "e43",
+   "item": "TE-E02",
+   "summary": "Terso RFID 캐비닛 페이지는 Countertop(최소형), Compact(생물제제·임플란트·정형외과 소모품), Midsize, Large(고가 재고) 4종과 RFID 냉장고·냉동고를 제시하고, 누가 무엇을 언제 가져갔는지 실시간으로 본다고 적는다. 치수·용량·가격은 공개하지 않는다.",
+   "figure": "4",
+   "unit": "종",
+   "evidence_type": "주장",
+   "source_name": "Terso Solutions RFID Cabinets 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.tersosolutions.com/rfid-cabinets",
+   "location": "제품 목록",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e44",
+   "item": "TE-E02",
+   "summary": "Terso 의약품 관리 페이지는 Cardinal Health의 특수의약품 위탁(consignment) 프로그램이 Terso RFID 냉장고로 고가 특수의약품 재고·위치·유효기간을 자동 관리하고 사용 시 청구(bill-upon-use)한다고 적는다. RFID 냉장고·냉동고는 상온~-86℃ 범위에서 연속 온도 감시·자동 경고를 하고, TersoSecure 캐비닛은 사용자 인증 접근과 변경 불가 거래 로그로 DEA 기록을 지원한다고 한다. 미국 대형 소아병원 사례에서 Factor VII·VIII 연 $1,400만 절감, 수작업 12단계→2단계를 주장한다.",
+   "figure": "-86; 14,000,000; 12→2; 30",
+   "unit": "℃; USD/년; 단계; %(사용량 증가)",
+   "evidence_type": "주장",
+   "source_name": "Terso Solutions 'Use case - Medication Management'",
+   "source_type": "기업 자료",
+   "url": "https://www.tersosolutions.com/medication-management-rfid",
+   "location": "본문·고객 사례",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "병원명은 본문에 없고 관련 자료 링크 제목으로 Texas Children's Hospital로 보인다. 한 약국이 온도 검증 실패로 $3,000만 상각했다는 Terso 관계자 발언 포함. TE-D08(냉장 보관)과도 관련."
+  },
+  {
+   "ref": "e45",
+   "item": "TE-E02",
+   "summary": "Healthcare Dive(2018-04-03)는 Adventist Health White Memorial(LA) 심혈관센터 카테터실의 Cardinal Health RFID 도입을 보도했다. 스마트 캐비닛이 30분마다 재고를 세고, 3개월 안에 수기 재고 조사 시간 67% 감소, 발주 시간 84% 개선, 유효기간 추적 95% 개선이 있었다고 한다. 도입 전 응급 시 과금 코드 없이 최소 $45,000어치 소모품을 내줬고 월 최대 $15,000 재고가 만료됐으며, 이전 시스템은 품목을 꺼낼 때마다 버튼을 눌러야 했으나 응급 시 거의 누르지 않아 여러 우회가 생겼다.",
+   "figure": "30; 67; 84; 95; 45,000; 15,000",
+   "unit": "분; %; %; %; USD; USD/월",
+   "evidence_type": "주장",
+   "source_name": "Healthcare Dive 'Facing inventory problems, hospitals automate their supply chains'",
+   "source_type": "언론",
+   "url": "https://www.healthcaredive.com/news/hospital-inventory-automation-case-study-Cardinal-White-Memorial/520469/",
+   "location": "기사 본문",
+   "source_date": "2018-04",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "개선률은 Cardinal Health 연구 인용. 캐비닛 대수 미기재. 첫 재고 조사 결과가 정확히 일치했다고 함. TE-E04(카테터실)와도 관련."
+  },
+  {
+   "ref": "e46",
+   "item": "TE-E02",
+   "summary": "Owens & Minor 칼럼(2023-06-08)은 천장·벽 고정 안테나와 핸드헬드 리더로 열린 공간의 RFID 태그 품목을 추적하는 '개방 구조 RFID'가 경우에 따라 캐비닛 대비 배포 비용을 90% 넘게 줄이고 재고 정확도가 최대 99.9%라고 주장한다. 수술실·시술 구역·물품실에 방 구조와 관계없이 쓸 수 있다고 적는다.",
+   "figure": "90+; 99.9",
+   "unit": "%",
+   "evidence_type": "주장",
+   "source_name": "Owens & Minor 'Open architecture RFID: a simple, cost-effective solution for supply management'",
+   "source_type": "기업 자료",
+   "url": "https://www.owens-minor.com/insights/open-architecture-rfid-a-simple-cost-effective-solution-for-supply-management/",
+   "location": "본문",
+   "source_date": "2023-06",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "캐비닛 비용 수치는 제시하지 않음."
+  },
+  {
+   "ref": "e47",
+   "item": "TE-E02",
+   "summary": "CareFusion 시기 Pyxis Perioperative Solutions 브로셔는 Pyxis 소모품 기술 플랫폼을 개방형(Open access), 잠금형(Secure access), 하이브리드, 이동형(Mobile), RFID, 규제품(Regulated) 유형으로 나누고, 병동·응급실·중환자실·분만실·케이스 피킹·수술실·회복실·카테터실·중재 시술실·멸균공급·창고·중앙공급·외래·수술센터를 사용 구역으로 든다. 사용 품목이 자동 기록·청구·재주문되며 MMIS·ORIS·EHR에 연결된다고 적는다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "CareFusion Pyxis Perioperative Solutions 브로셔",
+   "source_type": "기업 자료",
+   "url": "https://www.bd.com/content/dam/bd-assets/na/medication-management-solutions/documents/brochure/DI_Pyxis-Perioperative-Solutions_BR_EN1.pdf",
+   "location": "1~4면",
+   "source_date": "2014",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "CareFusion은 2015년 BD에 인수. 브로셔 연도 미표기(참고문헌 2009·2008 기준 추정). '청구 누락 최대 97% 제거' 주장, 원격 지원 50,000대 이상 연결 주장."
+  },
+  {
+   "ref": "e48",
+   "item": "TE-E02",
+   "summary": "검색 결과 요약: BD는 Pyxis SupplyStation을 잠금형과 개방형 재고 관리를 섞는 플랫폼으로 소개하고, 더블 컬럼·반높이 싱글 컬럼 메인과 보조, 대용량 EC, 반높이 유닛 구성을 둔다. 한 유통사 브로셔는 개방형 시스템에 담요·장갑·수액 같은 저가·부피 큰 품목을 두며 Pyxis 소모품 설치의 대부분이 하이브리드라고 적는다. 구형 페이지에는 Windows NT 4.0 사양이 남아 있다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "BD Pyxis SupplyStation 페이지 / ARX Pyxis 브로셔(issuu)",
+   "source_type": "기업 자료",
+   "url": "https://www.bd.com/en-eu/offerings/capabilities/supply-management/supply-technologies/pyxis-supplystation",
+   "location": "검색 결과 요약",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "BD 페이지·issuu 브로셔 모두 404로 원문 미확인. issuu: https://issuu.com/arxrobot1/docs/arxpyxisbrochure"
+  },
+  {
+   "ref": "e50",
+   "item": "TE-E02",
+   "summary": "검색 결과 요약: RFID 스마트 캐비닛으로 과금 포착을 개선해 초기 $42,000 절감을 보고한 병원 사례 기사.",
+   "figure": "42,000",
+   "unit": "USD",
+   "evidence_type": "주장",
+   "source_name": "RevCycleIntelligence 'RFID smart cabinets improve hospital supply chain management'",
+   "source_type": "언론",
+   "url": "https://revcycleintelligence.com/news/rfid-smart-cabinets-improve-hospital-supply-chain-management",
+   "location": "검색 결과 요약",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "원문 미열람. 병원명 미확인."
+  },
+  {
+   "ref": "e51",
+   "item": "TE-E02",
+   "summary": "Cubex 웹사이트는 수의사가 만든 동물병원 전용 스마트 캐비닛(Mini Essential, Mini, Tower, Flex, MedFlex 등)과 개방 선반·랙·냉장고용 Buddy, 냉장 품목용 Qlock, 재고 소프트웨어 MashuraOS를 소개한다. 생체인식 접근, 반출·반납 사용자·시각 기록, 주 PMP 자동 보고(CubexPMP), PIMS·공급사 양방향 연동(ezyVet, IDEXX Cornerstone 등)을 내세우고, 3,500곳 이상 동물병원·130,000명 이상이 쓴다고 주장한다. 가격 모델은 공개하지 않는다.",
+   "figure": "3,500+; 130,000+; 288,695",
+   "unit": "곳; 명; USD/년(사례 ROI)",
+   "evidence_type": "주장",
+   "source_name": "Cubex 웹사이트",
+   "source_type": "기업 자료",
+   "url": "https://www.cubex.com/",
+   "location": "홈페이지·FAQ",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "사람 의료·치과는 언급하지 않음. Perrysburg Animal Hospital 사례 ROI $288,695/년 주장."
+  },
+  {
+   "ref": "e52",
+   "item": "TE-E02",
+   "summary": "Omnicell 영국 사이트는 RFID Cabinet을 고가·추적성 요구 소모품용 제한 접근 스마트 캐비닛으로 소개한다. 자격 있는 직원만 열 수 있고 누가 언제 무엇에 접근했는지 기록하며, 모든 품목에 RFID 태그를 붙이고 캐비닛이 자체로 태그를 인쇄해 어떤 품목도 관리할 수 있다고 한다. 유효기간 관리, 자동 보충, 환자·시술별 비용 배분, 배치·일련번호 추적, 보조 캐비닛 확장, SupplyXpert·Insights 연동을 적는다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Omnicell UK Medical Supply Automation - RFID Cabinet",
+   "source_type": "기업 자료",
+   "url": "https://uk.integration.omnicell.com/medical-supply-automation/rfid-cabinet",
+   "location": "제품 페이지",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "RFID 주파수·치수·용량 미기재. NHS Trust 100곳 협업은 회사 전체 주장."
+  },
+  {
+   "ref": "e53",
+   "item": "TE-E02",
+   "summary": "Omnicell XT Amplify 페이지는 XT ADC 투자를 위한 다년 프로그램으로 XTExtend(콘솔 교체, 하위 호환), MedChill(호환 냉장고용 보안 장치, 품목 단위 재고), SupplyXpert(XT Supply 캐비닛과 개방 선반 위치의 소모품 재고 소프트웨어), ServerScale(OmniCenter 가상 서버 구독), CarePlus(서비스)를 든다.",
+   "figure": "5",
+   "unit": "구성 요소",
+   "evidence_type": "주장",
+   "source_name": "Omnicell XT Amplify 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.omnicell.com/XTAmplify",
+   "location": "프로그램 설명",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "검색 요약은 MedTrack-OR(XT 마취 워크스테이션용 RFID 서랍)을 언급했으나 이 페이지에는 없었다."
+  },
+  {
+   "ref": "e54",
+   "item": "TE-E04",
+   "summary": "같은 CareFusion Pyxis Perioperative 브로셔는 ORIS 연동 시 한 병원(Beaufort Memorial, 2009 사례)에서 임플란트 기록 시간 평균 57% 감소, 수술 품목 사후 대사 40분→20분(50% 감소), 케이스당 임상 기록 시간 10.9분 감소, 첫해 약 $300만 수익 개선을 주장하고, Memorial Hermann 관계자 발언으로 한 시설에서 증분 청구 $230만·순수익 $140만 증가를 인용한다. 간호사 업무시간의 약 35%가 기록에 쓰인다는 연구를 인용한다.",
+   "figure": "57; 40→20; 10.9; 3,000,000; 2,300,000; 1,400,000",
+   "unit": "%; 분; 분/케이스; USD; USD; USD",
+   "evidence_type": "주장",
+   "source_name": "CareFusion Pyxis Perioperative Solutions 브로셔",
+   "source_type": "기업 자료",
+   "url": "https://www.bd.com/content/dam/bd-assets/na/medication-management-solutions/documents/brochure/DI_Pyxis-Perioperative-Solutions_BR_EN1.pdf",
+   "location": "2~3면 및 참고문헌 1",
+   "source_date": "2014",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "단일 병원 사례 기반 수치. 1차 B6 e50(ProcedureStation ORIS 브로셔, 197병상 62% 감소)과 다른 파일."
+  },
+  {
+   "ref": "e55",
+   "item": "TE-E04",
+   "summary": "BD 미국 사이트는 Pyxis ProcedureStation을 시술 구역의 수술 주변기(perioperative) 재고 관리 시스템으로 소개하며, 시술당 평균 피킹·반납 품목 수와 의사별 평균 시술 소모품 비용을 보여 중복을 줄일 곳을 찾게 한다고 적는다. ORIS 연동으로 수술 소모품·환자 정보를 기록에 자동 추가하고, Tissue & Implant 모듈은 부적절한 온도에 노출된 조직·임플란트 경고를 내며, 등록부·환자 청구 소프트웨어와 연동한다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "BD Pyxis ProcedureStation system 제품 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.bd.com/en-us/products-and-solutions/products/product-families/bd-pyxis-procedurestation-system",
+   "location": "제품 설명",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "구성(메인/보조)·접근 방식·치수 미기재."
+  },
+  {
+   "ref": "e56",
+   "item": "TE-E04",
+   "summary": "검색 결과 요약: BD는 Pyxis ProcedureStation RFID 시스템을 고가 스텐트 재고를 위한 자동·보안 단일 접근점으로, 원격·개방 선반 위치의 재고 데이터도 수집한다고 소개한다. ProcedureStation은 수술실·카테터실·중재영상의학과 소모품에 빠른 보안 접근을 지원하고, 별도 Pyxis CathRack은 페이스메이커·스텐트·혈관 이식편·카테터 같은 카테터실·IR 소모품을 관리한다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "BD ProcedureStation RFID / ProcedureStation / CathRack 페이지(검색 결과)",
+   "source_type": "기업 자료",
+   "url": "https://www.bd.com/en-eu/offerings/capabilities/supply-management/supply-technologies/pyxis-procedurestation-rfid-system",
+   "location": "검색 결과 요약",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "en-eu 페이지는 404로 미열람. MedWrench 목록은 RFID 결합이 take/return·청구 정확도를 높인다고 적음(검색 요약)."
+  },
+  {
+   "ref": "e57",
+   "item": "TE-E04",
+   "summary": "News-Medical의 Omnicell OptiFlex CL 소개는 카테터실, 진단·중재영상의학, 전기생리, 내시경 등 시술 구역용 소모품 관리 시스템으로 개방 선반, 보안 자동 분배 캐비닛 또는 혼합 구성을 쓰고 카테터·봉합사 하드웨어 모듈, 로트·일련번호·유효기간 포착, 만료·라텍스 경고, 응급 시 환자 기록 생성 전 사용 추적, 사후 날짜 입력, 정수·재주문점 기능을 둔다고 적는다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "News-Medical 'OptiFlex Cath Lab from Omnicell'",
+   "source_type": "기업 자료",
+   "url": "https://www.news-medical.net/OptiFlex-Cath-Lab-from-Omnicell",
+   "location": "제품 소개",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "작성일 미표기(이미지 경로상 2015 추정). OptiFlex 서버 물리·가상(VMware). 수치 주장 없음."
+  },
+  {
+   "ref": "e58",
+   "item": "TE-E04",
+   "summary": "2009-10-05 보도: BJC HealthCare의 Barnes-Jewish Hospital이 그룹 내 처음으로 수술실에 Omnicell OptiFlex SS(의사 선호카드 자동화)를 도입하고, OptiFlex CL로 카테터실·중재영상의학과까지 넓힐 계획이라고 밝혔다. 목표는 소모품 관리 부담 감소, 재고 감소, 과금 포착 증가, 선호카드·임상 기록 시스템 연동이다.",
+   "figure": "10+",
+   "unit": "년(Omnicell 고객 기간)",
+   "evidence_type": "사실",
+   "source_name": "News-Medical 보도",
+   "source_type": "언론",
+   "url": "https://www.news-medical.net/news/20091005/BJC-HealthCare-facility-to-implement-OptiFlex-supply-management-solution-for-hospital-operating-rooms.aspx",
+   "location": "기사 본문",
+   "source_date": "2009-10",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "수술실 수·비용 미기재. 현재 운영 여부 미확인."
+  },
+  {
+   "ref": "e59",
+   "item": "TE-E04",
+   "summary": "미국 FDA GUDID에 Omnicell XT Anesthesia Workstation(XT-AWS)은 마취 제공자·약국 직원이 쓰는 약품 보안·관리용 자동 분배 시스템으로 등록돼 있고, GMDN 34885 '마취 캐비닛(바퀴 달린 약품·장비 보관함)', FDA 제품코드 BRY(마취용 캐비닛·테이블·트레이), 시판 전 제출 면제로 표기된다. DI 기록 공개일은 2021-02-15다.",
+   "figure": "34885",
+   "unit": "GMDN 코드",
+   "evidence_type": "사실",
+   "source_name": "AccessGUDID (NLM/FDA) 기기 기록 00860006285012",
+   "source_type": "공공·법령",
+   "url": "https://accessgudid.nlm.nih.gov/devices/00860006285012",
+   "location": "기기 기록 필드",
+   "source_date": "2021-02",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "2015 Omnicell 사양서(e25)는 AWS 배터리 백업 약 2시간, 컴퓨터 높이 44~50in로 적음."
+  }
+ ],
+ "not_found": [
+  {
+   "item": "TE-D08",
+   "queries": [
+    "의약품 보관용 냉장고 의료기기 해당 여부 혈액보관 냉장고 의료기기 품목 KC 전기용품 안전인증 약품냉장고"
+   ],
+   "note": "국내 의약품 냉장고의 의료기기 해당 여부·등급, KC 전기용품 안전인증 대상 여부에 대한 공식 자료를 찾지 못함(LK Labkorea 제품의 의료기기 신고 표기만 확인). 식약처 '의료기기 해당 여부 자주 묻는 사례' 정책브리핑(korea.kr newsId=156503587)은 미열람."
+  },
+  {
+   "item": "TE-D08",
+   "queries": [
+    "약품냉장고 백신냉장고 국산 제조사 온도기록계 문자알림 잠금장치 모델 사양 가격 의원"
+   ],
+   "note": "국산 제조사별 모델·SMS 알림 사양은 판매사 블로그 외 공식 자료 미확보. 하이얼·일신바이오베이스 비교 언급은 검색 요약에만 있고 연 글에서는 확인되지 않음."
+  },
+  {
+   "item": "TE-E01",
+   "queries": [
+    "제이브이엠 ADC 자동 약품 분배 캐비닛 병원 공급 서랍 구조 가격"
+   ],
+   "note": "JVM INTIPharm의 서랍 구조·가격·국내 도입 병원 수 미확인."
+  },
+  {
+   "item": "TE-E01",
+   "queries": [],
+   "note": "Swisslog 병동형 ADC, 국내 ADC 조달 가격(나라장터 등), 국내 Pyxis·Omnicell 도입 병원 목록 검색은 예산 소진으로 미실행."
+  },
+  {
+   "item": "TE-E02",
+   "queries": [
+    "Zimbis smart cabinet monthly subscription price clinic supply cabinet Cubex cost per month"
+   ],
+   "note": "Zimbis·Cubex 가격 결과 없음(일반 스마트 락커 가격만 나옴). Zimbis 사이트는 503으로 열리지 않음."
+  },
+  {
+   "item": "TE-E02",
+   "queries": [
+    "Terso Solutions RFID cabinet price subscription hospital supply Cardinal Health inventory management RFID",
+    "스마트 캐비닛 RFID 치료재료 고가 소모품 병원 도입 수술실 재고관리 국내"
+   ],
+   "note": "Terso 가격 비공개(견적). 국내 병원 수술실 RFID 스마트 캐비닛 도입 사례는 확인되지 않음."
+  },
+  {
+   "item": "TE-E04",
+   "queries": [
+    "BD Pyxis ProcedureStation RFID system cath lab interventional radiology configurations stents implants",
+    "Omnicell OptiFlex RFID procedural supply cabinet cath lab operating room anesthesia workstation"
+   ],
+   "note": "ProcedureStation·OptiFlex·CathRack의 구성 치수와 가격, 국내 수술실·시술실 도입 사례 미확인. 국내 대상 검색은 예산 소진으로 미실행."
+  }
+ ],
+ "tech_cards": [
+  {
+   "item": "TE-D08",
+   "기능": "의약품·백신을 2~8℃(평균 5℃)로 냉장 보관하면서 온도를 자동 기록(데이터로거)하고, 고온·저온·문 열림·정전·센서 고장 시 알람을 내며, 원격 알람 접점·문자·앱으로 담당자에게 알린다. 도어 잠금(열쇠, 배터리식 키패드, 전자잠금 옵션)과 설정값 잠금(비밀번호·컨트롤러 Lock)을 둔다.",
+   "작동 원리": "팬 강제 순환(간냉식)과 자동 제상으로 내부 온도를 균일하게 유지한다. 냉장고와 별도 전원의 자동온도기록장치(DDL)가 일정 간격(10초~10분)으로 온도·최고/최저·이탈 시간을 기록하고 이탈 시 알람을 낸다. 무전압 원격 알람 접점, 4-20mA 트랜스미터, Wi-Fi 모니터링으로 외부 시스템·스마트폰에 알림을 보낸다.",
+   "대표 제품·공급사": "국내: LK Labkorea 의약품 냉장고 MRG/MRS 1000·2000(의료기기 신고 제신 21-385호), 한성쇼케이스(약국·백신 냉장고 판매). 해외: Summit Appliance/Accucold Pharma-Vac(ARS1PVDL2B, ARG12PV456, NSF/ANSI 456 모델), Thermo Fisher TSX 약국용 냉장고. 유통: CME Corp. 냉장 약 추적 장치: Omnicell MedChill, Terso RFID 냉장고(Cardinal Health 특수의약품 위탁).",
+   "용량·처리량": "28L(1 cu ft) 소형부터 12 cu ft, 560L·1040L(LK), 1447L(Thermo TSX5005PV)까지. 데이터로거 DL2B는 내부 32,000건+USB 4GB 저장. 업체 체크리스트는 저장 간격 10분 이하, 저장 용량 1년 이상을 제시.",
+   "크기·설치 조건": "Summit ARS1PVDL2B 55×44×50cm(29kg), LK MRG1000 외형 740×803×1910mm(220V 60Hz, 292W/h), Thermo TSX5005PV 96×143.5×199.4cm. 질병관리청 가이드라인 권장 설치: 환기 되는 방, 창가 피함, 벽과 10cm 이상, 바닥 2.5~5cm, 실내 20~25℃.",
+   "다룰 수 있는 품목": "백신, 생물학적 제제, 냉장 보관 의약품. 생백신(수두, MMR, 로타)은 유리문 제품에서 직사광선 노출 주의. 1차 군산 가이드라인: 다른 물품 동시 보관 금지 권장.",
+   "적용 사례": "국내 보건소·위탁의료기관 백신 보관(질병관리청 가이드라인 적용 대상). Cardinal Health 특수의약품 위탁 프로그램의 Terso RFID 냉장고(미국 대형 소아병원, Factor VII·VIII 연 $1,400만 절감 주장).",
+   "연동 방식": "원격 알람 접점(volt-free), 4-20mA, Wi-Fi 앱 알림(LK 옵션), USB 다운로드, 페이퍼 레코더 옵션, Thermo DeviceLink Connect·Smart-Vue Pro 무선 모니터링, Terso 클라우드 연속 온도 감시.",
+   "안전·인증": "국내: 질병관리청 「백신 보관 및 관리 가이드라인」 2025.10(법적 구속력 없음 명시)이 전용 냉장고에 디지털 온도제어·자동 기록·알람·문 잠금 경보를 요구, 온도 기록 최소 5년 보관. 2026-09 강화방안에서 자동온도기록장치 활용 확대·온도이탈 시 격리·보건소 보고 절차 예고. 판매사 블로그는 KGSP(의약품 유통관리기준)를 기준으로 제시. LK 제품은 의료기기 신고 표기. 국내 의약품 냉장고 일반의 의료기기·KC 해당 여부는 미확인. 해외: NSF/ANSI 456 백신 보관 인증('456' 모델만), UL·cUL·CE, 데이터로거 ISO/IEC 17025 NIST 교정.",
+   "위생": "스테인리스 내장(LK MRS·Thermo), 자동 제상, 문·외관 결로 방지 히터(LK).",
+   "유지보수": "장비 유지관리 기록부(모델명·구입일·정기 유지관리·수리 일자·업체 연락처) 보관, 데이터로거 정확성 연 1회 이상 점검·배터리 교체(가이드라인 부록), DL2B 교정 인증 2년, 밸리데이션(IQ/OQ) 1대 30만~80만원(판매사 블로그).",
+   "가격": "국내 판매사 블로그(2026-03, VAT 별도): 백신냉장고 소형 50~150L 150만~300만원, 중형 200~500L 300만~700만원, 대형 800만원 이상; 약국냉장고 국산 150만원대~수입 400만원 이상. LK Labkorea 게시가(2023): 560L 7,007,700~7,205,200원, 1040L 10,032,100~10,341,300원. 미국: NSF 456 소형·언더카운터 약 $1,069~2,695(리테일 할인가, 검색 요약), 12 cu ft ARG12PV456 $3,723.55(CME, 2026-12). Thermo TSX는 견적.",
+   "리드타임": "미국 리테일 일부 2~4영업일 출고, 일부 백오더(검색 요약). 국내 미확인.",
+   "알려진 문제": "문 하나인 냉장·냉동 일체형(기숙사형) 냉장고는 동결 우려로 백신 보관 불가. 유리문 직사광선. 냉장고 자체 인증과 실제 운영 규정 충족은 별개라는 판매사 설명. 온도 기록 보관 기간이 자료마다 다름(가이드라인 5년, 판매사 블로그 2년). Thermo 본문 2~8℃와 스펙 3~7℃ 표기 차이. Terso 관계자는 온도 검증 실패로 $3,000만 상각한 약국 사례를 언급.",
+   "evidence_refs": [
+    "e1",
+    "e2",
+    "e3",
+    "e4",
+    "e5",
+    "e6",
+    "e7",
+    "e8",
+    "e9",
+    "e10",
+    "e44",
+    "e53",
+    "B1:e27"
+   ]
+  },
+  {
+   "item": "TE-D09",
+   "기능": "의약품·마약류를 잠금 보관하고 누가 언제 열었는지 기록한다. 마약은 이중 잠금 철제금고, 향정·임시마약류는 잠금장치 장소(국내 법령). 전자식은 키패드·배지·생체 인증과 감사 기록을 더한다.",
+   "작동 원리": "① 기계식: 키 잠금 캐비닛(1차 LISTA·Conf Industries·Harloff·Capsa), 2개 문 각 잠금 또는 1개 문에 디지털+수동 잠금을 둔 이중 금고. ② 전자 잠금+감사: 키패드·HID 근접카드로 열고 별매 감사 소프트웨어로 출입 기록(Omnimed), 최근 15,000회 접근 기록(CompX 기반, 검색 요약). ③ 배지 RFID 잠금이 사용자·시각을 Wi-Fi로 전송, 원격 권한 부여·회수(Carstens WALLAroo), 카트 서랍을 배지·근접·SSO·EMR·환자 팔찌로 열고 Active Directory로 관리(Capsa N-Sight), 무선 전자잠금(Metro). ④ 스마트 마약보관함: ID/PW·사원증 바코드·지정맥·가상키패드 인증, 약품별 개별 잠금 셀, 처방 연계 불출, 사용자·환자·약품별 이력, 영상 추적(JVM D-Station, 출시 전).",
+   "대표 제품·공급사": "국내: BS-TD750 마약 병원약국금고(부일 추정, 11번가), 제이브이엠 D-Station(2027 상반기 출시 예정), 한미IT 스마트 캐비닛(검색 요약). 해외: Omnimed 181487·Citadel Nex Gen·레귤레이터 캐비닛, Harloff NC16C12-SE1-AVD(기본 전자잠금·경보), CompX 기반 마약 박스, Carstens WALLAroo RFID Lock, Capsa N-Sight, Metro, DSI Modu-Cell, MedServe 디지털 마약 캐비닛. 1차 기계식: LISTA, Conf Industries Space ISO-2B, Harloff MSSM83-00GK, Capsa 잠금 캐비닛.",
+   "용량·처리량": "Omnimed 181487 내부 15.5×7.5×22.5in·선반 4단. CompX 기반 기록 15,000회(검색 요약). JVM D-Station 최대 3대 연동 예정.",
+   "크기·설치 조건": "Omnimed 181487 16×8×24in 벽걸이. 국내 법령: 저장시설은 업소·사무소 안, 일반인이 쉽게 발견할 수 없는 장소에 이동할 수 없도록 설치. JVM은 높이를 낮추고 하프사이즈 모델 개발 중.",
+   "다룰 수 있는 품목": "마약(이중 잠금 철제금고), 향정신성의약품·예고임시마약류·임시마약류(잠금장치 장소, 업무시간 조제대 비치분 예외), 고위험·고가 의약품, 의료 소모품.",
+   "적용 사례": "보라매병원: ADC 도입 후 철제금고 2대→1대(2024 보도). 1차 B1: 식약처 병의원 기획점검에서 저장시설 기준 준수·점검부 기록 점검.",
+   "연동 방식": "Omnimed 감사 소프트웨어(181490, 별매), Carstens Wi-Fi 원격 권한 관리, Capsa Active Directory·EMR, JVM 처방 연계·최대 3대 연동. 국내 마약류는 NIMS 보고 체계(1차 B1)와 별개.",
+   "안전·인증": "마약류 관리에 관한 법률 시행규칙 제26조(저장 기준), 제21조 제3항·별지 제24호서식(의료용 마약류 저장시설 점검부; 1차 B1: 주 1회 이상 점검, 2년 보존). 식약처가 1개 문에 디지털+수동 잠금 각각 적용도 기준 부합 의견(2026-12 보도). 미국 DEA 이중 잠금 요구(판매사 가이드 주장).",
+   "위생": "스테인리스 본체(Omnimed 181487).",
+   "유지보수": "전자 잠금 배터리 교체(Omnimed AA 6개). 보관 장비 수명 보통 15~20년(업계 발언).",
+   "가격": "국내 마약 병원약국금고 780,000원(11번가, 검색 요약). Omnimed 181487 $1,239 + 감사 소프트웨어 $899(2027-01-01 6% 인상 예고), Omnimed 감사 모델 약 $1,136~1,271, Citadel $2,298.99, 레귤레이터 전자잠금 $605, Harloff 경보·전자잠금 $1,259.99(검색 요약). 판매사 가이드: 키 잠금 $100~3,500, 전자 키관리 $1,000~4,500, 디지털 마약 캐비닛 $4,000~7,000, ADC 5년 기준 $30,000~100,000/대. Carstens 워크스테이션 $1,000 미만.",
+   "리드타임": "JVM D-Station 출시 목표 2026 하반기→2027 상반기 조정(2026-12 보도). 딜사이트는 '지난 6월 출시'로 적어 어긋남.",
+   "알려진 문제": "디지털 잠금만으로는 해킹 등 취약점이 있어 물리 잠금을 더했다는 JVM 설명. 일부 전자 키관리 시스템은 사용자 수 제한·기록 약 1개월 후 삭제(판매사 가이드). Harloff 기본 전자잠금 모델은 감사 기록 없음(검색 요약). 감사 기능은 별매 소프트웨어 설치 후에야 완전해짐. 2002년 향정 금고 의무화 전망 보도가 있었으나 현행 제26조 3호는 향정을 잠금장치 장소에 저장하도록 규정.",
+   "evidence_refs": [
+    "e11",
+    "e12",
+    "e13",
+    "e14",
+    "e15",
+    "e16",
+    "e17",
+    "e18",
+    "e19",
+    "e20",
+    "e21",
+    "e22",
+    "e28",
+    "B4:e5",
+    "B4:e10",
+    "B4:e40",
+    "B1:e20",
+    "B1:e21",
+    "B1:e22",
+    "B1:e23"
+   ]
+  },
+  {
+   "item": "TE-E01",
+   "기능": "병동·응급실·수술실·외래 등 진료 현장에 약품을 보관하고, 인증된 사용자가 약사 검토를 거친 환자 처방(프로파일 모드)이나 오버라이드·비프로파일 모드로 꺼내며, 모든 인출·반납·폐기·재고 조사를 기록한다. 보충 알림, 마약류 블라인드 카운트·자동 불일치 점검·원격 보고를 한다.",
+   "작동 원리": "메인 캐비닛(콘솔·컴퓨터)에 화면 없는 보조 캐비닛을 연결한다. 서랍별 보안 등급: 잠금 뚜껑 포켓·잠금 빈(한 번에 선택 약 하나만 열림, BD CUBIE·Omnicell 잠금 빈), MiniDrawer, 조명 매트릭스(가이딩 라이트), 저보안 매트릭스(최대 96칸), 리턴 빈. 지문·지정맥 등 생체 인증, 바코드 보충·확인, 약제정보시스템 연동 처방 프로파일. Advantech는 RFID 빈별 전자잠금+중앙 키 이중 잠금.",
+   "대표 제품·공급사": "BD Pyxis MedStation ES(·Pyxis Pro, MedFlex는 1차 B7), Omnicell XT·Titan XT(OmniSphere 클라우드)·구형 OmniRx/Color Touch·XT CSM, 제이브이엠 INTIPharm, Advantech AMiS-870(medTRx), PHC 주사약 불출 시스템(약제부 중앙형, 일본). Swisslog 병동형 ADC는 이번 수집에서 자료 미확보.",
+   "용량·처리량": "Omnicell 1셀 보조 104~1,752품목, 잠금 빈 서랍 최대 24품목, 매트릭스 최대 96빈(2015 사양). Advantech 기본 96 RFID 빈. PHC 주사약 불출 700시용/시간 이상(메이커 주장).",
+   "크기·설치 조건": "Pyxis ES 메인 57.9×67.8cm 바닥, 높이 37.3(0서랍)·70.9(2서랍)·138.2cm(4·6서랍); 보조 7서랍 57.9×68.6×119.4, 반높이 컬럼 78.7×71.1×109.2, 싱글 컬럼 78.7×71.1×201.9, 더블 컬럼 132.1×71.1×201.9cm. Omnicell 1셀 보조 26.75×77.56×24.47in·빈 상태 500lb, 사방 4in 이격, 실내 22℃ 이하, 캐비닛당 콘센트, 내장 UPS, 문 열림 포함 깊이 48in.",
+   "다룰 수 있는 품목": "경구·주사 약품, 마약류(잠금 빈·블라인드 카운트), 냉장 약(ADC 냉장고·MedChill), 진료 재료(INTIPharm 주장, Omnicell 혼합 캐비닛). Lichtner 연구: 다회용 액상 마약류 등 일부 마약류는 ADC에 맞지 않음.",
+   "적용 사례": "국내: 병원약사회 설문 101개 병원 중 37.6% 운영(2022), 38곳→61곳 이상(2023말), 응급실 설치율 90% 이상, 보라매병원(2023-03 조제실, 병동·응급실 등 3곳), 서울성모병원(2015 운용 보고서 인용, 1차 B7 시범 운영 보도). 해외: 샌프란시스코 ZSFG·LHH Omnicell(리스→2022 매입), 시드니 아동병원 ICU Omnicell(2019), VA 의료시설 비프로파일 캐비닛(FY2024), 메인주 정신병원 2곳 Pyxis ES 교체(7년 기간), Advantech 미상 병원, 일본 柏厚生総合病院(약제부 주사약 불출).",
+   "연동 방식": "약제정보시스템(PIS)·EHR·ADT 연동, BD Coordination Engine·Enterprise Server(VMware), Active Directory; Omnicell OmniCenter 서버·OmniSphere 클라우드(자동 업데이트); Advantech USB·Open API; JVM 처방 연계; 마약류 거래 로그 원격 보고.",
+   "안전·인증": "Omnicell AWS·Supply Mobile Cart CSA·CE 의료 전기기기, 캘리포니아 내진 문서(OPA), OmniSphere HITRUST. 국내 병원약사회 ADC 활용 가이드라인 권고안(충진주기·처방감사 완료 절차·바코드 이용; 검색 요약). VHA 정책은 마약류 전 과정 전자 추적 요구.",
+   "위생": "",
+   "유지보수": "제조사 원격 지원·현장 지원. SF 사례 연간 지원비 ZSFG $453,012, LHH $44,340. Omnicell XTExtend 콘솔 교체(하위 호환), ServerScale 서버 구독, CarePlus 서비스.",
+   "가격": "판매사 가이드(MedServe) 5년 기준 대당 $30,000~100,000(주장). SF 보건국 5년 계약 $3,334,120(리스 장비 매입 $2,607,882+지원), 이전 리스 최종가 $9,881,201·유지보수 $2,169,510. VA Omnicell 발주 $230,972, $358,686.43(검색 요약). 메인주 Pyxis ES 7년 장비 기간 할인가(금액 미확인). 국내 가격 미확인.",
+   "리드타임": "",
+   "알려진 문제": "약물오류 보고의 약 15%가 ADC를 출처로 적고 그중 23%가 고위험 약물(PA 2005). 우회: 과다 오버라이드, inventory 기능 인출, 처방보다 많은 양 인출, 캐비닛 열린 동안 여러 환자 약 인출. 알파벳 목록에서 유사 이름 약 선택 오류 → 오버라이드 검색 5글자 요구 권고(ISMP). 일부 마약류 부적합으로 금고+종이 장부 병행, 냉장 마약 무증인 접근, 불일치 사유를 일반 'error'로 입력(Lichtner 2023). 비프로파일 캐비닛 일반 코드 인출 23,500건 중 46% 환자 추적 불가(VA OIG 2025). 국내 ADC 도입 37곳 중 11곳 처방감사 없이 사용(2022). 일일 감사로 불일치 33%→13%(검색 요약). 오버라이드율 국가 기준 없음(사우디 연구).",
+   "evidence_refs": [
+    "e18",
+    "e23",
+    "e24",
+    "e25",
+    "e26",
+    "e27",
+    "e28",
+    "e29",
+    "e30",
+    "e31",
+    "e32",
+    "e33",
+    "e34",
+    "e35",
+    "e36",
+    "e37",
+    "e38",
+    "e39",
+    "e40",
+    "e41",
+    "e53",
+    "B7:e31",
+    "B7:e55",
+    "B7:e81"
+   ]
+  },
+  {
+   "item": "TE-E02",
+   "기능": "진료재료·소모품을 현장에 보관하고 사용 기록, 자동 보충·발주, 유효기간·로트·일련번호 추적, 환자·시술별 과금을 한다.",
+   "작동 원리": "① 개방형(open access): 선반에 두고 바코드 스캔·버튼으로 사용 기록, 담요·장갑·수액 같은 저가·부피 큰 품목. ② 잠금형(secure access): 사용자 인증 후 문·서랍이 열리고 품목 단위로 기록. ③ 하이브리드: 잠금+개방 혼합(Pyxis 소모품 설치 대부분, 검색 요약). ④ RFID형: UHF 태그 부착 품목을 캐비닛 안테나가 주기적으로 읽어(예: 30분마다) 꺼낸 품목·사용자를 자동 기록, 태그는 1회용. ⑤ 개방 구조 RFID: 천장·벽 고정 안테나와 핸드헬드 리더로 방 전체 재고 추적(Owens & Minor).",
+   "대표 제품·공급사": "BD Pyxis SupplyStation(더블·반높이 싱글 컬럼, 메인·보조, EC 대용량), Omnicell XT Supply·SupplyXpert·RFID Cabinet, Cardinal Health RFID(재고 관리), Terso Solutions RFID 캐비닛 4종·냉장고·냉동고, Owens & Minor 개방 구조 RFID, Cubex(동물병원), Zimbis(치과, 1차 B7), Henry Schein(1차 B7), 1차: Capsa FLX 모듈 캐비닛, Avery Dennison RFID 태그.",
+   "용량·처리량": "Terso: Countertop·Compact·Midsize·Large(치수 비공개). Omnicell 혼합 캐비닛 1셀 보조 104~1,752품목. Owens & Minor 개방 구조 재고 정확도 최대 99.9%(주장).",
+   "크기·설치 조건": "Terso: 인터넷 연결 필수, 사이트 적격성 점검(공간·전원·네트워크 포트·방화벽) 2~4시간, Terso 또는 인증 설치자 설치. Omnicell 사방 4in 이격.",
+   "다룰 수 있는 품목": "고가 소모품, 스텐트·임플란트·생물제제·조직, 고가 특수의약품(냉장), 저가 벌크 소모품(개방형).",
+   "적용 사례": "Adventist Health White Memorial 카테터실(Cardinal RFID, 2018 보도), 미국 대형 소아병원(Texas Children's로 보임; Terso/Cardinal RFID 냉장고), 동물병원 3,500곳 이상(Cubex 주장), 1차: 스페인 Cruces 병원 RFID 캐비닛(995→428분), 호주 의료기업 RFID.",
+   "연동 방식": "Terso Jetstream·Stratosphere 오픈 API(docs.tersosolutions.com), API로 원격 문 열림; Cubex PIMS·공급사 양방향 연동(ezyVet 등); Pyxis MMIS·ORIS·EHR·청구 연동; Omnicell SupplyXpert·Insights.",
+   "안전·인증": "Terso 변경 불가 거래 로그로 DEA 기록 지원(주장). 개별 캐비닛 안전 인증 자료는 미확보.",
+   "위생": "",
+   "유지보수": "Terso Assure 지원 서비스, 설치 시 태깅 지원·교육·재고 확인. 태그 사전 평가·테스트 필요.",
+   "가격": "Terso·Cubex·Zimbis 가격 비공개(견적). Owens & Minor는 개방 구조 RFID가 캐비닛 대비 배포비를 경우에 따라 90% 넘게 줄인다고 주장. RFID 과금 포착 개선 초기 $42,000 절감 사례(검색 요약). 1차 B4 e26: RFID로 재보급 인건비 최대 18% 감소 추정(신시내티대).",
+   "리드타임": "",
+   "알려진 문제": "품목을 꺼낼 때 버튼을 눌러야 하는 방식은 응급 시 거의 지켜지지 않아 우회가 생기고, 과금 코드 없이 $45,000어치 소모품을 내준 사례(White Memorial). 한 캐비닛 안 다수 RFID 태그는 전자파 간섭으로 인식 오류 가능(1차 B7 e64). 바코드 방식은 수작업 관련 운영 문제(1차 Cruces). RFID 태그는 대부분 재사용 불가.",
+   "evidence_refs": [
+    "e25",
+    "e42",
+    "e43",
+    "e44",
+    "e45",
+    "e46",
+    "e47",
+    "e48",
+    "e50",
+    "e51",
+    "e52",
+    "e53",
+    "B4:e26",
+    "B4:e37",
+    "B4:e38",
+    "B7:e30",
+    "B7:e47",
+    "B7:e52",
+    "B7:e64"
+   ]
+  },
+  {
+   "item": "TE-E04",
+   "기능": "수술실·시술실(카테터실, 중재영상의학, 전기생리, 내시경)과 마취 영역에서 고가 소모품·임플란트·조직·마취 약품을 보관하고, 수술(케이스) 단위로 피킹·사용·반납을 기록해 선호카드·ORIS·청구와 연결한다.",
+   "작동 원리": "BD Pyxis ProcedureStation: 케이스별 피킹·반납 기록, 시술당 평균 피킹·반납 품목 수와 의사별 소모품 비용 분석, ORIS 연동으로 사용 품목 자동 기록, Tissue & Implant 모듈(부적절 온도 노출 경고), RFID 버전은 고가 스텐트용 단일 보안 접근점. Omnicell OptiFlex SS: 의사 선호카드+영구 재고; OptiFlex CL: 개방 선반·잠금 캐비닛·혼합, 카테터·봉합사 모듈, 로트·일련번호·유효기간 스캔, 응급 시 환자 기록 생성 전 사용 추적. 마취 워크스테이션(XT AWS): 바퀴 달린 마취 약품 자동 분배 캐비닛. 1차: STERIS·Innerspace는 비자동 케이스워크.",
+   "대표 제품·공급사": "BD Pyxis ProcedureStation(·RFID, ORIS 연동, Tissue & Implant), Pyxis CathRack, Omnicell OptiFlex SS·CL, Omnicell XT Anesthesia Workstation, Omnicell RFID Cabinet, Cardinal Health RFID(카테터실), Advantech AMiS-870(수술실용 제시). 1차: STERIS Evolve Modular Casework, Innerspace Evolve 카테터 캐비닛(CME Corp 유통).",
+   "용량·처리량": "",
+   "크기·설치 조건": "Omnicell AWS: 이동형(GMDN 34885), 컴퓨터 높이 44~50in, 배터리 백업 약 2시간, 802.11 WLAN 옵션(2015 사양).",
+   "다룰 수 있는 품목": "스텐트, 페이스메이커, 혈관 이식편, 카테터, 봉합사, 조직·임플란트(온도 경고), 마취 약품.",
+   "적용 사례": "Barnes-Jewish Hospital(BJC) OptiFlex SS 수술실 도입 발표(2009-10), Beaufort Memorial Hospital Pyxis ORIS 연동 사례(2009), Memorial Hermann Pyxis 소모품 기술(증분 청구 $230만 주장), Adventist Health White Memorial 카테터실 Cardinal RFID(2018 보도), 1차 B6: 197병상 병원 ProcedureStation ORIS 연동 케이스 피킹·기록 시간 62% 감소.",
+   "연동 방식": "ORIS, MMIS, EHR, 등록부·환자 청구 소프트웨어, 의사 선호카드·임상 기록 시스템, OptiFlex 서버(물리·VMware), Omnicell Tissue Center.",
+   "안전·인증": "Joint Commission의 조직·생물제제·임플란트 획득~이식·폐기 추적 요구(브로셔 인용). XT AWS: FDA 제품코드 BRY, 시판 전 제출 면제(GUDID), CSA·CE 의료 전기기기(2015 사양).",
+   "위생": "",
+   "유지보수": "BD(CareFusion 시기) 원격 지원 50,000대 이상 연결 주장, 24/7 기술 지원.",
+   "가격": "",
+   "리드타임": "",
+   "알려진 문제": "공개된 성과 수치는 대부분 단일 병원·제조사 사례(2009 전후). ProcedureStation RFID·CathRack 구성 치수는 공개 자료에서 확인되지 않음. Omnicell RFID OptiFlex는 2004년 시제품 언급만 있고 현재 제품 여부는 미확인(검색 요약). 카테터실에서 버튼 기록 방식이 응급 시 지켜지지 않은 사례(White Memorial).",
+   "evidence_refs": [
+    "e25",
+    "e39",
+    "e45",
+    "e47",
+    "e52",
+    "e54",
+    "e55",
+    "e56",
+    "e57",
+    "e58",
+    "e59",
+    "B4:e39",
+    "B6:e50"
+   ]
+  }
+ ],
+ "players": [
+  {
+   "name": "질병관리청(백신수급과)",
+   "country": "KR",
+   "category": "PC24",
+   "product": "백신 보관 및 관리 가이드라인, 국가예방접종 백신 품질관리 강화방안",
+   "url": "https://www.kdca.go.kr/bbs/kdca/41/312800/artclView.do",
+   "medical_reference": "",
+   "api": "",
+   "note": "가이드라인 개정은 대한민국의학한림원 담당",
+   "evidence_refs": [
+    "e1",
+    "e2",
+    "e3"
+   ]
+  },
+  {
+   "name": "대한민국의학한림원",
+   "country": "KR",
+   "category": "PC24",
+   "product": "백신 보관 및 관리 가이드라인 2025.10 개정 업무",
+   "url": "https://www.gunsan.go.kr/_cms/board/eFileDownload/155/6736362/91df2c74ca3c583e6dd105349750578e",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e1"
+   ]
+  },
+  {
+   "name": "식품의약품안전처",
+   "country": "KR",
+   "category": "PC24",
+   "product": "마약류 저장 기준 해석(1개 문 디지털+수동 잠금 부합 의견, 보도)",
+   "url": "https://www.medigatenews.com/news/1954765419",
+   "medical_reference": "",
+   "api": "",
+   "note": "강화방안 공동 발표",
+   "evidence_refs": [
+    "e3",
+    "e13"
+   ]
+  },
+  {
+   "name": "한성쇼케이스",
+   "country": "KR",
+   "category": "PC08",
+   "product": "약국냉장고·백신냉장고·의약품 쇼케이스 판매(블로그)",
+   "url": "https://blog.hansungshowcase.kr/baeksinnaetjatgo-2026nyeon-gumae-gaideu-jeonmungaga-bakhineun-gsp-injeutgwa-gagy",
+   "medical_reference": "",
+   "api": "",
+   "note": "블로그에 가격대·체크리스트 게시. 제조사 여부 미확인",
+   "evidence_refs": [
+    "e4",
+    "e5"
+   ]
+  },
+  {
+   "name": "LK Labkorea(랩코리아)",
+   "country": "KR",
+   "category": "PC05",
+   "product": "의약품 냉장고 MRG/MRS 1000·2000(의료기기 신고 제신 21-385호), 실험기기 카탈로그",
+   "url": "https://www.lklab.com/images/catalog_images_2023/pdf/886.pdf",
+   "medical_reference": "",
+   "api": "Wi-Fi 온도 모니터링 옵션(스마트폰 앱)",
+   "note": "온라인몰 labmart.co.kr",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "name": "Summit Appliance (Accucold)",
+   "country": "US",
+   "category": "PC05",
+   "product": "Pharma-Vac 백신·약품 냉장고(NSF/ANSI 456 모델), DL2B 데이터로거",
+   "url": "https://www.summitappliance.com/catalog/model/ARS1PVDL2B",
+   "medical_reference": "",
+   "api": "무전압 원격 알람 접점, USB 로거",
+   "note": "",
+   "evidence_refs": [
+    "e7",
+    "e8",
+    "e9"
+   ]
+  },
+  {
+   "name": "CME Corp",
+   "country": "US",
+   "category": "PC19",
+   "product": "의료 장비·가구 유통(Summit 백신 냉장고 판매)",
+   "url": "https://www.cmecorp.com/arg12pv456-performance-series-pharma-vac-all-refrigerator-certified-to-the-nsf-456-vaccine-storage-standard.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "1차 B4에도 기록",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "name": "Thermo Fisher Scientific",
+   "country": "US",
+   "category": "PC05",
+   "product": "TSX 시리즈 고성능 약국용 냉장고",
+   "url": "https://www.thermofisher.com/order/catalog/product/kr/ko/TSX5005PV",
+   "medical_reference": "",
+   "api": "원격 알람 접점, 4-20mA, DeviceLink Connect, Smart-Vue Pro",
+   "note": "한국어 카탈로그, 가격 견적",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "name": "제이브이엠(JVM)",
+   "country": "KR",
+   "category": "PC06",
+   "product": "스마트 마약보관함 D-Station(출시 전), ADC INTIPharm, 조제 자동화",
+   "url": "https://www.medigatenews.com/news/1954765419",
+   "medical_reference": "서울성모병원 ADC 운용 보고서 인용(IR); INTIPharm 국내 도입처 미확인",
+   "api": "처방 연계 불출",
+   "note": "한미사이언스 계열. 1Q26 매출 455억원",
+   "evidence_refs": [
+    "e14",
+    "e15",
+    "e29",
+    "e30"
+   ]
+  },
+  {
+   "name": "부일금고(추정)",
+   "country": "KR",
+   "category": "PC05",
+   "product": "BS-TD750 마약 병원약국금고(내화 이중금고), BS-TD500",
+   "url": "https://www.11st.co.kr/products/199009534",
+   "medical_reference": "",
+   "api": "",
+   "note": "제조사명은 검색 요약 추정",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "한미IT",
+   "country": "KR",
+   "category": "PC05",
+   "product": "마약류·향정약 관리 스마트 캐비닛(검색 요약)",
+   "url": "https://www.medicaltimes.com/Users/News/NewsView.html?ID=1108909",
+   "medical_reference": "",
+   "api": "",
+   "note": "원문 미열람",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "name": "Omnimed",
+   "country": "US",
+   "category": "PC05",
+   "product": "감사(audit) 키패드·HID 마약 캐비닛 181487, Citadel Nex Gen, 레귤레이터 캐비닛",
+   "url": "https://www.webstaurantstore.com/narcotic-cabinet-w-audit-lock-and-hd-prox-reader/292181487.html",
+   "medical_reference": "",
+   "api": "감사 소프트웨어 패키지 181490(별매)",
+   "note": "WebstaurantStore·Zoro·Global Industrial 판매",
+   "evidence_refs": [
+    "e17",
+    "e19"
+   ]
+  },
+  {
+   "name": "Harloff",
+   "country": "US",
+   "category": "PC05",
+   "product": "마약 캐비닛 NC16C12-SE1-AVD(경보·전자잠금), 스테인리스 의료 수납장",
+   "url": "https://www.zoro.com/harloff-medium-narcotics-cabinet-with-audiovisual-alarm-electronic-locking-outer-door-nc16c12-se1-avd/i/G021856973/",
+   "medical_reference": "",
+   "api": "",
+   "note": "1차 B4에도 기록",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "CompX",
+   "country": "US",
+   "category": "PC05",
+   "product": "자동 재고 통제 마약 박스(최근 15,000회 접근 기록, 검색 요약)",
+   "url": "https://www.zoro.com/harloff-medium-narcotics-cabinet-with-audiovisual-alarm-electronic-locking-outer-door-nc16c12-se1-avd/i/G021856973/",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약에서만 확인, 개별 URL 미확인",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "MedServe (CareDirect Solutions)",
+   "country": "US",
+   "category": "PC05",
+   "product": "디지털 마약 캐비닛, 잠금 의약품 캐비닛 구매 가이드",
+   "url": "https://flower-greyhound-2ccz.squarespace.com/narcotic-cabinet-buyers-guide",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "name": "Carstens",
+   "country": "US",
+   "category": "PC05",
+   "product": "WALLAroo 벽걸이 캐비닛(RFID 배지 잠금, Wi-Fi 기록), 워크스테이션, LinkT 카트",
+   "url": "https://www.hpnonline.com/sourcing-logistics/article/13001532/when-storing-is-par-for-the-course",
+   "medical_reference": "",
+   "api": "Wi-Fi로 사용자·시각 기록 전송",
+   "note": "",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "name": "Capsa Healthcare",
+   "country": "US",
+   "category": "PC05",
+   "product": "N-Sight 클라우드 카트 관리, CareLink 카트",
+   "url": "https://www.hpnonline.com/sourcing-logistics/article/13001532/when-storing-is-par-for-the-course",
+   "medical_reference": "",
+   "api": "Active Directory, SSO, EMR 연동",
+   "note": "1차 B4에도 기록",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "name": "Metro (InterMetro)",
+   "country": "US",
+   "category": "PC15",
+   "product": "무선 전자잠금 카트, PowerPod",
+   "url": "https://www.hpnonline.com/sourcing-logistics/article/13001532/when-storing-is-par-for-the-course",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "name": "DSI",
+   "country": "US",
+   "category": "PC15",
+   "product": "Modu-Cell 교환 카트(전자잠금·유리문), Modu-Max 트레이",
+   "url": "https://www.hpnonline.com/sourcing-logistics/article/13001532/when-storing-is-par-for-the-course",
+   "medical_reference": "",
+   "api": "",
+   "note": "정식 회사명 미확인",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "name": "QC Storage",
+   "country": "US",
+   "category": "PC15",
+   "product": "의료 보관 장비",
+   "url": "https://www.hpnonline.com/sourcing-logistics/article/13001532/when-storing-is-par-for-the-course",
+   "medical_reference": "",
+   "api": "",
+   "note": "보관 장비 15~20년 사용 발언",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "name": "BD (Becton Dickinson)",
+   "country": "US",
+   "category": "PC05",
+   "product": "Pyxis MedStation ES·Pro, SupplyStation, ProcedureStation(RFID), CathRack, Pyxis Enterprise Server",
+   "url": "https://www.bd.com/en-us/products-and-solutions/products/product-families/bd-pyxis-procedurestation-system",
+   "medical_reference": "메인주 정신병원 2곳(Pyxis ES, 검색 요약), Beaufort Memorial·Memorial Hermann(브로셔 인용)",
+   "api": "PIS·EHR·ADT·ORIS·MMIS, BD Coordination Engine, Active Directory",
+   "note": "CareFusion(2015 BD 인수) 시기 브로셔 포함",
+   "evidence_refs": [
+    "e23",
+    "e40",
+    "e47",
+    "e48",
+    "e54",
+    "e55",
+    "e56"
+   ]
+  },
+  {
+   "name": "Omnicell",
+   "country": "US",
+   "category": "PC05",
+   "product": "XT·Titan XT ADC, XT Supply, RFID Cabinet, OptiFlex SS·CL, XT Anesthesia Workstation, MedChill, CSM",
+   "url": "https://www.omnicell.com/points-of-care/titan-xt/",
+   "medical_reference": "ZSFG·LHH(샌프란시스코), 시드니 아동병원 ICU, Barnes-Jewish(2009), VA 시설",
+   "api": "OmniSphere 클라우드, OmniCenter, SupplyXpert, Insights",
+   "note": "",
+   "evidence_refs": [
+    "e24",
+    "e25",
+    "e26",
+    "e32",
+    "e41",
+    "e52",
+    "e53",
+    "e57",
+    "e58",
+    "e59"
+   ]
+  },
+  {
+   "name": "Vizient",
+   "country": "US",
+   "category": "PC19",
+   "product": "의료 GPO(구 UHC/Novation)",
+   "url": "https://www.sf.gov/sites/default/files/2022-09/HC%20Memo%20-%20Omnicell.cleaned.pdf",
+   "medical_reference": "SFDPH가 Omnicell 계약 선정에 사용",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "name": "한국병원약사회",
+   "country": "KR",
+   "category": "PC24",
+   "product": "ADC 도입 실태조사, ADC 활용 가이드라인 권고안",
+   "url": "https://m.dailypharm.com/user/news/33943",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e27",
+    "e28"
+   ]
+  },
+  {
+   "name": "Advantech",
+   "country": "TW",
+   "category": "PC05",
+   "product": "ADC AMiS-870(96 RFID 빈), medTRx 소프트웨어",
+   "url": "https://www.advantech.com/ko-kr/resources/case-study/transforming-medication-management-with-advantech%E2%80%99s-automated-dispensing-cabinet",
+   "medical_reference": "미상 병원(사례)",
+   "api": "USB, Open API",
+   "note": "국가 코드는 본사 기준",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "name": "PHC (PHCbi)",
+   "country": "JP",
+   "category": "PC06",
+   "product": "주사약 불출 시스템 컴팩트 시리즈",
+   "url": "https://www.phchd.com/jp/biomedical/case-studies/p005",
+   "medical_reference": "柏厚生総合病院 약제과(운영 중, 사례 기준)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e38"
+   ]
+  },
+  {
+   "name": "ECRI / ISMP",
+   "country": "US",
+   "category": "PC24",
+   "product": "환자안전 권고(PA-PSRS 2005 ADC 권고 제작), ISMP 뉴스",
+   "url": "https://home.ecri.org/blogs/ismp-news/reckless-or-routine-workarounds-point-of-debate-in-nurses-trial",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e31",
+    "e34"
+   ]
+  },
+  {
+   "name": "Pennsylvania Patient Safety Authority",
+   "country": "US",
+   "category": "PC24",
+   "product": "PA-PSRS 환자안전 권고",
+   "url": "https://collections.nlm.nih.gov/master/borndig/101727379/200509_21.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "name": "VA Office of Inspector General",
+   "country": "US",
+   "category": "PC24",
+   "product": "VA ADC 감사 보고서 24-00765-184",
+   "url": "https://www.vaoig.gov/sites/default/files/reports/2025-08/vaoig-24-00765-184_final.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "Macquarie University AIHI / UCL School of Pharmacy / University of Leeds",
+   "country": "AU",
+   "category": "PC22",
+   "product": "ADC 마약류 관리 연구(Lichtner 등)",
+   "url": "https://eprints.whiterose.ac.uk/id/eprint/174023/6/17.full.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "다국적 공동 연구",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "Terso Solutions",
+   "country": "US",
+   "category": "PC05",
+   "product": "RFID 캐비닛(Countertop·Compact·Midsize·Large), RFID 냉장고·냉동고, Stratosphere·Jetstream",
+   "url": "https://www.tersosolutions.com/faq",
+   "medical_reference": "미국 대형 소아병원(Texas Children's로 보임) 특수의약품 RFID 냉장고",
+   "api": "오픈 API(docs.tersosolutions.com), 원격 문 열림 API",
+   "note": "",
+   "evidence_refs": [
+    "e42",
+    "e43",
+    "e44"
+   ]
+  },
+  {
+   "name": "Cardinal Health",
+   "country": "US",
+   "category": "PC19",
+   "product": "RFID 재고 관리(카테터실), 특수의약품 위탁 프로그램",
+   "url": "https://www.healthcaredive.com/news/hospital-inventory-automation-case-study-Cardinal-White-Memorial/520469/",
+   "medical_reference": "Adventist Health White Memorial 카테터실(2018 보도)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e44",
+    "e45"
+   ]
+  },
+  {
+   "name": "Owens & Minor",
+   "country": "US",
+   "category": "PC19",
+   "product": "개방 구조(open-architecture) RFID 소모품 관리",
+   "url": "https://www.owens-minor.com/insights/open-architecture-rfid-a-simple-cost-effective-solution-for-supply-management/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e46"
+   ]
+  },
+  {
+   "name": "Cubex",
+   "country": "US",
+   "category": "PC05",
+   "product": "동물병원 스마트 캐비닛(Mini, Tower, Flex, MedFlex), Buddy, Qlock, MashuraOS",
+   "url": "https://www.cubex.com/",
+   "medical_reference": "사람 의료기관 사용처 미확인(동물병원 3,500곳 이상 주장)",
+   "api": "CubexConnect(PIMS·공급사 양방향), CubexPMP",
+   "note": "Covetrus가 판매(1차 B7)",
+   "evidence_refs": [
+    "e51"
+   ]
+  },
+  {
+   "name": "Covetrus",
+   "country": "US",
+   "category": "PC19",
+   "product": "동물 의료 유통(Cubex 판매·연동)",
+   "url": "https://www.cubex.com/",
+   "medical_reference": "",
+   "api": "",
+   "note": "1차 B7에도 기록",
+   "evidence_refs": [
+    "e51"
+   ]
+  },
+  {
+   "name": "ARX",
+   "country": "",
+   "category": "PC20",
+   "product": "Pyxis 브로셔 유통(issuu, 검색 요약)",
+   "url": "https://issuu.com/arxrobot1/docs/arxpyxisbrochure",
+   "medical_reference": "",
+   "api": "",
+   "note": "회사 정보 미확인, 페이지 404",
+   "evidence_refs": [
+    "e48"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "TE-E01",
+   "where": "보라매병원(서울, KR)",
+   "what": "ADC(조제실·병동·응급실 등)",
+   "period": "2023-03~",
+   "status": "운영 중",
+   "detail": "조제실 도입 후 병동·응급실 등 3곳 설치, 철제금고 2대→1대로 공간 절반(2024-03 보도 기준). 제품명 미기재.",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "item": "TE-E01",
+   "where": "서울성모병원(KR)",
+   "what": "ADC 운용",
+   "period": "2015 이전~",
+   "status": "불명",
+   "detail": "JVM IR이 '2015 병원 관리자 연수교육 ADC 운용 보고서 서울성모병원 약제부'를 인용. 1차 B7 e81은 시범 운영 보도.",
+   "evidence_refs": [
+    "e29"
+   ]
+  },
+  {
+   "item": "TE-E01",
+   "where": "국내 병원(병원약사회 조사)",
+   "what": "ADC 도입 현황",
+   "period": "2022~2023",
+   "status": "운영 중",
+   "detail": "응답 101곳 중 37.6% 운영(2022), 38곳→61곳 이상(2023말), 도입 37곳 중 11곳 처방감사 없이 사용, 응급실 설치율 90% 이상.",
+   "evidence_refs": [
+    "e27",
+    "e28"
+   ]
+  },
+  {
+   "item": "TE-E01",
+   "where": "Zuckerberg San Francisco General Hospital, Laguna Honda Hospital(US)",
+   "what": "Omnicell 캐비닛·포장기·캐러셀(리스 장비 매입)",
+   "period": "리스 이후 2022-06-30~2027-06-30 계약",
+   "status": "운영 중",
+   "detail": "5년 $3,334,120(매입+지원), 이전 리스 최종가 $9,881,201. 새 Omnicell 장비로 전환 중 운영 유지 목적.",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "item": "TE-E01",
+   "where": "시드니 아동병원 중환자실(AU)",
+   "what": "Omnicell ADC(마약류 포함)",
+   "period": "2019-03-26~",
+   "status": "불명",
+   "detail": "도입 3개월 뒤 연구: 기록 자동화·블라인드 카운트 이점, 일부 마약류 부적합으로 금고+종이 장부 병행, 불일치 54건(금고, 6개월).",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "item": "TE-E01",
+   "where": "미국 VA 의료시설(전국)",
+   "what": "비프로파일 ADC(외래 피부과·정신건강·정형외과 등)",
+   "period": "FY2024 감사",
+   "status": "운영 중",
+   "detail": "일반 정보 인출 23,500건 중 약 10,900건(46%) 환자 추적 불가 추정, 지역 지침 137건 중 121건 모니터링 절차 없음. 두 브랜드(A/B) 사용.",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "item": "TE-E01",
+   "where": "메인주 정신병원 2곳(US)",
+   "what": "BD Pyxis MedStation ES 교체",
+   "period": "~2030(7년 장비 기간)",
+   "status": "운영 중",
+   "detail": "조달 공고 검색 요약. 대수·금액 미확인.",
+   "evidence_refs": [
+    "e40"
+   ]
+  },
+  {
+   "item": "TE-E01",
+   "where": "柏厚生総合病院(지바, JP)",
+   "what": "PHC 주사약 불출 시스템 컴팩트 시리즈(약제과)",
+   "period": "2024 이전~",
+   "status": "운영 중",
+   "detail": "322병상, 처방 700~800건/일, 조제 종료 약 2시간 단축 주장. 병동 ADC가 아닌 중앙형.",
+   "evidence_refs": [
+    "e38"
+   ]
+  },
+  {
+   "item": "TE-E01",
+   "where": "미상 병원(국가 미상)",
+   "what": "Advantech AMiS-870 ADC(간호 스테이션)",
+   "period": "",
+   "status": "불명",
+   "detail": "약 전달 시간 90분→10분 주장(제조사 사례).",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "item": "TE-E02",
+   "where": "Adventist Health White Memorial 심혈관센터 카테터실(LA, US)",
+   "what": "Cardinal Health RFID 스마트 캐비닛",
+   "period": "2018 보도 시점",
+   "status": "불명",
+   "detail": "30분마다 자동 재고, 수기 재고시간 67%↓, 발주시간 84% 개선, 유효기간 추적 95% 개선. 이전 버튼 방식은 응급 시 미기록·우회, 과금 코드 없이 $45,000 소모품 지급.",
+   "evidence_refs": [
+    "e45"
+   ]
+  },
+  {
+   "item": "TE-E02",
+   "where": "미국 대형 소아병원(Texas Children's Hospital로 보임)",
+   "what": "Terso RFID 냉장고·Cardinal Health 특수의약품 위탁",
+   "period": "",
+   "status": "불명",
+   "detail": "Factor VII·VIII 연 $1,400만 절감, 수작업 12단계→2단계 주장(Terso).",
+   "evidence_refs": [
+    "e44"
+   ]
+  },
+  {
+   "item": "TE-E02",
+   "where": "Perrysburg Animal Hospital(US)",
+   "what": "Cubex 스마트 캐비닛(동물병원)",
+   "period": "",
+   "status": "불명",
+   "detail": "연 $288,695 ROI 주장(Cubex 사례).",
+   "evidence_refs": [
+    "e51"
+   ]
+  },
+  {
+   "item": "TE-E04",
+   "where": "Barnes-Jewish Hospital(BJC HealthCare, St. Louis, US)",
+   "what": "Omnicell OptiFlex SS(수술실), OptiFlex CL 확장 계획",
+   "period": "2009-10 발표~",
+   "status": "불명",
+   "detail": "BJC 첫 수술실 도입. 선호카드·임상 기록 연동, 재고 감소·과금 포착 목표. 수술실 수·결과 미기재.",
+   "evidence_refs": [
+    "e58"
+   ]
+  },
+  {
+   "item": "TE-E04",
+   "where": "Beaufort Memorial Hospital(US)",
+   "what": "Pyxis 소모품 기술 + ORIS 연동",
+   "period": "2009 사례",
+   "status": "불명",
+   "detail": "임플란트 기록 시간 57%↓, 사후 대사 40→20분, 케이스당 기록 10.9분↓, 첫해 약 $300만 개선(제조사 브로셔 주장).",
+   "evidence_refs": [
+    "e54"
+   ]
+  },
+  {
+   "item": "TE-E04",
+   "where": "Memorial Hermann Healthcare System(Houston, US)",
+   "what": "Pyxis 소모품 기술",
+   "period": "",
+   "status": "불명",
+   "detail": "한 시설 증분 청구 $230만·순수익 $140만 증가(브로셔 인용 발언). HPN 2019 기사에서 BD와 UDI 협력 기관으로도 언급.",
+   "evidence_refs": [
+    "e54",
+    "e20"
+   ]
+  }
+ ],
+ "collection_notes": [
+  "검색 사용 22회(예산 22회 소진). 이후는 WebFetch와 curl로 이미 아는 사이트(law.go.kr, sf.gov, BD·Omnicell PDF 등)만 열었다.",
+  "law.go.kr은 WebFetch로 본문이 보이지 않아 lsInfoR.do(lsiSeq=291867, 시행 2026-11-12) HTML을 받아 제26조·제21조를 확인했다. 같은 제26조가 2차 C1(RG-05)에도 기록돼 있다.",
+  "JVM 마약보관함 출시 시점이 자료끼리 어긋난다: 딜사이트 '지난 6월 출시'(연도 미표기) vs 메디게이트뉴스 2026-12-04 '출시 2027년 상반기로 조정'.",
+  "Summit ARG12PV456 가격이 검색 요약($3,622.64)과 CME 페이지($3,723.55)에서 다르다.",
+  "백신 온도 기록 보관 기간: 질병관리청 가이드라인 2025.10은 최소 5년, 판매사 블로그는 '최소 2년이 원칙'으로 적어 다르다. 같은 판매사 블로그 두 글의 용량 구간·가격대도 서로 다르다.",
+  "Thermo TSX5005PV 한국 페이지는 본문 2~8℃와 스펙 표 3~7℃가 다르다.",
+  "열리지 않은 페이지: medicaltimes(503), 11번가(무응답), zoro·globalindustrial·maine.gov(403), patientsafety.pa.gov 2015 권고(503), BD en-eu SupplyStation·ProcedureStation RFID·en-mena 페이지(404), issuu ARX 브로셔(404), zimbis.com(503), naddi.org 기사(홈페이지만 표시).",
+  "1차 B4 e37(Cruces, PMC6853857), e38(Avery Dennison), e39(STERIS·CME Innerspace), e40(Zoro Harloff·CDW Capsa)과 1차 B6 e50(ProcedureStation ORIS 브로셔), B7 e30(Omnicell XT supply), e31(BD 포트폴리오), e47·e52·e55·e81 URL은 다시 기록하지 않고 tech_cards evidence_refs에 'B?:e?' 형식으로만 연결했다.",
+  "검색 요약에서 쿡메디칼이 한국 시범사업으로 검증한 RFID 솔루션을 일본·중국·싱가포르·호주로 확대한다는 내용이 나왔으나 해당 URL을 특정하지 못해 근거로 기록하지 않았다.",
+  "검색 요약에서 Omnicell MedTrack-OR(XT 마취 워크스테이션용 RFID 단일 깊이 서랍, 비통제 약품 추적)이 언급됐으나 연 XT Amplify 페이지에는 없어 근거로 기록하지 않았다.",
+  "VA OIG 보고서는 캐비닛 제조사를 A/B로 익명 처리했다. Lichtner 연구는 저자 1인의 Omnicell 연구비 수령을 공시했다.",
+  "국내 의약품 냉장고의 의료기기 해당 여부·KC 대상 여부는 확인되지 않았다. 식약처 '의료기기 해당 여부 자주 묻는 사례' 정책브리핑(korea.kr pressReleaseView newsId=156503587)이 더 볼 만한 출처다.",
+  "데일리팜 2002년 기사는 향정 금고 보관 의무화를 전망했으나 현행 시행규칙 제26조 3호는 향정을 '잠금장치가 설치된 장소'에 저장하도록 한다.",
+  "더 훑을 만한 출처: 병원약사회 ADC 활용 가이드라인 권고안 원문, 국내 나라장터의 ADC·약품냉장고 조달 단가, Omnicell 최신 장비 사양서(XT 세대), BD Pyxis SupplyStation 사양서, Swisslog 병동형 ADC 자료, 식약처 마약류 저장 기준 질의회신 원문.",
+  "새 조사 질문 후보: 의원급(외래)에서 쓰는 비프로파일 캐비닛의 운영 규칙(VA OIG가 지적한 일반 정보 인출 문제)에 대응하는 국내 규정·지침이 있는가; 국내 마약류 금고·스마트 마약보관함 제품 전수와 가격; 국내 백신 냉장고 제조사 목록."
+ ]
+}
