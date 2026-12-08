@@ -1,0 +1,2491 @@
+{
+ "batch": "D7",
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "CS-02",
+   "summary": "한국병원약사회 표준화위원회 설명: 의약품자동불출기(ADC) 도입 기관은 2019년 조사 30여 곳에서 2024년 60여 곳으로 늘었다. 2024년 4월 ADC 안전사용 가이드라인을 내고 명칭을 '의약품자동불출기'로 통일했으며, 불출 약은 처방 확인과 약사 감사를 거치고 사후 처방감사 절차를 두도록 했다. 병원마다 응급실·수술실·병동 등 사용 방식이 달라 가이드라인 준수 실태를 조사할 계획이라고 했다.",
+   "figure": "30여→60여",
+   "unit": "곳(ADC 도입 기관, 2019→2024)",
+   "evidence_type": "사실",
+   "source_name": "데일리팜(정흥준)",
+   "source_type": "언론",
+   "url": "https://dailypharm.com/user/news/16748",
+   "location": "본문(표준화위원회 발표 인용)",
+   "source_date": "2024-05",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "병원약사회 조사 인용. C1:e45, C5:e27·e28의 2022년 38곳, 2023년 말 61곳 이상 수치와 기준 시점이 다름. 개별 병원 도입 사례는 없음"
+  },
+  {
+   "ref": "e2",
+   "item": "CS-02",
+   "summary": "데일리팜(2024-03-24) 기사: 서울아산병원 항암조제로봇은 2018년 2대에서 2023년 6대로 늘었고 항암조제의 37%를 로봇이, 63%를 약사가 맡는다. 병원약사회 조사에서 항암조제로봇 사용처는 9곳에서 14곳 이상, ADC 사용 병원은 2022년 38곳에서 2023년 말 61곳 이상으로 늘었다. 자동화 기기 남용이 인력 대체 우려로 이어질 수 있다는 의견과 법정 약사 인력 기준이 새 업무량을 따라가지 못한다는 의견이 함께 실렸다.",
+   "figure": "2→6; 37",
+   "unit": "대(항암조제로봇, 2018→2023); %(로봇 조제 비율)",
+   "evidence_type": "주장",
+   "source_name": "데일리팜(정흥준)",
+   "source_type": "언론",
+   "url": "https://www.dailypharm.com/Users/News/NewsView.html?ID=310064",
+   "location": "본문 서울아산병원·보라매병원 사례 부분",
+   "source_date": "2024-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "C5:e28·C1:e46(dailypharm 18610)과 같은 기사로 보이며 URL만 다름. 서울아산병원 항암조제로봇 수치만 새로 기록. 캐비닛이 아닌 병원약국 조제 자동화 사례"
+  },
+  {
+   "ref": "e3",
+   "item": "CS-02",
+   "summary": "KIMES2023 혁신산업위원회 세미나 보도: 삼성서울병원은 병동 전체에 지능형 물류관리 시스템을 도입해 90개 이상의 카트를 로봇이 움직여 의료 자재를 공급한다. 한국보건산업진흥원 인용 효과로 청구 프로세스 업무가 병동당 일평균 30.5분에서 0분, 재고 유효기한 관리가 6.7분에서 0분이 되었다고 발표했다.",
+   "figure": "30.5→0; 6.7→0; 90",
+   "unit": "분/병동/일; 분/병동/일; 개(카트)",
+   "evidence_type": "주장",
+   "source_name": "메디게이트뉴스(하경대)",
+   "source_type": "언론",
+   "url": "https://medigatenews.com/news/1396709120",
+   "location": "본문 스마트 물류 부분",
+   "source_date": "2023-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "캐비닛·RFID 명칭은 기사에 없음. 카트 이동 로봇의 제조사·방식 미기재. 병원 발표"
+  },
+  {
+   "ref": "e4",
+   "item": "CS-02",
+   "summary": "검색 결과 요약: 보스톤사이언티픽코리아의 RFID 치료재료 재고관리에서 월별 재고조사 횟수가 바코드 방식 86회(병원 94곳)에서 RFID 도입 후 331건으로 285% 늘었고(4월 18일 기준), 심혈관·소화기내시경·말초혈관용 치료재료의 평균 재고일수와 유효기간 만료 폐기율이 줄었다. 40~50만원대 국산 리더기와 개당 60원 수준의 중국산 태그를 썼다.",
+   "figure": "86→331; 40~50만; 60",
+   "unit": "회/월(재고조사); 원(리더기); 원/개(태그)",
+   "evidence_type": "주장",
+   "source_name": "메디칼타임즈",
+   "source_type": "언론",
+   "url": "https://www.medicaltimes.com/Main/view.html?ID=1111567",
+   "location": "",
+   "source_date": "2016~2017(검색 요약상 시범사업 보도 시기)",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "원문은 503으로 열리지 않음. 같은 검색에 나온 ID=1105923 기사와 내용이 섞였을 수 있어 어느 기사인지 확인 못함. 캐비닛이 아닌 휴대형 리더 기반으로 보임"
+  },
+  {
+   "ref": "e5",
+   "item": "CS-02",
+   "summary": "검색 결과 요약: 쿡메디칼코리아가 건국대병원과 공단일산병원에서 RFID 치료재료 가납·재고실사 시범사업을 했고, RFID 방식이 바코드보다 실사 시간이 최소 10배에서 최대 20배 빨랐으며 정확도는 90~95%로 나왔다(담당자는 실제 정확도는 100%이고 나머지 오차는 청구 과정의 단순 오류라고 설명). 같은 보도는 인도네시아 사례에서 리더 내장 캐비닛형 솔루션이 병원당 수천만 원이었다고 언급했다.",
+   "figure": "10~20; 90~95",
+   "unit": "배(실사 시간 단축); %(정확도)",
+   "evidence_type": "주장",
+   "source_name": "메디칼타임즈",
+   "source_type": "언론",
+   "url": "https://www.medicaltimes.com/Main/view.html?ID=1105923",
+   "location": "",
+   "source_date": "2016~2017(검색 요약상)",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "원문 503. ID=1111567 기사와 출처가 뒤섞였을 수 있음"
+  },
+  {
+   "ref": "e6",
+   "item": "CS-02",
+   "summary": "검색 결과 요약: 쿡메디칼코리아는 바코드 대신 RFID 기반 치료재료 유통관리시스템을 병원 가납·재고관리에 도입해 가납·재고실사 시간 단축과 조사 정확도 향상을 목표로 했다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "메디칼타임즈",
+   "source_type": "언론",
+   "url": "https://medicaltimes.com/Users/News/NewsView.html?ID=1103261",
+   "location": "",
+   "source_date": "",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "원문 503으로 열리지 않음. 기사 날짜 미확인"
+  },
+  {
+   "ref": "e7",
+   "item": "CS-02",
+   "summary": "2012년 기사: 한미약품은 2009년부터 500여 종 제품에 RFID를 적용했고, IT 계열사 한미IT가 선반에 레일로 붙이는 RFID 스캐너 '프리즈마'와 스마트 캐비닛(RFID 카드·지문 인식·내장 카메라로 출입 통제, 정해진 주기로 입출고·재고량·유효기간을 스캔해 관리 시스템에 전송, 도매상·대형병원용 프리미엄 모델과 컴팩트 모델)을 소개했다. 일부 제약사에는 초기 투자비가 부담이라고 적었다.",
+   "figure": "500여",
+   "unit": "종(RFID 적용 제품, 2009~)",
+   "evidence_type": "주장",
+   "source_name": "데일리팜",
+   "source_type": "언론",
+   "url": "https://www.dailypharm.com/user/news/160194",
+   "location": "본문",
+   "source_date": "2012-10",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "C5:e22(한미IT 마약류 스마트 캐비닛, 검색 요약)와 같은 회사. 병원 도입처·결과 수치는 없음"
+  },
+  {
+   "ref": "e8",
+   "item": "CS-03",
+   "summary": "Catholic Health World(2023-02-15): Mercy Hospital Jefferson(미주리 Festus, 251병상)은 Aethon TUG 6대(약제용 2대: 다서랍형 1대, IV 수액 등 부피 큰 물품용 대형 잠금 캐비닛형 1대 / 식사·린넨·쓰레기용 4대)를 약 5년 운영했고 6대가 지난해 합계 5,500마일을 주행했다. Mercy는 2023년 1월부터 미주리·아칸소·오클라호마의 다른 급성기 병원 7곳으로 단계 확대를 시작했다. 약제 TUG 1회 순회는 1시간 넘게 걸리고 정차마다 최대 10분 기다린다.",
+   "figure": "6; 5,500; 7",
+   "unit": "대; 마일/년; 곳(확대 대상 병원)",
+   "evidence_type": "사실",
+   "source_name": "Catholic Health World(CHA)",
+   "source_type": "언론",
+   "url": "http://www.chausa.org/publications/catholic-health-world/archive/article/february-15-2023/robots-wheel-their-way-into-staff-support-roles-at-hospitals",
+   "location": "본문 Mercy 부분",
+   "source_date": "2023-02",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "주행 거리는 병원이 밝힌 수치"
+  },
+  {
+   "ref": "e9",
+   "item": "CS-03",
+   "summary": "같은 기사: Trinity Health 소속 MacNeal Hospital(시카고 교외)은 Moxi 2대로 시범 운영 중이고(8월 시작, 연도 미기재) 요청 물품을 보통 10분 내 배송한다. Trinity Health Oakland Hospital(미시간 Pontiac)도 시범 중이다. Diligent의 고객 병원은 2022년 초 2곳에서 연말 14곳으로 늘었고 지난해 Moxi 배송은 16만 건이었다. Moxi는 대화를 하지 못한다.",
+   "figure": "2→14; 160,000",
+   "unit": "곳(Diligent 고객 병원, 2022); 건(2022 배송)",
+   "evidence_type": "주장",
+   "source_name": "Catholic Health World(CHA)",
+   "source_type": "언론",
+   "url": "http://www.chausa.org/publications/catholic-health-world/archive/article/february-15-2023/robots-wheel-their-way-into-staff-support-roles-at-hospitals",
+   "location": "본문 Trinity Health·Diligent 부분",
+   "source_date": "2023-02",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "B3:e10은 2025년 '25개 이상 병원'으로 적음(시점 다름)"
+  },
+  {
+   "ref": "e10",
+   "item": "CS-03",
+   "summary": "UNC Health 내부 뉴스(2018-01-25): UNC Hospitals는 2008년부터 검사실에서 TUG를 써 왔고, 2018-01-29부터 2대에서 최종 18대로 늘려 영양·급식, 환경미화, 내과·외과 물품, 오염·청결 린넨 배송에 투입한다. TUG는 문을 열고 승강기를 호출하며, 직원은 TUG와 같은 승강기에 타지 않도록 안내받는다. 화재 경보 시 TUG는 카트로 취급되어 대피로에서 치워야 한다.",
+   "figure": "2→18",
+   "unit": "대",
+   "evidence_type": "사실",
+   "source_name": "UNC Health Care News",
+   "source_type": "기업 자료",
+   "url": "https://news.unchealthcare.org/2018/01/the-tug-robots-are-coming/",
+   "location": "본문",
+   "source_date": "2018-01",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "현재 운영 여부 미확인"
+  },
+  {
+   "ref": "e11",
+   "item": "CS-03",
+   "summary": "PBS NewsHour/KHN(2016-03-01): UCSF Mission Bay 병원은 TUG 27대로 식사·린넨·약품·의료폐기물·쓰레기를 운반하며 각 TUG가 하루 약 35마일을 다니고 지난 1년간 157,000회 이상 운행했다. 신생아중환자실 간호사는 TUG가 컴퓨터·유리문·서로 부딪히고 간호사실에서 두 대가 엉키는 일이 있었다고 말했다. 인프라 변경 포함 약 600만 달러가 들었고 계획보다 약 30명 적게 고용했다고 병원 측은 밝혔다. Aethon은 미국 약 120개 병원이 TUG를 쓴다고 했다.",
+   "figure": "27; 157,000; 600만; 120",
+   "unit": "대; 회/년; 달러(프로그램 비용); 곳(미국 TUG 사용 병원)",
+   "evidence_type": "사실",
+   "source_name": "PBS NewsHour / Kaiser Health News",
+   "source_type": "언론",
+   "url": "https://www.pbs.org/newshour/health/meet-the-r2d2-of-hospital-technology",
+   "location": "본문",
+   "source_date": "2016-03",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "B8:e12(Machine Design)의 UCSF 약 600만 달러와 같은 수치. B8 EC-01 UCSF 사례의 대수·운영 문제를 보충"
+  },
+  {
+   "ref": "e12",
+   "item": "CS-03",
+   "summary": "Proof News(2026-06-09): MultiCare(워싱턴주 13개 병원)는 Good Samaritan Hospital(Puyallup)에 2023년 여름 Moxi를 들여 최대 14대를 5개 병동 복도에서 운영했으나 2024년 7월 중단했고, Tacoma General에서는 2025년 8월 철수했다. 이유로 층간 이동 중 길을 잃고 승강기 선택을 못 하며 충전 위치가 막히면 제자리를 돌아 결국 담당 인력이 필요했던 점, 검체가 늦게 도착할까 봐 채혈 검체에 쓰지 않은 점, 'Utilization of the robots was not extensive'(Tacoma General 경영진 문서), 이미 기송관이 있다는 간호사 의견이 실렸다. Diligent CEO는 MultiCare가 승강기 연동을 다듬는 데 도움을 준 초기 파트너였고 현장 엔지니어를 장기간 상주시켰다고 답했다.",
+   "figure": "14",
+   "unit": "대(최대 운영 대수)",
+   "evidence_type": "사실",
+   "source_name": "Proof News(Varsha Bansal)",
+   "source_type": "언론",
+   "url": "https://www.proofnews.org/moxi/",
+   "location": "본문",
+   "source_date": "2026-06",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "B8 PL-02 MultiCare 사례(2023 보도, 불명)의 현재 상태를 '중단'으로 확인. 검색 결과 요약상 nurse.org·Tacoma News Tribune(aol 재게재)도 중단을 보도했으나 두 페이지는 403·404로 열리지 않음"
+  },
+  {
+   "ref": "e13",
+   "item": "CS-03",
+   "summary": "같은 기사: Diligent는 1억 달러 넘게 투자를 받았고, Serve Robotics가 2026년 1월 Diligent를 2,900만 달러에 인수했다. Diligent는 RaaS(반복 요금) 모델이며 Serve는 병원 1곳당 연 20만~40만 달러 매출을 예상한다. 워싱턴주간호사협회는 2026년 3월 Moxi '부고' 글에서 안전 인력 배치에 투자하라고 요구했다.",
+   "figure": "2,900만; 1억 이상",
+   "unit": "달러(인수가); 달러(누적 투자)",
+   "evidence_type": "사실",
+   "source_name": "Proof News(Varsha Bansal)",
+   "source_type": "언론",
+   "url": "https://www.proofnews.org/moxi/",
+   "location": "본문 비용·회사 부분",
+   "source_date": "2026-06",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "Serve의 병원당 매출 기대치는 B8:e14(pymnts)와 같음. 인수가는 이번에 새로 확인"
+  },
+  {
+   "ref": "e14",
+   "item": "CS-03",
+   "summary": "검색 결과 요약: Baptist Health(플로리다 잭슨빌)는 2022년 플로리다주 최초로 병원 로봇 배송 시스템을 도입했으나 시범 후 '진행하지 않기로' 했고 이유는 밝히지 않았다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Florida Trend('Care Wheels')",
+   "source_type": "언론",
+   "url": "https://www.floridatrend.com/articles/2026/07/06/care-wheels/",
+   "location": "",
+   "source_date": "2026-07",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "원문 404로 열리지 않음. 로봇 제조사·대수 미확인. 검색 요약이 이 기사에서 나온 것인지 다른 결과에서 나온 것인지 완전히 확인하지 못함"
+  },
+  {
+   "ref": "e15",
+   "item": "CS-03",
+   "summary": "WUNC(2026-10-16): Duke University Hospital(더럼)은 시범 프로그램으로 자율 배송 로봇 3대(FloBot, R2-DU, WALL-D)를 운영해 물품·약품·서류를 나른다. 직원이 배지를 찍어 3개 보안 칸을 열고, 로봇은 문을 열고 승강기를 타며 층 버튼을 누른다. 얼마나 오래 쓸지는 정해지지 않았다고 기사는 적는다.",
+   "figure": "3",
+   "unit": "대",
+   "evidence_type": "사실",
+   "source_name": "WUNC News",
+   "source_type": "언론",
+   "url": "https://www.wunc.org/health/2026-10-16/duke-health-delivery-robots-healthcare",
+   "location": "본문",
+   "source_date": "2026-10",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "제조사는 본문에 없음. 페이지 이미지 파일명에 'moxi'가 있으나 본문으로 확인되지 않음"
+  },
+  {
+   "ref": "e16",
+   "item": "CS-03",
+   "summary": "ChristianaCare가 2025-12-19 'Charting Nurse-led Innovation: ChristianaCare's Blueprint for Integrating Collaborative Robots into a Hospital Setting'을 게시했다. 검색 결과 요약에 따르면 3년간의 협동로봇 시범에서 약제·지원 부서 업무에서 측정 가능한 가치가 있었다고 한다.",
+   "figure": "3",
+   "unit": "년(시범 기간)",
+   "evidence_type": "주장",
+   "source_name": "ChristianaCare(issuu)",
+   "source_type": "기업 자료",
+   "url": "https://issuu.com/christianacare/docs/charting_nurse-led_innovation",
+   "location": "제목·부제(열람 가능 부분)",
+   "source_date": "2025-12",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "issuu 페이지에서는 제목·게시일만 확인. 시범 연도·대수·제품명(Moxi 여부)은 확인 못함"
+  },
+  {
+   "ref": "e17",
+   "item": "CS-03",
+   "summary": "Ramboll 병원 물류 페이지: 오스트리아·덴마크·독일·노르웨이 병원에 AGV 시스템 40개를 구현했고, 투자는 5~6년에 회수되었으며 시스템 수명은 20년 이상이고 최대 30 FTE를 절감했다고 밝힌다. 사진 설명에 Klinikum Bremen-Mitte의 AGV 유지보수 작업이 나온다.",
+   "figure": "40; 5~6; 20 이상; 30",
+   "unit": "개(AGV 시스템); 년(회수); 년(수명); FTE",
+   "evidence_type": "주장",
+   "source_name": "Ramboll",
+   "source_type": "기업 자료",
+   "url": "https://www.ramboll.com/healthcare-logistics",
+   "location": "본문",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "병원명·도입 연도 목록은 없음"
+  },
+  {
+   "ref": "e18",
+   "item": "CS-03",
+   "summary": "Relay Robotics 홈페이지는 Johns Hopkins, HCA Healthcare, Dignity Health, BayCare 로고(파일명상 Hutchinson, Beth Israel, El Camino, MedStar Georgetown 포함)를 싣고 누적 150만 건 이상 배송, 월 2만5천 건 이상, 연 1만 마일 이상, 배송 성공률 99.8%를 제시한다. 병원별 사용 기간은 없다.",
+   "figure": "1.5M+; 25K+; 99.8",
+   "unit": "건(누적); 건/월; %(성공률)",
+   "evidence_type": "주장",
+   "source_name": "Relay Robotics",
+   "source_type": "기업 자료",
+   "url": "https://relayrobotics.com/",
+   "location": "메인 페이지",
+   "source_date": "2026-12(열람)",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "Savioke 사명 변경 연도는 페이지에 없음. C7 CS-10 Savioke Relay 호텔 사례와 같은 회사"
+  },
+  {
+   "ref": "e19",
+   "item": "CS-07",
+   "summary": "데일리팜(2026-05-21): 서울 성북구 광혜당약국(1999년 개국) 약국장은 2009년 GC메디아이 오토팩을 처음 들여 15년 넘게 썼고 작년 두 번째 제품을 다시 사고 최신 모델도 추가했다. 하루 처방은 현재 50~60건(17년 전 200~300건)이다. 구형은 큰 고장 없이 대부분 사용자가 직접 조정했고 신형은 설치 후 A/S 호출이 없었다고 했다. 회사는 낮은 초기 투자·월 이용료·무상 보증·분기 점검의 구독형 '올케어'를 소개했다.",
+   "figure": "15 이상; 50~60",
+   "unit": "년(사용 기간); 건/일(처방)",
+   "evidence_type": "의견",
+   "source_name": "데일리팜(차지현)",
+   "source_type": "언론",
+   "url": "https://dailypharm.com/user/news/338699",
+   "location": "본문",
+   "source_date": "2026-05",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "약사 후기 형식이나 기사 상당 부분이 제조사 제품·서비스 소개. 가격·구독료 미기재"
+  },
+  {
+   "ref": "e20",
+   "item": "CS-07",
+   "summary": "데일리팜(2023-07-25): 울산 중구약사회장은 금요일 저녁 ATC 전원부(SMPS)가 고장 나 토요일 A/S를 신청했으나 월요일 방문 안내를 받았고, 온라인몰에서 부품을 18만원에 사서 직접 교체했다. 업체 견적은 16만5000원이었다. 익명 약사는 A/S 때 수백만원대 PC 교환이나 수십만원대 부품 교체를 요구받는 경우가 대부분이었다고 말했다. 업체는 정품 소모품을 쓰면 출장비를 면제하며 A/S 지연·부품가 과다 지적은 오해라는 입장이다. 약사회장은 10여 년 전부터 페이스북 'ATC 캐니스터 교품장터'를 운영한다.",
+   "figure": "18만; 16만5000",
+   "unit": "원(SMPS 온라인 구매가); 원(업체 견적)",
+   "evidence_type": "의견",
+   "source_name": "데일리팜(김지은)",
+   "source_type": "언론",
+   "url": "https://www.dailypharm.com/user/news/25895",
+   "location": "본문",
+   "source_date": "2023-07",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "업체명 미기재"
+  },
+  {
+   "ref": "e21",
+   "item": "CS-07",
+   "summary": "데일리팜(2019-09-19): ATC 오작동 유형으로 약포지 누락, 한 포에 2알 투입, 큰 알약 미배출·깨짐, 지시하지 않은 약 배출이 소개됐다. 서울 A문전약국은 약 1000건당 1건, 평균 주 2~3건 오작동이 있다고 했고 반알 처방 전용 제품은 오작동률이 높아 사용을 중단한 적이 있다. 일부 지역약사회는 약 2년 전 업체에 항의했고 이후 A/S가 강화됐다. 신규 환자가 보건소에 고발하면 행정처분 위험이 있어 검수가 필요하며, 약준모가 회원 대상 오작동 조사를 진행 중이었다.",
+   "figure": "1/1000; 2~3",
+   "unit": "건(오작동/조제); 건/주",
+   "evidence_type": "의견",
+   "source_name": "데일리팜(정흥준)",
+   "source_type": "언론",
+   "url": "https://www.dailypharm.com/user/news/70526",
+   "location": "본문",
+   "source_date": "2019-09",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "약국장 진술, 정확한 통계는 없다고 밝힘"
+  },
+  {
+   "ref": "e22",
+   "item": "CS-07",
+   "summary": "검색 결과 요약: 경기도약사회 약국위원회가 조제 자동화 업체 관계자 간담회에서 ATC 불편사항을 논의하며 자동조제기 전용 내부 청소기 개발 아이디어를 전달했다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "의견",
+   "source_name": "데일리팜",
+   "source_type": "언론",
+   "url": "https://www.dailypharm.com/user/news/36957",
+   "location": "",
+   "source_date": "",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "원문 미열람, 날짜 미확인"
+  },
+  {
+   "ref": "e23",
+   "item": "CS-07",
+   "summary": "相模原市 '로봇 활용 선진기업 도입 사례집': 株式会社メディリンク(相模原市 2개, 大和市 1개 조제약국 운영)의 アリス薬局 相模大野店이 相模原市 '令和5年度 産業用ロボット導入補助金'을 써서 ユヤマ의 산제(散薬) 조제 로봇 MiniDimeRo를 도입했다. 처방 데이터를 넣으면 약제 선택·계량·혼합·분포를 자동으로 하고 기존 시럽 조제기와 병행한다. 효과로 처방감사 시간 확보, 복약 설명 여유, 취급·계량 오류 방지, 영상·데이터 추적성을 들었다. 비용은 밝히지 않았다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "相模原市 産業支援・雇用対策課",
+   "source_type": "공공·법령",
+   "url": "https://industry.city.sagamihara.kanagawa.jp/wp/wp-content/uploads/2025/03/ロボット活用先進企業導入事例集_アリス薬局.pdf",
+   "location": "전 2쪽",
+   "source_date": "2024~2025-03",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "PDF 텍스트 추출로 확인. 정량 효과 없음"
+  },
+  {
+   "ref": "e24",
+   "item": "CS-07",
+   "summary": "뉴스위치(닛칸공업신문 2023-03-21 기사): 新生堂薬局(후쿠오카)은 2019년 ハッピー薬局稲築病院前店에 약을 선반에 입고하고 필요 시 꺼내며 선반 청소도 하는 조제 로봇을 처음 들였고 현재 4개 점포에서 가동한다(3곳은 개국 시 도입). 2022년 기존 점포인 大津店(구마모토)에 도입한 뒤 평균 대기시간이 약 20분에서 약 10분으로 줄었고 유효기한 관리 생력화와 계수 오류 포함 다중 체크 효과를 들었다.",
+   "figure": "4; 20→10",
+   "unit": "점포; 분(평균 대기)",
+   "evidence_type": "주장",
+   "source_name": "ニュースイッチ(日刊工業新聞)",
+   "source_type": "언론",
+   "url": "https://newswitch.jp/p/36802",
+   "location": "본문",
+   "source_date": "2023-05",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "로봇 제조사·제품명·비용 미기재"
+  },
+  {
+   "ref": "e25",
+   "item": "CS-07",
+   "summary": "야노경제연구소(2026-04-28) 중소 보험약국(그룹 150점포 미만) 352곳 우편 조사(2026년 1~3월): 자동 약제 피킹 장치/조제 로봇, 셀프·세미셀프 계산대, 처방약 수령 로커는 도입률(도입+준비 중)이 10% 미만이었고, 조제 로봇은 높은 도입비가 낮은 도입률의 원인으로 보인다고 했다. 전자처방전 87.3%, 캐시리스 결제 76.7%, AI 약력 19%.",
+   "figure": "<10; 87.3; 352",
+   "unit": "%(조제로봇 도입률); %(전자처방전); 곳(응답 약국)",
+   "evidence_type": "사실",
+   "source_name": "矢野経済研究所",
+   "source_type": "업계 보고서",
+   "url": "https://www.yano.co.jp/press/press.php/004076",
+   "location": "프레스 릴리스 본문",
+   "source_date": "2026-04",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "조사 기간이 본문 1~2월, 요강 1~3월로 다름. 원인 해석은 조사기관 의견"
+  },
+  {
+   "ref": "e26",
+   "item": "CS-07",
+   "summary": "Pharmazeutische Zeitung(2024-09-11, Treuhand Hannover 뉴스레터 인용): 약국 피킹 로봇(Kommissionierer)은 표준 입문형이 약 7만 유로부터, 모듈형은 10만 유로를 넘고 필수 유지보수 계약은 월 약 400~500유로다. 수명 동안 운영비로 구입가를 한 번 더 지불하게 된다. 컨설팅 경험상 인력 절감은 기대하기 어렵고 고객 증가·피크·결원 대응에 도움이 되며, 비용 상쇄에는 약 10% 고객 증가가 필요하다고 했다. 기술 신뢰성은 좋고 핫라인·정비 대응 시간이 더 중요하다고 적었다.",
+   "figure": "70,000~; 100,000 초과; 400~500; 10",
+   "unit": "유로; 유로; 유로/월(유지보수); %(필요 고객 증가)",
+   "evidence_type": "추정",
+   "source_name": "Pharmazeutische Zeitung / Treuhand Hannover",
+   "source_type": "업계 보고서",
+   "url": "https://www.pharmazeutische-zeitung.de/wann-lohnt-sich-ein-kommissionierer-149915/",
+   "location": "본문",
+   "source_date": "2024-09",
+   "lang": "de",
+   "source_check": "원문 확인",
+   "note": "독일 약국 중 피킹 로봇 보유 비율은 기사에 없음"
+  },
+  {
+   "ref": "e27",
+   "item": "CS-07",
+   "summary": "Pharmazeutische Zeitung(2013-07-26, 25/2013호): 표준 입문형 피킹 로봇은 최소 7만~8만 유로, 모듈형은 10만 유로 초과, 필수 서비스·유지보수 계약은 월 400~800유로이며 수명 동안 운영비로 구입가를 한 번 더 지불한다고 적었다.",
+   "figure": "70,000~80,000; 400~800",
+   "unit": "유로; 유로/월",
+   "evidence_type": "추정",
+   "source_name": "Pharmazeutische Zeitung(Guido Michels)",
+   "source_type": "언론",
+   "url": "https://www.pharmazeutische-zeitung.de/ausgabe-252013/zwischen-kosten-und-nutzen/",
+   "location": "본문",
+   "source_date": "2013-07",
+   "lang": "de",
+   "source_check": "원문 확인",
+   "note": "2024년 기사와 유지보수 비용 범위가 다름(400~800 vs 400~500)"
+  },
+  {
+   "ref": "e28",
+   "item": "CS-09",
+   "summary": "인사이트(2026-01-19, JTBC 2026-01-18 보도 인용): 한 프랜차이즈 무인카페 점주가 커피가 나오지 않거나 화면이 멈추는 커피 머신 오작동이 반복되자 개업 약 1년 만에 폐업을 결심했다. 고장이 잦은 일부 매장 기계는 안전인증 표시에서 시리얼 번호와 제조 일자를 찾을 수 없었다. 본사는 출고 시 시리얼을 붙이며 이틀 안 A/S 처리 비율이 81%라고 반박했고, 한국제품안전관리원이 조사에 착수했다.",
+   "figure": "1; 81",
+   "unit": "년(개업~폐업 결심); %(본사 주장 2일 내 A/S 처리)",
+   "evidence_type": "사실",
+   "source_name": "인사이트(JTBC 인용)",
+   "source_type": "언론",
+   "url": "https://www.insight.co.kr/news/538712",
+   "location": "본문",
+   "source_date": "2026-01",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "브랜드명 미기재. 81%는 본사 주장"
+  },
+  {
+   "ref": "e29",
+   "item": "CS-09",
+   "summary": "한국경제(2026-06-16): 로봇카페 비트의 야탑역점은 오전 7시~오후 10시에는 상주 인력이 진열 등을 맡고 이후에는 무인으로 운영하는 유·무인 하이브리드 매장이다. 기사는 구인난 대응과 안전성 확보를 이유로 들고, 비트 시스템이 2주 이내 원자재 소진을 예측해 자동 발주한다고 소개한다. 아메리카노 2,000원, 주문 후 1분 이내 제조.",
+   "figure": "2,000",
+   "unit": "원(아메리카노)",
+   "evidence_type": "주장",
+   "source_name": "한국경제(박상경)",
+   "source_type": "언론",
+   "url": "https://www.hankyung.com/article/202606168484g",
+   "location": "본문",
+   "source_date": "2026-06",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "비트 전체 매장 수 추이·폐점 정보는 기사에 없음"
+  },
+  {
+   "ref": "e30",
+   "item": "CS-09",
+   "summary": "벤처스퀘어(2025-04-15): 로봇 기업 엑스와이지(XYZ)의 자회사 라운지엑스가 2025년 초 무인 1호점 '라운지엑스24시 성수점'을 열었고 3곳을 공사 중이며 유무인 협업 매장 5곳을 운영한다. 연내 무인 매장 10개를 목표로 한다. 바리스타 로봇 '바리스브루'는 시간당 100잔(바리스타 3.5명 수준), 무인 매장 이익률 40~48%(국내 커피 프랜차이즈 평균 월 이익률 22.5%)라고 회사가 밝혔고, 14개 대기업에 공급했다.",
+   "figure": "1; 5; 40~48; 100",
+   "unit": "곳(무인); 곳(유무인 협업); %(이익률 주장); 잔/시간",
+   "evidence_type": "주장",
+   "source_name": "벤처스퀘어",
+   "source_type": "언론",
+   "url": "https://www.venturesquare.net/965075/",
+   "location": "본문",
+   "source_date": "2025-04",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "유지보수·A/S 체계는 기사에 없음"
+  },
+  {
+   "ref": "e31",
+   "item": "CS-09",
+   "summary": "Crunchbase News(2024-03-22): 로봇 기반 외식 스타트업 중 Zume(2015~2019년 4억 달러 이상 조달, 포장재 사업 전환 후 2023년 폐업), Creator(버거), Eatsa(기술은 Brightloom으로 이어짐), Spyce(2021년 Sweetgreen 인수 후 원래 매장 폐점, 기술은 Infinite Kitchen에 사용)가 더는 없다고 정리했다. 같은 기사에서 Bear Robotics는 LG전자 등에서 시리즈C 6,000만 달러, Aniai 시드 1,200만 달러, Chef Robotics 누적 2,200만 달러 이상을 조달했다.",
+   "figure": "4억 이상; 6,000만",
+   "unit": "달러(Zume 조달); 달러(Bear Robotics 시리즈C)",
+   "evidence_type": "사실",
+   "source_name": "Crunchbase News",
+   "source_type": "언론",
+   "url": "https://news.crunchbase.com/robotics/venture-funding-startups-restaurant-automation",
+   "location": "본문",
+   "source_date": "2024-03",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "Creator·Eatsa 폐업 연도와 이유는 기사에 없음"
+  },
+  {
+   "ref": "e32",
+   "item": "CS-09",
+   "summary": "The Spoon(2020-01-09): 로봇 바리스타 Cafe X가 샌프란시스코 도심 매장 3곳을 닫고 직원에게 2주 무급휴가를 요청했다(같은 시기 3세대 로봇과 SJC·SFO 공항 매장 2곳을 열고 자판기로 운영하기 위한 NSF 인증 추진). Zume은 약 400명(80%) 감원 보도(CNBC는 360명·피자 배달 사업 종료), Creator는 소프트뱅크 투자 철회 보도. 필자는 '성장통'으로 보며 '로봇' 대신 '기계'라는 말을 쓰자고 했다.",
+   "figure": "3; 400(80%)",
+   "unit": "곳(Cafe X 폐점); 명(Zume 감원)",
+   "evidence_type": "사실",
+   "source_name": "The Spoon(Chris Albrecht)",
+   "source_type": "언론",
+   "url": "https://thespoon.tech/between-cafe-x-zume-and-creator-are-we-in-a-food-robo-pocalypse-nah/",
+   "location": "본문",
+   "source_date": "2020-01",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "평가 부분은 필자 의견. Cafe X 현재 상태는 Crunchbase(2024)에서도 불명확"
+  },
+  {
+   "ref": "e33",
+   "item": "CS-09",
+   "summary": "검색 결과 요약: DoorDash는 2021년 인수한 샐러드 로봇 업체 Chowbotics를 약 17개월 뒤 종료했고, 로봇 키오스크가 배달 서비스에 맞지 않았을 것이라는 이유가 보도됐다.",
+   "figure": "17",
+   "unit": "개월(인수~종료)",
+   "evidence_type": "사실",
+   "source_name": "TechCrunch",
+   "source_type": "언론",
+   "url": "https://techcrunch.com/2022/07/11/doordash-bought-chowbotics-last-year-now-its-shutting-down-the-salad-robot-startup",
+   "location": "",
+   "source_date": "2022-07",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "원문 403. 병원·대학 등 설치처 수는 확인 못함"
+  },
+  {
+   "ref": "e34",
+   "item": "CS-09",
+   "summary": "검색 결과 요약: Bloomberg는 Zume이 트럭 안에서 로봇으로 피자를 굽는 기술적 어려움을 겪고 현금이 바닥나 2023년 6월 문을 닫았다고 보도했다. Restaurant Business는 그 전에 직원 53%를 감원하고 피자 배달을 접어 포장재에 집중했다고 보도했다.",
+   "figure": "53",
+   "unit": "%(감원)",
+   "evidence_type": "사실",
+   "source_name": "Bloomberg / Restaurant Business",
+   "source_type": "언론",
+   "url": "https://www.bloomberg.com/news/articles/2023-06-03/fallen-pizza-startup-zume-shuts-down-after-raising-millions",
+   "location": "",
+   "source_date": "2023-06",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "두 원문 모두 미열람(Restaurant Business 403)"
+  },
+  {
+   "ref": "e35",
+   "item": "CS-09",
+   "summary": "KBR 코리아비즈니스리뷰(2026-04-22): 무인점포는 2025년 말 약 1만2,000개로 추산되며(서울경제TV 인용, 3년 전 대비 2배 이상), 소방청 공식 집계는 2024년 약 6,300개, 삼성카드 무인 가맹점 추적에서 2020년~2025년 초 무인점포 +314%(전체 가맹점 +8%)였다. 사업자 등록만으로 개업할 수 있어 공식 집계와 실제 수의 차이가 크고, 폐업률도 함께 높아지고 있다고만 언급했다.",
+   "figure": "1만2,000; 6,300; 314",
+   "unit": "개(2025말 추산); 개(2024 소방청); %(2020~2025초 증가)",
+   "evidence_type": "추정",
+   "source_name": "KBR 코리아비즈니스리뷰(김민경)",
+   "source_type": "언론",
+   "url": "https://www.koreabizreview.com/articles/kbr-legacy-7811",
+   "location": "공개 본문",
+   "source_date": "2026-04",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "업종별 수치·폐업률은 유료 구간이라 미확인"
+  },
+  {
+   "ref": "e36",
+   "item": "CS-09",
+   "summary": "주간경향(2026-03-16): 고용원 없는 무인 매장은 전국 1만 개 이상으로 추산되나 업종을 아우르는 정부 공식 통계는 없다. 행정안전부·소방청 자료(2024년 말) 상위 10개 지자체 무인 매장 9,030개의 업종은 아이스크림 22%, 세탁소 22%, 스터디카페 11%, 사진관 8%, 코인노래방 7%, 게임 5%였다. 2024년 폐업 자영업자는 100만8,282명(국세청)이다.",
+   "figure": "9,030; 22; 1,008,282",
+   "unit": "개(상위 10개 지자체); %(아이스크림); 명(2024 폐업 자영업자)",
+   "evidence_type": "사실",
+   "source_name": "주간경향(이호준)",
+   "source_type": "언론",
+   "url": "https://v.daum.net/v/20260316060638955",
+   "location": "본문",
+   "source_date": "2026-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "무인 매장 기계 유지보수 내용은 없음"
+  },
+  {
+   "ref": "e37",
+   "item": "CS-11",
+   "summary": "Grocery Dive(2025-11-19): Kroger는 2025-11-18 Ocado와 개발한 로봇 e-커머스 풀필먼트 시설 3곳을 닫는다고 밝혔고, 다른 조정과 함께 약 26억 달러 비용과 4억 달러 수익성 개선을 예상했다. 2025년 3월에는 별도로 스포크 시설 3곳을 '성공 기준에 미달'해 닫았다. 대안으로 제3자 배달 협력 강화, 고물량 시장에서 '저자본 매장 기반 자동화' 시범, 매장망 중심 재편을 들었다.",
+   "figure": "3; 26억; 4억",
+   "unit": "곳; 달러(비용); 달러(개선 기대)",
+   "evidence_type": "사실",
+   "source_name": "Grocery Dive",
+   "source_type": "언론",
+   "url": "https://www.grocerydive.com/news/kroger-acknowledges-that-its-bet-on-robotics-went-too-far/805931/",
+   "location": "본문",
+   "source_date": "2025-11",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "B7:e17(news4jax)·e18(Bloomberg)과 같은 사건. 2025-03 스포크 시설 폐쇄와 대안 전략은 새 내용"
+  },
+  {
+   "ref": "e38",
+   "item": "CS-11",
+   "summary": "Supply Chain Dive(2025-11-24): Kroger는 2023년 9월 Ocado 프로젝트를 멈추고 성과 기준을 평가했다. 전 Kroger 임원 Ken Fenyo(Pine Street Advisors)는 센터를 도시 밖에 둔 점을 들며 '대형 센터가 기술 투자를 갚을 만큼 주문을 처리하지 못했다'고 말했고, 고물량 지역 밖에서는 마이크로 풀필먼트도 비용을 정당화하기 어렵다고 봤다. 기사는 식료품 e-커머스가 코로나 시기 업계 예측 수준에 이르지 못했다고 적었다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "의견",
+   "source_name": "Supply Chain Dive",
+   "source_type": "언론",
+   "url": "https://www.supplychaindive.com/news/kroger-ocado-close-automated-fulfillment-centers-robotics-grocery-ecommerce/806036/",
+   "location": "본문",
+   "source_date": "2025-11",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e39",
+   "item": "CS-11",
+   "summary": "Grocery Dive(2025-12-18): Ahold Delhaize USA의 Giant Food(버지니아 Manassas)와 The GIANT Company(필라델피아, Willow Grove, Coopersburg, North Coventry, Lancaster)는 중앙집중형 e-커머스 풀필먼트 센터 6곳을 2026년 1분기 말까지 닫는다. 필라델피아는 2월 13일(128명, 펜실베이니아 WARN), Manassas는 2026-02-10(약 90명) 폐쇄 예정이며 비현금 손상차손은 1,500만·3,500만 달러다. 회사는 매장 기반 풀필먼트와 Instacart·DoorDash 등 제3자 배달로 더 빠른 배송이 가능하다고 설명했다.",
+   "figure": "6; 128; 1,500만+3,500만",
+   "unit": "곳; 명(필라델피아); 달러(손상차손)",
+   "evidence_type": "사실",
+   "source_name": "Grocery Dive(Sam Silverstein)",
+   "source_type": "언론",
+   "url": "https://grocerydive.com/news/ahold-delhaize-usa-ecommerce-centers-close-giant-food-the-giant-company/808230",
+   "location": "본문",
+   "source_date": "2025-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "기사에는 자동화 공급사가 나오지 않음. 필라델피아 센터의 AutoStore·Swisslog 구성은 아래 2021 자료로 확인"
+  },
+  {
+   "ref": "e40",
+   "item": "CS-11",
+   "summary": "Ahold Delhaize 뉴스룸(2021-02-16): The GIANT Company와 시범하는 필라델피아 e-커머스 풀필먼트 센터(EFC)는 AutoStore 저장·반출과 Swisslog SynQ 소프트웨어, Peapod Digital Labs 수동 피킹을 결합해 주당 약 15,000건 온라인 주문을 처리할 계획이었다. Stop & Shop의 Hartford(코네티컷) 시장에서 Takeoff Technologies와의 멀티셔틀 마이크로 풀필먼트 시범도 계속한다고 밝혔다.",
+   "figure": "15,000",
+   "unit": "건/주(계획)",
+   "evidence_type": "주장",
+   "source_name": "Ahold Delhaize 뉴스룸",
+   "source_type": "기업 자료",
+   "url": "https://newsroom.aholddelhaize.com/ahold-delhaize-usa-companies-expand-micro-fulfillment-capabilities-as-part-of-omnichannel-supply-chain/",
+   "location": "본문",
+   "source_date": "2021-02",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "검색 결과 요약상 필라델피아 시설은 2021년 개장. Hartford Takeoff 시범의 이후 상태는 확인 못함"
+  },
+  {
+   "ref": "e41",
+   "item": "CS-11",
+   "summary": "Supply Chain Dive(2021-06-29): MWPVL의 Marc Wulfraat는 MFC 시스템이 수백만~약 1,000만 달러이고 출고 단위당 수 센트의 거래 수수료와 유지보수비가 붙으며, 많은 식료품점이 예상보다 많은 주문이 있어야 비용을 정당화할 수 있어 주당 1만~1.5만 건의 중형 자동화 시설이 합리적이라고 했다. 일부 시스템은 매장 품목의 50%만 자동화해 수동 피킹·매장 보충이 따로 필요하다. Brick Meets Click의 Bill Bishop은 많은 식료품점이 수동 다크스토어·백룸·매장 피킹 같은 저렴한 방식을 택했다고, AutoStore의 Mike Demko는 MFC 업체가 2~4곳만 살아남을 것이라고 말했다. GIANT 필라델피아 시설은 124,000제곱피트, 주 15,000건 예상.",
+   "figure": "수백만~1,000만; 1만~1.5만; 50",
+   "unit": "달러/사이트; 건/주; %(자동화 품목 비율)",
+   "evidence_type": "의견",
+   "source_name": "Supply Chain Dive(Jeff Wells, Sam Silverstein)",
+   "source_type": "언론",
+   "url": "https://www.supplychaindive.com/news/micro-fulfillment-tech-cost-hype-grocery-supply-chain/602523/",
+   "location": "본문",
+   "source_date": "2021-06",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "실패 이전 시점의 경고성 분석"
+  },
+  {
+   "ref": "e42",
+   "item": "CS-11",
+   "summary": "검색 결과 요약: Interact Analysis는 자동화 MFC에 대한 홍보는 줄었지만 배치 수가 크게 무너졌다는 데이터는 없다고 분석했다('Are Automated MFCs Dead?').",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "의견",
+   "source_name": "SDCExec / Interact Analysis",
+   "source_type": "업계 보고서",
+   "url": "https://www.sdcexec.com/home/article/22914957/interact-analysis-are-automated-mfcs-dead",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "원문 403. 게재 시점 미확인"
+  },
+  {
+   "ref": "e43",
+   "item": "CS-11",
+   "summary": "Fabric(Get Fabric, Inc.) 홈페이지(2026-12 열람): CFC(약 5만 sq ft, 4만 SKU, 주 60만 개), MFC(약 1.5만 sq ft, 5천~1.4만 SKU, 주 20만 개), 컨테이너형 3온도 Nano Express(약 4천 sq ft, 주 10만 개, 12주 내 배치), Quick-Pick(약 1,280 sq ft, 주 5만 개), 약 200 sq ft 토트 버퍼(수작업 피킹 인력 20% 절감 주장)를 판매하며 약 10년간 자동화 시설을 운영해 '수억 개' 품목을 처리했다고 적는다. 고객명·날짜·뉴스는 없다.",
+   "figure": "15K; 200K; 12",
+   "unit": "sq ft(MFC); 개/주(MFC); 주(Nano Express 배치)",
+   "evidence_type": "주장",
+   "source_name": "Fabric(getfabric.com)",
+   "source_type": "기업 자료",
+   "url": "https://getfabric.com",
+   "location": "메인 페이지",
+   "source_date": "2026-12(열람)",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "B7 not_found의 Fabric 2025~2026 상태 공백 관련: 회사 사이트는 운영 중이나 고객·사이트 수는 비공개"
+  },
+  {
+   "ref": "e44",
+   "item": "CS-11",
+   "summary": "검색 결과 요약: CB Insights의 Fabric 페이지에 2025-09-11 'Fabric Launches AI Platform Orchestra to Automate Fulfillment' 항목이 있다. 2025년 인수·폐업·사명 변경 보도는 검색에서 나오지 않았다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "CB Insights",
+   "source_type": "업계 보고서",
+   "url": "https://www.cbinsights.com/company/fabric-3",
+   "location": "",
+   "source_date": "2025-09",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "원문 403"
+  },
+  {
+   "ref": "e45",
+   "item": "CS-11",
+   "summary": "뉴시스(2023-08-30): 쿠팡이츠 마트는 2021년 7월 송파구 시범 후 2023-09-01부터 강남·서초 서비스를 종료하고 송파구만 남겼다. 롯데슈퍼 퀵커머스는 2020년 12월 도입해 2023년 2월 종료하고 마트로 일원화했다. 이마트 '쓱고우'는 2022년 4월 강남구 논현동 MFC로 시작했으나 강남·서초 일부를 넘지 못했다. 배민 B마트는 수도권·대전·대구·부산·울산·창원 등에 MFC 60여 개를 운영한다. 업계 관계자는 도심 물류 거점 때문에 초기 투자비와 운영비가 크다고 했다.",
+   "figure": "60여",
+   "unit": "개(B마트 MFC)",
+   "evidence_type": "사실",
+   "source_name": "뉴시스",
+   "source_type": "언론",
+   "url": "https://www.newsis.com/view/NISX20230830_0002431824",
+   "location": "본문",
+   "source_date": "2023-08",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "B7 CJ올리브영 MFC 사례와 다른 국내 퀵커머스 MFC 철수·축소 사례"
+  },
+  {
+   "ref": "e46",
+   "item": "CS-11",
+   "summary": "비즈워치(2023-10-31): GS리테일은 온라인 장보기몰 GS프레시몰을 2023년까지만 운영하고 물류센터 기반 배송을 중단하기로 했다(새벽배송은 2022년 7월 중단). 2023년 상반기 적자는 약 300억 원, 김포 물류센터 등에 약 300억 원을 투자했다. 대신 GS더프레시 약 420개와 GS25 약 1만7천 개 점포를 배송 거점(도심형 MFC)으로 쓰는 퀵커머스는 키운다.",
+   "figure": "300억; 300억; 420",
+   "unit": "원(상반기 적자); 원(물류센터 등 투자); 개(GS더프레시 거점)",
+   "evidence_type": "사실",
+   "source_name": "비즈워치(한전진)",
+   "source_type": "언론",
+   "url": "https://news.bizwatch.co.kr/article/consumer/2023/10/30/0025",
+   "location": "본문",
+   "source_date": "2023-10",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e47",
+   "item": "CS-11",
+   "summary": "CEO스코어데일리(2025-05-20): 이마트는 2022년 신선식품·생필품을 도심형 물류센터(MFC)에 보관했다가 배달하는 퀵커머스 '쓱고우'를 테스트 차원으로 운영하다 1년 만에 철수했다. 이후 2024년 11월 왕십리·구로점부터 배달의민족에 입점해 2025년 9개 매장으로 늘렸고, 홈플러스 익스프레스도 2025년 4월 배민 협업을 시작했다.",
+   "figure": "1; 9",
+   "unit": "년(쓱고우 운영); 개(배민 입점 이마트 매장)",
+   "evidence_type": "사실",
+   "source_name": "CEO스코어데일리(최수빈)",
+   "source_type": "언론",
+   "url": "https://www.ceoscoredaily.com/page/view/2025052016545378887",
+   "location": "본문",
+   "source_date": "2025-05",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "철수 이유는 기사에 없음"
+  },
+  {
+   "ref": "e48",
+   "item": "CS-13",
+   "summary": "데일리메디(2024-02-23): 한림대성심병원은 한국로봇산업진흥원 주관 'AI·5G 기반 서비스로봇 융합모델 실증사업'에 2022년 5월 선정돼 2022년 8월부터 의료서비스 로봇 7종 73대를 적용했고(경기도경제과학진흥원·빅웨이브로보틱스 참여), 로봇 서비스 활용 24,849건, 병원 특화 사용 시나리오 10가지를 구현해 2024-02-21 최종평가에서 '우수'를 받았다. 다른 의료기관 확산 계획은 밝혔으나 운영 지속 계획은 기사에 없다.",
+   "figure": "7종 73대; 24,849",
+   "unit": "대; 건(활용)",
+   "evidence_type": "사실",
+   "source_name": "데일리메디",
+   "source_type": "언론",
+   "url": "https://www.dailymedi.com/news/news_view.php?wr_id=908655",
+   "location": "본문",
+   "source_date": "2024-02",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "B3:e32(11종 78대, 누적 8만 건)·e33(배송로봇 16대 3만1,782건)과 대수·건수 집계 기준이 다름"
+  },
+  {
+   "ref": "e49",
+   "item": "CS-13",
+   "summary": "「지능형로봇 보급 및 확산사업 관리지침」(한국로봇산업진흥원, 제정 2020.1.14, 최종 개정 2026.2.13): 성과활용기간은 과제 종료 후 활용현황·파급효과를 조사·평가하는 기간(제3조 20호). 최종평가 전 성과물 임의 처분 금지, 성과활용기간 종료 전 장비 처분은 진흥원 승인 필요(제42조③). 도입 완료한 로봇시스템 등에 관리번호를 부여·부착하고 성과활용기간 동안 활용 경과를 관리(제42조④). 주관기관은 과제 종료 다음 해부터 3년간 매년 2월 말까지 성과활용보고서 제출(제43조①), 진흥원은 성과활용평가 후 미흡 시 활성화 계획을 요구하고 불응 시 참여제한(제44조).",
+   "figure": "3",
+   "unit": "년(성과활용보고 기간)",
+   "evidence_type": "사실",
+   "source_name": "한국로봇산업진흥원 지능형로봇 보급 및 확산사업 관리지침",
+   "source_type": "공공·법령",
+   "url": "https://www.kitech.re.kr/api/v1/attachment/19197576-9e6e-441d-8139-efb515f3272e/download",
+   "location": "제3조 20호, 제42조③④, 제43조①, 제44조",
+   "source_date": "2026-02",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "HWP 파일을 텍스트로 추출해 확인. 성과활용보고서 자체(병원 과제별 운영 지속 여부)는 공개 자료로 찾지 못함"
+  },
+  {
+   "ref": "e50",
+   "item": "CS-13",
+   "summary": "한국로봇산업진흥원 공고 KIRIA-PMS-2026-013호(2026-03-19) '2026년도 대규모 융합 로봇 실증사업': 수행기간 협약일~2027-11-30(약 18개월, 1단계 ~2026-12-31, 2단계 2027-01-01~11-30), 2단계 종료 후 3년 성과활용기간, 국비 총 40억 원 내외로 6개 내외 과제(사회문제해결형 2, 국민체감실증형 4). 국민체감실증형의 국민밀접시설에 병원이 포함된다. 사회문제해결형은 단계별 과제당 최대 10억 원(국비 100%), 국민체감실증형은 단계별 최대 5억 원(총사업비 50% 이내). 결과물 소유권은 수행기관 상호 합의로 정하고, 수요거점 내 관제 공간 구축·운영계획 제시가 필수다.",
+   "figure": "40; 6; 18; 3",
+   "unit": "억원(국비 총액); 개(과제); 개월(수행); 년(성과활용)",
+   "evidence_type": "사실",
+   "source_name": "한국로봇산업진흥원 공고",
+   "source_type": "공공·법령",
+   "url": "https://grant-documents.thevc.kr/295686_1.+2026%EB%85%84+%EB%8C%80%EA%B7%9C%EB%AA%A8+%EC%9C%B5%ED%95%A9+%EB%A1%9C%EB%B4%87+%EC%8B%A4%EC%A6%9D%EC%82%AC%EC%97%85_%EA%B3%B5%EA%B3%A0%EB%AC%B8%2B.pdf",
+   "location": "1. 사업개요, 2. 지원내용, 유의사항(20쪽)",
+   "source_date": "2026-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "PDF 텍스트 추출로 확인(제3자 게시본)"
+  },
+  {
+   "ref": "e51",
+   "item": "CS-13",
+   "summary": "의약일보(2026-07-03): 충남대병원의 서비스로봇 실증사업(한국로봇산업진흥원) 규모는 1억3천만 원이며 본관과 대전충청권역 의료재활센터 사이 약 400m 실외 구간에서 의약품·검체를 옮기는 것이 목표다. 원내에는 이미 자율주행 로봇 '다송이'·'드림이'가 쓰이고 있다고 소개했다.",
+   "figure": "1.3; 400",
+   "unit": "억원(사업 규모); m(실외 구간)",
+   "evidence_type": "사실",
+   "source_name": "의약일보(MEDICAL DAILY)",
+   "source_type": "언론",
+   "url": "https://www.medicaldaily.co.kr/news/20786",
+   "location": "본문",
+   "source_date": "2026-07",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "B3:e36(데일리메디 941000) 충남대병원 사례의 사업비 보충. 실증 결과는 아직 없음"
+  },
+  {
+   "ref": "e52",
+   "item": "CS-13",
+   "summary": "神奈川県 로봇 도입 케이스스터디(제3장): 湘南鎌倉総合病院에서 MiR-100(제안 カンタム・ウシカタ)으로 지하 1층에서 각 층으로 약제 카트와 자재 컨테이너를 옮기는 실증을 각 2주(1일 1회 왕복) 했다. 본관 2층~先端医療センター棟 2층 약 200m(편도 2.5~3분) 경로에 승강기와 수동문이 있어 사람이 보조했다. 자재 컨테이너는 1회당 10분 20초 단축됐으나 약제 카트는 안전을 위한 저속 주행으로 13분 늘었다. 개선점으로 승강기 연계로 층간 이동 자동화가 필요하다고 정리했고, 직원은 '사람이 운반하는 편이 빠르다', '카트 주변 센서가 없다'고 답했다.",
+   "figure": "10분20초 감소; 13분 증가; 200",
+   "unit": "분(1회 반송); m(경로)",
+   "evidence_type": "사실",
+   "source_name": "神奈川県",
+   "source_type": "공공·법령",
+   "url": "https://www.pref.kanagawa.jp/documents/71550/robohon3-iryou-hansou.pdf",
+   "location": "제3장 케이스스터디 1~23쪽(3-4-7 효과검증)",
+   "source_date": "2023-03(PDF 작성일)",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "해외(일본) 공공 실증 비교 사례. 실증 연도는 PDF 작성일로 추정. 실증 후 계속 운영 여부는 자료에 없음"
+  },
+  {
+   "ref": "e53",
+   "item": "CS-13",
+   "summary": "같은 神奈川県 케이스스터디: 湘南鎌倉総合病院에서 日本精工(NSK)의 院内搬送アシストロボット(550×550×180mm, 약 50kg, 적재 약 190kg, 최고 6km/h)를 기존 스트레처 하부에 연결해 조이스틱으로 병실→검사실 반송을 실증했다. 모퉁이 반송 시 신체 부담은 줄었으나 안전을 위해 저속 운용해 반송 시간이 늘었고, 통상 2인 반송을 장래 1인으로 줄일 가능성이 있다고 정리했다. 리모컨 조작이 어렵다는 직원 의견이 있었다.",
+   "figure": "190; 6",
+   "unit": "kg(적재); km/h(최고속도)",
+   "evidence_type": "사실",
+   "source_name": "神奈川県",
+   "source_type": "공공·법령",
+   "url": "https://www.pref.kanagawa.jp/documents/71550/robohon3-iryou-innaihansou.pdf",
+   "location": "제3장 케이스스터디 12·17쪽",
+   "source_date": "2023-03(PDF 작성일)",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "해외(일본) 공공 실증 비교 사례"
+  },
+  {
+   "ref": "e54",
+   "item": "CS-13",
+   "summary": "푸드투데이(2026-10-14) 국감 보도: 농촌진흥청 국정감사에서 현장에 투입된 농업 실증 로봇이 1년 넘게 가동되지 못하고 일부는 고장 후 A/S가 지연됐다는 지적이 나왔고, 농진청장은 AI 발전 속도에 비해 대응이 미진했다고 인정했다. 의원은 사후관리 문제를 들며 「농업기계화 촉진법」 개정안 발의를 예고했다.",
+   "figure": "1 이상",
+   "unit": "년(미가동 기간)",
+   "evidence_type": "사실",
+   "source_name": "푸드투데이",
+   "source_type": "언론",
+   "url": "https://foodtoday.or.kr/news/article.html?no=208803",
+   "location": "본문",
+   "source_date": "2026-10",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "병원·의료가 아닌 농업 분야 실증 사후관리 사례(다른 분야 비교용). 검색 요약에는 120억 원 사업·미가동 26대 중 16대 정상화 수치가 있었으나 이 기사 본문에서는 확인되지 않음"
+  }
+ ],
+ "not_found": [
+  {
+   "item": "CS-02",
+   "queries": [
+    "병원 스마트 캐비닛 치료재료 RFID 도입 재고관리 수술실 시술실 국내 병원 효과",
+    "\"스마트캐비닛\" OR \"스마트 캐비닛\" 병원 진료재료 도입 심혈관 조영실 고가 치료재료 자동 청구",
+    "세브란스 OR 서울아산병원 OR 분당서울대병원 RFID 스마트 캐비닛 치료재료 관리 시스템 도입 수술실 재고",
+    "\"자동불출기\" 도입 병원 응급실 중환자실 설치 2026 OR 2025 마약류 관리 강화"
+   ],
+   "note": "국내 병원 수술실·시술실 RFID 스마트 캐비닛 도입 사례와 2025~2026년 신규 ADC 도입 병원명은 찾지 못함. 메디칼타임즈 RFID 시범사업 기사 3건(ID 1111567, 1105923, 1103261)은 503으로 열리지 않아 검색 요약만 기록. 의원급 스마트 캐비닛 도입 사례 검색은 예산 소진으로 미실행"
+  },
+  {
+   "item": "CS-03",
+   "queries": [
+    "病院 自律搬送ロボット 導入 その後 運用終了 OR 撤去 OR 使われなくなった 課題",
+    "医院 物流机器人 运行多年 闲置 停用 问题 电梯 护士 使用率",
+    "hospital AGV system operating since 2008 Akershus OR \"St. Olavs\" OR Rigshospitalet automated guided vehicles carts years experience"
+   ],
+   "note": "일본·중국 병원 배송 로봇의 운영 종료·철수 보도는 찾지 못함(중국 결과는 업체 홍보성 글). 북유럽 병원 AGV의 병원별 도입 연도는 확인 못함(Ramboll 집계 주장과 Herlev 2015 입찰만 보임). Panasonic HOSPI FAQ는 403. Pudu 병원 장기 운영 사례 검색은 예산 소진으로 미실행"
+  },
+  {
+   "item": "CS-07",
+   "queries": [
+    "Apotheke Kommissionierautomat Anteil Apotheken Erfahrungen Ausfall Wartungskosten Studie"
+   ],
+   "note": "독일 약국 중 피킹 로봇 보유 비율과 고장·다운타임 독립 연구는 찾지 못함. 국내 약국 ATC 도입 비용(카트리지형 최소 1500만원 이상) 언급은 검색 요약에만 있었고 어느 기사인지 확인 못해 기록하지 않음. 2026-04-13 '투약병·롤지 가격 인상' 기사는 제목만 보임"
+  },
+  {
+   "item": "CS-09",
+   "queries": [
+    "로봇카페 폐업 매장 수 감소 바리스타 로봇 고장 유지보수 점주",
+    "무인점포 폐업 증가 2025 2026 무인 아이스크림 무인카페 창업 유지 관리 문제 통계"
+   ],
+   "note": "국내 로봇카페 브랜드별 매장 수 추이·폐점 통계와 무인점포 폐업률 공식 통계는 찾지 못함. 일본 로봇카페·무인점포 폐점 사례 검색은 예산 소진으로 미실행"
+  },
+  {
+   "item": "CS-11",
+   "queries": [
+    "Walmart closing micro-fulfillment centers Alphabot store-attached 2025",
+    "Ahold Delhaize GIANT closing automated e-commerce fulfillment center AutoStore Philadelphia; Albertsons ends Takeoff micro-fulfillment",
+    "Fabric micro-fulfillment company 2025 Elad Hornstein acquired OR shut down OR rebrand"
+   ],
+   "note": "Walmart 매장 부착형 MFC(Alphabot) 폐쇄 보도는 찾지 못함(대형 FC 폐쇄만 나옴). Albertsons의 Takeoff MFC 종료 보도는 찾지 못함. Fabric의 2025~2026년 고객·사이트 수와 Walmart·Instacart 관계는 미확인. Interact Analysis·MMH·SCMR 분석 기사는 403"
+  },
+  {
+   "item": "CS-13",
+   "queries": [
+    "한국로봇산업진흥원 서비스로봇 실증사업 성과 병원 실증 종료 후 계속 운영 구매 전환 성과보고회",
+    "로봇 실증사업 보급사업 사후관리 미사용 방치 철수 국정감사 감사원 로봇산업진흥원",
+    "2025년 서비스로봇 실증사업 선정 병원 배송로봇 검체 약제 실증 결과 2025 의료원 대학병원"
+   ],
+   "note": "KIRIA 병원 실증 과제의 종료 후 운영 지속·구매 전환 비율, 성과활용보고서 내용, 2025년 선정 병원 과제 목록은 공개 자료로 찾지 못함. KIRIA 보급사업 대상 감사원·국감 지적 자료도 찾지 못함(농진청 농업로봇 사례만 확인)"
+  }
+ ],
+ "tech_cards": [],
+ "players": [
+  {
+   "name": "서울아산병원",
+   "country": "KR",
+   "category": "PC26",
+   "product": "항암조제로봇 6대 운영(2023)",
+   "url": "",
+   "medical_reference": "자체",
+   "api": "",
+   "note": "병원약사회 표준화위원장 소속 병원",
+   "evidence_refs": [
+    "e2",
+    "e1"
+   ]
+  },
+  {
+   "name": "삼성서울병원",
+   "country": "KR",
+   "category": "PC26",
+   "product": "지능형 물류관리 시스템(카트 로봇)",
+   "url": "",
+   "medical_reference": "자체(~2023-03 발표)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e3"
+   ]
+  },
+  {
+   "name": "한국보건산업진흥원",
+   "country": "KR",
+   "category": "PC24",
+   "product": "스마트병원 효과 평가 수치 인용처",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e3"
+   ]
+  },
+  {
+   "name": "한국병원약사회 표준화위원회",
+   "country": "KR",
+   "category": "PC24",
+   "product": "ADC 안전사용 가이드라인(2024-04)",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "C1·C5에도 기록",
+   "evidence_refs": [
+    "e1",
+    "e2"
+   ]
+  },
+  {
+   "name": "보스톤사이언티픽코리아",
+   "country": "KR",
+   "category": "PC19",
+   "product": "치료재료 공급, RFID 재고조사",
+   "url": "",
+   "medical_reference": "공급 병원 94곳 RFID 재고조사(2016~2017경, 검색 요약)",
+   "api": "",
+   "note": "의료기기 제조·공급사",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "name": "쿡메디칼코리아",
+   "country": "KR",
+   "category": "PC19",
+   "product": "RFID 기반 치료재료 유통관리시스템",
+   "url": "",
+   "medical_reference": "건국대병원·공단일산병원 시범(검색 요약)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e5",
+    "e6"
+   ]
+  },
+  {
+   "name": "건국대학교병원",
+   "country": "KR",
+   "category": "PC26",
+   "product": "",
+   "url": "",
+   "medical_reference": "RFID 치료재료 시범 참여",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e5"
+   ]
+  },
+  {
+   "name": "국민건강보험 일산병원",
+   "country": "KR",
+   "category": "PC26",
+   "product": "",
+   "url": "",
+   "medical_reference": "RFID 치료재료 시범 참여",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e5"
+   ]
+  },
+  {
+   "name": "한미IT(한미약품 계열)",
+   "country": "KR",
+   "category": "PC05",
+   "product": "스마트 캐비닛(RFID 카드·지문·카메라), RFID 스캐너 프리즈마",
+   "url": "",
+   "medical_reference": "도매상·대형병원용 모델(2012 소개), 도입 병원명 미확인",
+   "api": "",
+   "note": "C5:e22와 같은 회사",
+   "evidence_refs": [
+    "e7"
+   ]
+  },
+  {
+   "name": "Aethon(ST Engineering)",
+   "country": "US",
+   "category": "PC01",
+   "product": "TUG 자율 운반 로봇",
+   "url": "https://aethon.com",
+   "medical_reference": "Mercy Hospital Jefferson(약 2018~), UNC Hospitals(2008~), UCSF(27대, 2016)",
+   "api": "승강기·문 연동(B3 참조)",
+   "note": "2016 기준 미국 약 120개 병원 사용(회사 주장)",
+   "evidence_refs": [
+    "e8",
+    "e10",
+    "e11"
+   ]
+  },
+  {
+   "name": "Diligent Robotics",
+   "country": "US",
+   "category": "PC01",
+   "product": "Moxi 병원 배송 로봇(RaaS)",
+   "url": "",
+   "medical_reference": "MultiCare 2곳 중단(2024-07, 2025-08), Trinity Health 시범(2022~), Duke 시범 추정(미확인)",
+   "api": "",
+   "note": "2026-01 Serve Robotics가 2,900만 달러에 인수",
+   "evidence_refs": [
+    "e12",
+    "e13",
+    "e9"
+   ]
+  },
+  {
+   "name": "Serve Robotics",
+   "country": "US",
+   "category": "PC01",
+   "product": "보도 배달 로봇, Diligent 인수",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "병원당 연 20만~40만 달러 매출 예상",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "Relay Robotics(구 Savioke)",
+   "country": "US",
+   "category": "PC01",
+   "product": "Relay 병원·호텔 배송 로봇",
+   "url": "https://relayrobotics.com/",
+   "medical_reference": "로고: Johns Hopkins, HCA, Dignity Health, BayCare 등",
+   "api": "",
+   "note": "누적 150만 건 이상 배송 주장",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "name": "Mercy(Mercy Hospital Jefferson)",
+   "country": "US",
+   "category": "PC26",
+   "product": "",
+   "url": "",
+   "medical_reference": "TUG 6대, 7개 병원 확대",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "name": "UNC Hospitals",
+   "country": "US",
+   "category": "PC26",
+   "product": "",
+   "url": "",
+   "medical_reference": "TUG 2008~",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "name": "UCSF Health(Mission Bay)",
+   "country": "US",
+   "category": "PC26",
+   "product": "",
+   "url": "",
+   "medical_reference": "TUG 27대(2016)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "name": "MultiCare Health System",
+   "country": "US",
+   "category": "PC26",
+   "product": "",
+   "url": "",
+   "medical_reference": "Moxi 시범 후 중단",
+   "api": "",
+   "note": "13개 병원 시스템",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "Trinity Health(MacNeal Hospital, Oakland Hospital)",
+   "country": "US",
+   "category": "PC26",
+   "product": "",
+   "url": "",
+   "medical_reference": "Moxi 시범(2022~2023)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "name": "Baptist Health(잭슨빌)",
+   "country": "US",
+   "category": "PC26",
+   "product": "",
+   "url": "",
+   "medical_reference": "로봇 배송 시범 후 미채택",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "Duke Health",
+   "country": "US",
+   "category": "PC26",
+   "product": "",
+   "url": "",
+   "medical_reference": "배송 로봇 3대 시범(2026)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "name": "ChristianaCare",
+   "country": "US",
+   "category": "PC26",
+   "product": "",
+   "url": "",
+   "medical_reference": "협동로봇 3년 시범",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "Washington State Nurses Association",
+   "country": "US",
+   "category": "PC24",
+   "product": "간호사 노조·협회",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "Moxi '부고' 글(2026-03)",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "Ramboll",
+   "country": "DK",
+   "category": "PC20",
+   "product": "병원 물류·AGV 시스템 설계",
+   "url": "https://www.ramboll.com/healthcare-logistics",
+   "medical_reference": "AGV 40개 시스템(오스트리아·덴마크·독일·노르웨이), Klinikum Bremen-Mitte",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "name": "Klinikum Bremen-Mitte",
+   "country": "DE",
+   "category": "PC26",
+   "product": "",
+   "url": "",
+   "medical_reference": "AGV 시스템 운영(사진 설명)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "name": "GC메디아이",
+   "country": "KR",
+   "category": "PC06",
+   "product": "오토팩(정제 자동 분포기), 구독형 '올케어'",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "약국 15년 사용 후기 기사",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "광혜당약국",
+   "country": "KR",
+   "category": "PC26",
+   "product": "",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "서울 성북구 약국",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "울산 중구약사회",
+   "country": "KR",
+   "category": "PC24",
+   "product": "",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "ATC 부품비 문제 제기, 페이스북 'ATC 캐니스터 교품장터'",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "name": "약사의미래를준비하는모임(약준모)",
+   "country": "KR",
+   "category": "PC24",
+   "product": "",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "ATC 오작동 회원 조사(2019)",
+   "evidence_refs": [
+    "e21"
+   ]
+  },
+  {
+   "name": "경기도약사회",
+   "country": "KR",
+   "category": "PC24",
+   "product": "",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "ATC 전용 청소기 개발 제안(검색 요약)",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "name": "ユヤマ(湯山製作所)",
+   "country": "JP",
+   "category": "PC06",
+   "product": "산제 조제 로봇 MiniDimeRo",
+   "url": "",
+   "medical_reference": "アリス薬局 相模大野店",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "name": "メディリンク(アリス薬局)",
+   "country": "JP",
+   "category": "PC26",
+   "product": "",
+   "url": "https://www.alice-pharmacy.com/",
+   "medical_reference": "",
+   "api": "",
+   "note": "조제약국 3개 점포",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "name": "相模原市 産業支援・雇用対策課",
+   "country": "JP",
+   "category": "PC24",
+   "product": "산업용 로봇 도입 보조금(2015~)",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "약국 조제 로봇에도 적용",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "name": "新生堂薬局",
+   "country": "JP",
+   "category": "PC26",
+   "product": "",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "조제 로봇 4개 점포",
+   "evidence_refs": [
+    "e24"
+   ]
+  },
+  {
+   "name": "矢野経済研究所",
+   "country": "JP",
+   "category": "PC20",
+   "product": "중소약국 ICT 활용 조사 보고서",
+   "url": "https://www.yano.co.jp/press/press.php/004076",
+   "medical_reference": "",
+   "api": "",
+   "note": "시장 조사 기관",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "name": "Treuhand Hannover",
+   "country": "DE",
+   "category": "PC20",
+   "product": "약국 경영 컨설팅·세무",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "피킹 로봇 투자 분석",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "name": "XYZ(엑스와이지) / 라운지엑스",
+   "country": "KR",
+   "category": "PC26",
+   "product": "바리스타 로봇 바리스브루, 무인카페",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "14개 대기업 공급 주장",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "name": "비트(b;eat) 로봇카페 운영사",
+   "country": "KR",
+   "category": "PC26",
+   "product": "로봇카페 비트",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "운영사 법인명은 기사에 없음",
+   "evidence_refs": [
+    "e29"
+   ]
+  },
+  {
+   "name": "한국제품안전관리원",
+   "country": "KR",
+   "category": "PC24",
+   "product": "",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "무인카페 커피 기계 조사 착수(2026-01)",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "name": "Cafe X",
+   "country": "US",
+   "category": "PC26",
+   "product": "로봇 바리스타 키오스크",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "SF 도심 3곳 폐점(2020-01)",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "Zume",
+   "country": "US",
+   "category": "PC26",
+   "product": "로봇 피자 트럭 → 포장재",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "2023-06 폐업",
+   "evidence_refs": [
+    "e34",
+    "e31"
+   ]
+  },
+  {
+   "name": "Creator",
+   "country": "US",
+   "category": "PC26",
+   "product": "로봇 햄버거 매장",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "폐업",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "name": "Sweetgreen(Spyce, Infinite Kitchen)",
+   "country": "US",
+   "category": "PC26",
+   "product": "Infinite Kitchen 자동화 주방",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "2021 Spyce 인수",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "name": "Brightloom(구 Eatsa)",
+   "country": "US",
+   "category": "PC26",
+   "product": "",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "name": "Chowbotics(DoorDash)",
+   "country": "US",
+   "category": "PC26",
+   "product": "샐러드 로봇 Sally",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "2022-07 종료",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "Bear Robotics",
+   "country": "US",
+   "category": "PC01",
+   "product": "서빙 로봇",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "시리즈C 6,000만 달러(LG전자 등, 2024)",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "name": "Miso Robotics",
+   "country": "US",
+   "category": "PC26",
+   "product": "튀김 로봇 Flippy",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "name": "Chef Robotics",
+   "country": "US",
+   "category": "PC09",
+   "product": "식품 조립 로봇",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "누적 2,200만 달러 이상",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "name": "Aniai",
+   "country": "US",
+   "category": "PC26",
+   "product": "버거 조리 로봇 Alpha Grill",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "name": "Kroger",
+   "country": "US",
+   "category": "PC26",
+   "product": "",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "Ocado 기반 시설 단계적 폐쇄(2025-03 스포크 3곳, 2026-01 CFC 3곳)",
+   "evidence_refs": [
+    "e37",
+    "e38"
+   ]
+  },
+  {
+   "name": "Ocado Group",
+   "country": "GB",
+   "category": "PC11",
+   "product": "자동화 풀필먼트(CFC) 기술",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "name": "Pine Street Advisors(Ken Fenyo)",
+   "country": "US",
+   "category": "PC20",
+   "product": "소매 기술 자문",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "전 Kroger 임원",
+   "evidence_refs": [
+    "e38"
+   ]
+  },
+  {
+   "name": "Ahold Delhaize USA",
+   "country": "US",
+   "category": "PC26",
+   "product": "",
+   "url": "https://newsroom.aholddelhaize.com/",
+   "medical_reference": "",
+   "api": "",
+   "note": "Giant Food·The GIANT Company·Stop & Shop 운영",
+   "evidence_refs": [
+    "e39",
+    "e40"
+   ]
+  },
+  {
+   "name": "The GIANT Company",
+   "country": "US",
+   "category": "PC26",
+   "product": "",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "필라델피아 AutoStore EFC 2026-02 폐쇄",
+   "evidence_refs": [
+    "e39",
+    "e40"
+   ]
+  },
+  {
+   "name": "Giant Food",
+   "country": "US",
+   "category": "PC26",
+   "product": "",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "Manassas 센터 폐쇄",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "name": "Stop & Shop",
+   "country": "US",
+   "category": "PC26",
+   "product": "",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "Hartford Takeoff MFC 시범",
+   "evidence_refs": [
+    "e40"
+   ]
+  },
+  {
+   "name": "AutoStore",
+   "country": "NO",
+   "category": "PC11",
+   "product": "큐브형 AS/RS",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "Mike Demko: MFC 업체 2~4곳만 생존 전망",
+   "evidence_refs": [
+    "e40",
+    "e41"
+   ]
+  },
+  {
+   "name": "Swisslog",
+   "country": "CH",
+   "category": "PC20",
+   "product": "SynQ 소프트웨어, AutoStore 통합",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e40"
+   ]
+  },
+  {
+   "name": "Takeoff Technologies",
+   "country": "US",
+   "category": "PC11",
+   "product": "멀티셔틀 MFC",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "2024-05 Chapter 11(B7)",
+   "evidence_refs": [
+    "e40"
+   ]
+  },
+  {
+   "name": "Peapod Digital Labs",
+   "country": "US",
+   "category": "PC17",
+   "product": "e-커머스 피킹 운영",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "Ahold Delhaize 계열",
+   "evidence_refs": [
+    "e40"
+   ]
+  },
+  {
+   "name": "MWPVL International(Marc Wulfraat)",
+   "country": "CA",
+   "category": "PC20",
+   "product": "공급망 컨설팅",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e41"
+   ]
+  },
+  {
+   "name": "Brick Meets Click(Bill Bishop)",
+   "country": "US",
+   "category": "PC20",
+   "product": "식료품 e-커머스 자문",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e41"
+   ]
+  },
+  {
+   "name": "Interact Analysis",
+   "country": "GB",
+   "category": "PC20",
+   "product": "물류 자동화 시장 분석",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e42"
+   ]
+  },
+  {
+   "name": "Fabric(Get Fabric, Inc., 구 CommonSense Robotics)",
+   "country": "IL",
+   "category": "PC11",
+   "product": "CFC·MFC·Nano Express·Quick-Pick",
+   "url": "https://getfabric.com",
+   "medical_reference": "",
+   "api": "",
+   "note": "2025-09 AI 플랫폼 Orchestra(검색 요약)",
+   "evidence_refs": [
+    "e43",
+    "e44"
+   ]
+  },
+  {
+   "name": "Instacart",
+   "country": "US",
+   "category": "PC26",
+   "product": "",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "Ahold 제3자 배달 파트너",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "name": "DoorDash",
+   "country": "US",
+   "category": "PC26",
+   "product": "",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "Chowbotics 인수·종료, Ahold 배달 파트너",
+   "evidence_refs": [
+    "e39",
+    "e33"
+   ]
+  },
+  {
+   "name": "쿠팡이츠",
+   "country": "KR",
+   "category": "PC26",
+   "product": "쿠팡이츠 마트",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "강남·서초 종료(2023-09)",
+   "evidence_refs": [
+    "e45"
+   ]
+  },
+  {
+   "name": "롯데슈퍼",
+   "country": "KR",
+   "category": "PC26",
+   "product": "",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "퀵커머스 종료(2023-02)",
+   "evidence_refs": [
+    "e45"
+   ]
+  },
+  {
+   "name": "이마트",
+   "country": "KR",
+   "category": "PC26",
+   "product": "쓱고우(MFC 퀵커머스)",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "1년 만에 철수",
+   "evidence_refs": [
+    "e45",
+    "e47"
+   ]
+  },
+  {
+   "name": "GS리테일",
+   "country": "KR",
+   "category": "PC26",
+   "product": "GS프레시몰, GS더프레시·GS25 퀵커머스",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e46"
+   ]
+  },
+  {
+   "name": "우아한형제들(배민 B마트)",
+   "country": "KR",
+   "category": "PC26",
+   "product": "B마트 MFC 60여 개(2023)",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "C7에도 기록",
+   "evidence_refs": [
+    "e45",
+    "e47"
+   ]
+  },
+  {
+   "name": "홈플러스",
+   "country": "KR",
+   "category": "PC26",
+   "product": "홈플러스 익스프레스 즉시배송",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e45",
+    "e47"
+   ]
+  },
+  {
+   "name": "한국로봇산업진흥원",
+   "country": "KR",
+   "category": "PC24",
+   "product": "서비스로봇·대규모 융합 로봇 실증사업, 보급 및 확산사업 관리지침",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e49",
+    "e50",
+    "e48",
+    "e51"
+   ]
+  },
+  {
+   "name": "한림대학교성심병원",
+   "country": "KR",
+   "category": "PC26",
+   "product": "",
+   "url": "",
+   "medical_reference": "AI·5G 융합모델 실증 '우수'(2024-02)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e48"
+   ]
+  },
+  {
+   "name": "빅웨이브로보틱스",
+   "country": "KR",
+   "category": "PC17",
+   "product": "로봇 통합 관제·RaaS",
+   "url": "",
+   "medical_reference": "한림대성심병원",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e48"
+   ]
+  },
+  {
+   "name": "경기도경제과학진흥원",
+   "country": "KR",
+   "category": "PC24",
+   "product": "",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "한림대성심 실증 참여",
+   "evidence_refs": [
+    "e48"
+   ]
+  },
+  {
+   "name": "충남대학교병원",
+   "country": "KR",
+   "category": "PC26",
+   "product": "",
+   "url": "",
+   "medical_reference": "2026 서비스로봇 실증(1.3억 원), 기존 로봇 다송이·드림이",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e51"
+   ]
+  },
+  {
+   "name": "神奈川県",
+   "country": "JP",
+   "category": "PC24",
+   "product": "로봇 도입 실증·케이스스터디",
+   "url": "",
+   "medical_reference": "湘南鎌倉総合病院 실증",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e52",
+    "e53"
+   ]
+  },
+  {
+   "name": "湘南鎌倉総合病院",
+   "country": "JP",
+   "category": "PC26",
+   "product": "",
+   "url": "",
+   "medical_reference": "MiR-100, NSK 반송 어시스트 로봇 실증",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e52",
+    "e53"
+   ]
+  },
+  {
+   "name": "カンタム・ウシカタ",
+   "country": "JP",
+   "category": "PC20",
+   "product": "MiR 제안·도입",
+   "url": "",
+   "medical_reference": "湘南鎌倉総合病院 실증",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e52"
+   ]
+  },
+  {
+   "name": "Mobile Industrial Robots(MiR)",
+   "country": "DK",
+   "category": "PC02",
+   "product": "MiR-100 AMR",
+   "url": "",
+   "medical_reference": "湘南鎌倉総合病院 실증",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e52"
+   ]
+  },
+  {
+   "name": "日本精工(NSK)",
+   "country": "JP",
+   "category": "PC02",
+   "product": "院内搬送アシストロボット(스트레처 연결형)",
+   "url": "",
+   "medical_reference": "湘南鎌倉総合病院 실증",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e53"
+   ]
+  },
+  {
+   "name": "농촌진흥청",
+   "country": "KR",
+   "category": "PC24",
+   "product": "농업로봇 실증",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "note": "실증 로봇 미가동 국감 지적(2026-10)",
+   "evidence_refs": [
+    "e54"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "CS-02",
+   "where": "서울아산병원(KR)",
+   "what": "항암조제로봇(병원약국 조제 자동화, 캐비닛 아님)",
+   "period": "2018~",
+   "status": "불명",
+   "detail": "2018년 2대에서 2023년 6대로 늘었고 항암조제의 37%를 로봇이 맡는다고 2024-03 보도. 2024-03 이후 상태 미확인",
+   "evidence_refs": [
+    "e2"
+   ]
+  },
+  {
+   "item": "CS-02",
+   "where": "삼성서울병원(KR)",
+   "what": "지능형 물류관리 시스템(병동 전체, 로봇이 카트 90개 이상 이동, 청구·유효기한 관리 자동화)",
+   "period": "~2023-03 발표 시점",
+   "status": "불명",
+   "detail": "병원 발표: 청구 업무 병동당 일 30.5분→0분, 유효기한 관리 6.7분→0분(한국보건산업진흥원 인용). 캐비닛·RFID 여부와 공급사 미기재",
+   "evidence_refs": [
+    "e3"
+   ]
+  },
+  {
+   "item": "CS-02",
+   "where": "보스톤사이언티픽코리아 공급 병원 94곳(KR, 병원명 미확인)",
+   "what": "RFID 기반 치료재료 재고조사(휴대형 리더, 태그)",
+   "period": "2016~2017경(검색 요약)",
+   "status": "불명",
+   "detail": "월별 재고조사 86회→331건, 재고일수·만료 폐기율 감소(업체 주장, 검색 요약). 원문 미열람",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "item": "CS-02",
+   "where": "건국대병원, 국민건강보험 일산병원(KR)",
+   "what": "쿡메디칼코리아 RFID 치료재료 가납·재고실사 시범",
+   "period": "2016~2017경(검색 요약)",
+   "status": "불명",
+   "detail": "실사 시간 10~20배 단축, 정확도 90~95%(업체 주장, 검색 요약). 시범 이후 상용 운영 여부 미확인",
+   "evidence_refs": [
+    "e5",
+    "e6"
+   ]
+  },
+  {
+   "item": "CS-03",
+   "where": "Mercy Hospital Jefferson(미국 미주리 Festus, 251병상)",
+   "what": "Aethon TUG 6대(약제 2대, 식사·린넨·쓰레기 4대)",
+   "period": "약 2018~",
+   "status": "불명",
+   "detail": "2023-02 보도 시점 약 5년 운영, 연 5,500마일. 2023-01부터 Mercy 다른 급성기 병원 7곳으로 단계 확대. 약제 순회 1시간 이상, 정차마다 최대 10분 대기",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "item": "CS-03",
+   "where": "Mercy 소속 급성기 병원 7곳(미국 미주리·아칸소·오클라호마)",
+   "what": "Aethon TUG 확대 배치",
+   "period": "2023-01~",
+   "status": "불명",
+   "detail": "병원명·대수 미기재",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "item": "CS-03",
+   "where": "UNC Hospitals(미국 노스캐롤라이나)",
+   "what": "Aethon TUG(검사실 2008~, 2018 영양·환경미화·물품·린넨으로 확대, 최종 18대 계획)",
+   "period": "2008~",
+   "status": "불명",
+   "detail": "2018-01 기준 2대→18대 확대 시작. 이후 상태 미확인",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "item": "CS-03",
+   "where": "MultiCare Good Samaritan Hospital(미국 워싱턴 Puyallup)",
+   "what": "Diligent Moxi(최대 14대)",
+   "period": "2023 여름~2024-07",
+   "status": "중단",
+   "detail": "길을 잃음, 승강기 선택 불가, 충전 위치 막히면 제자리 회전, 채혈 검체에 미사용 등이 보도됨. B8 PL-02 MultiCare 사례(불명)의 현재 상태",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "item": "CS-03",
+   "where": "MultiCare Tacoma General Hospital(미국 워싱턴)",
+   "what": "Diligent Moxi",
+   "period": "~2025-08",
+   "status": "중단",
+   "detail": "경영진 문서 '로봇 활용이 광범위하지 않았다', 간호사들은 기송관이 이미 있다고 언급",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "item": "CS-03",
+   "where": "Baptist Health(미국 플로리다 잭슨빌)",
+   "what": "병원 로봇 배송 시스템(제조사 미확인)",
+   "period": "2022~(시범)",
+   "status": "중단",
+   "detail": "플로리다 첫 도입이었으나 시범 후 진행하지 않기로 결정, 이유 미공개(검색 요약)",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "item": "CS-03",
+   "where": "Trinity Health MacNeal Hospital(미국 일리노이)",
+   "what": "Diligent Moxi 2대 시범",
+   "period": "8월 시작(연도 미기재, 2022로 보임)~",
+   "status": "불명",
+   "detail": "요청 물품을 보통 10분 내 배송(2023-02 보도). 이후 상태 미확인",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "item": "CS-03",
+   "where": "Trinity Health Oakland Hospital(미국 미시간 Pontiac)",
+   "what": "Diligent Moxi 시범",
+   "period": "~2023-02 보도 시점",
+   "status": "불명",
+   "detail": "대수 미기재",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "item": "CS-03",
+   "where": "Duke University Hospital(미국 노스캐롤라이나 더럼)",
+   "what": "자율 배송 로봇 3대 시범(물품·약품·서류, 보안 칸 3개, 문·승강기 연동)",
+   "period": "~2026-10",
+   "status": "운영 중",
+   "detail": "제조사 본문 미기재. 사용 기간은 정해지지 않았다고 보도",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "item": "CS-03",
+   "where": "ChristianaCare(미국 델라웨어)",
+   "what": "협동로봇(cobot) 3년 시범",
+   "period": "약 3년(2025-12 보고서 게시)",
+   "status": "불명",
+   "detail": "약제·지원 부서에서 측정 가능한 가치가 있었다는 요약(검색 요약). 제품명·대수 미확인",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "item": "CS-03",
+   "where": "Klinikum Bremen-Mitte 등 오스트리아·덴마크·독일·노르웨이 병원(Ramboll 설계 AGV 40개 시스템)",
+   "what": "병원 AGV 물류 시스템",
+   "period": "불명",
+   "status": "불명",
+   "detail": "설계사가 수명 20년 이상, 회수 5~6년, 최대 30 FTE 절감 주장. 병원별 도입 연도 미기재",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "item": "CS-07",
+   "where": "광혜당약국(서울 성북구, KR)",
+   "what": "GC메디아이 오토팩(자동 정제 분포기) 2대째 + 최신 모델 추가",
+   "period": "2009~",
+   "status": "운영 중",
+   "detail": "15년 이상 사용, 큰 고장 없었다는 약국장 후기(2026-05). 처방 하루 50~60건",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "item": "CS-07",
+   "where": "서울 A문전약국(KR, 약국명 미기재)",
+   "what": "ATC(자동 정제 분포기)",
+   "period": "~2019-09 보도 시점",
+   "status": "불명",
+   "detail": "약 1000건당 1건, 주 2~3건 오작동. 반알 전용 제품은 오작동률이 높아 사용 중단 경험",
+   "evidence_refs": [
+    "e21"
+   ]
+  },
+  {
+   "item": "CS-07",
+   "where": "울산 중구 약국(KR, 약사회장 운영 약국)",
+   "what": "ATC",
+   "period": "~2023-07",
+   "status": "불명",
+   "detail": "전원부(SMPS) 고장, 주말 A/S 대기로 온라인 부품(18만원)으로 자가 수리. 업체 견적 16만5000원",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "item": "CS-07",
+   "where": "アリス薬局 相模大野店(일본 가나가와 相模原市, 메디링크 3개 점포 중 1곳)",
+   "what": "ユヤマ 산제 조제 로봇 MiniDimeRo(相模原市 令和5年度 산업용 로봇 도입 보조금)",
+   "period": "2023년도~",
+   "status": "불명",
+   "detail": "정성 효과(처방감사 시간 확보, 복약 설명 여유, 추적성). 비용·정량 효과 미공개",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "item": "CS-07",
+   "where": "新生堂薬局 4개 점포(일본 후쿠오카·구마모토)",
+   "what": "조제 로봇(입출고·선반 청소 자동, 제조사 미기재)",
+   "period": "2019~(大津店 2022~)",
+   "status": "불명",
+   "detail": "大津店 평균 대기시간 약 20분→약 10분(2023 보도)",
+   "evidence_refs": [
+    "e24"
+   ]
+  },
+  {
+   "item": "CS-09",
+   "where": "프랜차이즈 무인카페 매장(KR, 브랜드 미기재)",
+   "what": "무인 커피 머신 매장",
+   "period": "약 2025~2026-01",
+   "status": "중단",
+   "detail": "커피 미추출·화면 멈춤 반복으로 개업 약 1년 만에 폐업 결심. 기계 안전인증 표시 시리얼·제조일자 확인 불가, 한국제품안전관리원 조사 착수. 본사는 2일 내 A/S 81% 주장",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "item": "CS-09",
+   "where": "비트카페 야탑역점(KR)",
+   "what": "로봇카페 유·무인 하이브리드(07~22시 상주 인력, 이후 무인)",
+   "period": "~2026-06",
+   "status": "운영 중",
+   "detail": "구인난·안전 이유로 하이브리드 운영. 자동 발주",
+   "evidence_refs": [
+    "e29"
+   ]
+  },
+  {
+   "item": "CS-09",
+   "where": "라운지엑스24시 성수점(KR, XYZ 자회사)",
+   "what": "바리스타 로봇 무인 카페",
+   "period": "2025 초~",
+   "status": "불명",
+   "detail": "2025-04 기준 무인 1곳, 공사 3곳, 유무인 협업 5곳, 연내 10개 목표. 이익률 40~48%는 회사 주장",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "item": "CS-09",
+   "where": "Cafe X 샌프란시스코 도심 매장 3곳(US)",
+   "what": "로봇 바리스타 키오스크",
+   "period": "~2020-01",
+   "status": "중단",
+   "detail": "3곳 폐점, 직원 2주 무급휴가. 같은 시기 공항 2곳 출점. 회사 현재 상태 불명확",
+   "evidence_refs": [
+    "e32",
+    "e31"
+   ]
+  },
+  {
+   "item": "CS-09",
+   "where": "Zume(US)",
+   "what": "트럭 내 로봇 피자 조리·배달",
+   "period": "2015~2023-06",
+   "status": "중단",
+   "detail": "4억 달러 이상 조달, 2020-01 약 360~400명 감원·피자 배달 종료 후 포장재로 전환, 2023-06 폐업",
+   "evidence_refs": [
+    "e31",
+    "e32",
+    "e34"
+   ]
+  },
+  {
+   "item": "CS-09",
+   "where": "Creator(US 샌프란시스코)",
+   "what": "로봇 햄버거 매장",
+   "period": "불명~",
+   "status": "중단",
+   "detail": "소프트뱅크 투자 철회 보도(2020). 폐업 연도·이유 미기재",
+   "evidence_refs": [
+    "e31",
+    "e32"
+   ]
+  },
+  {
+   "item": "CS-09",
+   "where": "Spyce(US 보스턴)",
+   "what": "로봇 볼(bowl) 매장",
+   "period": "~2021 Sweetgreen 인수 후",
+   "status": "중단",
+   "detail": "원래 매장 폐점, 기술은 Sweetgreen Infinite Kitchen에 사용",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "item": "CS-09",
+   "where": "Eatsa(US)",
+   "what": "자동화 퀴노아 볼 매장",
+   "period": "불명",
+   "status": "중단",
+   "detail": "기술은 Brightloom으로 이어짐",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "item": "CS-09",
+   "where": "Chowbotics(US, DoorDash 인수)",
+   "what": "샐러드 로봇 키오스크 Sally",
+   "period": "2021 인수~2022-07",
+   "status": "중단",
+   "detail": "인수 약 17개월 뒤 종료(검색 요약)",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "item": "CS-11",
+   "where": "Kroger 스포크 시설 3곳(US)",
+   "what": "Ocado 기반 e-커머스 풀필먼트 네트워크의 스포크 시설",
+   "period": "~2025-03",
+   "status": "중단",
+   "detail": "'성공 기준 미달'로 폐쇄. B7의 Kroger CFC 3곳(2026-01 폐쇄)과 별개 단계",
+   "evidence_refs": [
+    "e37",
+    "e38"
+   ]
+  },
+  {
+   "item": "CS-11",
+   "where": "The GIANT Company 필라델피아 e-커머스 풀필먼트 센터(US)",
+   "what": "AutoStore + Swisslog SynQ, 주 약 15,000건 계획",
+   "period": "2021~2026-02-13",
+   "status": "중단",
+   "detail": "128명 감원(WARN). Ahold Delhaize USA는 매장 기반 풀필먼트와 Instacart·DoorDash로 전환",
+   "evidence_refs": [
+    "e39",
+    "e40",
+    "e41"
+   ]
+  },
+  {
+   "item": "CS-11",
+   "where": "Giant Food Manassas, The GIANT Company Willow Grove·Coopersburg·North Coventry·Lancaster(US)",
+   "what": "중앙집중형 e-커머스 풀필먼트 센터(자동화 여부 기사 미기재)",
+   "period": "~2026 1분기 말",
+   "status": "중단",
+   "detail": "6곳(필라델피아 포함) 폐쇄, 손상차손 1,500만+3,500만 달러. Manassas 약 90명",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "item": "CS-11",
+   "where": "Stop & Shop Hartford 시장(US)",
+   "what": "Takeoff Technologies 멀티셔틀 MFC 시범",
+   "period": "~2021-02 시범 지속 발표",
+   "status": "불명",
+   "detail": "Takeoff는 2024-05 Chapter 11(B7:e3). 이 시설의 이후 상태 미확인",
+   "evidence_refs": [
+    "e40"
+   ]
+  },
+  {
+   "item": "CS-11",
+   "where": "쿠팡이츠 마트 강남·서초(KR)",
+   "what": "퀵커머스(직매입 마트 배달)",
+   "period": "2021-07(송파 시범)~2023-08",
+   "status": "중단",
+   "detail": "2023-09-01부터 송파구만 운영",
+   "evidence_refs": [
+    "e45"
+   ]
+  },
+  {
+   "item": "CS-11",
+   "where": "롯데슈퍼 퀵커머스(KR)",
+   "what": "퀵커머스",
+   "period": "2020-12~2023-02",
+   "status": "중단",
+   "detail": "마트 온라인 배송으로 일원화",
+   "evidence_refs": [
+    "e45"
+   ]
+  },
+  {
+   "item": "CS-11",
+   "where": "이마트 쓱고우(KR, 강남구 논현동 MFC)",
+   "what": "MFC 기반 퀵커머스",
+   "period": "2022-04~약 1년",
+   "status": "중단",
+   "detail": "1년 만에 철수 후 배달의민족 입점 방식으로 전환(2024-11~)",
+   "evidence_refs": [
+    "e45",
+    "e47"
+   ]
+  },
+  {
+   "item": "CS-11",
+   "where": "GS리테일 GS프레시몰(KR, 김포 물류센터 등)",
+   "what": "물류센터 기반 온라인 장보기 배송",
+   "period": "2017~2023 말",
+   "status": "중단",
+   "detail": "2023 상반기 적자 약 300억 원, 물류센터 등 약 300억 원 투자. 매장(GS더프레시·GS25)을 MFC로 쓰는 퀵커머스는 유지",
+   "evidence_refs": [
+    "e46"
+   ]
+  },
+  {
+   "item": "CS-11",
+   "where": "배민 B마트(KR)",
+   "what": "직매입 퀵커머스, MFC 60여 개",
+   "period": "2019~",
+   "status": "불명",
+   "detail": "2023-08 기준 확대 중(반대 방향 사례). 이후 상태 미확인",
+   "evidence_refs": [
+    "e45"
+   ]
+  },
+  {
+   "item": "CS-13",
+   "where": "한림대성심병원(KR)",
+   "what": "AI·5G 기반 서비스로봇 융합모델 실증(7종 73대, 빅웨이브로보틱스·경기도경제과학진흥원)",
+   "period": "2022-08~(최종평가 2024-02-21)",
+   "status": "불명",
+   "detail": "활용 24,849건, 시나리오 10가지, 최종평가 '우수'. 과제 종료 후 로봇 운영은 B3 사례(11종 77~78대 운영)로 이어진 것으로 보이나 과제와의 대응 관계는 미확인",
+   "evidence_refs": [
+    "e48"
+   ]
+  },
+  {
+   "item": "CS-13",
+   "where": "湘南鎌倉総合病院(일본 가나가와)",
+   "what": "MiR-100 약제 카트·자재 컨테이너 반송 실증(神奈川県)",
+   "period": "각 2주(2023-03 이전)",
+   "status": "불명",
+   "detail": "자재 컨테이너 1회 10분20초 단축, 약제 카트 13분 증가. 승강기 연계 필요",
+   "evidence_refs": [
+    "e52"
+   ]
+  },
+  {
+   "item": "CS-13",
+   "where": "湘南鎌倉総合病院(일본 가나가와)",
+   "what": "NSK 院内搬送アシストロボット 스트레처 반송 실증(神奈川県)",
+   "period": "2023-03 이전(2월 효과검증)",
+   "status": "불명",
+   "detail": "신체 부담 감소, 반송 시간 증가, 2인→1인 가능성",
+   "evidence_refs": [
+    "e53"
+   ]
+  }
+ ],
+ "collection_notes": [
+  "현재 상태 표기 기준: 최근 1년 안(2025-12 이후) 보도·원문으로 운영이 확인된 경우만 '운영 중'으로, 그 이전 시점 자료뿐이면 '불명'으로 두고 detail에 마지막 확인 시점을 적었다.",
+  "B8 PL-02 MultiCare Moxi 사례(2023 보도, 불명)는 Proof News(2026-06)로 Good Samaritan 2024-07 중단, Tacoma General 2025-08 철수가 확인되어 CS-03에 갱신 사례로 넣었다. nurse.org·aol(Tacoma News Tribune 재게재) 기사는 403·404로 열리지 않았다.",
+  "Diligent 고객 병원 수가 자료마다 다르다: 2022년 말 14곳(CHA 2023-02), 2025년 25곳 이상(B3:e10). Serve Robotics의 Diligent 인수가 2,900만 달러(2026-01)는 Proof News에서만 확인했다.",
+  "한림대성심병원 로봇 수가 자료마다 다르다: 실증 과제 7종 73대(2024-02), 11종 77대·78대(B3, B7). 실증 과제 대수와 이후 병원 전체 운영 대수의 관계는 확인하지 못했다.",
+  "KIRIA 관리지침 제43조에 따라 과제 종료 후 3년간 성과활용보고서가 매년 제출되므로 병원 과제의 종료 후 운영 지속 여부 자료는 진흥원에 존재할 것으로 보이나 공개본은 찾지 못했다(정보공개청구 대상 후보).",
+  "Kroger: B7에는 2026-01 CFC 3곳 폐쇄만 있었고, 이번에 2023-09 Ocado 프로젝트 일시 중단과 2025-03 스포크 시설 3곳 폐쇄, 전 임원의 입지·주문량 분석을 더했다.",
+  "Ahold Delhaize 필라델피아 시설은 2021 발표에서 'MFC 파일럿'의 일부로 소개됐으나 2021 Supply Chain Dive 기사는 124,000 sq ft 규모로 적어 'micro' 규모가 아니라고 했다. 폐쇄 기사에는 자동화 공급사 언급이 없다.",
+  "국내 MFC 철수는 자동화 설비보다 도심 거점 비용·수요 감소·플랫폼 입점 전환 맥락으로 보도된다(쿠팡이츠 마트, 롯데슈퍼, 쓱고우, GS프레시몰). 반대 방향으로 B마트 60여 개 MFC 확대가 같은 시기 보도됐다.",
+  "메디칼타임즈(medicaltimes.com)와 kidd.co.kr는 이번 세션에서 503, techcrunch·nurse.org·restaurantbusinessonline·mmh·scmr·sdcexec는 403이었다.",
+  "神奈川県 자료(documents/71550)에는 같은 시리즈의 의료 분야 PDF(robohon3-iryou-innaiyuudou, robohon3-iryou-nyuitaiin)가 더 있다. 원내 유도·입퇴원 관련 실증으로 보이며 이번에는 열지 않았다.",
+  "검색 중 보도 배송 로봇 철수 사례(Starship Sheffield 5개월 후 철수, Amazon Scout, FedEx Roxo 중단)가 보였으나 병원·소규모 매장 사례가 아니라 기록하지 않았다.",
+  "약국 자동화 비용 근거는 국가별로 성격이 다르다: 독일은 컨설팅 추정(입문형 7만 유로~, 유지보수 월 400~500유로), 일본은 조사기관의 도입률(조제로봇 10% 미만), 한국은 약사 개인 후기·부품비 분쟁 위주이며 국내 ATC 가격·유지보수 계약 조건의 정리된 자료는 찾지 못했다.",
+  "WebSearch 사용 24회(예산 24회 전부 사용). 이후는 WebFetch만 사용했다."
+ ]
+}

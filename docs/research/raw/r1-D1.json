@@ -1,0 +1,2467 @@
+{
+ "batch": "D1",
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "SW-01",
+   "summary": "재고관리 SaaS 박스히어로((주)비지피웍스) 요금 페이지는 비즈니스 플랜을 월 $24(연 $288, 연 결제 시 20% 할인)로 게시하고 기본 한도를 품목 1,000개·멤버 3명·위치 3개로 둔다. 무료 개인 플랜은 품목 100개·멤버 1명·위치 1개. 추가 한도는 품목 1,000개당 월 $10, 멤버 1인당 월 $5, 위치 10개당 월 $10. 원화는 연간 계좌이체만 가능(견적일 환율, 부가세 10% 별도). 요금 페이지 기능 목록에 로트·유통기한·세트(묶음) 항목은 없다.",
+   "figure": "24",
+   "unit": "USD/월(연 결제 기준)",
+   "evidence_type": "사실",
+   "source_name": "BoxHero 요금 안내",
+   "source_type": "기업 자료",
+   "url": "https://www.boxhero.io/ko/pricing",
+   "location": "요금제 섹션·추가 한도 표",
+   "source_date": "2026-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "로트·유통기한·세트 지원 여부는 요금 페이지만으로 확인 불가"
+  },
+  {
+   "ref": "e2",
+   "item": "SW-01",
+   "summary": "이카운트 ERP 메인 페이지는 '모든 기능, 사용자 무제한 월 4만원', 'ERP사용자 수에 따른 추가비용 無'를 내세우고, 메뉴에 시리얼관리/Lot.No. 관리, 창고재고관리, WMS(창고관리시스템), 바코드, BOM(소요량, 생산/제조 메뉴)을 둔다. 유통기한 항목은 메인 페이지에 보이지 않는다. 가격정책 페이지는 /kr/ecount/join/pricing.",
+   "figure": "40000",
+   "unit": "원/월(사용자 무제한)",
+   "evidence_type": "사실",
+   "source_name": "이카운트 ERP 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.ecount.com/kr/",
+   "location": "메인 헤드라인·메뉴 목록",
+   "source_date": "2026-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "기능은 메뉴 이름만 확인, 세부 동작 미확인"
+  },
+  {
+   "ref": "e3",
+   "item": "SW-01",
+   "summary": "2021-09 보도: 이카운트 ERP는 입력한 판매 내역을 불러와 식약처 의료기기 공급내역 보고에 쓸 수 있고, 의료기기 표준코드(UDI)별 재고가 자동 계산되어 판매·구매·생산 내역이 재고에 실시간 반영된다고 소개. 월 사용료 4만원, 사용자 무제한, 60여 국가 6만개 기업 사용(회사 주장). 로트·유효기간 언급 없음.",
+   "figure": "60000",
+   "unit": "개 기업(회사 주장)",
+   "evidence_type": "주장",
+   "source_name": "데일리메디",
+   "source_type": "언론",
+   "url": "https://www.dailymedi.com/news/news_view.php?wr_id=874728",
+   "location": "본문",
+   "source_date": "2021-09",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e4",
+   "item": "SW-01",
+   "summary": "(주)셀메이트 홈페이지는 '2,000여 개 이상의 쇼핑몰과 브랜드'가 쓴다고 내세우며, 고객 후기에 세트상품 재고 관리와 바코드 검수 발송이 나온다. 요금 안내(/price)는 '사용량에 따라 요금제를 선택'과 'VAT 별도' 문구만 보이고 금액은 동적으로 불러와 확인되지 않았다. 로트·유통기한·로케이션 언급은 없다.",
+   "figure": "2000",
+   "unit": "개 쇼핑몰·브랜드(회사 주장)",
+   "evidence_type": "주장",
+   "source_name": "셀메이트 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://sellmate.io/",
+   "location": "메인 페이지 문구·고객 후기, /price 페이지",
+   "source_date": "2026-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "sellmate.co.kr/price는 sellmate.io로 302 리다이렉트"
+  },
+  {
+   "ref": "e5",
+   "item": "SW-01",
+   "summary": "2019-07 보도: 클라우드 WMS 업체 스페이스리버는 3개월 무료 후 출고량·SKU·로케이션 수에 따른 종량제(최소 월 2만7500원)를 운영하고, 하루 출고 500개·SKU 100개 이하 업체는 무료, 월 2만건 출고 시 월 25만원, 5만건 시 50~60만원, 월 10만개 이상 출고 또는 SKU 3만개 이상은 단독 서버(월 고정비)를 권한다고 대표가 설명. 기능으로 세트상품을 낱개 SKU로 치환해 작업 지시, 판매명이 달라도 동일 재고 차감, 고정·멀티·미사용 로케이션, 유통기한 재고관리를 든다. 대표는 과거 외부 WMS 구매 견적으로 '기본 3000~5000만원 이상'을 요구받았다고 말함.",
+   "figure": "27500",
+   "unit": "원/월(최소 이용료)",
+   "evidence_type": "주장",
+   "source_name": "바이라인네트워크",
+   "source_type": "언론",
+   "url": "https://byline.network/2019/07/27-59/",
+   "location": "본문(가격·기능 단락)",
+   "source_date": "2019-07",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "EC-05 관련(구축형 견적 3000~5000만원). 로트 관리 언급 없음. 현재 서비스 상태 미확인"
+  },
+  {
+   "ref": "e6",
+   "item": "SW-01",
+   "summary": "주식회사 팀플랫의 앱 '메디로워크 - 의료기기 공급내역보고 스마트+'는 의료기기 포털 연동, UDI 코드 검증, 바코드·QR 실시간 공급내역 보고, 보고 지정일 자동 처리, 보고 현황·재고 확인을 소개한다. 무료, 최신 버전 1.10(2024-02-28), 가장 오래된 기록 1.1(2022-11-16). 로트·유효기간 기능 언급은 없다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Apple App Store(메디로워크)",
+   "source_type": "기업 자료",
+   "url": "https://apps.apple.com/kr/app/%EB%A9%94%EB%94%94%EB%A1%9C%EC%9B%8C%ED%81%AC-%EC%9D%98%EB%A3%8C%EA%B8%B0%EA%B8%B0-%EA%B3%B5%EA%B8%89%EB%82%B4%EC%97%AD%EB%B3%B4%EA%B3%A0-%EC%8A%A4%EB%A7%88%ED%8A%B8/id6444394535?l=ko",
+   "location": "앱 설명·버전 기록",
+   "source_date": "2024-02",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "의료기기 유통 측 UDI 재고 도구"
+  },
+  {
+   "ref": "e7",
+   "item": "SW-02",
+   "summary": "GitHub openboxes/openboxes 저장소는 'healthcare facilities'용 재고·재고이동 추적 WMS로 소개되며, 라이선스 EPL-1.0, 별 940, 포크 521, 커밋 12,735, 이슈 탭 187·PR 탭 43으로 표시된다. Partners In Health 직원이 처음 구상했고 Sierra Leone, Lesotho, Rwanda, Liberia, 미국의 의료시설에서 쓰인다고 적는다.",
+   "figure": "940",
+   "unit": "GitHub stars(2026-12 열람 시점)",
+   "evidence_type": "사실",
+   "source_name": "GitHub openboxes/openboxes",
+   "source_type": "기업 자료",
+   "url": "https://github.com/openboxes/openboxes",
+   "location": "저장소 메인(About, README)",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "이슈·PR 수가 열린 것인지 표기 불명확"
+  },
+  {
+   "ref": "e8",
+   "item": "SW-02",
+   "summary": "OpenBoxes GitHub 릴리스 페이지의 최근 3건은 v0.9.9-hotfix1(11월 21일), v0.9.9(10월 23일), v0.9.8-hotfix1(8월 14일)이다. v0.9.5-hotfix3에서 MySQL 5.7 지원을 공식 중단했다.",
+   "figure": "0.9.9-hotfix1",
+   "unit": "최신 릴리스 버전",
+   "evidence_type": "사실",
+   "source_name": "GitHub openboxes releases",
+   "source_type": "기업 자료",
+   "url": "https://github.com/openboxes/openboxes/releases",
+   "location": "Releases 목록",
+   "source_date": "2026-11",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "페이지에 연도 표기가 없음(GitHub는 당해 연도 릴리스의 연도를 생략하므로 2026년으로 추정). 1.0 미만 버전 체계 유지"
+  },
+  {
+   "ref": "e9",
+   "item": "SW-02",
+   "summary": "openboxes.com은 OpenBoxes를 의료시설·재난구호용 오픈소스 공급망 관리 시스템으로 소개하고, 다시설 재고, 로트 추적, 유효기간 경보, FEFO 피킹, 재주문점 계산, 순환 실사, REST API를 든다. 사용 기관으로 Partners In Health, Health Equity International, Pivot, Makerere University Walter Reed Project, Community Empowerment, Medline Industries를, 후원사로 Voodoo Robotics Pick-to-Light 등을 적는다. PIH 사례 본문은 '6개국 수십 개 시설', 제목은 '12개국'으로 서로 다르다.",
+   "figure": "6~12",
+   "unit": "개국(PIH 사례, 본문·제목 불일치)",
+   "evidence_type": "주장",
+   "source_name": "OpenBoxes 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://openboxes.com/",
+   "location": "About us, Features, Case study, Partners 섹션",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "키트(kit)·바코드 지원은 이 페이지에 언급 없음"
+  },
+  {
+   "ref": "e10",
+   "item": "SW-02",
+   "summary": "OpenBoxes 가격 페이지: Community(자체 호스팅) 무료, Self-Hosted(DigitalOcean) 월 $24부터, 관리형 OpenBoxes Lift Shared 월 $75부터(사용자 10명·10GB·가동률 99.0%·평일 9~17시), Dedicated 월 $899부터(사용자 50명·100GB·99.5%·최소 12개월), Enterprise 별도 견적(99.9%·24x7). 전문 서비스는 설치 서버당 $750, 업그레이드 $500, 시간당 $150(문제해결·개발·컨설팅), 사용자 교육 회당 $800, 데이터 연동 $2,500부터, 데이터 복제 환경당 $5,000부터.",
+   "figure": "75",
+   "unit": "USD/월(Lift Shared 최저)",
+   "evidence_type": "사실",
+   "source_name": "OpenBoxes Pricing",
+   "source_type": "기업 자료",
+   "url": "https://openboxes.com/pricing",
+   "location": "Hosting·Support Plans·Professional Services 표",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "EC-05 관련. $75는 기간 한정 founding-member 가격으로 표기. 모든 금액은 시작가"
+  },
+  {
+   "ref": "e11",
+   "item": "SW-02",
+   "summary": "flydoctor.kr은 dr.flydoc.kr을 거쳐 dr.medisafekorea.com(서비스명 '메디세이프', 운영사 '메디세이프코리아')으로 연결된다. 페이지는 품목별 잔량·부족 파악, 유통기한 임박/경과 자동 알림, 스캔 중심 입력, '재고연동 자동발주'를 소개하고 '95% 이상의 의료기관이 무료로 이용'한다고 적는다. 월 이용료 금액은 공개하지 않으며 로트·EMR 연동 언급은 없다.",
+   "figure": "95",
+   "unit": "% 의료기관 무료 이용(회사 주장)",
+   "evidence_type": "주장",
+   "source_name": "메디세이프 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://dr.medisafekorea.com/",
+   "location": "메인 페이지 기능·요금 문구",
+   "source_date": "2026-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "C3:e28(플라이닥터 학회 부스 시연)과 연결. 플라이닥터→메디세이프 전환의 경위(사명 변경·인수 등)는 미확인"
+  },
+  {
+   "ref": "e12",
+   "item": "SW-02",
+   "summary": "스타트업 DB 혁신의숲은 플라이닥터를 2021-07-06 설립, 병·의원 대상 의약품 재고·유통기한 관리 자동화 B2B SaaS로 소개하고, 메이저 네트워크 피부성형 의원과 관련 학회 도입, 2026년 현재 시리즈 A(투자 2회)라고 적는다. 매출은 2025년 전년 대비 증감률만 표기. 기업소개는 AI 요약이라고 명시.",
+   "figure": "2021",
+   "unit": "설립 연도",
+   "evidence_type": "주장",
+   "source_name": "혁신의숲(플라이닥터)",
+   "source_type": "업계 보고서",
+   "url": "https://www.innoforest.co.kr/company/CP00017308",
+   "location": "기업소개·기본정보·투자 항목",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "AI 요약 데이터, 실제와 차이 가능하다고 페이지가 명시"
+  },
+  {
+   "ref": "e13",
+   "item": "SW-02",
+   "summary": "Capterra 목록 검색 결과: MedRestock은 치과, 메드스파, 피부과, 동물병원, 응급진료, 척추교정 의원 대상으로 위치·공급사·유효기간별 소모품을 추적하며, Starter 월 $49(1개 위치·품목 50개), Professional 월 $99(위치 5개·품목 무제한), Enterprise $149로 소개된다.",
+   "figure": "49",
+   "unit": "USD/월(Starter)",
+   "evidence_type": "사실",
+   "source_name": "Capterra(MedRestock)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.capterra.com/p/10047976/MedRestock/",
+   "location": "가격 섹션(검색 결과 발췌)",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "Capterra 페이지 403으로 원문 미확인. Enterprise $149는 별도 목록 기재"
+  },
+  {
+   "ref": "e14",
+   "item": "SW-02",
+   "summary": "Capterra 의료 재고 소프트웨어 범주 검색 결과: 대부분 월 단위 과금이며 입문 요금제는 월 $24~$199+(2024년 8월 기준 각주). MedSupply는 바코드 기반 로트·유효기간 관리, 사용자당 월 $49부터, 치과 지향 E-MedicalManager는 유효기간 모니터링, 사용자당 월 $68부터로 표시.",
+   "figure": "24~199+",
+   "unit": "USD/월(입문 요금제 범위)",
+   "evidence_type": "사실",
+   "source_name": "Capterra Medical Inventory Software",
+   "source_type": "조달·가격 데이터",
+   "url": "https://capterra.com/medical-inventory-software/",
+   "location": "범주 페이지 가격 각주",
+   "source_date": "2024-08",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "원문 403으로 미확인. EC-05 관련"
+  },
+  {
+   "ref": "e15",
+   "item": "SW-02",
+   "summary": "Pabau(메드스파·클리닉 소프트웨어) 블로그 검색 결과: 제품별 배치번호·유효기간 추적, par level 설정 후 부족 시 자동 알림을 내세운다. 가격은 한 표에서 Essentials 사용자당 월 $15 + 시작·온보딩 $399, 다른 표에서 Starter 시술자당 월 $65부터로 서로 다르게 나온다.",
+   "figure": "15",
+   "unit": "USD/사용자/월(Essentials, 한 표 기준)",
+   "evidence_type": "주장",
+   "source_name": "Pabau 블로그",
+   "source_type": "기업 자료",
+   "url": "https://pabau.com/blog/medical-spa-inventory-software/",
+   "location": "가격 비교 표(검색 결과 발췌)",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "출처 안에서 가격이 불일치"
+  },
+  {
+   "ref": "e16",
+   "item": "SW-02",
+   "summary": "Medesk 블로그(2026-09-02 갱신)는 의료기관 재고관리 소프트웨어 비용을 입문 1인 월 $20~50, 3~5인 월 $100~300(추가 사용자 $20~50), 중소 의원용 종합 시스템 월 $300~600, 엔터프라이즈 월 $1,000 초과, 평균 사용자당 약 월 $150로 제시하고, 온보딩 $0~40,000, 데이터 이전 $500~2,500, 맞춤 연동 $1,500~5,000(복잡한 양방향 $10,000~40,000), 온프레미스 영구 라이선스 $30,000~100,000+(연 유지보수 15~20%)를 든다. 제품 예: Sortly 월 ~$24, Zoho Inventory ~$29, inFlow ~$110, Fishbowl ~$349, Cin7 ~$349, Odoo 사용자당 ~$31.",
+   "figure": "150",
+   "unit": "USD/사용자/월(평균 추정)",
+   "evidence_type": "추정",
+   "source_name": "Medesk 블로그",
+   "source_type": "기업 자료",
+   "url": "https://www.medesk.net/en/blog/inventory-management-software-cost/",
+   "location": "가격 범위·구현 비용·제품 표",
+   "source_date": "2026-09",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "EC-05 관련. 일부 단락은 GBP 금액, Medesk 자체 예시도 $150와 $230으로 불일치. 영국 시장 기준"
+  },
+  {
+   "ref": "e17",
+   "item": "SW-02",
+   "summary": "앱 DentFlow(개발사 STAR LINE INFORMATION TECHNOLOGY ESTABLISHMENT)는 치과용 조달·재고 관리 앱으로 재고 수준·이동 추적, 발주, 바코드·QR 스캔 입고를 소개하며 2026-06-30 출시, 미국 앱스토어 무료로 표시된다. 유효기간 기능 언급은 없다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "mwm.ai 앱 정보(DentFlow)",
+   "source_type": "기업 자료",
+   "url": "https://mwm.ai/ko/apps/dentflow/6782683055",
+   "location": "앱 설명",
+   "source_date": "2026-06",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "개발사 국가 미표기"
+  },
+  {
+   "ref": "e18",
+   "item": "SW-02",
+   "summary": "중국 치과 소모품 유통사 励齿医疗 홍보 기사(2026-06-12)는 협력 진료소에 무료 SaaS 관리 소프트웨어를 제공해 소모품 발주와 진료소 재고를 연결하고, 소진량이 설정 임계값에 이르면 보충 제안을 만들며, 의사가 처방 시 재고를 볼 수 있다고 소개한다. '많은 중소 진료소가 매년 수만 위안의 소프트웨어 비용 때문에 관리 소프트웨어 도입을 망설인다'고 적고, 2만개 이상 SKU, 항저우 스마트 창고를 든다.",
+   "figure": "20000",
+   "unit": "SKU 이상(회사 주장)",
+   "evidence_type": "주장",
+   "source_name": "中华网(今日热点网)",
+   "source_type": "언론",
+   "url": "https://m.tech.china.com/hea/articles/20260612/202606121892067.html",
+   "location": "본문",
+   "source_date": "2026-06",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "홍보성 기사, 제3자 검증 없음. 유통사가 재고 SW를 무료 번들하는 모델"
+  },
+  {
+   "ref": "e19",
+   "item": "SW-02",
+   "summary": "2023-08 기사: 청두의 医美 SaaS 睿美云(운영 주체 纽睿科技, 2016 창립)은 CRM 중심에 ERP·HIS 모듈을 통합한 제품을 2020년 출시, 医美 시장 점유율 5% 돌파, 전체 갱신율 90% 이상, 2023년 초 천만 위안 이상 A 라운드, 연간 구독 과금이라고 보도. 재고·소모품 관리 기능은 언급되지 않음.",
+   "figure": "5",
+   "unit": "% 医美 시장 점유(회사 주장)",
+   "evidence_type": "주장",
+   "source_name": "投资界(pedaily)",
+   "source_type": "언론",
+   "url": "https://news.pedaily.cn/20230801/64452.shtml",
+   "location": "본문",
+   "source_date": "2023-08",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "가격 미공개"
+  },
+  {
+   "ref": "e20",
+   "item": "SW-04",
+   "summary": "AWS Marketplace의 Hy-Tek Intralogistics 'IntraOne Warehouse Control Solution' 목록은 IntraOne WCS가 창고 자동화·로봇을 지원·실행·오케스트레이션하며 주요 ERP와 연결되고 정의된 API를 제공한다고 소개한다. 납품 방식은 SaaS, 설명상 AWS 클라우드·온프레미스·하이브리드 배치 가능. 계약형 과금(24개월·36개월).",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "AWS Marketplace(IntraOne WCS)",
+   "source_type": "기업 자료",
+   "url": "https://aws.amazon.com/marketplace/pp/prodview-5wf3vgf4e6ooa",
+   "location": "Overview·Pricing",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "'Deployed on AWS' 항목은 No로 표기되어 설명과 어긋남. 가격은 같은 묶음 EC-05의 IntraOne WES 목록 근거 참조"
+  },
+  {
+   "ref": "e21",
+   "item": "SW-04",
+   "summary": "G2의 IntraOne WES 가격 페이지 검색 결과: 업체가 가격을 공개하지 않아 문의하라고 안내한다. 한 리뷰어는 오케스트레이션 중심의 깊은 시스템이라 직원이 모든 기능을 익히는 데 시간이 걸리고 사용자 커뮤니티가 작다고 적었다. IntraOne은 세 모듈을 각각 사용자당 라이선스한다고 소개된다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "의견",
+   "source_name": "G2(IntraOne WES)",
+   "source_type": "커뮤니티",
+   "url": "https://www.g2.com/products/intraone-wes/pricing",
+   "location": "가격·리뷰(검색 결과 발췌)",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": ""
+  },
+  {
+   "ref": "e22",
+   "item": "SW-04",
+   "summary": "2023-09 보도: LG CNS는 7월 공개한 '로봇 통합운영 플랫폼'에 물류실행시스템(WES)과 로봇을 제어·모니터링·분석하는 물류제어시스템(WCS)을 탑재하고 오토스토어, AGV, AMR, 분류로봇을 연동하며, XYZ로보틱스와 팔레타이징·디팔레타이징·피스 피킹 로봇 협력을 발표. 모든 로봇 솔루션을 사용한 만큼 내는 구독형 RaaS로 제공하며, 기존 주유소 부지(약 50평)를 도심형 물류센터(MFC)로 바꾸는 PoC를 이음5G망으로 진행 중이라고 함.",
+   "figure": "50",
+   "unit": "평(MFC PoC 부지)",
+   "evidence_type": "주장",
+   "source_name": "ITWorld",
+   "source_type": "언론",
+   "url": "https://www.itworld.co.kr/news/307741",
+   "location": "본문",
+   "source_date": "2023-09",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "요금 수치 없음"
+  },
+  {
+   "ref": "e23",
+   "item": "SW-04",
+   "summary": "2025-08 기사: 니어솔루션은 WES가 설비·인력·주문 흐름을 실시간 판단·제어하는 'SDW(소프트웨어 정의 창고)'를 내세우며 상용 WES '니어솔로몬'을 소개. '니어고' 도입 후 '20명이 하루 600건을 처리하던 센터'에서 2명이 200건을 처리하게 되었다고 하며, 클로봇·트위니·토르드라이브와 협업을 확대 중이고 WES 설정만 바꿔 설비 용도를 전환(예: 피킹 설비를 반품 라인에)할 수 있다고 설명.",
+   "figure": "20명 600건 → 2명 200건",
+   "unit": "작업 인원·처리 건수(회사 주장)",
+   "evidence_type": "주장",
+   "source_name": "헬로티",
+   "source_type": "언론",
+   "url": "https://www.hellot.net/mobile/article.html?no=104194",
+   "location": "본문",
+   "source_date": "2025-08",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "C8:e43(KOREA MAT 2026 니어솔루션 WES)과 연결. 2명 처리 건수의 기간 미명시, 과금 정보 없음"
+  },
+  {
+   "ref": "e24",
+   "item": "SW-04",
+   "summary": "2026-04 보도: SG홀딩스 계열 SGシステム은 기존 WMS·기간계를 유지한 채 도입하는 'Biz-Logi WES'를 발표하고, 중견·중소기업도 자체 주도로 창고 운영을 설계·개선하게 한다고 설명. 로코드 기반으로 추가 개발 시 기존 스크래치 개발 대비 도입비용 40% 이상 절감, 2027년도 중 SaaS형 제공 예정. 로봇·물류설비 연동은 기사에 없음.",
+   "figure": "40",
+   "unit": "% 이상 개발비 절감(회사 주장)",
+   "evidence_type": "주장",
+   "source_name": "LOGISTICS TODAY",
+   "source_type": "언론",
+   "url": "https://www.logi-today.com/943228",
+   "location": "본문",
+   "source_date": "2026-04",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "가격 미공개"
+  },
+  {
+   "ref": "e25",
+   "item": "SW-04",
+   "summary": "2023-06 연재 'WES 불필요론을 철저 검증' 3장: 후쿠오카의 외식 체인 3PL 에이신(종업원 108명)은 2021년 2월 シーネット의 WES를 보이스피킹 시스템(VPS)의 제어 기반으로 도입하고 기간계 데이터 연동을 종이 장표에서 WES로 바꿨으며, 이후 소터 로봇을 도입해 VPS 연동 데이터를 자체 개발했다. 생산성이 2할 향상됐다고 하나 '아직 접속 가능한 기기가 적어 범용성이 충분치 않다'는 과제도 적는다.",
+   "figure": "108",
+   "unit": "명(도입사 종업원 수)",
+   "evidence_type": "사실",
+   "source_name": "LOGISTICS TODAY",
+   "source_type": "언론",
+   "url": "https://www.logi-today.com/551246",
+   "location": "연재 3장 본문",
+   "source_date": "2023-06",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "생산성 20% 향상은 도입사 주장. 요금 기술 없음"
+  },
+  {
+   "ref": "e26",
+   "item": "SW-04",
+   "summary": "2022-10 기사: MassRobotics AMR 상호운용 표준(2021-05 공개)은 독점 지도를 공유하지 않고 로봇 위치·상태·속도·방향을 공유하는 자발적 표준으로 약 30개 기관 참여. 공동창업자는 'VDA 5050은 주로 유럽 자동차 시장용'이고 'OpenRMF는 표준이라기보다 구현이며 싱가포르의 한 병원에서 작동하도록 설계됐지만 다른 회사가 그대로 채택할 수는 없었다'고 말했고, Open Robotics는 싱가포르가 첫 배치일 뿐 유일하지 않다고 반박. InOrbit 측은 VDA 5050은 구체 명령을 내릴 수 있고 MassRobotics 표준은 모니터링용이라고 구분.",
+   "figure": "30",
+   "unit": "개 참여 기관(약)",
+   "evidence_type": "의견",
+   "source_name": "Robotics 24/7",
+   "source_type": "언론",
+   "url": "https://www.robotics247.com/article/massrobotics_partners_demonstrate_interoperability_standard_amr_logistics_week/the_vision_show",
+   "location": "본문(인터뷰 인용)",
+   "source_date": "2022-10",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e27",
+   "item": "SW-04",
+   "summary": "MiR 블로그는 VDA 5050 어댑터를 MiR 로봇이 VDA 5050 호환 플릿 관리 플랫폼과 연결되게 하는 소프트웨어로 소개하고, 지게차·리치트럭 등 다른 VDA 5050 차량과 한 인터페이스에서 운용할 수 있다고 적는다. 인증 파트너로 MHP, SYNAOS, Siemens SIMOVE, KINEXON을 든다. 가격·제약 조건은 없다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Mobile Industrial Robots 블로그",
+   "source_type": "기업 자료",
+   "url": "https://mobile-industrial-robots.com/blog/mir-expands-with-vda5050",
+   "location": "본문",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "게시일 미표기. C8:e32(MiR Go 파트너 마켓)과 연결"
+  },
+  {
+   "ref": "e28",
+   "item": "SW-04",
+   "summary": "검색 결과 요약: OTTO Motors는 OTTO 100·600·1200·1500을 Idealworks, NAiSE, SYNAOS 등 여러 VDA 5050 호환 인트라로지스틱스 소프트웨어와 인증했다고 발표.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "A3(automate.org)",
+   "source_type": "언론",
+   "url": "https://www.automate.org/robotics/news/otto-adds-vda-5050-certifications-to-support-mixed-fleet-deployments-otto-motors",
+   "location": "뉴스 본문(검색 결과 발췌)",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "원문 미열람, 날짜 미확인"
+  },
+  {
+   "ref": "e29",
+   "item": "SW-04",
+   "summary": "검색 결과 요약: enVista는 클라우드 기반 'enMotion WES+'를 자동화 창고용 멀티에이전트 오케스트레이션 플랫폼으로 발표하며, 작업 실행을 넘어 실시간 오케스트레이션과 타사 WMS 연동을 내세움.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "A3(automate.org)",
+   "source_type": "언론",
+   "url": "https://www.automate.org/news/envista-launches-multi-agent-orchestration-platform-enmotion-wes-plus-for-automated-warehouses/boa",
+   "location": "뉴스 본문(검색 결과 발췌)",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "원문 미열람, 날짜 미확인"
+  },
+  {
+   "ref": "e30",
+   "item": "SW-04",
+   "summary": "검색 결과 요약: カインズ 쿠와나 센터는 7개사 자동화 설비를 일원 제어하는 WES로 YEデジタル의 'MMLogiStation'을 채택(대규모 시설 사례).",
+   "figure": "7",
+   "unit": "개사 설비 통합 제어",
+   "evidence_type": "사실",
+   "source_name": "LOGISTICS TODAY",
+   "source_type": "언론",
+   "url": "https://www.logi-today.com/550743",
+   "location": "본문(검색 결과 발췌)",
+   "source_date": "",
+   "lang": "ja",
+   "source_check": "검색 요약",
+   "note": "원문 미열람"
+  },
+  {
+   "ref": "e31",
+   "item": "SW-04",
+   "summary": "검색 결과 요약: ブライセン의 WES 'COOOLa WES'는 WMS와 WCS를 상하로 잇는 설계를 특징으로 한다. 도입 규모·요금은 확인되지 않음.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "LOGISTICS TODAY",
+   "source_type": "언론",
+   "url": "https://www.logi-today.com/620961",
+   "location": "본문(검색 결과 발췌)",
+   "source_date": "",
+   "lang": "ja",
+   "source_check": "검색 요약",
+   "note": "원문 미열람"
+  },
+  {
+   "ref": "e32",
+   "item": "EC-05",
+   "summary": "2026-07 블로그는 중소기업용 WMS 비용을 클라우드(SaaS)형 '월 50만 원에서 100만 원대'(국내 예: 프리오(PRIO)), 구축형(온프레미스) 수천만~수억 원, 2025년 기준 WMS 평균 구축비 3,000만~1억 원으로 추정한다. 로트·유통기한·BOM·키팅 기능 설명은 없다.",
+   "figure": "50만~100만",
+   "unit": "원/월(SaaS형)",
+   "evidence_type": "추정",
+   "source_name": "tilnote 블로그",
+   "source_type": "커뮤니티",
+   "url": "https://tilnote.io/pages/6a5661aff1a34f9f86ade1a1",
+   "location": "본문 비용 비교 단락",
+   "source_date": "2026-07",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "SW-01 관련(PRIO). 출처·산정 근거 미제시"
+  },
+  {
+   "ref": "e33",
+   "item": "EC-05",
+   "summary": "AWS Marketplace의 'IntraOne Warehouse Execution Solution'(Hy-Tek Intralogistics)은 계약형 SaaS로 24개월 계약 시 Warehouse Execution·Management·Control 모듈과 라이선스를 각 $350(3개 합계 $1,050)로 게시하고 36개월 계약은 최대 43% 절감이라고 적는다. AWS 인프라 비용은 별도일 수 있다.",
+   "figure": "350",
+   "unit": "USD/모듈/24개월(단위 불명확)",
+   "evidence_type": "사실",
+   "source_name": "AWS Marketplace(IntraOne WES)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://aws.amazon.com/marketplace/pp/prodview-b7gzszhn6lz2i",
+   "location": "Pricing 표",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "페이지 AI 요약은 '사용자당' 과금이라 하나 표에는 단위 미표기. 실제 계약가 수준과 다를 수 있음"
+  },
+  {
+   "ref": "e34",
+   "item": "EC-05",
+   "summary": "GetApp의 Softeon WES 목록 검색 결과: 3PL, 헬스케어, 식음료, 리테일·옴니채널, 제조, 전자 업종의 중견·대기업용으로 소개되고 'Starting price 150000'으로 표시되나 통화·기간·구독 여부가 명시되지 않음.",
+   "figure": "150000",
+   "unit": "단위 미표기(시작가)",
+   "evidence_type": "사실",
+   "source_name": "GetApp(Softeon WES)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.getapp.com/all-software/a/softeon-warehouse-execution-system-wes/",
+   "location": "가격 항목(검색 결과 발췌)",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "단위 불명, 원문 미열람"
+  },
+  {
+   "ref": "e35",
+   "item": "EC-05",
+   "summary": "일본 BOXIL 기사(2025-12-24 갱신)는 창고관리시스템 비용 상장을 클라우드형 초기 수만~수십만 엔·월 수천~수만 엔, 온프레미스형 초기 수백만~수천만 엔·연 수십만~수백만 엔(보수)으로 적고, 도입부에는 클라우드 월 1만~15만 엔으로 달리 적는다. 과금은 고정형과 출하·입고 건수 종량형. 게시 예: クラウドトーマス 월 90,000엔~, SLIMS 월 150,000엔(6만 명세 이하)/220,000엔(6만~10만), 온프레미스 600만 엔, W3 mimosa 초기 200,000엔·월 37,500엔~, Air Logi 초기 35,000엔·월 10,000엔~, AnyLogi 초기 0엔·월 25,000엔(월 출고 500건 미만), mylogi 월 15,000엔, logiec 월 10,000엔(수주 100건 이후 종량), GoQSystem 초기 30,000~100,000엔·월 15,000~64,800엔.",
+   "figure": "10000~150000",
+   "unit": "엔/월(클라우드형, 기사 도입부)",
+   "evidence_type": "추정",
+   "source_name": "BOXIL Magazine",
+   "source_type": "업계 보고서",
+   "url": "https://boxil.jp/mag/a9538/",
+   "location": "비용 상장 표·서비스 비교 표",
+   "source_date": "2025-12",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "같은 기사 안에서 클라우드 월액 범위가 두 가지로 다름. 개별 제품 가격은 게시가"
+  },
+  {
+   "ref": "e36",
+   "item": "EC-05",
+   "summary": "비교 사이트 검색 결과: 클라우드 WMS 'ロジザードZERO' 표준 플랜은 기본요금 90,000엔/5유저, 도입지원(초기 서포트) 200,000엔, 유저 추가 월 5,000엔, 숍·화주 추가 월 25,000엔으로 게재. 공식 요금 페이지는 항목만 보이고 금액은 문의형이며, 비교 사이트 값은 개정 전일 수 있다고 안내됨. ONEsLOGI는 초기 50만 엔~·월 7만 엔~으로 게재.",
+   "figure": "90000",
+   "unit": "엔/월(5유저, 게재값)",
+   "evidence_type": "사실",
+   "source_name": "아이미츠 SaaS(ロジザードZERO 요금)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://saas.imitsu.jp/cate-wms/service/3334/price",
+   "location": "요금 플랜(검색 결과 발췌)",
+   "source_date": "",
+   "lang": "ja",
+   "source_check": "검색 요약",
+   "note": "원문 열람 시 본문 비어 있음. 게재 시점 미확인"
+  },
+  {
+   "ref": "e37",
+   "item": "EC-05",
+   "summary": "WMS 업체 Made4net 예산 가이드(Explore WMS 인용)는 SaaS WMS를 사용자당 월 $22~$500, 구현 서비스를 '흔히 연간 소프트웨어 비용의 1~3배', 온프레미스 라이선스를 시설당 $2,500~$10,000(제한적 자동화)·$20,000~$200,000(최신 자동화·연동)으로, 첫해 총비용을 약 $50,000~$200만 이상(입문 $50,000~150,000, 중견 $150,000~500,000, 대기업 $500,000 초과)으로 제시한다. 5년 예시: 총 $1M(소프트웨어 $500K, 구현 $200K, 하드웨어 $100K, 연동 $50K, 지원 5년 $150K).",
+   "figure": "22~500",
+   "unit": "USD/사용자/월(SaaS)",
+   "evidence_type": "추정",
+   "source_name": "Made4net Knowledge Center",
+   "source_type": "기업 자료",
+   "url": "https://made4net.com/knowledge-center/how-much-does-wms-software-cost-budget-guide/",
+   "location": "SaaS·Implementation·On-premise·Total cost 단락",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "게시일 미표기(푸터 2026). 업체 자료"
+  },
+  {
+   "ref": "e38",
+   "item": "EC-05",
+   "summary": "SKU Nexus 블로그(2024-09-27)는 WMS SaaS 과금 모델을 사용자당, 창고(위치)당, 거래(주문)당, 구독 등급(Basic·Standard·Premium·Enterprise), 사용량 기반으로 나누어 설명하고, 일회성 구현·설정 비용을 구독료와 따로 받아 보라고 권한다. 금액 수치는 없다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "의견",
+   "source_name": "SKU Nexus 블로그",
+   "source_type": "기업 자료",
+   "url": "https://www.skunexus.com/blog/wms-saas-pricing-breakdown",
+   "location": "Pricing models 단락",
+   "source_date": "2024-09",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "수치 없음"
+  },
+  {
+   "ref": "e39",
+   "item": "EC-05",
+   "summary": "2026-05 기고: 약 65,000 sq ft 공장에서 2교대로 AMR 100대 이상을 운영하는 고객 대상 AMR ROI 모델에서 '소프트웨어 비용은 AMR당 연 $3,500'으로 두었다. 필자는 로봇 안전 소프트웨어 회사(3Laws) 공동창업자.",
+   "figure": "3500",
+   "unit": "USD/AMR/년(소프트웨어)",
+   "evidence_type": "주장",
+   "source_name": "Robotics 24/7",
+   "source_type": "언론",
+   "url": "https://www.robotics247.com/article/case-study-developing-a-sales-strategy-with-an-amr-roi-model",
+   "location": "본문(ROI 모델 가정)",
+   "source_date": "2026-05",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "업체명 비공개, 로봇·연동·유지보수 비용은 미기재"
+  },
+  {
+   "ref": "e40",
+   "item": "EC-05",
+   "summary": "검색 결과 요약: KINEXON AMR & AGV Fleet Manager 목록에 'Price from 29,000.00 € per year'로 표시.",
+   "figure": "29000",
+   "unit": "EUR/년(시작가)",
+   "evidence_type": "사실",
+   "source_name": "MotionMiners 오퍼링(KINEXON AMR & AGV Fleet Manager)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://mpi.motionminers.com/en/offerings/kinexon-amr-and-agv-fleet-manager",
+   "location": "목록 가격(검색 결과 발췌)",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "원문 열람 시 제목 외 내용이 로드되지 않아 미확인"
+  },
+  {
+   "ref": "e41",
+   "item": "EC-05",
+   "summary": "검색 결과 요약: 한 가이드는 AMR 플릿 관리 SW를 로봇당 월 $200~800, 플랫폼 라이선스 월 $2,000~15,000(플릿 규모별)으로, 다른 비용 가이드는 로봇당 연 $1,000~10,000으로 제시. 로봇 구매에 묶인 자사 SW는 포함되거나 연 $5,000~15,000 유지비, 제3자 엔터프라이즈 플랫폼은 구현 $30,000~100,000 + 연 라이선스 $10,000~30,000으로 서술되고, Locus Robotics 등은 플릿 SW를 RaaS 요금에 포함한다고 언급.",
+   "figure": "200~800",
+   "unit": "USD/로봇/월",
+   "evidence_type": "추정",
+   "source_name": "robotomated(AMR fleet management software 가이드)",
+   "source_type": "커뮤니티",
+   "url": "https://robotomated.com/learn/warehouse/amr-fleet-management-software",
+   "location": "가격 단락(검색 결과 발췌)",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "원문 410 Gone. 같은 사이트 비용 가이드 https://robotomated.com/learn/cost/warehouse-robot-cost-guide 도 410. 수치별 출처 페이지 구분 불확실"
+  },
+  {
+   "ref": "e42",
+   "item": "EC-05",
+   "summary": "검색 결과 요약: OMRON은 FLOW Core 플릿 라이선스를 1년·3년 기간제로 판매하며 '최대 5대 AMR FLOW Core License'처럼 차량 수에 연동한다. 가격은 검색 결과에 없다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "OMRON Robotics(AMR software license 활성화 안내)",
+   "source_type": "기업 자료",
+   "url": "https://robotics.omron.com/?p=7605",
+   "location": "라이선스 안내(검색 결과 발췌)",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "원문 미열람"
+  },
+  {
+   "ref": "e43",
+   "item": "EC-05",
+   "summary": "조달 정보: (재)경남로봇랜드재단 '물류 로봇 관리 통합 소프트웨어(WMS 및 관제시스템) 개발 용역'(공고번호 R25BK01204062-000)은 추정가격 1,090,909,091원, 배정예산 1,200,000,000원, 2025-12-16 10:00 마감, 3개사 참가, 낙찰자 (주)아세테크로 게시.",
+   "figure": "1090909091",
+   "unit": "원(추정가격)",
+   "evidence_type": "사실",
+   "source_name": "산군(입찰정보: 나라장터 공고 집계)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.sankun.com/bid-info/6HQ-1d8R-cJhg4TLOvMZ3rmBjbkr7zda2eMTsc0Z90M",
+   "location": "공고 개요·개찰 결과",
+   "source_date": "2025-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "검색 요약에는 낙찰률 109.91%로 나왔으나 페이지에는 낙찰금액·낙찰률이 자리표시자(000,000,000원·00.00%)로만 보임. 사업 범위 세부는 미기재"
+  },
+  {
+   "ref": "e44",
+   "item": "SW-08",
+   "summary": "메디게이트뉴스 설문(의원급 근무 16개 진료과 의사 1,004명, 개원의 55.9%·봉직의 44.1%, 2025-03 KIMES 기간 공개) 현재 사용 EMR(단일 응답): 유비케어 의사랑 38.6%, 이지스헬스케어 이지스 전자차트 13.4%, 비트컴퓨터 비트플러스·비트U차트 10.7%, TNH 메디C·베가스CRM 9.0%, 전능아이티 스마트닥터 5.7%, 이지스 닉스펜 5.6%, 세나클소프트 오름차트 1.4%, 위버케어 닥터팔레트 1.0%, 씨젠의료재단 씨차트 0.8%, 에이치디정션 트루닥 0.5%. 인지도(복수응답)는 의사랑 79.6%, 이지스 47.1%, 비트U차트 38.3% 순.",
+   "figure": "38.6",
+   "unit": "% 사용률(의사랑, 응답자 1,004명)",
+   "evidence_type": "사실",
+   "source_name": "메디게이트뉴스",
+   "source_type": "언론",
+   "url": "https://medigatenews.com/news/644690154",
+   "location": "설문 결과 표(인지도·현재 사용률)",
+   "source_date": "2025-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "언론사 설문 표본 기준이며 기관 수 기준 점유율은 아님. 네오소프트뱅크 센스는 인지도 11.2%"
+  },
+  {
+   "ref": "e45",
+   "item": "SW-08",
+   "summary": "2026-04 보도: GC메디아이(구 유비케어)는 '국내 병원·약국 포함 약 2만6000처를 고객으로 두고 있는 의원급 EMR 시장 1위', 비트컴퓨터는 '병원급 HIS 시장 점유율 1위', 이지스헬스케어는 '의원급 EMR 시장 점유율 2위'로 2024년 EMR 기업 포인트닉스를 합병했다고 소개. API 언급은 없다.",
+   "figure": "26000",
+   "unit": "처(GC메디아이 고객, 병원·약국 포함)",
+   "evidence_type": "주장",
+   "source_name": "비즈워치",
+   "source_type": "언론",
+   "url": "https://news.bizwatch.co.kr/article/healthcare/2026/04/14/0028",
+   "location": "본문",
+   "source_date": "2026-04",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "유비케어 사명 변경(GC메디아이) 확인"
+  },
+  {
+   "ref": "e46",
+   "item": "SW-08",
+   "summary": "2021-03 보도: 업체가 밝힌 의원급 EMR 고객 수는 유비케어 1만5000곳, 비트컴퓨터 6000곳, 포인트닉스 3000곳, 이지스헬스케어 2200곳, 네오소프트 2000곳(1~5위)이며 세나클이 새로 진입. 업계 관계자는 '아직 병원간이나 회사간 EMR 호환이 되진 않지만' 표준화가 되면 데이터 활용 기회가 늘 것이라고 말함.",
+   "figure": "15000",
+   "unit": "곳(유비케어, 업체 공개 수치)",
+   "evidence_type": "주장",
+   "source_name": "메디게이트뉴스",
+   "source_type": "언론",
+   "url": "https://www.medigatenews.com/news/646440763",
+   "location": "본문",
+   "source_date": "2021-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "업체 공개 수치(검증 안 됨). 2026 GC메디아이 2만6000처는 병원·약국 포함이라 직접 비교 불가"
+  },
+  {
+   "ref": "e47",
+   "item": "SW-08",
+   "summary": "2026-09 칼럼(한국 AI 전자차트 시장)은 배포 방식을 의사랑(설치형+웹 브라우저), 비트플러스(의원용 클라우드), 닥터팔레트(웹 기반 SaaS), 트루닥(클라우드), 이지케어텍 베스트케어 2.0(구축형+클라우드), 셀바스AI(온프레미스+클라우드)로 정리하고, AI 연동 방식을 EMR 화면 내재화(비트컴퓨터·GC메디아이·위버케어), DB 연동 없이 텍스트 커서 위치에 입력하는 방식(셀바스AI), 타사 EMR 환경에서 웹 브라우저로 쓰는 방식(의사랑 AI)으로 나눈다. 특정 기업의 Open API 공개 여부는 적지 않는다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "의견",
+   "source_name": "브런치 칼럼(한국 AI 전자챠트 시장)",
+   "source_type": "커뮤니티",
+   "url": "https://brunch.co.kr/@kid008/1420",
+   "location": "기업별 표·연동 방식 단락",
+   "source_date": "2026-09",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e48",
+   "item": "SW-08",
+   "summary": "2025-01 보도: 위버케어(구 메디블록)의 웹 기반 클라우드 EMR 닥터팔레트는 '현재 150여곳의 의원에서 사용'되며 네이버 예약, 카카오톡 사전문진과 연동된다. API·가격 언급은 없다.",
+   "figure": "150",
+   "unit": "곳(의원, 회사 주장)",
+   "evidence_type": "주장",
+   "source_name": "메디게이트뉴스",
+   "source_type": "언론",
+   "url": "https://www.medigatenews.com/news/1223622208",
+   "location": "본문",
+   "source_date": "2025-01",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e49",
+   "item": "SW-08",
+   "summary": "2022-07 보도: 메디블록은 의사용 EMR '닥터팔레트', 환자용 개인건강기록 앱 '메디패스'를 운영하며 실손보험 청구 서비스가 삼성서울병원과 연동되어 있고, 수익화 방식으로 차트 프로그램 유료화와 부가 서비스 수수료를 든다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "바이라인네트워크",
+   "source_type": "언론",
+   "url": "https://byline.network/2022/07/15-193",
+   "location": "본문",
+   "source_date": "2022-07",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "재고·물품 관리 언급 없음"
+  },
+  {
+   "ref": "e50",
+   "item": "SW-08",
+   "summary": "2026-07 보도: 2018년 설립·2025년 네이버에 인수된 세나클의 클라우드 EMR '오름차트'가 5개 진료과를 운영하는 네이버 부속의원에 도입되어 접수·대기·진료 현황, 네이버 예약 연동 캘린더, 협진·의뢰, 네이버웍스 연동을 지원. 기사는 기존 구축형 서버 기반 EMR이 연동과 기능 확장에 제약이 있었다고 서술.",
+   "figure": "5",
+   "unit": "개 진료과(도입 의원)",
+   "evidence_type": "사실",
+   "source_name": "벤처스퀘어",
+   "source_type": "언론",
+   "url": "https://www.venturesquare.net/1099701/",
+   "location": "본문",
+   "source_date": "2026-07",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "가격·API 용어 언급 없음"
+  },
+  {
+   "ref": "e51",
+   "item": "SW-08",
+   "summary": "2025-10 보도: 실손보험 청구 전산화(10월 21일 기준) 참여율은 병원·보건소 7,822곳 중 4,290곳(54.8%), 의원·약국 96,719곳 중 6,630곳(6.9%), 전체 10.4%. 의원·약국은 EMR 업체를 통해서만 도입할 수 있는데, 금융위가 밝힌 미참여 주요 EMR 업체가 20여 개이며 유비케어(점유율 1위), 헥톤프로젝트, 비트컴퓨터가 명시됨. 일부는 유사 유료 서비스 운영 중이라 참여를 꺼리고 '청구 건당 수수료를 요구하는 곳도 있는 것으로 알려졌다'고 보도.",
+   "figure": "6.9",
+   "unit": "% 의원·약국 참여율(2025-10-21)",
+   "evidence_type": "사실",
+   "source_name": "MTN 머니투데이방송",
+   "source_type": "언론",
+   "url": "https://news.mtn.co.kr/news-detail/2025102414454476426",
+   "location": "본문",
+   "source_date": "2025-10",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "EMR 외부 연계 개방 여부를 보여 주는 간접 자료. 2025-10-25부터 의원·약국 전국 확대"
+  },
+  {
+   "ref": "e52",
+   "item": "SW-08",
+   "summary": "2022-02 보도: 헥톤프로젝트는 자사 EMR '닥터스'를 진료 예약·접수 앱 '똑닥'과 연동하고 병원 내 키오스크(접수·수납·영수증·처방전·보험 서류 출력)를 출시, 키오스크는 구매 또는 36개월 운용리스(리스 기간 무상 A/S)로 제공. 똑닥 제휴 병·의원 1만3000여곳, 회원 660만명 이상으로 보도.",
+   "figure": "13000",
+   "unit": "곳(똑닥 제휴 병·의원)",
+   "evidence_type": "주장",
+   "source_name": "메디게이트뉴스",
+   "source_type": "언론",
+   "url": "https://www.medigatenews.com/news/2151059115",
+   "location": "본문",
+   "source_date": "2022-02",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e53",
+   "item": "SW-08",
+   "summary": "검색 결과 요약: 비브로스(똑닥) 측은 국내 대표 EMR 솔루션 기업들과 정식 독점계약을 맺었다고 밝히고 이를 바탕으로 무인접수 등을 제공한다고 함. 같은 검색에서 2018년 의사랑-똑닥 연계 모바일 예약접수·대기순서 알림, 매직차트의 똑닥 연동 개발 완료 기사도 나옴.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "메디칼타임즈",
+   "source_type": "언론",
+   "url": "https://www.medicaltimes.com/Main/view.html?ID=1127168",
+   "location": "본문(검색 결과 발췌)",
+   "source_date": "",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "원문 503으로 미확인. 기사 날짜 미확인. 2018 의사랑-똑닥, 매직차트 내용은 다른 결과 문서에서 나왔을 수 있음"
+  },
+  {
+   "ref": "e54",
+   "item": "SW-08",
+   "summary": "2026-08 보도: GC메디아이 '의사랑 AI'는 음성인식 SOAP 차팅, AI 상병·처방 후보 제안 후 EMR 전송, 과거 진료 요약, 운영 지표 통계('의사랑 인사이트')를 제공하며 '기존에 사용 중인 EMR 종류와 관계없이 웹 환경에서 이용'할 수 있고 설치형 의사랑과 연동하면 하나의 흐름으로 쓸 수 있다고 소개. 재고 관리 언급은 없다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "데일리팜",
+   "source_type": "언론",
+   "url": "https://dailypharm.com/user/news/341168",
+   "location": "본문",
+   "source_date": "2026-08",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e55",
+   "item": "SW-08",
+   "summary": "검색 결과 요약: 한 보도는 기존 EMR·HIS 업체 제품(의사랑 EMR로 지목)이 청구 코드 추천, 병원 운영 지표 분석, 행정 업무와 함께 재고 관리에 대한 선제 제안을 통합한다고 서술.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "메디칼타임즈",
+   "source_type": "언론",
+   "url": "https://medicaltimes.com/Main/News/NewsView.html?ID=1166539",
+   "location": "본문(검색 결과 발췌)",
+   "source_date": "",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "원문 503으로 미확인. 이 문장이 이 URL에서 나온 것인지 검색 요약만으로 확정할 수 없음. 같은 시기 데일리팜 의사랑 AI 기사(재고 언급 없음)와 대조 필요"
+  },
+  {
+   "ref": "e56",
+   "item": "SW-08",
+   "summary": "2026-02 보도: 유비케어 '3초 ERP'(약국용)는 처방·소모량 데이터로 거래처별 의약품 주문장을 자동 생성하고, 의약품 바코드 스캔으로 거래명세서 데이터 기반 반품처 자동 탐색, 반품·검수·입고를 하나의 흐름으로 연결한다. 약가 인하 전후 신규 사용 약국이 빠르게 늘었다고 하나 수치·가격은 없다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "데일리팜",
+   "source_type": "언론",
+   "url": "https://dailypharm.com/user/news/335861",
+   "location": "본문",
+   "source_date": "2026-02",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "EMR 업체 계열의 재고·발주 제품(약국용, 의원용 아님)"
+  },
+  {
+   "ref": "e57",
+   "item": "SW-08",
+   "summary": "한국한의학연구원 논문(2010): 2010-06 한의사협회 소속 한의사 12,000명에게 메일 설문, 250명 응답 결과 한의차트 17개 제품 중 한의맥·한의사랑·동의보감 3개 제품 점유율이 70.3%. Table 1(김기왕 2009 인용)은 재고관리 기능을 한의차트 ○, 한의사랑·한방친구·한의박사·하니맨 x, ok원클릭차트·한의e차트 미상으로 표시. Table 3은 '처방전과 연동한 실시간 약재 재고 관리'를 한의맥·동의보감·한의사랑 X, 원광대·우석대 한방병원 자체 프로그램 ○로 비교.",
+   "figure": "70.3",
+   "unit": "% (상위 3개 한의차트 점유율, 2010)",
+   "evidence_type": "사실",
+   "source_name": "한국한의학연구원논문집 16(3) '효율적인 한의 처방조제지원시스템 개발'",
+   "source_type": "학술",
+   "url": "https://koreascience.kr/article/JAKO201021055566340.pdf",
+   "location": "128~129쪽, Table 1·Table 3",
+   "source_date": "2010-11",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "16년 전 자료. 최신 한의원 EMR 점유율 자료는 찾지 못함"
+  },
+  {
+   "ref": "e58",
+   "item": "SW-08",
+   "summary": "한국한의학연구원 논문(2012): 한의사 약 12,000명에게 메일 설문, 1주일간 250명 응답. 약 83%가 전자차트를 쓰며 주로 보험청구용이고, 약 46%는 진단 기능을 먼저 개선해야 한다, 약 66%는 진단 지원 전문가 시스템이 필요하다고 답함. 참고문헌에 Okchart, 한의맥, 한의사랑 웹사이트가 있다.",
+   "figure": "83",
+   "unit": "% 전자차트 사용(응답자 250명)",
+   "evidence_type": "사실",
+   "source_name": "한국한의학연구원논문집 18(2):117-122",
+   "source_type": "학술",
+   "url": "https://koreascience.kr/article/JAKO201225150621804.page?lang=en",
+   "location": "초록·참고문헌",
+   "source_date": "2012-08",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e59",
+   "item": "SW-08",
+   "summary": "2005-05 보도: 청구S/W 인증 관련 가격 할인에 63개 업체가 참여했고 이들이 '전체 청구S/W 시장의 88%'를 차지.",
+   "figure": "63",
+   "unit": "개 업체(시장 88%)",
+   "evidence_type": "사실",
+   "source_name": "데일리팜",
+   "source_type": "언론",
+   "url": "https://m.dailypharm.com/user/news/263339",
+   "location": "본문",
+   "source_date": "2005-05",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "역사 자료. 현재 청구SW·EMR 업체 수는 확인하지 못함"
+  },
+  {
+   "ref": "e60",
+   "item": "SW-08",
+   "summary": "검색 결과 요약: 미국 ModMed는 EHR 'EMA'에 통합된 재고관리 솔루션을 소개하며 조제·불출을 EHR 기록과 함께 처리한다고 함(피부과 등 전문과 EHR).",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "ModMed",
+   "source_type": "기업 자료",
+   "url": "https://www.modmed.com/?p=51712",
+   "location": "제품 페이지(검색 결과 발췌)",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "원문 열람 시 제목만 로드. 해외의 EMR 내 재고 모듈 사례"
+  }
+ ],
+ "not_found": [
+  {
+   "item": "SW-01",
+   "queries": [
+    "WMS 요금제 월 창고관리 솔루션 로트 유통기한 세트상품",
+    "국내 WMS SaaS 비교 노스노스 셀메이트 이지어드민 월 이용료",
+    "WMS 세트상품 키팅 임가공 로트 유통기한 선입선출 기능 창고관리 프로그램 중소기업",
+    "클라우드 WMS 출시 중소 화주 물류센터 월 구독형 창고관리시스템 보도"
+   ],
+   "note": "국내 WMS의 공개 요금표는 박스히어로·이카운트 외에 거의 없고(셀메이트는 동적 로딩으로 금액 미확인, 노스노스 nosnos.kr은 DNS 미해결로 열지 못함), 의료 키트(BOM) 구성·로트·유효기간을 함께 명시한 국내 WMS 제품 자료는 찾지 못함"
+  },
+  {
+   "item": "SW-04",
+   "queries": [
+    "WCS 창고제어시스템 WES 국내 업체 중소 물류센터 도입 AMR 연동 사례",
+    "WES 倉庫実行システム 中小規模 導入事例 複数メーカー ロボット 連携 月額 サブスク"
+   ],
+   "note": "국내 중소 규모 WCS 패키지 가격·도입 사례, 일본 중소 규모 WES 월 구독 요금은 확인하지 못함. Omron WCS 페이지는 403"
+  },
+  {
+   "item": "EC-05",
+   "queries": [
+    "warehouse control system WCS software cost percentage of automation project price range integration",
+    "창고관리시스템 WMS 구축 용역 입찰 사업비 원 나라장터 공고"
+   ],
+   "note": "WCS가 자동화 프로젝트에서 차지하는 비중, WCS 단독 가격 범위는 찾지 못함. 나라장터 WMS 공고는 경남로봇랜드재단 1건만 확인"
+  },
+  {
+   "item": "SW-08",
+   "queries": [
+    "한의원 전자차트 점유율 한의사랑 오케이차트 한의원 EMR 업체",
+    "의원 전자차트 EMR 오픈 API 개방 외부 서비스 연동 의사랑 이지스 닥터팔레트 API",
+    "건강보험심사평가원 청구소프트웨어 검사 업체 현황 의원 EMR 업체 수 공공데이터",
+    "의원 전자차트 약품 재고관리 기능 주사제 재고 자동 차감 EMR 매뉴얼",
+    "전자차트 재고관리 기능 약재 재고 물품관리 한의원 차트 의원 차트 매뉴얼"
+   ],
+   "note": "2010년 이후 한의원 EMR 점유율, 국내 의원 EMR 업체의 공식 Open API 문서, 현재 청구SW 인증 업체 수, 의원 EMR의 재고·물품 모듈 매뉴얼은 찾지 못함. Journal of Pharmacopuncture 2018 한의 EMR 논문(DOAJ)은 403"
+  }
+ ],
+ "tech_cards": [],
+ "players": [
+  {
+   "name": "(주)비지피웍스",
+   "country": "KR",
+   "category": "PC16",
+   "product": "박스히어로(BoxHero) 재고관리 SaaS",
+   "url": "https://www.boxhero.io/ko/pricing",
+   "medical_reference": "",
+   "api": "",
+   "note": "비즈니스 월 $24(연 결제)",
+   "evidence_refs": [
+    "e1"
+   ]
+  },
+  {
+   "name": "이카운트",
+   "country": "KR",
+   "category": "PC16",
+   "product": "이카운트 ERP(재고·WMS·Lot·BOM 메뉴, 의료기기 공급내역 보고)",
+   "url": "https://www.ecount.com/kr/",
+   "medical_reference": "의료기기 업체 대상 홍보(2021)",
+   "api": "",
+   "note": "월 4만원 사용자 무제한",
+   "evidence_refs": [
+    "e2",
+    "e3"
+   ]
+  },
+  {
+   "name": "(주)셀메이트",
+   "country": "KR",
+   "category": "PC16",
+   "product": "셀메이트 재고관리 SaaS(이커머스)",
+   "url": "https://sellmate.io/",
+   "medical_reference": "",
+   "api": "",
+   "note": "2,000여 쇼핑몰·브랜드 주장",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "name": "스페이스리버",
+   "country": "KR",
+   "category": "PC16",
+   "product": "클라우드 WMS(종량제)",
+   "url": "https://byline.network/2019/07/27-59/",
+   "medical_reference": "",
+   "api": "",
+   "note": "2019 기사 기준, 현재 상태 미확인",
+   "evidence_refs": [
+    "e5"
+   ]
+  },
+  {
+   "name": "팀프레시",
+   "country": "KR",
+   "category": "PC26",
+   "product": "신선식품 3PL(스페이스리버 WMS 도입 고객)",
+   "url": "https://byline.network/2019/07/27-59/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e5"
+   ]
+  },
+  {
+   "name": "주식회사 팀플랫(TeamPlat Inc)",
+   "country": "KR",
+   "category": "PC16",
+   "product": "메디로워크(의료기기 공급내역보고·UDI 검증 앱)",
+   "url": "https://apps.apple.com/kr/app/%EB%A9%94%EB%94%94%EB%A1%9C%EC%9B%8C%ED%81%AC-%EC%9D%98%EB%A3%8C%EA%B8%B0%EA%B8%B0-%EA%B3%B5%EA%B8%89%EB%82%B4%EC%97%AD%EB%B3%B4%EA%B3%A0-%EC%8A%A4%EB%A7%88%ED%8A%B8/id6444394535?l=ko",
+   "medical_reference": "",
+   "api": "의료기기 포털 연동",
+   "note": "",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "name": "PRIO(프리오)",
+   "country": "KR",
+   "category": "PC16",
+   "product": "SaaS형 WMS",
+   "url": "https://tilnote.io/pages/6a5661aff1a34f9f86ade1a1",
+   "medical_reference": "",
+   "api": "",
+   "note": "제공사명 미확인, 블로그 언급만",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "OpenBoxes(오픈소스 프로젝트)",
+   "country": "US",
+   "category": "PC16",
+   "product": "OpenBoxes 의료시설용 오픈소스 재고·공급망 관리, 관리형 호스팅 OpenBoxes Lift",
+   "url": "https://openboxes.com/",
+   "medical_reference": "Partners In Health 등 Sierra Leone·Lesotho·Rwanda·Liberia·미국 의료시설 사용(주장)",
+   "api": "REST API",
+   "note": "EPL-1.0, GitHub 별 940",
+   "evidence_refs": [
+    "e7",
+    "e8",
+    "e9",
+    "e10"
+   ]
+  },
+  {
+   "name": "Partners In Health",
+   "country": "US",
+   "category": "PC26",
+   "product": "OpenBoxes 최초 구상·사용 기관",
+   "url": "https://openboxes.com/",
+   "medical_reference": "자체 의료시설 공급망에 OpenBoxes 사용(6개국 또는 12개국)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e7",
+    "e9"
+   ]
+  },
+  {
+   "name": "Medline Industries",
+   "country": "US",
+   "category": "PC19",
+   "product": "의료 유통(OpenBoxes 사용 기관으로 게시)",
+   "url": "https://openboxes.com/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "name": "메디세이프코리아",
+   "country": "KR",
+   "category": "PC16",
+   "product": "메디세이프(구 플라이닥터 도메인 리다이렉트) 의약품·소모품 재고·유통기한·자동발주",
+   "url": "https://dr.medisafekorea.com/",
+   "medical_reference": "피부성형 의원·학회 도입(주장)",
+   "api": "",
+   "note": "95% 이상 의료기관 무료 이용 주장, C3:e28 연결",
+   "evidence_refs": [
+    "e11",
+    "e12"
+   ]
+  },
+  {
+   "name": "플라이닥터",
+   "country": "KR",
+   "category": "PC16",
+   "product": "병·의원 의약품 재고·유통기한 관리 B2B SaaS",
+   "url": "https://www.innoforest.co.kr/company/CP00017308",
+   "medical_reference": "메이저 네트워크 피부성형 의원(주장)",
+   "api": "",
+   "note": "2021 설립, 시리즈 A. 메디세이프와의 관계 미확인",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "MedRestock",
+   "country": "US",
+   "category": "PC16",
+   "product": "치과·메드스파·피부과·동물병원 소모품 재고 SaaS",
+   "url": "https://www.capterra.com/p/10047976/MedRestock/",
+   "medical_reference": "",
+   "api": "",
+   "note": "월 $49~",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "MedSupply",
+   "country": "",
+   "category": "PC16",
+   "product": "바코드 기반 의료 소모품 재고(로트·유효기간)",
+   "url": "https://capterra.com/medical-inventory-software/",
+   "medical_reference": "",
+   "api": "",
+   "note": "사용자당 월 $49~",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "E-MedicalManager",
+   "country": "",
+   "category": "PC16",
+   "product": "치과 지향 재고(유효기간 모니터링)",
+   "url": "https://capterra.com/medical-inventory-software/",
+   "medical_reference": "",
+   "api": "",
+   "note": "사용자당 월 $68~",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "Pabau",
+   "country": "GB",
+   "category": "PC18",
+   "product": "메드스파·클리닉 관리 소프트웨어(배치·유효기간 추적)",
+   "url": "https://pabau.com/blog/medical-spa-inventory-software/",
+   "medical_reference": "",
+   "api": "",
+   "note": "가격 표기 불일치",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "name": "Medesk",
+   "country": "GB",
+   "category": "PC18",
+   "product": "클리닉 관리 소프트웨어(재고 포함)",
+   "url": "https://www.medesk.net/en/blog/inventory-management-software-cost/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "Sortly",
+   "country": "US",
+   "category": "PC16",
+   "product": "재고관리 SaaS",
+   "url": "https://www.medesk.net/en/blog/inventory-management-software-cost/",
+   "medical_reference": "",
+   "api": "",
+   "note": "월 ~$24",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "Zoho Inventory",
+   "country": "IN",
+   "category": "PC16",
+   "product": "재고관리 SaaS",
+   "url": "https://www.medesk.net/en/blog/inventory-management-software-cost/",
+   "medical_reference": "",
+   "api": "",
+   "note": "월 ~$29",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "inFlow Inventory",
+   "country": "CA",
+   "category": "PC16",
+   "product": "재고관리 소프트웨어",
+   "url": "https://www.medesk.net/en/blog/inventory-management-software-cost/",
+   "medical_reference": "",
+   "api": "",
+   "note": "월 ~$110",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "Fishbowl Inventory",
+   "country": "US",
+   "category": "PC16",
+   "product": "재고관리 소프트웨어",
+   "url": "https://www.medesk.net/en/blog/inventory-management-software-cost/",
+   "medical_reference": "",
+   "api": "",
+   "note": "월 ~$349",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "Cin7",
+   "country": "NZ",
+   "category": "PC16",
+   "product": "재고관리 소프트웨어",
+   "url": "https://www.medesk.net/en/blog/inventory-management-software-cost/",
+   "medical_reference": "",
+   "api": "",
+   "note": "월 ~$349",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "Odoo",
+   "country": "BE",
+   "category": "PC16",
+   "product": "Odoo Inventory",
+   "url": "https://www.medesk.net/en/blog/inventory-management-software-cost/",
+   "medical_reference": "",
+   "api": "",
+   "note": "사용자당 월 ~$31",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "STAR LINE INFORMATION TECHNOLOGY ESTABLISHMENT",
+   "country": "",
+   "category": "PC16",
+   "product": "DentFlow 치과 조달·재고 앱",
+   "url": "https://mwm.ai/ko/apps/dentflow/6782683055",
+   "medical_reference": "",
+   "api": "",
+   "note": "국가 미표기",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "name": "励齿医疗",
+   "country": "CN",
+   "category": "PC19",
+   "product": "치과 소모품 공급 플랫폼 + 협력 진료소 무료 재고 SaaS",
+   "url": "https://m.tech.china.com/hea/articles/20260612/202606121892067.html",
+   "medical_reference": "협력 치과 진료소(주장)",
+   "api": "발주-재고 연동",
+   "note": "",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "name": "睿美云(纽睿科技)",
+   "country": "CN",
+   "category": "PC18",
+   "product": "医美 SaaS(CRM 중심, ERP·HIS 모듈)",
+   "url": "https://news.pedaily.cn/20230801/64452.shtml",
+   "medical_reference": "医美 기관(점유 5% 주장)",
+   "api": "기업위챗·有赞·微盟 등 연동",
+   "note": "",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "Hy-Tek Intralogistics",
+   "country": "US",
+   "category": "PC17",
+   "product": "IntraOne WES·WCS·WMS(AWS Marketplace SaaS)",
+   "url": "https://aws.amazon.com/marketplace/pp/prodview-b7gzszhn6lz2i",
+   "medical_reference": "",
+   "api": "ERP 커넥터, 정의된 API",
+   "note": "24개월 계약 모듈당 $350 게시",
+   "evidence_refs": [
+    "e20",
+    "e33",
+    "e21"
+   ]
+  },
+  {
+   "name": "Softeon",
+   "country": "US",
+   "category": "PC17",
+   "product": "Softeon WES",
+   "url": "https://www.getapp.com/all-software/a/softeon-warehouse-execution-system-wes/",
+   "medical_reference": "헬스케어 업종 대상 표기",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e34"
+   ]
+  },
+  {
+   "name": "enVista",
+   "country": "US",
+   "category": "PC17",
+   "product": "enMotion WES+(멀티에이전트 오케스트레이션)",
+   "url": "https://www.automate.org/news/envista-launches-multi-agent-orchestration-platform-enmotion-wes-plus-for-automated-warehouses/boa",
+   "medical_reference": "",
+   "api": "타사 WMS 연동",
+   "note": "",
+   "evidence_refs": [
+    "e29"
+   ]
+  },
+  {
+   "name": "LG CNS",
+   "country": "KR",
+   "category": "PC17",
+   "product": "로봇 통합운영 플랫폼(WES·WCS, RaaS)",
+   "url": "https://www.itworld.co.kr/news/307741",
+   "medical_reference": "",
+   "api": "오토스토어·AGV·AMR·분류로봇 연동",
+   "note": "",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "name": "XYZ로보틱스",
+   "country": "",
+   "category": "PC09",
+   "product": "팔레타이징·디팔레타이징·피스 피킹 로봇",
+   "url": "https://www.itworld.co.kr/news/307741",
+   "medical_reference": "",
+   "api": "",
+   "note": "국적 미기재",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "name": "니어솔루션",
+   "country": "KR",
+   "category": "PC17",
+   "product": "WES 니어솔로몬, 니어고, SDW",
+   "url": "https://www.hellot.net/mobile/article.html?no=104194",
+   "medical_reference": "",
+   "api": "클로봇·트위니·토르드라이브 협업",
+   "note": "C8 기존 기록과 동일 회사",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "name": "트위니",
+   "country": "KR",
+   "category": "PC02",
+   "product": "인트라로지스틱스 로봇(니어솔루션 협업사)",
+   "url": "https://www.hellot.net/mobile/article.html?no=104194",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "name": "토르드라이브",
+   "country": "KR",
+   "category": "PC02",
+   "product": "자율주행·인트라로지스틱스 로봇(니어솔루션 협업사)",
+   "url": "https://www.hellot.net/mobile/article.html?no=104194",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "name": "SGシステム",
+   "country": "JP",
+   "category": "PC17",
+   "product": "Biz-Logi WES",
+   "url": "https://www.logi-today.com/943228",
+   "medical_reference": "",
+   "api": "기존 WMS·기간계 유지 연동",
+   "note": "2027년도 SaaS형 예정",
+   "evidence_refs": [
+    "e24"
+   ]
+  },
+  {
+   "name": "シーネット",
+   "country": "JP",
+   "category": "PC17",
+   "product": "WES, 보이스피킹 시스템(VPS)",
+   "url": "https://www.logi-today.com/551246",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "name": "エイシン",
+   "country": "JP",
+   "category": "PC26",
+   "product": "외식 체인 3PL(シーネット WES 도입사)",
+   "url": "https://www.logi-today.com/551246",
+   "medical_reference": "",
+   "api": "",
+   "note": "종업원 108명",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "name": "YEデジタル",
+   "country": "JP",
+   "category": "PC17",
+   "product": "MMLogiStation(WES)",
+   "url": "https://www.logi-today.com/550743",
+   "medical_reference": "",
+   "api": "7개사 설비 통합 제어",
+   "note": "",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "name": "カインズ",
+   "country": "JP",
+   "category": "PC26",
+   "product": "쿠와나 센터 WES 도입(대규모)",
+   "url": "https://www.logi-today.com/550743",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "name": "ブライセン",
+   "country": "JP",
+   "category": "PC17",
+   "product": "COOOLa WES",
+   "url": "https://www.logi-today.com/620961",
+   "medical_reference": "",
+   "api": "WMS-WCS 연결",
+   "note": "",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "name": "MassRobotics",
+   "country": "US",
+   "category": "PC24",
+   "product": "AMR 상호운용 표준",
+   "url": "https://www.robotics247.com/article/massrobotics_partners_demonstrate_interoperability_standard_amr_logistics_week/the_vision_show",
+   "medical_reference": "",
+   "api": "위치·상태 공유 표준",
+   "note": "",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "name": "Open Robotics",
+   "country": "US",
+   "category": "PC17",
+   "product": "Open-RMF(오픈소스 멀티 로봇 플릿 프레임워크)",
+   "url": "https://www.robotics247.com/article/massrobotics_partners_demonstrate_interoperability_standard_amr_logistics_week/the_vision_show",
+   "medical_reference": "싱가포르 병원 첫 배치(인터뷰 언급)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "name": "Mobile Industrial Robots(MiR)",
+   "country": "DK",
+   "category": "PC02",
+   "product": "AMR, VDA 5050 어댑터",
+   "url": "https://mobile-industrial-robots.com/blog/mir-expands-with-vda5050",
+   "medical_reference": "",
+   "api": "VDA 5050",
+   "note": "",
+   "evidence_refs": [
+    "e27"
+   ]
+  },
+  {
+   "name": "MHP",
+   "country": "DE",
+   "category": "PC20",
+   "product": "VDA 5050 인증 파트너(MiR)",
+   "url": "https://mobile-industrial-robots.com/blog/mir-expands-with-vda5050",
+   "medical_reference": "",
+   "api": "VDA 5050",
+   "note": "",
+   "evidence_refs": [
+    "e27"
+   ]
+  },
+  {
+   "name": "SYNAOS",
+   "country": "DE",
+   "category": "PC17",
+   "product": "VDA 5050 인트라로지스틱스 플랫폼",
+   "url": "https://mobile-industrial-robots.com/blog/mir-expands-with-vda5050",
+   "medical_reference": "",
+   "api": "VDA 5050",
+   "note": "",
+   "evidence_refs": [
+    "e27",
+    "e28"
+   ]
+  },
+  {
+   "name": "Siemens(SIMOVE)",
+   "country": "DE",
+   "category": "PC17",
+   "product": "SIMOVE 플릿·차량 제어",
+   "url": "https://mobile-industrial-robots.com/blog/mir-expands-with-vda5050",
+   "medical_reference": "",
+   "api": "VDA 5050",
+   "note": "",
+   "evidence_refs": [
+    "e27"
+   ]
+  },
+  {
+   "name": "KINEXON",
+   "country": "DE",
+   "category": "PC17",
+   "product": "KINEXON AMR & AGV Fleet Manager",
+   "url": "https://mpi.motionminers.com/en/offerings/kinexon-amr-and-agv-fleet-manager",
+   "medical_reference": "",
+   "api": "VDA 5050",
+   "note": "연 €29,000~(검색 요약)",
+   "evidence_refs": [
+    "e27",
+    "e40"
+   ]
+  },
+  {
+   "name": "MotionMiners",
+   "country": "DE",
+   "category": "PC17",
+   "product": "MPI(Process Intelligence), KINEXON 오퍼링 게시",
+   "url": "https://mpi.motionminers.com/en/offerings/kinexon-amr-and-agv-fleet-manager",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e40"
+   ]
+  },
+  {
+   "name": "OTTO Motors",
+   "country": "CA",
+   "category": "PC02",
+   "product": "OTTO 100·600·1200·1500 AMR",
+   "url": "https://www.automate.org/robotics/news/otto-adds-vda-5050-certifications-to-support-mixed-fleet-deployments-otto-motors",
+   "medical_reference": "",
+   "api": "VDA 5050 인증",
+   "note": "",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "name": "Idealworks",
+   "country": "DE",
+   "category": "PC17",
+   "product": "VDA 5050 플릿 관리",
+   "url": "https://www.automate.org/robotics/news/otto-adds-vda-5050-certifications-to-support-mixed-fleet-deployments-otto-motors",
+   "medical_reference": "",
+   "api": "VDA 5050",
+   "note": "",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "name": "NAiSE",
+   "country": "DE",
+   "category": "PC17",
+   "product": "VDA 5050 인트라로지스틱스 소프트웨어",
+   "url": "https://www.automate.org/robotics/news/otto-adds-vda-5050-certifications-to-support-mixed-fleet-deployments-otto-motors",
+   "medical_reference": "",
+   "api": "VDA 5050",
+   "note": "",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "name": "3Laws",
+   "country": "US",
+   "category": "PC17",
+   "product": "로봇 안전 소프트웨어",
+   "url": "https://www.robotics247.com/article/case-study-developing-a-sales-strategy-with-an-amr-roi-model",
+   "medical_reference": "",
+   "api": "",
+   "note": "AMR당 연 $3,500 ROI 모델",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "name": "OMRON",
+   "country": "JP",
+   "category": "PC17",
+   "product": "FLOW Core Fleet Manager 라이선스(1년·3년)",
+   "url": "https://robotics.omron.com/?p=7605",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e42"
+   ]
+  },
+  {
+   "name": "Locus Robotics",
+   "country": "US",
+   "category": "PC02",
+   "product": "AMR(플릿 SW를 RaaS 요금에 포함)",
+   "url": "https://robotomated.com/learn/warehouse/amr-fleet-management-software",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e41"
+   ]
+  },
+  {
+   "name": "Made4net",
+   "country": "US",
+   "category": "PC16",
+   "product": "WMS(예산 가이드)",
+   "url": "https://made4net.com/knowledge-center/how-much-does-wms-software-cost-budget-guide/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "name": "SKU Nexus",
+   "country": "US",
+   "category": "PC16",
+   "product": "WMS·OMS",
+   "url": "https://www.skunexus.com/blog/wms-saas-pricing-breakdown",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e38"
+   ]
+  },
+  {
+   "name": "ロジザード",
+   "country": "JP",
+   "category": "PC16",
+   "product": "ロジザードZERO 클라우드 WMS",
+   "url": "https://saas.imitsu.jp/cate-wms/service/3334/price",
+   "medical_reference": "",
+   "api": "",
+   "note": "표준 90,000엔/5유저(게재값)",
+   "evidence_refs": [
+    "e36"
+   ]
+  },
+  {
+   "name": "クラウドトーマス",
+   "country": "JP",
+   "category": "PC16",
+   "product": "클라우드 WMS 월 90,000엔~",
+   "url": "https://boxil.jp/mag/a9538/",
+   "medical_reference": "",
+   "api": "",
+   "note": "제품명 기준, 제공사명 미확인",
+   "evidence_refs": [
+    "e35"
+   ]
+  },
+  {
+   "name": "SLIMS",
+   "country": "JP",
+   "category": "PC16",
+   "product": "WMS 월 150,000엔~",
+   "url": "https://boxil.jp/mag/a9538/",
+   "medical_reference": "",
+   "api": "",
+   "note": "제품명 기준, 제공사명 미확인",
+   "evidence_refs": [
+    "e35"
+   ]
+  },
+  {
+   "name": "W3 mimosa",
+   "country": "JP",
+   "category": "PC16",
+   "product": "클라우드 WMS 초기 200,000엔·월 37,500엔~",
+   "url": "https://boxil.jp/mag/a9538/",
+   "medical_reference": "",
+   "api": "",
+   "note": "제품명 기준, 제공사명 미확인",
+   "evidence_refs": [
+    "e35"
+   ]
+  },
+  {
+   "name": "Air Logi",
+   "country": "JP",
+   "category": "PC16",
+   "product": "클라우드 WMS 월 10,000엔~",
+   "url": "https://boxil.jp/mag/a9538/",
+   "medical_reference": "",
+   "api": "",
+   "note": "제품명 기준, 제공사명 미확인",
+   "evidence_refs": [
+    "e35"
+   ]
+  },
+  {
+   "name": "AnyLogi",
+   "country": "JP",
+   "category": "PC16",
+   "product": "클라우드 WMS 월 25,000엔",
+   "url": "https://boxil.jp/mag/a9538/",
+   "medical_reference": "",
+   "api": "",
+   "note": "제품명 기준, 제공사명 미확인",
+   "evidence_refs": [
+    "e35"
+   ]
+  },
+  {
+   "name": "mylogi",
+   "country": "JP",
+   "category": "PC16",
+   "product": "클라우드 WMS 월 15,000엔",
+   "url": "https://boxil.jp/mag/a9538/",
+   "medical_reference": "",
+   "api": "",
+   "note": "제품명 기준, 제공사명 미확인",
+   "evidence_refs": [
+    "e35"
+   ]
+  },
+  {
+   "name": "logiec",
+   "country": "JP",
+   "category": "PC16",
+   "product": "클라우드 WMS 월 10,000엔(종량)",
+   "url": "https://boxil.jp/mag/a9538/",
+   "medical_reference": "",
+   "api": "",
+   "note": "제품명 기준, 제공사명 미확인",
+   "evidence_refs": [
+    "e35"
+   ]
+  },
+  {
+   "name": "GoQSystem",
+   "country": "JP",
+   "category": "PC16",
+   "product": "수주·재고·출하 관리 월 15,000~64,800엔",
+   "url": "https://boxil.jp/mag/a9538/",
+   "medical_reference": "",
+   "api": "",
+   "note": "제품명 기준, 제공사명 미확인",
+   "evidence_refs": [
+    "e35"
+   ]
+  },
+  {
+   "name": "ShipHub",
+   "country": "JP",
+   "category": "PC16",
+   "product": "WMS 월 63,500엔~",
+   "url": "https://boxil.jp/mag/a9538/",
+   "medical_reference": "",
+   "api": "",
+   "note": "제품명 기준, 제공사명 미확인",
+   "evidence_refs": [
+    "e35"
+   ]
+  },
+  {
+   "name": "タナヨミ",
+   "country": "JP",
+   "category": "PC16",
+   "product": "WMS 월 10,000엔~",
+   "url": "https://boxil.jp/mag/a9538/",
+   "medical_reference": "",
+   "api": "",
+   "note": "제품명 기준, 제공사명 미확인",
+   "evidence_refs": [
+    "e35"
+   ]
+  },
+  {
+   "name": "ONEsLOGI",
+   "country": "JP",
+   "category": "PC16",
+   "product": "ONEsLOGI/WMS(초기 50만 엔~·월 7만 엔~ 게재)",
+   "url": "https://saas.imitsu.jp/cate-wms/service/3334/price",
+   "medical_reference": "",
+   "api": "",
+   "note": "제공사명 미확인",
+   "evidence_refs": [
+    "e36"
+   ]
+  },
+  {
+   "name": "(재)경남로봇랜드재단",
+   "country": "KR",
+   "category": "PC24",
+   "product": "물류 로봇 관리 통합 SW(WMS 및 관제) 개발 용역 발주",
+   "url": "https://www.sankun.com/bid-info/6HQ-1d8R-cJhg4TLOvMZ3rmBjbkr7zda2eMTsc0Z90M",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e43"
+   ]
+  },
+  {
+   "name": "(주)아세테크",
+   "country": "KR",
+   "category": "PC20",
+   "product": "경남로봇랜드재단 WMS·관제 개발 용역 낙찰자",
+   "url": "https://www.sankun.com/bid-info/6HQ-1d8R-cJhg4TLOvMZ3rmBjbkr7zda2eMTsc0Z90M",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e43"
+   ]
+  },
+  {
+   "name": "GC메디아이(구 유비케어)",
+   "country": "KR",
+   "category": "PC18",
+   "product": "의사랑 EMR(설치형), 의사랑 AI(웹), 3초 ERP(약국)",
+   "url": "https://news.bizwatch.co.kr/article/healthcare/2026/04/14/0028",
+   "medical_reference": "의원급 EMR 1위(약 2만6000처 주장, 설문 사용률 38.6%)",
+   "api": "의사랑 AI는 타사 EMR 환경에서 웹으로 사용, 똑닥 연계(2018 보도), 실손24 미참여 업체로 보도(2025-10)",
+   "note": "",
+   "evidence_refs": [
+    "e44",
+    "e45",
+    "e46",
+    "e47",
+    "e51",
+    "e54",
+    "e55",
+    "e56"
+   ]
+  },
+  {
+   "name": "이지스헬스케어",
+   "country": "KR",
+   "category": "PC18",
+   "product": "이지스 전자차트, 닉스펜, 펜차트",
+   "url": "https://news.bizwatch.co.kr/article/healthcare/2026/04/14/0028",
+   "medical_reference": "의원급 EMR 2위(주장), 설문 사용률 13.4%+5.6%",
+   "api": "",
+   "note": "2024 포인트닉스 합병",
+   "evidence_refs": [
+    "e44",
+    "e45",
+    "e46"
+   ]
+  },
+  {
+   "name": "포인트닉스",
+   "country": "KR",
+   "category": "PC18",
+   "product": "의원 EMR(닉스펜 계열, 2024 이지스헬스케어에 합병)",
+   "url": "https://www.medigatenews.com/news/646440763",
+   "medical_reference": "2021 업체 공개 3000곳",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e46",
+    "e45"
+   ]
+  },
+  {
+   "name": "비트컴퓨터",
+   "country": "KR",
+   "category": "PC18",
+   "product": "비트플러스(의원 클라우드), 비트U차트, 클레머(병원급)",
+   "url": "https://news.bizwatch.co.kr/article/healthcare/2026/04/14/0028",
+   "medical_reference": "병원급 HIS 1위 주장, 의원 설문 사용률 10.7%",
+   "api": "실손24 미참여 업체로 보도(2025-10)",
+   "note": "",
+   "evidence_refs": [
+    "e44",
+    "e45",
+    "e46",
+    "e47",
+    "e51"
+   ]
+  },
+  {
+   "name": "전능아이티",
+   "country": "KR",
+   "category": "PC18",
+   "product": "스마트닥터 EMR",
+   "url": "https://medigatenews.com/news/644690154",
+   "medical_reference": "설문 사용률 5.7%",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e44"
+   ]
+  },
+  {
+   "name": "위버케어(구 메디블록)",
+   "country": "KR",
+   "category": "PC18",
+   "product": "닥터팔레트 웹 기반 클라우드 EMR",
+   "url": "https://www.medigatenews.com/news/1223622208",
+   "medical_reference": "의원 150여곳(2025-01 주장), 설문 사용률 1.0%",
+   "api": "네이버 예약·카카오톡 사전문진 연동",
+   "note": "",
+   "evidence_refs": [
+    "e44",
+    "e48",
+    "e49",
+    "e47"
+   ]
+  },
+  {
+   "name": "TNH",
+   "country": "KR",
+   "category": "PC18",
+   "product": "메디C·베가스CRM",
+   "url": "https://medigatenews.com/news/644690154",
+   "medical_reference": "설문 사용률 9.0%",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e44"
+   ]
+  },
+  {
+   "name": "세나클(세나클소프트)",
+   "country": "KR",
+   "category": "PC18",
+   "product": "오름차트 클라우드 EMR(2025 네이버 인수)",
+   "url": "https://www.venturesquare.net/1099701/",
+   "medical_reference": "네이버 부속의원 도입(2026), 설문 사용률 1.4%",
+   "api": "네이버 예약·네이버웍스 연동",
+   "note": "",
+   "evidence_refs": [
+    "e44",
+    "e50",
+    "e46"
+   ]
+  },
+  {
+   "name": "네이버",
+   "country": "KR",
+   "category": "PC18",
+   "product": "세나클 인수(2025), 부속의원 오름차트 도입",
+   "url": "https://www.venturesquare.net/1099701/",
+   "medical_reference": "네이버 부속의원(5개 진료과)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e50"
+   ]
+  },
+  {
+   "name": "네오소프트뱅크",
+   "country": "KR",
+   "category": "PC18",
+   "product": "센스 EMR",
+   "url": "https://medigatenews.com/news/644690154",
+   "medical_reference": "인지도 11.2%",
+   "api": "",
+   "note": "2021 기사 '네오소프트'(2000곳)와 동일 회사 여부 미확인",
+   "evidence_refs": [
+    "e44",
+    "e46"
+   ]
+  },
+  {
+   "name": "씨젠의료재단",
+   "country": "KR",
+   "category": "PC18",
+   "product": "씨차트",
+   "url": "https://medigatenews.com/news/644690154",
+   "medical_reference": "설문 사용률 0.8%",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e44"
+   ]
+  },
+  {
+   "name": "에이치디정션",
+   "country": "KR",
+   "category": "PC18",
+   "product": "트루닥 클라우드 EMR",
+   "url": "https://medigatenews.com/news/644690154",
+   "medical_reference": "설문 사용률 0.5%",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e44",
+    "e47"
+   ]
+  },
+  {
+   "name": "다솜메디케어",
+   "country": "KR",
+   "category": "PC18",
+   "product": "차트매니저플러스",
+   "url": "https://medigatenews.com/news/644690154",
+   "medical_reference": "인지도 4.5%",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e44"
+   ]
+  },
+  {
+   "name": "헥톤프로젝트",
+   "country": "KR",
+   "category": "PC18",
+   "product": "닥터스 EMR, 병원 키오스크(운용리스 36개월)",
+   "url": "https://www.medigatenews.com/news/2151059115",
+   "medical_reference": "",
+   "api": "똑닥 연동(2022), 실손24 미참여 업체로 보도(2025-10)",
+   "note": "",
+   "evidence_refs": [
+    "e52",
+    "e51"
+   ]
+  },
+  {
+   "name": "비브로스",
+   "country": "KR",
+   "category": "PC18",
+   "product": "똑닥(진료 예약·접수 앱)",
+   "url": "https://www.medigatenews.com/news/2151059115",
+   "medical_reference": "제휴 병·의원 1만3000여곳(2022 보도)",
+   "api": "EMR 업체와 독점계약 주장(검색 요약)",
+   "note": "",
+   "evidence_refs": [
+    "e52",
+    "e53"
+   ]
+  },
+  {
+   "name": "셀바스AI",
+   "country": "KR",
+   "category": "PC18",
+   "product": "셀바스 메디보이스(음성 기록)",
+   "url": "https://brunch.co.kr/@kid008/1420",
+   "medical_reference": "",
+   "api": "EMR DB 연동 없이 커서 위치 입력 방식",
+   "note": "",
+   "evidence_refs": [
+    "e47"
+   ]
+  },
+  {
+   "name": "퍼즐에이아이",
+   "country": "KR",
+   "category": "PC18",
+   "product": "젠노트·퍼즐젠(의료 음성 AI)",
+   "url": "https://brunch.co.kr/@kid008/1420",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e47"
+   ]
+  },
+  {
+   "name": "이지케어텍",
+   "country": "KR",
+   "category": "PC18",
+   "product": "베스트케어 2.0(구축형), 엣지앤넥스트(클라우드)",
+   "url": "https://brunch.co.kr/@kid008/1420",
+   "medical_reference": "",
+   "api": "",
+   "note": "C8 기존 기록과 동일 회사",
+   "evidence_refs": [
+    "e47"
+   ]
+  },
+  {
+   "name": "금융위원회",
+   "country": "KR",
+   "category": "PC24",
+   "product": "실손보험 청구 전산화(실손24) 참여 현황 공개",
+   "url": "https://news.mtn.co.kr/news-detail/2025102414454476426",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e51"
+   ]
+  },
+  {
+   "name": "ModMed",
+   "country": "US",
+   "category": "PC18",
+   "product": "EMA EHR 통합 재고관리",
+   "url": "https://www.modmed.com/?p=51712",
+   "medical_reference": "",
+   "api": "EHR 내 재고 모듈",
+   "note": "",
+   "evidence_refs": [
+    "e60"
+   ]
+  },
+  {
+   "name": "한국한의학연구원",
+   "country": "KR",
+   "category": "PC22",
+   "product": "한의 전자차트·처방조제지원시스템 연구",
+   "url": "https://koreascience.kr/article/JAKO201021055566340.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e57",
+    "e58"
+   ]
+  },
+  {
+   "name": "한의맥",
+   "country": "KR",
+   "category": "PC18",
+   "product": "한의원 전자차트(2010 논문 비교 대상)",
+   "url": "https://koreascience.kr/article/JAKO201021055566340.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "제품명 기준, 제공사·현재 판매 여부 미확인",
+   "evidence_refs": [
+    "e57"
+   ]
+  },
+  {
+   "name": "동의보감(한의차트)",
+   "country": "KR",
+   "category": "PC18",
+   "product": "한의원 전자차트(2010 논문 비교 대상)",
+   "url": "https://koreascience.kr/article/JAKO201021055566340.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "제품명 기준, 제공사·현재 판매 여부 미확인",
+   "evidence_refs": [
+    "e57"
+   ]
+  },
+  {
+   "name": "한의사랑",
+   "country": "KR",
+   "category": "PC18",
+   "product": "한의원 전자차트(2010 논문 비교 대상)",
+   "url": "https://koreascience.kr/article/JAKO201021055566340.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "제품명 기준, 제공사·현재 판매 여부 미확인",
+   "evidence_refs": [
+    "e57"
+   ]
+  },
+  {
+   "name": "ok원클릭차트(Okchart)",
+   "country": "KR",
+   "category": "PC18",
+   "product": "한의원 전자차트(2010 논문 비교 대상)",
+   "url": "https://koreascience.kr/article/JAKO201021055566340.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "제품명 기준, 제공사·현재 판매 여부 미확인",
+   "evidence_refs": [
+    "e57"
+   ]
+  },
+  {
+   "name": "한의차트",
+   "country": "KR",
+   "category": "PC18",
+   "product": "한의원 전자차트(2010 논문 비교 대상)",
+   "url": "https://koreascience.kr/article/JAKO201021055566340.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "제품명 기준, 제공사·현재 판매 여부 미확인",
+   "evidence_refs": [
+    "e57"
+   ]
+  },
+  {
+   "name": "한방친구",
+   "country": "KR",
+   "category": "PC18",
+   "product": "한의원 전자차트(2010 논문 비교 대상)",
+   "url": "https://koreascience.kr/article/JAKO201021055566340.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "제품명 기준, 제공사·현재 판매 여부 미확인",
+   "evidence_refs": [
+    "e57"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "SW-02",
+   "where": "Partners In Health 의료시설(여러 국가)",
+   "what": "OpenBoxes 공급망·재고 관리",
+   "period": "~",
+   "status": "운영 중",
+   "detail": "PIH 사례는 본문 '6개국 수십 개 시설', 제목 '12개국'으로 표기가 다름. GitHub는 Sierra Leone, Lesotho, Rwanda, Liberia, 미국 의료시설 사용을 적음",
+   "evidence_refs": [
+    "e7",
+    "e9"
+   ]
+  },
+  {
+   "item": "SW-02",
+   "where": "피부성형 의원·관련 학회(국내)",
+   "what": "플라이닥터(현 메디세이프 도메인) 의약품 재고·유통기한 SaaS",
+   "period": "2021~",
+   "status": "불명",
+   "detail": "도입처 수 미공개, '메이저 네트워크 피부성형 의원' 도입 주장. 메디세이프 페이지는 95% 이상 무료 이용 주장",
+   "evidence_refs": [
+    "e12",
+    "e11"
+   ]
+  },
+  {
+   "item": "SW-01",
+   "where": "팀프레시(신선식품 3PL, 국내)",
+   "what": "스페이스리버 클라우드 WMS(커스터마이징)",
+   "period": "2019 이전~",
+   "status": "불명",
+   "detail": "2019 기사 시점 도입 고객으로 언급",
+   "evidence_refs": [
+    "e5"
+   ]
+  },
+  {
+   "item": "SW-04",
+   "where": "기존 주유소 부지(약 50평), 국내",
+   "what": "LG CNS 로봇 통합운영 플랫폼 기반 도심형 물류센터(MFC) PoC, 이음5G",
+   "period": "2023~",
+   "status": "불명",
+   "detail": "PoC 진행 중이라고 2023-09 보도",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "item": "SW-04",
+   "where": "국내 물류센터(이름 비공개)",
+   "what": "니어솔루션 니어고",
+   "period": "~2025",
+   "status": "불명",
+   "detail": "20명이 하루 600건 처리하던 센터에서 2명이 200건 처리(회사 주장)",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "item": "SW-04",
+   "where": "에이신(후쿠오카, 3PL, 종업원 108명)",
+   "what": "シーネット WES + 보이스피킹, 이후 소터 로봇 연동 자체 개발",
+   "period": "2021-02~",
+   "status": "불명",
+   "detail": "생산성 2할 향상 주장, 접속 가능 기기가 적어 범용성 부족이 과제(2023-06 기사 시점)",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "item": "SW-04",
+   "where": "カインズ 쿠와나 센터(일본)",
+   "what": "YEデジタル MMLogiStation WES로 7개사 자동화 설비 통합 제어",
+   "period": "",
+   "status": "불명",
+   "detail": "대규모 시설, 검색 요약",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "item": "SW-04",
+   "where": "싱가포르 병원",
+   "what": "Open-RMF 첫 배치",
+   "period": "",
+   "status": "불명",
+   "detail": "MassRobotics 측은 다른 회사가 그대로 채택할 수 없었다고, Open Robotics는 첫 배치일 뿐이라고 언급(2022-10)",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "item": "EC-05",
+   "where": "미국 공장(약 65,000 sq ft, 이름 비공개)",
+   "what": "AMR 100대 이상 2교대 운용, 안전 소프트웨어 ROI 모델",
+   "period": "~2026",
+   "status": "불명",
+   "detail": "SW 비용 AMR당 연 $3,500 가정",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "item": "EC-05",
+   "where": "(재)경남로봇랜드재단(한국)",
+   "what": "물류 로봇 관리 통합 SW(WMS 및 관제시스템) 개발 용역",
+   "period": "2025-12 낙찰~",
+   "status": "불명",
+   "detail": "추정가격 1,090,909,091원, 배정예산 12억원, 3개사 참가, 낙찰자 (주)아세테크",
+   "evidence_refs": [
+    "e43"
+   ]
+  },
+  {
+   "item": "SW-08",
+   "where": "네이버 부속의원(5개 진료과)",
+   "what": "세나클 오름차트 클라우드 EMR",
+   "period": "2026~",
+   "status": "운영 중",
+   "detail": "네이버 예약·네이버웍스 연동, 협진·의뢰 지원",
+   "evidence_refs": [
+    "e50"
+   ]
+  },
+  {
+   "item": "SW-08",
+   "where": "국내 의원 150여곳",
+   "what": "위버케어 닥터팔레트 클라우드 EMR",
+   "period": "~2025-01",
+   "status": "운영 중",
+   "detail": "네이버 예약·카카오톡 사전문진 연동(회사 주장 사용처 수)",
+   "evidence_refs": [
+    "e48"
+   ]
+  },
+  {
+   "item": "SW-08",
+   "where": "의원·약국 96,719곳 대상(한국)",
+   "what": "실손보험 청구 전산화(실손24) EMR 연계",
+   "period": "2025-10-25 전국 확대~",
+   "status": "운영 중",
+   "detail": "2025-10-21 기준 의원·약국 참여 6.9%, 미참여 주요 EMR 업체 20여 개(유비케어·헥톤프로젝트·비트컴퓨터 명시), 건당 수수료 요구 사례 보도",
+   "evidence_refs": [
+    "e51"
+   ]
+  }
+ ],
+ "collection_notes": [
+  "WebSearch 24회(예산 24회) 모두 사용. 나머지는 WebFetch로 원문 확인.",
+  "OpenBoxes: PIH 사례 페이지 본문(6개국)과 제목(12개국)이 다르고, GitHub 릴리스 목록에 연도 표기가 없어 2026년으로 추정함. 버전은 아직 1.0 미만(0.9.9).",
+  "flydoctor.kr → dr.flydoc.kr → dr.medisafekorea.com(메디세이프코리아)로 리다이렉트됨. 사명 변경·인수·서비스 통합 중 무엇인지 확인하지 못함(C3:e28 플라이닥터 기록과 연결).",
+  "국내 WMS 공개 요금: 박스히어로(월 $24), 이카운트(월 4만원)만 원문으로 확인. 셀메이트 요금표는 동적 로딩, 노스노스(nosnos.kr)는 DNS 미해결로 열지 못함. 국내 WMS 중 의료 키트(BOM 세트 구성)+로트+유효기간을 한꺼번에 명시한 제품 자료는 찾지 못함. 세트상품→낱개 SKU 치환은 이커머스 WMS(스페이스리버, 셀메이트 후기)에서 보임.",
+  "EMR 점유 자료가 기준별로 다름: 언론 설문 사용률(2025, 의사 1,004명: 의사랑 38.6%), 업체 공개 고객 수(2021: 유비케어 1만5000곳), 2026 GC메디아이 '약 2만6000처'(병원·약국 포함). 기관 수 기준 공식 점유율 통계는 찾지 못함.",
+  "한의원 EMR 점유율은 2010년 한국한의학연구원 논문(한의맥·한의사랑·동의보감 3개 70.3%)이 찾은 최신 수치임. 현재 한의 EMR 제품·공급사 구도는 미확인.",
+  "국내 의원 EMR의 공식 Open API·개발자 문서는 찾지 못함. 보이는 연동 형태: 제휴 연동(똑닥-의사랑, 닥터스-똑닥, 닥터팔레트-네이버 예약), 웹 브라우저 동작(의사랑 AI), DB 연동 없이 커서 위치 입력(셀바스AI), 실손24 연계 미참여·건당 수수료 요구 보도. 2021 기사에는 회사 간 EMR 호환이 안 된다는 업계 발언이 있음.",
+  "EMR 재고 모듈: 2010 논문 표에서 한의사랑은 재고관리 x, 한의차트는 ○. 현재 의원 EMR 재고·물품 모듈은 매뉴얼 수준 자료 미확인. 메디칼타임즈 기사(의사랑의 재고 관리 선제 제안)는 원문 503이라 미확인이고, 데일리팜 의사랑 AI 기사(2026-08)에는 재고 언급이 없음. 유비케어 계열 재고·발주 제품은 약국용 '3초 ERP'.",
+  "C1:e61(NIMS 연계보고는 EMR·청구SW 경유)과 SW-08은 같이 볼 수 있음. 마약류 보고가 EMR에 들어가 있는 구조.",
+  "경남로봇랜드재단 입찰: 검색 요약은 낙찰률 109.91%로 나왔으나 열람한 페이지는 자리표시자만 보여 수치 확인 불가.",
+  "IntraOne(AWS Marketplace) 모듈당 $350/24개월은 단위(사용자당 여부)가 표에 없음. GetApp의 Softeon '150000'도 통화·기간 미표기.",
+  "플릿 SW 가격 출처(robotomated)는 410 Gone, Capterra·DOAJ·Omron WCS는 403, 메디칼타임즈는 503으로 원문 확인 실패.",
+  "일본 BOXIL 기사 안에서 클라우드 WMS 월액 범위가 '1만~15만 엔'과 '수천~수만 엔'으로 두 번 다르게 적혀 있음.",
+  "중국 측: 치과 소모품 유통사(励齿医疗)가 재고 SaaS를 무료 번들하는 모델, 医美 SaaS(睿美云) 연 구독 모델이 보임. 가격 수치는 '매년 수만 위안'이라는 홍보 문장뿐.",
+  "추가로 훑을 만한 출처: 보험개발원·금융위 실손24 참여 EMR 업체 목록, 심평원 청구SW 인증 현황(공공데이터), 대한한의사협회·한의학연구원 한의 EMR 실태조사, Open-RMF 병원 배치 사례(싱가포르 CHART 등), 국내 VDA 5050 채택 현황, 나라장터 'WMS'·'관제시스템' 용역 공고 전수.",
+  "새 조사 질문 후보: 의원 EMR 업체별 외부 연동 정책(제휴 조건·수수료), 국내 의료기기 유통 WMS의 UDI PI(로트·유효기간) 판독 지원 현황."
+ ]
+}

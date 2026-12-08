@@ -1,0 +1,1742 @@
+{
+ "batch": "D8",
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "EC-09",
+   "summary": "한국인공지능·소프트웨어산업협회(구 한국소프트웨어산업협회)가 2025-12-19 공표한 '2026년 적용 SW기술자 평균임금'(2025년 SW기술자 임금실태조사, 통계승인 제375001호)의 직무별 일평균임금. IT기획자 578,206, IT컨설턴트 522,340, 업무분석가 475,154, 데이터분석가 414,600, IT PM 492,039, IT아키텍트 541,621, UI/UX기획·개발자 336,666, UI/UX디자이너 251,671, 응용SW개발자 378,250, 시스템SW개발자(임베디드SW개발자 포함) 284,888, 정보시스템운용자 519,469, IT지원기술자 252,196, IT마케터 575,293, IT품질관리자 538,638, IT테스터 197,714, IT감리 572,934, 정보보안전문가 507,887원.",
+   "figure": "응용SW개발자 378,250 / 시스템SW개발자 284,888 / IT PM 492,039 / IT아키텍트 541,621 (월평균 각각 7,754,124 / 5,840,196 / 10,086,804 / 11,103,230)",
+   "unit": "원/일(일평균임금), 원/월(월평균임금), 2026-01-01~12-31 적용",
+   "evidence_type": "사실",
+   "source_name": "한국인공지능·소프트웨어산업협회 '2026년 적용 SW기술자 평균임금 공표(조사년도 2025년)'",
+   "source_type": "공공·법령",
+   "url": "https://www.sw.or.kr/site/sw/ex/board/View.do?cbIdx=304&bcIdx=64717",
+   "location": "게시물 본문 표 및 첨부 xlsx '결과' 시트",
+   "source_date": "2025-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "시간평균임금도 함께 공표(예: 응용SW개발자 47,281원/시간). 공표 주체명이 '한국인공지능·소프트웨어산업협회장'으로 바뀌어 있음"
+  },
+  {
+   "ref": "e2",
+   "item": "EC-09",
+   "summary": "같은 공표의 산정 기준: 평균임금은 기본급·제수당·상여금·퇴직급여충당금·법인부담금(4대보험)을 모두 포함하고, 일평균=월평균÷2025년 평균근무일수 20.5일, 시간평균=일평균÷8시간으로 산정하며 전년 대비 4.7% 증가. 소프트웨어진흥법 제46조 4항의 'SW기술자 인건비 기준'을 가리키며 수·발주자 자율 협의로 유연하게 적용할 수 있다고 적는다. 사분위 시트의 25/75 백분위 일임금은 응용SW개발자 216,132~492,325원, 시스템SW개발자 199,695~349,228원, IT PM 348,998~629,825원.",
+   "figure": "20.5 / 8 / 4.7 / 216,132~492,325",
+   "unit": "일(월평균 근무일수) / 시간 / %(전년 대비) / 원/일(응용SW개발자 25~75 백분위)",
+   "evidence_type": "사실",
+   "source_name": "한국인공지능·소프트웨어산업협회 공표 첨부 엑셀",
+   "source_type": "공공·법령",
+   "url": "https://www.sw.or.kr/common/board/Download.do?bcIdx=64717&cbIdx=304&streFileNm=d8ad6f91-ecac-44c5-8a31-d2783488856d.xlsx",
+   "location": "'결과' 시트 하단 유의사항, '사분위값' 시트",
+   "source_date": "2025-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e3",
+   "item": "EC-09",
+   "summary": "협회 'SW기술자 임금실태조사' 결과 게시판에는 2019-12(2020년 적용)부터 매년 12월 전후 공표 기록이 있고 최신 글은 2025-12-19 '2026년 적용(조사년도 2025년)'이다. 조사 안내 페이지는 조사시기 매년 9~10월, 공표 매년 12월, 조사대상 SW사업자 신고 업체·협회 정회원사(상시종업원 기준), 명칭이 'SW기술자 노임대가'에서 'SW기술자 평균임금'으로 바뀌었다고 적는다.",
+   "figure": "2025-12-19 / 2024-12-03 / 2023-12-19 / 2022-01-10",
+   "unit": "공표일(2026/2025/2024/2022년 적용)",
+   "evidence_type": "사실",
+   "source_name": "한국인공지능·소프트웨어산업협회 조사결과 게시판",
+   "source_type": "공공·법령",
+   "url": "https://www.sw.or.kr/site/sw/ex/board/List.do?cbIdx=304",
+   "location": "게시판 목록 1쪽; 조사 안내 페이지(/site/sw/01/10105000000002017070309.jsp)",
+   "source_date": "2026-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "2026-12-08 열람 시점에 '2027년 적용' 공표 글은 아직 없음"
+  },
+  {
+   "ref": "e4",
+   "item": "EC-09",
+   "summary": "한국엔지니어링협회 '2024년도 엔지니어링업체 임금실태조사 보고서'(2024-12, 공표적용일 2025-01-01)는 표본 886개사 중 854개사로 추정한 기술등급별 1인 1일 평균임금을 기술사 454,597, 특급기술자 362,173, 고급기술자 308,723, 중급기술자 283,505, 초급기술자 230,315, 고급숙련기술자 290,805, 중급숙련기술자 248,430, 초급숙련기술자 200,589원(8등급 단순평균 297,392원, 전년 대비 3.3%)으로 적는다. 월평균 근무일수는 20.5일(246일÷12개월), 유급휴일 급여 포함.",
+   "figure": "454,597 / 362,173 / 308,723 / 283,505 / 230,315 / 297,392 / 3.3",
+   "unit": "원/일(기술사/특급/고급/중급/초급/전체 평균, 2025-01-01 적용) / %",
+   "evidence_type": "사실",
+   "source_name": "한국엔지니어링협회 '2024년도 엔지니어링업체 임금실태조사 보고서'(승인번호 제372001호)",
+   "source_type": "공공·법령",
+   "url": "https://files-scs.pstatic.net/2024/12/29/9GpBFI2aQ5/3. 2024년도 엔지니어링업체 임금실태조사 보고서.pdf",
+   "location": "Ⅳ-1 전반적인 동향, 표2 전체 임금현황(13쪽), 표4(16쪽)",
+   "source_date": "2024-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "협회 사이트(kenca.or.kr)는 503 응답으로 열지 못해 외부 재게시 PDF를 열었다. 2026년 적용(2025년 조사) 원문 보고서는 열지 못함"
+  },
+  {
+   "ref": "e5",
+   "item": "EC-09",
+   "summary": "같은 보고서의 기술부문별 1일 평균임금: 기계·설비부문 기술사 470,112·특급 391,791·고급 327,056·중급 281,925·초급 247,713원, 전기부문 기술사 451,475·특급 350,252·고급 300,034·중급 283,992·초급 238,294원, 정보통신부문 기술사 450,075·특급 330,713·고급 301,470·중급 272,298·초급 234,973원.",
+   "figure": "기계·설비 특급 391,791 / 전기 특급 350,252 / 정보통신 특급 330,713",
+   "unit": "원/일(2025-01-01 적용)",
+   "evidence_type": "사실",
+   "source_name": "한국엔지니어링협회 '2024년도 엔지니어링업체 임금실태조사 보고서'",
+   "source_type": "공공·법령",
+   "url": "https://files-scs.pstatic.net/2024/12/29/9GpBFI2aQ5/3. 2024년도 엔지니어링업체 임금실태조사 보고서.pdf",
+   "location": "Ⅳ-2 기술부문별 결과(가 기계·설비, 나 전기, 다 정보통신), 17~20쪽",
+   "source_date": "2024-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "앞 근거와 같은 PDF"
+  },
+  {
+   "ref": "e6",
+   "item": "EC-09",
+   "summary": "같은 보고서 부록에 실린 '엔지니어링사업대가의 기준'은 실비정액가산방식에서 제경비를 직접인건비의 110~120%, 기술료를 (직접인건비+제경비)의 20~40%로 계산하고, 산정이 어려운 경우 국내 출장여비는 비상주 직접인건비의 10%, 주재비는 상주 직접인건비의 30%로 한다고 적는다. 직접인건비 노임단가는 한국엔지니어링협회가 통계법에 따라 조사·공표한 임금실태조사보고서를 따른다(제7조).",
+   "figure": "110~120 / 20~40 / 10 / 30",
+   "unit": "%(제경비, 직접인건비 대비) / %(기술료) / %(출장여비) / %(주재비)",
+   "evidence_type": "사실",
+   "source_name": "엔지니어링사업대가의 기준(보고서 부록1 재수록)",
+   "source_type": "공공·법령",
+   "url": "https://files-scs.pstatic.net/2024/12/29/9GpBFI2aQ5/3. 2024년도 엔지니어링업체 임금실태조사 보고서.pdf",
+   "location": "부록1 제7조~제10조(32쪽)",
+   "source_date": "2024-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "검색 결과에 산업통상부가 2026-11-20 '엔지니어링사업대가의 기준'을 개정·고시했다는 문서가 보였으나 개정 내용은 열어 보지 못함"
+  },
+  {
+   "ref": "e7",
+   "item": "EC-09",
+   "summary": "정부 노임단가 정리 블로그는 2026-01-01 적용 엔지니어링 노임단가(건설부문으로 표기, 출처 한국엔지니어링협회 임금실태조사)를 기술사 467,217, 특급기술자 373,353, 고급기술자 310,884, 중급기술자 295,138, 초급기술자 235,459, 고급숙련 281,075, 중급숙련 250,087, 초급숙련 218,142원/일로 적고, 이 금액이 최저임금이나 법정 일당이 아니라고 밝힌다.",
+   "figure": "467,217 / 373,353 / 310,884 / 295,138 / 235,459",
+   "unit": "원/일(2026-01-01 적용, 건설부문 표기)",
+   "evidence_type": "사실",
+   "source_name": "yellowit.co.kr '2026년 하반기 정부 노임단가표 총정리'",
+   "source_type": "커뮤니티",
+   "url": "https://yellowit.co.kr/%EC%A7%81%EC%9E%A5%EC%9D%B8-%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0-%EA%B5%AD%EB%AF%BC%EB%82%B4%EC%9D%BC%EB%B0%B0%EC%9B%80%EC%B9%B4%EB%93%9C-%EB%85%B8%EB%8F%99%EB%B2%95/2026%EB%85%84-%ED%95%98%EB%B0%98%EA%B8%B0-%EC%A0%95%EB%B6%80-%EB%85%B8%EC%9E%84%EB%8B%A8%EA%B0%80%ED%91%9C-%EC%B4%9D%EC%A0%95%EB%A6%AC%EF%BD%9C%EA%B1%B4%EC%84%A4%C2%B7%EC%A0%9C%EC%A1%B0%C2%B7%EC%A0%84%EA%B8%B0%C2%B7%ED%86%B5%EC%8B%A0%C2%B7%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81-%EC%A7%81%EC%A2%85-%EA%B2%80%EC%83%89/",
+   "location": "엔지니어링 노임단가 표",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "2차 정리 블로그. 협회 원문 미확인. 2025년 적용 원문 전체 평균(기술사 454,597)과 부문 구분이 다를 수 있음"
+  },
+  {
+   "ref": "e8",
+   "item": "EC-09",
+   "summary": "같은 블로그는 중소기업중앙회 '중소제조업 직종별 임금조사'(2026-07-01 적용)의 일 노임단가로 CAD설계사(기계) 160,065, CAD설계사(회로) 149,344, 용접원 124,879, 기타공작기계조작원 124,222, 전기기계조립원 116,674, 부품조립원 110,036, 제품검사 및 조정원 109,491원을 적는다.",
+   "figure": "160,065 / 149,344 / 116,674 / 110,036",
+   "unit": "원/일(2026-07-01 적용)",
+   "evidence_type": "사실",
+   "source_name": "yellowit.co.kr(출처 표기: 중소기업중앙회 중소제조업 직종별 임금조사)",
+   "source_type": "커뮤니티",
+   "url": "https://yellowit.co.kr/%EC%A7%81%EC%9E%A5%EC%9D%B8-%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0-%EA%B5%AD%EB%AF%BC%EB%82%B4%EC%9D%BC%EB%B0%B0%EC%9B%80%EC%B9%B4%EB%93%9C-%EB%85%B8%EB%8F%99%EB%B2%95/2026%EB%85%84-%ED%95%98%EB%B0%98%EA%B8%B0-%EC%A0%95%EB%B6%80-%EB%85%B8%EC%9E%84%EB%8B%A8%EA%B0%80%ED%91%9C-%EC%B4%9D%EC%A0%95%EB%A6%AC%EF%BD%9C%EA%B1%B4%EC%84%A4%C2%B7%EC%A0%9C%EC%A1%B0%C2%B7%EC%A0%84%EA%B8%B0%C2%B7%ED%86%B5%EC%8B%A0%C2%B7%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81-%EC%A7%81%EC%A2%85-%EA%B2%80%EC%83%89/",
+   "location": "제조업 노임단가 표",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "2차 정리 블로그. 중기중앙회 원문 미확인. 앞 근거와 같은 블로그 글"
+  },
+  {
+   "ref": "e9",
+   "item": "EC-02",
+   "summary": "충청남도 천안의료원 '전자동 약품 분배 캐비닛 시스템 1set 구매'(공고번호 R26BK01477841-001, 2026-04-21 변경공고, 일반경쟁)의 추정가격은 154,545,455원(부가세 15,454,545원 별도), 기초금액·배정예산 170,000,000원이며 품목은 '약품장' 1식(규격서 참조)이다. 참가 4개사, 집계 사이트에 공개된 투찰 1건은 파우스 165,000,000원(투찰율 106.76%)이다.",
+   "figure": "154,545,455 / 170,000,000 / 165,000,000",
+   "unit": "원(추정가격, VAT 별도) / 원(배정예산, VAT 포함) / 원(투찰가 1건)",
+   "evidence_type": "사실",
+   "source_name": "산군(나라장터 입찰정보 집계)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.sankun.com/bid-info/MxEZEtMEQwh65MFfBcVYtgzDOQcyNH1rFb-2-My5204",
+   "location": "공고 상세·투찰 분석표",
+   "source_date": "2026-04",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "낙찰자·낙찰가는 회원 전용으로 미확인. 구성(캐비닛 수·모듈)은 규격서 미열람"
+  },
+  {
+   "ref": "e10",
+   "item": "EC-02",
+   "summary": "(사)전국지방의료원연합회가 공고한 '서산의료원 의료장비 공동구매(약품분배캐비닛 외 1종)'(R26BK01578019-000, 2026-06-12, 일반경쟁)는 추정가격 365,000,000원, 배정예산 401,500,000원, 품목분류 '약품분배기및포장기' 수량 3, 단가 133,833,333원, 납품조건 현장설치도다. 낙찰자 메디노바, 낙찰금액 389,000,000원(낙찰율 106.58%), 참가 2개사로 표시된다.",
+   "figure": "365,000,000 / 401,500,000 / 133,833,333 / 389,000,000",
+   "unit": "원(추정가격) / 원(배정예산) / 원/대(예산 단가) / 원(낙찰금액)",
+   "evidence_type": "사실",
+   "source_name": "산군(나라장터 입찰정보 집계)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.sankun.com/bid-info/5qE-4EzBt0z8ZhVHRiLzQ-UEuSOGXusjaVCQUb5Hj1w",
+   "location": "공고 상세·개찰 결과",
+   "source_date": "2026-06",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "같은 페이지의 투찰 분석표(3개 업체, 12억원대)는 참가 2개사·낙찰금액과 맞지 않아 집계 데이터 오류 가능. '외 1종'의 품목은 미확인"
+  },
+  {
+   "ref": "e11",
+   "item": "EC-02",
+   "summary": "한림대학교성심병원(학교법인 일송학원 관리국 제2025-181호) '약제팀 Automated Dispensing Cabinet System 구매' 물품규격서는 1 SET의 구성을 One-Cell Cabinet(eBox 포함, 67.0×68.6×196.9cm, 430~454kg, 소비전력 300W), 드로어 7종(48-Bin 개방형, 24-Bin 이중깊이, 6·10·18·27-Bin 금속 잠금 뚜껑 등)과 풀아웃 선반, 지문 BioID·약품 라벨·영수증 프린터 콘솔, 유선 스캐너, SW 라이선스(Scheduled Meds, Profile Option), CCTV 돔 카메라로 적는다. 사양 문구에 Unity 엔터프라이즈 플랫폼(최대 1,000 캐비닛 연결), Anywhere RN 원격 관리, Controlled Substance Dispenser가 있다. 가격은 규격서에 없다.",
+   "figure": "1 / 67.0×68.6×196.9 / 430~454 / 300",
+   "unit": "SET / cm / kg / W",
+   "evidence_type": "사실",
+   "source_name": "한림대학교성심병원 물품규격서",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.hallym.or.kr/chpfile/bid/20250910_F_2_2256.pdf",
+   "location": "물품내역·<규격·사양> A~C",
+   "source_date": "2025-09",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "제조사명은 규격서에 없으나 Unity·Anywhere RN 표현은 Omnicell XT 계열 제품 소개 문구와 같다(대조는 메모 수준). 추정가격은 검색 결과에서 확인되지 않음"
+  },
+  {
+   "ref": "e12",
+   "item": "EC-02",
+   "summary": "상하이교통대학 의학원 부속 루이진병원의 '智能药柜' 국내 공개입찰 문서(项目编号 310000000251229162677-00344384, 2026-04-22, 대리기관 上海东松医疗科技)는 마취과 수술실용 10套를 예산·최고한가 2,000,000위안으로 묶는다. 구성은 智能药柜主机 10套, 药品复合管控模块·药品冷藏柜模块·手术室药房药品管理系统·手术间药品管理系统 각 1套이고, 단지 전자동 발약 서랍(서랍당 30개 이상 칸, 층당 600개 이상 앰플), 중량 센서 자동 계수 서랍, 지문·RFID 카드·QR 인증, 마약·향정 이중 잠금을 요구한다. 계약 후 30일 내 납품, 검수 후 10영업일 내 전액 지급.",
+   "figure": "2,000,000 / 10 / 30",
+   "unit": "위안(예산·최고한가, 10套 일괄) / 套 / 일(납기)",
+   "evidence_type": "사실",
+   "source_name": "上海交通大学医学院附属瑞金医院 智能药柜 招标文件",
+   "source_type": "조달·가격 데이터",
+   "url": "https://jpg.zfcg.sh.gov.cn/sh-gov-open-doc/1108QZ/afb1bbe2-5df8-40da-89e3-882336aeb207.pdf",
+   "location": "第一章 投标邀请 一-3~5; 第四章 招标需求 一·二",
+   "source_date": "2026-04",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "대당 가격은 계산상 최고한가 기준 평균 200,000위안 이하(모듈·SW 포함)이며 낙찰가는 미확인"
+  },
+  {
+   "ref": "e13",
+   "item": "EC-02",
+   "summary": "미국 중고 장비 판매사 REUZEit는 'OMNI Automated Medication Dispensing System Drug Storage Cabinet 120V'(SKU 3369853)를 $7,500.00(정가 표기 $15,000.00에서 50% 할인)에 게시한다. 상태 Very Good·재정비 안 함, 부품 30일 보증, 28.0×27.0×78.0in, 내부 접근 키 없음, 기술자 메모상 대기 상태 적색 점멸등만 확인했다고 적는다.",
+   "figure": "7,500 / 15,000 / 30",
+   "unit": "US$(중고 판매가) / US$(표기 정가) / 일(부품 보증)",
+   "evidence_type": "사실",
+   "source_name": "REUZEit Inc. 제품 페이지",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.reuzeit.com/product/3369853-omnicell-automated-medication-dispensing-system-drug-storage-cabinet",
+   "location": "제품 상세·Technician Notes",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "제조연도 미표기. 같은 판매사의 2019년식 Omnicell XT 목록(SKU 3369854)은 검색 결과에 $15,000으로 나왔으나 열었을 때 카테고리 페이지로 바뀌어 확인 못 함"
+  },
+  {
+   "ref": "e14",
+   "item": "EC-02",
+   "summary": "검색 결과 요약: DOTmed의 CareFusion 'Lot of 16 MedStation System Universal Med Cabinet' 매물(정상 대형 10대+소형 6대, used-good, 2025-04)은 호가 $14,999였다.",
+   "figure": "14,999 / 16",
+   "unit": "US$(16대 일괄 호가) / 대",
+   "evidence_type": "사실",
+   "source_name": "DOTmed 매물 목록",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.dotmed.com/listing/pharmacy-med-cart/carefusion/lot-of-16-medstation-system-universal-med-cabinet/4927865",
+   "location": "검색 결과 스니펫",
+   "source_date": "2025-04",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "페이지를 열었을 때 다른 카트 목록 페이지로 바뀌어 원문 확인 못 함. SW 라이선스 포함 여부 미상"
+  },
+  {
+   "ref": "e15",
+   "item": "EC-02",
+   "summary": "중고 장비 거래 사이트 Surplus Record에 CareFusion/BD Pyxis 'MedStation 327 anesthesia station ES'(2016~2017년식, 64대 보유) 매물이 $995로 올라 있고 '최근 판매됨'으로 표시된다. 단가 여부는 적혀 있지 않다.",
+   "figure": "995 / 64",
+   "unit": "US$ / 대(보유 수량)",
+   "evidence_type": "사실",
+   "source_name": "Surplus Record(판매자 Fram Fram LLC)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://surplusrecord.com/listing/carefusion-bd-pyxis-md-medstation-327-anesthesia-station-es-2016-2017-64-available-units-693432/",
+   "location": "매물 제목·가격",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "마취과용 스테이션으로 병동 ADC와 동일 품목은 아님"
+  },
+  {
+   "ref": "e16",
+   "item": "EC-02",
+   "summary": "미국 보훈부(VA) 계약 36C25521P0288은 CareFusion Solutions에 'PYXIS SUPPLY CABINETS'를 고정가 $27,118에 수의계약(only one source)으로 발주했다(2021-04-07 서명, COVID-19 관련 표기). 수량은 표시되지 않는다.",
+   "figure": "27,118",
+   "unit": "US$(계약 총액)",
+   "evidence_type": "사실",
+   "source_name": "ProPublica 코로나19 연방계약 데이터베이스",
+   "source_type": "조달·가격 데이터",
+   "url": "https://projects.propublica.org/coronavirus-contracts/contracts/36C25521P0288",
+   "location": "계약 상세",
+   "source_date": "2021-04",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "서플라이 캐비닛 대수 미상이라 대당 가격 계산 불가"
+  },
+  {
+   "ref": "e17",
+   "item": "EC-02",
+   "summary": "검색 결과 요약: 의료 캐비닛 가격 안내 페이지(MedIndexer)는 ADC 공급사가 정가를 공개하지 않으며 2차 시장 가격은 대체로 신품 정가보다 30~50% 낮다고 적고, Omnicell G-Series 서비스가 2025년 말 종료됐다고 주장한다. 페이지에 AI 생성 표기가 있다.",
+   "figure": "30~50",
+   "unit": "%(중고 할인율)",
+   "evidence_type": "추정",
+   "source_name": "MedIndexer Knowledge Centre",
+   "source_type": "기업 자료",
+   "url": "https://www.medindexer.com/knowledge/medical-cabinets-price-estimate",
+   "location": "검색 결과 스니펫",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "페이지 열기 시 429 응답. AI 생성 콘텐츠 표기"
+  },
+  {
+   "ref": "e18",
+   "item": "EC-06",
+   "summary": "일본 IT 비교 매체 it-trend의 피킹 시스템 해설(2026-11 갱신)은 피킹 시스템 가격에 대해 공적 기관·조사회사가 공표한 시세 데이터를 확인하지 못했다고 쓰고, 표시기 방식은 표시기 수·배선·설치 공사 비용이 더해져 초기 비용이 커지는 경향이 있으며 제품 참고가격은 공개되지 않아 자료 청구로 확인하라고 안내한다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "IT트렌드(it-trend.jp) 피킹 시스템 기사",
+   "source_type": "언론",
+   "url": "https://it-trend.jp/picking-system/article/236-12163",
+   "location": "본문 '価格' 관련 단락",
+   "source_date": "2026-11",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "2026년 10월 시점 정보 기준이라고 표기"
+  },
+  {
+   "ref": "e19",
+   "item": "EC-06",
+   "summary": "POS 소프트웨어 업체 KORONA POS 블로그(2026-09-17)는 전자 선반 라벨(ESL) 가격을 대체로 라벨당 약 $5~20 이상(FAQ에는 $5~12)으로, 대형 프로모션 태그는 $100 이상으로 적고, 제품 예시로 Newton M3 2.2인치 $8~10, EE-153R $10~15, Minew 2.9인치 BLE 5.0 $5~13을 든다. 게이트웨이 평균 $300~400, 관리 소프트웨어 선불 약 $500(월 SaaS 요금은 금액 미기재)이라고 한다.",
+   "figure": "5~20+ / 8~10 / 10~15 / 5~13 / 300~400 / 500",
+   "unit": "US$/라벨 / US$/라벨(제품별) / US$/게이트웨이 / US$(SW 선불)",
+   "evidence_type": "추정",
+   "source_name": "KORONA POS 블로그 'How much do electronic shelf labels cost'",
+   "source_type": "기업 자료",
+   "url": "https://koronapos.com/blog/how-much-do-electronic-shelf-labels-cost/",
+   "location": "본문·FAQ",
+   "source_date": "2026-09",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "본문과 FAQ의 라벨 가격 범위가 다름. 설치 인건비 수치 없음. 소매용 ESL 기준"
+  },
+  {
+   "ref": "e20",
+   "item": "EC-06",
+   "summary": "Voodoo Robotics 가격 페이지는 Starter Kit를 $5,000('일회성 하드웨어+연간 클라우드 라이선스')로 게시하고 구성은 클라우드 디스플레이 장치 10개, Turbo II 라우터 1대, 최대 50대용 클라우드 라이선스라고 적는다. 장치당 가격·볼륨 단가·설치비는 공개하지 않고 구성별 견적이며 '장치당 구독료 없음', 영구 서버 라이선스는 일회성(금액 미기재)이라고 한다.",
+   "figure": "5,000 / 10 / 50",
+   "unit": "US$(스타터 키트) / 개(포함 표시기) / 대(라이선스 상한)",
+   "evidence_type": "주장",
+   "source_name": "Voodoo Robotics Pricing",
+   "source_type": "기업 자료",
+   "url": "https://voodoorobotics.com/pricing/",
+   "location": "Starter Kit·FAQ",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "B6:e6(PoC 키트 $5,000부터)의 구성 내역을 보탠 것. 키트 가격÷표시기 수로 개당 가격을 계산하면 라이선스·라우터가 섞임"
+  },
+  {
+   "ref": "e21",
+   "item": "EC-08",
+   "summary": "루이진병원 智能药柜 입찰 문서의 사후 서비스 조건: 원제조사 보증기간 6년 이상(★필수), 유지보수 방안에 '연간 보수계약가(전부 보장, 全保)는 설비 구입가의 5% 이하'를 명시해 견적하도록 하고, 보수계약을 맺지 않은 수리는 부품비만 받고 수리·출장비는 받지 않으며, 보증기간 내 연 4회 이상 정기 보수, IHE·HL7 인터페이스 무상 제공과 연동 비용 공급사 부담을 요구한다. 평가표에는 보증 만료 후 연간 전체 보수 가격, 수리 공임 단가, 예방정비 단가 기재 항목이 있다.",
+   "figure": "6 / 5 / 4",
+   "unit": "년(보증기간 하한) / %(연간 전부보장 보수계약가 상한, 구입가 대비) / 회/년(정기 보수)",
+   "evidence_type": "사실",
+   "source_name": "上海交通大学医学院附属瑞金医院 智能药柜 招标文件",
+   "source_type": "조달·가격 데이터",
+   "url": "https://jpg.zfcg.sh.gov.cn/sh-gov-open-doc/1108QZ/afb1bbe2-5df8-40da-89e3-882336aeb207.pdf",
+   "location": "第四章 三、售后服务 2~4; 第六章 서식 '保修期满后维保内容与价格'",
+   "source_date": "2026-04",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e22",
+   "item": "EC-08",
+   "summary": "한림대학교성심병원 ADC 구매 규격서는 무상 하자담보 책임기간을 검수(합격)일로부터 3년 종료월 말일까지로 기본 설정하고 계약상대자가 3년 초과를 제안할 수 있게 하며, 기간 중 부서 이동 시 재설치 무상, 부속 단종 시 동등 이상 장비로 무상 교체, 전문 서비스 인력과 교체 부품 보관, 납품 장비는 제조 6개월 이내를 요구한다. 노후 장비 철거·회수(보상판매) 조건 제안도 허용한다.",
+   "figure": "3 / 6",
+   "unit": "년(무상 하자담보) / 개월(제조 후 납품 한도)",
+   "evidence_type": "사실",
+   "source_name": "한림대학교성심병원 물품규격서",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.hallym.or.kr/chpfile/bid/20250910_F_2_2256.pdf",
+   "location": "□ 공통사항 1~8, D. Remarks",
+   "source_date": "2025-09",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "유상 유지보수 요율은 규격서에 없음"
+  },
+  {
+   "ref": "e23",
+   "item": "EC-08",
+   "summary": "MD Buyline의 병원 장비 서비스 계약 협상 해설(DOTmed HealthCare Business News, 2016-08-17)은 자본 장비 서비스 계약이 통상 평균 교체가치의 6~8%이고 전체적으로 약 2~24% 범위가 관찰되며, IT 하드웨어 8~12%, IT 소프트웨어 18~24%라고 적는다. 다년 계약에는 노후화를 이유로 연 3~4%를 가산하는 공급사가 많고, 구매 시점 이후에 사는 계약은 구매 시 협상보다 10~20% 비쌀 수 있다고 한다.",
+   "figure": "6~8 / 2~24 / 8~12 / 18~24 / 3~4 / 10~20",
+   "unit": "%(교체가치 대비 연간) / % / %(IT HW) / %(IT SW) / %/년(노후 가산) / %(사후 구매 할증)",
+   "evidence_type": "주장",
+   "source_name": "DOTmed 'The top 10 questions for hospital equipment service contract negotiators'(Katie Regan, MD Buyline)",
+   "source_type": "업계 보고서",
+   "url": "https://www.dotmed.com/legal/print/story.html?nid=32066",
+   "location": "본문 Q&A",
+   "source_date": "2016-08",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "기준이 구매가가 아니라 교체가치·정가임"
+  },
+  {
+   "ref": "e24",
+   "item": "EC-08",
+   "summary": "제3자 초음파 서비스 업체 Advanced Ultrasound Solutions(2026-07-01 갱신)는 초음파 장비 연간 유지보수 비용을 OEM 풀서비스 구매가의 10~14%(업계 추정 10~15%), 독립 서비스(ISO) 8~12%, 대형병원 자체 서비스 4~6%, 보증 초기 2%에서 노후 시 10~14%로 적는다. 최상위 장비 풀커버는 월 약 $2,500(연 $30,000), 연 2회 예방정비 전용은 연 약 $1,500이라고 하며 긴급 대응 보장을 언급하나 시간 수치는 없다.",
+   "figure": "10~14 / 8~12 / 4~6 / 30,000 / 1,500",
+   "unit": "%(OEM, 구매가 대비 연간) / %(제3자) / %(자체) / US$/년(풀커버) / US$/년(PM 전용)",
+   "evidence_type": "주장",
+   "source_name": "Advanced Ultrasound Solutions 'Maintenance Cost of Ultrasound Machines Explained'",
+   "source_type": "기업 자료",
+   "url": "https://advancedultrasound.com/?p=4275",
+   "location": "본문 비용 단락·커버리지 구분",
+   "source_date": "2026-07",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "제3자 서비스 업체 자료. 본문의 '제3자가 OEM보다 약 15% 저렴' 서술과 범위 수치가 완전히 맞지 않음"
+  },
+  {
+   "ref": "e25",
+   "item": "EC-08",
+   "summary": "검색 결과 요약: 로봇 정보 사이트 Robotomated의 '연간 로봇 유지보수 비용' 글은 연간 유지보수비를 원 구매가의 5~15%로, 등급을 Basic 5~8%(원격 지원·SW 업데이트), Standard 8~12%(정기 예방정비 방문 추가), Premium 12~18%(부품·긴급 대응 추가)로 나누고, 3~5년 다년 계약은 연 단위 갱신보다 10~15% 할인된다고 적는다. 등급별 대응시간 수치는 없다.",
+   "figure": "5~15 / 5~8 / 8~12 / 12~18 / 10~15",
+   "unit": "%(구매가 대비 연간) / %(Basic) / %(Standard) / %(Premium) / %(다년 할인)",
+   "evidence_type": "추정",
+   "source_name": "Robotomated 'Robot maintenance cost annual'",
+   "source_type": "기업 자료",
+   "url": "https://robotomated.com/learn/cost/robot-maintenance-cost-annual",
+   "location": "검색 결과 스니펫",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "페이지 열기 시 410 Gone. 같은 사이트의 TUG 가격 글은 B8:e11"
+  },
+  {
+   "ref": "e26",
+   "item": "EC-08",
+   "summary": "검색 결과 요약: 의료장비 유지보수 시장 보고서(Mordor Intelligence, GII 코리아 게재)는 영상진단 장비 풀서비스 계약 비용이 연간 구매가의 10%를 넘기도 해 예산 부담이 된다고 쓰고, 2025년 풀서비스 계약이 계약 총액의 47.53%를 차지한다고 적는다.",
+   "figure": "10+ / 47.53",
+   "unit": "%(구매가 대비 연간, 영상장비) / %(풀서비스 계약 비중, 2025)",
+   "evidence_type": "추정",
+   "source_name": "GII 코리아 '의료기기 유지보수 시장 점유율 분석'(Mordor Intelligence)",
+   "source_type": "업계 보고서",
+   "url": "https://giikorea.co.kr/report/moi2114583-medical-equipment-maintenance-market-share.html",
+   "location": "검색 결과 스니펫",
+   "source_date": "2025",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "페이지 열기 시 403"
+  },
+  {
+   "ref": "e27",
+   "item": "EC-08",
+   "summary": "IT 위키의 '소프트웨어사업 대가산정 가이드'(2025년 개정판, 2025-08-11 공표 기준) 항목은 상용SW 유지관리비를 '최초 라이선스 구매 계약 금액×등급별 유지관리요율+직접경비'로, 응용SW 유지관리 요율을 '10+5×TMP/100'(TMP=유지관리 난이도 총점, 0~100점)으로 적어 응용SW 요율이 10~15% 범위가 된다. 단순 하드웨어(어플라이언스 포함) 도입·설치는 가이드 대상이 아니라고 적는다.",
+   "figure": "10~15",
+   "unit": "%(응용SW 연간 유지관리 요율, 개발비 대비)",
+   "evidence_type": "사실",
+   "source_name": "IT위키 '소프트웨어사업 대가산정 가이드'",
+   "source_type": "커뮤니티",
+   "url": "https://itwiki.kr/w/소프트웨어사업 대가산정 가이드",
+   "location": "유지관리 대가 산정 표",
+   "source_date": "2025-08",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "협회 가이드 원문 미열람. 상용SW 등급별 요율 수치는 위키에 없음"
+  },
+  {
+   "ref": "e28",
+   "item": "EC-08",
+   "summary": "Avidbots 한국어 브로셔(2022)는 자율주행 바닥청소 로봇 '네오'의 유상 유지보수 '골드 서비스 플랜'에 480시간마다 예방정비(연 최대 3회 방문), 고장 수리, 모든 부품·인력, 브러시·패드·스퀴지 등 소모품 무료 교체가 포함되고 계약 범위를 넘는 예방정비는 추가 비용이라고 적는다. 월 120시간 사용 시 4개월마다, 240시간 사용 시 2개월마다 방문한다. 가격은 공개하지 않는다.",
+   "figure": "480 / 3",
+   "unit": "시간(예방정비 주기) / 회/년(방문 상한)",
+   "evidence_type": "주장",
+   "source_name": "Avidbots 'Gold Service Plan' 한국어 브로셔(BR-GOL-KO-01212022)",
+   "source_type": "기업 자료",
+   "url": "https://avidbots.com/assets/Knowledge/Korean/Avidbots_Gold_Service_Plan_KO_A4_WEB-_compressed.pdf",
+   "location": "1~2쪽 표",
+   "source_date": "2022-01",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "청소 로봇 사례(배송 로봇 아님). 한국 지사 강남구 테헤란로 표기"
+  },
+  {
+   "ref": "e29",
+   "item": "EC-08",
+   "summary": "검색 결과 요약: 영국 Contracts Finder(2025-12-17 게시)에 NHS 기관의 'Omnicell cabinet and Robotic dispensing system service and maintenance contract'(정기 서비스·유지보수, 고장·원격 지원 포함)가 Omnicell Limited와 2026~2030년 £446,402로 올라 있다.",
+   "figure": "446,402",
+   "unit": "GBP(2026~2030 서비스·유지보수 계약 총액)",
+   "evidence_type": "사실",
+   "source_name": "UK Contracts Finder 공고",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.contractsfinder.service.gov.uk/Notice/b3d968dd-6ebe-4468-9091-95b38c7ce491",
+   "location": "검색 결과 스니펫",
+   "source_date": "2025-12",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "페이지 열기 시 403. 기관명·장비 대수·장비 구매가 미확인이라 구매가 대비 비율 계산 불가"
+  },
+  {
+   "ref": "e30",
+   "item": "EC-10",
+   "summary": "ISPOR 2026 포스터(Lu·Lang·Eng, Value in Health 29권 S6, EE102)는 대만 3차 의료기관 ICU의 배송 로봇 프로그램을 병원 관점에서 간호사 수동 운반과 비교한 비용효과 분석이다. 시간·동작 관찰과 로봇 작업 로그를 썼고 비용에 장비 구입·시스템 통합, 교육, 유지보수·SW, 전기료를 넣어 장비 수명 7년·할인율 3%로 연간화했다. 운반 활동 시간이 하루 111.34분→20.43분(81.6% 감소), 연 약 553 간호 시간 확보, 하루 보행 1,505m 감소, 연간화 비용 NT$1.65백만, 증분비용효과비 간호 1시간 절감당 NT$2,984였고, 저자는 이 값이 통상 임금보다 높다고 적었다.",
+   "figure": "111.34→20.43 / 81.6 / 553 / 1,650,000 / 2,984 / 7 / 3",
+   "unit": "분/일 / % / 시간/년 / NT$/년(연간화 비용) / NT$/절감 간호시간 / 년(장비 수명) / %(할인율)",
+   "evidence_type": "사실",
+   "source_name": "ISPOR 2026 Presentations Database(Value in Health Vol.29 S6)",
+   "source_type": "학술",
+   "url": "https://www.ispor.org/heor-resources/presentations-database/presentation-cti/ispor-2026/poster-session-1-5/cost-effectiveness-of-an-automated-delivery-robot-program-to-reduce-nursing-transport-burden-in-an-intensive-care-unit-a-hospital-provider-perspective",
+   "location": "초록 Methods·Results·Conclusions",
+   "source_date": "2026-05",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "학회 초록(전문 논문 아님). 민감도 분석 결과는 초록에 없음. 로봇 제품명 미기재"
+  },
+  {
+   "ref": "e31",
+   "item": "EC-10",
+   "summary": "ScienceDaily(2000-05-22)는 아칸소대 Rossetti의 분석(1998년 버지니아대 보건과학센터 591병상 대상)을 전하며, 사람 운반원 15명(3교대×5명, 1인 평균 $21,344 복리후생 포함) 연 $448,228과 HelpMate 자율 로봇 6대 시스템(초기 구입·설치 $612,500, 연 운영비 $154,500)을 비교했다. 처음에 전부 설치하면 2년 5개월, 4년에 걸쳐 단계 설치하면 3년 6개월에 회수되며 5년간 최대 $600,000 절감이라고 한다.",
+   "figure": "448,228 / 612,500 / 154,500 / 2년5개월 / 3년6개월 / 600,000",
+   "unit": "US$/년(인력) / US$(로봇 초기) / US$/년(로봇 운영) / 회수기간 / 회수기간 / US$(5년 절감)",
+   "evidence_type": "추정",
+   "source_name": "ScienceDaily(University of Arkansas 보도자료, Industrial Engineering Research Conference 발표)",
+   "source_type": "언론",
+   "url": "https://www.sciencedaily.com/releases/2000/05/000522082404.htm",
+   "location": "본문",
+   "source_date": "2000-05",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "1998년 기준 모형 계산. 학회 발표 보도이며 논문 원문 미확인"
+  },
+  {
+   "ref": "e32",
+   "item": "EC-10",
+   "summary": "일본 후생노동과학연구 令和7년도 분담연구보고서(阪口 博政 등, 'ICT·로봇 도입·운용 비용과 효과 인터뷰 조사', 2025-06~2026-02 6개 병원)의 반송 로봇 사례: A병원(500병상 이상)은 3년 검토 끝에 2025-04부터 3대를 시험 운용(검사부–채혈실 검체·검뇨 하루 40~50건, 엘리베이터는 개조 없이 암으로 층 버튼 조작, 정식 계약 예정), B병원(500병상 이상)은 2019년에 검토했으나 가격 면에서 단념, C병원(300~499병상)은 2023년부터 공동개발·실험 중(약제 정시 6회/일, 수혈 임시 평균 5회/일, 대당 210L×3박스, 2026년도 정식 릴리스 예정)이다. C병원 도입 비용 항목은 로봇 본체(5년 사용 상정), 원내 Wi-Fi, 온프레미스 서버(드라이브 레코더 탑재·정보보안), 엘리베이터 개수(제어반 단위), 자동문 대응이고 운용 시 보수비를 상정하며, 사람 대체로 보면 현재는 비쌀 수 있다는 인식과 함께 간호조무사가 임시 반송 20~30분 동안 병동을 떠나지 않아도 되는 점을 높이 평가한다고 적는다.",
+   "figure": "3 / 40~50 / 6 / 5 / 210×3",
+   "unit": "대(A병원) / 건/일(검체) / 회/일(약제 정시) / 회/일(수혈 임시) / L×박스",
+   "evidence_type": "사실",
+   "source_name": "厚生労働科学研究費補助金 令和7年度 分担研究報告書(阪口·荒井·羽田·上條·的場)",
+   "source_type": "학술",
+   "url": "https://mhlw-grants.niph.go.jp/system/files/report_pdf/202503005A-buntan2.pdf",
+   "location": "(1) A병원, (3) C병원 단락(94~96쪽), 표3 '搬送ロボット' 행(A·B·C 열)",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "금액(엔)은 보고서에 없음. 병원명 익명(병상 규모만 표기)"
+  },
+  {
+   "ref": "e33",
+   "item": "EC-10",
+   "summary": "같은 연구 사업의 교토대학 의학부 부속병원 분담보고서(齊藤 健一·平木 秀輔)는 令和7년도 반송용 로봇 시험 운용(야간·휴일 의약품·검체·서류 반송, 직원 업무 이관 목적)이 특정 경로에서 기술적 재현성을 확인했으나, 병동 간 이동에 필요한 엘리베이터 개수(로봇 연동·호출 제어) 비용이 数千万円 규모로 견적돼 자금 조달이 율속 요인이고, 인건비 차이 등 비용효과 시산은 개수 비용과 본격 운용 후 가동량이 확정되지 않아 아직 하지 않았다고 적는다. 선행 사례로 Panasonic HOSPI, 메르코모빌리티솔루션즈 MELDY, NEC 넥사솔루션즈 실증을 들며 로봇 본체 외 엘리베이터 연동·출입 인증·경로 설계·보수 체계를 포함한 총비용 파악이 필요하다고 한다.",
+   "figure": "数千万",
+   "unit": "엔(엘리베이터 개수 견적 규모)",
+   "evidence_type": "사실",
+   "source_name": "厚生労働科学研究費補助金 令和7年度 分担研究報告書(京都大学医学部附属病院 担当分)",
+   "source_type": "학술",
+   "url": "https://mhlw-grants.niph.go.jp/system/files/report_pdf/202503005A-buntan7.pdf",
+   "location": "(3) 搬送用ロボット ①~④(172~173쪽)",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "같은 보고서는 경영 상황 때문에 신규 대형 투자가 동결 기미라고 적음"
+  },
+  {
+   "ref": "e34",
+   "item": "EC-10",
+   "summary": "PLoS One 논문(González 외, UNED, 2017)은 2009년 개원 이후 AGV 6대로 원내 물류를 하는 스페인 바야돌리드 Río Hortega 대학병원의 린넨 배송을 시뮬레이션해 차량당 26.61분(36.57%) 시간을 줄이고 6대가 하는 일을 4대로 할 수 있다고 보았다. 결론에서 AGV 단가가 €90,000 이상이라 대수 감축이 절감이 된다고 적고, 자금이 확보되면 구현한다고 한다.",
+   "figure": "90,000+ / 6→4 / 36.57",
+   "unit": "EUR/대(AGV 단가) / 대 / %(배송 시간 감소)",
+   "evidence_type": "사실",
+   "source_name": "PLoS One 12(5):e0177944",
+   "source_type": "학술",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5451049",
+   "location": "Results·Conclusions",
+   "source_date": "2017-05",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "투자비·운영비·회수기간 수치는 논문에 없음"
+  },
+  {
+   "ref": "e35",
+   "item": "EC-10",
+   "summary": "검색 결과 요약: Robotomated의 '의료 로봇 ROI 분석' 글은 대부분 병원이 인력 재배치와 배송 오류 감소로 12~18개월 안에 ROI를 본다고 주장하고, 300병상·TUG 5대 모형에서 간호 시간 가치를 빼면 연 순절감 $300,000, 회수 38개월이라고 제시한다.",
+   "figure": "12~18 / 5 / 300,000 / 38",
+   "unit": "개월(ROI 주장) / 대 / US$/년(순절감, 보수적) / 개월(회수)",
+   "evidence_type": "추정",
+   "source_name": "Robotomated 'Healthcare robot ROI analysis'",
+   "source_type": "기업 자료",
+   "url": "https://robotomated.com/learn/cost/healthcare-robot-roi-analysis",
+   "location": "검색 결과 스니펫",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "예시 모형(동료 심사 없음). 같은 사이트 TUG 가격은 B8:e11"
+  },
+  {
+   "ref": "e36",
+   "item": "EC-10",
+   "summary": "검색 결과 요약: 프라운호퍼 IMW 연구팀이 병원 반송 로봇의 경제성을 구매부터 폐기까지의 수명주기비용(LCC)으로 분석했고, 로봇이 추가 반송 업무를 맡아 충전 시간을 포함해 24시간 가동할 때 비용 효율이 높아진다고 정리됐다.",
+   "figure": "24",
+   "unit": "시간/일(가동 시나리오)",
+   "evidence_type": "추정",
+   "source_name": "Fraunhofer IMW 뉴스 'Analysing the economic efficiency of transport robots'",
+   "source_type": "학술",
+   "url": "https://www.moez.fraunhofer.de/en/news/transportation-robot.html",
+   "location": "검색 결과 스니펫",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "리디렉트된 imw.fraunhofer.de 페이지가 404. 비용 수치 미확인"
+  },
+  {
+   "ref": "e37",
+   "item": "EC-11",
+   "summary": "Chapuis 외(Critical Care 2015;19:318)는 그르노블 대학병원 외과계 ICU 3곳(12·12·9병상, 2011년 입원 2,082건)에 들인 Omnicell OmniRx ADS(비프로파일 방식)의 5년 재무 분석이다(2011년을 0년차 투자, 2012~2016년 분석). 투자비는 대당 €40,500×3=€121,500과 인터페이스 SW €4,500(총 €126,000), 유지보수비 1년차 €333·2년차 €0·3년차 €4,832·4년차 €2,743, 5년차 잔존가 10%. 약품 보관 비용 €93,832→€49,525, 유효기간 경과 약품 연 €14,772 감소, 간호 시간 하루 14.7시간 확보, 약제 보조인력 하루 3.5시간 추가(1년차 €22,750). 할인율 4% NPV +€510,404, 5년 누적 현금흐름 €148,229로 5년 안에 회수된다고 결론지었다(인건비 €25/시간, 연 2% 인상).",
+   "figure": "40,500 / 126,000 / 333·0·4,832·2,743 / 93,832→49,525 / 14,772 / 14.7 / 510,404 / 148,229",
+   "unit": "EUR/대 / EUR(총 투자) / EUR/년(유지보수 1~4년차) / EUR(보관 비용) / EUR/년 / 시간/일 / EUR(NPV 4%) / EUR(5년 누적)",
+   "evidence_type": "사실",
+   "source_name": "Critical Care 19:318 'Automated drug dispensing systems in the intensive care unit: a financial analysis'",
+   "source_type": "학술",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4563942/",
+   "location": "Methods·Results·Table(재무 모형)",
+   "source_date": "2015-09",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "본문 Results 문장('4 hours/9 beds')과 표(14.7시간/일, 33병상) 수치가 맞지 않음. 유지보수비가 투자비의 0~3.8%/년 수준(계산값)"
+  },
+  {
+   "ref": "e38",
+   "item": "EC-11",
+   "summary": "de-Carvalho 외(Clinics 2017;72(10):629-636)는 브라질 상파울루 Sírio-Libanês 병원(368병상)이 2013-09 한 병동(11병상)에 시범 도입한 Pyxis ADS를 평가했다. 초기 투자 R$206,065(US$88,592: 장비 R$198,065.88+캐비닛·개조 R$8,000), 1년차 인건비 절감 R$33,598(US$14,444)로 인건비 절감만으로 5년에 회수된다고 계산했다. 긴급 요청 월 1,519→431건(-71.6%), 약국 반납 869→603건(-30.6%), 하루 6.5시간 절약, 약물 이상사건 월 2.25→1.46건(유의하지 않음, p=0.32).",
+   "figure": "206,065 (88,592) / 33,598 (14,444) / 5 / 71.6 / 6.5",
+   "unit": "R$(US$) 초기 투자 / R$(US$)/년 인건비 절감 / 년(회수) / %(긴급 요청 감소) / 시간/일",
+   "evidence_type": "사실",
+   "source_name": "Clinics (Sao Paulo) 72(10):629-636 'Impact assessment of an automated drug-dispensing system in a tertiary hospital'",
+   "source_type": "학술",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5666447/",
+   "location": "Results·Table(경제성)",
+   "source_date": "2017-10",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "재고·유효기간 경과 영향은 평가하지 않음. 병동 명칭이 표마다 다르게 적힘"
+  },
+  {
+   "ref": "e39",
+   "item": "EC-11",
+   "summary": "Ahtiainen 외 체계적 문헌고찰(Eur J Hosp Pharm 2020;27(5):253-262)은 자동·반자동 약품 분배 시스템 연구 30편(분산형 19, 중앙형 6, 혼합형 5)을 검토했고 경제성을 다룬 연구는 6편이다. 분산형(병동 ADC)은 주로 고비용 병동에서 비용 통제·절감이 쉬웠으나 소규모 병동에서 비용을 줄인다는 근거는 없었고, Risør 등 연구에서 ADC 기반 시스템은 피한 임상 오류 1건당 비용이 다른 두 자동화 시스템보다 약 15배 높았다. 근거 질은 대체로 낮고(GRADE 높음 2, 중간 10, 낮음 17, 매우 낮음 1) 비용이 가장 덜 연구된 영역이라고 적는다.",
+   "figure": "30 / 6 / 15",
+   "unit": "편(포함 연구) / 편(경제성) / 배(피한 오류당 비용, ADC 대비)",
+   "evidence_type": "사실",
+   "source_name": "European Journal of Hospital Pharmacy 27(5):253-262 체계적 문헌고찰",
+   "source_type": "학술",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7447254",
+   "location": "Results(Cost)·Discussion",
+   "source_date": "2020",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "요약표와 본문에서 Tsao 등 연구 결과 서술이 서로 다름"
+  },
+  {
+   "ref": "e40",
+   "item": "EC-12",
+   "summary": "유병헌·노진원·백세종·남은우(병원경영학회지 28권 1호, 2023)는 병원물류 외주 전문 대행업체 A사와 계약해 치료재료 3자 물류(3PL)를 6개월 넘게 운영한 약 860병상 상급종합병원의 경제성을 분석했다. 6개월 비용은 통합 외주용역비 364,500천원(월 60,750천원), 전산개발비 40,480천원, 개발준비 57,569천원, 전산개발 유지 24,288천원이고, 편익은 인건비 87,286천원(물류 담당 행정인력 5명→1명), 소모품 761천원, 원내 창고 공간 279,720천원(평당 건축비 700만원 적용), 행정업무 감소 22,356천원, 간접간호(물류) 업무 감소 185,781천원이다. B/C는 초기 1.18, 5년간 1.48, 5년 NPV 약 17.3억원, IRR 64%. 내부 만족도는 업무 집중·재고관리 효율 면에서 높았으나 전반 직무 만족과 외주업체 만족은 상대적으로 낮았다.",
+   "figure": "60,750 / 5→1 / 1.18 / 1.48 / 17.3 / 64",
+   "unit": "천원/월(통합 외주용역비) / 명(물류 행정인력) / B/C(초기) / B/C(5년) / 억원(5년 NPV) / %(IRR)",
+   "evidence_type": "사실",
+   "source_name": "병원경영학회지 28(1) '상급종합병원 3자 물류외주시스템 도입의 경제성 분석'",
+   "source_type": "학술",
+   "url": "https://koreascience.kr/article/JAKO202316457664443.pdf",
+   "location": "Abstract, 표2~표4(5~7쪽)",
+   "source_date": "2023-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "공간 절감 편익(279,720천원)이 6개월 편익의 큰 몫을 차지함. 병원명·업체명 익명. 석사학위논문(2022) 수정본"
+  },
+  {
+   "ref": "e41",
+   "item": "EC-12",
+   "summary": "복단대학 부속 금산병원 '全医疗供应链集配商服务采购项目'(招 2026-0515-002, 2026-06~07 공고) 입찰 문서는 의료 소모품 공급망 집배상(配送商) 서비스를 3개 포장, 총예산 24,000만 위안(포장1 82,587,000·포장2 74,319,000·포장3 83,094,000위안), 계약 1년으로 뽑는다. 수가 청구 가능한 소모품은 양광(阳光) 플랫폼 최저가, 청구 불가 소모품·일반물자는 병원 기존 구매가(최고한가 포장1 10,872,571.02위안 등)에 대한 할인율로 입찰한다. 집배상은 병원 SPD 플랫폼 관리비를 부담하고(집중구매 목록 제외) 정기 대사·결산 협조, 원내 보관·검수·유효기간 관리, 주재 인력, 창고 3,000㎡ 이상, 응급 배송 2시간 이내, '一物一码·扫码计费·以消代耗' 사용 후 결산, 분기 정산을 맡는다.",
+   "figure": "24,000 / 82,587,000·74,319,000·83,094,000 / 1 / 3,000 / 2",
+   "unit": "만 위안(총예산) / 위안(포장별 예산) / 년(계약) / ㎡(창고 하한) / 시간(응급 배송)",
+   "evidence_type": "사실",
+   "source_name": "复旦大学附属金山医院 全医疗供应链集配商服务采购项目 招标文件(上海财瑞建设管理)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://jpg.zfcg.sh.gov.cn/sh-gov-open-doc/1108QZ/ce5e150c-30c5-4555-b3f8-c01044071bb0.pdf",
+   "location": "第一章 二、项目概况 1~10; 第五章 招标需求 (一)~(八), 六 包件分配",
+   "source_date": "2026-06",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "예산은 공급 물품 대금이며 물류 서비스 대가가 따로 책정되지 않음(SPD 관리비는 공급사 부담 구조). 낙찰 결과 미확인"
+  },
+  {
+   "ref": "e42",
+   "item": "EC-12",
+   "summary": "Yang·Gu·Liu(Iranian J Public Health 2019;48(8):1452-1460)는 중국 안후이성립병원(4,321병상) 간호단위 61곳 중 30곳에 SPD 기반 의료소모품 물류 모델(공급사가 정량 패키지로 2차 창고에 보충, QR 스캔 확인 후 보충, 외상 판매)을 적용했다. 월 발주 10.40→0.20회, 주간 재고·정리 시간 51.00→2.83분, 점유 공간 4.94→3.70㎥, 재고 회전 약 15→3일, 일반 소모품 묶인 자금 월 평균 $30,000 감소, 병상당 일일 소모품 비용 $30.19→$23.96, 입원 물량이 10% 넘게 늘었는데도 소모품 비용 15% 감소를 보고했다.",
+   "figure": "10.40→0.20 / 51.00→2.83 / 30.19→23.96 / 15",
+   "unit": "회/월 / 분/주 / US$/병상/일 / %(소모품 비용 감소)",
+   "evidence_type": "사실",
+   "source_name": "Iranian Journal of Public Health 48(8):1452-1460",
+   "source_type": "학술",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7145919/",
+   "location": "Results",
+   "source_date": "2019-08",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "SPD 운영 대가(위탁료) 수치는 없음. 신청 시간 단위가 표(분)와 본문(일당)에서 다름"
+  },
+  {
+   "ref": "e43",
+   "item": "EC-12",
+   "summary": "阪口·古井·荒井(日本医療経営学会誌 17(1):37-49, 2023)의 SPD 업무 문헌리뷰는 2021-11 두 데이터베이스에서 219편을 분석해, 의료재료 SPD는 2000년대 후반 보급, 의약품 SPD는 2010년대 초 급증, 외부위탁형 SPD는 2000년대 초 일반화됐다고 정리하고 의료재료 SPD를 구매·반송·재고관리, 취급 품목, 배송처의 세 측면으로 나눈다. 초록에는 위탁비·비용 절감 수치가 없다.",
+   "figure": "219",
+   "unit": "편(분석 문헌)",
+   "evidence_type": "사실",
+   "source_name": "日本医療経営学会誌 17(1) '医療機関のSPD業務に関する文献レビュー'",
+   "source_type": "학술",
+   "url": "https://www.jstage.jst.go.jp/article/jaha/17/1/17_37/_article/-char/ja",
+   "location": "초록",
+   "source_date": "2023",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "본문 PDF는 열지 않음"
+  },
+  {
+   "ref": "e44",
+   "item": "EC-12",
+   "summary": "센다이 시립병원(525병상, 수술실 8, 연 수술 4,797건) '物品管理・搬送等業務委託仕様書'는 2018-04-01~2021-03-31 3년간 진료재료·사무용품·일용품 관리, 세척·멸균, 수술부문 지원, 진료재료관리실·수술센터 청소, 의약품·병동 검체 반송, 물류 시스템 마스터 관리, 경영개선 지원 7개 업무를 한 사업자에 위탁하는 내용이다. 물류 시스템은 TrioBuppin(トリオシステムプランズ), 반송 설비는 중형 반송기 1기와 대구경 기송관 2계통(日本シューター)이다. 위탁료는 사양서에 없다.",
+   "figure": "525 / 3 / 7",
+   "unit": "병상 / 년(위탁 기간) / 개(위탁 업무 항목)",
+   "evidence_type": "사실",
+   "source_name": "仙台市立病院 物品管理・搬送等業務委託仕様書",
+   "source_type": "조달·가격 데이터",
+   "url": "https://hospital.city.sendai.jp/pdf/SPD-18.pdf",
+   "location": "1~6항(1~2쪽)",
+   "source_date": "2017-09",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "SPD·멸균·반송을 묶은 일괄 위탁 사례. 금액 미확인"
+  },
+  {
+   "ref": "e45",
+   "item": "EC-12",
+   "summary": "Dröscher((E)Hospital 10(1), 2008-02)는 스위스 Balgrist 대학병원이 2004-11부터 의료제품 창고를 취리히 인근 외부 창고(스위스 우정 계열 파트너)로 옮기고, 공급사가 키트를 꾸려 저녁 7~9시에 수술실 선반까지 직접 채우게 한 외주 사례를 소개한다. 수술실 공급망 전체(공급사→병원 선반) 외주 비용은 구매액의 5% 미만이었고, 한 공급사 집중 물량 연 €330,000, 주 3회·연 110~120회 배송, 구매·물류 부서 추가 인력 없음, 고정비의 변동비 전환을 이유로 들었다.",
+   "figure": "<5 / 330,000 / 110~120",
+   "unit": "%(구매액 대비 외주 물류비) / EUR/년(집중 공급 물량) / 회/년(배송)",
+   "evidence_type": "주장",
+   "source_name": "(E)Hospital 'Outsourcing of Logistics Services in Hospital'(Wolfgang Dröscher)",
+   "source_type": "언론",
+   "url": "https://healthmanagement.org/c/hospital/issuearticle/outsourcing-of-logistics-services-in-hospital",
+   "location": "본문·Conclusion",
+   "source_date": "2008-02",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "병원 측 필자의 사례 보고. 3년 운영 후 '완전히 만족'이라 적음"
+  },
+  {
+   "ref": "e46",
+   "item": "EC-12",
+   "summary": "Supply Chain Dive(2017-12-11, Kaplan)는 IU Health(15개 병원)가 유통사(Medline) 의존을 줄이고 자체 통합 서비스센터(약 30만 sq ft, 투자 $900만~1,000만, 대부분 로봇 피킹 시스템)를 세우며 재고 20% 감소를 예상한다고 전한다. 자체 유통이 의미 있으려면 연간 공급품 지출이 최소 $3,000만은 돼야 한다는 견해, 기존 창고가 있으면 약 9개월·새로 지으면 최소 18개월이 걸린다는 Vizient 컨설턴트 발언을 싣는다.",
+   "figure": "9~10 / 20 / 30 / 9 / 18",
+   "unit": "백만 US$(투자) / %(재고 감소 예상) / 백만 US$/년(자체 유통 기준 지출) / 개월 / 개월",
+   "evidence_type": "주장",
+   "source_name": "Supply Chain Dive 'Is self-distribution right for your hospital system?'",
+   "source_type": "언론",
+   "url": "https://www.supplychaindive.com/news/hospital-supply-chain-self-distribution-analysis/512677/",
+   "location": "본문·통계 박스",
+   "source_date": "2017-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e47",
+   "item": "EC-12",
+   "summary": "같은 매체의 'hospitals are taking control of their supply chain'(2017-12-11)은 IU Health가 통합 서비스센터에 $900만 넘게 투자해 연 $310만 절감을 기대하고 3년 안에 회수할 계획이라고 쓴다. 자체 유통의 현실적인 5년 전망은 연 3~5% 절감(15~20% 전망은 이례적이라는 Vizient 컨설턴트 견해)이고, 5년차 비교표는 적시(JIT) 구매 모델이 공급품 비용 2~5% 상승·연 3~6% 절감, 통합 서비스센터 모델이 직접 계약으로 공급품 비용 2~5% 하락·연 3~6% 절감이라고 적는다.",
+   "figure": "9+ / 3.1 / 3 / 3~5 / 2~5 / 3~6",
+   "unit": "백만 US$(투자) / 백만 US$/년(기대 절감) / 년(회수 계획) / %/년(현실적 절감) / %(공급품 비용 증감) / %/년",
+   "evidence_type": "추정",
+   "source_name": "Supply Chain Dive '2 ways hospitals are taking control of their supply chain'",
+   "source_type": "언론",
+   "url": "https://www.supplychaindive.com/news/hospital-supply-chain-distribution-models/512678",
+   "location": "본문·Year 0/Year 5 표",
+   "source_date": "2017-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "컨설턴트 모형 전망치. 3PL 외주와의 비교는 없음"
+  },
+  {
+   "ref": "e48",
+   "item": "EC-12",
+   "summary": "Azzi 외(Strategic Outsourcing: An International Journal 6(1):48-64, 2013)는 이탈리아 베네토 지역 보건 네트워크의 병원 약국·병동 의약품 물류를 사례로 시스템 다이내믹스 시뮬레이션과 민감도 분석을 해 '물류 외주가 자주 가장 경제적인 선택'이라고 결론짓고, 의료 분야 make-or-buy 판단을 위한 첫 시도라고 적는다.",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Emerald 'Drug inventory management and distribution: outsourcing logistics to third-party providers'",
+   "source_type": "학술",
+   "url": "https://emerald.com/insight/content/doi/10.1108/17538291311316063/full/html",
+   "location": "초록",
+   "source_date": "2013-02",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "유료 본문의 비용 수치(유로) 미확인"
+  },
+  {
+   "ref": "e49",
+   "item": "EC-12",
+   "summary": "검색 결과 요약: 한국의료QA학회지 9권 1호(2002) '우리나라 종합병원 진료재료 구매와 재고관리 질 향상 방안' 조사에서 조사 병원의 SPD 시행률은 약 76.5%, 정량보충제 실시율은 약 65.5%였다.",
+   "figure": "76.5 / 65.5",
+   "unit": "%(SPD 시행률) / %(정량보충제 실시율)",
+   "evidence_type": "사실",
+   "source_name": "한국의료QA학회지 9(1)",
+   "source_type": "학술",
+   "url": "https://koreascience.kr/article/JAKO200213067171954.pdf",
+   "location": "검색 결과 스니펫",
+   "source_date": "2002",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "PDF는 열었으나 글꼴 문제로 본문 텍스트 추출 실패. 'SPD'의 정의(원내 자체 운영 포함 여부) 미확인"
+  },
+  {
+   "ref": "e50",
+   "item": "EC-12",
+   "summary": "검색 결과 요약: 한국병원경영학회지(2012) 논문은 강남 S대학병원의 정량보충제(par level) 도입 사례에서 시약 재료비가 2009 회계연도에 약 3억500만원 줄었다고 보고하고, 단일 병원 연구라 일반화에 한계가 있다고 밝힌다.",
+   "figure": "305,000,000",
+   "unit": "원/년(시약 재료비 감소, 2009 회계연도)",
+   "evidence_type": "사실",
+   "source_name": "한국병원경영학회지(koreascience JAKO201209857778652)",
+   "source_type": "학술",
+   "url": "https://koreascience.kr/article/JAKO201209857778652.pdf",
+   "location": "검색 결과 스니펫",
+   "source_date": "2012",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "원내 자체 운영 방식 개선 사례(외주 비교 아님). PDF 다운로드 실패"
+  }
+ ],
+ "not_found": [
+  {
+   "item": "EC-02",
+   "queries": [
+    "智能耗材柜 中标公告 单价 医院 RFID 高值耗材柜 采购",
+    "Pyxis SupplyStation OR \"Omnicell supply\" cabinet contract award price per unit hospital purchase RFID supply cabinet cost"
+   ],
+   "note": "RFID 캐비닛·서플라이 캐비닛의 대당 가격(조달·견적·중고)은 찾지 못함. 중국 검색에서는 智能药柜 예산만 나오고 耗材柜 중标 단가는 없었고, 미국 연방 발주는 총액만 있고 수량이 없음. 국내 ADC 입찰의 낙찰가(천안)와 학술 논문의 RFID 캐비닛 구입가도 미확인"
+  },
+  {
+   "item": "EC-06",
+   "queries": [
+    "デジタルピッキングシステム 導入費用 表示器 1個 価格 円 間口",
+    "DPS 디지털 피킹 시스템 구매 입찰 표시기 수량 추정가격 약제부 물류",
+    "电子标签拣选系统 亮灯拣货 中标结果 单价 元/个 电子标签 采购",
+    "electronic shelf labels cost per tag installation base station price 2025"
+   ],
+   "note": "PTL 위치당 단가·설치비의 공급사 견적이나 조달 기록(한·일·중)은 찾지 못함. 소매용 ESL 가격과 Voodoo 스타터 키트 구성만 확보. 일본 기사는 참고가격 비공개·자료 청구라고 적음"
+  },
+  {
+   "item": "EC-08",
+   "queries": [
+    "의료장비 유지보수 계약 연간 비용 구매가 대비 % 관행 병원 유지보수 요율",
+    "상용SW 유지관리 요율 구매가 대비 % 2026 공공 SW사업 대가산정 가이드 하드웨어 유지보수 요율",
+    "mobile robot AMR annual service contract cost percent of purchase price maintenance agreement tiers response time",
+    "로봇 유지보수 비용 연간 구매가의 % 무상 AS 기간 이후 유상 유지보수 계약 물류로봇 병원"
+   ],
+   "note": "국내 장비·로봇 유지보수 연간 요율(구매가 대비 %)의 공개 관행 자료와 SLA 대응시간 등급별 가격표는 찾지 못함. 한국로봇산업진흥원 2026 실증사업 공고(KIRIA-PMS-2026-007, HWP)를 내려받았으나 변환 도구 설치가 허용되지 않아 사후관리·유지보수 조건을 읽지 못함. 상용SW 등급별 유지관리 요율 원문(협회 가이드)도 미열람"
+  },
+  {
+   "item": "EC-09",
+   "queries": [
+    "2026년 엔지니어링 노임단가 공표 한국엔지니어링협회 기술사 특급기술자 일",
+    "\"467,217\" 엔지니어링 노임단가 기술사"
+   ],
+   "note": "한국엔지니어링협회 2026년 적용(2025년 조사) 원문 보고서는 찾지 못함(협회 사이트 503, 블로그 재게시 수치만 확보). 2027년 적용 SW기술자 평균임금은 2026-12-08 현재 게시 전"
+  },
+  {
+   "item": "EC-10",
+   "queries": [
+    "hospital autonomous delivery robot cost-benefit analysis return on investment study TUG payback years journal",
+    "automated guided vehicles hospital logistics economic evaluation total cost of ownership study porters replaced annual savings",
+    "病院 搬送ロボット 導入 費用対効果 人件費 削減 年間 万円 検体 薬剤 搬送 回収期間",
+    "병원 배송로봇 도입 효과 분석 비용 절감 이송 인력 시간 연간 억원 자율주행 로봇 병원 사례 경제성"
+   ],
+   "note": "TUG·Relay·국내 배송 로봇의 동료 심사 TCO·회수기간 연구는 찾지 못함. 국내 기사는 정성 효과와 '대당 억 단위' 표현만 있음(B8:e25와 같은 내용). Tampere 석사논문(Tays 병원)은 봇 차단 페이지로 열지 못함"
+  },
+  {
+   "item": "EC-11",
+   "queries": [
+    "automated dispensing cabinets economic evaluation cost savings hospital ward study nurse time medication errors cost-benefit",
+    "RFID smart cabinet hospital medical supplies inventory cost reduction study journal catheterization laboratory economic analysis"
+   ],
+   "note": "서플라이·RFID 캐비닛의 구입가를 포함한 학술 경제성 분석은 찾지 못함(Cruces RFID 연구는 B4:e37·B6:e40에 이미 있고 구입가 없음). 국내 ADC 경제성 학술 연구는 예산 소진으로 미실행"
+  },
+  {
+   "item": "EC-12",
+   "queries": [
+    "SPD 委託費 導入効果 直営 比較 病院 物品管理 費用 削減 調査 論文",
+    "병원 물류 아웃소싱 자체 운영 비용 비교 연구 SPD 도입 효과 재고 절감 국내 병원 논문",
+    "hospital supply chain outsourcing versus in-house logistics cost comparison study third-party logistics hospitals savings percent"
+   ],
+   "note": "일본 SPD 위탁료 수준(병상당·월액)과 직영 대비 비용을 직접 비교한 정량 연구는 찾지 못함. 이탈리아 Azzi 외(2013) 본문 수치는 유료라 미확인"
+  }
+ ],
+ "tech_cards": [],
+ "players": [
+  {
+   "name": "한국인공지능·소프트웨어산업협회(구 한국소프트웨어산업협회, KOSA)",
+   "country": "KR",
+   "category": "PC24",
+   "product": "SW기술자 평균임금 공표(통계승인 제375001호), SW사업 대가산정 가이드 발간",
+   "url": "https://www.sw.or.kr/site/sw/ex/board/List.do?cbIdx=304",
+   "medical_reference": "",
+   "api": "",
+   "note": "2025-12 공표문의 명의가 '한국인공지능·소프트웨어산업협회장'",
+   "evidence_refs": [
+    "e1",
+    "e2",
+    "e3"
+   ]
+  },
+  {
+   "name": "한국엔지니어링협회",
+   "country": "KR",
+   "category": "PC24",
+   "product": "엔지니어링업체 임금실태조사(승인번호 제372001호) 공표, 엔지니어링 노임단가",
+   "url": "https://files-scs.pstatic.net/2024/12/29/9GpBFI2aQ5/3. 2024년도 엔지니어링업체 임금실태조사 보고서.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "협회 사이트는 이번 수집 때 503 응답",
+   "evidence_refs": [
+    "e4",
+    "e5",
+    "e6",
+    "e7"
+   ]
+  },
+  {
+   "name": "중소기업중앙회",
+   "country": "KR",
+   "category": "PC24",
+   "product": "중소제조업 직종별 임금조사(제조 노임단가)",
+   "url": "https://yellowit.co.kr/%EC%A7%81%EC%9E%A5%EC%9D%B8-%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0-%EA%B5%AD%EB%AF%BC%EB%82%B4%EC%9D%BC%EB%B0%B0%EC%9B%80%EC%B9%B4%EB%93%9C-%EB%85%B8%EB%8F%99%EB%B2%95/2026%EB%85%84-%ED%95%98%EB%B0%98%EA%B8%B0-%EC%A0%95%EB%B6%80-%EB%85%B8%EC%9E%84%EB%8B%A8%EA%B0%80%ED%91%9C-%EC%B4%9D%EC%A0%95%EB%A6%AC%EF%BD%9C%EA%B1%B4%EC%84%A4%C2%B7%EC%A0%9C%EC%A1%B0%C2%B7%EC%A0%84%EA%B8%B0%C2%B7%ED%86%B5%EC%8B%A0%C2%B7%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81-%EC%A7%81%EC%A2%85-%EA%B2%80%EC%83%89/",
+   "medical_reference": "",
+   "api": "",
+   "note": "2차 정리 블로그로만 확인",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "name": "충청남도 천안의료원",
+   "country": "KR",
+   "category": "PC26",
+   "product": "전자동 약품 분배 캐비닛 시스템 1set 구매 발주(2026-04)",
+   "url": "https://www.sankun.com/bid-info/MxEZEtMEQwh65MFfBcVYtgzDOQcyNH1rFb-2-My5204",
+   "medical_reference": "ADC 구매 입찰(2026)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "name": "파우스",
+   "country": "KR",
+   "category": "PC05",
+   "product": "천안의료원 ADC 입찰 투찰 업체(165,000,000원)",
+   "url": "https://www.sankun.com/bid-info/MxEZEtMEQwh65MFfBcVYtgzDOQcyNH1rFb-2-My5204",
+   "medical_reference": "",
+   "api": "",
+   "note": "낙찰 여부·취급 제품 미확인",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "name": "충청남도 서산의료원",
+   "country": "KR",
+   "category": "PC26",
+   "product": "약품분배캐비닛 3대 공동구매(2026-06)",
+   "url": "https://www.sankun.com/bid-info/5qE-4EzBt0z8ZhVHRiLzQ-UEuSOGXusjaVCQUb5Hj1w",
+   "medical_reference": "ADC 구매(2026)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "name": "(사)전국지방의료원연합회",
+   "country": "KR",
+   "category": "PC24",
+   "product": "지방의료원 의료장비 공동구매 공고기관",
+   "url": "https://www.sankun.com/bid-info/5qE-4EzBt0z8ZhVHRiLzQ-UEuSOGXusjaVCQUb5Hj1w",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "name": "메디노바",
+   "country": "KR",
+   "category": "PC05",
+   "product": "서산의료원 약품분배캐비닛 공동구매 낙찰(389,000,000원)",
+   "url": "https://www.sankun.com/bid-info/5qE-4EzBt0z8ZhVHRiLzQ-UEuSOGXusjaVCQUb5Hj1w",
+   "medical_reference": "",
+   "api": "",
+   "note": "제조사인지 유통사인지, 공급 제품명 미확인",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "name": "한림대학교성심병원(학교법인 일송학원)",
+   "country": "KR",
+   "category": "PC26",
+   "product": "약제팀 Automated Dispensing Cabinet System 1 SET 구매 규격서(2025-09)",
+   "url": "https://www.hallym.or.kr/chpfile/bid/20250910_F_2_2256.pdf",
+   "medical_reference": "ADC 구매 입찰(2025), 의료서비스 로봇 다수 운영(다른 묶음 기록)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e11",
+    "e22"
+   ]
+  },
+  {
+   "name": "上海交通大学医学院附属瑞金医院(루이진병원)",
+   "country": "CN",
+   "category": "PC26",
+   "product": "마취과 수술실 智能药柜 10套 입찰(2026-04)",
+   "url": "https://jpg.zfcg.sh.gov.cn/sh-gov-open-doc/1108QZ/afb1bbe2-5df8-40da-89e3-882336aeb207.pdf",
+   "medical_reference": "智能药柜 입찰(2026)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e12",
+    "e21"
+   ]
+  },
+  {
+   "name": "上海东松医疗科技股份有限公司",
+   "country": "CN",
+   "category": "PC20",
+   "product": "루이진병원 智能药柜 입찰 대리기관",
+   "url": "https://jpg.zfcg.sh.gov.cn/sh-gov-open-doc/1108QZ/afb1bbe2-5df8-40da-89e3-882336aeb207.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "采购代理机构",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "REUZEit Inc.",
+   "country": "US",
+   "category": "PC19",
+   "product": "중고 실험·의료 장비 재판매(Omnicell ADC 중고 매물)",
+   "url": "https://www.reuzeit.com/product/3369853-omnicell-automated-medication-dispensing-system-drug-storage-cabinet",
+   "medical_reference": "",
+   "api": "",
+   "note": "캘리포니아 Temecula 소재 중고 장비 판매사",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "DOTmed",
+   "country": "",
+   "category": "PC19",
+   "product": "의료장비 매매 장터·뉴스(HealthCare Business News)",
+   "url": "https://www.dotmed.com/listing/pharmacy-med-cart/carefusion/lot-of-16-medstation-system-universal-med-cabinet/4927865",
+   "medical_reference": "",
+   "api": "",
+   "note": "중고 MedStation 일괄 매물 게시처",
+   "evidence_refs": [
+    "e14",
+    "e23"
+   ]
+  },
+  {
+   "name": "Surplus Record / Fram Fram LLC",
+   "country": "",
+   "category": "PC19",
+   "product": "중고 장비 거래 목록(Pyxis MedStation 327 64대)",
+   "url": "https://surplusrecord.com/listing/carefusion-bd-pyxis-md-medstation-327-anesthesia-station-es-2016-2017-64-available-units-693432/",
+   "medical_reference": "",
+   "api": "",
+   "note": "판매자 Fram Fram LLC",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "name": "CareFusion Solutions(BD Pyxis)",
+   "country": "US",
+   "category": "PC05",
+   "product": "Pyxis MedStation·SupplyStation 등 ADC·서플라이 캐비닛",
+   "url": "https://projects.propublica.org/coronavirus-contracts/contracts/36C25521P0288",
+   "medical_reference": "미국 VA(2021 서플라이 캐비닛 발주), 브라질 Sírio-Libanês 병원(2013~ 시범)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e14",
+    "e15",
+    "e16",
+    "e38"
+   ]
+  },
+  {
+   "name": "Omnicell",
+   "country": "US",
+   "category": "PC05",
+   "product": "OmniRx·XT 시리즈 ADC, 캐비닛·로봇 조제 서비스 계약",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4563942/",
+   "medical_reference": "그르노블 대학병원 외과 ICU 3곳(2012~), 영국 NHS 서비스 계약(2026~2030)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e13",
+    "e29",
+    "e37"
+   ]
+  },
+  {
+   "name": "MedIndexer",
+   "country": "",
+   "category": "PC26",
+   "product": "의료장비 가격 추정 안내 페이지",
+   "url": "https://www.medindexer.com/knowledge/medical-cabinets-price-estimate",
+   "medical_reference": "",
+   "api": "",
+   "note": "AI 생성 콘텐츠 표기",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "name": "KORONA POS",
+   "country": "",
+   "category": "PC26",
+   "product": "POS 소프트웨어, ESL 가격 안내 블로그",
+   "url": "https://koronapos.com/blog/how-much-do-electronic-shelf-labels-cost/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "Minew",
+   "country": "",
+   "category": "PC12",
+   "product": "2.9인치 BLE 5.0 전자 선반 라벨",
+   "url": "https://koronapos.com/blog/how-much-do-electronic-shelf-labels-cost/",
+   "medical_reference": "",
+   "api": "",
+   "note": "KORONA POS 글의 제품 예시($5~13)",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "Voodoo Robotics",
+   "country": "US",
+   "category": "PC12",
+   "product": "Cloud Display Device(무선 e-ink PTL), Turbo II 라우터, Starter Kit $5,000",
+   "url": "https://voodoorobotics.com/pricing/",
+   "medical_reference": "",
+   "api": "",
+   "note": "1차 B6에도 기록",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "name": "MD Buyline",
+   "country": "",
+   "category": "PC20",
+   "product": "병원 장비 구매·서비스 계약 벤치마크·자문",
+   "url": "https://www.dotmed.com/legal/print/story.html?nid=32066",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "name": "Advanced Ultrasound Solutions",
+   "country": "",
+   "category": "PC26",
+   "product": "초음파 장비 제3자 수리·서비스 계약",
+   "url": "https://advancedultrasound.com/?p=4275",
+   "medical_reference": "",
+   "api": "",
+   "note": "장비 서비스 계약 비율 자료 출처",
+   "evidence_refs": [
+    "e24"
+   ]
+  },
+  {
+   "name": "Robotomated",
+   "country": "",
+   "category": "PC26",
+   "product": "로봇 가격·유지보수·ROI 정보 사이트",
+   "url": "https://robotomated.com/learn/cost/robot-maintenance-cost-annual",
+   "medical_reference": "",
+   "api": "",
+   "note": "1차 B8에도 기록. 일부 페이지 410",
+   "evidence_refs": [
+    "e25",
+    "e35"
+   ]
+  },
+  {
+   "name": "Mordor Intelligence / GII 코리아",
+   "country": "",
+   "category": "PC26",
+   "product": "의료기기 유지보수 시장 보고서(한국어 판매 GII)",
+   "url": "https://giikorea.co.kr/report/moi2114583-medical-equipment-maintenance-market-share.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "name": "Avidbots(Avidbots Korea)",
+   "country": "CA",
+   "category": "PC26",
+   "product": "자율주행 바닥청소 로봇 Neo, 유상 골드 서비스 플랜",
+   "url": "https://avidbots.com/assets/Knowledge/Korean/Avidbots_Gold_Service_Plan_KO_A4_WEB-_compressed.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "한국 지사 서울 강남구 테헤란로 518",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "name": "National Yang Ming Chiao Tung University",
+   "country": "TW",
+   "category": "PC22",
+   "product": "병원 배송 로봇 비용효과 분석(ISPOR 2026)",
+   "url": "https://www.ispor.org/heor-resources/presentations-database/presentation-cti/ispor-2026/poster-session-1-5/cost-effectiveness-of-an-automated-delivery-robot-program-to-reduce-nursing-transport-burden-in-an-intensive-care-unit-a-hospital-provider-perspective",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "name": "Taipei Veterans General Hospital",
+   "country": "TW",
+   "category": "PC26",
+   "product": "ISPOR 2026 배송 로봇 비용효과 연구 공저자 소속",
+   "url": "https://www.ispor.org/heor-resources/presentations-database/presentation-cti/ispor-2026/poster-session-1-5/cost-effectiveness-of-an-automated-delivery-robot-program-to-reduce-nursing-transport-burden-in-an-intensive-care-unit-a-hospital-provider-perspective",
+   "medical_reference": "",
+   "api": "",
+   "note": "연구 대상 ICU가 이 병원인지는 초록에 명시되지 않음",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "name": "University of Arkansas(Manuel Rossetti)",
+   "country": "US",
+   "category": "PC22",
+   "product": "HelpMate 병원 운반 로봇 경제성 분석(1998 자료, 2000 발표)",
+   "url": "https://www.sciencedaily.com/releases/2000/05/000522082404.htm",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "name": "University of Virginia Health Sciences Center",
+   "country": "US",
+   "category": "PC26",
+   "product": "HelpMate 로봇 6대 분석 대상(591병상)",
+   "url": "https://www.sciencedaily.com/releases/2000/05/000522082404.htm",
+   "medical_reference": "1998 분석 대상, 현재 상태 미확인",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "name": "厚生労働科学研究 ICT・ロボット コスト・効果 연구반(一橋大学 荒井 耕 대표, 金沢大学 阪口 博政 등)",
+   "country": "JP",
+   "category": "PC22",
+   "product": "병원 ICT·로봇 도입 비용·효과 인터뷰 조사",
+   "url": "https://mhlw-grants.niph.go.jp/system/files/report_pdf/202503005A-buntan2.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e32",
+    "e33"
+   ]
+  },
+  {
+   "name": "京都大学医学部附属病院",
+   "country": "JP",
+   "category": "PC26",
+   "product": "반송용 로봇 시험 운용(令和7년도)",
+   "url": "https://mhlw-grants.niph.go.jp/system/files/report_pdf/202503005A-buntan7.pdf",
+   "medical_reference": "시험 운용(2025), 본격 도입은 엘리베이터 개수 자금 문제로 미정",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "Universidad Nacional de Educación a Distancia(UNED)",
+   "country": "ES",
+   "category": "PC22",
+   "product": "병원 AGV 최적화 설계 연구",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5451049",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e34"
+   ]
+  },
+  {
+   "name": "Hospital Universitario Río Hortega(바야돌리드)",
+   "country": "ES",
+   "category": "PC26",
+   "product": "AGV 6대 원내 물류(2009 개원 이후)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5451049",
+   "medical_reference": "AGV 6대 운영(2017 논문 기준)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e34"
+   ]
+  },
+  {
+   "name": "Fraunhofer IMW",
+   "country": "DE",
+   "category": "PC22",
+   "product": "병원 반송 로봇 수명주기비용 분석",
+   "url": "https://www.moez.fraunhofer.de/en/news/transportation-robot.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "MOEZ 주소가 IMW 주소로 리디렉트된 뒤 404",
+   "evidence_refs": [
+    "e36"
+   ]
+  },
+  {
+   "name": "그르노블 대학병원(Hôpital Michallon)",
+   "country": "FR",
+   "category": "PC26",
+   "product": "외과계 ICU 3곳 Omnicell ADS",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4563942/",
+   "medical_reference": "2012~ ADS 운영(2015 논문 기준)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "name": "Hospital Sírio-Libanês",
+   "country": "BR",
+   "category": "PC26",
+   "product": "Pyxis ADS 시범 도입(2013-09) 후 16개 병동 확대",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5666447/",
+   "medical_reference": "Pyxis 운영(2017 논문 기준)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e38"
+   ]
+  },
+  {
+   "name": "연세대학교 보건행정학부·원주세브란스기독병원 연구진",
+   "country": "KR",
+   "category": "PC22",
+   "product": "상급종합병원 3PL 외주 경제성 분석(2023)",
+   "url": "https://koreascience.kr/article/JAKO202316457664443.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e40"
+   ]
+  },
+  {
+   "name": "复旦大学附属金山医院",
+   "country": "CN",
+   "category": "PC26",
+   "product": "全医疗供应链集配商服务 입찰(2026), 원내 SPD 플랫폼 운영",
+   "url": "https://jpg.zfcg.sh.gov.cn/sh-gov-open-doc/1108QZ/ce5e150c-30c5-4555-b3f8-c01044071bb0.pdf",
+   "medical_reference": "SPD 플랫폼 관리(입찰 문서 기준)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e41"
+   ]
+  },
+  {
+   "name": "上海财瑞建设管理有限公司",
+   "country": "CN",
+   "category": "PC20",
+   "product": "金山医院 집배상 서비스 입찰 대리기관",
+   "url": "https://jpg.zfcg.sh.gov.cn/sh-gov-open-doc/1108QZ/ce5e150c-30c5-4555-b3f8-c01044071bb0.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e41"
+   ]
+  },
+  {
+   "name": "Anhui Provincial Hospital",
+   "country": "CN",
+   "category": "PC26",
+   "product": "간호단위 30곳 SPD 의료소모품 물류 모델",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7145919/",
+   "medical_reference": "SPD 적용(2019 논문 기준)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e42"
+   ]
+  },
+  {
+   "name": "仙台市立病院",
+   "country": "JP",
+   "category": "PC26",
+   "product": "물품관리·반송·멸균 일괄 위탁(2018-04~2021-03)",
+   "url": "https://hospital.city.sendai.jp/pdf/SPD-18.pdf",
+   "medical_reference": "SPD 위탁",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e44"
+   ]
+  },
+  {
+   "name": "トリオシステムプランズ",
+   "country": "JP",
+   "category": "PC16",
+   "product": "병원 물류 시스템 TrioBuppin",
+   "url": "https://hospital.city.sendai.jp/pdf/SPD-18.pdf",
+   "medical_reference": "센다이 시립병원 사용(2017 사양서 기준)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e44"
+   ]
+  },
+  {
+   "name": "日本シューター",
+   "country": "JP",
+   "category": "PC14",
+   "product": "병원 중형 반송기·대구경 기송관",
+   "url": "https://hospital.city.sendai.jp/pdf/SPD-18.pdf",
+   "medical_reference": "센다이 시립병원 설비(2017 사양서 기준)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e44"
+   ]
+  },
+  {
+   "name": "Balgrist University Hospital(Uniklinik Balgrist)",
+   "country": "CH",
+   "category": "PC26",
+   "product": "의료제품 창고 외부화·수술실 직납 외주(2004~)",
+   "url": "https://healthmanagement.org/c/hospital/issuearticle/outsourcing-of-logistics-services-in-hospital",
+   "medical_reference": "외주 물류(2008 기사 기준)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e45"
+   ]
+  },
+  {
+   "name": "Indiana University Health",
+   "country": "US",
+   "category": "PC26",
+   "product": "자체 통합 서비스센터(로봇 피킹) 자가 유통",
+   "url": "https://www.supplychaindive.com/news/hospital-supply-chain-self-distribution-analysis/512677/",
+   "medical_reference": "통합 서비스센터 구축(2017~2018)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e46",
+    "e47"
+   ]
+  },
+  {
+   "name": "Medline",
+   "country": "US",
+   "category": "PC19",
+   "product": "의료 공급품 유통사(IU Health 거래처)",
+   "url": "https://www.supplychaindive.com/news/hospital-supply-chain-self-distribution-analysis/512677/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e46"
+   ]
+  },
+  {
+   "name": "Vizient",
+   "country": "US",
+   "category": "PC19",
+   "product": "GPO·공급망 컨설팅(자가 유통 전망 발언)",
+   "url": "https://www.supplychaindive.com/news/hospital-supply-chain-self-distribution-analysis/512677/",
+   "medical_reference": "",
+   "api": "",
+   "note": "SFDPH Omnicell 계약 GPO로도 기록(C5)",
+   "evidence_refs": [
+    "e46",
+    "e47"
+   ]
+  },
+  {
+   "name": "University of Padova / ARSS Veneto",
+   "country": "IT",
+   "category": "PC22",
+   "product": "의약품 물류 외주 make-or-buy 시뮬레이션 연구",
+   "url": "https://emerald.com/insight/content/doi/10.1108/17538291311316063/full/html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e48"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "EC-02",
+   "where": "충청남도 천안의료원(한국)",
+   "what": "전자동 약품 분배 캐비닛 시스템 1set 구매",
+   "period": "2026-04 공고~",
+   "status": "불명",
+   "detail": "추정가격 154,545,455원, 배정예산 1억7천만원, 4개사 참가. 낙찰 결과·납품 여부 미확인.",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "item": "EC-02",
+   "where": "충청남도 서산의료원(한국)",
+   "what": "약품분배캐비닛 3대 등 공동구매(전국지방의료원연합회)",
+   "period": "2026-06 공고~",
+   "status": "불명",
+   "detail": "배정예산 4억150만원, 낙찰 메디노바 3억8,900만원. 설치·가동 여부 미확인.",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "item": "EC-02",
+   "where": "한림대학교성심병원(한국)",
+   "what": "약제팀 ADC 1 SET 구매(One-Cell 캐비닛, 지문 인증, 무상 하자담보 3년)",
+   "period": "2025-09 규격 공고~",
+   "status": "불명",
+   "detail": "가격·낙찰자 미확인.",
+   "evidence_refs": [
+    "e11",
+    "e22"
+   ]
+  },
+  {
+   "item": "EC-02",
+   "where": "상하이 루이진병원(중국)",
+   "what": "마취과 수술실 智能药柜 10套와 관리 시스템",
+   "period": "2026-04 입찰~",
+   "status": "불명",
+   "detail": "최고한가 200만 위안, 원제조사 보증 6년 이상, 연간 전부보장 보수계약가 구입가 5% 이하 요구. 낙찰 결과 미확인.",
+   "evidence_refs": [
+    "e12",
+    "e21"
+   ]
+  },
+  {
+   "item": "EC-11",
+   "where": "그르노블 대학병원 외과계 ICU 3곳(프랑스)",
+   "what": "Omnicell OmniRx ADS 3대(비프로파일)",
+   "period": "2011 투자(0년차)~, 재무 분석 2012~2016",
+   "status": "불명",
+   "detail": "총 투자 €126,000, 5년 NPV(4%) +€510,404, 보관 비용 €44,298 감소, 간호 시간 14.7시간/일 확보, 약제 보조인력 3.5시간/일 추가.",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "item": "EC-11",
+   "where": "Hospital Sírio-Libanês(브라질 상파울루)",
+   "what": "Pyxis ADS 시범(11병상 병동) 후 16개 병동 확대",
+   "period": "2013-09~",
+   "status": "불명",
+   "detail": "초기 투자 R$206,065, 인건비 절감만으로 5년 회수 계산, 약물 이상사건 감소는 유의하지 않음.",
+   "evidence_refs": [
+    "e38"
+   ]
+  },
+  {
+   "item": "EC-10",
+   "where": "대만 3차 의료기관 ICU",
+   "what": "구역 기반 배송 로봇 프로그램(물품·약품·린넨 운반)",
+   "period": "~2026(ISPOR 2026 발표)",
+   "status": "불명",
+   "detail": "운반 시간 81.6% 감소, 연 553 간호 시간 확보, 연간화 비용 NT$1.65백만, 절감 간호 1시간당 NT$2,984(통상 임금보다 높음).",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "item": "EC-10",
+   "where": "University of Virginia Health Sciences Center(미국, 591병상)",
+   "what": "HelpMate 자율 운반 로봇 6대 대 운반원 15명 비교",
+   "period": "1998 분석",
+   "status": "불명",
+   "detail": "초기 $612,500·연 운영 $154,500 대 인력 연 $448,228, 회수 2년5개월~3년6개월 계산.",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "item": "EC-10",
+   "where": "일본 A병원(익명, 500병상 이상, 후생노동과학연구 인터뷰)",
+   "what": "반송 로봇 3대, 검사부–채혈실 검체 운반",
+   "period": "2025-04 시험 운용~(3년 검토 후)",
+   "status": "운영 중",
+   "detail": "하루 40~50건, 엘리베이터 개조 없이 암으로 버튼 조작, 정식 계약 예정이라고 기술. 금액 미공개.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "item": "EC-10",
+   "where": "일본 B병원(익명, 500병상 이상, 후생노동과학연구 인터뷰)",
+   "what": "반송 로봇 도입 검토",
+   "period": "2019 검토",
+   "status": "중단",
+   "detail": "2019년에 검토했으나 가격 면에서 단념했다고 표3에 기재. 이후 재검토 여부 미기재.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "item": "EC-10",
+   "where": "일본 C병원(익명, 300~499병상, 후생노동과학연구 인터뷰)",
+   "what": "반송 로봇 공동개발·실증(약제 정시·수혈 임시 반송)",
+   "period": "2023~ 실증, 2026년도 정식 릴리스 예정",
+   "status": "불명",
+   "detail": "도입 비용 항목: 로봇 본체(5년 상정), Wi-Fi, 온프레미스 서버, 엘리베이터 개수, 자동문. 사람 대체로는 비쌀 수 있다는 인식.",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "item": "EC-10",
+   "where": "京都大学医学部附属病院(일본)",
+   "what": "야간·휴일 물품 반송 로봇 시험 운용",
+   "period": "2025(令和7년도) 시험 운용",
+   "status": "불명",
+   "detail": "엘리베이터 개수 비용이 수천만 엔 규모로 견적돼 자금 조달 검토 중, 비용효과 시산 미실시.",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "item": "EC-10",
+   "where": "Hospital Universitario Río Hortega(스페인 바야돌리드)",
+   "what": "AGV 6대 원내 물류(린넨 등)",
+   "period": "2009~",
+   "status": "불명",
+   "detail": "2017 논문 시뮬레이션에서 4대로 같은 일을 할 수 있다고 보고, AGV 단가 €90,000 이상. 구현은 자금 확보 시.",
+   "evidence_refs": [
+    "e34"
+   ]
+  },
+  {
+   "item": "EC-12",
+   "where": "한국 상급종합병원(약 860병상, 익명)",
+   "what": "치료재료 3자 물류(3PL) 외주, 원외 창고 신설",
+   "period": "~2022(논문 시점 6개월 이상 운영)",
+   "status": "운영 중",
+   "detail": "통합 외주용역비 월 6,075만원, 물류 행정인력 5→1명, 5년 NPV 17.3억원·IRR 64%(편익에 공간 기회비용 포함). 외주업체 만족도는 상대적으로 낮음.",
+   "evidence_refs": [
+    "e40"
+   ]
+  },
+  {
+   "item": "EC-12",
+   "where": "복단대학 부속 금산병원(중국 상하이)",
+   "what": "의료 소모품 공급망 집배상 3개 포장 선정, SPD 플랫폼 관리비 공급사 부담",
+   "period": "2026-06 공고~(1년)",
+   "status": "불명",
+   "detail": "총예산 2억4천만 위안, 할인율 입찰, 창고 3,000㎡·응급 2시간·주재 인력 요구.",
+   "evidence_refs": [
+    "e41"
+   ]
+  },
+  {
+   "item": "EC-12",
+   "where": "Anhui Provincial Hospital(중국 허페이)",
+   "what": "간호단위 30곳 SPD 의료소모품 물류",
+   "period": "~2019",
+   "status": "불명",
+   "detail": "월 발주 10.40→0.20회, 병상당 일일 소모품 비용 $30.19→$23.96, 소모품 비용 15% 감소.",
+   "evidence_refs": [
+    "e42"
+   ]
+  },
+  {
+   "item": "EC-12",
+   "where": "仙台市立病院(일본, 525병상)",
+   "what": "물품관리·멸균·수술지원·반송·마스터 관리 일괄 위탁",
+   "period": "2018-04~2021-03",
+   "status": "불명",
+   "detail": "위탁료 미기재. 이후 계약 상황 미확인.",
+   "evidence_refs": [
+    "e44"
+   ]
+  },
+  {
+   "item": "EC-12",
+   "where": "Balgrist University Hospital(스위스)",
+   "what": "의료제품 창고 외부화, 수술실 키트 직납·선반 보충 외주",
+   "period": "2004-11~",
+   "status": "불명",
+   "detail": "수술실 공급망 외주 비용 구매액의 5% 미만, 추가 인력 없음, 2008 기사 시점 3년 운영 만족.",
+   "evidence_refs": [
+    "e45"
+   ]
+  },
+  {
+   "item": "EC-12",
+   "where": "Indiana University Health(미국)",
+   "what": "로봇 피킹 통합 서비스센터 기반 자가 유통",
+   "period": "2016~2018 구축",
+   "status": "불명",
+   "detail": "투자 $900만~1,000만, 연 $310만 절감 기대, 3년 내 회수 계획, 재고 20% 감소 예상.",
+   "evidence_refs": [
+    "e46",
+    "e47"
+   ]
+  }
+ ],
+ "collection_notes": [
+  "검색 예산 24회를 모두 사용했다: EC-09 3회, EC-02 4회(국내 ADC 입찰, 중고 시장, 중국 조달, 미국 서플라이 캐비닛 발주), EC-06 3회, EC-08 4회, EC-10 4회, EC-11 2회, EC-12 3회, 기타(DPS 국내 입찰) 1회. 나머지는 WebFetch와 내려받은 PDF·엑셀 원문 확인으로 진행했다.",
+  "국내 ADC 조달 단가가 기관마다 다르게 나온다: 천안의료원 1set 배정예산 1억7천만원(VAT 포함), 서산의료원 3대 배정예산 4억150만원(대당 1억3,383만원), 낙찰 3억8,900만원. 중국 루이진병원은 10套 최고한가 200만 위안(모듈·SW 포함 평균 20만 위안 이하). 1차·2차 자료의 MedServe 가이드(C5:e18)는 ADC 5년 기준 대당 $30,000~100,000, 그르노블 논문(e37)은 2012년 대당 €40,500, 브라질(e38)은 장비 R$198,066(US$85,153)이다. 구성(캐비닛 수·서랍·SW·연동)과 시점이 달라 직접 비교가 어렵다.",
+  "중고 ADC 가격은 SW 라이선스·지원 포함 여부가 표시되지 않는 경우가 많다(REUZEit $7,500, DOTmed 16대 $14,999, Surplus Record 마취 스테이션 $995). MedIndexer는 중고가가 신품 대비 30~50% 낮다고 하나 AI 생성 표기 페이지다.",
+  "유지보수 비율 자료끼리 기준이 다르다: MD Buyline 6~8%는 교체가치 기준, Advanced Ultrasound 10~14%는 구매가 기준(초음파), Robotomated 5~15%는 구매가 기준(로봇 일반), 루이진병원 입찰은 '연간 전부보장 보수계약가 ≤ 구입가 5%'를 상한으로 요구했다. 기존 C5:e26(SFDPH Omnicell)에서 연간 지원비÷일회성 장비 구매비를 계산하면 ZSFG 약 18%, LHH 약 42%(계산값, 리스 장비 매입가 기준)이고, 그르노블 논문(e37)의 실제 유지보수비는 투자비의 연 0~3.8%(계산값)였다.",
+  "보증기간 요구가 입찰마다 다르다: 한림대성심병원 ADC 무상 하자담보 3년(초과 제안 가능), 루이진병원 원제조사 보증 6년 이상, Chapuis 논문은 5년차 잔존가 10%로 가정.",
+  "SW기술자 평균임금의 평균근무일수가 자료마다 다르다: 협회 원문(2026년 적용)은 20.5일, 재게시 블로그(04noti.com)는 20.6일로 적었다(https://04noti.com/2026%EB%85%84-%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EA%B8%B0%EC%88%A0%EC%9E%90-%ED%8F%89%EA%B7%A0%EC%9E%84%EA%B8%88-%EB%85%B8%EC%9E%84%EB%8B%A8%EA%B0%80/). 2026년 적용 SW 평균임금에서 시스템SW개발자(임베디드 포함, 284,888원/일)가 응용SW개발자(378,250원/일)보다 낮다.",
+  "엔지니어링 노임단가는 2025년 적용 원문(전체 평균, 기술사 454,597원)과 2026년 적용 블로그 표기(건설부문, 기술사 467,217원)의 범위가 달라 증가율을 그대로 계산할 수 없다. 원문 보고서는 기술부문별(기계·설비, 전기, 정보통신, 건설 등) 값을 따로 공표한다.",
+  "ADC 경제성 학술 결과는 방향이 엇갈린다: 그르노블 ICU(고비용 병동)는 5년 내 회수, 브라질은 인건비만으로 5년 회수, Ahtiainen 체계적 고찰은 소규모 병동 절감 근거 없음과 ADC가 피한 오류당 비용이 다른 자동화보다 약 15배 높다는 연구를 함께 적었다. 대만 ICU 배송 로봇 연구는 절감 간호시간당 비용이 통상 임금보다 높다고 보고했다.",
+  "병원 반송 로봇 비용 연구에서 엘리베이터 연동 개수비가 별도 큰 항목으로 반복해 나온다(교토대병원 수천만 엔 견적, C병원 제어반 단위 개수). 1차·2차 자료의 엘리베이터 연동 근거와 함께 볼 만하다.",
+  "외주·SPD 비교 연구의 편익 구성이 다르다: 국내 3PL 논문(e40)은 6개월 편익의 약 절반이 원내 창고 공간 기회비용(평당 건축비 700만원 적용)이고, 중국 금산병원 입찰(e41)은 SPD 플랫폼 관리비를 공급사가 부담하는 구조라 병원이 내는 물류 서비스 대가가 따로 보이지 않는다. 스위스 Balgrist는 외주 물류비를 구매액의 5% 미만으로 적었다.",
+  "더 훑을 만한 출처: 나라장터 원문(천안의료원 ADC 낙찰가, 한림대성심 낙찰가), 상하이 정부조달 사이트의 루이진 智能药柜 中标公告, 한국로봇산업진흥원 2026 실증사업 공고 HWP(사후관리 조건), 한국엔지니어링협회 2025년도 보고서 원문, 일본 J-STAGE 阪口 외 SPD 리뷰 본문 PDF, Tampere 대학 Yli-Peltola 석사논문, ISPOR 포스터 원문, Pedan 외(2017) 병원 AGV 경제성 논문.",
+  "새 조사 질문 후보: 국내 ADC·스마트 캐비닛 공급사의 유상 유지보수 요율(보증 종료 후), 국내 공공병원 입찰의 무상 보증 기간 분포, 일본 SPD 위탁료의 병상당 월액 수준, 한의원·의원급 소규모 시설에 쓰인 캐비닛·로봇의 가격 사례."
+ ]
+}
