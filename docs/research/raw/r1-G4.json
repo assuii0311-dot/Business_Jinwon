@@ -1,0 +1,1615 @@
+{
+ "batch": "G4",
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "CS-08",
+   "summary": "과학기술정보통신부 제22차 ICT 규제샌드박스 심의위원회(2022-06-20)가 약국 앞 화상판매기(화상투약기)로 심야·공휴일에 약사 원격 상담을 거쳐 일반의약품을 파는 실증특례를 조건부 승인했다. 1단계는 3개월 내 10개 약국 한정, 6개월~1년 사이 복지부와 확대 협의, 1년 이후 최대 1000개 약국까지 검토. 11개 효능군, 판매 전 화상 복약지도·판매약사 성명 고지, 전 과정 녹화 6개월 보관, 화상 상담 약사는 해당 약국개설자와 고용계약 조건. 통과안은 2019년 복지부안이며 약사회는 반대해 왔다. (분야: 약국·일반의약품 판매)",
+   "figure": "1단계 10개 약국 / 최대 1000개 약국 / 11개 효능군 / 녹화 6개월 보관",
+   "unit": "곳, 개 효능군, 개월",
+   "evidence_type": "사실",
+   "source_name": "데일리팜 '약국 내 화상투약기 설치된다…격론 끝 조건부 승인'",
+   "source_type": "언론",
+   "url": "https://m.dailypharm.com/user/news/39004",
+   "location": "본문",
+   "source_date": "2022-06",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "신청 기업명은 이 기사 본문에 없음(다른 데일리팜 기사에서 쓰리알코리아로 나옴)"
+  },
+  {
+   "ref": "e2",
+   "item": "CS-08",
+   "summary": "화상투약기 1단계 시범운영(2023-03-30~06-30 집계, 수도권 약국 7곳, 전국 약 2만5000곳 중) 이용자 설문 200여명: 편의성 만족 95%(172명), 복약지도 만족 97%(176명), 재이용 의향 95%(171명). 이용 요일 일요일 48%·토요일 26%·평일 26%, 시간대 22~24시 27%·18~20시 24%·20~22시 18%, 증상 감기 30%·해열진통 18%·소화불량·설사 17%. 약국별 이용 건수는 공개되지 않았고 참여 약국 이용률은 '아주 높지는 않다'는 반응. 소화제는 11개 효능군에 없어 판매 불가. 2단계 최소 600개 약국 참여를 회사가 기대. (분야: 약국·일반의약품 판매)",
+   "figure": "7곳 / 만족 95% / 일요일 48% / 22~24시 27%",
+   "unit": "곳, %",
+   "evidence_type": "주장",
+   "source_name": "데일리팜 ''3개월 시범운영' 화상투약기 운영실적 열어보니…'",
+   "source_type": "언론",
+   "url": "https://www.dailypharm.com/user/news/24641",
+   "location": "본문",
+   "source_date": "2023-09",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "설문 수치는 사업자(쓰리알코리아) 측 자료를 기사화한 것으로 보임. 이용 건수는 비공개"
+  },
+  {
+   "ref": "e3",
+   "item": "CS-08",
+   "summary": "데일리팜 2023 10대뉴스: 개발 10년 만에 약국에 설치된 화상투약기가 3월 30일부터 서울·경기·인천 약국 7곳에서 1단계 실증을 마쳤고, 서울 25개 자치구 중 1곳에만 설치돼 홍보가 어려웠다. 2단계는 최대 600대·지역 제한 해제, 3단계 최대 1,000대 계단식 확대이며 12월 중순 예정이던 2차 실증은 1월로 미뤄질 전망이었다. 한약사회(한약사 개설 약국 700~800곳)는 약국개설자(약사) 한정 조건에 대해 별도 실증특례를 신청했다. (분야: 약국·일반의약품 판매)",
+   "figure": "7곳 / 2단계 최대 600대 / 3단계 최대 1,000대",
+   "unit": "곳, 대",
+   "evidence_type": "사실",
+   "source_name": "데일리팜 '[2023 10대뉴스] ⑥화상투약기 첫선...실증특례 개시'",
+   "source_type": "언론",
+   "url": "https://www.dailypharm.com/user/news/21626",
+   "location": "본문",
+   "source_date": "2023-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "기기 가격·이용료는 기사에 없음"
+  },
+  {
+   "ref": "e4",
+   "item": "CS-08",
+   "summary": "제40차 ICT 규제샌드박스 심의위원회(2025-03-28)가 화상투약기 실증특례를 2025-03-30~2027-03-29로 2년 연장했다(첫 특례 2023-03-30~2025-03-30, 최대 4년). 복지부는 특례기간 '운영 실적이 저조했던 점'과 '불필요한 사회적 갈등 초래 가능성'을 들어 품목 확대·연장에 신중론을 냈고, 국무조정실은 신산업 규제혁신위원회를 통해 품목 확대를 권고했다. 설치 약국 수·이용 실적 수치는 기사에 없다. (분야: 약국·일반의약품 판매)",
+   "figure": "연장 2025-03-30~2027-03-29 / 최대 4년",
+   "unit": "기간",
+   "evidence_type": "사실",
+   "source_name": "데일리팜 '화상투약기 실증특례 2년 연장…'최대 4년' 채운다'",
+   "source_type": "언론",
+   "url": "https://m.dailypharm.com/user/news/7235",
+   "location": "본문",
+   "source_date": "2025-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "관련 기사 제목에는 효능군 11개→24개 확대 언급이 있으나 본문에서 확인 못함"
+  },
+  {
+   "ref": "e5",
+   "item": "CS-08",
+   "summary": "약사법 제50조제1항은 약국개설자·의약품판매업자가 그 약국 또는 점포 이외의 장소에서 의약품을 판매하지 못하게 하고(시장·군수·구청장 승인 시 예외), 제44조제1항은 약국 개설자(근무 약사·한약사 포함)가 아니면 의약품을 판매하거나 판매 목적으로 취득할 수 없게 한다. 제44조의2는 안전상비의약품(20개 품목 이내 고시)을 약국이 아닌 24시간 연중무휴 점포에서 등록 후 판매하는 예외를 둔다. 조문에 자동판매기·화상판매 관련 명시 규정은 없다. (분야: 약국·일반의약품 판매)",
+   "figure": "안전상비의약품 20개 품목 이내",
+   "unit": "품목",
+   "evidence_type": "사실",
+   "source_name": "국가법령정보센터 약사법 [시행 2026.11.12.] [법률 제21692호, 2026.5.26., 일부개정]",
+   "source_type": "공공·법령",
+   "url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=286219&efYd=20261112&chrClsCd=010202&urlMode=lsInfoP&viewCls=lsInfoP&ancYnChk=0",
+   "location": "제44조제1항, 제44조의2제1항·제2항, 제50조제1항",
+   "source_date": "2026-11",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "법령 본문 전체에서 '자동판매', '화상', '원격' 문구는 찾지 못함"
+  },
+  {
+   "ref": "e6",
+   "item": "CS-08",
+   "summary": "일본 내각관방 신기술등실증제도(규제 샌드박스) 자료: 다이쇼제약이 2025-01-06 신청, 2025-02-25 인정받은 'OTC 판매기를 이용한 일반용의약품 판매 실증'은 약국 부지 안에 OTC 판매기를 두고 영상·음성 실시간 쌍방향 통신 기능을 더해 제1~3류 의약품을 판다. 약사가 판단 가능한 때만 작동, 20세 이상 확인, 조건 불충족자는 창구로 유도, 약사가 단말에서 판매 허가하면 결제, 남용 우려 의약품은 얼굴 인증으로 동일인 연속 구매를 막는다. 2021-04-23 인정된 전 실증은 제2·3류만 다뤘다. (분야: 약국·드럭스토어 일반의약품 판매)",
+   "figure": "신청 2025-01-06 / 인정 2025-02-25 / 20세 이상",
+   "unit": "날짜, 세",
+   "evidence_type": "사실",
+   "source_name": "内閣官房 'OTC販売機を用いた一般用医薬品販売に関する実証'(資料1)",
+   "source_type": "공공·법령",
+   "url": "https://www.cas.go.jp/jp/houdou/pdf/20250225_shiryou1.pdf",
+   "location": "1~2쪽(실증 배경·계획), 5~7쪽(규제 검토: 薬機法 제5조·제7조·제36조의9·제36조의10, 施行規則 제15조의2)",
+   "source_date": "2025-02",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "WebFetch는 404였고 curl로 PDF를 받아 확인"
+  },
+  {
+   "ref": "e7",
+   "item": "CS-08",
+   "summary": "후생노동성이 국가전략특구 WG(2024-07-30)에 낸 자료: 현행 일반용의약품 판매는 약사·등록판매자가 점포 안에서 대응해야 하고 자격자 부재 장소는 점포 허가를 받을 수 없다. 다이쇼제약의 JR 신주쿠역 남쪽 개찰구 안 OTC 판매기 실증(2022-05-31~08-31, 제2·3류, 점포 영업시간에만, 점포 PC 단말로 자격자 확인 후 결제)에서는 얼굴 인증·반송 오류·보관온도 이탈 같은 오류가 있었으나 자격자가 즉시 대응해 안전성은 '일정 정도 확보 가능', 정보 제공·구매자 정보 파악 개선이 필요하다고 정리했다. 2024-01-12 검토회는 자격자가 상주하지 않는 '수도점포(受渡店舗)'를 관리점포가 원격 관리하는 방안을 제시했다. (분야: 역·드럭스토어 일반의약품 판매)",
+   "figure": "실증 2022-05-31~08-31",
+   "unit": "기간",
+   "evidence_type": "사실",
+   "source_name": "厚生労働省 医薬局総務課 'デジタル技術を活用した一般用医薬品の販売について'(国家戦略特別区域WG 提出資料)",
+   "source_type": "공공·법령",
+   "url": "https://www.chisou.go.jp/tiiki/kokusentoc_wg/r6/pdf/20240730_shiryou_1_2.pdf",
+   "location": "1~3쪽",
+   "source_date": "2024-07",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "curl로 PDF 확인. 신주쿠역 실증의 판매 건수는 자료에 없음"
+  },
+  {
+   "ref": "e8",
+   "item": "CS-08",
+   "summary": "후생노동성 '의약품 판매제도 검토회' 제6회(2023-07-14) 참고자료: 일본에서는 2004년 4월부터 심야·조조(22시~6시)에 한해 TV전화로 일반용의약품을 원격 판매하는 것이 조건부로 인정됐다가 2009년 개정 약사법 시행(등록판매자 제도 도입)과 함께 폐지됐다. 조건은 평상시 약사 상시 배치, 대상 의약품 한정, 판매 시 TV전화 필수, 기록 작성·보관, 센터 약사는 주 1회 이상 점포 근무, 센터와 점포는 같은 또는 인접 도도부현. (분야: 약국·일반의약품 판매)",
+   "figure": "2004-04 허용 ~ 2009 폐지 / 22시~6시",
+   "unit": "연도, 시각",
+   "evidence_type": "사실",
+   "source_name": "厚生労働省 第6回 医薬品の販売制度に関する検討会 参考資料2",
+   "source_type": "공공·법령",
+   "url": "https://www.mhlw.go.jp/content/11121000/001120899.pdf",
+   "location": "2쪽",
+   "source_date": "2023-07",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e9",
+   "item": "CS-08",
+   "summary": "미국 MedAvail Holdings(원격 조제·불출 키오스크 MedCenter)는 2023-01-19 약국 서비스(SpotRx) 사업에서 철수해 기술 사업만 남기겠다고 발표했고, 2023년 1분기 실적 발표에서 SpotRx 허브 약국이 맡던 MedCenter를 모두 회수하고 허브 약국 상당수를 해체했다고 밝혔다. SpotRx 약국 8곳의 처방 기록·재고 등 자산은 CVS에 매각됐다. (분야: 약국·처방약 불출 키오스크)",
+   "figure": "SpotRx 약국 8곳",
+   "unit": "곳",
+   "evidence_type": "사실",
+   "source_name": "MedAvail 'Strategic Restructuring' 보도자료·Q1 2023 실적 콜(검색 결과 요약)",
+   "source_type": "기업 자료",
+   "url": "https://streetinsider.com/Press+Releases/MedAvail+announces+Strategic+Restructuring+of+Business+to+Focus+on+Profitability/21088096.html",
+   "location": "",
+   "source_date": "2023-01",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "회수 대수·해체 허브 수는 검색 요약에 수치 없음. 같은 검색에 insidermonkey Q1 2023 콜 기록, marketscreener의 CVS 자산 매각 기사"
+  },
+  {
+   "ref": "e10",
+   "item": "CS-08",
+   "summary": "MedAvail Holdings 8-K(Item 2.05, 2024-01-19 이사회 승인): 재무 상황 대응 전략을 찾는 동안 운영비를 줄이려고 정규직 약 40%를 2024-01-22자로 해고, 연간 약 170만 달러 절감·2024년 1분기 비용 약 30만 달러 예상. 같은 회사의 EDGAR 8-K 목록에는 2024-02-02 Item 1.03(Bankruptcy or Receivership) 공시와 2023-11-17·2024-02-08 Item 3.01(상장폐지 통지) 공시가 있다. (분야: 약국·처방약 불출 키오스크)",
+   "figure": "인력 약 40% 감축 / 연 약 $1.7M 절감 / 2024-02-02 파산 관련 공시",
+   "unit": "%, 달러",
+   "evidence_type": "사실",
+   "source_name": "SEC EDGAR MedAvail Holdings Form 8-K(2024-01-23 제출) 및 8-K 공시 목록",
+   "source_type": "공공·법령",
+   "url": "https://www.sec.gov/Archives/edgar/data/1402479/000140247924000004/medavail-20240119.htm",
+   "location": "Item 2.05; EDGAR 목록(browse-edgar CIK 1402479, type 8-K)",
+   "source_date": "2024-01",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "Item 1.03 공시 본문(파산 장 구분·법원)은 열어 보지 않음. EDGAR 목록 URL: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1402479&type=8-K (사이트 내부 조회)"
+  },
+  {
+   "ref": "e11",
+   "item": "CS-08",
+   "summary": "Drug Topics 기사: Express Scripts와 MedAvail이 애리조나 피닉스·투손의 식료품점, 약국, 의원(Bayless clinics), Banner 응급실에 셀프서비스 키오스크 약국 MedCenter를 두고, 면허 약사의 감독 아래 처방약을 불출한다. 첫 시범 6대, 연말까지 15대 예상, 이용자 약 1,000명, 하루 40~300건, 90초 안에 불출, 일리노이 확대 예정. (분야: 병원 응급실·의원·소매)",
+   "figure": "시범 6대 / 15대 / 하루 40~300건 / 90초 미만",
+   "unit": "대, 건/일, 초",
+   "evidence_type": "주장",
+   "source_name": "Drug Topics 'Prescription drugs coming to a machine near you'",
+   "source_type": "언론",
+   "url": "https://www.drugtopics.com/view/prescription-drugs-coming-machine-near-you",
+   "location": "본문",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "기사 날짜를 페이지에서 확인하지 못함. 주 규제 내용은 기사에 없음"
+  },
+  {
+   "ref": "e12",
+   "item": "CS-08",
+   "summary": "매일경제신문 원문을 실은 펑황망 기사(2025-08-19): 국가약품감독관리국 2024년 제48호 공고(2024-04)는 '자조 판매기는 갑류 OTC와 처방약을 팔 수 없다'고 했다. 'A시' 시장감독관리국의 자조 판매(수령)기 관리 잠정규정 의견수렴안은 자조 수령기로 처방약·갑류 OTC를 받을 수 있게 하고 실체 약국 1곳당 최대 20대 설치를 담았다. 베이징 규정(2024-12 시행)은 을류 OTC만 판매, 자조 수령기는 의료기관·사회위생서비스센터에 두고 진료카드·의보카드로 신원 확인 후 수령하게 한다. 징둥 스마트 판매함 시장 평균가 3만~5만 위안(중국기업가 인용). (분야: 소매 약국·의료기관)",
+   "figure": "약국 1곳당 최대 20대 / 3만~5만 위안",
+   "unit": "대, 위안",
+   "evidence_type": "사실",
+   "source_name": "凤凰网财经(每日经济新闻) '一纸文件征求意见，药店老板们睡不着觉了'",
+   "source_type": "언론",
+   "url": "https://finance.ifeng.com/c/8lx5qe8dbwH",
+   "location": "본문",
+   "source_date": "2025-08",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "A시 이름은 기사에 없음. 가격은 2차 인용"
+  },
+  {
+   "ref": "e13",
+   "item": "CS-08",
+   "summary": "난징시 시장감독관리국 의견수렴 문서(검색 요약): 약품 소매기업이 자조 판매기를 두려면 '약품경영허가증' 경영 주소 변경으로 처리하고, 실체 매장 시스템 연동, 온습도 모니터링, 24시간 약학 서비스 제공 상황 등의 자료를 내야 한다. 같은 검색 요약에서 충칭은 의보 지정 소매 약국 매장 안 자동 판매기의 의보 개인계좌 결제를 허용하고, 광시·충칭은 등록 보고만으로 설치 가능하다고 나왔다. (분야: 소매 약국)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "南京市市场监督管理局 의견수렴 문서(PDF), 药事云 기사(검색 요약)",
+   "source_type": "공공·법령",
+   "url": "https://amr.nanjing.gov.cn/hdjl/dczj/202505/P020250514608339465235.pdf",
+   "location": "",
+   "source_date": "2025-05",
+   "lang": "zh",
+   "source_check": "검색 요약",
+   "note": "PDF는 내려받기 시 HTML(접근 차단 추정)이 와서 원문 확인 못함. 药事云 URL: https://www.pharnexcloud.com/zixun/zc_2044"
+  },
+  {
+   "ref": "e14",
+   "item": "CS-08",
+   "summary": "독일 연방대법원(BGH)은 2020년 8월(사건번호 I ZR 123/19) DocMorris의 상고허가 신청을 기각해, 휘펜하르트(Hüffenhardt)에 설치한 약국 자동판매기(약을 구체적 주문 없이 보관했다가 고객 요청 시 내주고 필요하면 화상 약사 상담)가 허용된 통신판매(Versandhandel)가 아니라는 OLG Karlsruhe 판단을 확정했다. EuGH 회부 요청도 받아들이지 않았다. (분야: 약국·의약품 판매)",
+   "figure": "I ZR 123/19",
+   "unit": "사건번호",
+   "evidence_type": "사실",
+   "source_name": "Ärzte Zeitung 'Apothekenautomat von DocMorris endgültig gestoppt'",
+   "source_type": "언론",
+   "url": "https://www.aerztezeitung.de/Wirtschaft/Apothekenautomat-von-DocMorris-endgueltig-gestoppt-411916.html",
+   "location": "본문",
+   "source_date": "2020-08",
+   "lang": "de",
+   "source_check": "원문 확인",
+   "note": "운영 시작·종료 날짜는 기사에 없음. 검색 요약에서 OLG Karlsruhe 판결 2019-05-29, VG Karlsruhe는 AMG §43 약국 의무 위반으로 봤다는 내용이 나옴(Pharmazeutische Zeitung, test.de 등)"
+  },
+  {
+   "ref": "e15",
+   "item": "TE-M03",
+   "summary": "데일리팜(2023-11-26) 토론 기사: 서울대병원 약무교육파트장은 자동조제분출기 도입 병원 38곳, 주사약 자동분배 시스템 도입 병원 6곳이라고 소개하고, 조제로봇·자동반출 시스템(스마트병원 선도모델 개발 지원사업 대상), RFID 바코드, AI 기반 처방오류 개선, CDSS, 디지털 트윈·클리니컬 커맨드 센터를 추진 중이라고 했다. 약제전산 문의는 월 1800~2000건. 지역약국은 처방 중재·일반약 상담 기록이 남지 않아 데이터 축적이 안 된다는 지적이 함께 나왔다. (분야: 병원 약제부·지역약국)",
+   "figure": "자동조제분출기 38곳 / 주사약 자동분배 6곳 / 월 1800~2000건",
+   "unit": "곳, 건/월",
+   "evidence_type": "주장",
+   "source_name": "데일리팜 '\"스마트병원 변화 한창이지만...약국 데이터 축적도 안돼\"'",
+   "source_type": "언론",
+   "url": "https://dailypharm.com/user/news/22262",
+   "location": "본문",
+   "source_date": "2023-11",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "38곳·6곳이 국내 전체 집계인지 특정 조사 기준인지 기사에 설명 없음"
+  },
+  {
+   "ref": "e16",
+   "item": "TE-M03",
+   "summary": "Hospital Pharmacy 60(4):338–352(2025-02) 체계적 문헌고찰: 1992~2024년 논문 129편을 검토해 병원 약제 자동화 구성 요소로 단위용량 조제 로봇, 클린룸 IV 조제 로봇, TPN 자동화, 중앙약국 캐러셀, 병동·ICU·응급실 분산 ADC, 기송관, 스마트 펌프를 정리하고, 연결 수단으로 바코드·RFID·카메라, 생체·코드 인증, 전산 처방 연계와 중앙 제어 장치를 들며 병원 IT 통합이 복잡하고 전자처방의 '다른 시스템과의 상호운용성 문제'를 지적했다. 모로코 암연구소 초기투자 $2,934,098.74·2년 내 손익분기 추정 등 비용 수치와 인터페이스·소프트웨어·하드웨어 장애에 따른 다운타임, ADC 피크 시간 대기, 냉장 보관 한계를 함께 적었다. (분야: 병원)",
+   "figure": "129편 / $2,934,098.74",
+   "unit": "편, 달러",
+   "evidence_type": "사실",
+   "source_name": "Hospital Pharmacy 'Assessment of Automation Models in Hospital Pharmacy: Systematic Review of Technologies, Practices, and Clinical Impacts'",
+   "source_type": "학술",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11869230/",
+   "location": "본문(결과·한계), 앞 100,000자만 읽음",
+   "source_date": "2025-02",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "리뷰 자체가 일부 표 항목 누락·참고문헌 연도 불일치가 있음"
+  },
+  {
+   "ref": "e17",
+   "item": "TE-M03",
+   "summary": "Geisinger(미국 펜실베이니아 의료 시스템)의 Elysburg 우편 주문 약국: RFID 칩을 단 토트가 컨베이어로 필요한 스테이션만 돌고, 정답 약에만 열리는 잠금 디스펜싱 셀, 작업 지점마다 바코드 스캔(불일치 빨간불), 고회전 약(콜레스테롤·혈압·당뇨)은 Parata 로봇이 정확한 수량을 세어 바이알 라벨·사진 촬영·밀봉 후 토트에 넣는다. 하루 약 3,000건에서 10시간 교대당 최대 6,700건으로 늘었고 직원 약 80명, 18개 주 면허, 정확도 99%, 배송 약 3영업일, 냉장 약은 UPS·FedEx. (분야: 병원 계열 우편 주문 약국)",
+   "figure": "최대 6,700건/10시간 교대 / 직원 약 80명 / 99%",
+   "unit": "건, 명, %",
+   "evidence_type": "주장",
+   "source_name": "Geisinger PA Health 'Inside Geisinger mail order pharmacy'",
+   "source_type": "기업 자료",
+   "url": "https://www.geisinger.org/pa-health-magazine/articles/2026/inside-geisinger-mail-order-pharmacy",
+   "location": "본문",
+   "source_date": "2026-06",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "면적 수치 없음"
+  },
+  {
+   "ref": "e18",
+   "item": "TE-M03",
+   "summary": "Walmart가 메릴랜드 Frederick에 연 102,000 sq ft 중앙조제(Central Fill) 허브는 하루 최대 100,000건 처방을 처리하도록 설계돼 16개 주와 워싱턴 DC 매장에 보내고 700개 매장을 감당할 능력이 있다. 로봇과 동적 중량 계측으로 정제 계수·라벨·캡·분류를 하고, 완전 가동 시 직원 200명(카운티는 170명으로 다르게 언급). 애리조나·미주리에 비슷한 시설 계획. (분야: 소매 약국 체인 중앙조제)",
+   "figure": "102,000 sq ft / 하루 최대 100,000건 / 200명",
+   "unit": "sq ft, 건/일, 명",
+   "evidence_type": "주장",
+   "source_name": "Transport Topics 'Walmart Opens Maryland Hub to Fill 100,000 Prescriptions a Day'",
+   "source_type": "언론",
+   "url": "https://www.ttnews.com/articles/walmart-pharmacy-hub",
+   "location": "본문",
+   "source_date": "2025-06",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "직원 수 200명(회사)과 170명(카운티)이 다름"
+  },
+  {
+   "ref": "e19",
+   "item": "TE-M03",
+   "summary": "CNBC(2022-03-30): Walgreens는 3년 동안 마이크로 풀필먼트 센터 22곳을 세워 약 9,000개 매장 중 8,500곳 이상을 지원할 계획이며 피닉스·멤피스 근처에 이미 2곳이 있다. 텍사스 Northlake 시설은 노란 로봇팔, 약 900종을 내주는 로봇 포드, 처방을 토트로 분류하는 이동 로봇을 쓰고(자동화 업체 iA 참여) 하루 약 35,000건(목표 최대 100,000건), 로봇 1대당 시간당 300건, 500개 이상 매장에 공급한다. 처방의 약 30%는 자동 라인을 거치지 않고 손으로 준비하며, 시간 민감 약·마약류는 매장에 남는다. (분야: 소매 약국 체인 중앙조제)",
+   "figure": "22곳 계획 / 하루 약 35,000건 / 300건/시간/대 / 수작업 약 30%",
+   "unit": "곳, 건",
+   "evidence_type": "주장",
+   "source_name": "CNBC 'Walgreens turns to robots to fill prescriptions as pharmacists take on more responsibilities'",
+   "source_type": "언론",
+   "url": "https://www.cnbc.com/2022/03/30/walgreens-turns-to-robots-to-fill-prescriptions-as-pharmacists-take-on-more-responsibilities.html",
+   "location": "본문",
+   "source_date": "2022-03",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "검색 요약(Axios 2023)은 Tolleson 시설 하루 최대 50,000건·로봇이 약 75% 처리라고 적어 시설별 수치가 다름"
+  },
+  {
+   "ref": "e20",
+   "item": "TE-M03",
+   "summary": "검색 결과 요약: 미국 보훈부(VA) Southwest Consolidated Mail Outpatient Pharmacy는 하루 약 90,000건 처방을 조제·우편 발송한다. ScriptPro는 중앙조제·우편 주문 솔루션이 교대당 1,000~10,000건 규모 운영을 지원한다고 소개하고, Capsa Healthcare RoboPharma(Axona 소프트웨어)는 고속 바이알 충전, 단위 포장 불출, 컨베이어, 비전 검사, 포장·라벨·분류를 묶어 하루 550,000건 이상을 채운다고 주장한다. 중앙조제는 완성 처방을 매장·병원 약국으로 보내 환자가 찾아가고, 우편 주문은 환자에게 직접 보낸다. (분야: 공공 의료·약국 중앙조제)",
+   "figure": "VA 하루 약 90,000건 / 교대당 1,000~10,000건 / 하루 550,000건 이상",
+   "unit": "건",
+   "evidence_type": "주장",
+   "source_name": "VA News, ScriptPro 'Central Fill and Mail Order', Capsa Healthcare(검색 요약)",
+   "source_type": "기업 자료",
+   "url": "https://scriptpro.com/central-fill-and-mail-order/",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "VA URL: https://news.va.gov/133691/automated-pharmacy-veterans-get-prescriptions/ , Capsa URL: https://www.capsahealthcare.com/central-fill-mail-order-pharmacy-automation/"
+  },
+  {
+   "ref": "e21",
+   "item": "TE-M04",
+   "summary": "데일리팜(2019-06-13): 온라인팜·SK브로드밴드의 약국 전용 무인 처방접수·결제기 '온키오스크'는 2019년 5월 전국 출시, 종이 QR·전자처방전 접수와 조제 전 선결제(카드·현금·삼성페이·SSG페이), 기존 자동조제기 호환, 4개 언어 음성 안내·복약지도서 출력·모바일 전송, 무료 POS, OTC·의약외품 화면 주문을 지원한다. 모델은 9.7·15·21.5·43인치(대형·문전약국용), 보증금 없이 월 9만~18만원, 3년 의무약정, 5년 무상 A/S, SK브로드밴드 인력 약 5,000명이 설치·24시간 관제. 2018년 말 10개 약국 3개월 베타테스트에서 10점 만점 9.5점이라고 회사가 밝혔다. (분야: 지역약국)",
+   "figure": "월 9만~18만원 / 3년 약정 / 9.7~43인치 / 베타 10개 약국",
+   "unit": "원/월, 년, 인치, 곳",
+   "evidence_type": "주장",
+   "source_name": "데일리팜 '\"신개념 키오스크 도입으로 약국 경영 효율성 2배\"'",
+   "source_type": "언론",
+   "url": "https://www.dailypharm.com/user/news/74021",
+   "location": "본문",
+   "source_date": "2019-06",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "회사 임원 인터뷰 중심 기사. 같은 검색에 한국경제(2019-09) '약국으로 들어온 키오스크' 기사가 있었으나 403으로 열지 못함"
+  },
+  {
+   "ref": "e22",
+   "item": "TE-M03",
+   "summary": "데일리팜(2022-11-16): 경기 군포의 한 약국은 2년 전 온키오스크를 들여 처방전 바코드 스캔→카드·현금 결제→조제로 바로 넘어가게 하고 JVM 전송, 기존 모든 자동조제기 연동, 상담 내용 모바일 발송, 범용 POS를 쓴다. 스캔부터 결제까지 5~7초가 걸리고 직원 입력·계산 오류는 '거의 0'에 가깝다고 약사가 말했다(수치 없음). (분야: 지역약국)",
+   "figure": "5~7초",
+   "unit": "초",
+   "evidence_type": "주장",
+   "source_name": "데일리팜 '\"편리한 온키오스크, 약사·전산원 1명 역할 톡톡\"'",
+   "source_type": "언론",
+   "url": "https://m.dailypharm.com/user/news/34357",
+   "location": "본문",
+   "source_date": "2022-11",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "검색 요약에는 고령 환자 응대 안내 직원이 계속 필요하다는 2022년 다른 기사 언급이 있었으나 이 기사 본문에서는 확인 못함"
+  },
+  {
+   "ref": "e23",
+   "item": "TE-E10",
+   "summary": "미국 특허 US6898919B2 'Automatic tablet dispensing and packaging system'(한국 출원 10-2003-0017156 우선, 2003-03-19 우선일, 2005-05-31 등록, 개인 발명자, 만료): 약 종류마다 하나씩 담는 정제 카세트를 캐비닛 행·열에 착탈식으로 꽂고, 앞문 캐비닛과 레일로 빠지는 슬라이더 캐비닛(최소 3쌍) 구조로 수납을 늘린다. 카세트 열마다 정제 통로 채널(아래쪽 완충 시트로 낙하 충격 감소)→앞 호퍼·뒤 호퍼(바닥 약 15도, 5~25도 경사로 튐 감소)→메인 호퍼→프린터가 인쇄한 포장지를 가열 롤러로 봉합해 칸칸이 나뉜 약포를 만든다. 배경 기술 문제로 낙하 충격에 따른 분진·파편, 벽에 튀어 깨지거나 쪼개진 정제, 분진이 오투약으로 이어질 수 있는 호퍼·채널 청소 부담을 든다. (분야: 약국·병원 공통)",
+   "figure": "호퍼 경사 약 15도(5~25도) / 슬라이더 캐비닛 최소 3쌍",
+   "unit": "도, 쌍",
+   "evidence_type": "사실",
+   "source_name": "Google Patents US6898919B2",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/US6898919B2/en",
+   "location": "Abstract, Background, Detailed Description",
+   "source_date": "2005-05",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "USPTO 인쇄 PDF는 이미지라 텍스트 추출 불가, Google Patents 페이지로 확인. 로터·계수 센서 설명은 이 특허에 없음"
+  },
+  {
+   "ref": "e24",
+   "item": "TE-E10",
+   "summary": "유야마제작소 미국 특허 US5709063A 'Tablet packing machine'(우선일 1994-09-01, 등록 1998-01-20, 만료): 각 피더는 모터 베이스와 착탈식 카트리지로 되어 있고, 카트리지 안 로터 외주의 포켓에 정제가 미끄러져 들어가 로터 회전에 따라 배출구에서 한 알씩 나오며, 배출구 검출기가 한 알씩 세어 피더 카운터를 줄인다. 배출된 정제는 수직 배출 채널로 공용 호퍼에 떨어지고 그 아래 포장기가 처방대로 약포에 나눠 담는다. 카트리지 용량이 작아 보충하느라 기계가 자주 멈추고 서랍형은 보충 중 배출이 끊기며, 피더 수가 한정돼 저빈도 약은 손으로 넣어야 하는 문제를 백업 피더·백업 채널 자동 전환과 LED 보충 표시로 푼다고 적는다. (분야: 약국·병원 공통)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Google Patents US5709063A(Yuyama Manufacturing)",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/US5709063A/en",
+   "location": "Background, Detailed Description",
+   "source_date": "1998-01",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "속도 수치 없음. 페이지 앞 100,000자만 읽음"
+  },
+  {
+   "ref": "e25",
+   "item": "TE-E10",
+   "summary": "약사일보(2020-07-31) 보험약국 사례: 전자동 정제분포기는 카세트에 든 낱알 정제를 회전하는 로터 구멍으로 한 알씩 세어 분포지에 떨어뜨린다. 로터 구멍이 정제 크기에 맞춰져 있어 일반 카세트는 한 종류만 다루고, 카세트 신설에 종래 '수만 엔'과 납기가 들어 손으로 뿌리는(手撒き) 일이 많았다. 유야마 200PROUD-VC-UC8(약 10년 쓴 기계를 교체)은 PC에서 정제 데이터를 보내면 내부 기어가 로터 구멍 크기를 바꾸는 가변 카세트(VC) 163개, 고정 카세트 37개, 범용 카세트(UC) 8개(합계 200)를 싣는다. 91일분 하루 3회 처방은 273회분을 약사가 손으로 뿌려 10~20분 걸렸고, 일포화의 3~4할에 반알이 들어가 손으로 처리한다. (분야: 지역약국)",
+   "figure": "VC 163 + 고정 37 + UC 8 = 200 카세트 / 273회분 10~20분 / 반알 3~4할",
+   "unit": "개, 분, 할",
+   "evidence_type": "주장",
+   "source_name": "薬事日報 '【薬局業務の効率化と質的向上を目指して】庄野薬局中央店(ユヤマ)'",
+   "source_type": "언론",
+   "url": "https://www.yakuji.co.jp/entry80634.html",
+   "location": "본문",
+   "source_date": "2020-07",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "기획(광고성) 기사 형식. 본체 가격·분포 속도 수치 없음"
+  },
+  {
+   "ref": "e26",
+   "item": "TE-E10",
+   "summary": "PHCbi 자동정제포장기 전단(2021-04 기준): PTP 시트 제포(除包) 기능 부착 ATC-192GR2(1대에 3종 동시 자동 제포)와 자동 반알 분할 기능 TC 선반 ATC-TCHC1·반알 전용 카세트 TK-80HC(선반 1개에 반알 카세트 2종)를 내세운다. 자동 반알 분할 대상 외: 타원 정제, 나정 이외(당의정·OD정·필름코팅정 등), 직경 4~12mm·두께 1.5~6mm 범위 밖 원형정. PTP 제포 대상 외: 2열 외 배열, 액체 든 경캡슐, 일부 잘라 낸 시트, 시트 폭 30~65mm·길이 60mm 미만 범위 밖. (분야: 병원·약국 공통)",
+   "figure": "반알 대상 직경 4~12mm·두께 1.5~6mm / PTP 시트 폭 30~65mm",
+   "unit": "mm",
+   "evidence_type": "주장",
+   "source_name": "PHCbi '自動錠剤包装機 進化し続ける新機能' 전단(PHCbi_atc-halftablet.pdf)",
+   "source_type": "기업 자료",
+   "url": "https://www.phchd.com/jp/-/media/biomedical/asia-pacific/jp/catalog_phcbi/PHCbi_atc-halftablet.pdf",
+   "location": "1쪽",
+   "source_date": "2021-04",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "검색 요약에는 가위로 반알을 자르는 데 1정당 약 4.7초라는 PHCbi 수치가 있었으나 이 전단 텍스트에서는 확인 못함. 가격 비공개"
+  },
+  {
+   "ref": "e27",
+   "item": "TE-E10",
+   "summary": "도쿄지케이카이 의대 부속 제3병원 약제부 연구(의료약학 29(3):367-374, 2003): 구강내 속붕정 2종을 전자동 정제분포기로 약사 18명이 실제 조제한 결과 불합격률은 두 약 모두 0.3%였고, 로터 카세트를 가운데 위치에 둘 때 다른 위치보다 오류가 많았으며, 정제 경도·무게가 클수록 파손이 적고, 함께 포장하는 약 조합에 따라 합격률·파손이 달랐다. (분야: 병원)",
+   "figure": "불합격률 0.3% / 약사 18명",
+   "unit": "%, 명",
+   "evidence_type": "사실",
+   "source_name": "医療薬学 '口腔内速崩錠の全自動錠剤分包機による調剤の適否'",
+   "source_type": "학술",
+   "url": "https://www.jstage.jst.go.jp/article/jjphcs2001/29/3/29_3_367/_article/-char/ja",
+   "location": "초록",
+   "source_date": "2003",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "기종명은 초록에 없음"
+  },
+  {
+   "ref": "e28",
+   "item": "TE-M04",
+   "summary": "비즈워치(2023-04): 이마트24 무인·하이브리드 점포는 2020년 113점→2021년 1,050점→2022년 1,600점→2023년 1분기 1,680점(전체 6,365점의 25% 이상), CU 400여 점(약 2.3%), GS25 790점(약 4.8%). 낮에는 직원, 심야에는 셀프계산으로 무인 운영하며, 2021년 9월 스마트코엑스점은 AI 비전과 무게 센서로 나갈 때 자동결제하는 완전 무인 시범점이다. 장비 설치비는 본사 부담·점주는 사용료, 냉동장비 온도 센서·냉장매대 자동개폐와 이상 시 점주 모바일 알림. 대면 성인인증 때문에 무인 시간에는 주류·담배 판매가 사실상 불가하고(주류 자판기 규제샌드박스 30여 곳), 화재·기물파손 대응과 점주가 현장에 가야 하는 점이 과제로 꼽혔다. (분야: 편의점 소매)",
+   "figure": "이마트24 1,680점(25% 이상) / GS25 790점 / CU 400여 점",
+   "unit": "점, %",
+   "evidence_type": "사실",
+   "source_name": "비즈워치 '이마트24, '하이브리드' 전환 질주…허들도 있다'",
+   "source_type": "언론",
+   "url": "https://news.bizwatch.co.kr/article/consumer/2023/04/06/0025",
+   "location": "본문",
+   "source_date": "2023-04",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "초기 투자 금액 수치 없음. 2025~2026년 하이브리드 점포 수는 이번 검색에서 확인 못함"
+  },
+  {
+   "ref": "e29",
+   "item": "TE-M04",
+   "summary": "바이라인네트워크(2023-06-15): GS25는 2022년 기준 무인 편의점 790개 중 완전 무인 85개, CU는 2022년 말 무인 400개, 이마트24는 2022년 말 1,600개(스마트코엑스점 외 모두 하이브리드)였다. 담배 자판기를 들이려면 담배 판매 가능 점포여야 하고 국민건강증진법에 따라 주민등록증·운전면허증·신용카드·직불카드 등으로 성인 여부를 확인할 수 있어야 하며 이동통신 3사 PASS 인증을 많이 쓴다. CU 2022년 매출 중 담배 37.8%. 야간 매출이 낮아 야간 영업을 중단하는 편의점이 늘고 있다. (분야: 편의점 소매)",
+   "figure": "GS25 790개 중 완전 무인 85개 / 담배 37.8%",
+   "unit": "개, %",
+   "evidence_type": "사실",
+   "source_name": "바이라인네트워크 '[커머스BN] 무인 점포 시대, 담배 자판기를 바라보는 편의점'",
+   "source_type": "언론",
+   "url": "https://byline.network/?p=9004111222506977",
+   "location": "공개 본문(유료 구간 제외)",
+   "source_date": "2023-06",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "담배 자판기 시범 장소·대수는 유료 구간이라 확인 못함. 국민건강증진법 조문은 law.go.kr 원문으로 확인하지 않음"
+  },
+  {
+   "ref": "e30",
+   "item": "TE-M04",
+   "summary": "CNBC(2024-01-11): Amazon이 계산대 없는 Just Walk Out 기술을 미국 조지아 사바나의 St. Joseph's/Candler 병원 매장에 도입해 병원에 처음 들인다. 앱 등으로 입장한 뒤 카메라·센서가 고른 상품을 추적해 나갈 때 결제하며, 새 버전은 천장 카메라 대신 선반에서 집은 상품의 RFID 태그로 추적한다. 병원 직원은 사원증(badge)으로, 방문객은 카드·모바일 지갑으로 결제. 제3자 판매처로 공항·대학 캠퍼스·경기장·테마파크를 든다. (분야: 병원 내 매장)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "CNBC 'Amazon's cashierless checkout is coming to hospitals'",
+   "source_type": "언론",
+   "url": "https://www.cnbc.com/2024/01/11/amazons-cashierless-checkout-is-coming-to-hospitals.html",
+   "location": "본문",
+   "source_date": "2024-01",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "검색 요약: 매장은 2023-12 Candler 병원 응급실 근처에 24시간 마켓으로 열렸고, 사원증 결제는 CBORD와 협업한 급여 공제 방식(Businesswire 2024-01-11 병원 보도자료). Becker's는 Prisma Health(사우스캐롤라이나 Richland 병원, 9월 26일 개점)를 세 번째 의료 시스템으로 보도"
+  },
+  {
+   "ref": "e31",
+   "item": "TE-M04",
+   "summary": "Just Walk Out(Amazon) 자료(2026-07-29): BayCare St. Joseph's Hospital(플로리다)은 매장 운영 시간을 오전 6시~오후 9시에서 24시간으로 바꿔 운영 시간이 60% 늘었고 영업시간 외 거래가 전체 매출의 37%다. 영국 Telford의 Princess Royal Hospital 매장은 평균 쇼핑 시간이 25분에서 3분으로 88% 줄고 만족도 90%, 지난 분기 재방문 53%, 개점 후 거래 35% 증가했다고 한다. 직원은 태그(tap)로 입장. (분야: 병원 내 매장)",
+   "figure": "운영 시간 +60% / 영업시간 외 37% / 25분→3분(-88%)",
+   "unit": "%, 분",
+   "evidence_type": "주장",
+   "source_name": "Just Walk Out 'Solving healthcare's late-night service gap'",
+   "source_type": "기업 자료",
+   "url": "https://www.justwalkout.com/resources/solving-healthcares-late-night-service-gap",
+   "location": "본문",
+   "source_date": "2026-07",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "공급사 자료. 매장 면적·SKU·투자비 없음"
+  },
+  {
+   "ref": "e32",
+   "item": "TE-M04",
+   "summary": "검색 결과 요약(2021-04, WSJ 보도 인용): Walmart는 1,500개 이상 매장에 설치한 높이 17피트 자동 픽업 타워(에스토니아 Cleveron 제조, Bell & Howell 판매)를 전년부터 철거·비활성화하기 시작했고, Bell & Howell CEO에 따르면 약 300대 철거, 약 1,300대 '휴면'. Walmart 대변인은 고객이 매장 밖 한 곳에서 찾기를 원한다고 했고 보도는 팬데믹 중 커브사이드 픽업 증가와 연결했다. Cleveron은 다른 분야 협력은 계속된다고 했다. (분야: 대형 소매 매장 픽업)",
+   "figure": "1,500개 이상 매장 / 약 300대 철거 / 약 1,300대 휴면 / 17피트",
+   "unit": "곳, 대, ft",
+   "evidence_type": "사실",
+   "source_name": "Drug Store News·Benzinga·Chain Store Age·eesti.ca(WSJ 인용, 검색 요약)",
+   "source_type": "언론",
+   "url": "https://drugstorenews.com/walmart-reportedly-removing-its-automated-pickup-towers",
+   "location": "",
+   "source_date": "2021-04",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "Drug Store News·Benzinga·Chain Store Age·eesti.ca 모두 403, RetailWire 429로 원문 확인 못함. 이후 남은 대수 공식 수치 미발견"
+  },
+  {
+   "ref": "e33",
+   "item": "TE-M04",
+   "summary": "Cleveron 홈페이지: 로봇식 택배 보관함 Cleveron 402·403(402는 벽면 설치형, 하루 물량이 많은 사업장용), 실내 보관함 301·302, 대형 물품 보관함 351·352·354·355를 소개하고, 택배 수령 10초, 전 세계 '3000+' 클릭앤컬렉트 설비, 50개국 이상, 지식재산권 150건 이상이라고 한다. Migros(스위스) 보관함 70곳, ICA(스웨덴) 4년 협력, Matkahuolto(핀란드), 고객 로고로 Zara·Uniqlo·Walmart·Decathlon·PostNord·Carrefour 등을 든다. 약국·의료 사용 언급은 없다. (분야: 소매·택배 픽업)",
+   "figure": "수령 10초 / 3000+ / 50+개국",
+   "unit": "초, 개, 개국",
+   "evidence_type": "주장",
+   "source_name": "Cleveron 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://cleveron.com/",
+   "location": "메인 페이지",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "제품별 용량·크기는 메인 페이지에 없음"
+  },
+  {
+   "ref": "e34",
+   "item": "TE-M03",
+   "summary": "의학신문(일간보사, 2026-06-26) 의약품 유통 현장: 약국 가상 주문 창으로 전날 오후 7시 주문이 들어오면 WMS가 실시간 자동 할당하고 일련번호를 등록, 오후 9시 직원이 바코드 스캐너로 선반 사이를 돌며 피킹한 뒤 바코드 전산 검수와 육안 검수로 2~3중 확인, 인슐린·백신은 콜드체인 구역 전용 팩킹룸에서 처리한다. 오전 6시 토트를 권역별로 정렬해 상차(냉장차 온도 센서는 관제센터와 실시간 연결), 오전 8시경 약국 개문 전 도착해 약사와 수량·일련번호·온도를 최종 검수한다. 품목 '수만 가지', 하루 2~3회 유통 사이클, 도심 1일 2배송·외곽 최소 1일 1배송. (분야: 의약품 도매 유통→지역약국)",
+   "figure": "품목 수만 가지 / 1일 2배송 / 오전 8시 도착",
+   "unit": "종, 회",
+   "evidence_type": "사실",
+   "source_name": "의학신문 '[현장] 의약품 주문 버튼 클릭 후 4시간, 약국에 약이 도착하기까지'(다음뉴스 게재)",
+   "source_type": "언론",
+   "url": "https://v.daum.net/v/20260626060010489",
+   "location": "본문",
+   "source_date": "2026-06",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "제목의 '4시간'과 본문 타임라인(전날 19시~08시)이 맞지 않음. 회사명·센터 위치 없음. 피킹 로봇·컨베이어 언급 없음"
+  },
+  {
+   "ref": "e35",
+   "item": "TE-M04",
+   "summary": "서울경제(2026-03-25) 베이징 특파원 기사: 갤봇(Galbot) 휴머노이드 G1을 둔 베이징 스마트 약국은 약사가 처방을 최종 검토하면 로봇이 약을 찾아 소분·포장·출고하는 방식이라고 소개됐으나, 취재 때 선별·포장·출고 시연은 하지 않았고(조제실 약 위치를 아직 학습하지 못한 것으로 기자가 봄), 무인 편의점에서는 로봇이 이온음료를 여러 번 집지 못했다. 야간(22시~8시) 의약품 주문 비중 20%, 24시간 약국 10% 미만, 베이징시는 2025년 12월 의료·건강 AI 응용 행동계획을 내고 현재 약 200곳인 스마트 약국·무인 편의점을 연내 1,000곳 이상으로 늘릴 계획. (분야: 소매 약국·무인 편의점)",
+   "figure": "약 200곳→1,000곳 이상 계획 / 야간 주문 20% / 24시간 약국 10% 미만",
+   "unit": "곳, %",
+   "evidence_type": "사실",
+   "source_name": "서울경제 '6000개 약 찾아 소분·포장·출고까지…24시간 무인 운영도 임박'(다음뉴스 게재)",
+   "source_type": "언론",
+   "url": "https://v.daum.net/v/20260325070231481",
+   "location": "본문",
+   "source_date": "2026-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "제목의 '6000개'는 본문에 설명 없음. 같은 계열 사례가 F1:e17(베이징 무인 약국 휴머노이드), E9:e20(상하이 Galbot)에 있음"
+  },
+  {
+   "ref": "e36",
+   "item": "CS-08",
+   "summary": "진링완바오(2026-02-12): 장쑤성 첫 자조 판매(수령) 약품기가 난징 구러우구에 설치됐다. 징둥 미오쑹(秒送) 대약방 실체 약국이 원격 관리하며, 약 20㎡에 택배 보관함 같은 화면·수령 칸이 있고 뒤쪽에 유리판 약 400장의 밀폐 선반과 지능형 저장·피킹 로봇팔을 둔 소형 자동 약국으로 1.2만여 박스를 담는다. 감기·설사 등 상비약, 온습도 제어, 고해상도 카메라·전 과정 추적으로 배치 번호 관리, 임박 유효기간 경고, 약국 재고 시스템과 실시간 연동, 방수 포장 자동 분류·포장. (분야: 소매 약국·무인 판매)",
+   "figure": "약 20㎡ / 유리판 약 400장 / 1.2만여 박스",
+   "unit": "㎡, 장, 박스",
+   "evidence_type": "사실",
+   "source_name": "同花顺财经 게재 金陵晚报 '全省首台自助售(取)药机落地南京'",
+   "source_type": "언론",
+   "url": "https://news.10jqka.com.cn/20260212/c674747143.shtml",
+   "location": "본문",
+   "source_date": "2026-02",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "판매 품목 분류(처방약·갑류·을류 OTC)와 원격 약사 심방 방식, 가격, 근거 규정명은 기사에 없음"
+  },
+  {
+   "ref": "e37",
+   "item": "TE-M03",
+   "summary": "콰이커지(2018-05-25) 참관기: 징둥대약방 칭다오 1호 창고는 2만㎡(냉장 1,000여㎡, 나머지 서늘한 창고), 2015년 6월 GSP 현장 인증, 온습도 프로브 100여 개, 입고·대기검사·완박스(고층 랙 높이 12m)·낱개 분할·검수포장·반품·불합격품 구역을 물리적으로 나누고, 바코드·RFID 기반 자동 컨베이어·분류 시스템과 전자라벨(DPS) 피킹을 쓴다. 베이징·광저우·선전 등 핵심 도시 주문 80%를 다음 날 배송한다고 했다. (분야: 온라인 약국 풀필먼트)",
+   "figure": "2만㎡ / 냉장 1,000여㎡ / 프로브 100여 개 / 80% 익일",
+   "unit": "㎡, 개, %",
+   "evidence_type": "주장",
+   "source_name": "快科技 '80%订单何以次日达？京东大药房青岛仓库参观记'",
+   "source_type": "언론",
+   "url": "https://news.mydrivers.com/1/578/578200.htm",
+   "location": "본문",
+   "source_date": "2018-05",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "일 처리 주문량·품목 수 없음. 같은 검색 요약에서 징둥 상하이 아시아1호 무인창고(2017-2018) 하루 20만 건 이상, 직원 4명 보도(freightwaves, axios)가 나왔으나 의약품 창고는 아님"
+  }
+ ],
+ "players": [
+  {
+   "name": "쓰리알코리아",
+   "country": "KR",
+   "category": "PC08",
+   "product": "화상투약기(약국 앞 화상 상담형 일반의약품 판매기)",
+   "url": "https://www.dailypharm.com/user/news/21626",
+   "medical_reference": "약국 대상 실증특례: 1단계 수도권 약국 7곳(2023-03-30~), 특례 2027-03-29까지 연장. 현재 설치 수 불명",
+   "api": "",
+   "note": "데일리팜 기사에서 사업자로 언급. 기기 가격·이용료 미확인",
+   "evidence_refs": [
+    "e2",
+    "e3"
+   ]
+  },
+  {
+   "name": "과학기술정보통신부 ICT 규제샌드박스 심의위원회",
+   "country": "KR",
+   "category": "PC24",
+   "product": "ICT 규제샌드박스 실증특례 심의(제22차 2022-06-20 화상투약기 조건부 승인, 제40차 2025-03-28 연장)",
+   "url": "https://m.dailypharm.com/user/news/39004",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e1",
+    "e4"
+   ]
+  },
+  {
+   "name": "보건복지부",
+   "country": "KR",
+   "category": "PC24",
+   "product": "약사법 소관, 화상투약기 실증 조건(2019년 복지부안) 마련·연장 신중론",
+   "url": "https://m.dailypharm.com/user/news/7235",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e1",
+    "e4",
+    "e5"
+   ]
+  },
+  {
+   "name": "국무조정실(신산업 규제혁신위원회)",
+   "country": "KR",
+   "category": "PC24",
+   "product": "화상투약기 품목 확대 권고",
+   "url": "https://m.dailypharm.com/user/news/7235",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "name": "대한약사회",
+   "country": "KR",
+   "category": "PC24",
+   "product": "약사 단체(화상투약기 반대)",
+   "url": "https://m.dailypharm.com/user/news/39004",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e1",
+    "e4"
+   ]
+  },
+  {
+   "name": "대한한약사회",
+   "country": "KR",
+   "category": "PC24",
+   "product": "한약사 개설 약국 화상투약기 설치 실증특례 신청",
+   "url": "https://www.dailypharm.com/user/news/21626",
+   "medical_reference": "",
+   "api": "",
+   "note": "한약사 개설 약국 700~800곳(기사)",
+   "evidence_refs": [
+    "e3"
+   ]
+  },
+  {
+   "name": "大正製薬(다이쇼제약)",
+   "country": "JP",
+   "category": "PC26",
+   "product": "IoT OTC 판매기 실증(JR 신주쿠역 2022, 약국 부지 내 쌍방향 통신형 2025 인정)",
+   "url": "https://www.cas.go.jp/jp/houdou/pdf/20250225_shiryou1.pdf",
+   "medical_reference": "",
+   "api": "자격자 단말에서 판매 허가 후 판매기 결제, 판매 기록 시스템 저장",
+   "note": "제약사가 실증 신청자",
+   "evidence_refs": [
+    "e6",
+    "e7"
+   ]
+  },
+  {
+   "name": "厚生労働省(후생노동성) 医薬局",
+   "country": "JP",
+   "category": "PC24",
+   "product": "의약품 판매제도 검토회, 수도점포(受渡店舗) 원격 관리 방안",
+   "url": "https://www.chisou.go.jp/tiiki/kokusentoc_wg/r6/pdf/20240730_shiryou_1_2.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e6",
+    "e7",
+    "e8"
+   ]
+  },
+  {
+   "name": "内閣官房(新技術等実証制度)",
+   "country": "JP",
+   "category": "PC24",
+   "product": "규제 샌드박스(신기술등실증제도) 계획 인정·공표",
+   "url": "https://www.cas.go.jp/jp/houdou/pdf/20250225_shiryou1.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "주무대신: 경제산업성·후생노동성",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "name": "MedAvail Holdings",
+   "country": "US",
+   "category": "PC06",
+   "product": "원격 처방약 불출 키오스크 MedCenter(M4), SpotRx 약국 서비스(2023 철수)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1402479/000140247924000004/medavail-20240119.htm",
+   "medical_reference": "애리조나 Banner 응급실·Bayless 의원 설치 보도(Drug Topics, 날짜 미확인). 2024-02-02 Item 1.03(파산) 8-K 공시, 현재 운영 여부 불명",
+   "api": "고객의 환자 진료 정보 시스템과 키오스크 연동(검색 요약), Texas Health Resources API 연동 보도자료 제목(검색 결과)",
+   "note": "SpotRx 약국 8곳 자산 CVS 매각",
+   "evidence_refs": [
+    "e9",
+    "e10",
+    "e11"
+   ]
+  },
+  {
+   "name": "Express Scripts",
+   "country": "US",
+   "category": "PC26",
+   "product": "PBM, MedAvail MedCenter 애리조나 시범 협력",
+   "url": "https://www.drugtopics.com/view/prescription-drugs-coming-machine-near-you",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "name": "CVS Pharmacy",
+   "country": "US",
+   "category": "PC26",
+   "product": "MedAvail SpotRx 약국 자산 인수",
+   "url": "https://streetinsider.com/Press+Releases/MedAvail+announces+Strategic+Restructuring+of+Business+to+Focus+on+Profitability/21088096.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "name": "国家药品监督管理局(NMPA)",
+   "country": "CN",
+   "category": "PC24",
+   "product": "2024년 제48호 공고: 자조 판매기 갑류 OTC·처방약 판매 금지",
+   "url": "https://finance.ifeng.com/c/8lx5qe8dbwH",
+   "medical_reference": "",
+   "api": "",
+   "note": "2차 인용(기사)",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "南京市市场监督管理局",
+   "country": "CN",
+   "category": "PC24",
+   "product": "약품 소매기업 자조 판매기 설치 관련 의견수렴 문서",
+   "url": "https://amr.nanjing.gov.cn/hdjl/dczj/202505/P020250514608339465235.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약만",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "북경시(北京市) 약품 감독 당국",
+   "country": "CN",
+   "category": "PC24",
+   "product": "북경시 약품 소매기업 자조 판매(수령)기 관리 잠정규정(2024-12 시행), 의료·건강 AI 응용 행동계획(2025-12)",
+   "url": "https://finance.ifeng.com/c/8lx5qe8dbwH",
+   "medical_reference": "자조 수령기는 의료기관·사회위생서비스센터에 설치",
+   "api": "",
+   "note": "규정 원문 미확인",
+   "evidence_refs": [
+    "e12",
+    "e35"
+   ]
+  },
+  {
+   "name": "京东健康(JD Health)·京东大药房/秒送大药房",
+   "country": "CN",
+   "category": "PC27",
+   "product": "온라인 약국, 칭다오 의약품 창고, 난징 자조 판매(수령) 약품기 운영",
+   "url": "https://news.10jqka.com.cn/20260212/c674747143.shtml",
+   "medical_reference": "",
+   "api": "자조 판매기 재고 시스템을 실체 약국 구매·판매·재고 시스템과 실시간 연동",
+   "note": "스마트 판매함 시장 평균가 3만~5만 위안(2차 인용)",
+   "evidence_refs": [
+    "e12",
+    "e36",
+    "e37"
+   ]
+  },
+  {
+   "name": "DocMorris",
+   "country": "NL",
+   "category": "PC27",
+   "product": "온라인 약국, 독일 휘펜하르트 약국 자동판매기(화상 상담) — 법원 금지",
+   "url": "https://www.aerztezeitung.de/Wirtschaft/Apothekenautomat-von-DocMorris-endgueltig-gestoppt-411916.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "Bundesgerichtshof(독일 연방대법원)",
+   "country": "DE",
+   "category": "PC24",
+   "product": "I ZR 123/19 상고허가 기각(2020-08)",
+   "url": "https://www.aerztezeitung.de/Wirtschaft/Apothekenautomat-von-DocMorris-endgueltig-gestoppt-411916.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "Geisinger(우편 주문 약국)",
+   "country": "US",
+   "category": "PC27",
+   "product": "Elysburg 우편 주문 약국(RFID 토트 컨베이어, 디스펜싱 셀, Parata 로봇)",
+   "url": "https://www.geisinger.org/pa-health-magazine/articles/2026/inside-geisinger-mail-order-pharmacy",
+   "medical_reference": "의료 시스템 소속 약국, 운영 중(2026-06 기사)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "name": "Parata Systems",
+   "country": "US",
+   "category": "PC06",
+   "product": "고회전 약 계수·바이알 라벨·촬영·밀봉 로봇",
+   "url": "https://www.geisinger.org/pa-health-magazine/articles/2026/inside-geisinger-mail-order-pharmacy",
+   "medical_reference": "Geisinger 우편 주문 약국 사용(2026)",
+   "api": "",
+   "note": "BD 계열",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "name": "Walmart",
+   "country": "US",
+   "category": "PC27",
+   "product": "Frederick MD 중앙조제 허브(하루 최대 10만 건), 매장 자동 픽업 타워(Cleveron, 철거·휴면)",
+   "url": "https://www.ttnews.com/articles/walmart-pharmacy-hub",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e18",
+    "e32"
+   ]
+  },
+  {
+   "name": "Walgreens",
+   "country": "US",
+   "category": "PC27",
+   "product": "처방 마이크로 풀필먼트 센터(22곳 계획, Northlake TX 하루 약 35,000건)",
+   "url": "https://www.cnbc.com/2022/03/30/walgreens-turns-to-robots-to-fill-prescriptions-as-pharmacists-take-on-more-responsibilities.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "iA (Innovation Associates)",
+   "country": "US",
+   "category": "PC06",
+   "product": "약국 자동화(Walgreens 허브 구축 참여)",
+   "url": "https://www.cnbc.com/2022/03/30/walgreens-turns-to-robots-to-fill-prescriptions-as-pharmacists-take-on-more-responsibilities.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "기사에는 'iA'로만 표기",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "ScriptPro",
+   "country": "US",
+   "category": "PC06",
+   "product": "중앙조제·우편 주문 자동화(교대당 1,000~10,000건 규모)",
+   "url": "https://scriptpro.com/central-fill-and-mail-order/",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "name": "Capsa Healthcare",
+   "country": "US",
+   "category": "PC06",
+   "product": "RoboPharma(Axona) 중앙조제 자동화: 바이알 충전·컨베이어·비전 검사·포장·분류",
+   "url": "https://www.capsahealthcare.com/central-fill-mail-order-pharmacy-automation/",
+   "medical_reference": "",
+   "api": "",
+   "note": "하루 550,000건 이상 주장(검색 요약)",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "name": "미국 보훈부(VA) CMOP",
+   "country": "US",
+   "category": "PC24",
+   "product": "Southwest Consolidated Mail Outpatient Pharmacy(하루 약 90,000건)",
+   "url": "https://news.va.gov/133691/automated-pharmacy-veterans-get-prescriptions/",
+   "medical_reference": "공공 의료 우편 약국",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "name": "온라인팜",
+   "country": "KR",
+   "category": "PC08",
+   "product": "약국 전용 무인 처방접수·결제기 온키오스크(9.7~43인치)",
+   "url": "https://www.dailypharm.com/user/news/74021",
+   "medical_reference": "",
+   "api": "기존 자동조제기 호환, JVM 전송, POS",
+   "note": "월 9만~18만원, 3년 약정(2019)",
+   "evidence_refs": [
+    "e21",
+    "e22"
+   ]
+  },
+  {
+   "name": "SK브로드밴드",
+   "country": "KR",
+   "category": "PC08",
+   "product": "온키오스크 공동 공급, 설치·24시간 관제(약 5,000명 인력)",
+   "url": "https://www.dailypharm.com/user/news/74021",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e21"
+   ]
+  },
+  {
+   "name": "제이브이엠(JVM)",
+   "country": "KR",
+   "category": "PC06",
+   "product": "자동조제기(ATDPS), MENITH; 약국 키오스크와 연동(JVM 전송)",
+   "url": "https://m.dailypharm.com/user/news/34357",
+   "medical_reference": "",
+   "api": "키오스크 접수 데이터 전송",
+   "note": "기존 원자료 C6:e46, C6:e47 참조",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "name": "유야마 세이사쿠쇼(湯山製作所)",
+   "country": "JP",
+   "category": "PC06",
+   "product": "전자동 정제분포기 200PROUD-VC-UC8(가변 카세트 VC·범용 카세트 UC), 정제 포장기 특허 US5709063A",
+   "url": "https://www.yakuji.co.jp/entry80634.html",
+   "medical_reference": "",
+   "api": "PC에서 정제 데이터를 VC 체인저로 전송",
+   "note": "",
+   "evidence_refs": [
+    "e24",
+    "e25"
+   ]
+  },
+  {
+   "name": "PHC 주식회사(PHCbi)",
+   "country": "JP",
+   "category": "PC06",
+   "product": "자동정제포장기 ATC-192GR2(PTP 제포), ATC-TCHC1(자동 반알 분할 TC 선반), TK-80HC",
+   "url": "https://www.phchd.com/jp/-/media/biomedical/asia-pacific/jp/catalog_phcbi/PHCbi_atc-halftablet.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "name": "이마트24",
+   "country": "KR",
+   "category": "PC26",
+   "product": "무인·하이브리드 편의점(2023 1분기 1,680점), 스마트코엑스점 완전 무인(AI 비전+무게 센서)",
+   "url": "https://news.bizwatch.co.kr/article/consumer/2023/04/06/0025",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e28",
+    "e29"
+   ]
+  },
+  {
+   "name": "GS리테일(GS25)",
+   "country": "KR",
+   "category": "PC26",
+   "product": "무인·하이브리드 편의점(2022 790개, 완전 무인 85개)",
+   "url": "https://byline.network/?p=9004111222506977",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e28",
+    "e29"
+   ]
+  },
+  {
+   "name": "BGF리테일(CU)",
+   "country": "KR",
+   "category": "PC26",
+   "product": "무인·하이브리드 편의점(2022 말 약 400개)",
+   "url": "https://byline.network/?p=9004111222506977",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e28",
+    "e29"
+   ]
+  },
+  {
+   "name": "Amazon Just Walk Out",
+   "country": "US",
+   "category": "PC13",
+   "product": "계산대 없는 매장 기술(카메라·센서 또는 RFID), 병원 매장 배지 결제",
+   "url": "https://www.cnbc.com/2024/01/11/amazons-cashierless-checkout-is-coming-to-hospitals.html",
+   "medical_reference": "St. Joseph's/Candler(사바나, 2023-12 개점 보도), BayCare St. Joseph's(탬파, 24시간, 2026 자료), Princess Royal Hospital(영국 Telford), Prisma Health Richland(검색 요약) — 운영 중(공급사 2026-07 자료 기준 2곳)",
+   "api": "사원증 결제(CBORD 협업, 검색 요약)",
+   "note": "",
+   "evidence_refs": [
+    "e30",
+    "e31"
+   ]
+  },
+  {
+   "name": "CBORD",
+   "country": "US",
+   "category": "PC26",
+   "product": "병원 사원증 결제(급여 공제) 연동",
+   "url": "https://www.businesswire.com/news/home/20240111496759/en",
+   "medical_reference": "St. Joseph's/Candler 병원",
+   "api": "사원증 ID-결제 정보 연동",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "name": "Cleveron",
+   "country": "EE",
+   "category": "PC11",
+   "product": "로봇식 택배 보관함 Cleveron 402·403, 실내 301·302, 대형 351~355; 과거 Walmart 픽업 타워 제조",
+   "url": "https://cleveron.com/",
+   "medical_reference": "",
+   "api": "",
+   "note": "3000+ 설비·50+개국 주장",
+   "evidence_refs": [
+    "e32",
+    "e33"
+   ]
+  },
+  {
+   "name": "Bell & Howell",
+   "country": "US",
+   "category": "PC20",
+   "product": "Walmart 픽업 타워 판매·서비스",
+   "url": "https://drugstorenews.com/walmart-reportedly-removing-its-automated-pickup-towers",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "Migros",
+   "country": "CH",
+   "category": "PC26",
+   "product": "Cleveron 택배 보관함 70곳 운영",
+   "url": "https://cleveron.com/",
+   "medical_reference": "",
+   "api": "",
+   "note": "Cleveron 홈페이지 기재",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "ICA",
+   "country": "SE",
+   "category": "PC26",
+   "product": "Cleveron과 4년 협력(픽업)",
+   "url": "https://cleveron.com/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "Matkahuolto",
+   "country": "FI",
+   "category": "PC27",
+   "product": "Cleveron 자동 물류 파트너십",
+   "url": "https://cleveron.com/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "银河通用(Galbot)",
+   "country": "CN",
+   "category": "PC09",
+   "product": "휴머노이드 G1(베이징 스마트 약국·무인 편의점)",
+   "url": "https://v.daum.net/v/20260325070231481",
+   "medical_reference": "",
+   "api": "",
+   "note": "취재 시 약 선별·포장 시연 없음, 음료 집기 반복 실패. 기존 원자료 F1:e17, E9:e20",
+   "evidence_refs": [
+    "e35"
+   ]
+  },
+  {
+   "name": "건강보험심사평가원",
+   "country": "KR",
+   "category": "PC24",
+   "product": "의약품 일련번호·유통 데이터 관리",
+   "url": "https://v.daum.net/v/20260626060010489",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e34"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "CS-08",
+   "where": "[약국] 한국 서울·경기·인천 약국 7곳",
+   "what": "화상투약기(약국 앞, 심야·공휴일 화상 상담 후 일반의약품 11개 효능군 판매)",
+   "period": "2023-03-30~(실증특례 2027-03-29까지 연장)",
+   "status": "불명",
+   "detail": "1단계 3개월 설문 200여명 만족 95%, 일요일 48%·22~24시 27% 이용, 약국별 이용 건수 비공개. 2단계 최대 600대·3단계 1,000대 계획이었으나 2025-03 연장 때 복지부가 '운영 실적 저조'를 언급. 현재 설치 수 확인 못함(분야: 지역약국·일반의약품 판매)",
+   "evidence_refs": [
+    "e1",
+    "e2",
+    "e3",
+    "e4"
+   ]
+  },
+  {
+   "item": "CS-08",
+   "where": "[역·드럭스토어] 일본 JR 신주쿠역 남쪽 개찰구 안",
+   "what": "IoT OTC 판매기(제2·3류, 점포 자격자가 단말로 확인 후 결제)",
+   "period": "2022-05-31~2022-08-31",
+   "status": "중단",
+   "detail": "규제 샌드박스 실증 종료. 얼굴 인증·반송 오류·보관온도 이탈 오류가 있었으나 자격자 즉시 대응으로 안전성 '일정 정도 확보 가능', 정보 제공 개선 필요로 정리(분야: 역 구내 드럭스토어)",
+   "evidence_refs": [
+    "e7"
+   ]
+  },
+  {
+   "item": "CS-08",
+   "where": "[약국] 일본 약국 부지 내(다이쇼제약 실증)",
+   "what": "영상·음성 쌍방향 통신을 더한 OTC 판매기(제1~3류)",
+   "period": "2025-02-25 인정~(실증 기간: 준비 후 3개월)",
+   "status": "불명",
+   "detail": "약사가 판단 가능한 때만 작동, 20세 이상 확인, 남용 우려 약은 얼굴 인증으로 연속 구매 차단. 실증 결과는 찾지 못함(분야: 약국)",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "item": "CS-08",
+   "where": "[약국·드럭스토어] 일본 전국 제도",
+   "what": "심야·조조(22~6시) TV전화 일반용의약품 원격 판매",
+   "period": "2004-04~2009(개정 약사법 시행으로 폐지)",
+   "status": "중단",
+   "detail": "평상시 약사 상시 배치, 대상 약 한정, 센터 약사 주 1회 이상 점포 근무 등 조건(분야: 약국)",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "item": "CS-08",
+   "where": "[병원 응급실·의원·소매] 미국 애리조나 피닉스·투손(Banner 응급실, Bayless 의원, 식료품점, 약국)",
+   "what": "MedAvail MedCenter 처방약 키오스크(Express Scripts 협력)",
+   "period": "기사 날짜 미확인~",
+   "status": "불명",
+   "detail": "시범 6대·연말 15대 예상, 하루 40~300건, 90초 미만 불출(보도). 회사는 2023 SpotRx 약국 서비스 철수, 2024-01 인력 약 40% 감축, 2024-02 파산 관련 8-K 공시(분야: 병원 응급실·의원·소매)",
+   "evidence_refs": [
+    "e9",
+    "e10",
+    "e11"
+   ]
+  },
+  {
+   "item": "CS-08",
+   "where": "[약국 서비스] 미국 MedAvail SpotRx 허브 약국 8곳과 연결된 MedCenter",
+   "what": "원격 약사 감독 키오스크 불출 서비스",
+   "period": "~2023 상반기",
+   "status": "중단",
+   "detail": "2023-01 사업 철수 발표 후 SpotRx가 맡던 MedCenter를 모두 회수, 약국 자산은 CVS에 매각(검색 요약)(분야: 약국)",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "item": "CS-08",
+   "where": "[약국] 독일 바덴뷔르템베르크 휘펜하르트(DocMorris)",
+   "what": "약 자동판매기(보관 약을 요청 시 배출, 네덜란드 약사 화상 상담)",
+   "period": "2017년 전후~법원 금지(BGH 2020-08 확정)",
+   "status": "중단",
+   "detail": "통신판매로 인정되지 않아 금지, EuGH 회부 요청도 기각(운영 시작일은 원문 미확인)(분야: 약국)",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "item": "CS-08",
+   "where": "[소매 약국] 중국 장쑤성 난징 구러우구(징둥 미오쑹 대약방)",
+   "what": "자조 판매(수령) 약품기: 로봇팔 저장·피킹, 1.2만여 박스",
+   "period": "2026-02~",
+   "status": "운영 중",
+   "detail": "성 내 첫 설치 보도. 약 20㎡, 온습도 제어, 배치 추적, 약국 재고 시스템 실시간 연동(2026-02 보도 시점)(분야: 소매 약국)",
+   "evidence_refs": [
+    "e36"
+   ]
+  },
+  {
+   "item": "CS-08",
+   "where": "[의료기관·소매 약국] 중국 베이징",
+   "what": "자조 판매(수령)기 관리 잠정규정: 판매기는 을류 OTC만, 수령기는 의료기관·사회위생서비스센터 설치",
+   "period": "2024-12 시행~",
+   "status": "불명",
+   "detail": "첫 설비는 하이뎬 완서우루(기사). 'A시' 의견수렴안은 약국당 최대 20대, 수령기로 처방약 수령 허용 추진(분야: 의료기관·약국)",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "item": "TE-M03",
+   "where": "[병원 계열 우편 약국] 미국 펜실베이니아 Elysburg(Geisinger)",
+   "what": "RFID 토트 컨베이어, 잠금 디스펜싱 셀, Parata 계수·바이알 로봇, 바코드 검수",
+   "period": "확장 후 2026 기사",
+   "status": "운영 중",
+   "detail": "하루 약 3,000건→10시간 교대 최대 6,700건, 직원 약 80명, 18개 주 면허, 정확도 99%(분야: 병원 계열 우편 주문 약국)",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "item": "TE-M03",
+   "where": "[약국 체인 중앙조제] 미국 메릴랜드 Frederick(Walmart)",
+   "what": "중앙조제 허브: 로봇·동적 중량 계측, 계수·라벨·캡·분류",
+   "period": "2025-06~",
+   "status": "운영 중",
+   "detail": "102,000 sq ft, 하루 최대 100,000건, 16개 주+DC 매장 공급, 직원 200명(카운티 170명)(분야: 소매 약국 중앙조제)",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "item": "TE-M03",
+   "where": "[약국 체인 중앙조제] 미국 텍사스 Northlake(Walgreens)",
+   "what": "마이크로 풀필먼트: 로봇팔, 약 900종 디스펜싱 포드, 토트 분류 이동 로봇",
+   "period": "2022 보도~",
+   "status": "불명",
+   "detail": "하루 약 35,000건(목표 100,000), 로봇당 시간 300건, 500개 이상 매장 공급, 약 30%는 수작업, 마약류·시간 민감 약은 매장 처리(분야: 소매 약국 중앙조제)",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "item": "TE-M03",
+   "where": "[온라인 약국 풀필먼트] 중국 산둥 칭다오(징둥대약방 1호 창고)",
+   "what": "GSP 의약품 창고: 바코드·RFID 자동 컨베이어·분류, 전자라벨 피킹, 고층 랙",
+   "period": "2015 GSP 인증~(2018 참관기)",
+   "status": "불명",
+   "detail": "2만㎡(냉장 1,000여㎡), 온습도 프로브 100여 개, 핵심 도시 주문 80% 익일 배송 주장(분야: 온라인 약국)",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "item": "TE-M03",
+   "where": "[지역약국] 한국 경기 군포 약국",
+   "what": "온키오스크(처방전 스캔·결제→조제 연동, JVM 전송)",
+   "period": "2020년경~",
+   "status": "운영 중",
+   "detail": "스캔~결제 5~7초, 입력 오류 거의 없음(약사 진술, 2022-11 기사 기준)(분야: 지역약국)",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "item": "TE-E10",
+   "where": "[지역약국] 일본 보험약국(유야마 장비 사용 약국)",
+   "what": "전자동 정제분포기 200PROUD-VC-UC8(카세트 200)",
+   "period": "2019 교체 도입~",
+   "status": "운영 중",
+   "detail": "약 10년 쓴 기계 교체, 가변 카세트로 카세트 신설비(종래 수만 엔) 절감, 반알은 여전히 손으로(2020-07 기사 기준)(분야: 지역약국)",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "item": "TE-E10",
+   "where": "[병원] 일본 도쿄지케이카이 의대 부속 제3병원 약제부",
+   "what": "전자동 정제분포기로 구강내 속붕정 조제 적부 시험",
+   "period": "2003 발표",
+   "status": "불명",
+   "detail": "약사 18명 실조제, 불합격률 0.3%, 로터 카세트 가운데 위치에서 오류 많음(분야: 병원)",
+   "evidence_refs": [
+    "e27"
+   ]
+  },
+  {
+   "item": "TE-M04",
+   "where": "[편의점 소매] 한국 이마트24·GS25·CU 하이브리드 매장",
+   "what": "주간 유인·심야 셀프계산 무인 운영, 일부 완전 무인",
+   "period": "2020~(2023 기준)",
+   "status": "운영 중",
+   "detail": "이마트24 1,680점(2023 1분기), GS25 790개 중 완전 무인 85개, CU 약 400개. 주류·담배 대면 성인인증 문제, 화재·기물파손, 점주 현장 출동(2023 기사 기준, 이후 수치 미확인)(분야: 편의점)",
+   "evidence_refs": [
+    "e28",
+    "e29"
+   ]
+  },
+  {
+   "item": "TE-M04",
+   "where": "[편의점 소매] 한국 서울 코엑스(이마트24 스마트코엑스점)",
+   "what": "AI 비전+무게 센서로 나갈 때 자동결제하는 완전 무인 시범점",
+   "period": "2021-09~",
+   "status": "불명",
+   "detail": "2023 기사에서 유일한 완전 무인 점포로 언급(분야: 편의점)",
+   "evidence_refs": [
+    "e28",
+    "e29"
+   ]
+  },
+  {
+   "item": "TE-M04",
+   "where": "[병원 내 매장] 미국 조지아 사바나 St. Joseph's/Candler(Candler 병원)",
+   "what": "Amazon Just Walk Out 24시간 마켓, 사원증 결제",
+   "period": "2023-12~(검색 요약)",
+   "status": "불명",
+   "detail": "미국 의료기관 첫 JWO 매장 보도(2024-01). 원래 커피숍→2021년 리테일 마켓 전환(검색 요약)(분야: 병원 내 매장)",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "item": "TE-M04",
+   "where": "[병원 내 매장] 미국 플로리다 탬파 BayCare St. Joseph's Hospital",
+   "what": "Just Walk Out 매장",
+   "period": "~2026 자료",
+   "status": "운영 중",
+   "detail": "운영 시간 06~21시→24시간(+60%), 영업시간 외 거래 37%(공급사 2026-07 자료)(분야: 병원 내 매장)",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "item": "TE-M04",
+   "where": "[병원 내 매장] 영국 Telford Princess Royal Hospital",
+   "what": "Just Walk Out 매장(태그 입장)",
+   "period": "~2026 자료",
+   "status": "운영 중",
+   "detail": "평균 쇼핑 시간 25분→3분(-88%), 만족도 90%, 개점 후 거래 +35%(공급사 2026-07 자료)(분야: 병원 내 매장)",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "item": "TE-M04",
+   "where": "[대형 소매] 미국 Walmart 1,500개 이상 매장",
+   "what": "Cleveron 제조 17피트 자동 픽업 타워(Bell & Howell 판매)",
+   "period": "~2020부터 철거·휴면(2021-04 보도)",
+   "status": "중단",
+   "detail": "약 300대 철거, 약 1,300대 휴면. 고객이 매장 밖 한 곳 수령을 원한다는 이유, 팬데믹 커브사이드 증가(검색 요약)(분야: 대형 소매 픽업)",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "item": "TE-M04",
+   "where": "[소매 약국·무인 편의점] 중국 베이징 스마트 약국(Galbot G1)",
+   "what": "휴머노이드가 처방 약을 찾아 소분·포장·출고(약사 최종 검토)",
+   "period": "2026-03 취재",
+   "status": "불명",
+   "detail": "취재 때 약 선별·포장 시연 없음, 무인 편의점에서 음료 집기 반복 실패. 베이징 스마트 약국·무인 편의점 약 200곳→연내 1,000곳 이상 계획(분야: 소매 약국·무인 편의점)",
+   "evidence_refs": [
+    "e35"
+   ]
+  }
+ ],
+ "tech_cards": [
+  {
+   "item": "TE-M03",
+   "기능": "처방 접수(키오스크·전자처방)→재고 입고·보관·피킹(박스 피커·캐러셀·고층 랙)→조제(정제분포기 ATC, 바이알 충전·계수 로봇, 주사제 자동분배 ADS, 항암·IV 조제 로봇)→검수(바코드·RFID·비전·약사 검증)→불출·수령·배송(병동 ADC, 이송 로봇·기송관, 픽업 락커, 우편·매장 배송)을 장비와 소프트웨어로 잇는 약국 자동화 통합. 병원 약제부, 지역 약국, 중앙조제·우편·온라인 약국 풀필먼트 세 형태가 있다(e15, e16, e17, e18, e22, e37).",
+   "작동 원리": "[병원] 전산 처방 연계와 중앙 제어 장치 아래 중앙약국 로봇·캐러셀, 분산 ADC, 기송관, 스마트 펌프를 바코드·RFID·카메라와 생체·코드 인증으로 연결(e16), 자동조제분출기·주사약 자동분배·자동반출·RFID 바코드·CDSS를 단계적으로 도입(e15), 중앙약국 XR2·Carousel·Central Pharmacy Manager(B7:e29, E4:e47). [중앙조제·우편] WMS가 주문을 할당하고 RFID 토트가 컨베이어로 필요한 스테이션만 돌며 잠금 디스펜싱 셀·계수 로봇이 바이알을 채워 라벨·촬영·밀봉하고 약사 2회 검증 후 포장(e17), 로봇·동적 중량 계측으로 계수·라벨·캡·분류(e18), 로봇팔·디스펜싱 포드·토트 분류 이동 로봇(e19), 바이알 충전·단위 포장·컨베이어·비전 검사·포장·라벨·분류 묶음(e20). [온라인 약국 창고] 입고·대기검사·완박스·낱개 분할·검수포장·반품 구역 분리, 바코드·RFID 자동 컨베이어·분류, 전자라벨 피킹(e37). [지역약국] 키오스크가 처방전 바코드 스캔·결제 후 자동조제기로 전송(e22, e21, B7:e69), 박스 피커(TE-E09, F1:e15, F1:e16). [도매→약국] 약국 주문 창→WMS 자동 할당·일련번호 등록→바코드 피킹·2~3중 검수→권역별 토트 상차→약국 개문 전 도착·약사 검수(e34).",
+   "대표 제품·공급사": "Omnicell XR2·Pharmacy Carousel·Central Pharmacy Manager(B7:e29, E4:e47), Swisslog Healthcare BoxPicker·PillPick(B7:e22), BD Rowa·Pyxis·Parata(B7:e31, e17), ScriptPro, Capsa Healthcare RoboPharma(Axona)(e20), iA(Walgreens 허브, e19), 제이브이엠 ATC·ADS·ADC(C6:e46, C5:e29), 온라인팜·SK브로드밴드 온키오스크(e21, e22), 트리콤솔루션(BD Rowa 국내 유통, F1:e16)",
+   "용량·처리량": "[병원] 국내 자동조제분출기 도입 병원 38곳·주사약 자동분배 6곳(2023 발언, e15), Omnicell XR2 대당 평균 시간당 700개(E9:e8). [병원 계열 우편] Geisinger 10시간 교대 최대 6,700건(e17). [약국 체인 중앙조제] Walmart Frederick 하루 최대 100,000건(e18), Walgreens Northlake 하루 약 35,000건·로봇당 시간 300건(e19), VA CMOP 하루 약 90,000건, ScriptPro 교대당 1,000~10,000건 규모 지원, Capsa 하루 550,000건 이상 주장(e20). [지역약국] 키오스크 스캔~결제 5~7초(e22).",
+   "크기·설치 조건": "Walmart Frederick 102,000 sq ft(e18), 징둥대약방 칭다오 창고 2만㎡(냉장 1,000여㎡, 고층 랙 12m, e37), BoxPicker 최소 2모듈·최소 길이 3,525mm(E4:e34). 지역약국 키오스크 9.7~43인치 4종(e21).",
+   "다룰 수 있는 품목": "경구 고형제(정제·캡슐) 계수·바이알 충전(e17, e18), 박스 포장 완제품(TE-E09), 주사제(ADS), 냉장 약(콜드체인 구역·UPS/FedEx, e17, e34), 인슐린·백신(e34). Walgreens 허브는 마약류·시간 민감 약을 매장에 남김(e19).",
+   "적용 사례": "[병원] 국내 자동조제분출기 38곳·주사약 자동분배 6곳, 서울대병원 스마트화 추진(e15) / 해외 병원 자동화 문헌 129편 고찰(e16) / Christ Hospital Omnicell XR2·Carousel(E9:e9) / 양산부산대병원 스마트물류창고 계획(E5:e37) / 계명대 동산병원 ADS(F9:e30). [병원 계열 우편 약국] Geisinger Elysburg(e17). [약국 체인 중앙조제] Walmart Frederick(2025-06, e18), Walgreens Northlake(2022, e19), VA CMOP(e20). [온라인 약국 풀필먼트] 징둥대약방 칭다오(e37). [지역약국] 경기 군포 약국 온키오스크(e22), 일산 문전약국 키오스크 3대+JVM ATC 3대(B7:e69). [의약품 도매→약국] 국내 도매 물류 2~3중 검수·1일 2배송(e34), 동원아이팜 AMR 피킹 특허(B6:e15).",
+   "연동 방식": "키오스크→자동조제기 데이터 전송(JVM 전송, e22), 전산 처방 연계·중앙 제어(e16), 약국 주문 창→WMS 자동 할당, 의약품 일련번호 등록·심평원 유통 데이터(e34), RFID 토트 라우팅(e17). 전자처방의 다른 시스템과 상호운용성 문제(e16).",
+   "안전·인증": "중국 GSP 인증 창고(e37), 국내 의약품 일련번호 제도(e34), 약사 2회 검증·바코드 불일치 빨간불(e17), 2~3중 검수(e34). 국내에서는 약국 또는 점포 밖 의약품 판매 금지(약사법 제50조제1항, e5).",
+   "위생": "냉장 구역·전용 팩킹룸, 냉장차 온도 센서 관제(e34), 온습도 프로브 100여 개(e37).",
+   "유지보수": "독일 약국 피킹 로봇 유지보수 계약 월 약 400~500유로(D7:e26). 인터페이스·소프트웨어·하드웨어 장애에 따른 다운타임(e16).",
+   "가격": "키오스크 월 9만~18만원·3년 약정(2019, e21), 모로코 암연구소 병원 자동화 초기투자 $2,934,098.74·2년 내 손익분기 추정(e16), 독일 약국 피킹 로봇 약 7만 유로~(D7:e26).",
+   "리드타임": "",
+   "알려진 문제": "인터페이스·SW·HW 장애 다운타임, ADC 피크 대기·냉장 보관 한계, 높은 초기·유지비, 직원 불안·저항(e16). 중앙조제 처방의 약 30% 수작업(e19). 처방 중재·일반약 상담 기록이 남지 않아 데이터 축적 안 됨(e15). 국내 병원·약국 통합 사례의 처리량·비용 수치는 거의 공개되지 않음.",
+   "evidence_refs": [
+    "e15",
+    "e16",
+    "e17",
+    "e18",
+    "e19",
+    "e20",
+    "e21",
+    "e22",
+    "e34",
+    "e37",
+    "e5",
+    "B7:e29",
+    "B7:e22",
+    "B7:e31",
+    "B7:e69",
+    "E4:e34",
+    "E4:e47",
+    "E9:e8",
+    "E5:e37",
+    "F9:e30",
+    "F1:e15",
+    "F1:e16",
+    "C6:e46",
+    "C5:e29",
+    "D7:e26",
+    "B6:e15",
+    "E9:e9"
+   ]
+  },
+  {
+   "item": "TE-E10",
+   "기능": "처방에 따라 낱알 정제·캡슐을 1회 복용분씩 세어 약포(파우치)에 넣고 인쇄·열봉합하는 자동 정제분포기(ATC). 반알 분할·PTP 시트 제포를 덧붙인 기종도 있다(e23~e26).",
+   "작동 원리": "약마다 카세트(카트리지·캐니스터)를 두고, 카세트 안 로터 외주의 포켓(구멍)에 정제가 한 알씩 들어가 로터 회전에 따라 배출구로 떨어지며 배출구 검출기가 한 알씩 센다(e24, e25). 떨어진 정제는 카세트 열마다 있는 통로 채널(완충 시트)→앞·뒤 호퍼(바닥 경사 약 15도)→메인 호퍼로 모여 포장부로 가고, 프린터가 인쇄한 포장지를 가열 롤러로 봉합해 칸칸이 약포를 만든다(e23). 로터 구멍은 정제 크기에 맞춰 만들어 카세트 하나가 한 종류만 다루며, 가변 카세트는 PC 데이터로 내부 기어가 구멍 크기를 바꾼다(e25). 카트리지가 비면 같은 약을 담은 백업 피더로 자동 전환(e24). 반알 전용 카세트·자동 반알 분할 선반, PTP 제포 장치(e26). 로봇팔 내장형(MENITH, C6:e46).",
+   "대표 제품·공급사": "유야마 200PROUD-VC-UC8(e25), PHCbi ATC-192GR2·ATC-TCHC1·TK-80HC(e26), 제이브이엠 ATDPS JV-300NS·JV-420NS·JV-576NS·MENITH(C6:e46), JVM 제조 DOB(Omnicell 판매, C6:e47), GC메디아이 오토팩(D7:e19), BD Rowa Dose(F1:e16)",
+   "용량·처리량": "유야마 기종 카세트 200개(VC 163·고정 37·UC 8, e25), MENITH 분당 최대 120포(C6:e46), DOB 캐니스터 72·208개(C6:e47). 국내 ATC 오작동 약 1000건당 1건(문전약국 진술, D7:e21).",
+   "크기·설치 조건": "",
+   "다룰 수 있는 품목": "낱알 정제·캡슐. 자동 반알 분할은 직경 4~12mm·두께 1.5~6mm 원형 나정만(타원·당의·OD·필름코팅정 제외), PTP 제포는 2열 배열·시트 폭 30~65mm 등 조건(e26). 구강내 속붕정은 파손 위험(e27). 큰 알약 미배출·깨짐 사례(D7:e21).",
+   "적용 사례": "[병원] 국내 자동조제분출기 도입 병원 38곳(2023 발언, e15), 도쿄지케이카이 의대 제3병원 약제부 OD정 시험(2003, e27) / [지역약국] 일본 보험약국 유야마 200PROUD(2019 교체, e25), 일본 약국 유야마 산제 로봇 MiniDimeRo(D7:e23), 서울 성북구 약국 GC메디아이 오토팩 15년 이상 사용(D7:e19), 일산 문전약국 JVM ATC 3대(B7:e69) / [요양시설·우편 다제 포장·제약 제조 계수] 이번 수집에서 미확인.",
+   "연동 방식": "처방 데이터→기기, 가변 카세트용 정제 데이터 PC 전송(e25), 약국 키오스크 접수 데이터 JVM 전송(e22).",
+   "안전·인증": "배출구 검출기로 한 알씩 계수(e24). 오투약 시 보건소 고발·행정처분 위험으로 육안 검수 필요(D7:e21).",
+   "위생": "정제 낙하 충격으로 호퍼 벽에 분진·파편이 쌓이고 소량 분진도 오투약으로 이어질 수 있어 호퍼·채널 청소가 유지 관리 과제(e23). 자동조제기 전용 내부 청소기 아이디어(D7:e22). 손으로 반알을 다루지 않아 감염 예방에 유리하다는 공급사 주장(e26).",
+   "유지보수": "카세트 보충 때 배출 중단·피더 부족 문제(e24). SMPS 고장 때 A/S 지연과 부품가 논란, 캐니스터 교품장터(D7:e20). 구독형 월 이용료·분기 점검 상품(D7:e19).",
+   "가격": "카세트 1개 신설 종래 '수만 엔'(e25). 본체 가격은 공개 자료에서 미확인.",
+   "리드타임": "카세트 신설에 납기가 걸려 손으로 뿌리는 경우가 많았다(e25).",
+   "알려진 문제": "약포 누락, 한 포에 2알, 큰 알약 미배출·깨짐, 지시 외 약 배출(D7:e21). OD정 불합격률 0.3%, 카세트 위치에 따라 오류 차이(e27). 낙하 충격에 따른 깨짐·분진(e23). 일포화의 3~4할에 반알이 들어가 수작업 필요, 91일분 3회 처방 273회분 손으로 10~20분(e25).",
+   "evidence_refs": [
+    "e23",
+    "e24",
+    "e25",
+    "e26",
+    "e27",
+    "e15",
+    "e22",
+    "C6:e46",
+    "C6:e47",
+    "D7:e19",
+    "D7:e20",
+    "D7:e21",
+    "D7:e22",
+    "D7:e23",
+    "B7:e69",
+    "F1:e16"
+   ]
+  },
+  {
+   "item": "TE-M04",
+   "기능": "계산원·카운터 직원 없이 고객이 상품·약을 고르거나 미리 주문한 물품을 받아 가게 하는 매장·픽업 자동화. (가) 무인·하이브리드 매장(출입 인증+셀프계산, 또는 카메라·무게 센서·RFID로 나갈 때 자동 결제), (나) 무인 약국형 키오스크(처방 접수·결제), (다) 자동 픽업 타워·로봇식 보관함(주문품을 로봇이 꺼내 줌), (라) 로봇 저장·피킹형 약 판매(수령)기(e28, e30, e21, e33, e36).",
+   "작동 원리": "하이브리드 편의점은 낮 유인·심야 셀프계산, 완전 무인점은 AI 비전+무게 센서로 퇴장 시 자동결제(e28). Just Walk Out은 앱·카드·사원증으로 입장 후 카메라·센서가 집은 상품을 추적하거나 새 버전은 선반 상품 RFID로 추적해 퇴장 시 결제(e30). 로봇식 보관함은 수령 10초(e33). 약 판매(수령)기는 전면 화면·수령 칸 뒤에 밀폐 선반과 저장·피킹 로봇팔을 두고 실체 약국이 원격 관리(e36). 약국 키오스크는 처방전 바코드 스캔→선결제→조제기 전송(e21, e22). 휴머노이드가 처방 약을 찾아 소분·포장(시연 미확인, e35).",
+   "대표 제품·공급사": "Amazon Just Walk Out(e30, e31), 이마트24·GS25·CU 하이브리드 매장(e28, e29), Cleveron 402·403·301·302·351~355(e33), 온라인팜·SK브로드밴드 온키오스크(e21), 징둥 자조 판매(수령) 약품기(e36), 银河通用 Galbot G1(e35), MedAvail MedCenter(e11), BD Rowa Pickup(F1:e16), 병원 약 수령 락커(TE-E12: F1:e29~e31)",
+   "용량·처리량": "징둥 난징 판매기 1.2만여 박스(e36), MedCenter 하루 40~300건·90초 미만(e11). 국내 하이브리드 매장 수: 이마트24 1,680점(2023 1분기), GS25 790개(완전 무인 85), CU 약 400개(e28, e29). 국내 무인점포 2025년 말 약 1만2,000개 추산(D7:e35).",
+   "크기·설치 조건": "징둥 난징 판매기 약 20㎡(e36), Walmart 픽업 타워 높이 17피트(e32), 온키오스크 9.7~43인치(e21).",
+   "다룰 수 있는 품목": "편의점 상품(무인 시간 주류·담배는 대면 성인인증 때문에 사실상 불가, 자판기는 신분증·카드·PASS 성인인증 필요, e28, e29), 상비약(감기·설사약 등, e36), 택배·클릭앤컬렉트 주문품(e33), 처방약(키오스크·락커, e11). 중국 국가 규정상 자조 판매기는 갑류 OTC·처방약 판매 불가(e12). 한국은 약국 밖 의약품 판매 금지(e5).",
+   "적용 사례": "[병원] 미국 St. Joseph's/Candler JWO 24시간 마켓(2023-12, e30), BayCare St. Joseph's 24시간화·영업시간 외 37%(e31), 영국 Princess Royal Hospital 쇼핑 시간 25→3분(e31), 애리조나 Banner 응급실 MedCenter(e11), 병원 직원·환자 약 수령 락커(F1:e29~e31). 국내 병원 무인 매장은 미발견. / [편의점 소매] 이마트24·GS25·CU 하이브리드(e28, e29), 이마트24 스마트코엑스점 완전 무인(2021-09, e28) / [대형 소매 픽업] Walmart 픽업 타워 1,500개 이상 매장→철거·휴면(e32), Migros 보관함 70곳(e33) / [약국] 국내 온키오스크(e21), 난징 징둥 약 판매기(2026-02, e36), 베이징 스마트 약국 Galbot(2026-03, e35).",
+   "연동 방식": "병원 사원증 결제(급여 공제, CBORD 협업, e30 메모), 약 판매기 재고를 약국 구매·판매·재고 시스템과 실시간 연동(e36), 키오스크→자동조제기·POS(e21), 냉장 설비 이상 시 점주 모바일 알림(e28).",
+   "안전·인증": "성인인증(국민건강증진법, PASS, e29), 얼굴 인증으로 연속 구매 차단(일본 OTC 판매기, e6), 화상 판매 녹화 6개월 보관(화상투약기, e1).",
+   "위생": "온습도 제어·임박 유효기간 경고(e36), 냉동장비 온도 센서·냉장매대 자동개폐(e28).",
+   "유지보수": "이상 발생 시 점주가 현장에 가야 함(e28). 무인카페 기계 고장 반복으로 폐업 사례(D7:e28).",
+   "가격": "이마트24 장비 설치비 본사 부담·점주 사용료(e28), 약국 키오스크 월 9만~18만원(e21), 징둥 스마트 판매함 시장 평균 3만~5만 위안(e12).",
+   "리드타임": "",
+   "알려진 문제": "Walmart 픽업 타워 약 300대 철거·약 1,300대 휴면(e32). 로봇 집기 반복 실패·약 피킹 시연 없음(e35). 무인 시간 주류·담배 판매 불가, 화재·기물파손, 야간 매출 저조로 야간 영업 중단 증가(e28, e29). 무인점포 폐업률 상승 언급(D7:e35). MedAvail 2024 파산 관련 공시(e10).",
+   "evidence_refs": [
+    "e1",
+    "e5",
+    "e6",
+    "e10",
+    "e11",
+    "e12",
+    "e21",
+    "e22",
+    "e28",
+    "e29",
+    "e30",
+    "e31",
+    "e32",
+    "e33",
+    "e35",
+    "e36",
+    "F1:e16",
+    "F1:e29",
+    "F1:e30",
+    "F1:e31",
+    "D7:e28",
+    "D7:e35"
+   ]
+  }
+ ],
+ "not_found": [
+  {
+   "item": "CS-08",
+   "queries": [
+    "화상투약기 규제샌드박스 실증특례 약국 설치 결과"
+   ],
+   "note": "2단계(최대 600대) 실제 설치 약국 수, 2024년 이후 이용 건수, 기기 가격·이용료는 찾지 못함. 국내 병원 안 의약품 무인 판매·수령기 사례는 따로 검색하지 않음(예산 배분상 미실행)"
+  },
+  {
+   "item": "TE-M03",
+   "queries": [
+    "병원 약제부 스마트 약국 자동화 시스템 구축 조제 로봇 자동 입출고 통합 도입",
+    "hospital central pharmacy fully integrated automation case study robot carousel packager ADC interface workflow 2025",
+    "의약품 도매 자동화 물류센터 약국 온라인 주문 당일 배송 피킹 로봇 2026",
+    "京东大药房 阿里健康 医药电商 自动化仓库 日处理订单 智能分拣 药品仓"
+   ],
+   "note": "국내 병원 약제부의 장비 간 통합(EMR-로봇-ADC 인터페이스) 구조와 처리량 수치 미발견. 해외 EMR-로봇·ADC-로봇 인터페이스 사례(Ohio State Wexner, PPP 매거진)와 Baptist Health 중앙약국(Becker's)은 검색 요약에만 있고 원문이 열리지 않음(JS 로딩·403). 알리건강 의약품 창고 자동화 수치 미발견. 국내는 약국 밖 의약품 판매 금지로 온라인 약국 풀필먼트 사례 없음(약사법 제50조제1항)"
+  },
+  {
+   "item": "TE-E10",
+   "queries": [
+    "자동정제분포기 캐니스터 로터 정제 배출 원리 약포 포장 구조 특허",
+    "automatic tablet packaging machine canister rotor partition drop chute hopper heat seal pouch patent mechanism",
+    "全自動錠剤分包機 カセット ローター 仕組み 半錠 分包速度 包/分 病院 薬局"
+   ],
+   "note": "병원 밖 쪽 중 약국 외(요양시설·우편 다제 포장 센터, 제약 제조용 정제 계수기) 미발견: 예산 소진으로 미실행. 기종별 분포 속도(포/분)·본체 가격·크기 미발견. 한국어 특허 검색은 무관한 결과만 나옴. Google Patents 사이트 내부 검색은 차단 페이지가 와서 실패"
+  },
+  {
+   "item": "TE-M04",
+   "queries": [
+    "병원 내 무인 편의점 무인 매장 도입 대학병원 스마트 무인점포 운영"
+   ],
+   "note": "병원 쪽(국내) 미발견: 국내 병원 안 무인 편의점·무인 매장 운영 사례를 찾지 못함(해외 병원 JWO 매장은 확인). 2025~2026년 편의점사별 하이브리드 점포 수 미발견. Walmart 픽업 타워 보도 원문(Drug Store News·Benzinga·Chain Store Age·eesti.ca 403, RetailWire 429) 확인 못함"
+  }
+ ],
+ "collection_notes": [
+  "화상투약기: 관련 기사 제목에는 효능군 11개→24개 확대 언급이 있으나 2025-03 연장 기사 본문에서는 확인 못함. 2023 기사들은 '2단계 최대 600대'라고 했으나 2025-03 기사에서 복지부는 '운영 실적 저조'를 언급하고 설치 수는 나오지 않음.",
+  "화상투약기 1단계 이용자 설문(만족 95% 등)은 사업자 측 자료로 보이며, 약국별 이용 건수는 공개되지 않았다.",
+  "일본은 2004~2009년 TV전화 원격 판매 제도가 있다가 폐지됐고, 2022년 이후 OTC 판매기 실증과 2024-01 검토회의 '수도점포(受渡店舗)' 원격 관리 방안으로 다시 논의 중. 이후 약기법 개정·시행 여부는 이번에 원문 확인하지 않음(더 볼 질문).",
+  "중국: 국가 공고(2024 제48호)는 자조 판매기의 갑류 OTC·처방약 판매를 막았으나 'A시' 의견수렴안은 수령기로 처방약 수령을 허용하려 해 지역별로 다름. 공고 원문은 확인하지 않고 기사 인용만 씀.",
+  "MedAvail: 2023 약국 서비스 철수→2024-01 인력 40% 감축→2024-02-02 Item 1.03 공시. 파산 장 구분·법원·키오스크 처분은 공시 본문을 열지 않아 미확인.",
+  "Walgreens 중앙조제 수치가 매체·시설별로 다름: CNBC(2022) Northlake 하루 약 35,000건·수작업 약 30%, Axios(2023, 검색 요약) Tolleson 하루 최대 50,000건·로봇 약 75%. Walmart Frederick 직원 수는 회사 200명, 카운티 170명.",
+  "의학신문 기사(2026-06) 제목의 '4시간'과 본문 타임라인(전날 19시 주문~다음 날 8시 도착)이 맞지 않음.",
+  "서울경제(2026-03) 베이징 Galbot 약국 기사는 제목의 '6000개 약'을 본문에서 설명하지 않고, 취재 때 약 피킹 시연이 없었다. 같은 계열 사례가 기존 F1:e17(베이징 무인 약국 휴머노이드), E9:e20(상하이 Galbot)에 있음.",
+  "ATC(TE-E10)는 기존 TE-F10 카드(C6:e44~e47 ScriptPro·Parata·JVM)와 CS-07(D7:e19~e23 국내 약국 ATC 고장·A/S) 근거가 많아 연결만 하고, 이번에는 배출 메커니즘 특허·반알·OD정 자료를 더했다.",
+  "USPTO 인쇄 PDF(image-ppubs)는 이미지 PDF라 텍스트 추출이 안 되어 Google Patents 개별 특허 페이지로 확인했다.",
+  "사이트 내부 검색 사용: SEC EDGAR 회사 공시 목록 조회 1회(성공), Google Patents 검색 XHR 1회(차단 페이지로 실패).",
+  "403·접근 차단으로 원문을 못 연 곳: AdventHealth 약국 키오스크 보도, Becker's 중앙약국 기사, 한국경제 2019 약국 키오스크 기사, 난징시 시장감독관리국 PDF(HTML 반환), Walmart 픽업 타워 관련 매체 4곳. PPP 매거진은 JS 로딩으로 본문 없음.",
+  "더 볼 만한 질문: 국내 병원 내 무인 매장·무인 약 수령기 운영 여부, 화상투약기 2단계 실제 설치 대수, 일본 수도점포 제도 법제화 시점, 요양시설·우편 다제 포장(멀티도즈) 센터의 ATC 사용 규모."
+ ]
+}

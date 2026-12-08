@@ -1,0 +1,2232 @@
+{
+ "batch": "G6",
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "SW-03",
+   "summary": "Odoo 18.0 공식 문서(유효기간)는 재고 설정의 추적성에서 '로트·시리얼 번호'를 켠 뒤 '유효기간'을 켜야 하며, 로트·시리얼로 추적하는 품목만 유효기간 정보를 가질 수 있다고 적는다. 품목마다 유효기간(입고 후 일수)·최상품질 기한·제거 기한·경보 기한 4가지 일수를 두고, 보관 위치의 출고 전략을 FEFO로 두면 유효기간이 가장 빠른 로트부터 출고한다. (분야: 공통)",
+   "figure": "4",
+   "unit": "종(유효기간 관련 일수 필드)",
+   "evidence_type": "사실",
+   "source_name": "Odoo 18.0 Documentation - Expiration dates",
+   "source_type": "기업 자료",
+   "url": "https://www.odoo.com/documentation/18.0/applications/inventory_and_mrp/inventory/product_management/product_tracking/expiration_dates.html",
+   "location": "Configuration, Set expiration dates on products, Removal strategy 절",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "문서에 에디션(Community/Enterprise)별 차이 언급 없음"
+  },
+  {
+   "ref": "e2",
+   "item": "SW-03",
+   "summary": "Odoo 18.0 공식 문서(키트)는 BoM 유형 'Kit'를 조립하지 않은 구성품 묶음으로 설명하고, 판매 주문에는 키트가 한 줄로, 출고 지시에는 구성품별로 나타나며, 키트를 쓰려면 제조(Manufacturing)와 재고 앱을 모두 설치해야 한다고 적는다. 구성품 중 하나라도 재고가 없으면 키트를 팔 수 없고, 시리얼 추적은 키트가 아니라 출고된 구성품만 추적하며, 키트 단위 재고 조정은 할 수 없고 내부 이동 시 구성품으로 풀린다는 제약을 적는다. (분야: 공통)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Odoo 18.0 Documentation - Kits (kit_shipping)",
+   "source_type": "기업 자료",
+   "url": "https://www.odoo.com/documentation/18.0/applications/inventory_and_mrp/manufacturing/advanced_configuration/kit_shipping.html",
+   "location": "Kit BoM, Kit as a sales item, Kit limitations 절",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "이커머스에서는 'continue selling' 옵션을 끄지 않으면 키트의 최소 필수 구성품만 장바구니에 담을 수 있다고 함"
+  },
+  {
+   "ref": "e3",
+   "item": "SW-03",
+   "summary": "Odoo 가격 페이지(접속 지역 기준 캐나다달러 표시): One App Free는 Odoo Online에서 앱 1개를 사용자 무제한 무료, Standard는 사용자당 월 CAD 35.20(첫 12개월 할인, 정가 44.00/55.00 표시), Custom은 월 CAD 57.90(정가 73.00/91.90 표시, 온프레미스·Odoo.sh·외부 API·Studio 포함). 구현 서비스·맞춤 코드 유지보수·Odoo.sh 호스팅은 별도. 'Odoo Online과 Odoo Enterprise는 같은 소프트웨어'라고 적는다. (분야: 공통)",
+   "figure": "0 / 35.20 / 57.90",
+   "unit": "CAD/사용자/월",
+   "evidence_type": "사실",
+   "source_name": "Odoo Pricing",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.odoo.com/pricing",
+   "location": "요금제 표",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "접속 지역에 따라 통화가 바뀜(이번 조회는 CAD). 정가 두 수치 중 연·월 결제 구분은 페이지 텍스트로 명확하지 않음. 키트(제조 앱)와 재고 앱을 같이 쓰면 One App Free 범위를 넘음"
+  },
+  {
+   "ref": "e4",
+   "item": "SW-03",
+   "summary": "GitHub odoo/odoo 저장소 조회: 별 56.4k, 포크 34.5k, 20.0 브랜치 커밋 214,511, 설명 'Open Source Apps To Grow Your Business'. 페이지 텍스트에 라이선스 이름은 표시되지 않음. (분야: 공통)",
+   "figure": "56.4k / 34.5k",
+   "unit": "별 / 포크",
+   "evidence_type": "사실",
+   "source_name": "GitHub odoo/odoo",
+   "source_type": "기업 자료",
+   "url": "https://github.com/odoo/odoo",
+   "location": "저장소 첫 화면",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "조회 시점 수치"
+  },
+  {
+   "ref": "e5",
+   "item": "SW-03",
+   "summary": "ERPNext 문서(Product Bundle)는 번들을 '판매 쪽 BOM'으로 설명하며, 부모 품목은 가상 품목이라 재고를 두지 않고 자식 품목만 재고를 관리하며, 납품서 제출 시 Packed Items 표의 창고에서 자식 품목 재고를 차감한다고 적는다. 부모 품목 자체의 재고를 추적하려면 일반 BOM을 만들고 Stock Entry로 포장하라고 안내한다. (분야: 공통)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Frappe Docs - ERPNext Product Bundle",
+   "source_type": "기업 자료",
+   "url": "https://docs.frappe.io/erpnext/user/manual/en/product-bundle",
+   "location": "Product Bundle 본문",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "docs.erpnext.com에서 docs.frappe.io로 301 이동"
+  },
+  {
+   "ref": "e6",
+   "item": "SW-03",
+   "summary": "ERPNext 문서(Batch)는 재고 설정에서 시리얼·배치 사용을 켜고 품목에 Has Batch No를 체크하면 배치 추적이 되고(재고 거래가 생긴 뒤에는 변경 불가), Has Expiry Date를 켜면 배치별 유효기간을 두며 Shelf Life In Days로 제조일부터 유효기간을 계산한다고 적는다. 출고 시 배치는 'Pick Serial / Batch Based On' 설정(FIFO·LIFO·Expiry)에 따라 자동 선택된다. (분야: 공통)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Frappe Docs - ERPNext Batch",
+   "source_type": "기업 자료",
+   "url": "https://docs.frappe.io/erpnext/user/manual/en/batch",
+   "location": "Batch 본문",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "문서에 'FEFO'라는 이름은 없고 Expiry 기준 선택이 있음"
+  },
+  {
+   "ref": "e7",
+   "item": "SW-03",
+   "summary": "GitHub frappe/erpnext 저장소 조회: 라이선스 GPL-3.0, 별 42.0k, 포크 13.8k, develop 브랜치 커밋 71,522, 설명 'Free and Open Source Enterprise Resource Planning (ERP)'. (분야: 공통)",
+   "figure": "42.0k / 13.8k",
+   "unit": "별 / 포크",
+   "evidence_type": "사실",
+   "source_name": "GitHub frappe/erpnext",
+   "source_type": "기업 자료",
+   "url": "https://github.com/frappe/erpnext",
+   "location": "저장소 첫 화면",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "조회 시점 수치"
+  },
+  {
+   "ref": "e8",
+   "item": "SW-03",
+   "summary": "Frappe Cloud 가격 페이지: Sites 요금제 월 $10부터(₹820부터, 공유 서버에 사이트 1개·여러 앱), Servers 요금제 월 $40부터(₹3,600부터, 전용 VM). 요금제별 사용자 수·저장 용량 한도는 페이지에 없음. Product Warranty는 ERPNext 등 Frappe 앱 버그 수정을 다루고 기능 지원은 포함하지 않는다고 적는다. (분야: 공통)",
+   "figure": "10 / 40",
+   "unit": "USD/월(시작가)",
+   "evidence_type": "사실",
+   "source_name": "Frappe Cloud Pricing",
+   "source_type": "조달·가격 데이터",
+   "url": "https://frappe.io/cloud/pricing",
+   "location": "요금제 표",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e9",
+   "item": "SW-03",
+   "summary": "GitHub earthians/marley(Marley Health, 구 Frappe Health) 저장소는 '모든 의료기관용 오픈소스 병원정보시스템(HIS)'으로 소개되며 Frappe 프레임워크 위에서 ERPNext와 통합되고 설계가 HL7 FHIR에 기반한다고 적는다. 외래·입원·처치·검사 관리를 두고 약국·소모품은 ERPNext 연동으로 처리하며, 라이선스 GPL-3.0, 별 565, 포크 486, develop 커밋 2,074, 릴리스 표시 없음. 자체 설치는 ERPNext 설치 후 healthcare 앱 추가, 호스팅은 Frappe Cloud. (분야: 병원)",
+   "figure": "565 / 486",
+   "unit": "별 / 포크",
+   "evidence_type": "사실",
+   "source_name": "GitHub earthians/marley",
+   "source_type": "기업 자료",
+   "url": "https://github.com/earthians/marley",
+   "location": "README",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "재고 기능 세부는 README에 없음"
+  },
+  {
+   "ref": "e10",
+   "item": "SW-03",
+   "summary": "Odoo 약국 업종 페이지는 의약품 재고의 실시간 감시, 원산지·유효기간·로트 번호 기록, 자동 발주, 바코드 POS, 요양원·병원 같은 B2B 고객용 가격표, 여러 약국의 재고·계산대·청구 통합 관리를 내세운다. 고객 사례로 Monos Pharma Trade 관계자가 '재고 손실이 거의 없어졌다'고 말한 인용을 싣는다. 가격은 없음. (분야: 약국)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Odoo Industries - Pharmacy",
+   "source_type": "기업 자료",
+   "url": "https://odoo.com/industries/pharmacy",
+   "location": "Features, 고객 인용",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "고객 인용의 정량 수치 없음"
+  },
+  {
+   "ref": "e11",
+   "item": "SW-03",
+   "summary": "Odoo 구축사 ECOSIRE의 사례(검색 요약): 파키스탄 라호르의 약국 체인 12개 지점에 바코드 POS와 중앙 재고(로트 단위 추적·유효기간 자동 관리)를 구축하고 만료 90/60/30일 전 경보 대시보드를 두었으며, 구축 기간 10주·직원 60~80명, 재고 정확도 99.2%라고 함. (분야: 약국)",
+   "figure": "12 / 10 / 99.2",
+   "unit": "지점 / 주 / %",
+   "evidence_type": "주장",
+   "source_name": "ECOSIRE Case Study - Pharmacy chain Lahore",
+   "source_type": "기업 자료",
+   "url": "https://ecosire.com/customers/pharmacy-chain-lahore",
+   "location": "사례 본문(검색 결과 요약)",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "같은 URL을 WebFetch로 열었을 때는 고객 사례 목록(6건, 약국 체인 사례 없음, 파키스탄 다지점 치과병원 그룹 Odoo 19 관리형 호스팅·진료 시스템→Odoo 단방향 동기화 사례만 있음)이 표시되어 수치를 원문에서 확인하지 못함. 업체 자체 주장"
+  },
+  {
+   "ref": "e12",
+   "item": "SW-03",
+   "summary": "ECOSIRE 고객 사례 목록(원문): 파키스탄 다지점 의료 그룹(URL상 치과병원 그룹)에 Odoo 19 관리형 호스팅을 제공하고 진료 시스템에서 Odoo로 하루 1~2회 읽기 전용 단방향 동기화를 두었으며 '데이터베이스 3개 이전'이라고 적는다. 미국 와인 수입·유통사(공급사 약 30곳)의 Odoo 19 회계·재고, 미국 마켓플레이스 위탁배송(주문 24,000건 이상) 사례도 함께 싣는다. (분야: 병원·도소매 유통)",
+   "figure": "3 / 24,000+",
+   "unit": "DB 이전 / 주문",
+   "evidence_type": "주장",
+   "source_name": "ECOSIRE Customers",
+   "source_type": "기업 자료",
+   "url": "https://ecosire.com/customers/pharmacy-chain-lahore",
+   "location": "사례 목록 표",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "a11과 같은 URL이 열람 시 목록 페이지로 표시됨. 사례 날짜·규모 표시 없음"
+  },
+  {
+   "ref": "e13",
+   "item": "SW-03",
+   "summary": "검색 요약: 구축사 Agile Infoways의 약국 사례는 배치 추적이 없어 직원이 눈에 먼저 보이는 배치를 집어 만료품 판매·폐기가 생겼고, Odoo 재고 모듈에서 로트·유효기간 추적과 FEFO를 켜 만료 배치 차단·임박 재고 표시·만료 경보를 두었다고 함. Odoo 앱스토어에는 배치를 유효·임박·만료로 표시하고 만료 배치의 판매를 막는 유료 약국 애드온(Cerevantix, Odoo 17)도 있음. (분야: 약국)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Agile Infoways Case Study - Pharmacy Store / Odoo Apps",
+   "source_type": "기업 자료",
+   "url": "https://www.agileinfoways.com/case-studies/pharmacy-store",
+   "location": "검색 결과 요약",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "WebFetch 시 HTTP 410 Gone(페이지 삭제). 애드온 페이지 https://apps.odoo.com/apps/modules/17.0/cerevantix_pharmacy_management 는 검색 결과로만 확인"
+  },
+  {
+   "ref": "e14",
+   "item": "SW-03",
+   "summary": "한국어 검색 요약: Odoo 한국어 재고 앱 페이지는 구매·재고·배송 통합, 입출고 이력 추적, 바코드·QR·GS1 지원, FIFO·LIFO·평균법·표준원가 평가를 소개하고 '모든 규모와 업종'에 맞는다고 한다. 국내 파트너 페이지에는 제조업 중심 구축사가 있으나, 국내 의원·약국·소형 이커머스의 Odoo 도입 사례는 검색에서 나오지 않음. (분야: 공통)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Odoo 재고 앱(한국어)",
+   "source_type": "기업 자료",
+   "url": "https://www.odoo.com/ko_KR/app/inventory",
+   "location": "검색 결과 요약",
+   "source_date": "",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": ""
+  },
+  {
+   "ref": "e15",
+   "item": "SW-09",
+   "summary": "FHIR R5(v5.0.0) SupplyRequest는 성숙도 1, Trial Use 자원으로 '물품을 배송해 달라는 필요'를 표현하고 실제 배송은 SupplyDelivery가 추적한다. 물류 기능 전용이며 자원 하나에 품목 하나만 요청할 수 있고, item(Medication·Substance·Device·DeviceDefinition·BiologicallyDerivedProduct·NutritionProduct·InventoryItem 참조), quantity, deliverFrom·deliverTo, occurrence, priority(routine·urgent·asap·stat)를 둔다. 환자 대상 사용 지시가 있으면 DeviceRequest·MedicationRequest를 쓰라고 경계를 둔다. (분야: 병원)",
+   "figure": "1",
+   "unit": "FMM 성숙도",
+   "evidence_type": "사실",
+   "source_name": "HL7 FHIR R5 - SupplyRequest",
+   "source_type": "공공·법령",
+   "url": "https://hl7.org/fhir/supplyrequest.html",
+   "location": "Scope and Usage, Boundaries, Resource Content",
+   "source_date": "2023",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "R4/R4B 대비 basedOn·deliverFor 추가, item[x]→CodeableReference. source_type은 국제 표준 문서라 '공공·법령'으로 분류"
+  },
+  {
+   "ref": "e16",
+   "item": "SW-09",
+   "summary": "FHIR R5 SupplyDelivery는 성숙도 1, Trial Use 이벤트 자원으로 의약품·기기·물질 등 공급품이 장소 사이(기관 내부 이동 포함)로 물리적으로 옮겨진 기록이다. basedOn(SupplyRequest), suppliedItem(R5에서 여러 개 허용), destination(Location), receiver, supplier, status(in-progress·completed·abandoned·entered-in-error)를 두며, 환자에게 불출된 것은 의미하지 않고 '장소와 이동에만' 초점을 둔다고 적는다. 운송 서비스 제공 자체는 범위 밖. (분야: 병원)",
+   "figure": "1",
+   "unit": "FMM 성숙도",
+   "evidence_type": "사실",
+   "source_name": "HL7 FHIR R5 - SupplyDelivery",
+   "source_type": "공공·법령",
+   "url": "https://hl7.org/fhir/supplydelivery.html",
+   "location": "Scope and Usage, Boundaries, Resource Content",
+   "source_date": "2023",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "작업 그룹: Orders and Observations"
+  },
+  {
+   "ref": "e17",
+   "item": "SW-09",
+   "summary": "FHIR R5 InventoryItem은 성숙도 0, Draft 자원으로 재고·공급·운송 업무에 쓰는 물품의 기능적 기술이며 Medication·Device 같은 임상 자원을 쓸 수 없거나 필요 없을 때 쓴다. instance에 시리얼(identifier), 로트(lotNumber), 유효기간(expiry), 위치(location)를 두고, InventoryReport의 item 요소를 확장한 것이라고 적는다. 임상 업무용이 아니라고 명시. (분야: 공통)",
+   "figure": "0",
+   "unit": "FMM 성숙도",
+   "evidence_type": "사실",
+   "source_name": "HL7 FHIR R5 - InventoryItem",
+   "source_type": "공공·법령",
+   "url": "https://hl7.org/fhir/inventoryitem.html",
+   "location": "Scope and Usage, Resource Content(instance)",
+   "source_date": "2023",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "페이지 앞부분 100,000자만 읽음"
+  },
+  {
+   "ref": "e18",
+   "item": "SW-09",
+   "summary": "FHIR R5 InventoryReport는 성숙도 0, Trial Use 자원으로 재고를 전체 수량(snapshot) 또는 증감(difference)으로 보고한다. inventoryListing에 위치·품목 상태·실사 시각별로 품목과 수량을 묶고, 수시 소비 보고(위탁 재고), 정기 실사(예: 6개월마다), 재고 조회 응답을 용례로 든다. 환자 불출(Dispense)과 겹치지 않으며 R4에는 없던 자원. (분야: 공통)",
+   "figure": "0",
+   "unit": "FMM 성숙도",
+   "evidence_type": "사실",
+   "source_name": "HL7 FHIR R5 - InventoryReport",
+   "source_type": "공공·법령",
+   "url": "https://hl7.org/fhir/inventoryreport.html",
+   "location": "Scope and Usage, Resource Content",
+   "source_date": "2023",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e19",
+   "item": "SW-09",
+   "summary": "FHIR R5 Transport는 성숙도 1, Trial Use 자원으로 사람·물품의 이동 요청과 이동 이력을 기록하며, 용례로 택배 같은 제3자 운송 없이 검체를 옮기는 경우와 병원 안에서 층을 바꾸는 환자 이동을 든다. requestedLocation·currentLocation(필수), focus, history를 두고 실제 이동 실행은 Task로 운영하라고 적는다. 페이지에 로봇 언급은 없음. (분야: 병원)",
+   "figure": "1",
+   "unit": "FMM 성숙도",
+   "evidence_type": "사실",
+   "source_name": "HL7 FHIR R5 - Transport",
+   "source_type": "공공·법령",
+   "url": "https://hl7.org/fhir/transport.html",
+   "location": "Scope and Usage, Resource Content",
+   "source_date": "2023",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "페이지 앞부분 100,000자만 읽음"
+  },
+  {
+   "ref": "e20",
+   "item": "SW-09",
+   "summary": "HL7 Orders and Observations의 'OO Incubator Implementation Guide'(0.1.0-snapshot, Informative, 2026-10-22 생성, FHIR 6.0.0-snapshot1 기반 연속 빌드)에 Transport, DeviceDispense, DeviceUsage, InventoryItem, InventoryReport, SupplyDelivery, SupplyRequest, BiologicallyDerivedProductDispense 자원이 들어 있다. (분야: 병원)",
+   "figure": "8",
+   "unit": "자원 수",
+   "evidence_type": "사실",
+   "source_name": "HL7 OO Incubator IG (build)",
+   "source_type": "공공·법령",
+   "url": "https://build.fhir.org/ig/HL7/oo-incubator/en/toc.html",
+   "location": "Table of Contents",
+   "source_date": "2026-10",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "이 자원들이 R6 본 규격에서 인큐베이터로 옮겨졌는지 여부와 사유는 페이지에서 설명되지 않아 확인 못 함. R6 ballot3에는 supplyrequest.html이 있음(검색 결과)"
+  },
+  {
+   "ref": "e21",
+   "item": "SW-09",
+   "summary": "IHE 약국기술위원회의 'Supply of Products for Healthcare(SUPPLY)' IG(0.3.0 연속 빌드, 2024-06-18, FHIR R5 기반)는 의약품·의료기기 공급·조달 정보 교환을 다루며 거래로 PHARM-S1 공급 요청, S2 요청 상태, S3 출하 통지, S4 수령 확인, S5 재고 보고, S6 재고 갱신, S7 재고 조회 7종을 둔다. 결제·보험은 범위 밖. (분야: 병원·의약품 유통)",
+   "figure": "7",
+   "unit": "거래 수",
+   "evidence_type": "사실",
+   "source_name": "IHE Pharmacy - Supply of Products for Healthcare (SUPPLY) IG",
+   "source_type": "공공·법령",
+   "url": "https://build.fhir.org/ig/IHE/pharm-supply/",
+   "location": "Home, Actors and Transactions 목록",
+   "source_date": "2024-06",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "공식 발행본이 아닌 연속 빌드. GS1·바코드 언급은 첫 화면에 없음"
+  },
+  {
+   "ref": "e22",
+   "item": "SW-09",
+   "summary": "「보건의료데이터 용어 및 전송 표준」 [별표 2] '한국 핵심교류데이터 전송 표준(KR Core)'(제3조제1항제2호 관련)은 14개 분류에 전송기술 상세규격 27종(Patient, Practitioner, Organization, Encounter, Condition, Procedure, Medication, MedicationRequest, DiagnosticReport, Observation, Specimen, ImagingStudy, AllergyIntolerance, Immunization 프로파일)을 두고 상세규격은 보건의료정보표준관리시스템(hins.or.kr)에 등록한다고 적는다. 공급·재고 자원(SupplyRequest·SupplyDelivery·InventoryItem·Device) 프로파일은 목록에 없다. (분야: 병원)",
+   "figure": "27",
+   "unit": "종(상세규격)",
+   "evidence_type": "사실",
+   "source_name": "국가법령정보센터 - 보건의료데이터 용어 및 전송 표준 [별표 2]",
+   "source_type": "공공·법령",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160548293",
+   "location": "[별표 2] 표(연번 1~14)",
+   "source_date": "",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "고시 번호·시행일은 별표 파일에 없어 확인 못 함. 고시명은 첨부 파일명 기준"
+  },
+  {
+   "ref": "e23",
+   "item": "SW-09",
+   "summary": "같은 고시 [별표 1] '한국 핵심교류데이터(KR CDI)'는 한국 내 의료데이터 교류에 필요한 최소 정보 집합으로 분류 14개, 항목 80개, 항목값으로 구성되며, 환자정보는 필수 분류이고 항목은 R(필수)·R2(있으면 필수)·O(선택)로 나눈다고 적는다. (분야: 병원)",
+   "figure": "14 / 80",
+   "unit": "분류 / 항목",
+   "evidence_type": "사실",
+   "source_name": "국가법령정보센터 - 보건의료데이터 용어 및 전송 표준 [별표 1]",
+   "source_type": "공공·법령",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160548287",
+   "location": "[별표 1] 1~3항",
+   "source_date": "",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e24",
+   "item": "SW-09",
+   "summary": "데일리메디(2023-06-21): 복지부 주도 민관합동 추진단(위원 21명)이 FHIR 기반 핵심공통상세규격(KR Core) 커넥타손을 6월 7~9일 마쳤고 8개 업체(비주얼터미놀로지, 비트컴퓨터, 아이알엠, 이지케어텍, 카카오헬스케어, 평화이즈, 헬스올, 헬스허브)가 참여했다. 8월 '(가칭)보건의료데이터 표준'으로 고시하고 건강정보 고속도로, EMR 인증제, 진료정보교류, 보건소 건강관리사업에 단계적으로 적용한다고 보도. (분야: 병원)",
+   "figure": "8",
+   "unit": "개 업체(커넥타손)",
+   "evidence_type": "사실",
+   "source_name": "데일리메디",
+   "source_type": "언론",
+   "url": "https://dailymedi.com/news/news_view.php?wr_id=899061",
+   "location": "본문",
+   "source_date": "2023-06",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e25",
+   "item": "SW-09",
+   "summary": "보건복지부 보도자료(2024-02-13 게시): 2주기 EMR 시스템 인증(2025-01~2027-12) 시범사업 참여기관 모집. 인증기준은 총 60개로 의료정보 표준화·상호운용성 기준 10→20개, 기능성 62→28개, 개인정보 보호 14→12개로 바뀐다. 2023년 기준 상급종합병원 모두 인증을 받았고 국내 EMR 제품 178개 중 136개가 인증을 받았다. (분야: 병원)",
+   "figure": "178 / 136",
+   "unit": "개 EMR 제품 / 인증 제품",
+   "evidence_type": "사실",
+   "source_name": "대한민국 정책브리핑(보건복지부 보도자료)",
+   "source_type": "공공·법령",
+   "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156615099",
+   "location": "본문",
+   "source_date": "2024-02",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "페이지 본문에 FHIR·KR Core 직접 언급 없음"
+  },
+  {
+   "ref": "e26",
+   "item": "SW-09",
+   "summary": "데일리메디(2026-10-20, 국정감사): 건강정보 고속도로와 EMR이 연계돼 환자정보를 제공할 수 있는 의료기관은 1,363개소로 상급종합병원 47/47, 종합병원 115/337(34.12%), 병·의원 1,201/39,160(3.07%)이다. 의원급 연계비용 약 200만원 부담을 낮추고 EMR-건강정보 고속도로 연동 규격 표준화를 검토하라는 요구가 나왔다. (분야: 병원)",
+   "figure": "1,201 / 39,160 (3.07%)",
+   "unit": "개소(병·의원 연계/전체)",
+   "evidence_type": "사실",
+   "source_name": "데일리메디",
+   "source_type": "언론",
+   "url": "https://dailymedi.com/news/news_view.php?wr_id=941632",
+   "location": "본문",
+   "source_date": "2026-10",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "연계비용 200만원은 의원 측 부담으로 국회의원 발언 인용. 기사 본문에 FHIR 언급 없음. 검색 결과의 다른 기사들은 1,263·1,269개소 등 시점별로 다른 수치를 보도"
+  },
+  {
+   "ref": "e27",
+   "item": "SW-09",
+   "summary": "메디게이트뉴스(2026-09-15): 분당서울대병원은 2024년 7월부터 복지부 '보건의료표준 현장실증 및 확산 지원사업' 주관기관으로, 자체 EMR 'BESTCare 2.0' 임상 데이터를 국가 표준(KR Core)과 국제 표준(HL7 FHIR)에 맞춰 자동 변환하는 체계를 구축해 기관 간 상호운용성을 검증했다고 보도. (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "메디게이트뉴스",
+   "source_type": "언론",
+   "url": "https://medigatenews.com/news/2831062548",
+   "location": "본문",
+   "source_date": "2026-09",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "의원급 수치 없음"
+  },
+  {
+   "ref": "e28",
+   "item": "SW-09",
+   "summary": "GS1 EPCIS 표준 2.0(2022-06 비준, 229쪽)은 기업 안팎의 서로 다른 애플리케이션이 '가시성 이벤트 데이터'를 만들고 공유하게 하는 표준으로, ObjectEvent·AggregationEvent·TransactionEvent·TransformationEvent·AssociationEvent 이벤트와 What·When·Where·Why·How 차원을 정의하고 2.0에서 REST 바인딩, JSON/JSON-LD, 센서 데이터 요소, AssociationEvent, How 차원을 추가했다. 기여자 목록에 Carrefour, KAIST Auto-ID Labs 등이 있다. (분야: 공통·유통)",
+   "figure": "2.0",
+   "unit": "버전(2022-06 비준)",
+   "evidence_type": "사실",
+   "source_name": "GS1 EPCIS Standard Release 2.0",
+   "source_type": "공공·법령",
+   "url": "https://ref.gs1.org/standards/epcis/",
+   "location": "표지, Document Summary, 개정 이력, 목차 7.3·7.4·10장",
+   "source_date": "2022-06",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "PDF를 내려받아 텍스트 추출. www.gs1.org/standards/epcis는 403. 병원 밖(유통·물류)의 재고·이동 이벤트 표준으로 수집"
+  },
+  {
+   "ref": "e29",
+   "item": "SW-11",
+   "summary": "AnyLogic 다운로드 페이지: Personal Learning Edition(PLE)은 무료이며 평가·개인용으로 모델 크기·에이전트 수를 제한하고 애니메이션 실험 실행을 회당 모델 시간 5시간으로 제한한다(에이전트 유형 10개, 에이전트당 내장 에이전트 200개, 동적 생성 50,000개 상한, 외부 DB 연동·독립 실행 모델 내보내기·Git 연동 없음). University Researcher·Professional은 유료이며 가격은 표시하지 않고 견적 요청으로 안내한다. 유지보수 계약이 2026-09-22 이전에 만료되면 8.9.10이 활성화되지 않는다고 적는다. (분야: 공통)",
+   "figure": "5",
+   "unit": "모델 시간(시간)/회(PLE 실행 상한)",
+   "evidence_type": "사실",
+   "source_name": "AnyLogic Downloads",
+   "source_type": "기업 자료",
+   "url": "https://www.anylogic.com/downloads/",
+   "location": "에디션 비교표, FAQ",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "anylogic.com/store/, /features/editions/는 404"
+  },
+  {
+   "ref": "e30",
+   "item": "SW-11",
+   "summary": "INFORMS OR/MS Today 시뮬레이션 소프트웨어 조사(44권 5호 10월호) 가격표: FlexSim과 FlexSim Healthcare 각 $10,000~$20,000(학생 $0~$100), MedModel Optimization Suite·ProModel Optimization Suite 각 $21,500, SIMUL8 Professional $4,995, ExtendSim DE $2,495·Pro $4,995, Enterprise Dynamics 연 구독 $2,350~$8,200, Simio Personal Edition 무료·Design/Team/Enterprise는 문의, AnyLogic은 '웹사이트 참조'(무료 PLE). (분야: 공통·병원)",
+   "figure": "10,000~20,000",
+   "unit": "USD(FlexSim·FlexSim Healthcare)",
+   "evidence_type": "사실",
+   "source_name": "INFORMS OR/MS Today Simulation Software Survey (Page 8)",
+   "source_type": "업계 보고서",
+   "url": "https://www.informs.org/ORMS-Today/OR-MS-Today-Software-Surveys/Simulation-Software-Survey/Page-8",
+   "location": "가격 열(표가 평탄화되어 위치로 대응)",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "조사 연도가 페이지에 없음(44권 5호 10월호로만 표기). 과거 가격일 수 있음. 표가 평탄화되어 제품-가격 대응은 위치 기준"
+  },
+  {
+   "ref": "e31",
+   "item": "SW-11",
+   "summary": "FlexSim 공식 가격 주소(flexsim.com/pricing)는 Autodesk 제품 페이지(autodesk.com/products/flexsim/overview)로 301 이동한다. Autodesk 페이지는 403으로 열지 못했다. 검색 요약(Capterra)은 FlexSim 시작가를 '공급사 문의'로, 분석 사이트는 견적 기반 기업 라이선스로 판매된다고 적는다. (분야: 공통)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "FlexSim pricing URL 이동 기록 / Capterra 검색 요약",
+   "source_type": "기업 자료",
+   "url": "https://www.flexsim.com/pricing/",
+   "location": "HTTP 301 Location 헤더",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "Autodesk가 FlexSim을 인수했는지 여부와 시점은 원문으로 확인 못 함(이동 기록만 확인)"
+  },
+  {
+   "ref": "e32",
+   "item": "SW-11",
+   "summary": "검색 요약: G2는 AnyLogic과 Simio 모두 가격 정보를 제공하지 않았다고 표시하고, 한 제3자 추정은 AnyLogic Professional 1석을 첫해 환산 월 약 $1,600로 적는다. Capterra는 SIMUL8 Professional을 연 $6,049로 게시. (분야: 공통)",
+   "figure": "6,049",
+   "unit": "USD/년(SIMUL8 Professional, Capterra)",
+   "evidence_type": "추정",
+   "source_name": "G2 AnyLogic Pricing / Capterra 등 검색 요약",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.g2.com/products/anylogic/pricing",
+   "location": "검색 결과 요약",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "AnyLogic 월 $1,600 추정은 checkthat.ai(https://checkthat.ai/brands/anylogic/pricing) 출처로 미검증. Capterra 비교 페이지는 403"
+  },
+  {
+   "ref": "e33",
+   "item": "SW-11",
+   "summary": "GitHub isaac-sim/IsaacSim: NVIDIA Omniverse 기반 오픈소스 로봇 시뮬레이션 애플리케이션, 코드 라이선스 Apache 2.0(README 배지), 별 4.6k, 포크 612, 브랜치 release/6.3. 로컬 워크스테이션 최소 GPU RTX 4080(권장 RTX 5080·RTX 5880 Ada), 데이터센터 최소 A40, OS는 Windows 11 또는 Ubuntu 22.04/24.04. (분야: 공통)",
+   "figure": "RTX 4080",
+   "unit": "최소 GPU",
+   "evidence_type": "사실",
+   "source_name": "GitHub isaac-sim/IsaacSim",
+   "source_type": "기업 자료",
+   "url": "https://github.com/isaac-sim/IsaacSim",
+   "location": "README, 요구사항 표",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "에셋·제3자 구성요소 라이선스는 별도 고지 파일. 오픈소스 전환 시점은 페이지에 없음"
+  },
+  {
+   "ref": "e34",
+   "item": "SW-11",
+   "summary": "GitHub cyberbotics/webots: 로봇·차량·기계 시스템을 모델링·프로그래밍·시뮬레이션하는 오픈소스 로봇 시뮬레이터, 라이선스 Apache-2.0, 별 4.8k, 포크 2.1k, 2018년 12월 오픈소스 전환 후 Cyberbotics가 계속 개발. (분야: 공통)",
+   "figure": "4.8k / 2.1k",
+   "unit": "별 / 포크",
+   "evidence_type": "사실",
+   "source_name": "GitHub cyberbotics/webots",
+   "source_type": "기업 자료",
+   "url": "https://github.com/cyberbotics/webots",
+   "location": "README",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e35",
+   "item": "SW-11",
+   "summary": "GitHub gazebosim/gz-sim: 'Gazebo의 최신 버전'인 오픈소스 로봇 시뮬레이터, Apache 2.0, 별 1.6k, 포크 537, Gazebo Classic에서 파생되어 16년 넘게 개발. README의 유지관리자 연락처는 Intrinsic 도메인. (분야: 공통)",
+   "figure": "1.6k / 537",
+   "unit": "별 / 포크",
+   "evidence_type": "사실",
+   "source_name": "GitHub gazebosim/gz-sim",
+   "source_type": "기업 자료",
+   "url": "https://github.com/gazebosim/gz-sim",
+   "location": "README",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e36",
+   "item": "SW-11",
+   "summary": "GitHub aws-robotics/aws-robomaker-hospital-world는 병원에서 로봇 앱을 만들고 시험하는 조직을 위한 Gazebo 병원 시뮬레이션 월드(별 274, 포크 75)였으나 2026-07-21 소유자가 보관(읽기 전용) 처리했고, AWS RoboMaker는 2025-09-10 지원 종료되었으며 코드가 더 이상 유지·지원되지 않으니 운영에 쓰지 말라고 적는다. (분야: 병원)",
+   "figure": "2025-09-10",
+   "unit": "AWS RoboMaker 지원 종료일",
+   "evidence_type": "사실",
+   "source_name": "GitHub aws-robotics/aws-robomaker-hospital-world",
+   "source_type": "기업 자료",
+   "url": "https://github.com/aws-robotics/aws-robomaker-hospital-world",
+   "location": "보관 배너, README",
+   "source_date": "2026-07",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "중단 사례(서비스 종료)"
+  },
+  {
+   "ref": "e37",
+   "item": "SW-11",
+   "summary": "Bhosekar·Eksioglu·Isik(arXiv:2006.06764, 2020-06): 협력 병원의 실데이터로 수술 기구 재고(보유·대여·위탁)와 수술실 물류 처리 결정을 조정하는 이산사건 시뮬레이션 모형 3종(현행 무조정, 2배치 부분 조정, JIT 완전 조정)을 만들었고, 짧은 수술용 기구의 JIT 공급이 서비스 수준을 해치지 않고 재고를 낮춘다고 보고. 초록에 사용 소프트웨어는 없음. (분야: 병원)",
+   "figure": "3",
+   "unit": "종(시뮬레이션 모형)",
+   "evidence_type": "사실",
+   "source_name": "arXiv 2006.06764",
+   "source_type": "학술",
+   "url": "https://arxiv.org/abs/2006.06764",
+   "location": "Abstract",
+   "source_date": "2020-06",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "같은 저자군의 AGV 논문(arXiv 2006.10031)은 E1:e37, E3:e15에 있음"
+  },
+  {
+   "ref": "e38",
+   "item": "SW-11",
+   "summary": "검색 요약: Rossetti·Felder·Kumar(2000)는 University of Virginia 병원의 임상검사실·약제 배송을 모바일 로봇 택배로 시뮬레이션해 처리 시간 약 34% 단축, 배송 변동 38% 감소를 보고했다(사용 소프트웨어는 요약에 없음). (분야: 병원)",
+   "figure": "34 / 38",
+   "unit": "%(처리시간 단축 / 변동 감소)",
+   "evidence_type": "사실",
+   "source_name": "Rossetti et al. 'Simulation of robotic courier deliveries in hospital distribution services'(Health Care Management Science)",
+   "source_type": "학술",
+   "url": "https://rossetti.uark.edu/files/2016/08/mobile_robot_simulation_hcm.pdf",
+   "location": "검색 결과 요약",
+   "source_date": "2000",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "PDF는 503으로 열리지 않음. 논문명·학술지는 검색 결과 기준(https://doi.org/10.1023/A:1019049609350)"
+  },
+  {
+   "ref": "e39",
+   "item": "SW-11",
+   "summary": "Politecnico di Torino 석사논문(Suarez Evangelio, 2025/2026학년도)은 레이아웃 복잡도(낮음·중간·높음)를 지수(LCI)로 계산하고 FlexSim으로 AGV·AMR 시스템을 정적·동적(임시 장애물) 환경에서 비교하는 방법을 제안하며 전기자전거 조립 공장을 사례로 적용했다. (분야: 제조)",
+   "figure": "3",
+   "unit": "단계(레이아웃 복잡도)",
+   "evidence_type": "사실",
+   "source_name": "Politecnico di Torino webthesis 39999",
+   "source_type": "학술",
+   "url": "https://webthesis.biblio.polito.it/39999/1/tesi.pdf",
+   "location": "표지, Abstract, 목차 5장",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "PDF 텍스트 추출로 확인"
+  },
+  {
+   "ref": "e40",
+   "item": "SW-11",
+   "summary": "AnyLogic 사례(casestudies.com): Walmart가 Alert Innovation의 온라인 식료품 주문처리 로봇 시스템 Alphabot을 배치 전 검증하려고 MOSIMTEC에 AnyLogic 시뮬레이션(3D 로봇·보관 구역·제어 논리)을 맡겼고, 2019년 뉴햄프셔 세일럼 매장 개념검증 파일럿을 지원했으며 '주문 95%를 8분 이내, 평균 5분 미만'이라고 적는다. 매장·설비 크기와 로봇 대수는 없음. (분야: 매장 후방·마이크로 풀필먼트)",
+   "figure": "95 / 8 / 5",
+   "unit": "% 주문 / 분 이내 / 평균 분 미만",
+   "evidence_type": "주장",
+   "source_name": "casestudies.com - AnyLogic: Walmart's Alphabot",
+   "source_type": "기업 자료",
+   "url": "https://www.casestudies.com/company/anylogic/case-study/499c-walmarts-alphabot-designing-material-handling-system-with-simulation",
+   "location": "본문",
+   "source_date": "2019",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "시뮬레이션 결과 수치인지 파일럿 실측인지 페이지에서 구분되지 않음"
+  },
+  {
+   "ref": "e41",
+   "item": "SW-11",
+   "summary": "AnyLogic 사례(casestudies.com): 스위스 온라인 슈퍼마켓 Migros Online이 Decision Lab과 함께 실제 창고 레이아웃·CAD로 피킹·주문처리 디지털 트윈(에이전트 기반+이산사건)을 만들어 레이아웃·동선·박스 포장·트롤리 구성·인력 배치를 검토했고, 배송비가 '약 5%' 줄었다고 적는다. 창고 규모·SKU·주문량은 없음. (분야: 이커머스 풀필먼트)",
+   "figure": "5",
+   "unit": "%(배송비 절감)",
+   "evidence_type": "주장",
+   "source_name": "casestudies.com - AnyLogic: Migros Online",
+   "source_type": "기업 자료",
+   "url": "https://www.casestudies.com/company/anylogic/case-study/768c-warehouse-picking-optimization-to-improve-online-supermarket-efficiency",
+   "location": "본문",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "검색 결과에는 DHL Supply Chain 이커머스 창고 웨이브 피킹 AnyLogic 사례(https://www.casestudies.com/company/anylogic/case-study/136c-optimizing-e-commerce-warehouse-operations)도 있었으나 열지 않음"
+  },
+  {
+   "ref": "e42",
+   "item": "SW-11",
+   "summary": "전병학·장성용(한국시뮬레이션학회논문지 15(4):143-151, 2006-12)은 A-마트 저온제품 종합물류센터(과일·팔레트 과일·델리·수산·채소·냉장 5개 화물) 실시설계를 ARENA로 시뮬레이션하고 DCS 처리량, 작업자·입고 도크·지게차 가동률, 대기 공간을 평가해 하위 시스템별 대안을 골랐다. (분야: 유통 물류센터)",
+   "figure": "5",
+   "unit": "종(화물 유형)",
+   "evidence_type": "사실",
+   "source_name": "한국시뮬레이션학회논문지(KoreaScience)",
+   "source_type": "학술",
+   "url": "https://koreascience.kr/article/JAKO200634515150597.page",
+   "location": "초록",
+   "source_date": "2006-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "초록에 수치 결과 없음"
+  },
+  {
+   "ref": "e43",
+   "item": "SW-11",
+   "summary": "헬로티 기고(2025-07-13, 이노쏘비): 이산사건 시뮬레이션 기반 디지털 트윈 플랫폼 'PINOKIO'(Pino SIM 물류 시뮬레이터, Pino DT 실시간 디지털 트윈, Pino AI)를 소개하고, 반도체 FAB AMHS(약 1만6천 평, OHT 1,000대 이상) OHT 배송 시간 약 14% 단축, 배터리 라인 모델 분석 기간 약 1개월→1주일 사례를 든다. 가격·라이선스 언급 없음. (분야: 제조)",
+   "figure": "14",
+   "unit": "%(OHT 배송시간 단축)",
+   "evidence_type": "주장",
+   "source_name": "헬로티(Hellot)",
+   "source_type": "언론",
+   "url": "https://hellot.net/mobile/article.html?no=103226",
+   "location": "본문",
+   "source_date": "2025-07",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "기고자가 업체 측(홍보성)"
+  },
+  {
+   "ref": "e44",
+   "item": "SW-11",
+   "summary": "한국어 검색 요약: 지멘스 한국 페이지에 Plant Simulation 기반 물류 시뮬레이션 라이브러리, 로크웰 오토메이션 한국 페이지에 Arena 물류 모델링과 Emulate3D 사례(켄멕, 융하인리히)가 있으나, AnyLogic·FlexSim의 국내 병원·중소 창고 도입 사례는 검색에서 나오지 않았다. (분야: 공통)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Rockwell Automation 한국 - Arena 물류",
+   "source_type": "기업 자료",
+   "url": "https://www.rockwellautomation.com/ko-kr/products/software/arena-simulation/discrete-event-modeling/logistics.html",
+   "location": "검색 결과 요약",
+   "source_date": "",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "관련: https://www.siemens.com/ko-kr/products/smart-industry-consulting-and-technologies-alhona-s-logistics-simulation-library/"
+  },
+  {
+   "ref": "e45",
+   "item": "SW-12",
+   "summary": "BD 사례(UHN, 캐나다 토론토): 4개 병원·8개 사이트·입원 병상 1,200개 이상인 UHN은 수술 물품에 연 $30M을 쓰면서 바코드로 관리하는 비중이 20% 미만이었고, CareFusion(BD) Pyxis 사용 시점 장비를 도입해 SAP Item Master·GPO·수술 일정·기록 시스템 ORSOS와 연동하고 자동 재주문을 두었다. 5년간 $14M(하드 $9.8M: 위탁·표준화 $3M, 재고 유지비 $4.8M, Pyxis 사용 데이터 기반 par 수준 $120,000, 여유 재고 제거 $130,000 / 소프트 $4.6M) 절감, 임플란트 99% 전자 기록, 매일 순환 실사로 연간 실사를 무작위 점검으로 대체했다고 적는다. (분야: 병원)",
+   "figure": "14 / 5",
+   "unit": "백만 달러 / 년",
+   "evidence_type": "주장",
+   "source_name": "BD case study - Transforming the OR supply chain (UHN)",
+   "source_type": "기업 자료",
+   "url": "https://www.bd.com/content/dam/bd-assets/na/medication-management-solutions/documents/case-study/mms_di_transforming-the-or-supply-chain-uhn_cs_en.pdf",
+   "location": "The Challenge, Results, 각주",
+   "source_date": "2017",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "각주: 온타리오주 정부가 2014-10 기준 $5.9M을 검증, 나머지는 UHN 내부 검증. 교훈으로 Item Master 정비가 가장 자원 소모적이며 Pyxis 품명 60자 제한 때문에 SAP와 번역표가 필요했고 Item Master 연동 주기를 매시간에서 매일로 줄였다고 적음. 선호카드는 OR 지출의 20%만 포착한다는 서술 포함. PDF 텍스트 추출로 확인"
+  },
+  {
+   "ref": "e46",
+   "item": "SW-12",
+   "summary": "Alberta Health Services의 Meditech ORM 선호카드 작성 지침(2017-09-13): 의사 1명당 시술별 활성 카드 1장, 시술마다 기본 카드를 두고, 카드에 재고 품목(주·부 시술 수량)·장비·약품을 넣으며 예약된 시술에 자동으로 붙는 카드를 인쇄해 피킹 리스트로 쓴다. 잘못된 재고 목록을 고르면 피킹·재보충·원가 계산에 문제가 생긴다고 적는다. (분야: 병원)",
+   "figure": "1",
+   "unit": "장(의사·시술별 활성 카드)",
+   "evidence_type": "사실",
+   "source_name": "Alberta Health Services - Meditech ORM Preference Card guidelines",
+   "source_type": "공공·법령",
+   "url": "https://www.albertahealthservices.ca/assets/info/hp/edu/if-hp-edu-meditech-orm-prefcards-inventory-equipment-medications.pdf",
+   "location": "1~3쪽",
+   "source_date": "2017-09",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "공공 보건기관 내부 지침. PDF 텍스트 추출로 확인"
+  },
+  {
+   "ref": "e47",
+   "item": "SW-12",
+   "summary": "미국 특허 US11037673B2 'Systems and methods for tracking surgical inventory and sterilization'(출원 2016-09-06, 등록 2021-06-15, 원출원인 Materials Management Microsystems, 현 권리자 Steris Corp): 병원 임상 시스템이 수술 일정·준비용 병원 선호카드를, 공급사 시스템이 대여·위탁 임플란트용 공급사 선호카드를 만들면, 멸균처리 정보시스템이 공급사 자산 데이터를 받아 바코드 카운트 시트와 멸균 처리 우선순위 목록을 만들고 바코드 스캔으로 수령을 확인한다. (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Google Patents US11037673B2",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/US11037673B2/en",
+   "location": "Abstract, Description",
+   "source_date": "2021-06",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "페이지 앞부분만 읽음(청구항 미확인)"
+  },
+  {
+   "ref": "e48",
+   "item": "SW-12",
+   "summary": "검색 요약: AORN Outpatient Surgery 기사(2009 'How We Switched to Case Carts' 등)와 Methodist Health System 서술은 수술을 시스템에 입력하면 시술·집도의 기준으로 선호카드가 자동 생성되고, 전날 직원이 물품을 피킹·스캔해 케이스카트에 담으면 일반 재고에서 자동 차감되며 미개봉 품목은 수술 후 다시 스캔해 입고한다고 소개. 2006년 기사는 카드 품목을 보관 위치 순으로 정렬해 시술당 최대 45분을 절약했다고 함. (분야: 병원)",
+   "figure": "45",
+   "unit": "분/시술(최대)",
+   "evidence_type": "주장",
+   "source_name": "AORN Outpatient Surgery Magazine",
+   "source_type": "언론",
+   "url": "https://www.aorn.org/outpatient-surgery/article/2009-September-how-we-switched-to-case-carts",
+   "location": "검색 결과 요약",
+   "source_date": "2009",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "자동 차감 서술은 이미 수집된 https://www.aorn.org/outpatient-surgery/article/2019-April-the-perks-of-paperless-preference-cards 쪽 내용일 수 있음(검색 요약에서 구분 불가). 45분은 https://www.aorn.org/outpatient-surgery/article/2006-May-products. 관련 선행: B6:e48, B6:e49"
+  },
+  {
+   "ref": "e49",
+   "item": "SW-12",
+   "summary": "검색 요약: 국내 한 3차 병원 치과에서 바코드 기반 스마트 보관함과 병원정보시스템 양방향 연동 SPD를 도입한 연구(JoVE)는 도입 후 전달 오류율이 2.00%에서 0.50%로 낮아지고 평균 전달 시간이 유의하게 줄었다고 보고. (분야: 병원·치과)",
+   "figure": "2.00 → 0.50",
+   "unit": "%(전달 오류율)",
+   "evidence_type": "사실",
+   "source_name": "JoVE Research Article 71389",
+   "source_type": "학술",
+   "url": "https://www.jove.com/v/71389",
+   "location": "검색 결과 요약",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "페이지가 동적 로딩이라 WebFetch로 본문을 읽지 못함(jove.com, app.jove.com 모두 빈 내용). 병원명·기간·표본 미확인"
+  },
+  {
+   "ref": "e50",
+   "item": "SW-12",
+   "summary": "한국의료QA학회지 14(2), 2008(분당서울대병원 수술실 식스시그마): 21개 수술실의 정규시간 가동률 67%(2005-11), 건당 수술준비시간 20분을 지표로 실시간 수술장 운영 시스템을 구축했고, 수술준비 지연 원인 분석에 '기구 set 부족으로 기구소독 지연'이 포함되었다. 개선 후 정규시간 가동률 84%, 연장근무수당 연 151,171,375원 절감을 보고. (분야: 병원)",
+   "figure": "67 → 84",
+   "unit": "%(정규시간 수술실 가동률)",
+   "evidence_type": "사실",
+   "source_name": "한국의료QA학회지(KoreaScience)",
+   "source_type": "학술",
+   "url": "https://koreascience.kr/article/JAKO200813067171381.pdf",
+   "location": "Define·Measure·결과 절",
+   "source_date": "2008",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "검색 요약은 이 논문을 '고려대 안산병원 수술실 재고'로 잘못 요약했으나 원문은 분당서울대병원 수술장 운영 시스템 논문. 물품-일정 연동 자체를 다루지는 않음"
+  },
+  {
+   "ref": "e51",
+   "item": "SW-12",
+   "summary": "바이라인네트워크(2025-11-25): CJ올리브영은 양지·경산센터 중심으로 매장 물류 하루 약 300만 건 캐파(처리 상품 하루 200만여·100만여 개)를 확보했고, 매장 보충 발주의 '70~80%가 자동 발주'이며 이전에는 행 41만8,000개·열 145개 엑셀로 수동 발주했다(MFC 1곳 추가 시 1만9,000행 추가). MFC에도 자동 발주를 적용했고 온라인몰 적용 계획, 머신러닝·통계 기반 세일·평시 수요예측 프로토타입(발주 후 21일 예측 목표)을 개발 중이라고 보도. (분야: 화장품 유통·매장 보충·MFC)",
+   "figure": "70~80",
+   "unit": "%(자동 발주 비중)",
+   "evidence_type": "주장",
+   "source_name": "바이라인네트워크",
+   "source_type": "언론",
+   "url": "https://byline.network/2025/11/25_1287382/",
+   "location": "본문",
+   "source_date": "2025-11",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "수요예측은 프로토타입(변수 정의·데이터 수집 단계)"
+  },
+  {
+   "ref": "e52",
+   "item": "SW-12",
+   "summary": "바이라인네트워크(2025-11-28): CJ대한통운은 140여 곳 센터가 전화로 조율하던 택배 간선 배차를 수요예측 모델과 최적화 엔진 기반 배차로 전환 중이며 적재율 계산 1시간→10분, 잔류량 약 13% 개선을 밝혔다. 검색 요약의 '다음날 주문량 예측 정확도 88%'는 이 기사 원문에 없었다. (분야: 택배·물류)",
+   "figure": "13",
+   "unit": "%(잔류량 개선)",
+   "evidence_type": "주장",
+   "source_name": "바이라인네트워크",
+   "source_type": "언론",
+   "url": "https://byline.network/2025/11/1128/",
+   "location": "본문",
+   "source_date": "2025-11",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "재고 보충과의 연동은 기사에 없음. 88% 수치는 다른 CJ 보도(검색 결과 cjnews.cj.net)에서 나온 것으로 보이나 열지 않음"
+  },
+  {
+   "ref": "e53",
+   "item": "SW-12",
+   "summary": "MRPeasy 블로그(2026-06-16): Shopify POS Pro 사용자용 재고 앱 Stocky(수요 예측, 재주문 제안, 발주서 작성·입고, 실사·지점 간 이동)는 2026-08-31 이후 제공되지 않으며 앱스토어에서 이미 내려갔다. Shopify는 재고 업무를 Shopify admin·POS로 옮기라고 권하며, 과거 발주서·실사 자료는 자동 이전되지 않고 공급사 기록은 내보낼 수 없으며 Stocky API도 멈춘다고 적는다. (분야: 소매·이커머스)",
+   "figure": "2026-08-31",
+   "unit": "서비스 종료일",
+   "evidence_type": "사실",
+   "source_name": "MRPeasy Blog - Stocky sunset",
+   "source_type": "기업 자료",
+   "url": "https://www.mrpeasy.com/blog/stocky-sunset/",
+   "location": "본문",
+   "source_date": "2026-06",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "작성사(MRPeasy)는 대체 제품 판매사. 중단 사례"
+  },
+  {
+   "ref": "e54",
+   "item": "SW-12",
+   "summary": "Shopify 커뮤니티 글타래 'Stocky App Going Away after August 31 2026'(2026-02-04 시작): 판매자들은 Shopify 기본 발주서가 원가·SKU를 넘기지 않고, 기본 주문 예측 보고서가 없으며, 발주서에서 라벨을 한 번에 인쇄하던 기능과 Stocky API에 연결된 라벨 앱이 끊긴다고 우려했다. 오프라인 매장 판매자는 대체 앱 다수가 웹숍용이고 주문 수 기준 요금이라 맞지 않는다고 적었다. (분야: 소매·이커머스)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "의견",
+   "source_name": "Shopify Community",
+   "source_type": "커뮤니티",
+   "url": "https://community.shopify.com/t/stocky-app-going-away-after-august-31-2026/587292",
+   "location": "게시글 1~22",
+   "source_date": "2026-02",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "언급된 대체 앱: Fabrikatör, Shopventory, Sumtracker, FyreTrail, Prediko(일부는 개발사 본인 추천)"
+  },
+  {
+   "ref": "e55",
+   "item": "MK-15",
+   "summary": "YTN(2023-09-13): 7년간 무료였던 병원 예약 앱 '똑닥'이 9월부터 월 1,000원 또는 연 10,000원 이용료를 받기 시작했고, 업체는 누적 적자를 이유로 들었다. 전국 병원 약 1만여 곳과 환자 약 1,000만 명이 가입해 있으며, YTN이 서울·경기 소아청소년과 23곳을 조사한 결과 예약 불가 8곳을 뺀 15곳 모두 앱으로만 예약을 받았다. 복지부는 예약 플랫폼이 의료법상 제재 대상이 아니어서 규제가 어렵다는 입장. (분야: 의원)",
+   "figure": "1만여 / 1,000만",
+   "unit": "곳(병원) / 명(환자)",
+   "evidence_type": "사실",
+   "source_name": "YTN",
+   "source_type": "언론",
+   "url": "https://www.ytn.co.kr/_ln/0103_202309130509037366",
+   "location": "본문",
+   "source_date": "2023-09",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "가입 병원·환자 수는 업체 측 수치로 보임. 선행 근거 D3:e42(2019, 약 1만 의원), D3:e44, D1:e52, D1:e53"
+  },
+  {
+   "ref": "e56",
+   "item": "MK-15",
+   "summary": "검색 요약(쿠키뉴스, 2026-02): 똑닥은 2023년 월 1,000원 유료 모델을 도입했고 현재는 연 11,000원을 내면 예약·접수 기능을 쓸 수 있으며, GC메디아이 실적 자료 기준 유료 멤버십 가입자가 100만 명을 넘었다고 보도. (분야: 의원)",
+   "figure": "100만",
+   "unit": "명(유료 멤버십)",
+   "evidence_type": "주장",
+   "source_name": "쿠키뉴스",
+   "source_type": "언론",
+   "url": "https://www.kukinews.com/article/view/kuk202602110355",
+   "location": "검색 결과 요약",
+   "source_date": "2026-02",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "원문 403. 같은 수치를 다룬 메디칼타임즈 기사(https://medicaltimes.com/Main/News/NewsView.html?ID=1168716, 'EMR에 인공지능 더해 올해 영업이익 135억원 목표')는 503으로 열지 못함. 요금이 연 10,000원(2023, f1)에서 연 11,000원으로 표기가 다름"
+  },
+  {
+   "ref": "e57",
+   "item": "MK-15",
+   "summary": "아시아경제 영문판(2022-06-16): 케어랩스의 굿닥은 전국 제휴 병·의원이 5,000곳을 넘었고, 태블릿 접수 솔루션을 통한 병원 현장 접수가 월평균 100만 건(하루 약 33,333건, 시간당 1,389건)을 넘었으며, 앱 누적 다운로드 900만, 실시간 비대면 진료 누적 100만 건 이상이라고 보도. 서비스는 태블릿 접수, 병원 예약, 비대면 진료, 이커머스. (분야: 의원)",
+   "figure": "5,000 / 100만",
+   "unit": "곳(제휴) / 건/월(현장 접수)",
+   "evidence_type": "주장",
+   "source_name": "아시아경제(The Asia Business Daily)",
+   "source_type": "언론",
+   "url": "https://view.asiae.co.kr/en/article/2022061613424280699",
+   "location": "본문",
+   "source_date": "2022-06",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "업체 발표 수치"
+  },
+  {
+   "ref": "e58",
+   "item": "MK-15",
+   "summary": "메디게이트뉴스(2019-03-08): 유비케어가 병·의원 무인접수 키오스크를 출시해 접수·수납·처방전 발급을 제공하고(하반기 제증명 발급 추가 계획) 렌탈상품(운용리스, 36개월, 기간 중 A/S 무상)으로 판매하며, 관계사 비브로스와 무인접수 태블릿을, LG CNS와 로봇 기반 무인접수 MOU를 맺었다고 보도. 가격·도입 수는 없음. (분야: 의원)",
+   "figure": "36",
+   "unit": "개월(렌탈 기간)",
+   "evidence_type": "사실",
+   "source_name": "메디게이트뉴스",
+   "source_type": "언론",
+   "url": "https://medigatenews.com/news/3124500232",
+   "location": "본문",
+   "source_date": "2019-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e59",
+   "item": "MK-15",
+   "summary": "검색 요약(메디칼타임즈): 모바일 앱 똑닥의 키오스크 서비스는 1대당 한 달 유지비용이 24만원이라고 보도. 렌탈료인지 관리비 포함인지는 요약으로 구분되지 않음. (분야: 의원)",
+   "figure": "240,000",
+   "unit": "원/대/월",
+   "evidence_type": "사실",
+   "source_name": "메디칼타임즈",
+   "source_type": "언론",
+   "url": "https://www.medicaltimes.com/Main/view.html?ID=1124906",
+   "location": "검색 결과 요약",
+   "source_date": "",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "원문 503으로 미확인, 기사 시점 미확인(ID 번호상 2019년 전후로 추정되나 확인 안 함)"
+  },
+  {
+   "ref": "e60",
+   "item": "MK-15",
+   "summary": "브런치 글(2026-08-19, 국내 개인 의원 프로세스·환자경험 사례): 똑닥 모바일 접수는 원외 접수, 실시간 대기 순번 게이지, 대기 6번 이상이면 미리 도착 유도·5번 이하면 원내 대기 알림, 접수 시작·마감 시간 제어를 제공하며 의원 5,688곳이 쓴다고(참고문헌 제목 기준) 적는다. 정형외과 의원 접수·수납의 65% 이상 무인 처리, EMR 연동 사후관리 CRM(애프터닥×베가스CRM), 예약 전 최대 3회 알림톡 리마인더(리비짓) 사례도 든다. (분야: 의원)",
+   "figure": "5,688",
+   "unit": "곳(똑닥 이용 의원, 글 인용)",
+   "evidence_type": "의견",
+   "source_name": "브런치(@kid008)",
+   "source_type": "커뮤니티",
+   "url": "https://brunch.co.kr/@kid008/1299",
+   "location": "본문 표·참고문헌",
+   "source_date": "2026-08",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "수치 원출처 미확인. 같은 필자 글 D1:e47"
+  },
+  {
+   "ref": "e61",
+   "item": "MK-15",
+   "summary": "벤처스퀘어(2026-06-26): 피부미용의원 원장(주식회사 레이어드허브 대표)이 직접 개발한 병원 통합 운영 플랫폼 'EP CRM'은 환자·직원·공간(평면도 위 환자 위치·상태)·재고·시술(레시피·진행 단계)·예약·매출·마케팅·AI 9개 영역을 한 시스템에서 다루며, 시술이 진행될 때마다 재고를 자동 차감해 보충 시점을 보여준다고 보도. 가격·외부 판매·도입 수는 없음. (분야: 의원·피부미용)",
+   "figure": "9",
+   "unit": "개 영역",
+   "evidence_type": "주장",
+   "source_name": "벤처스퀘어",
+   "source_type": "언론",
+   "url": "https://www.venturesquare.net/1093927/",
+   "location": "본문",
+   "source_date": "2026-06",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "사용처는 개발자 본인 의원 1곳만 기사에 나옴. SW-12(시술-재고 연동)와도 관련"
+  },
+  {
+   "ref": "e62",
+   "item": "MK-15",
+   "summary": "App Store 'SMART CRM - 펜차트'(제공자 주식회사 GC메디아이): '뷰티 병원에 최적화된 고객관리 솔루션'으로 고객정보·예약 관리, CRM 내역·통계, 펜차트 작성, 의사 전자서명 기능. 앱 무료, 평점 2.8(평가 5개), 버전 2.1.47. (분야: 의원·뷰티)",
+   "figure": "2.8",
+   "unit": "점(평가 5개)",
+   "evidence_type": "사실",
+   "source_name": "Apple App Store(한국)",
+   "source_type": "기업 자료",
+   "url": "https://apps.apple.com/kr/app/smart-crm-%ED%8E%9C%EC%B0%A8%ED%8A%B8/id1063626450",
+   "location": "앱 설명",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "앱 자체 가격만 표시(서비스 이용료는 미표시). 검색 요약상 유비케어 '플러스CRM'의 모바일 앱 형태(https://www.medicaltimes.com/Main/view.html?ID=1120390, 미열람)"
+  },
+  {
+   "ref": "e63",
+   "item": "MK-15",
+   "summary": "NexHealth의 Zocdoc 비교 페이지: Zocdoc은 신규 환자 예약 건당 수수료(2019년 출시 당시 $35~$110, 현재 범위 비공개, 환자가 취소·노쇼해도 부과)를 받고, NexHealth는 '환자당 수수료 없음'을 내세운다. NexHealth 기능은 EHR 직접 동기화 온라인 예약, 막판 빈자리를 채우는 대기자 명단(Waitlist), 리마인더, 서식, 결제, 보험 자격 확인이며, 15개 진료기록 시스템 연동·19개 진료과를 적는다. 사용 기관 수는 같은 페이지에 '10,000 practices'와 '20,000+ practices'가 함께 있다. (분야: 의원·치과)",
+   "figure": "35~110",
+   "unit": "USD/신규 환자(Zocdoc, 2019)",
+   "evidence_type": "주장",
+   "source_name": "NexHealth - Zocdoc vs NexHealth",
+   "source_type": "기업 자료",
+   "url": "https://www.nexhealth.com/compare/zocdoc",
+   "location": "비교표, FAQ",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "경쟁사가 작성한 비교 페이지. 사용 기관 수 표기가 페이지 안에서 다름"
+  },
+  {
+   "ref": "e64",
+   "item": "MK-15",
+   "summary": "Cortico 글(NexHealth 가격 점검일 2026-11-19 표기): NexHealth는 예약·커뮤니케이션·서식·결제·보험 확인·분석 모듈 모두 '견적 필요'이고 지점별 설치비는 별도 협상이라고 적는다. Cortico 자체 요금은 FTE당 월 Essentials $86·Premium $119·Elite $199(의원 최소 월 $99), 환자 체크인 키오스크 소프트웨어는 Essentials·Premium에서 월 $150~$225(추가 단말 월 $50, 하드웨어 별도), Elite에 포함. Cortico는 OSCAR Pro, Accuro 등 EMR 실시간 예약 연동을 든다. (분야: 의원)",
+   "figure": "86 / 119 / 199",
+   "unit": "USD/FTE/월",
+   "evidence_type": "사실",
+   "source_name": "Cortico - NexHealth pricing and alternatives",
+   "source_type": "기업 자료",
+   "url": "https://cortico.health/article/nexhealth-pricing-and-alternatives/",
+   "location": "가격 표",
+   "source_date": "2026-11",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "경쟁사 작성 글. 검색 요약(Capterra 등)은 NexHealth 시작가를 기능당 월 약 $350로 표시(https://www.capterra.com/p/182271/NexHealth/pricing/, 미열람)"
+  },
+  {
+   "ref": "e65",
+   "item": "MK-15",
+   "summary": "일본 SaaS 비교 기사 'クリニック・病院におすすめの予約システム10選'(2026-11-19 갱신): メディカル革命 byGMO(계약 계정 3,000건 초과, 순번 호출), QuiQ(월 7,000엔~, WEB 순번 대기), Airリザーブ(리크루트, 월 5,000엔·초기 0엔, Airウェイト 연계 순번 대기), ヨヤクル(월 9,900엔~·초기 209,000엔~), Nest診療(월 24,800엔·초기 250,000엔, 약 500개 의료기관, LINE 순번 발권), やくばと(월 14,800엔·초기 198,000엔), 診療予約2025(월 10,000엔·초기 0엔), 3Bees(월 13,200엔~·초기 539,000엔~), テルミーアイ(누적 판매 2,700건 초과, 당일 순번 대기 접수). (분야: 의원 / Airリザーブ는 업종 공통)",
+   "figure": "5,000~24,800",
+   "unit": "엔/월",
+   "evidence_type": "사실",
+   "source_name": "比較ビズ系 SaaS 비교(saas.imitsu.jp)",
+   "source_type": "업계 보고서",
+   "url": "https://saas.imitsu.jp/cate-reservation/article/l-2590",
+   "location": "비교표·제품 소개",
+   "source_date": "2026-11",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "Airリザーブ 월액이 비교표(5,000엔)와 본문(5,500·11,000엔 세금 포함)에서 다름. 출처 사이트명은 도메인 기준"
+  },
+  {
+   "ref": "e66",
+   "item": "MK-15",
+   "summary": "人人都是产品经理(woshipm, 2023-10-20, 2023-07 완고) 경쟁 분석: 기층 의료 SaaS 'ABC诊所管家'는 2023-02-08 기준 누적 약 3만 고객, 300여 개 도시이며 구독제(버전별 요금, 가격 비공개)로 공众号·小程序 예약, 대·소형 화면 분할 순번 호출, 약국 입출고·실사·발주·재고 경보(B2B 직구몰 연동), 새 의료보험 연동(2022-08 기준 95개 도시)을 제공한다. 아이리서치 인용: 2020년 중국 의료 SaaS 37억 위안 중 원외 의료기관용 4억 위안(10.81%), 2023년 원외용 약 10.96억 위안 예측. 2022년 기층 의료기관 98.0만 개 중 외래부(소) 32.1만 개. (분야: 의원)",
+   "figure": "3만 / 4억",
+   "unit": "곳(고객) / 위안(2020 원외 의료 SaaS)",
+   "evidence_type": "추정",
+   "source_name": "人人都是产品经理(woshipm.com)",
+   "source_type": "커뮤니티",
+   "url": "https://www.woshipm.com/?p=5923127",
+   "location": "본문",
+   "source_date": "2023-10",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "시장 규모는 아이리서치 추정 재인용. 데이터가 오래됨(작성자 명시)"
+  },
+  {
+   "ref": "e67",
+   "item": "MK-15",
+   "summary": "App Store '春播云诊所'(春播万象(北京)科技): 위챗 예약·현장 접수 순번 호출, 진료 전·중·후 환자 관리, 약국 관리(약품·소모품 재고·유효기간 추적, 입출고), 온라인 진료소, 통계 보고 기능. 무료, 평점 4.3(18개), 최근 버전 2.9.20(2022-04-18). (분야: 의원)",
+   "figure": "2022-04-18",
+   "unit": "최근 업데이트일",
+   "evidence_type": "사실",
+   "source_name": "Apple App Store(중국)",
+   "source_type": "기업 자료",
+   "url": "https://apps.apple.com/cn/app/id1550013072",
+   "location": "앱 설명",
+   "source_date": "2022-04",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "2022년 이후 업데이트 없음(운영 상태 불명)"
+  }
+ ],
+ "not_found": [
+  {
+   "item": "SW-09",
+   "queries": [
+    "한국 FHIR 표준 KR Core 한국보건의료정보원 진료정보교류 EMR 인증 FHIR 적용 현황",
+    "건강정보 고속도로 의원 참여 FHIR 연동 EMR 업체 2025 2026 의원급 확산 현황",
+    "FHIR SupplyRequest SupplyDelivery InventoryReport implementation guide supply chain hospital GS1 inventory use"
+   ],
+   "note": "국내에서 FHIR 공급·재고 자원(SupplyRequest 등)을 쓴 병원·EMR 사례는 찾지 못함(KR Core 27종에 공급·재고 프로파일 없음). 해외 병원의 SupplyRequest·SupplyDelivery 실사용 사례도 찾지 못함(규격·IG만 확인). 의원급 EMR의 FHIR 지원 업체 목록, KR Core 고시 번호·시행일, KR Core IG 웹페이지(build.fhir.org/ig/hl7korea/krcore 하위 페이지 404)는 확인 못 함. 병원 밖 쪽은 GS1 EPCIS 규격만 확보, 이커머스·소매의 EPCIS 운영 사례는 미검색"
+  },
+  {
+   "item": "SW-11",
+   "queries": [
+    "AnyLogic Professional license price per year Simio license cost discrete event simulation software pricing comparison FlexSim",
+    "물류 시뮬레이션 애니로직 플렉스심 국내 도입 사례 병원 물류센터 디지털트윈 중소",
+    "FlexSim OR AnyLogic OR Simio hospital pharmacy logistics simulation case study delivery robots AGV",
+    "AnyLogic case study e-commerce fulfillment center warehouse robots simulation results small warehouse"
+   ],
+   "note": "AnyLogic·Simio·FlexSim 현재 공개 정가는 찾지 못함(견적 기반, INFORMS 조사는 연도 미표기). 국내 병원·의원의 물류 시뮬레이션 도입 사례와 AnyLogic·FlexSim 국내 도입 사례는 찾지 못함. Isaac Sim·Webots·Gazebo를 쓴 병원 배송 로봇 상용 배치 사례는 미검색(예산 배분으로 미실행). 장비 시뮬레이터(에뮬레이터: Emulate3D 등)의 가격은 미확인"
+  },
+  {
+   "item": "SW-12",
+   "queries": [
+    "surgical case schedule integrated with inventory system case cart pick list preference card automatic replenishment hospital case study results",
+    "수술 스케줄 연동 수술 물품 자동 준비 병원 SPD 수술 키트 출고 시스템 도입",
+    "AI 수요예측 자동발주 편의점 이커머스 풀필먼트 재고 보충 연동 도입 효과 2025 2026",
+    "Shopify Stocky app discontinued demand forecasting purchase orders replacement small merchants Amazon FBA restock recommendations"
+   ],
+   "note": "국내 병원·의원에서 수술·시술 예약 일정과 물품 키트 준비를 연동한 도입 사례는 찾지 못함(치과 SPD 연구 1건은 검색 요약만). 의원급 시술 예약-소모품 수요 예측 연동 사례 미발견. 편의점 AI 발주(세븐일레븐 AI-FC, GS25)의 정량 효과는 원문 확인 못 함. Amazon FBA 재입고 추천 관련 자료는 검색에 나오지 않음. Getinge T-DOC 케이스카트 피킹 리스트 기사(https://news.getinge.com/us/surgeries-cant-afford-to-wait-t-doc-knows-how-to-ensure-correct-delivery-of-case-carts)는 뉴스 목록으로 리다이렉트되어 원문 확인 못 함"
+  },
+  {
+   "item": "MK-15",
+   "queries": [
+    "병원 예약 접수 앱 똑닥 유료화 가입자 제휴 병원 수 2025 2026 의원 모바일 접수 대기 시장",
+    "의원 무인 접수 수납 키오스크 월 렌탈료 가격 병원 대기 호출 시스템 도입 비용",
+    "patient scheduling check-in waitlist software small medical practice pricing per month Phreesia NexHealth Zocdoc number of practices 2025 annual report",
+    "クリニック 予約システム 順番待ち 月額料金 導入施設数 アイチケット EPARK 診療予約 比較 2025",
+    "诊所 SaaS 预约 排队叫号 系统 收费 每年 门诊 管理软件 民营诊所 医美 机构 数量",
+    "피부과 한의원 예약 상담 CRM 솔루션 월 이용료 의원 예약 관리 프로그램 도입 병원 수"
+   ],
+   "note": "국내 의원용 예약·대기 SaaS 시장 규모(금액) 자료, 똑닥의 2025~2026 제휴 의원 수, 의원 키오스크 현재 월 요금(원문), 피부과·한의원 CRM 월 요금은 찾지 못함. Phreesia 고객 수(IR 첫 화면에 수치 없음), Doctolib 수치(about.doctolib.com 내용 없음, doctolib.fr/tarifs 403), アイチケット·EPARK 요금은 확인 못 함. 병원 밖 쪽: 업종 공통 예약 도구(Airリザーブ, SuperSaaS)는 검색 결과에만 나왔고 의원 외 사용 사례는 따로 찾지 않음"
+  },
+  {
+   "item": "SW-03",
+   "queries": [
+    "오픈소스 ERP 오두 Odoo 도입 사례 재고관리 유통기한 로트 중소기업",
+    "Odoo OR ERPNext case study pharmacy clinic inventory batch expiry small business implementation"
+   ],
+   "note": "국내 의원·약국·소형 이커머스의 Odoo·ERPNext 도입 사례는 찾지 못함(국내 파트너는 제조업 중심 소개만). ERPNext의 약국·의원 사례도 검색에 나오지 않음. 해외 약국 사례는 구축사 자체 주장뿐이며 1건은 페이지 삭제(410), 1건은 원문에서 해당 사례가 보이지 않음. OpenBoxes는 3차 D1:e7~e10에 있어 다시 찾지 않음. 병원 밖 쪽 소형 이커머스의 키트 운영 실사례(Odoo 키트·ERPNext 번들 사용 상점) 미발견"
+  }
+ ],
+ "tech_cards": [],
+ "players": [
+  {
+   "name": "Odoo S.A.",
+   "country": "BE",
+   "category": "PC16",
+   "product": "Odoo(오픈소스 Community + Enterprise/Online ERP, 재고·제조·POS·이커머스 앱)",
+   "url": "https://www.odoo.com/pricing",
+   "medical_reference": "약국 업종 페이지에 Monos Pharma Trade 인용(a10)",
+   "api": "Custom 요금제에 External API 포함(a3)",
+   "evidence_refs": [
+    "e1",
+    "e2",
+    "e3",
+    "e4",
+    "e10"
+   ],
+   "note": ""
+  },
+  {
+   "name": "Frappe Technologies",
+   "country": "IN",
+   "category": "PC16",
+   "product": "ERPNext(GPL-3.0), Frappe Cloud 호스팅",
+   "url": "https://frappe.io/cloud/pricing",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e5",
+    "e6",
+    "e7",
+    "e8"
+   ]
+  },
+  {
+   "name": "Earthians(Marley Health 관리)",
+   "country": "",
+   "category": "PC18",
+   "product": "Marley Health(오픈소스 HIS, ERPNext 통합, HL7 FHIR 기반 설계)",
+   "url": "https://github.com/earthians/marley",
+   "medical_reference": "",
+   "api": "REST API(README)",
+   "note": "",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "name": "ECOSIRE",
+   "country": "",
+   "category": "PC20",
+   "product": "Odoo 구축·관리형 호스팅",
+   "url": "https://ecosire.com/customers/pharmacy-chain-lahore",
+   "medical_reference": "파키스탄 약국 체인(검색 요약), 파키스탄 다지점 치과병원 그룹(원문)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e11",
+    "e12"
+   ]
+  },
+  {
+   "name": "Agile Infoways",
+   "country": "",
+   "category": "PC20",
+   "product": "Odoo 구축",
+   "url": "https://www.agileinfoways.com/case-studies/pharmacy-store",
+   "medical_reference": "약국 사례(검색 요약, 페이지 삭제)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "Monos Pharma Trade",
+   "country": "",
+   "category": "PC19",
+   "product": "의약품 유통(Odoo 사용 고객)",
+   "url": "https://odoo.com/industries/pharmacy",
+   "medical_reference": "",
+   "api": "",
+   "note": "Odoo 페이지 인용만 확인",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "name": "Cerevantix",
+   "country": "",
+   "category": "PC16",
+   "product": "Odoo 17용 약국 관리 애드온(유료)",
+   "url": "https://apps.odoo.com/apps/modules/17.0/cerevantix_pharmacy_management",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 결과로만 확인",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "HL7 International (Orders and Observations WG)",
+   "country": "US",
+   "category": "PC24",
+   "product": "FHIR SupplyRequest·SupplyDelivery·InventoryItem·InventoryReport·Transport 자원, OO Incubator IG",
+   "url": "https://hl7.org/fhir/supplyrequest.html",
+   "medical_reference": "",
+   "api": "FHIR REST",
+   "note": "",
+   "evidence_refs": [
+    "e15",
+    "e16",
+    "e17",
+    "e18",
+    "e19",
+    "e20"
+   ]
+  },
+  {
+   "name": "IHE Pharmacy Technical Committee",
+   "country": "",
+   "category": "PC24",
+   "product": "IHE SUPPLY IG(공급·재고 FHIR 거래 7종)",
+   "url": "https://build.fhir.org/ig/IHE/pharm-supply/",
+   "medical_reference": "",
+   "api": "FHIR",
+   "note": "",
+   "evidence_refs": [
+    "e21"
+   ]
+  },
+  {
+   "name": "한국보건의료정보원",
+   "country": "KR",
+   "category": "PC24",
+   "product": "KR Core·KR CDI(보건의료데이터 용어 및 전송 표준), EMR 인증, 건강정보 고속도로",
+   "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156615099",
+   "medical_reference": "",
+   "api": "FHIR R4 기반 KR Core",
+   "note": "",
+   "evidence_refs": [
+    "e22",
+    "e23",
+    "e25",
+    "e26"
+   ]
+  },
+  {
+   "name": "보건복지부",
+   "country": "KR",
+   "category": "PC24",
+   "product": "EMR 시스템 인증제, 보건의료데이터 표준 고시",
+   "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156615099",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e24",
+    "e25"
+   ]
+  },
+  {
+   "name": "비주얼터미놀로지",
+   "country": "KR",
+   "category": "PC18",
+   "product": "의료 용어·표준(KR Core 커넥타손 참여)",
+   "url": "https://dailymedi.com/news/news_view.php?wr_id=899061",
+   "medical_reference": "",
+   "api": "FHIR(커넥타손)",
+   "note": "",
+   "evidence_refs": [
+    "e24"
+   ]
+  },
+  {
+   "name": "아이알엠",
+   "country": "KR",
+   "category": "PC18",
+   "product": "KR Core 커넥타손 참여",
+   "url": "https://dailymedi.com/news/news_view.php?wr_id=899061",
+   "medical_reference": "",
+   "api": "FHIR(커넥타손)",
+   "note": "",
+   "evidence_refs": [
+    "e24"
+   ]
+  },
+  {
+   "name": "카카오헬스케어",
+   "country": "KR",
+   "category": "PC18",
+   "product": "KR Core 커넥타손 참여",
+   "url": "https://dailymedi.com/news/news_view.php?wr_id=899061",
+   "medical_reference": "",
+   "api": "FHIR(커넥타손)",
+   "note": "",
+   "evidence_refs": [
+    "e24"
+   ]
+  },
+  {
+   "name": "평화이즈",
+   "country": "KR",
+   "category": "PC18",
+   "product": "병원정보시스템(KR Core 커넥타손 참여)",
+   "url": "https://dailymedi.com/news/news_view.php?wr_id=899061",
+   "medical_reference": "",
+   "api": "FHIR(커넥타손)",
+   "note": "",
+   "evidence_refs": [
+    "e24"
+   ]
+  },
+  {
+   "name": "헬스올",
+   "country": "KR",
+   "category": "PC18",
+   "product": "KR Core 커넥타손 참여",
+   "url": "https://dailymedi.com/news/news_view.php?wr_id=899061",
+   "medical_reference": "",
+   "api": "FHIR(커넥타손)",
+   "note": "",
+   "evidence_refs": [
+    "e24"
+   ]
+  },
+  {
+   "name": "헬스허브",
+   "country": "KR",
+   "category": "PC18",
+   "product": "KR Core 커넥타손 참여",
+   "url": "https://dailymedi.com/news/news_view.php?wr_id=899061",
+   "medical_reference": "",
+   "api": "FHIR(커넥타손)",
+   "note": "",
+   "evidence_refs": [
+    "e24"
+   ]
+  },
+  {
+   "name": "분당서울대병원",
+   "country": "KR",
+   "category": "PC26",
+   "product": "BESTCare 2.0 데이터의 KR Core·HL7 FHIR 자동 변환 체계",
+   "url": "https://medigatenews.com/news/2831062548",
+   "medical_reference": "2024-07~ 보건의료표준 현장실증 및 확산 지원사업 주관",
+   "api": "FHIR",
+   "note": "",
+   "evidence_refs": [
+    "e27"
+   ]
+  },
+  {
+   "name": "GS1",
+   "country": "BE",
+   "category": "PC24",
+   "product": "EPCIS 2.0 이벤트 데이터 표준",
+   "url": "https://ref.gs1.org/standards/epcis/",
+   "medical_reference": "",
+   "api": "REST, JSON-LD",
+   "note": "",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "name": "AnyLogic",
+   "country": "US",
+   "category": "PC20",
+   "product": "AnyLogic(이산사건·에이전트·시스템 다이내믹스 시뮬레이션, 무료 PLE)",
+   "url": "https://www.anylogic.com/downloads/",
+   "medical_reference": "",
+   "api": "",
+   "note": "국가는 확인하지 않음",
+   "evidence_refs": [
+    "e29",
+    "e30",
+    "e32",
+    "e40",
+    "e41"
+   ]
+  },
+  {
+   "name": "FlexSim(Autodesk FlexSim)",
+   "country": "US",
+   "category": "PC20",
+   "product": "FlexSim, FlexSim Healthcare",
+   "url": "https://www.flexsim.com/pricing/",
+   "medical_reference": "FlexSim Healthcare 제품 존재(c2)",
+   "api": "",
+   "note": "가격 URL이 Autodesk로 이동",
+   "evidence_refs": [
+    "e30",
+    "e31",
+    "e39"
+   ]
+  },
+  {
+   "name": "Simio",
+   "country": "US",
+   "category": "PC20",
+   "product": "Simio Personal(무료)/Design/Team/Enterprise",
+   "url": "https://www.informs.org/ORMS-Today/OR-MS-Today-Software-Surveys/Simulation-Software-Survey/Page-8",
+   "medical_reference": "",
+   "api": "",
+   "note": "simio.com/pricing 404",
+   "evidence_refs": [
+    "e30",
+    "e32"
+   ]
+  },
+  {
+   "name": "ProModel",
+   "country": "US",
+   "category": "PC20",
+   "product": "MedModel Optimization Suite, ProModel Optimization Suite, FutureFlow Rx",
+   "url": "https://www.informs.org/ORMS-Today/OR-MS-Today-Software-Surveys/Simulation-Software-Survey/Page-8",
+   "medical_reference": "MedModel(의료용 제품명)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "name": "SIMUL8",
+   "country": "",
+   "category": "PC20",
+   "product": "SIMUL8 Professional",
+   "url": "https://www.informs.org/ORMS-Today/OR-MS-Today-Software-Surveys/Simulation-Software-Survey/Page-8",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e30",
+    "e32"
+   ]
+  },
+  {
+   "name": "NVIDIA",
+   "country": "US",
+   "category": "PC20",
+   "product": "Isaac Sim(Apache 2.0, Omniverse 기반)",
+   "url": "https://github.com/isaac-sim/IsaacSim",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "Cyberbotics",
+   "country": "CH",
+   "category": "PC20",
+   "product": "Webots(Apache-2.0)",
+   "url": "https://github.com/cyberbotics/webots",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e34"
+   ]
+  },
+  {
+   "name": "Gazebo 프로젝트(Intrinsic 유지관리 연락처)",
+   "country": "",
+   "category": "PC20",
+   "product": "Gazebo Sim(gz-sim, Apache 2.0)",
+   "url": "https://github.com/gazebosim/gz-sim",
+   "medical_reference": "",
+   "api": "ROS 연동",
+   "note": "",
+   "evidence_refs": [
+    "e35"
+   ]
+  },
+  {
+   "name": "Amazon Web Services(AWS RoboMaker)",
+   "country": "US",
+   "category": "PC20",
+   "product": "AWS RoboMaker(2025-09-10 지원 종료), 병원 시뮬레이션 월드(보관)",
+   "url": "https://github.com/aws-robotics/aws-robomaker-hospital-world",
+   "medical_reference": "병원 로봇 시험용 Gazebo 월드 제공(보관됨)",
+   "api": "",
+   "note": "중단",
+   "evidence_refs": [
+    "e36"
+   ]
+  },
+  {
+   "name": "University of Arkansas / Clemson 연구진(Bhosekar·Eksioglu·Isik)",
+   "country": "US",
+   "category": "PC22",
+   "product": "병원 수술 기구 재고-물류 조정 DES 모형",
+   "url": "https://arxiv.org/abs/2006.06764",
+   "medical_reference": "협력 병원 실데이터",
+   "api": "",
+   "note": "소속은 논문 초록 페이지에서 확인하지 않음",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "name": "University of Virginia(병원 배송 로봇 시뮬레이션 연구)",
+   "country": "US",
+   "category": "PC22",
+   "product": "병원 검사실·약제 로봇 배송 시뮬레이션(2000)",
+   "url": "https://rossetti.uark.edu/files/2016/08/mobile_robot_simulation_hcm.pdf",
+   "medical_reference": "University of Virginia 병원(사례 연구)",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e38"
+   ]
+  },
+  {
+   "name": "Politecnico di Torino",
+   "country": "IT",
+   "category": "PC22",
+   "product": "FlexSim 기반 AGV·AMR 비교 방법(석사논문)",
+   "url": "https://webthesis.biblio.polito.it/39999/1/tesi.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "name": "MOSIMTEC",
+   "country": "US",
+   "category": "PC20",
+   "product": "시뮬레이션 컨설팅(Walmart Alphabot AnyLogic 모델)",
+   "url": "https://www.casestudies.com/company/anylogic/case-study/499c-walmarts-alphabot-designing-material-handling-system-with-simulation",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e40"
+   ]
+  },
+  {
+   "name": "Alert Innovation",
+   "country": "US",
+   "category": "PC28",
+   "product": "Alphabot(온라인 식료품 주문처리 로봇 시스템)",
+   "url": "https://www.casestudies.com/company/anylogic/case-study/499c-walmarts-alphabot-designing-material-handling-system-with-simulation",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e40"
+   ]
+  },
+  {
+   "name": "Walmart",
+   "country": "US",
+   "category": "PC27",
+   "product": "매장 연계 온라인 식료품 주문처리(Alphabot 파일럿)",
+   "url": "https://www.casestudies.com/company/anylogic/case-study/499c-walmarts-alphabot-designing-material-handling-system-with-simulation",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e40"
+   ]
+  },
+  {
+   "name": "Decision Lab",
+   "country": "",
+   "category": "PC20",
+   "product": "시뮬레이션 디지털 트윈 컨설팅(Migros Online)",
+   "url": "https://www.casestudies.com/company/anylogic/case-study/768c-warehouse-picking-optimization-to-improve-online-supermarket-efficiency",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e41"
+   ]
+  },
+  {
+   "name": "Migros Online",
+   "country": "CH",
+   "category": "PC27",
+   "product": "온라인 슈퍼마켓 주문처리 창고",
+   "url": "https://www.casestudies.com/company/anylogic/case-study/768c-warehouse-picking-optimization-to-improve-online-supermarket-efficiency",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e41"
+   ]
+  },
+  {
+   "name": "이노쏘비",
+   "country": "KR",
+   "category": "PC20",
+   "product": "PINOKIO(Pino SIM·Pino DT·Pino AI) DES 디지털 트윈",
+   "url": "https://hellot.net/mobile/article.html?no=103226",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e43"
+   ]
+  },
+  {
+   "name": "서울산업대학교(현 서울과학기술대) 연구진",
+   "country": "KR",
+   "category": "PC22",
+   "product": "A-마트 물류센터 ARENA 시뮬레이션 연구",
+   "url": "https://koreascience.kr/article/JAKO200634515150597.page",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e42"
+   ]
+  },
+  {
+   "name": "Rockwell Automation",
+   "country": "US",
+   "category": "PC20",
+   "product": "Arena, Emulate3D 시뮬레이션",
+   "url": "https://www.rockwellautomation.com/ko-kr/products/software/arena-simulation/discrete-event-modeling/logistics.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e44"
+   ]
+  },
+  {
+   "name": "BD(CareFusion) Pyxis",
+   "country": "US",
+   "category": "PC05",
+   "product": "Pyxis 사용 시점 공급 관리(수술실), ORSOS·SAP 연동",
+   "url": "https://www.bd.com/content/dam/bd-assets/na/medication-management-solutions/documents/case-study/mms_di_transforming-the-or-supply-chain-uhn_cs_en.pdf",
+   "medical_reference": "UHN(토론토) 수술실, 사례 시점 2017",
+   "api": "SAP Item Master, ORSOS, GPO 연동",
+   "note": "",
+   "evidence_refs": [
+    "e45"
+   ]
+  },
+  {
+   "name": "University Health Network(UHN)",
+   "country": "CA",
+   "category": "PC26",
+   "product": "수술실 공급망 자동화(Pyxis)",
+   "url": "https://www.bd.com/content/dam/bd-assets/na/medication-management-solutions/documents/case-study/mms_di_transforming-the-or-supply-chain-uhn_cs_en.pdf",
+   "medical_reference": "4개 병원, 1,200병상 이상",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e45"
+   ]
+  },
+  {
+   "name": "Alberta Health Services",
+   "country": "CA",
+   "category": "PC26",
+   "product": "Meditech ORM 선호카드·피킹 리스트 운영",
+   "url": "https://www.albertahealthservices.ca/assets/info/hp/edu/if-hp-edu-meditech-orm-prefcards-inventory-equipment-medications.pdf",
+   "medical_reference": "주 보건 서비스 수술실",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e46"
+   ]
+  },
+  {
+   "name": "MEDITECH",
+   "country": "US",
+   "category": "PC18",
+   "product": "ORM(Operating Room Management) 선호카드·재고 연동",
+   "url": "https://www.albertahealthservices.ca/assets/info/hp/edu/if-hp-edu-meditech-orm-prefcards-inventory-equipment-medications.pdf",
+   "medical_reference": "Alberta Health Services",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e46"
+   ]
+  },
+  {
+   "name": "Materials Management Microsystems(현 Steris 권리)",
+   "country": "US",
+   "category": "PC19",
+   "product": "수술 재고·멸균 추적 시스템 특허",
+   "url": "https://patents.google.com/patent/US11037673B2/en",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e47"
+   ]
+  },
+  {
+   "name": "STERIS",
+   "country": "US",
+   "category": "PC19",
+   "product": "멸균처리·수술 재고 추적(특허 현 권리자)",
+   "url": "https://patents.google.com/patent/US11037673B2/en",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e47"
+   ]
+  },
+  {
+   "name": "CJ올리브영",
+   "country": "KR",
+   "category": "PC27",
+   "product": "매장 보충 물류센터(양지·경산), MFC, 자동 발주",
+   "url": "https://byline.network/2025/11/25_1287382/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e51"
+   ]
+  },
+  {
+   "name": "CJ대한통운",
+   "country": "KR",
+   "category": "PC27",
+   "product": "수요예측 기반 택배 간선 배차",
+   "url": "https://byline.network/2025/11/1128/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e52"
+   ]
+  },
+  {
+   "name": "Shopify(Stocky)",
+   "country": "CA",
+   "category": "PC16",
+   "product": "Stocky(POS Pro 재고·수요예측·발주 앱, 2026-08-31 종료)",
+   "url": "https://www.mrpeasy.com/blog/stocky-sunset/",
+   "medical_reference": "",
+   "api": "Stocky API(종료)",
+   "note": "중단",
+   "evidence_refs": [
+    "e53",
+    "e54"
+   ]
+  },
+  {
+   "name": "MRPeasy",
+   "country": "EE",
+   "category": "PC16",
+   "product": "제조·재고 관리 SaaS(Stocky 대체 홍보)",
+   "url": "https://www.mrpeasy.com/blog/stocky-sunset/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e53"
+   ]
+  },
+  {
+   "name": "Prediko",
+   "country": "",
+   "category": "PC16",
+   "product": "Shopify 수요예측·보충 계획 앱",
+   "url": "https://community.shopify.com/t/stocky-app-going-away-after-august-31-2026/587292",
+   "medical_reference": "",
+   "api": "",
+   "note": "커뮤니티 언급",
+   "evidence_refs": [
+    "e54"
+   ]
+  },
+  {
+   "name": "비브로스(똑닥)",
+   "country": "KR",
+   "category": "PC18",
+   "product": "똑닥(모바일 예약·접수·대기 알림, 키오스크), 유료 멤버십",
+   "url": "https://www.ytn.co.kr/_ln/0103_202309130509037366",
+   "medical_reference": "전국 병원 약 1만여 곳 가입(2023, 업체 측)",
+   "api": "EMR 연동(의사랑 등, D3:e44)",
+   "note": "D3 players에 같은 회사 있음",
+   "evidence_refs": [
+    "e55",
+    "e56",
+    "e59",
+    "e60"
+   ]
+  },
+  {
+   "name": "케어랩스(굿닥)",
+   "country": "KR",
+   "category": "PC18",
+   "product": "굿닥(태블릿 접수, 병원 예약, 비대면 진료)",
+   "url": "https://view.asiae.co.kr/en/article/2022061613424280699",
+   "medical_reference": "제휴 병·의원 5,000곳 이상(2022)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e57"
+   ]
+  },
+  {
+   "name": "유비케어(현 GC메디아이)",
+   "country": "KR",
+   "category": "PC18",
+   "product": "무인접수 키오스크(렌탈 36개월), 플러스CRM, SMART CRM 펜차트",
+   "url": "https://medigatenews.com/news/3124500232",
+   "medical_reference": "",
+   "api": "",
+   "note": "D1 players에 GC메디아이 있음",
+   "evidence_refs": [
+    "e58",
+    "e62"
+   ]
+  },
+  {
+   "name": "LG CNS",
+   "country": "KR",
+   "category": "PC20",
+   "product": "로봇 기반 무인접수 솔루션(유비케어 MOU, 2019)",
+   "url": "https://medigatenews.com/news/3124500232",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e58"
+   ]
+  },
+  {
+   "name": "레이어드허브",
+   "country": "KR",
+   "category": "PC18",
+   "product": "EP CRM(의원 통합 운영 플랫폼, 시술-재고 자동 차감)",
+   "url": "https://www.venturesquare.net/1093927/",
+   "medical_reference": "개발자 운영 피부미용의원 1곳(2026-06 보도)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e61"
+   ]
+  },
+  {
+   "name": "애프터닥",
+   "country": "KR",
+   "category": "PC18",
+   "product": "EMR 연동 사후관리 CRM",
+   "url": "https://brunch.co.kr/@kid008/1299",
+   "medical_reference": "",
+   "api": "EMR 연동(베가스CRM)",
+   "note": "블로그 언급만",
+   "evidence_refs": [
+    "e60"
+   ]
+  },
+  {
+   "name": "리비짓(모션랩스)",
+   "country": "KR",
+   "category": "PC18",
+   "product": "병원 CRM, 예약 알림톡 리마인더",
+   "url": "https://brunch.co.kr/@kid008/1299",
+   "medical_reference": "",
+   "api": "",
+   "note": "블로그 언급만",
+   "evidence_refs": [
+    "e60"
+   ]
+  },
+  {
+   "name": "NexHealth",
+   "country": "US",
+   "category": "PC18",
+   "product": "온라인 예약·대기자 명단·리마인더·서식·결제(EHR 동기화 API)",
+   "url": "https://www.nexhealth.com/compare/zocdoc",
+   "medical_reference": "10,000 또는 20,000+ 기관(자사 표기)",
+   "api": "Synchronizer API, 15개 진료기록 시스템",
+   "note": "",
+   "evidence_refs": [
+    "e63",
+    "e64"
+   ]
+  },
+  {
+   "name": "Zocdoc",
+   "country": "US",
+   "category": "PC18",
+   "product": "환자 예약 마켓플레이스(신규 환자 건당 수수료)",
+   "url": "https://www.nexhealth.com/compare/zocdoc",
+   "medical_reference": "",
+   "api": "",
+   "note": "경쟁사 페이지 기준",
+   "evidence_refs": [
+    "e63"
+   ]
+  },
+  {
+   "name": "Cortico",
+   "country": "CA",
+   "category": "PC18",
+   "product": "의원 온라인 예약·체크인 키오스크 소프트웨어",
+   "url": "https://cortico.health/article/nexhealth-pricing-and-alternatives/",
+   "medical_reference": "",
+   "api": "OSCAR Pro, Accuro 등 EMR 연동",
+   "note": "",
+   "evidence_refs": [
+    "e64"
+   ]
+  },
+  {
+   "name": "GMOリザーブプラス",
+   "country": "JP",
+   "category": "PC18",
+   "product": "メディカル革命 byGMO(계약 계정 3,000건 초과)",
+   "url": "https://saas.imitsu.jp/cate-reservation/article/l-2590",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e65"
+   ]
+  },
+  {
+   "name": "リクルート(Airリザーブ)",
+   "country": "JP",
+   "category": "PC18",
+   "product": "Airリザーブ(업종 공통 예약, 월 5,000엔)·Airウェイト(순번 대기)",
+   "url": "https://saas.imitsu.jp/cate-reservation/article/l-2590",
+   "medical_reference": "",
+   "api": "",
+   "note": "업종 공통 도구",
+   "evidence_refs": [
+    "e65"
+   ]
+  },
+  {
+   "name": "Botlogy",
+   "country": "JP",
+   "category": "PC18",
+   "product": "Nest診療(LINE 순번 발권, 약 500개 의료기관)",
+   "url": "https://saas.imitsu.jp/cate-reservation/article/l-2590",
+   "medical_reference": "약 500개 의료기관(기사)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e65"
+   ]
+  },
+  {
+   "name": "ヨヤクル",
+   "country": "JP",
+   "category": "PC18",
+   "product": "ヨヤクル(당일 순번 예약)",
+   "url": "https://saas.imitsu.jp/cate-reservation/article/l-2590",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e65"
+   ]
+  },
+  {
+   "name": "アイアコス",
+   "country": "JP",
+   "category": "PC18",
+   "product": "テルミーアイ(당일 순번 대기 접수, 누적 2,700건 초과)",
+   "url": "https://saas.imitsu.jp/cate-reservation/article/l-2590",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e65"
+   ]
+  },
+  {
+   "name": "メドピア",
+   "country": "JP",
+   "category": "PC18",
+   "product": "やくばと",
+   "url": "https://saas.imitsu.jp/cate-reservation/article/l-2590",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e65"
+   ]
+  },
+  {
+   "name": "peerNIST",
+   "country": "JP",
+   "category": "PC18",
+   "product": "QuiQ(WEB 순번 대기)",
+   "url": "https://saas.imitsu.jp/cate-reservation/article/l-2590",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e65"
+   ]
+  },
+  {
+   "name": "メディ・ウェブ",
+   "country": "JP",
+   "category": "PC18",
+   "product": "3Bees(순번 관리 앱)",
+   "url": "https://saas.imitsu.jp/cate-reservation/article/l-2590",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e65"
+   ]
+  },
+  {
+   "name": "ABC诊所管家",
+   "country": "CN",
+   "category": "PC18",
+   "product": "기층 의료 SaaS(예약·순번 호출·약국 재고·의료보험 연동)",
+   "url": "https://www.woshipm.com/?p=5923127",
+   "medical_reference": "누적 약 3만 고객(2023-02)",
+   "api": "",
+   "note": "운영사 법인명 미확인",
+   "evidence_refs": [
+    "e66"
+   ]
+  },
+  {
+   "name": "春播万象(北京)科技",
+   "country": "CN",
+   "category": "PC18",
+   "product": "春播云诊所(위챗 예약·순번 호출·약국 재고)",
+   "url": "https://apps.apple.com/cn/app/id1550013072",
+   "medical_reference": "",
+   "api": "",
+   "note": "앱 최근 업데이트 2022-04",
+   "evidence_refs": [
+    "e67"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "SW-03",
+   "where": "파키스탄 라호르 약국 체인 12개 지점(분야: 약국)",
+   "what": "Odoo POS·중앙 재고(로트·유효기간 관리)",
+   "period": "~",
+   "status": "불명",
+   "detail": "구축사 주장: 구축 10주, 만료 90/60/30일 전 경보, 재고 정확도 99.2%. 원문 재확인 실패(검색 요약)",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "item": "SW-03",
+   "where": "파키스탄 다지점 의료(치과병원) 그룹(분야: 병원)",
+   "what": "Odoo 19 관리형 호스팅, 진료 시스템→Odoo 단방향 동기화",
+   "period": "~",
+   "status": "불명",
+   "detail": "하루 1~2회 읽기 전용 동기화, DB 3개 이전(구축사 주장)",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "item": "SW-09",
+   "where": "한국 건강정보 고속도로 연계 의료기관 1,363개소(분야: 병원)",
+   "what": "EMR-건강정보 고속도로 연계(KR Core 표준 적용 대상 사업)",
+   "period": "~2026-10",
+   "status": "운영 중",
+   "detail": "상급종합병원 47/47, 종합병원 115/337, 병·의원 1,201/39,160(3.07%). 의원급 연계비용 약 200만원(국감 발언)",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "item": "SW-09",
+   "where": "분당서울대병원(한국, 분야: 병원)",
+   "what": "자체 EMR 데이터를 KR Core·HL7 FHIR로 자동 변환",
+   "period": "2024-07~",
+   "status": "운영 중",
+   "detail": "보건의료표준 현장실증 및 확산 지원사업 주관, 2026-09 장관 표창 보도",
+   "evidence_refs": [
+    "e27"
+   ]
+  },
+  {
+   "item": "SW-11",
+   "where": "Walmart 세일럼(뉴햄프셔) 매장 파일럿(미국, 분야: 매장 후방·마이크로 풀필먼트)",
+   "what": "Alphabot 로봇 주문처리 시스템을 AnyLogic으로 사전 검증",
+   "period": "2019~",
+   "status": "불명",
+   "detail": "MOSIMTEC 모델로 로봇·랙 배치 최적화, '주문 95% 8분 이내, 평균 5분 미만'(사례 주장). 현재 운영 상태는 확인 안 함",
+   "evidence_refs": [
+    "e40"
+   ]
+  },
+  {
+   "item": "SW-11",
+   "where": "Migros Online 창고(스위스, 분야: 이커머스 풀필먼트)",
+   "what": "AnyLogic 피킹·주문처리 디지털 트윈",
+   "period": "~",
+   "status": "불명",
+   "detail": "레이아웃·동선·박스 포장·인력 배치 검토, 배송비 약 5% 절감(사례 주장)",
+   "evidence_refs": [
+    "e41"
+   ]
+  },
+  {
+   "item": "SW-11",
+   "where": "AWS RoboMaker 병원 시뮬레이션 월드(분야: 병원, 개발·시험용)",
+   "what": "Gazebo 병원 월드 공개 저장소",
+   "period": "~2026-07-21 보관",
+   "status": "중단",
+   "detail": "AWS RoboMaker 2025-09-10 지원 종료, 저장소 읽기 전용 보관",
+   "evidence_refs": [
+    "e36"
+   ]
+  },
+  {
+   "item": "SW-11",
+   "where": "University of Virginia 병원(미국, 분야: 병원)",
+   "what": "검사실·약제 로봇 택배 시뮬레이션",
+   "period": "2000(논문)",
+   "status": "불명",
+   "detail": "처리시간 약 34% 단축, 변동 38% 감소(검색 요약)",
+   "evidence_refs": [
+    "e38"
+   ]
+  },
+  {
+   "item": "SW-12",
+   "where": "University Health Network(캐나다 토론토, 분야: 병원 수술실)",
+   "what": "Pyxis 사용 시점 장비 + ORSOS·SAP 연동 자동 재주문, 시술별 원가",
+   "period": "~2017(사례 발행)",
+   "status": "불명",
+   "detail": "5년간 $14M 절감 주장(주정부 $5.9M 검증), 임플란트 99% 전자 기록, Item Master 정비 부담·연동 과부하로 갱신 주기 매시간→매일",
+   "evidence_refs": [
+    "e45"
+   ]
+  },
+  {
+   "item": "SW-12",
+   "where": "CJ올리브영 매장 보충·MFC(한국, 분야: 화장품 유통·매장 보충)",
+   "what": "자동 발주(70~80%), 수요예측 프로토타입",
+   "period": "~2025-11",
+   "status": "운영 중",
+   "detail": "수동 엑셀 41만8,000행에서 자동 발주로 전환, 발주 후 21일 예측 목표 모델 개발 중",
+   "evidence_refs": [
+    "e51"
+   ]
+  },
+  {
+   "item": "SW-12",
+   "where": "Shopify POS Pro 판매자(전 세계, 분야: 소매·이커머스)",
+   "what": "Stocky 수요예측·재주문 제안·발주 앱",
+   "period": "~2026-08-31",
+   "status": "중단",
+   "detail": "Shopify가 앱 종료, admin·POS 기본 기능으로 이전 권고. 판매자들은 예측 보고서·발주 기능 부족을 지적",
+   "evidence_refs": [
+    "e53",
+    "e54"
+   ]
+  },
+  {
+   "item": "MK-15",
+   "where": "서울·경기 소아청소년과 의원 15곳(한국, 분야: 의원)",
+   "what": "똑닥 앱 전용 예약·접수",
+   "period": "~2023-09",
+   "status": "운영 중",
+   "detail": "YTN 무작위 조사 23곳 중 예약 가능한 15곳 모두 앱으로만 예약. 2023-09 유료화 후 환자 비용 부담·접근성 논란",
+   "evidence_refs": [
+    "e55"
+   ]
+  },
+  {
+   "item": "MK-15",
+   "where": "에피소드의원(피부미용 의원, 한국, 분야: 의원)",
+   "what": "자체 개발 통합 운영 플랫폼 EP CRM(예약·시술·재고 자동 차감)",
+   "period": "~2026-06",
+   "status": "운영 중",
+   "detail": "시술 진행 시 재고 자동 차감, 평면도 위 환자 위치 표시. 외부 판매 여부 미상",
+   "evidence_refs": [
+    "e61"
+   ]
+  }
+ ],
+ "collection_notes": [
+  "이번 묶음 WebSearch 19회(한국어 9회, 영어 8회, 일본어 1회, 중국어 1회), 사이트 내부 검색 0회. law.go.kr 별표 PDF 2건, GS1 EPCIS PDF, Polito 논문 PDF, BD UHN·AHS·분당서울대 논문 PDF는 내려받아 텍스트 추출로 확인(dl/G6 아래).",
+  "SW-03: Odoo의 키트는 제조 앱이 있어야 하고(One App Free 범위 밖), 키트 자체는 시리얼 추적·재고 조정 대상이 아니라 구성품 단위로 관리된다. ERPNext Product Bundle도 부모 품목 재고를 두지 않는다. 키트를 하나의 재고 단위로 추적하려면 두 제품 모두 '제조 BOM+재고 이동'을 써야 한다고 문서가 안내한다.",
+  "SW-03: Odoo 가격 페이지는 접속 지역에 따라 통화가 바뀌어(이번에는 CAD) 다른 묶음의 USD·KRW 수치와 바로 비교되지 않는다.",
+  "SW-09: FHIR R5에서 SupplyRequest·SupplyDelivery·Transport는 성숙도 1, InventoryItem·InventoryReport는 성숙도 0이다. HL7 OO Incubator IG(2026-10, FHIR 6.0.0-snapshot1 기반)에 이 자원들이 함께 들어 있어, R6 본 규격에서의 위치가 바뀌었을 가능성이 있으나 원문 설명은 확인하지 못했다(추가 확인 질문 후보).",
+  "SW-09: 한국 KR Core(27종 상세규격, 14개 분류)는 진료 데이터(환자·진단·처방·검사 등) 중심이고 공급·재고 자원이 없다. 건강정보 고속도로의 병·의원 연계율은 3.07%(2026-10 국감), 의원급 연계비용 약 200만원 발언이 있다.",
+  "SW-11: FlexSim 가격 URL이 Autodesk로 이동하는 것만 확인했고 인수 여부·시점은 원문으로 확인하지 못했다. AWS RoboMaker(2025-09-10 지원 종료)와 그 병원 시뮬레이션 월드 보관(2026-07-21)은 중단 사례다.",
+  "SW-11: INFORMS OR/MS Today 시뮬레이션 소프트웨어 조사 페이지는 연도가 표시되지 않아(44권 5호), 가격(FlexSim·FlexSim Healthcare $10,000~$20,000 등)이 현재 가격인지 확인되지 않는다.",
+  "SW-12: 검색 요약과 원문이 어긋난 곳 2건: (1) KoreaScience JAKO200813067171381을 검색 요약은 '고려대 안산병원 수술실 재고'로 소개했으나 원문은 분당서울대병원 수술장 운영 식스시그마 논문, (2) CJ대한통운 '다음날 주문량 예측 정확도 88%'는 바이라인 기사 원문에 없었다.",
+  "SW-12·MK-15: 국내 피부미용의원이 자체 개발한 EP CRM은 '시술 진행 시 재고 자동 차감'을 내세운다(벤처스퀘어 2026-06). 의원급에서 시술 기록과 재고를 직접 연결한 국내 사례로는 이번에 확인한 유일한 자료다.",
+  "MK-15: 똑닥 유료화 요금이 2023년 보도(월 1,000원 또는 연 10,000원)와 2026년 검색 요약(연 11,000원)에서 다르다. 똑닥 이용 의원 수는 2019년 약 1만(D3:e42), 2023년 병원 약 1만여 곳(YTN), 블로그 인용 5,688곳으로 출처·시점별로 다르다.",
+  "MK-15: NexHealth 비교 페이지 한 화면 안에서 사용 기관 수가 '10,000'과 '20,000+'로 다르게 표기된다.",
+  "더 훑을 만한 출처: 한국보건의료정보원 HINS(hins.or.kr) KR Core IG 원문, 보건복지부 '보건의료데이터 용어 및 전송 표준' 고시 본문(번호·시행일), Phreesia 분기 주주서한(고객 수), medicaltimes.com 기사들(조회 시 503), 일본 アイチケット·EPARK 공식 요금."
+ ]
+}

@@ -1,0 +1,1384 @@
+{
+ "batch": "G1",
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "TE-A10",
+   "summary": "미국 보훈부(VA) 'PG 18-10 Pneumatic Tube System Design Manual'(2023-05-01): 이송관은 외경 15cm(6\") 16게이지 냉간압연 용접 강관, 공기 배관 외경 10cm 이상, 90도 굽힘은 중심선 기준 반경 120cm(48\"), 방화벽 관통부는 UL 등재 방화충전, 직관 지지 300cm 간격·종횡 보강 12.12m 간격, 관로·다이버터는 음향 민감 공간 위에 두지 않고, 운반 중 관로·다이버터 소음은 바닥 위 165cm에서 55dBA 이하, 다이버터 정비 접근 폭 60cm(중앙 교환실 30\") 이상이며 환자 진료 구역 위·근처 설치 금지. 스테이션은 벽 매립형 자립 'rough-in can'에 부품을 넣고 해당 부서 주 작업 공간 안에 두어야 한다. (분야: 병원)",
+   "figure": "15 / 10 / 120 / 300 / 55 / 60",
+   "unit": "cm / cm / cm / cm / dBA / cm",
+   "evidence_type": "사실",
+   "source_name": "U.S. Department of Veterans Affairs, PG 18-10 Pneumatic Tube System Design Manual",
+   "source_type": "공공·법령",
+   "url": "https://cfm.va.gov/cfm/til/dManual/dmAT-PTS.pdf",
+   "location": "2.0 A(1~8), 3.0 B~D, 5.0 B~C",
+   "source_date": "2023-05",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "같은 VA PG 18-10 시리즈의 AGV/AMR 매뉴얼은 C4:e35 등에서 이미 다룸"
+  },
+  {
+   "ref": "e2",
+   "item": "TE-A10",
+   "summary": "같은 VA 매뉴얼: 송풍 유닛(APU)은 평균 캐리어 속도 5.4m/s(18ft/s)로 2.27kg(5lb) 화물을 보내야 하고, 캐리어 내부 치수는 최소 지름 11.25cm(4.5\")×길이 38.75cm(15.5\"), 측면 개방·양방향 주행형. 한 존(APU 1대)은 스테이션 8개 이하(계산으로 정당화해도 11개 초과 불가), 피크 시간 존 이용률 55% 이하, 피크 시간은 하루 전송량의 7%로 가정. 병원 PTS 사용의 75~85%가 약품·검체이고, STAT 검체·약을 보내는 구역 중 이동 시간 15분 초과 구역에 스테이션 설치를 검토하며, 간호 스테이션의 스테이션은 담당자로부터 6m 이내. PTS 소프트웨어는 제조사마다 고유·독점이라고 적음. 병상 수와 PTS 필요 사이에 정해진 상관이 없다고 하고, 생애주기비용분석(LCCA)으로 경제성을 정당화하거나 의료상 필요(STAT 이송)로 설치하도록 한다. (분야: 병원)",
+   "figure": "5.4 / 2.27 / 11.25×38.75 / 8(최대 11) / 55 / 75~85",
+   "unit": "m/s / kg / cm / 스테이션 / % / %",
+   "evidence_type": "사실",
+   "source_name": "U.S. Department of Veterans Affairs, PG 18-10 Pneumatic Tube System Design Manual",
+   "source_type": "공공·법령",
+   "url": "https://cfm.va.gov/cfm/til/dManual/dmAT-PTS.pdf",
+   "location": "1.0 A~B, 4.0 A, 6.0 B, 8.0 A, 9.0 A~E",
+   "source_date": "2023-05",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "C3:e6(병원 반송 설비 비교표의 기송관 최대 2kg)과 같은 범위"
+  },
+  {
+   "ref": "e3",
+   "item": "TE-A10",
+   "summary": "Air Log(독일) 캐리어 페이지: 캐리어 크기에 따라 최대 5kg까지 운반, 직관에서 최대 11m/s·평균 6~8m/s, 민감 물품은 2m/s로 감속 가능. 담는 물품으로 약품·혈액·검체·현금·서류·공구를 들고, 현금 시스템의 지폐 보안 이송, 제철소의 최대 800°C 강철 시료 이송을 적용 예로 든다. 캐리어에 RFID 칩을 숨겨 넣어 전송을 기록할 수 있고 타사 관로용 캐리어도 공급한다고 주장. (분야: 공통(병원·은행 현금·제철))",
+   "figure": "5 / 11 / 6~8 / 2 / 800",
+   "unit": "kg / m/s / m/s / m/s / °C",
+   "evidence_type": "주장",
+   "source_name": "Air Log Rohrpost GmbH, Carriers",
+   "source_type": "기업 자료",
+   "url": "https://www.air-log.com/en/carriers.html",
+   "location": "Carriers 페이지 본문",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "관경(mm) 표기는 페이지에 없음"
+  },
+  {
+   "ref": "e4",
+   "item": "TE-A10",
+   "summary": "Quirepace(영국) 기송관 페이지: 보통 약 5kg까지의 작은 화물을 보내며, 병원·의료시설에서 널리 쓰이고(영국 대형 병원은 수 마일 관로와 수백 개 스테이션), 산업·소매·상업 쪽 예로 사무실에서 제조 구역으로 서류 보내기, 양조장 시료를 시험실로 보내기 같은 1:1(포인트 투 포인트) 소규모 설치를 든다. 설치는 '건축·배관·전기·데이터망 설치 요소를 합친 전문 공종'이며 설계→설치→시험·시연·인계, 전국 서비스팀 사후 지원이라고 적음. (분야: 공통(병원·제조·식품 시험실))",
+   "figure": "5",
+   "unit": "kg",
+   "evidence_type": "주장",
+   "source_name": "Quirepace Ltd, Pneumatic Tube Systems",
+   "source_type": "기업 자료",
+   "url": "https://www.quirepace.co.uk/products/pneumatic-tube-systems/",
+   "location": "제품 페이지 본문",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "관경·속도 표기 없음. 은행·마트 언급은 없음"
+  },
+  {
+   "ref": "e5",
+   "item": "TE-A10",
+   "summary": "메디포뉴스(2021-06-09): 건양대병원이 기송관 시스템을 구축·가동해 진단검사의학과, 입원실, 약제팀, 검진센터, 외래에 설치했고, 검체와 입원환자 투약용 의약품을 부서 간 자동 운송한다. 병원은 공기 압력을 이용해 사람 손을 거치지 않고 검체가 운반된다며 감염 예방·환자 안전을 도입 이유로 들었다. 스테이션 수·공급사·투자비는 기사에 없음. (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "메디포뉴스",
+   "source_type": "언론",
+   "url": "https://www.medifonews.com/news/article.html?no=160896",
+   "location": "본문",
+   "source_date": "2021-06",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "국내 병원 기송관 도입 기사. 국산 기송관 대체 로봇 보도는 B7:e39"
+  },
+  {
+   "ref": "e6",
+   "item": "TE-A10",
+   "summary": "검색 결과 요약: Swisslog TransLogic 캐리어 자료(PTS 210)는 4인치(약 110mm) 캐리어 NexSeal·Universal의 적재 2.4lb(1.09kg)/고용량 디스패처 5lb 9oz(2.68kg), 길이 15.5in(39.37cm), 6인치(약 160mm) 캐리어 NexSeal EL·EcoSeal·Universal 4.8lb(2.18kg)/12.5lb(5.67kg), 길이 16in(40.64cm)로 적는다고 요약됨. 누출 방지형·측면 개방형·RFID 추적형 캐리어 종류가 있다고 함. (분야: 병원)",
+   "figure": "1.09 / 2.68 / 2.18 / 5.67",
+   "unit": "kg",
+   "evidence_type": "주장",
+   "source_name": "Swisslog Healthcare, PTS 210 TransLogic Pneumatic Tube System Carriers and Accessories",
+   "source_type": "기업 자료",
+   "url": "https://www.kuka.com/-/media/swisslog-healthcare/documents/products-and-services/transport/translogic-pts/pts-210-translogic-pneumatic-tube-system-carriers-and-accessories.pdf",
+   "location": "검색 결과 요약",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "WebFetch 시 404. 원문 미확인. B7:e24(2008년 기사 최대 15lb)와 수치가 다름"
+  },
+  {
+   "ref": "e7",
+   "item": "TE-A09",
+   "summary": "Telelift(독일 Maisach) 홈페이지: 제품을 UniCar(유연한 레일 기반 운반), MultiCar(산업용 레일 시스템), UniTube(기송관), UniDrop(진공 이송), UniVan(AGV/AMR)으로 나누고 시스템 적재 능력은 '최대 500kg'이라고 적는다. 분야는 헬스케어(병원·검사실), 도서관·행정(문서 운반), 산업이며, 첫 화면 참조 사례는 모두 도서관(Mohammed Bin Rashid Library, 인도네시아 국립도서관, 부산도서관(Busan Metropolitan Library), TU Chemnitz 대학도서관, 상하이도서관 동관, 앙카라 국민도서관, 베를린 국립도서관 등). (분야: 공통(병원·도서관·산업))",
+   "figure": "500",
+   "unit": "kg",
+   "evidence_type": "주장",
+   "source_name": "Telelift GmbH 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.telelift-logistics.com/en/",
+   "location": "첫 화면 제품·참조 목록",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "옛 도메인 telelift-logistic.com은 telelift-logistics.com으로 301 이동"
+  },
+  {
+   "ref": "e8",
+   "item": "TE-A09",
+   "summary": "Telelift UniCar 제품 페이지: 변형별 적재 UniMedCar10 최대 10kg, UniMedCar15 최대 15kg, UniLabCar5 최대 5kg, UniLabCar8 최대 8kg. 직선 레일·곡선·분기기·스테이션 표준 모듈로 구성하고 이미지 설명에 천장(an der Decke) 레일의 차대가 나온다. 제어는 분산 PLC 기반 TeleControl, TCP/IP망과 구동 프로파일 안 통신 레일로 통신. 헬스케어용은 항균 코팅, UniMedCar15는 UV-C 소독 옵션. 운반품은 의료 물품·검체·도서·기밀 문서·귀중품·생산 부품·공구, 분야에 정부기관·은행 포함. UniCar ADAL은 자동 적재·하역, UniSortCar는 양방향 하역. (분야: 공통(병원·검사실·도서관·은행·산업))",
+   "figure": "10 / 15 / 5 / 8",
+   "unit": "kg",
+   "evidence_type": "주장",
+   "source_name": "Telelift GmbH, UniCar",
+   "source_type": "기업 자료",
+   "url": "https://www.telelift-logistics.com/en/product/unicar/",
+   "location": "제품 페이지 변형별 표기",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "용기 치수·속도·곡률 반경은 페이지에 없음"
+  },
+  {
+   "ref": "e9",
+   "item": "TE-A09",
+   "summary": "Telelift MultiCar 제품 페이지: 산업 사내물류용 레일 시스템으로 '거의 모든 물품을 최대 40kg'까지 운반, 직선·수평 곡선·수직 방향 전환 굽힘·분기 모듈로 수평·수직 이송을 끊김 없이 연결. 브러시리스 구동으로 가변 속도·정밀 위치, 분산 TeleControl(TCP/IP)로 MES·ERP 연동. 적재 연결 방식은 강성 연결(고하중·밀폐 박스), 중력 제어 연결(중하중·매달린 물품), 능동 제어 연결(저하중·정밀 위치) 3종. (분야: 제조·산업)",
+   "figure": "40",
+   "unit": "kg",
+   "evidence_type": "주장",
+   "source_name": "Telelift GmbH, MultiCar",
+   "source_type": "기업 자료",
+   "url": "https://www.telelift-logistics.com/en/product/multicar/",
+   "location": "제품 페이지",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "고객사 명시 없음"
+  },
+  {
+   "ref": "e10",
+   "item": "TE-A09",
+   "summary": "Telelift 참조 사례 'Ilsan Hospital'(한국): 2000년 개원 이후 Telelift 운반 시스템을 써 왔고 20년 넘게 운영한 시스템을 Telelift Korea가 전면 현대화하는 중. 741병상, 트롤리 73대, 궤도 1,700m, 하루 1,200회 이상 운반(병상당 1.6회), 약품·검체·의료 물품 운반. (분야: 병원)",
+   "figure": "741 / 73 / 1,700 / 1,200+ / 1.6",
+   "unit": "병상 / 대 / m / 회/일 / 회/병상",
+   "evidence_type": "주장",
+   "source_name": "Telelift GmbH, Reference Ilsan Hospital",
+   "source_type": "기업 자료",
+   "url": "https://www.telelift-logistics.com/en/reference/ilsan-hospital/",
+   "location": "참조 사례 본문",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "병원 측 자료로 교차 확인 못함. 현대화 착수 시점 미기재"
+  },
+  {
+   "ref": "e11",
+   "item": "TE-A09",
+   "summary": "Telelift 헬스케어 참조 목록: 14건(First Affiliated Hospital of Zhejiang University, YongIn DongBaek Severance Hospital, Sun Yat-sen 제1부속병원, Charité Berlin, 상하이 제1인민병원, 175 Military Hospital, University Hospital Augsburg, 항저우 위항 부녀아동병원, Navavej International Hospital, CVUA Sigmaringen, Ilsan Hospital, 광저우 판위 중심병원, 우시 루이진병원, Ramathibodi Hospital)을 싣고 '40개국 이상에 2,800개 이상 시스템 설치'라고 적음. 용인동백세브란스병원(755병상) 페이지는 UniCar 시스템이 병원 모든 부서를 연결한다고만 적고 설치 연도·대수·궤도 길이는 없음. (분야: 병원)",
+   "figure": "14 / 2,800+ / 40+ / 755",
+   "unit": "건 / 시스템 / 개국 / 병상",
+   "evidence_type": "주장",
+   "source_name": "Telelift GmbH, References Healthcare / YongIn DongBaek Severance Hospital",
+   "source_type": "기업 자료",
+   "url": "https://www.telelift-logistics.com/en/solutions/healthcare/references-healthcare/",
+   "location": "참조 목록, 용인동백세브란스 상세 페이지(https://www.telelift-logistics.com/en/reference/yongin-dongbaek-severance-hospital/)",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "국내 병원 2곳(일산병원, 용인동백세브란스)이 참조 목록에 있음"
+  },
+  {
+   "ref": "e12",
+   "item": "TE-A09",
+   "summary": "Telelift 참조 사례 CVUA Sigmaringen(독일 화학·수의 검사청, 식품 검사 실험실, 직원 약 110명): 연결된 두 건물(바닥면적 약 4,600㎡)에 MultiCar 트롤리 5대를 써서 반입 구역에서 각 실험실까지 식품 시료를 600×400×250mm 플라스틱 용기로 운반, 운반 경로를 줄이고 시료를 담당 실험실에 바로 배정. 설치 연도·궤도 길이·스테이션 수는 없음. (분야: 실험실(식품 검사))",
+   "figure": "110 / 4,600 / 5 / 600×400×250",
+   "unit": "명 / ㎡ / 대 / mm",
+   "evidence_type": "주장",
+   "source_name": "Telelift GmbH, Reference CVUA Sigmaringen",
+   "source_type": "기업 자료",
+   "url": "https://www.telelift-logistics.com/en/reference/cvua-sigmaringen/",
+   "location": "참조 사례 본문",
+   "source_date": "2025",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "소규모 구성(트롤리 5대) 사례"
+  },
+  {
+   "ref": "e13",
+   "item": "TE-A09",
+   "summary": "소후(搜狐) 재게재 기사(睿医界, 2017-09-12) 롄윈강시 제1인민병원 신구 병원 궤도 소차 물류 시스템: 스테이션 46개(중앙약국·소독공급실·정맥조제센터는 양방향 직통형, 나머지는 왕복형, 스테이션 용량 2~3대), 빈 차 저장고 14개·빈 차 주차 70칸 이상, 소차 적재 10~15kg(국산은 일반적으로 30~50kg), 최고 1m/s·수평 30~38m/min·수직 20~28m/min. 2층 수평 주 노선 레일 설치 높이 3m 이상(검사과·약국·정맥조제 구역 2.8m 이상), 진료지원 부서에서 병동으로 수직 샤프트, 방화구획 벽 관통부에 평소 열려 있다가 화재 시 자동으로 닫히는 전용 방화창. 원내 물품 전송의 약 80%를 처리한다고 하며 유지비는 총공사비의 3~5%, 1,000병상 병원 기준 연 약 224만 위안 절감·약 5년 회수라고 추정. (분야: 병원)",
+   "figure": "46 / 10~15 / 30~50 / 1 / 3 / 2.8 / 3~5 / 5",
+   "unit": "개 / kg / kg / m/s / m / m / % / 년",
+   "evidence_type": "주장",
+   "source_name": "搜狐(睿医界 전재), 连云港市第一人民医院新区医院物流轨道系统介绍",
+   "source_type": "언론",
+   "url": "https://www.sohu.com/a/191494189_650596",
+   "location": "본문",
+   "source_date": "2017-09",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "공급사명 없음. 절감·회수 기간은 추정치. B7:e35(궤도 소차 10~30kg)와 범위가 다름"
+  },
+  {
+   "ref": "e14",
+   "item": "TE-A09",
+   "summary": "周丽婷 외 '轨道小车物流系统用于医院药品配送的成效分析'(中国医院建筑与装备 25(7):56-60, 2024, 복단대 부속 중산병원 샤먼병원): 궤도 소차 물류 시스템 평균 고장률 0.237%, 층별 평균 운송 시간 18±1.7분. 7~10층은 사람 배송이, 12~17층은 궤도 소차가 더 나았고, 같은 배송 횟수에서 6년 사용 후 궤도 소차 배송 비용이 사람 배송보다 낮아지기 시작했다고 보고. (분야: 병원)",
+   "figure": "0.237 / 18±1.7 / 6",
+   "unit": "% / 분 / 년",
+   "evidence_type": "사실",
+   "source_name": "中国医院建筑与装备(napstic 문헌 페이지)",
+   "source_type": "학술",
+   "url": "https://search.napstic.cn/literature/periodical/010zgyyjzyzb202407011",
+   "location": "초록",
+   "source_date": "2024-07",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "초록만 확인. 비용 비교는 저자 계산"
+  },
+  {
+   "ref": "e15",
+   "item": "TE-A07",
+   "summary": "이병로·이주원 '다중 마스킹과 무게중심법을 기반한 AGV용 가이드 센서 신호처리'(융합신호처리학회논문지 22(2):79-84, 2021-06): 산업 현장에서 가장 많이 쓰이는 AGV는 저가형 마그네틱 가이드 센서 기반으로, 바닥 자기 테이프의 자계를 8개 또는 16개 이상 홀 소자로 검출해 주행·자세를 제어한다. 홀 센서 간격 오차로 좌우 흔들림이 잦고 분기점(테이프가 겹치는 곳)에서 중심 검출이 어려워 충돌·적재물 낙하·경로 이탈이 생길 수 있다고 적고, 제안 기법(홀 센서 16개, 10mm 간격)으로 직진·좌우 분기 경로 추출 평균 오차 2.32mm, 기존 무게중심법 대비 27% 이상 개선을 보고. (분야: 제조)",
+   "figure": "8 / 16 / 2.32 / 27",
+   "unit": "개 / 개 / mm / %",
+   "evidence_type": "사실",
+   "source_name": "융합신호처리학회논문지(koreascience)",
+   "source_type": "학술",
+   "url": "https://koreascience.kr/article/JAKO202120941718295.pdf",
+   "location": "요약, Ⅰ. 서론, 실험",
+   "source_date": "2021-06",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e16",
+   "item": "TE-A07",
+   "summary": "MONOist(2017-01-20) 스마트공장 EXPO 기사: AGV 주행 라인에는 자기 테이프를 까는 경우가 많으나 자기 테이프는 1m에 1,000엔 정도라 라인을 자주 바꾸면 부담이 된다고 적고, 리코인더스트리가 일반 비닐 테이프를 카메라 화상 처리로 따라가는 AGV를 1대 약 150만 엔에 출품하며 라인 부설 비용이 자기 테이프의 100분의 1 미만이라고 소개. (분야: 제조)",
+   "figure": "1,000 / 150만 / 1/100",
+   "unit": "엔/m / 엔/대 / 배",
+   "evidence_type": "주장",
+   "source_name": "MONOist(ITmedia)",
+   "source_type": "언론",
+   "url": "https://monoist.itmedia.co.jp/mn/spv/1701/20/news065.html",
+   "location": "본문",
+   "source_date": "2017-01",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "2017년 가격"
+  },
+  {
+   "ref": "e17",
+   "item": "TE-A07",
+   "summary": "마코메연구소(MACOME, 일본) '병원용 자기 유도 AGV 가이드 센서'(GS 시리즈) 제품 페이지: 활용 장면으로 의료폐기물 전용 경로 반송, 수술실·병실에서 폐기물 자동 회수, 폐기물 처리장 자동 반송을 들고 원내 감염 위험·인건비 감소를 내세운다. 유도·정지·번지(위치 식별) 기능, 병렬·아날로그·IO-Link·CANopen·J1939 출력, 가격대 1만~10만 엔, 납기는 수량에 따라 상담. 실제 병원 도입 사례는 게재되지 않음. (분야: 병원)",
+   "figure": "1만~10만",
+   "unit": "엔",
+   "evidence_type": "주장",
+   "source_name": "マコメ研究所(MACOME), イプロス 제품 페이지",
+   "source_type": "기업 자료",
+   "url": "https://pr.mono.ipros.com/macome/product/detail/2001606788/",
+   "location": "제품 상세",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "센서 부품 가격(차량 전체 가격 아님)"
+  },
+  {
+   "ref": "e18",
+   "item": "TE-A07",
+   "summary": "샤프(SHARP) AGV 패키지(TYPE LC, 유궤도형) 페이지: 자기 테이프를 따라 달리며 테이프 위에 둔 제어 카드의 개체 번호를 읽어 동작. 적재·견인 능력은 표준 100W 모터 적재 70kg·잠입 견인 100kg·끌기 견인 250kg, 200W 옵션 200/200/500kg, 400W 옵션 280/280/700kg. 코스 설정 소프트웨어 'Easy Course Editor'는 최대 64코스를 등록하나 여러 대를 제어할 수 없다고 명기. 코스 설계·시공 대행, 전화 상담, 최대 5년 보증 연장 팩을 묶음. 가격은 미게재. (분야: 공통(제조·물류))",
+   "figure": "70 / 100 / 250 / 280 / 700 / 64 / 5",
+   "unit": "kg / kg / kg / kg / kg / 코스 / 년",
+   "evidence_type": "주장",
+   "source_name": "SHARP 自動搬送装置(AGV) パッケージ",
+   "source_type": "기업 자료",
+   "url": "https://jp.sharp/business/agv/package/",
+   "location": "패키지 사양 표",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "샤프 AGV 표준 타입 자동 후크는 E2:e18, 무토 사례는 E9:e46"
+  },
+  {
+   "ref": "e19",
+   "item": "TE-A11",
+   "summary": "「승강기 안전관리법 시행규칙」 별표 1(승강기의 구조별 또는 용도별 세부종류, 제2조 관련): 용도별 엘리베이터 중 9) 화물용 엘리베이터는 '화물의 운반에 적합하게 제조·설치된 엘리베이터로서 조작자 또는 화물취급자가 탑승할 수 있는 엘리베이터(적재용량이 300킬로그램 미만인 것은 제외)', 11) 소형화물용 엘리베이터(Dumbwaiter)는 '음식물이나 서적 등 소형 화물의 운반에 적합하게 제조·설치된 엘리베이터로서 사람의 탑승을 금지하는 엘리베이터(바닥면적이 0.5제곱미터 이하이고, 높이가 0.6미터 이하인 것은 제외)'. (분야: 공통)",
+   "figure": "300 / 0.5 / 0.6",
+   "unit": "kg / ㎡ / m",
+   "evidence_type": "사실",
+   "source_name": "국가법령정보센터, 승강기 안전관리법 시행규칙 별표 1",
+   "source_type": "공공·법령",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?gubun=&flSeq=123692289&bylClsCd=110201",
+   "location": "별표 1 제1호 가목 9)·11)",
+   "source_date": "2023-01",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "PDF 생성일 2023-01-04 판. 이후 개정 여부는 현행 원문으로 다시 확인할 필요. 같은 맥락의 이용자 준수사항: 「승강기 안전운행 및 관리에 관한 운영규정」(행정안전부고시 제2026-1호, 2026-01-06 시행) 제17조 제11호는 화물용 엘리베이터에 화물 취급자 또는 조작자 한 명만 탑승, 제12호는 소형화물용 엘리베이터에 탑승하지 않아야 한다고 정함(원문 확인, 같은 고시 URL은 D2:e30에 이미 기록되어 별도 근거로 넣지 않음)"
+  },
+  {
+   "ref": "e20",
+   "item": "TE-A11",
+   "summary": "IPROS 덤웨이터 목록(아이니치(アイニチ) 설치 사례 22건): 콤팩트형 ADC-400G 적재 30kg·45m/min·400×370×650mm, ADC-500G 40kg·500×470×650mm, ADC-600G 50kg·600×570×650mm, ADC-700G 60kg(한 사례 100kg)·700×670×750mm가 카페·이자카야·중식당·빵집·스테이크하우스·우동집 등에서 주방과 홀 사이 음식 운반에 쓰이고, 바닥형 ADF-200(200kg, 학교 급식실), ADF-500(500kg·22m/min·카 1000×1000×1200mm, 창고·식품 공장)이 있다. 한 사례는 승강로 공사가 필요 없는 일체형 콤팩트 타입. 가격은 모두 '기타'로 미게재. (분야: 식당·학교 급식·창고·식품 공장)",
+   "figure": "30 / 40 / 50 / 60 / 200 / 500 / 45 / 22",
+   "unit": "kg / kg / kg / kg / kg / kg / m/min / m/min",
+   "evidence_type": "주장",
+   "source_name": "IPROS, Dumbwaiter 제품 목록(アイニチ)",
+   "source_type": "기업 자료",
+   "url": "https://www.ipros.com/en/cg2/Dumbwaiter/",
+   "location": "목록 22건",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "일본 제품. 일본 건축기준법상 '소형 화물 전용 승강기' 분류와 한국 분류는 다를 수 있음"
+  },
+  {
+   "ref": "e21",
+   "item": "TE-A11",
+   "summary": "미국 VA 표준 시방서 Section 14 21 11 'Traction Cartlift'(2024-04-01): 카트 리프트는 기어드 트랙션, 마이크로프로세서 제어, AC VVVF, 중앙 스테이션 배차, 동력 개폐 카·승강로 문, Class C3 적재 등급. 일정표에 플랫폼 크기·정격하중·속도·행정·서비스 층·출입구 수를 적는다. 2.9 호출·송출(call-and-send): 문을 닫고 목적층 버튼을 누르면 출발, 각 층 버튼으로 카를 부르며, 주행 중 층 버튼은 무효. 각 층 스테인리스 조작반, 준비(makeup) 구역에 키 스위치·호출/송출 버튼·고장 표시등 제어반. 기계실은 ASME A17.1·NEC 준수, 승강장 소음 50dB 이하, 정전 시 비상전원 전환 지연 10~45초. (분야: 병원)",
+   "figure": "50 / 10~45",
+   "unit": "dB / 초",
+   "evidence_type": "사실",
+   "source_name": "U.S. Department of Veterans Affairs, Master Specification 14 21 11 Traction Cartlift(WBDG)",
+   "source_type": "공공·법령",
+   "url": "https://www.wbdg.org/FFC/VA/VAASC/VA%2014%2021%2011.pdf",
+   "location": "1.1 C, Cartlift Schedule, 1.12, 2.8 C, 2.9 A~D, 2.10",
+   "source_date": "2024-04",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "WBDG 주소는 S3 저장소로 301 이동"
+  },
+  {
+   "ref": "e22",
+   "item": "TE-A11",
+   "summary": "Architect Magazine 후원 기사(Savaria 제공, 2025-09-30): 작은 소포·식판에는 덤웨이터(100~750lb), 큰 짐(최대 2,000lb)에는 자재 리프트, 산업 현장에는 크기·용량 제한 없는 수직 왕복 컨베이어(VRC). 속도는 보통 분당 최대 50ft, 층간 45초 미만이 이상적. ASME A17.1·B20.1 준수. 밴쿠버 Lion's Gate Hospital은 한 승강로에서 위 칸에 멸균 물품, 아래 칸에 오염 카트를 나르는 2층 카트 리프트를 썼고, 뉴욕 JD Sports 매장은 카운터 높이 적재·내화 샤프트로 매장 면적 영향을 줄였다고 소개. 바닥 높이 적재에는 피트가 필요하고, 승강로 여유·피트 깊이·오버헤드를 확인해야 하며 화물용 엘리베이터보다 바닥 면적이 50~75% 작다고 주장. 자동 하역·컨베이어 접속은 옵션. (분야: 공통(병원·식당·소매))",
+   "figure": "100~750 / 2,000 / 50 / 45 / 50~75",
+   "unit": "lb / lb / ft/min / 초 / %",
+   "evidence_type": "주장",
+   "source_name": "Architect Magazine(Savaria 후원 콘텐츠)",
+   "source_type": "기업 자료",
+   "url": "https://www.architectmagazine.com/technology/products/specifying-smarter-vertical-material-handling/",
+   "location": "본문",
+   "source_date": "2025-09",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "후원 기사"
+  },
+  {
+   "ref": "e23",
+   "item": "TE-A11",
+   "summary": "검색 결과 요약: ARCAT의 Matot 사례 페이지는 미국 아칸소 Little Rock VA 병원에 1980년대 초 자동 카트 이송 장치가 달린 덤웨이터가 설치됐고, 물류와 병원 요구가 바뀌어 Matot가 현대화를 제안했다고 적는다. 같은 검색에서 Savaria가 2024년 4월 D.A. Matot의 덤웨이터·자재 리프트 자산을 인수했다는 요약도 나옴. (분야: 병원)",
+   "figure": "1980년대 초 / 2024-04",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "ARCAT, MATOT VA Hospital Little Rock AR",
+   "source_type": "기업 자료",
+   "url": "https://www.arcat.com/product/va-hospital-little-rock-ar-226074",
+   "location": "검색 결과 요약",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "WebFetch 403. 원문 미확인"
+  },
+  {
+   "ref": "e24",
+   "item": "TE-A10",
+   "summary": "Telelift UniTube(기송관) 제품 페이지: 운반 1회당 최대 3kg, 표준 속도 7m/s, 혈액 운반 시 3m/s. 분야로 헬스케어(병원), 도서관·행정, 산업을 든다. 관경·캐리어 크기·스테이션 수는 페이지에 없음. (분야: 공통(병원·도서관·산업))",
+   "figure": "3 / 7 / 3",
+   "unit": "kg / m/s / m/s",
+   "evidence_type": "주장",
+   "source_name": "Telelift GmbH, UniTube",
+   "source_type": "기업 자료",
+   "url": "https://www.telelift-logistics.com/en/product/unitube/",
+   "location": "제품 페이지",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "레일형(UniCar)과 같은 회사가 기송관도 판매"
+  },
+  {
+   "ref": "e25",
+   "item": "TE-A10",
+   "summary": "Diebold Nixdorf 'Easy-Aire 10GX' 드라이브업 기송관(URL은 약국 드라이브업 제품 경로): 고용량 캐리어로 관로 100ft 이내에서 최대 6lb(2.72kg) 운반, 표준 10\"(25.4cm) 강관과 중심선 반경 32\"(81.28cm) 굽힘, 관로와 이중 송풍기는 머리 위 설치, 배선은 머리 위 또는 지하. 전기 115VAC·60Hz, 송풍기 30A·제어 15A. 고객 단말 12.125\"W×15\"D×65.18\"H에 높이 두 단 CALL/SEND 버튼, 직원 작업대, 선택형 15\" 양방향 영상·전이중 음성. 소음 68dBA 미만, 고객 단말 -30~130°F, UL 345R 분류. 기존 드라이브스루 아일랜드 대부분에 설치 가능하다고 주장. 가격 미게재. (분야: 약국·은행 드라이브스루(소매))",
+   "figure": "2.72 / 100 / 25.4 / 81.28 / 68",
+   "unit": "kg / ft / cm / cm / dBA",
+   "evidence_type": "주장",
+   "source_name": "Diebold Nixdorf, Easy-Aire 10GX",
+   "source_type": "기업 자료",
+   "url": "https://dieboldnixdorf.com/de-de/banking/portfolio/services/physical-security/facilities-solutions/drive-up-solutions/easy-aire-10gx-pharmacy-drive-up",
+   "location": "제품 사양",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "관경 10\"는 원문 표기 그대로. 병원 기송관(VA 외경 6\")보다 크게 적혀 있어 확인 필요"
+  },
+  {
+   "ref": "e26",
+   "item": "TE-A11",
+   "summary": "Shorts Lifts(영국) 사례 페이지: 런던 Halo Building에 '완전 자동' 덤웨이터 4대를 설치해 층과 건물 안 여러 실험실 사이로 혈액 검체를 위생적으로 운반. 층수·하중·카 크기·설치 연도는 없음. 같은 회사 화물 리프트는 최대 2,000kg, 카 최대 2000×2000×2000mm. (분야: 실험실(검체))",
+   "figure": "4 / 2,000",
+   "unit": "대 / kg",
+   "evidence_type": "주장",
+   "source_name": "Shorts Lifts",
+   "source_type": "기업 자료",
+   "url": "https://www.shorts-lifts.co.uk/?p=1202",
+   "location": "사례 본문",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "자동 송출·자동문 여부는 페이지에 없음"
+  },
+  {
+   "ref": "e27",
+   "item": "TE-A11",
+   "summary": "정태우·이낙운 '병원 병동의 오염물 운반과 수직운송설비에 관한 연구'(한국병원건축학회지, 1995-12): 국내 4개 병원(SJ 2,200병상, KN 834병상, KR 600병상, EM 544병상) 조사. 원내 운송설비를 소형(기송관, 벨트컨베이어, 케이스컨베이어, 리니어모터카, 자주대차), 중형(박스컨베이어, 트레이컨베이어, 자동 덤웨이터), 대형(전자동 대형웨건, 무인반송차)으로 나누고, KR병원은 덤웨이터를 2개 병동당 1대씩 설치했으나 사용하지 않는다고 기록. 조사 병원들은 오염물 전용 수직운송설비를 두지 않거나 청결·오염 구분 설비를 겸용해 교차오염이 생기기 쉽다고 결론. (분야: 병원)",
+   "figure": "4 / 2,200 / 834 / 600 / 544",
+   "unit": "개 병원 / 병상",
+   "evidence_type": "사실",
+   "source_name": "한국병원건축학회지(koreascience 게재 PDF)",
+   "source_type": "학술",
+   "url": "https://koreascience.kr/article/JAKO199518065223846.pdf",
+   "location": "Abstract, 4.1 설치현황, 4.2 이용현황, 5 결론",
+   "source_date": "1995-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "PDF 텍스트 추출이 일부 깨져 학회지 권호 표기는 '창간호 1995년 12월'로 읽힘. 현재 운영 여부 미확인"
+  },
+  {
+   "ref": "e28",
+   "item": "TE-G05",
+   "summary": "같은 1995년 논문: SJ병원(2,200병상)은 병동층과 연결된 수직운송설비 24대 중 수직컨베이어와 기송관을 간호근무실마다 1대씩 두었고 오염된 의료기재를 수직컨베이어로 운반. KN병원(834병상)은 11대 중 급식용 1, 화물용 1, 수직컨베이어 1, 기송관 1, 세탁물 슈트 1개소, 오염 의료기재는 수직컨베이어로 운반. EM병원(544병상)은 12대로 병동마다 자주대차와 기송관을 1대씩 두고 자주대차는 약품 운송에 쓴다. (분야: 병원)",
+   "figure": "24 / 11 / 12",
+   "unit": "대",
+   "evidence_type": "사실",
+   "source_name": "한국병원건축학회지(koreascience 게재 PDF)",
+   "source_type": "학술",
+   "url": "https://koreascience.kr/article/JAKO199518065223846.pdf",
+   "location": "4.1 설치현황, 4.2 이용현황, 그림 2",
+   "source_date": "1995-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "기송관(TE-A10)·자주대차(TE-A09)에도 해당. 1995년 시점 기록"
+  },
+  {
+   "ref": "e29",
+   "item": "TE-G05",
+   "summary": "PFlow Industries 사례: 미국 플로리다 Gainesville의 Malcom Randall VA Medical Center(450병상 이상)는 1967년 개원 때부터 40년 넘게 쓴 체인 구동 수직 이송 'TrayVeyor'(청결 샤프트 2대, 오염 샤프트 1대)가 낡고 특수 플라스틱 토트 교체가 어렵고 원설계사가 폐업해, 청결 샤프트에 PFlow M Series 2주식 캔틸레버 VRC 2대를 나란히 넣고 오염 샤프트는 닫았다. 지하+환자 진료 5개 층, 캐리지 바닥 20\"×20\" 컨베이어와 각 층 컨베이어가 토트를 자동 적재·배출, 행정 59ft, 220fpm(지하→5층 약 16초, 분당 2사이클), 하중 최대 100lb, 캐리지 2'0\"×1'5\"·높이 3'. 새 물품은 위로, 사용한 물품은 밀폐 토트로 지하로 내리고, 두 대가 서로 예비 역할. 교체 연도·비용은 없음. (분야: 병원)",
+   "figure": "450+ / 2 / 59 / 220 / 16 / 100",
+   "unit": "병상 / 대 / ft / fpm / 초 / lb",
+   "evidence_type": "주장",
+   "source_name": "PFlow Industries, Retrofit allows two PFlow lifts in hospital shaft",
+   "source_type": "기업 자료",
+   "url": "https://www.pflow.com/knowledge-base/retrofit-allows-two-pflow-lifts-in-hospital-shaft",
+   "location": "사례 본문",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "딜러 Craft Equipment of Tampa, 시공 관리 Arco Construction"
+  },
+  {
+   "ref": "e30",
+   "item": "TE-G05",
+   "summary": "Ultimation 판매 페이지 Qimarox ProRunner MK5 연속 수직 컨베이어(CVC): 캐리어당 최대 50kg, 캐리어 1개당 시간당 200개(캐리어 추가로 최대 시간당 2,000개), 제품 최소 225mm×W×50mm~최대 600×610mm×H, 입구 높이 676mm, 출구 2,500mm(최대 약 20m), 토트·카톤·박스·트레이·봉투를 오르내리며 수직 분류도 가능. 기본형 게시가 $9,390.00(가격 설명란은 '$12,869부터'로 서로 다름), 설치 완료 구성 $25,000~35,000. 캐리어 팔·컨베이어·운송·설치·안전 펜스·전기 제어·센서는 기본가에 미포함. (분야: 창고·물류(공통))",
+   "figure": "50 / 200 / 2,000 / 9,390 / 25,000~35,000",
+   "unit": "kg / 개/h / 개/h / USD / USD",
+   "evidence_type": "사실",
+   "source_name": "Ultimation Industries, Qimarox ProRunner MK5",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.ultimationinc.com/replacement-parts/qimarox-vertical-lifters/qimarox-prorunner-mk5-continuous/",
+   "location": "제품·가격 설명",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "같은 페이지 안 기본가 두 값 불일치"
+  },
+  {
+   "ref": "e31",
+   "item": "TE-G05",
+   "summary": "Cisco-Eagle VRC 적용 가이드: 수직 왕복 컨베이어(VRC)는 공장·창고 등에서 층 사이 화물을 옮기며, 유압식은 1,000~6,000lb·캐리지 최대 10'×10'·최대 22ft·2개 층, 22ft 초과나 3개 층 이상은 기계식. 토트·빈·팔레트·카트·드럼을 유통·제조·제약, 자동차 부품 부서, 소매점, 호텔·학교 등에서 옮기며, 기존 샤프트에는 사람이 아닌 화물만 옮길 때 설치할 수 있다고 적음. (분야: 공통(물류·제조·제약·소매·호텔))",
+   "figure": "1,000~6,000 / 22 / 10×10",
+   "unit": "lb / ft / ft",
+   "evidence_type": "주장",
+   "source_name": "Cisco-Eagle, Vertical Reciprocating Conveyor Application Guide",
+   "source_type": "기업 자료",
+   "url": "https://www.cisco-eagle.com/topic/article-vrc-applicationguide",
+   "location": "본문",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "가격·안전 펜스 사양은 별도 PDF"
+  },
+  {
+   "ref": "e32",
+   "item": "TE-G05",
+   "summary": "대한민국 공개특허 10-2019-0134656 '수직 이송 장치를 포함한 보관 시스템'(출원인 다이후쿠 아메리카·다이후쿠, 공개 2019-12-04, 우선권 미국 2017-04-06): 1층 스토커와 2층 스토커 사이 층바닥에 관문을 두고 수직 이송 장치가 그 관문으로 표준 컨테이너(반도체 공장 FOUP 등)를 옮기는 구성. (분야: 반도체 제조)",
+   "figure": "15",
+   "unit": "청구항",
+   "evidence_type": "사실",
+   "source_name": "대한민국 특허청 공개특허공보(Google Patents 이미지)",
+   "source_type": "특허",
+   "url": "https://patentimages.storage.googleapis.com/80/52/31/5383c7b9f72be8/KR20190134656A.pdf",
+   "location": "서지사항, 요약, 상세한 설명",
+   "source_date": "2019-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e33",
+   "item": "TE-A04",
+   "summary": "레인보우로보틱스 RBM-S100b 제품 페이지: 710×680×1250mm, 약 70kg, 가반하중 100kg, 최대 1.2m/s, 2D 라이다 1·3D 뎁스 카메라 2, 트레이 565×365×300mm, 48V 15Ah 배터리로 약 10시간 연속 운행, 유선 충전 약 3시간 30분, 선택형 무선 충전 스테이션(RBM-AC450, 450W). SLAM 주행, 약 5cm 낮은 장애물 감지, 웹 기반 관제(FMS), 배치 전 경로 시뮬레이션, 다단 트레이 구조. 가격·상부 모듈·안전 인증·API는 페이지에 없음. 같은 회사 RBM-S100a는 510×510×1250mm·가반하중 120kg으로 검색 결과에 요약됨. (분야: 물류센터·제조)",
+   "figure": "100 / 1.2 / 10 / 710×680×1250",
+   "unit": "kg / m/s / 시간 / mm",
+   "evidence_type": "주장",
+   "source_name": "레인보우로보틱스 RBM-S100b",
+   "source_type": "기업 자료",
+   "url": "https://rainbow-robotics.com/products/rbm-s100b/",
+   "location": "제품 사양 표",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "기능 설명의 3D 라이다 옵션과 사양 표의 3D 뎁스 카메라 표기가 다름. 페이지 안에 사양을 그대로 옮기라는 문구가 있었으나 따르지 않음"
+  },
+  {
+   "ref": "e34",
+   "item": "TE-A04",
+   "summary": "OMRON LD-60/LD-90 제품 페이지: 최대 적재 LD-60 60kg·LD-90 90kg·LD-90x 90kg, 최고 속도 1,800/1,350/900mm/s, 운행 시간 무부하 15/15/20시간·최대 적재 12/12/15시간, 충전 2시간 10분(20~80%), 최대 경사 LD-60 4.8°(8.3%)·LD-90과 LD-90x 평지 전용. 바닥 자석·테이프·비콘 없이 스스로 지도를 만들어 주행하고, 안전 레이저·후방 소나·범퍼·전방 낮은 장애물 감지, FLOW Core 플릿 관리, MES·ERP·WMS 연동, ESD 구성 옵션. 용도는 입고·공정 간·라인사이드·출고의 경량 운반이며 헬스케어 용도는 페이지에 없음. 가격 미게재. (분야: 제조·물류)",
+   "figure": "60 / 90 / 1,350 / 12~15 / 2h10m",
+   "unit": "kg / kg / mm/s / 시간 / ",
+   "evidence_type": "주장",
+   "source_name": "OMRON Robotics, LD-60/90",
+   "source_type": "기업 자료",
+   "url": "https://robotics.omron.com/products/mobile-robots/ld-series/ld-60-90/",
+   "location": "사양 표, 기능",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "LD 상부 롤러 모듈은 C4:e1, 카트 결합 장치는 E2:e8"
+  },
+  {
+   "ref": "e35",
+   "item": "TE-A04",
+   "summary": "IPROS 게재 Preferred Robotics 'Kachaka Evo' 페이지(사양 잠정 표기): 최대 운반 100kg, 380×722×191mm(설명문은 높이 200mm·폭 500mm로 표와 다름), 최소 통로 폭 500mm, 최고 1.2m/s(최대 적재 시 0.8m/s), 63kg, 차동 2륜, 리튬인산철 25.8V. 기존 카트 밑으로 들어가 들어 올려 운반하고, 플릿 관리·다대 제어·승강기 연동을 기능으로 든다. 용도는 공장·창고, 가격은 문의. (분야: 제조·창고)",
+   "figure": "100 / 500 / 1.2 / 0.8 / 63",
+   "unit": "kg / mm / m/s / m/s / kg",
+   "evidence_type": "주장",
+   "source_name": "Preferred Robotics, Kachaka Evo(IPROS)",
+   "source_type": "기업 자료",
+   "url": "https://pr.mono.ipros.com/en/kachaka/product/detail/2001652238/",
+   "location": "제품 상세 사양",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "페이지 안 수치 불일치"
+  }
+ ],
+ "not_found": [
+  {
+   "item": "TE-A10",
+   "queries": [
+    "에어슈터 기송관 병원 설치 캐리어 크기 무게",
+    "에어슈터 시공 마트 약국 은행 기송관 업체",
+    "\"기송관\" 병원 설비 국내 업체 검체 이송"
+   ],
+   "note": "병원 밖 쪽(국내) 미발견: 국내 은행·마트·약국 기송관 사례와 국내 기송관 제조·시공사를 찾지 못함(검색 결과가 에어커튼·여행 캐리어로 흐름). 국내 병원 캐리어 규격도 미발견"
+  },
+  {
+   "item": "TE-A10",
+   "queries": [
+    "pharmacy drive-thru pneumatic tube system cost installation retail bank teller carrier"
+   ],
+   "note": "기송관 설치비·캐리어 단가 공개 가격 미발견(병원·병원 밖 모두)"
+  },
+  {
+   "item": "TE-A09",
+   "queries": [
+    "医院 轨道物流系统 小车 载重 施工 要求 竖井 防火窗 造价",
+    "텔레리프트 레일 자동 운반 시스템 병원 도서관 국내 설치"
+   ],
+   "note": "레일형 시스템 공사비·단가 미발견. 국내 도서관(부산도서관) 시스템 세부 미발견. 제조·우편 쪽 실제 사례(고객명 있는 것)는 Telelift CVUA 외 미발견. Swisslog 레일형 제품은 예산 소진으로 미실행"
+  },
+  {
+   "item": "TE-A09",
+   "queries": [
+    "Telelift EasyTrack track vehicle container payload kg hospital rail system ceiling installation"
+   ],
+   "note": "검색어 실패(환자 리프트 천장 레일 결과만 나옴). 이후 공급사 사이트를 직접 열어 보완"
+  },
+  {
+   "item": "TE-A07",
+   "queries": [
+    "마그네틱 AGV 자기테이프 유도 소형 운반 가격 경로 변경",
+    "磁気テープ 誘導 AGV 病院 搬送 導入 ルート変更 費用"
+   ],
+   "note": "병원 쪽 미발견: 자기·QR 유도 AGV의 병원 실제 도입 사례(국내·일본)를 찾지 못함(센서 제안 자료만). 국산 마그네틱 AGV 가격 미발견. QR 유도 소형 AGV 제품 사양 검색은 예산 소진으로 미실행"
+  },
+  {
+   "item": "TE-A11",
+   "queries": [
+    "덤웨이터 소형화물용 엘리베이터 식당 설치 가격 적재하중 kg 카 크기 제조사",
+    "병원 덤웨이터 수술실 중앙공급실 소형화물용 승강기 설치 운반"
+   ],
+   "note": "국내 덤웨이터 제조사·가격·카 크기 미발견. 국내 병원 덤웨이터 현행 사례 미발견(1995년 논문만)"
+  },
+  {
+   "item": "TE-G05",
+   "queries": [
+    "수직반송기 층간 이송 박스 토트 리프트 물류센터 소형 수직컨베이어 국내"
+   ],
+   "note": "병원 밖 쪽(국내) 미발견: 국내 소형 토트 리프트·수직 컨베이어 제조사·가격(결과가 VLM 중심)"
+  },
+  {
+   "item": "TE-G05",
+   "queries": [
+    "病院 垂直搬送機 小型 薬剤 検体 ボックス 搬送 設備 フロア間 日本シューター",
+    "hospital vertical tote lift conveyor between floors pharmacy laboratory box transport system installed"
+   ],
+   "note": "일본 병원용 수직 반송기 제품 사양 미발견(결과가 이동 로봇 중심). 약제부·검사실 사이 토트 수직 이송 병원 사례는 VA Gainesville 외 미발견"
+  },
+  {
+   "item": "TE-A04",
+   "queries": [
+    "소형 자율주행 운반로봇 AMR 적재 100kg 공장 물류 국산 가격 판매",
+    "OMRON LD-90 LD-60 AMR payload 90 kg specifications price runtime"
+   ],
+   "note": "소형 산업용 AMR 본체 공개 가격 미발견(레인보우로보틱스·OMRON·Preferred Robotics 모두 문의). 병원 쪽은 기존 근거(E1:e17, E2:e16, B3:e39 등)로 연결하고 새 검색은 하지 않음"
+  }
+ ],
+ "tech_cards": [
+  {
+   "item": "TE-A07",
+   "기능": "바닥에 깐 자기 테이프·자석이나 QR(2차원 코드)·데이터매트릭스 코드를 차량 센서가 읽어 미리 정한 경로를 따라 물품·대차를 운반하는 무인운반차(AGV). 중국 병원 기사는 '궤도식'(미리 깐 자기 테이프·궤도를 따라 고정 노선 주행)으로 부른다(E7:e20)",
+   "작동 원리": "자기 유도: 바닥 자기 테이프의 자계를 8개 또는 16개 이상 홀 소자로 검출해 테이프 중심을 따라 주행·자세 제어(e15). 테이프 위에 둔 제어 카드·마커의 개체 번호(번지)를 읽어 정지·분기·동작을 지시(e17, e18). QR 유도: 바닥 QR 격자로 위치 보정(F2:e40), 데이터매트릭스 테이프는 X 0.2mm·각도 0.5° 분해능(C4:e14). 카메라로 일반 비닐 테이프를 따라가는 방식도 있음(e16). 정밀도 비교: 자기 테이프 ±10mm, QR ±5mm, 전자기 매설선 ±5~10mm(E7:e22)",
+   "대표 제품·공급사": "[병원 쪽] 마코메연구소 병원용 자기 유도 AGV 가이드 센서(e17), 중국 병원 궤도식 배송 로봇(E7:e20), 병원 AGV 시스템(Ramboll 설계 40개, D7:e17; Swisslog TransCar AGV, B3:e11) / [병원 밖] 샤프 TYPE LC 자기 유도 AGV(e18)·표준 타입 자동 후크(E2:e18), 리코인더스트리 카메라 유도 AGV(e16), Pepperl+Fuchs safePGV(C4:e14), CJ대한통운 바닥 QR AGV(F2:e40)",
+   "용량·처리량": "샤프 TYPE LC 적재 70kg(100W)·200kg(200W)·280kg(400W), 잠입 견인 100~280kg, 끌기 견인 250~700kg(e18). 병원 AGV 일반 범위 1~500kg·1~2km/h·고정 경로(C3:e6). 노르웨이 병원 레이저 유도 AGV 21대가 주 50~70톤(E3:e13, 유도 방식은 레이저)",
+   "크기·설치 조건": "바닥에 테이프·코드 부설 필요, 바닥 상태·배치 변경에 취약(E7:e21). 분기점(테이프가 겹치는 곳)에서 중심 검출 오차(e15). 샤프 코스 설정 소프트웨어는 최대 64코스, 여러 대 제어 불가(e18). 병원 AGVS는 출구 복도 주차·충전 금지 등 건축 인허가 조건(E1:e26)",
+   "다룰 수 있는 품목": "롤테이너·대차(E2:e18, e18), 의료폐기물(e17), 선반(QR GTP, F2:e40), 린넨·급식·폐기물 카트(E1:e26), 수술 케이스 카트(E3:e15)",
+   "적용 사례": "[병원] 상하이 런지병원 약국→병동 궤도 배송(E7:e20), 노르웨이 병원 AGV 21대(E3:e13), 스페인 Río Hortega 대학병원 AGV 6대(D8:e34), 미국 Greenville Memorial AGV 11대(E3:e15), 병원 폐기물 반송용 자기 유도 센서 제안(e17) / [의료 물류센터] 무토 6륜 대차 견인 AGV(E9:e46; 이번 일본어 검색 요약에는 병원용 의료기기·소모품 물류사인 무토가 자기 테이프 재부설만으로 배치를 바꿀 수 있고 정전 때도 반출을 막지 않는다는 이유로 AGV를 골랐다고 나옴) / [제조] 아이신 AGV 31대(E1:e50), 공장 자기 테이프 AGV 연구(e15), 리코 카메라 유도 AGV(e16) / [이커머스 풀필먼트] CJ대한통운 군포 바닥 QR AGV(F2:e40)",
+   "연동 방식": "샤프 Easy Course Editor(코스 등록, 다대 제어 불가)(e18). 마코메 센서 출력 병렬·아날로그·IO-Link·CANopen·J1939(e17). safePGV 위치 데이터로 게이트·도킹 트리거(C4:e14)",
+   "안전·인증": "ISO 3691-4(무인 산업용 트럭) 적용 대상(D4:e1). 병원 AGVS 화재 시 대기실 이동·방화문 관련 조건(E1:e26)",
+   "위생": "",
+   "유지보수": "자기 테이프는 손상되기 쉽고 금속에 약함, QR 라벨은 청소 필요(E7:e22). 바닥 기반 방식은 지속 유지보수 필요(E7:e21). 샤프는 코스 설계·시공 대행과 최대 5년 보증 연장 팩 제공(e18)",
+   "가격": "자기 테이프 1m 약 1,000엔, 카메라 유도 AGV 1대 약 150만 엔(2017, e16). 병원용 가이드 센서 1만~10만 엔(e17). AGV 평균 약 $75,000(B8:e21), 병원 AGV 단가 €90,000 이상(D8:e34). 경로 변경 비용은 테이프 재부설 비용으로만 확인(e16)",
+   "리드타임": "",
+   "알려진 문제": "분기점 좌우 흔들림·적재물 낙하·경로 이탈(e15). 라인을 자주 바꾸면 테이프 비용 부담(e16). 배치 변경·바닥 상태에 취약(E7:e21). 병원에서 AGV끼리 추월 불가·승강기 대기 혼잡(E1:e38). 병원 쪽 자기·QR 유도 AGV의 실제 국내 도입 사례는 이번에 미발견",
+   "evidence_refs": [
+    "e15",
+    "e16",
+    "e17",
+    "e18",
+    "E7:e20",
+    "E7:e21",
+    "E7:e22",
+    "C4:e13",
+    "C4:e14",
+    "F2:e40",
+    "C3:e6",
+    "E3:e13",
+    "E3:e15",
+    "D8:e34",
+    "E1:e26",
+    "E1:e38",
+    "E1:e50",
+    "E9:e46",
+    "E2:e18",
+    "D4:e1",
+    "B8:e21",
+    "D7:e17",
+    "B3:e11"
+   ]
+  },
+  {
+   "item": "TE-A09",
+   "기능": "천장·벽에 설치한 레일(궤도)을 소형 전동 운반차(트롤리·궤도 소차)가 달려 스테이션 사이로 물품을 수평·수직 운반. 병원에서는 약품·검체·물품, 도서관에서는 도서, 행정에서는 기밀 문서, 산업에서는 부품·공구를 나른다(e7, e8, e9)",
+   "작동 원리": "직선 레일·곡선·분기기·스테이션 표준 모듈과 수직 방향 전환 굽힘으로 층간까지 한 레일망으로 연결(e8, e9). 분산 PLC 제어(TeleControl), TCP/IP망과 구동 프로파일 안 통신 레일로 주행 지시·감시(e8, e9). 스테이션은 양방향 직통형·왕복형, 빈 차 저장고를 둠(e13). 적재 연결은 강성·중력 제어·능동 제어 3종(MultiCar, e9). UniCar ADAL은 자동 적재·하역(e8)",
+   "대표 제품·공급사": "[병원 쪽] Telelift UniCar(UniMedCar10/15, UniLabCar5/8)(e8), 중국 궤도 소차(瑞华康源 등, B7:e35; 공급사 미기재 사례 e13) / [병원 밖] Telelift MultiCar(산업, e9), UniCar 도서관·은행·행정 변형(e8). 국내는 Telelift Korea(e10)",
+   "용량·처리량": "UniMedCar 10~15kg, UniLabCar 5~8kg(e8), MultiCar 40kg(e9), Telelift 시스템 전체 최대 500kg(e7). 중국 사례 10~15kg(국산 일반 30~50kg)(e13), 중국 궤도 소차 10~30kg(B7:e35), 천장 반송 1~15kg·2~3km/h(C3:e6). 속도 최고 1m/s, 수평 30~38m/min, 수직 20~28m/min(e13). 일산병원 하루 1,200회 이상·병상당 1.6회(e10)",
+   "크기·설치 조건": "수평 주 노선 레일 높이 3m 이상(검사·약국 구역 2.8m 이상), 진료지원 부서→병동 수직 샤프트, 방화구획 관통부에 평소 열리고 화재 시 닫히는 전용 방화창(e13). 천장 레일 차대(e8). 일산병원 궤도 1,700m·트롤리 73대(e10). CVUA 용기 600×400×250mm(e12)",
+   "다룰 수 있는 품목": "약품, IV 수액백, 혈액·검체, 소독물품, 의무기록(e13); 의료 물품·검체·도서·기밀 문서·귀중품·생산 부품·공구(e8); 밀폐 박스·매달린 물품(e9); 식품 시료(e12)",
+   "적용 사례": "[병원] 일산병원(741병상, 2000년 개원 이후 운영, Telelift Korea가 현대화 중, e10), 용인동백세브란스병원 UniCar(e11), Charité·Augsburg·중국 병원 등 헬스케어 참조 14건(e11), 롄윈강시 제1인민병원 신구 46개 스테이션(e13), 복단대 중산병원 샤먼병원 약품 배송(e14), 1995년 국내 EM병원 병동마다 자주대차(e28) / [실험실] CVUA Sigmaringen MultiCar 5대(e12) / [도서관] 부산도서관 등 도서관 참조(e7) / [산업] MultiCar(e9)",
+   "연동 방식": "TeleControl(분산 PLC, TCP/IP), MES·ERP 연동(e8, e9)",
+   "안전·인증": "방화구획 관통부 자동 방화창(e13)",
+   "위생": "헬스케어용 항균 코팅, UniMedCar15 UV-C 소독 옵션(e8)",
+   "유지보수": "연 유지비 총공사비의 3~5%(e13). 평균 고장률 0.237%(e14). 20년 넘게 쓴 시스템의 전면 현대화(e10)",
+   "가격": "공개 단가 미발견. 1,000병상 기준 연 약 224만 위안 절감·약 5년 회수(추정, e13). 같은 배송 횟수에서 6년 사용 후 사람 배송보다 비용이 낮아짐(e14)",
+   "리드타임": "",
+   "알려진 문제": "7~10층에서는 사람 배송이 더 빨랐음(e14). 레일·공압관은 경로 변경에 유연하지 않다는 AMR 업체 서술(F3:e40). 국산·수입 적재 범위 서술이 자료마다 다름(e13, B7:e35)",
+   "evidence_refs": [
+    "e7",
+    "e8",
+    "e9",
+    "e10",
+    "e11",
+    "e12",
+    "e13",
+    "e14",
+    "e28",
+    "C3:e6",
+    "B7:e35",
+    "F3:e40",
+    "F6:e27"
+   ]
+  },
+  {
+   "item": "TE-A10",
+   "기능": "관로 안 캐리어(캡슐)를 공기 압력·진공으로 스테이션 사이에 보내는 이송 설비. 병원에서는 약품·검체가 사용의 75~85%(e2). 병원 밖에서는 현금·서류·시료 이송(e3, e4), 약국·은행 드라이브업(e25)",
+   "작동 원리": "송풍 유닛(APU)이 진공·압력으로 캐리어를 밀고, 다이버터가 경로를 바꾸며, 존(APU 1대+스테이션 여러 개) 단위로 운영하고 중앙 교환실이 존 사이를 연결, 제어 PC 소프트웨어가 경로를 자동 정렬(e1, e2). 1:1(포인트 투 포인트) 소규모 설치도 있음(e4; 신규 설치의 약 52%가 포인트 투 포인트라는 시장 보고서 F6:e28)",
+   "대표 제품·공급사": "[병원 쪽] Swisslog TransLogic(e6, B7:e23), Telelift UniTube(e24), Aerocom·Pevco·Sumetzberger 등(F6:e27, F6:e28), 일본슈터(D8:e44) / [병원 밖] Air Log(현금·제철 시료, e3), Quirepace(제조·양조장 시험실, e4), Diebold Nixdorf Easy-Aire 10GX(드라이브업, e25)",
+   "용량·처리량": "VA 기준 2.27kg·평균 5.4m/s(e2). Air Log 최대 5kg·최대 11m/s(평균 6~8m/s)(e3). Quirepace 약 5kg(e4). UniTube 3kg·7m/s(혈액 3m/s)(e24). TransLogic 4인치 1.09/2.68kg, 6인치 2.18/5.67kg(검색 요약, e6). 2008년 기사 최대 15lb·25ft/s(B7:e24). 병원 비교표 최대 2kg·10~25km/h(C3:e6). Easy-Aire 6lb·관로 100ft 이내(e25). 한 설치에서 하루 10,000건 이상(B7:e23). 존당 스테이션 8개(최대 11개), 피크 시간 이용률 55% 이하(e2)",
+   "크기·설치 조건": "VA: 강관 외경 15cm, 공기 배관 10cm 이상, 90도 굽힘 반경 120cm, 방화벽 관통부 UL 방화충전, 지지 3m 간격, 소음 55dBA 이하, 다이버터 정비 접근 폭 60cm, 스테이션 벽 매립형(e1). 설치는 건축·배관·전기·데이터망 공종 결합(e4). Easy-Aire는 관로·송풍기 머리 위 설치, 115VAC 30A(e25)",
+   "다룰 수 있는 품목": "약품·혈액·검체·서류·현금·공구, 800°C 강철 시료(e3); 검체·투약 의약품(e5); 캐리어 내부 최소 지름 11.25cm×길이 38.75cm(VA, e2)",
+   "적용 사례": "[병원] 건양대병원(2021, e5), 아이치의과대학병원(B7:e34), 센다이 시립병원 대구경 기송관 2계통(D8:e44), Birmingham Heartlands Hospital 독점 정비 계약(F9:e26), 1995년 국내 SJ병원 간호근무실마다·EM병원 병동마다 기송관(e28) / [은행·현금] Air Log 현금 시스템(e3) / [약국·소매 드라이브업] Easy-Aire 10GX(e25) / [제조·식품 시험실] 사무실→제조 구역 서류, 양조장 시료→시험실(e4), 제철소 시료(e3)",
+   "연동 방식": "PTS 소프트웨어는 제조사마다 고유·독점(e2). 캐리어 내장 RFID로 전송 기록(e3)",
+   "안전·인증": "방화벽 관통부 UL 방화충전(e1). Easy-Aire UL 345R(e25)",
+   "위생": "누출 방지형 캐리어(e6)",
+   "유지보수": "폐쇄형 시스템은 원제조사를 통해서만 정비·부품 공급(F9:e26). 다이버터 측면 정비 공간 확보(e1)",
+   "가격": "공개 단가 미발견. VA는 생애주기비용분석(LCCA)으로 경제성 정당화 요구(e2)",
+   "리드타임": "",
+   "알려진 문제": "원내 물자 수요의 약 20%만 담당(B7:e35). 경로 변경 유연성 낮음(F3:e40). 독점 정비(F9:e26). 캐리어 적재 상한이 자료마다 1~6kg으로 다름(e2, e3, e6, e24, e25). 국산 로봇이 중소병원 기송관을 대체한다는 공급사 주장(B7:e39)",
+   "evidence_refs": [
+    "e1",
+    "e2",
+    "e3",
+    "e4",
+    "e5",
+    "e6",
+    "e24",
+    "e25",
+    "e28",
+    "B7:e23",
+    "B7:e24",
+    "B7:e34",
+    "B7:e35",
+    "B7:e39",
+    "C3:e6",
+    "D8:e44",
+    "F6:e27",
+    "F6:e28",
+    "F9:e26",
+    "F3:e40"
+   ]
+  },
+  {
+   "item": "TE-A11",
+   "기능": "사람이 타지 않는 소형 화물 승강기(덤웨이터)와 카트 리프트로 음식·물품·검체·카트를 층 사이로 운반(e19, e22)",
+   "작동 원리": "호출·송출(call-and-send): 카·승강로 문을 닫고 목적층 버튼을 누르면 출발, 각 층 버튼으로 카를 부름, 주행 중 층 버튼 무효(e21). 병원 카트 리프트는 트랙션 구동·VVVF·중앙 스테이션 배차·동력 개폐문(e21). 자동 하역·컨베이어 접속은 옵션(e22), 자동 카트 이송 장치 사례(e23)",
+   "대표 제품·공급사": "[병원 쪽] Savaria(D.A. Matot) 덤웨이터·카트 리프트(e22, e23), VA 카트 리프트 시방(e21), Shorts Lifts 자동 덤웨이터(e26) / [병원 밖] 아이니치 ADC·ADF 시리즈(e20), Savaria 소매 매장용(e22)",
+   "용량·처리량": "덤웨이터 100~750lb, 자재 리프트 최대 2,000lb(e22). 아이니치 콤팩트형 30~60kg(한 사례 100kg)·45m/min, 바닥형 200~500kg·22m/min(e20). 보통 분당 50ft, 층간 45초 미만(e22)",
+   "크기·설치 조건": "[한국 제도] 승강기 안전관리법 시행규칙 별표 1: 소형화물용 엘리베이터(Dumbwaiter)는 음식물·서적 등 소형 화물용으로 사람 탑승 금지(바닥면적 0.5㎡ 이하이면서 높이 0.6m 이하인 것은 제외), 화물용 엘리베이터는 조작자·화물취급자 탑승 가능(적재용량 300kg 미만 제외)(e19). 운영규정 제17조 제12호는 소형화물용 탑승 금지(e19 note). [제품] 아이니치 400×370×650mm~700×670×750mm, 승강로 공사가 필요 없는 일체형 콤팩트 타입(e20). 피트 깊이·오버헤드·승강로 여유 확인, 바닥 높이 적재 시 피트 필요, 내화 샤프트·문(e22). VA 기계실 ASME A17.1·NEC, 승강장 소음 50dB 이하(e21)",
+   "다룰 수 있는 품목": "음식물·서적(e19), 식판·소포(e22), 멸균 물품·오염 카트(e22), 혈액 검체(e26), 급식·빵(e20)",
+   "적용 사례": "[병원] 밴쿠버 Lion's Gate Hospital 청결·오염 분리 2층 카트 리프트(e22), Little Rock VA 병원 1980년대 초 자동 카트 이송 덤웨이터(e23), 1995년 국내 KR병원 2개 병동당 1대 설치·미사용(e27) / [실험실] 런던 Halo Building 자동 덤웨이터 4대(e26) / [식당·학교 급식·식품 공장·창고] 아이니치 설치 사례 22건(e20) / [소매] 뉴욕 JD Sports 매장(e22)",
+   "연동 방식": "층별 호출·송출 버튼, 준비 구역 제어반(키 스위치·호출/송출·고장 표시), 중앙 스테이션 배차(e21)",
+   "안전·인증": "ASME A17.1·B20.1 준수(e22), Class C3 적재 등급, 정전 시 비상전원 전환 지연 10~45초(e21). 국내는 승강기 안전관리법상 소형화물용 엘리베이터로 분류(e19)",
+   "위생": "한 승강로에서 위 칸 멸균 물품·아래 칸 오염 카트로 분리(e22). 1995년 국내 조사에서 오염물 전용 수직운송설비 미확보·겸용으로 교차오염 우려(e27)",
+   "유지보수": "",
+   "가격": "공개 단가 미발견(아이니치 사례 모두 가격 미게재, e20)",
+   "리드타임": "",
+   "알려진 문제": "설치하고도 쓰지 않은 사례(e27). 1980년대 설비의 현대화 필요(e23). 시행규칙 별표 PDF는 2023-01 생성본이라 현행 개정 여부 재확인 필요(e19)",
+   "evidence_refs": [
+    "e19",
+    "e20",
+    "e21",
+    "e22",
+    "e23",
+    "e26",
+    "e27",
+    "D2:e30"
+   ]
+  },
+  {
+   "item": "TE-G05",
+   "기능": "토트·트레이·박스를 층 사이로 올리고 내리는 소형 수직 이송 장치(연속 수직 컨베이어, 토트 리프트, 수직 왕복 컨베이어 VRC)",
+   "작동 원리": "연속형(CVC)은 여러 캐리어가 순환하며 연속 이송, 캐리어를 늘려 처리량 증가(e30). 왕복형(VRC)은 캐리지가 오르내리고 캐리지 위·각 층 컨베이어가 토트를 자동 적재·배출(e29). 유압식은 2개 층·22ft 이하, 기계식은 3개 층 이상(e31). VRC는 ASME B20.1 대상으로 소개됨(e22)",
+   "대표 제품·공급사": "[병원 쪽] PFlow M Series VRC(e29), 1967년 TrayVeyor 체인 구동 수직 이송(e29) / [병원 밖] Qimarox ProRunner MK5(e30), Cisco-Eagle VRC(e31), Geekplus 수직 리프트(E5:e11), 샤프 수직 반송기(E4:e11), 다이후쿠 스토커 간 수직 이송(e32)",
+   "용량·처리량": "PFlow 최대 100lb·220fpm·지하→5층 약 16초·분당 2사이클(e29). MK5 캐리어당 50kg, 캐리어 1개 시간당 200개·최대 시간당 2,000개(e30). 유압 VRC 1,000~6,000lb(e31)",
+   "크기·설치 조건": "PFlow 캐리지 2'0\"×1'5\"·높이 3', 행정 59ft, 기존 샤프트 하나에 2대(e29). MK5 제품 최소 225×W×50mm~최대 600×610mm, 출구 2,500mm(최대 약 20m), 안전 펜스·제어·센서 별도(e30). 기존 샤프트에는 화물 전용일 때만 설치(e31). 층바닥 관문을 통한 층간 이송(e32)",
+   "다룰 수 있는 품목": "토트·카톤·박스·트레이·봉투(e30), 의료 물품 토트와 사용 물품 밀폐 토트(e29), 오염 의료기재(e28), 반도체 FOUP(e32)",
+   "적용 사례": "[병원] Malcom Randall VA Medical Center 토트 리프트 2대(e29), 1995년 국내 SJ병원 간호근무실마다 수직컨베이어·KN병원 1대(e28) / [이커머스 풀필먼트] SHIP8 Geekplus 수직 리프트 4대(E5:e11) / [제조] 鍋清グローリー 2층 창고 수직 반송기 1대(E4:e11) / [반도체] 다이후쿠 특허(e32) / [제약·소매·호텔·학교] VRC 적용 분야(e31)",
+   "연동 방식": "리프트별 제어 인터페이스 1개가 리프트와 층별 컨베이어를 함께 제어(e29)",
+   "안전·인증": "VRC는 ASME B20.1(e22). 안전 펜스 별도 구성(e30)",
+   "위생": "사용 물품은 밀폐 토트로 하강, 오염 샤프트 폐쇄(e29). 1995년 국내 병원은 오염 의료기재를 수직컨베이어로 운반(e28)",
+   "유지보수": "원설계사 폐업·특수 토트 교체 어려움으로 40년 넘은 설비 교체(e29)",
+   "가격": "MK5 기본형 $9,390(같은 페이지 '$12,869부터'와 불일치), 설치 완료 $25,000~35,000(e30)",
+   "리드타임": "",
+   "알려진 문제": "단종·독점 부품(토트) 문제(e29). 가격 표기 불일치(e30). 국내 소형 토트 리프트 제조사·가격은 이번에 미발견",
+   "evidence_refs": [
+    "e22",
+    "e28",
+    "e29",
+    "e30",
+    "e31",
+    "e32",
+    "E4:e11",
+    "E5:e11"
+   ]
+  },
+  {
+   "item": "TE-A04",
+   "기능": "공장·창고·병원 실내에서 대략 60~150kg급 물품·트레이·카트·선반을 지도 기반 자율주행으로 나르는 소형 산업용 AMR. 상부 모듈(롤러 컨베이어, 리프트, 견인 훅, 잠금 캐비닛)을 바꿔 용도를 넓힌다(C4:e1, C4:e2, E2:e5, E2:e13, E2:e29)",
+   "작동 원리": "라이다 SLAM으로 스스로 지도를 만들고 바닥 자석·테이프·비콘 없이 주행(e33, e34). 도킹은 마커 기준(MiR250 VL-마커 ±3mm, C4:e15), 컨베이어 스테이션에서는 바닥 자기 테이프 보조로 ±10mm(C4:e13). 카트 밑 잠입 리프트(e35), 트레이 적재(e33)",
+   "대표 제품·공급사": "[병원 쪽] MiR250(E1:e17)·MiR100(E2:e16), 유진로봇 고카트(B3:e15, B3:e39), 트위니 나르고(B3:e18), MiR 병원 페이지(F3:e39) / [병원 밖] OMRON LD-60/90(e34), MiR250(C4:e15), OTTO 100(E1:e27), Zebra Fetch CartConnect100(E1:e22), 레인보우로보틱스 RBM-S100b(e33), Preferred Robotics Kachaka Evo(e35), 트위니 나르고(F2:e47), Locus(E5:e43)",
+   "용량·처리량": "LD-60 60kg·LD-90 90kg(e34), RBM-S100b 100kg(e33), Kachaka Evo 100kg(e35), OTTO 100 150kg(E1:e27), MiR250 Hook 견인 500kg(E2:e5). 속도 1.2~1.8m/s(e33, e34, e35). 운행 LD 12~15시간(e34), RBM 약 10시간(e33)",
+   "크기·설치 조건": "RBM-S100b 710×680×1250mm(e33). Kachaka Evo 최소 통로 500mm(e35). LD-90 평지 전용, LD-60 경사 8.3%(e34). MiR250 최소 통로 850~1,450mm·문 800~1,500mm·경사 ±5%·틈 20mm·실내 IP21(C4:e42). 커미셔닝 때 바닥·조명·경사·통로 환경 분석(C4:e57)",
+   "다룰 수 있는 품목": "트레이(RBM 565×365×300mm, e33), 카트·선반(e35, E2:e13), 상부 롤러 모듈 토트(C4:e1, C4:e2), 잠금 캐비닛(E2:e29)",
+   "적용 사례": "[병원] Sengkang General Hospital MiR250 37대(E1:e17), Zealand University Hospital MiR100(E2:e16), 을지대병원 고카트(B3:e39), 용인세브란스 나르고 3대 과제(B3:e18) / [제조] OTTO 100 3대·카트 40대 키팅→조립 라인(E1:e21), Stellantis MiR(E9:e35) / [이커머스 풀필먼트·유통] Waytek Fetch 3대·카트 32대(E1:e22), 한익스프레스 나르고 6대(F2:e47), ShipMonk Locus(E5:e43)",
+   "연동 방식": "OMRON FLOW Core, MES·ERP·WMS 연동(e34, E3:e31). RBM 웹 FMS·배치 전 시뮬레이션(e33). Kachaka 플릿 관리·승강기 연동(e35). MiR250 GPIO 4입력·4출력·이더넷(C4:e15). OTTO VDA 5050(D1:e28)",
+   "안전·인증": "안전 레이저·소나·범퍼(e34). ISO 3691-4(D4:e1). 고카트 ISO 13482(B3:e15)",
+   "위생": "",
+   "유지보수": "MiR Care 연 2회 방문 플랜 $4,499(E2:e41)",
+   "가격": "RBM·LD·Kachaka 가격 미게재(e33~e35). MiR250 Hook $42,000(제3자 집계, E2:e40). AMR 평균 약 $20,000(B8:e21). 나르고 구독형 월 100만 원 수준(E6:e19). Locus 로봇당 월 약 $2,000 추정(E6:e13)",
+   "리드타임": "",
+   "알려진 문제": "Zebra의 Fetch 기반 AMR 사업 정리(E9:e18). MES 미연동 시 수동 호출 불일치·재고 적체(E9:e37). 좁은 실내 시장 가격 경쟁·중국 로봇 유입(B8:e23). 제품 페이지 사양 수치 불일치(e33, e35)",
+   "evidence_refs": [
+    "e33",
+    "e34",
+    "e35",
+    "C4:e1",
+    "C4:e2",
+    "C4:e13",
+    "C4:e15",
+    "C4:e42",
+    "C4:e57",
+    "E2:e5",
+    "E2:e13",
+    "E2:e16",
+    "E2:e29",
+    "E2:e40",
+    "E2:e41",
+    "E1:e17",
+    "E1:e21",
+    "E1:e22",
+    "E1:e27",
+    "B3:e15",
+    "B3:e18",
+    "B3:e39",
+    "F2:e47",
+    "F3:e39",
+    "E5:e43",
+    "E9:e35",
+    "E9:e18",
+    "E9:e37",
+    "E3:e31",
+    "D1:e28",
+    "D4:e1",
+    "B8:e21",
+    "B8:e23",
+    "E6:e13",
+    "E6:e19"
+   ]
+  }
+ ],
+ "players": [
+  {
+   "name": "U.S. Department of Veterans Affairs(CFM)",
+   "country": "US",
+   "category": "PC24",
+   "product": "병원 기송관 설계 매뉴얼 PG 18-10, 카트 리프트 표준 시방 14 21 11",
+   "url": "https://cfm.va.gov/cfm/til/dManual/dmAT-PTS.pdf",
+   "medical_reference": "VA 병원 설계 기준(기송관·카트 리프트)",
+   "api": "",
+   "note": "AGV/AMR 매뉴얼은 C4:e35 등",
+   "evidence_refs": [
+    "e1",
+    "e2",
+    "e21"
+   ]
+  },
+  {
+   "name": "Air Log Rohrpost GmbH",
+   "country": "DE",
+   "category": "PC20",
+   "product": "기송관 캐리어·시스템(병원·현금·제철 시료)",
+   "url": "https://www.air-log.com/en/carriers.html",
+   "medical_reference": "병원 약품·혈액 운반 용도 표기(병원명 없음)",
+   "api": "캐리어 내장 RFID",
+   "note": "타사 관로용 캐리어 공급",
+   "evidence_refs": [
+    "e3"
+   ]
+  },
+  {
+   "name": "Quirepace Ltd",
+   "country": "GB",
+   "category": "PC20",
+   "product": "기송관 설계·설치·정비",
+   "url": "https://www.quirepace.co.uk/products/pneumatic-tube-systems/",
+   "medical_reference": "영국 대형 병원 설치 언급(병원명 없음)",
+   "api": "",
+   "note": "제조·양조장 시험실 1:1 설치 예",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "name": "Swisslog Healthcare(KUKA)",
+   "country": "CH",
+   "category": "PC20",
+   "product": "TransLogic 기송관, 캐리어(PTS 210)",
+   "url": "https://www.kuka.com/-/media/swisslog-healthcare/documents/products-and-services/transport/translogic-pts/pts-210-translogic-pneumatic-tube-system-carriers-and-accessories.pdf",
+   "medical_reference": "B7:e23, F9:e26 참조",
+   "api": "",
+   "note": "캐리어 자료는 검색 요약만(404)",
+   "evidence_refs": [
+    "e6",
+    "B7:e23",
+    "F9:e26"
+   ]
+  },
+  {
+   "name": "Telelift GmbH",
+   "country": "DE",
+   "category": "PC20",
+   "product": "UniCar(레일 소형 운반), MultiCar(산업 레일), UniTube(기송관), UniDrop(진공), UniVan(AGV/AMR)",
+   "url": "https://www.telelift-logistics.com/en/",
+   "medical_reference": "일산병원(741병상, 2000년 개원 이후 운영, 현대화 중), 용인동백세브란스병원(UniCar), Charité 등 헬스케어 참조 14건",
+   "api": "TeleControl 분산 PLC, TCP/IP, MES·ERP 연동",
+   "note": "40개국 이상 2,800개 이상 시스템 설치 주장. 도서관 참조에 부산도서관",
+   "evidence_refs": [
+    "e7",
+    "e8",
+    "e9",
+    "e10",
+    "e11",
+    "e12",
+    "e24"
+   ]
+  },
+  {
+   "name": "Telelift Korea",
+   "country": "KR",
+   "category": "PC20",
+   "product": "Telelift 시스템 국내 공급·현대화",
+   "url": "https://www.telelift-logistics.com/en/reference/ilsan-hospital/",
+   "medical_reference": "일산병원 Telelift 시스템 현대화 수행",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "name": "Diebold Nixdorf",
+   "country": "US",
+   "category": "PC26",
+   "product": "Easy-Aire 10GX 드라이브업 기송관(약국·은행 드라이브스루)",
+   "url": "https://dieboldnixdorf.com/de-de/banking/portfolio/services/physical-security/facilities-solutions/drive-up-solutions/easy-aire-10gx-pharmacy-drive-up",
+   "medical_reference": "",
+   "api": "",
+   "note": "UL 345R",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "name": "マコメ研究所(MACOME)",
+   "country": "JP",
+   "category": "PC02",
+   "product": "자기 유도 AGV 가이드 센서 GS 시리즈(병원용 제안 포함)",
+   "url": "https://pr.mono.ipros.com/macome/product/detail/2001606788/",
+   "medical_reference": "병원 의료폐기물 반송용으로 제안(도입 사례 미게재)",
+   "api": "IO-Link, CANopen, J1939 출력",
+   "note": "AGV 부품(센서) 공급사",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "name": "SHARP(샤프)",
+   "country": "JP",
+   "category": "PC02",
+   "product": "자기 유도 AGV TYPE LC 패키지, 표준 타입",
+   "url": "https://jp.sharp/business/agv/package/",
+   "medical_reference": "",
+   "api": "Easy Course Editor(최대 64코스, 다대 제어 불가)",
+   "note": "코스 설계·시공 대행, 보증 연장 5년",
+   "evidence_refs": [
+    "e18",
+    "E2:e18",
+    "E4:e11",
+    "E9:e46"
+   ]
+  },
+  {
+   "name": "リコーインダストリー(Ricoh Industry)",
+   "country": "JP",
+   "category": "PC02",
+   "product": "카메라 화상 처리로 비닐 테이프를 따라가는 AGV(2017 출품)",
+   "url": "https://monoist.itmedia.co.jp/mn/spv/1701/20/news065.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "1대 약 150만 엔(2017 기사)",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "경상국립대학교 융합전자공학부·안동과학대학교 전기자동화과",
+   "country": "KR",
+   "category": "PC22",
+   "product": "마그네틱 가이드 센서 신호처리 연구",
+   "url": "https://koreascience.kr/article/JAKO202120941718295.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "name": "アイニチ(Ainichi)",
+   "country": "JP",
+   "category": "PC14",
+   "product": "덤웨이터 ADC 콤팩트형·ADF 바닥형",
+   "url": "https://www.ipros.com/en/cg2/Dumbwaiter/",
+   "medical_reference": "",
+   "api": "",
+   "note": "식당·학교 급식·식품 공장·창고 설치 사례 22건 게시. 분류상 소형 화물 승강기",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "name": "Savaria(D.A. Matot 덤웨이터·자재 리프트 자산 인수)",
+   "country": "CA",
+   "category": "PC14",
+   "product": "덤웨이터, 카트 리프트, 자재 리프트, VRC",
+   "url": "https://www.architectmagazine.com/technology/products/specifying-smarter-vertical-material-handling/",
+   "medical_reference": "Lion's Gate Hospital 2층 카트 리프트, Little Rock VA 병원 덤웨이터 현대화 제안(검색 요약)",
+   "api": "",
+   "note": "2024-04 Matot 자산 인수는 검색 요약",
+   "evidence_refs": [
+    "e22",
+    "e23"
+   ]
+  },
+  {
+   "name": "Shorts Lifts",
+   "country": "GB",
+   "category": "PC14",
+   "product": "자동 덤웨이터, 화물 리프트",
+   "url": "https://www.shorts-lifts.co.uk/?p=1202",
+   "medical_reference": "런던 Halo Building 실험실 혈액 검체용 자동 덤웨이터 4대",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "name": "PFlow Industries",
+   "country": "US",
+   "category": "PC14",
+   "product": "M Series VRC(토트 리프트)",
+   "url": "https://www.pflow.com/knowledge-base/retrofit-allows-two-pflow-lifts-in-hospital-shaft",
+   "medical_reference": "Malcom Randall VA Medical Center 토트 리프트 2대(교체 연도 미기재)",
+   "api": "리프트별 제어 인터페이스로 층별 컨베이어 연동",
+   "note": "",
+   "evidence_refs": [
+    "e29"
+   ]
+  },
+  {
+   "name": "Craft Equipment of Tampa",
+   "country": "US",
+   "category": "PC20",
+   "product": "PFlow 딜러",
+   "url": "https://www.pflow.com/knowledge-base/retrofit-allows-two-pflow-lifts-in-hospital-shaft",
+   "medical_reference": "VA Gainesville 프로젝트 참여",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e29"
+   ]
+  },
+  {
+   "name": "Arco Construction",
+   "country": "US",
+   "category": "PC20",
+   "product": "병원 교체 공사 관리(퇴역군인 소유 시공사)",
+   "url": "https://www.pflow.com/knowledge-base/retrofit-allows-two-pflow-lifts-in-hospital-shaft",
+   "medical_reference": "VA Gainesville 프로젝트 관리",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e29"
+   ]
+  },
+  {
+   "name": "Qimarox",
+   "country": "NL",
+   "category": "PC14",
+   "product": "ProRunner MK5 연속 수직 컨베이어",
+   "url": "https://www.ultimationinc.com/replacement-parts/qimarox-vertical-lifters/qimarox-prorunner-mk5-continuous/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "name": "Ultimation Industries",
+   "country": "US",
+   "category": "PC14",
+   "product": "Qimarox 리프트 판매(미국 미시간 Roseville)",
+   "url": "https://www.ultimationinc.com/replacement-parts/qimarox-vertical-lifters/qimarox-prorunner-mk5-continuous/",
+   "medical_reference": "",
+   "api": "",
+   "note": "가격 게시",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "name": "Cisco-Eagle",
+   "country": "US",
+   "category": "PC20",
+   "product": "VRC 등 물류 설비 공급",
+   "url": "https://www.cisco-eagle.com/topic/article-vrc-applicationguide",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "name": "다이후쿠(Daifuku)·Daifuku America",
+   "country": "JP",
+   "category": "PC11",
+   "product": "스토커 간 수직 이송 장치(반도체 FOUP) 특허",
+   "url": "https://patentimages.storage.googleapis.com/80/52/31/5383c7b9f72be8/KR20190134656A.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "레인보우로보틱스",
+   "country": "KR",
+   "category": "PC02",
+   "product": "RBM-S100b·RBM-S100a 소형 AMR",
+   "url": "https://rainbow-robotics.com/products/rbm-s100b/",
+   "medical_reference": "",
+   "api": "웹 기반 FMS",
+   "note": "가격 미게재",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "OMRON",
+   "country": "JP",
+   "category": "PC02",
+   "product": "LD-60/LD-90/LD-90x AMR, FLOW Core",
+   "url": "https://robotics.omron.com/products/mobile-robots/ld-series/ld-60-90/",
+   "medical_reference": "",
+   "api": "FLOW Core, MES·ERP·WMS 연동",
+   "note": "",
+   "evidence_refs": [
+    "e34",
+    "E3:e31",
+    "C4:e1"
+   ]
+  },
+  {
+   "name": "Preferred Robotics",
+   "country": "JP",
+   "category": "PC02",
+   "product": "Kachaka Evo(카트 잠입 리프트 AMR)",
+   "url": "https://pr.mono.ipros.com/en/kachaka/product/detail/2001652238/",
+   "medical_reference": "",
+   "api": "플릿 관리·승강기 연동(기능 표기)",
+   "note": "사양 잠정 표기",
+   "evidence_refs": [
+    "e35"
+   ]
+  },
+  {
+   "name": "한양대학교 대학원 건축학과·강원대학교(1995 병원 수직운송설비 연구진)",
+   "country": "KR",
+   "category": "PC22",
+   "product": "병원 오염물 운반·수직운송설비 조사 연구",
+   "url": "https://koreascience.kr/article/JAKO199518065223846.pdf",
+   "medical_reference": "국내 4개 병원 조사(병원명 익명)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e27",
+    "e28"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "TE-A10",
+   "where": "[병원] 건양대병원(대전, 한국)",
+   "what": "기송관 시스템(진단검사의학과·입원실·약제팀·검진센터·외래)",
+   "period": "2021-06 가동 발표~",
+   "status": "불명",
+   "detail": "검체와 입원환자 투약용 의약품을 부서 간 운송. 감염 예방·환자 안전을 이유로 듦. 스테이션 수·공급사·투자비 미공개",
+   "evidence_refs": [
+    "e5"
+   ]
+  },
+  {
+   "item": "TE-A09",
+   "where": "[병원] 일산병원(741병상, 한국)",
+   "what": "Telelift 레일 운반 시스템(약품·검체·의료 물품)",
+   "period": "2000(개원)~, 현대화 진행 중",
+   "status": "운영 중",
+   "detail": "트롤리 73대, 궤도 1,700m, 하루 1,200회 이상(병상당 1.6회). 20년 넘게 운영한 시스템을 Telelift Korea가 전면 현대화 중(공급사 게시)",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "item": "TE-A09",
+   "where": "[병원] 용인동백세브란스병원(755병상, 한국)",
+   "what": "Telelift UniCar 시스템(전 부서 연결)",
+   "period": "불명",
+   "status": "불명",
+   "detail": "공급사 참조 목록 게재. 설치 연도·대수·궤도 길이 미기재",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "item": "TE-A09",
+   "where": "[실험실] CVUA Sigmaringen(독일, 식품 검사)",
+   "what": "Telelift MultiCar 트롤리 5대(식품 시료, 600×400×250mm 용기)",
+   "period": "불명",
+   "status": "불명",
+   "detail": "직원 약 110명, 연결된 두 건물 약 4,600㎡. 반입 구역→실험실 운반 경로 단축",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "item": "TE-A09",
+   "where": "[도서관] 부산도서관 등(한국·UAE·인도네시아·독일·중국·튀르키예)",
+   "what": "Telelift 도서 운반 시스템",
+   "period": "불명",
+   "status": "불명",
+   "detail": "공급사 홈페이지 첫 화면 참조 사례(시스템 세부 미기재)",
+   "evidence_refs": [
+    "e7"
+   ]
+  },
+  {
+   "item": "TE-A09",
+   "where": "[병원] 롄윈강시 제1인민병원 신구 병원(중국)",
+   "what": "궤도 소차 물류 시스템",
+   "period": "2017 기사 시점",
+   "status": "불명",
+   "detail": "스테이션 46개, 빈 차 주차 70칸 이상, 소차 10~15kg, 레일 높이 3m 이상, 방화구획 자동 방화창, 원내 물품 전송 약 80% 처리 주장",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "item": "TE-A09",
+   "where": "[병원] 복단대 부속 중산병원 샤먼병원(중국)",
+   "what": "궤도 소차 약품 배송",
+   "period": "2024 논문 시점",
+   "status": "불명",
+   "detail": "평균 고장률 0.237%, 층별 평균 18±1.7분, 7~10층은 사람이, 12~17층은 궤도 소차가 빠름, 6년 후 비용 역전(병원명은 저자 소속으로 추정)",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "item": "TE-A11",
+   "where": "[병원] 국내 KR병원(600병상, 1995년 조사, 익명)",
+   "what": "덤웨이터(2개 병동당 1대)",
+   "period": "1995 조사 시점",
+   "status": "중단",
+   "detail": "덤웨이터를 설치했으나 사용하지 않음. 급식용 승강기로 오염 린넨·잔반·쓰레기를 함께 운반해 문제로 기록",
+   "evidence_refs": [
+    "e27"
+   ]
+  },
+  {
+   "item": "TE-G05",
+   "where": "[병원] 국내 SJ병원(2,200병상)·KN병원(834병상)·EM병원(544병상)(1995년 조사, 익명)",
+   "what": "수직컨베이어·기송관·자주대차",
+   "period": "1995 조사 시점",
+   "status": "불명",
+   "detail": "SJ: 수직운송설비 24대, 간호근무실마다 수직컨베이어·기송관. KN: 11대 중 수직컨베이어 1·기송관 1·세탁물 슈트 1. EM: 병동마다 자주대차·기송관, 자주대차는 약품 운송. 현재 운영 여부 미확인",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "item": "TE-G05",
+   "where": "[병원] Malcom Randall VA Medical Center(미국 플로리다 Gainesville, 450병상 이상)",
+   "what": "PFlow M Series 토트 리프트 2대(1967년 TrayVeyor 체인 수직 이송 3대 교체)",
+   "period": "1967~(TrayVeyor) / 교체 연도 미기재",
+   "status": "불명",
+   "detail": "지하+5개 층, 각 층 컨베이어로 토트 자동 적재·배출, 100lb, 220fpm. TrayVeyor는 원설계사 폐업·특수 토트 교체 곤란으로 철거, 오염 샤프트 폐쇄",
+   "evidence_refs": [
+    "e29"
+   ]
+  },
+  {
+   "item": "TE-A11",
+   "where": "[병원] Lion's Gate Hospital(캐나다 밴쿠버)",
+   "what": "2층 카트 리프트(위 칸 멸균 물품, 아래 칸 오염 카트)",
+   "period": "불명",
+   "status": "불명",
+   "detail": "한 승강로에서 청결·오염 분리(공급사 후원 기사)",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "item": "TE-A11",
+   "where": "[병원] VA 병원(미국 아칸소 Little Rock)",
+   "what": "자동 카트 이송 장치 달린 덤웨이터",
+   "period": "1980년대 초~",
+   "status": "불명",
+   "detail": "물류·병원 요구 변화로 Matot가 현대화 제안(검색 요약)",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "item": "TE-A11",
+   "where": "[실험실] Halo Building(영국 런던)",
+   "what": "자동 덤웨이터 4대(혈액 검체)",
+   "period": "불명",
+   "status": "불명",
+   "detail": "층과 여러 실험실 사이 혈액 검체 운반",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "item": "TE-A11",
+   "where": "[소매] JD Sports 매장(미국 뉴욕)",
+   "what": "덤웨이터(카운터 높이 적재, 내화 샤프트)",
+   "period": "불명",
+   "status": "불명",
+   "detail": "매장 면적 영향 최소화(공급사 후원 기사)",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "item": "TE-A11",
+   "where": "[식당·학교 급식·식품 공장·창고] 일본 각지 22곳",
+   "what": "아이니치 덤웨이터 ADC·ADF",
+   "period": "불명",
+   "status": "불명",
+   "detail": "카페·이자카야·중식당·빵집 등은 30~60kg 콤팩트형, 학교 급식실 200kg, 창고·식품 공장 500kg",
+   "evidence_refs": [
+    "e20"
+   ]
+  }
+ ],
+ "collection_notes": [
+  "지시문은 'Swisslog TransCar류'를 레일형 소형 운반으로 묶었으나 원자료(B3:e11, E1:e44, E2:e44)에서 TransCar는 바닥을 달리는 잠입·리프트형 AGV로 기록되어 있다. 이번 묶음에서 Swisslog의 레일형 제품은 확인하지 못했다",
+  "기송관 캐리어 적재 상한이 자료마다 다르다: VA 설계 2.27kg(e2), TransLogic 1.09~5.67kg(검색 요약, e6), Air Log·Quirepace 약 5kg(e3, e4), Telelift UniTube 3kg(e24), Easy-Aire 2.72kg(e25), 2008년 기사 15lb(B7:e24), 병원 비교표 최대 2kg(C3:e6)",
+  "Diebold Easy-Aire 10GX 페이지는 관경을 10\"(25.4cm)로 적어 병원 기송관(VA 외경 6\")과 차이가 크다. 원문 표기 그대로 옮겼으며 확인이 필요하다",
+  "중국 궤도 소차 적재 범위가 자료마다 다르다: 10~15kg(국산 일반 30~50kg)(e13), 10~30kg(B7:e35)",
+  "승강기 안전관리법 시행규칙 별표 1은 2023-01-04 생성 PDF에서 확인했다. 현행 개정본에서 소형화물용 엘리베이터 정의(바닥 0.5㎡ 이하·높이 0.6m 이하 제외)가 바뀌었는지는 다시 확인할 만하다. 덤웨이터가 아닌 더 작은 승강 장치(제외 범위)가 어떤 제도를 따르는지는 이번에 찾지 못했다",
+  "1995년 국내 병원 조사(e27, e28)는 당시 국내 병원에 기송관, 수직컨베이어, 자주대차(레일형으로 보임), 리니어모터카, 덤웨이터가 이미 쓰였음을 보여 준다. 해당 병원들의 현재 운영 여부와 철거 여부는 확인하지 못했다(후속 조사 질문 후보)",
+  "Telelift 옛 도메인(telelift-logistic.com)은 telelift-logistics.com으로 301 이동하며, 옛 주소의 일산병원 뉴스 글은 이동 후 블로그 목록으로만 열렸다. 같은 내용은 참조 페이지(e10)에서 확인했다",
+  "Telelift 참조 목록에 국내 병원 2곳(일산병원, 용인동백세브란스병원)과 국내 도서관(부산도서관)이 있다. 병원·도서관 측 자료로 교차 확인은 하지 못했다",
+  "Qimarox MK5 판매 페이지는 기본가를 $9,390과 '$12,869부터'로 서로 다르게 적는다(e30). Kachaka Evo 페이지는 사양 표와 설명문의 치수가 다르다(e35). 레인보우로보틱스 페이지는 센서 표기가 기능 설명과 사양 표에서 다르고, 페이지 안에 사양을 그대로 옮기라는 문구가 있었으나 자료로만 다루었다(e33)",
+  "덤웨이터·카트 리프트는 ASME A17.1(승강기)과 B20.1(컨베이어) 중 어느 쪽을 따르느냐에 따라 내화 바닥 관통·샤프트 요구가 달라진다는 서술이 검색 요약에 있었다(Matot). 국내에서 VRC·수직 컨베이어가 승강기 안전관리법 대상인지 산업안전보건법 컨베이어(D4:e18)인지는 이번에 확인하지 못했다(후속 조사 질문 후보)",
+  "웹 검색 20회 사용(한국어 10, 영어 7, 일본어 2, 중국어 1). 사이트 내부 검색 페이지는 사용하지 않았다(0회). PDF 원문은 WebFetch로 받은 뒤 pdftotext로 텍스트를 뽑아 읽었다(VA 기송관 매뉴얼, VA 카트 리프트 시방, 승강기 법령 별표, 국내 논문 2편, 국내 공개특허)"
+ ]
+}

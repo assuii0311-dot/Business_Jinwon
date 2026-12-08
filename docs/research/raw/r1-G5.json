@@ -1,0 +1,1677 @@
+{
+ "batch": "G5",
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "TE-M05",
+   "summary": "Nam·Park의 리뷰(Ann Lab Med 2025;45(5):472-483)는 국내에서 2024년 115개 기관이 TLA를 운영했다고 적고, 상급종합병원 47곳 중 36곳(77%), 종합병원 331곳 중 58곳(18%), 대형 수탁검사기관·건강검진센터 52곳 중 21곳(40%)으로 나눈다. 국내 공급사 점유율은 Roche 39%, Beckman Coulter 14%, Siemens 13%, Hitachi 13%, A&T 12%, Abbott 7%로 적었다. (분야: 병원 검사실·수탁검사센터)",
+   "figure": "115; 36/47(77%); 58/331(18%); 21/52(40%); Roche 39%",
+   "unit": "기관 수; 점유율 %",
+   "evidence_type": "사실",
+   "source_name": "Annals of Laboratory Medicine(대한진단검사의학회), Nam Y·Park HD 'Revolutionizing Laboratory Practices: Pioneering Trends in Total Laboratory Automation'",
+   "source_type": "학술",
+   "url": "https://synapse.koreamed.org/articles/1516092326",
+   "location": "본문 국내 TLA 현황 부분",
+   "source_date": "2025-04",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "국내 수치의 원 출처는 본문에 표기되지 않음(WebFetch 요약 기준). 같은 논문은 PubMed 40190248로도 검색됨"
+  },
+  {
+   "ref": "e2",
+   "item": "TE-M05",
+   "summary": "같은 리뷰 표 2는 TLA 트랙을 비교한다: Abbott GLP systems Track(단일 캐리어 iCAR 자율 주행, 개방형, 최대 트랙 8,000튜브/h, 3D 트랙), Beckman Coulter Power Express(단일 캐리어 컨베이어 벨트, 1,200튜브/h, RFID 튜브 라우팅), Siemens Aptio(퍽 컨베이어, 3,600튜브/h), Roche CCM(랙 컨베이어, 폐쇄형, 레인당 1,400튜브/h, 수직 트랙), Thermo Fisher TCAutomation(랙 컨베이어, 1,200튜브/h). 냉장 보관 모듈은 5,000~21,000튜브. (분야: 병원 검사실·수탁검사센터)",
+   "figure": "8,000; 1,200; 3,600; 1,400/레인; 1,200",
+   "unit": "튜브/시간(최대 트랙 처리량)",
+   "evidence_type": "사실",
+   "source_name": "Annals of Laboratory Medicine 2025;45(5) 표 2",
+   "source_type": "학술",
+   "url": "https://synapse.koreamed.org/articles/1516092326",
+   "location": "Table 2",
+   "source_date": "2025-04",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "제조사 공개 사양을 논문이 정리한 값"
+  },
+  {
+   "ref": "e3",
+   "item": "TE-M05",
+   "summary": "같은 리뷰는 TLA의 초기 비용(장비·기반 공사)이 크고 유지보수·업그레이드·소모품 비용이 더해지며, 설치에 검사실 공간 리모델링이 흔히 필요하고, 대형 모델은 수동 장비보다 유지보수 부담이 크며, 장비 고장 시 검사실 운영이 크게 흔들린다고 적는다. 표 2에는 Siemens Aptio·Roche CCM의 공기 압축기 소음, 일부 시스템의 검체 상태 확인 불가, 비정형 튜브 처리 어려움, LIS 연동 어려움이 한계로 적혀 있다. (분야: 병원 검사실·수탁검사센터)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "의견",
+   "source_name": "Annals of Laboratory Medicine 2025;45(5)",
+   "source_type": "학술",
+   "url": "https://synapse.koreamed.org/articles/1516092326",
+   "location": "Table 2 한계 열, 본문 Challenges 부분",
+   "source_date": "2025-04",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "한 연구가 검사 공간 45% 감소를 보고했다고 인용"
+  },
+  {
+   "ref": "e4",
+   "item": "TE-M05",
+   "summary": "데일리메디(2026-03-29): 가톨릭관동대 국제성모병원이 2026-03-25 채혈 후 접수·분류·운반·분석·결과 보고까지 자동화한 TLA를 도입했고, 로슈 자동화 솔루션과 임상화학·면역 분석 장비를 하나의 플랫폼으로 연결했으며 자동채혈 장비 GNT9를 4대에서 5대로 늘렸다고 보도. 트랙 길이·처리량은 기사에 없음. (분야: 병원)",
+   "figure": "4→5",
+   "unit": "대(자동채혈 장비)",
+   "evidence_type": "사실",
+   "source_name": "데일리메디",
+   "source_type": "언론",
+   "url": "https://www.dailymedi.com/news/news_view.php?wr_id=935103",
+   "location": "본문",
+   "source_date": "2026-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e5",
+   "item": "TE-M05",
+   "summary": "메디포뉴스(2023-09-19): 건양대병원 진단검사의학과가 검체검사 자동화시스템(TLA)을 2023-09-18 개소식과 함께 본격 운영한다고 보도. 생화학·면역 분석기로 검체가 실시간 운송·검사된다고 적었고 공급사·처리량은 기사에 없음. (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "메디포뉴스",
+   "source_type": "언론",
+   "url": "https://www.medifonews.com/news/article.html?no=182601",
+   "location": "본문",
+   "source_date": "2023-09",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e6",
+   "item": "TE-M05",
+   "summary": "아시아경제 영문판(2025-04-03): 순천향대 천안병원이 7월 7일 개원하는 새 병원(1,000병상, 지하 5층·지상 15층)에 채혈부터 운반·분류·검사·보관·폐기까지 자동화한 cobas Connection Modules(CCM)를 확장 설치하고, 한꺼번에 몰리는 검체의 병목을 막는 Universal Connection Module(UCM2)을 국내 처음 들였다고 밝힘. 검사 후 검체는 트랙에서 자동 냉장 보관. (분야: 병원)",
+   "figure": "1,000",
+   "unit": "병상",
+   "evidence_type": "주장",
+   "source_name": "아시아경제(The Asia Business Daily) 영문판",
+   "source_type": "언론",
+   "url": "https://view.asiae.co.kr/en/article/2025040314510341420",
+   "location": "본문",
+   "source_date": "2025-04",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "'국내 첫 UCM2'는 병원 측 주장. 검색 결과 URL은 www.asiae.co.kr/en/... 에서 view.asiae.co.kr로 리다이렉트"
+  },
+  {
+   "ref": "e7",
+   "item": "TE-M05",
+   "summary": "Beckhoff 적용 사례(2026-11 게시): 미국 샌디에이고 실험실 자동화 회사 Biosero가 2024년부터 자기부상 무버 XPlanar를 써서 워크셀 스테이션 사이에 웰 플레이트·마이크로플레이트를 옮긴다. 무버는 6자유도, 최대 5mm 리프트·360° 회전·5° 기울기, 최고 3m/s이며 모터 타일을 임의 배치할 수 있다고 소개. 고객은 소규모 연구실부터 바이오·제약 생산, 대규모 DNA 검사까지라고 적음. (분야: 제약·바이오 실험실)",
+   "figure": "3; 5; 360; 5",
+   "unit": "m/s; mm 리프트; 도 회전; 도 기울기",
+   "evidence_type": "주장",
+   "source_name": "Beckhoff Automation 'Streamlining smarter labs'",
+   "source_type": "기업 자료",
+   "url": "https://www.beckhoff.com/ar-eg/company/applications-and-references/streamlining-smarter-labs.html",
+   "location": "적용 사례 본문",
+   "source_date": "2026-11",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "무버 수·타일 수·적재 하중은 기사에 없음. 제어는 C6032 IPC·EtherCAT·TwinCAT, 오케스트레이션은 Biosero Green Button Go"
+  },
+  {
+   "ref": "e8",
+   "item": "TE-M05",
+   "summary": "미국 특허 US10352953B2(Roche Diagnostics, 우선일 2015-05-22, 등록 2019-07-16)는 이송면 아래 전자기 액추에이터가 영구자석을 단 검체 용기 캐리어를 검사 스테이션 사이로 움직이고, 제어부가 초기화 때 경로를 미리 계산하고 교통 데이터로 경로를 다시 계산하는 방식을 청구한다. 같은 검색에서 Hall 센서 위치 감지, 바퀴·구동 모터 캐리어 대안을 적은 같은 계열 특허도 보였다. (분야: 병원 검사실·수탁검사센터)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Google Patents US10352953B2",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/US10352953",
+   "location": "서지사항, 청구항 요약",
+   "source_date": "2019-07",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "제품명과의 대응(예: cobas 8100 등)은 확인하지 않음"
+  },
+  {
+   "ref": "e9",
+   "item": "TE-M05",
+   "summary": "界面新闻 전재 动脉网 기사(2022-11-28): 중국에는 2020년 말까지 약 2,000개의 검사 자동화 라인이 있고 해마다 약 300개씩 늘며, 로슈·애보트·베크만·지멘스·히타치가 시장의 약 90%를 차지한다고 함. 국산 업체로 안투생물 Autolas A-1 누적 105세트(2021-12-31), 아휘룽 27개, 마이크 67개 출고, 마인드레이 약 90개 병원 설치(70%가 3급 병원)를 들었다. 2001년 저장대 제1부속병원이 히타치 시스템으로 첫 생화학 라인을 꾸렸다고도 다른 검색 결과에 나옴. (분야: 병원 검사실)",
+   "figure": "약 2,000; 약 300/년; 약 90%; 105",
+   "unit": "라인; 라인/년; 시장 점유율; 세트",
+   "evidence_type": "추정",
+   "source_name": "界面新闻(动脉网 전재) '国产IVD巨头争相布局，流水线的国产替代竞争正在升温'",
+   "source_type": "언론",
+   "url": "https://www.jiemian.com/article/8468104.html",
+   "location": "본문",
+   "source_date": "2022-11",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "'2,000개'는 '相关机构统计'로만 표기. 2001년 첫 라인 내용은 검색 요약(健康界 기사) 기준"
+  },
+  {
+   "ref": "e10",
+   "item": "TE-M05",
+   "summary": "四川 언론(2026-09-10): 서부전구총의원 검사과가 전자동 생화학·면역 검사 라인을 가동했고, 검체가 폐쇄 트랙과 로봇팔로 옮겨지며 시간당 최고 8,000여 항목 검사가 가능하다고(기존 단독 장비 약 1,000여 항목) 보도. 시스템 이름·제조사·트랙 길이는 기사에 없음. (분야: 병원)",
+   "figure": "8,000여",
+   "unit": "검사/시간",
+   "evidence_type": "주장",
+   "source_name": "川报观察(cbgc.scol.com.cn)",
+   "source_type": "언론",
+   "url": "https://cbgc.scol.com.cn/news/7940960",
+   "location": "본문",
+   "source_date": "2026-09",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e11",
+   "item": "CS-15",
+   "summary": "메디포뉴스(2021-06-09): 건양대병원이 공기 압력으로 관로를 따라 검체·의약품을 부서 간 옮기는 기송관(pneumatic tube) 시스템을 구축해 가동했고 진단검사의학과·입원실·약제팀·검진센터·외래에 모두 설치했으며 감염 예방을 도입 이유로 들었다. 스테이션 수·관로 길이·공급사는 기사에 없음. (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "메디포뉴스",
+   "source_type": "언론",
+   "url": "https://www.medifonews.com/news/article.html?no=160896",
+   "location": "본문",
+   "source_date": "2021-06",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "같은 병원은 2023-09 TLA 도입(e5)"
+  },
+  {
+   "ref": "e12",
+   "item": "CS-15",
+   "summary": "Yu 외(Heliyon 2024): 베이징 푸와이병원 응급검사실에서 건강 자원자 30명 검체를 수동 운반, Swisslog 기존 기송관, 단일 튜브 기송관 Tempus600으로 나눠 보낸 결과 용혈 지수와 칼륨·LDH 등 결과는 차이가 없었고(P>0.05), 검사실 밖 이동 시간은 수동 1711.20±77.56초, Swisslog 146.60±1.82초, Tempus600 58.40±1.52초였다. (분야: 병원)",
+   "figure": "1711.20; 146.60; 58.40",
+   "unit": "초(검사실 밖 TAT)",
+   "evidence_type": "사실",
+   "source_name": "Heliyon(Yu J 외) 'Comparison of the speed and quality of innovative and traditional pneumatic tube system transport outside of an emergency laboratory'",
+   "source_type": "학술",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11141344",
+   "location": "Results",
+   "source_date": "2024",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "건강 자원자·소표본 한계를 저자가 적음. 같은 검색에서 sarstedt.com의 Tempus1800 브로슈어 PDF가 나와 Tempus 계열은 Sarstedt 제품으로 보이나 PDF는 404로 열지 못함"
+  },
+  {
+   "ref": "e13",
+   "item": "CS-15",
+   "summary": "김영애(한국의료복지건축학회지 25권 3호, 2019-09)의 300병상 미만 종합병원 검사실 18곳 조사(2018년 6~7월, 진단검사의학재단 등록 344기관 중 68곳 회신)에서 검체 운송 방법은 인편 16곳, 기송관 4곳, 덤웨이터 3곳이었고 자주대차·컨베이어를 쓰는 곳은 없었다. 기송관만 쓰는 2곳은 검사실이 통합 배치된 곳이었다. (분야: 병원)",
+   "figure": "16; 4; 3",
+   "unit": "곳(복수 응답)",
+   "evidence_type": "사실",
+   "source_name": "한국의료복지건축학회지 '종합병원 진단검사의학과 검사실의 시설 현황 조사 - 300병상 미만 병원을 중심으로'",
+   "source_type": "학술",
+   "url": "https://koreascience.kr/article/JAKO201927064637799.pdf",
+   "location": "3장 검체 운송 방법, Table 7",
+   "source_date": "2019-09",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "PDF 내려받아 텍스트 추출로 확인"
+  },
+  {
+   "ref": "e14",
+   "item": "CS-15",
+   "summary": "데일리팜(2025-07-01): 국토교통부 드론 실증 확대 기사에서 대전시는 국군대전병원과 적십자 대전혈액원 사이 15km 구간에서 혈액검체와 의료물자를 드론으로 옮기는 실증을 올해 시작한다고 보도. 기간·횟수·기체·예산은 기사에 없음. (분야: 병원·혈액원)",
+   "figure": "15",
+   "unit": "km",
+   "evidence_type": "사실",
+   "source_name": "데일리팜",
+   "source_type": "언론",
+   "url": "https://www.dailypharm.com/user/news/4486",
+   "location": "본문",
+   "source_date": "2025-07",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "같은 검색에서 쿠키뉴스(kuk202512290019) 결과 요약은 멀티콥터 43회·VTOL 24회 총 67회 비행, 시속 약 50~79km, 차량 약 50분→15분 이내라고 했으나 원문은 403으로 열지 못함. 윌로그(온습도·충격 모니터링)·태경전자 참여는 검색 요약"
+  },
+  {
+   "ref": "e15",
+   "item": "CS-15",
+   "summary": "서플(supple.kr) 기사: 국군대전병원이 국토교통부·항공안전기술원 주관 '2025년 드론실증도시 구축사업'으로 도심 장거리 혈액 배송 실증을 마쳐 차량 약 50분을 15분 이내로 줄였고, KAIST와 검체·혈액 응급 운송용 의무 드론을 연구하며 시험용으로 들였다고 보도. 국내 드론의 핵심 부품 대부분이 중국산이고 비행 제어 소프트웨어가 오픈소스 기반이라는 점을 문제로 들었다. (분야: 병원·혈액원)",
+   "figure": "50→15 이내",
+   "unit": "분",
+   "evidence_type": "주장",
+   "source_name": "서플(supple.kr) '중국산에 먹힌 혈액수송 드론'",
+   "source_type": "언론",
+   "url": "https://supple.kr/news/cmwufchxdu654kwp8gqbxr697",
+   "location": "본문",
+   "source_date": "",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "기사 날짜 미확인(2025-12 이후로 보임). 기사 속 70%는 울릉군보건의료원 혈액 폐기율로 드론과 무관"
+  },
+  {
+   "ref": "e16",
+   "item": "CS-15",
+   "summary": "TechCrunch(2019-07-30): 스위스포스트와 Matternet은 병원 검체를 드론으로 옮기던 중 2019년 1월(GPS 하드웨어 오류로 낙하산 강하)과 5월(낙하산 줄 절단, 유치원생 무리에서 약 150피트 떨어진 곳에 추락) 두 번의 사고 뒤 해당 기종 운항을 모두 중단했다. 기사는 누적 약 3,000회 비행에 실패 2회라고 적었고, 이후 업데이트에서 조사가 끝나 2020년 1월 재개한다고 덧붙였다. 기체+화물 무게 12kg. (분야: 병원)",
+   "figure": "약 3,000; 2; 12",
+   "unit": "회 비행; 회 사고; kg",
+   "evidence_type": "사실",
+   "source_name": "TechCrunch",
+   "source_type": "언론",
+   "url": "https://techcrunch.com/2019/07/30/drone-crash-near-kids-leads-swiss-post-and-matternet-to-suspend-autonomous-deliveries",
+   "location": "본문·업데이트",
+   "source_date": "2019-07",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "같은 검색에서 IEEE Spectrum·swissinfo·Dark Daily도 같은 사고를 보도. 재개를 전한 MobiHealthNews는 403으로 열지 못함. 대상 병원은 검색 요약 기준 취리히대병원·루가노(EOC)"
+  },
+  {
+   "ref": "e17",
+   "item": "CS-15",
+   "summary": "Medical Dialogues(2023-08-09): 인도 AIIMS 리시케시에서 약 55km 떨어진 코트드와르 기지병원으로 혈액 성분 2.5kg을 싣고 가던 드론이 목적지 15~20km 앞 숲에 추락했다. 병원 측은 기술 결함과 악천후(유칼립투스 나무 충돌)를 각각 원인으로 들었다. 도로 3시간 이상 구간을 드론은 1시간에 간다고 했고 기체 최대 적재 8kg, 비행 고도 400ft. (분야: 병원)",
+   "figure": "55; 2.5; 8",
+   "unit": "km; kg(적재); kg(최대 적재)",
+   "evidence_type": "사실",
+   "source_name": "Medical Dialogues",
+   "source_type": "언론",
+   "url": "https://medicaldialogues.in/news/health/hospital-diagnostics/drone-carrying-blood-samples-from-aiims-rishikesh-to-kotdwar-base-hospital-crashes-115552",
+   "location": "본문",
+   "source_date": "2023-08",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "원인 설명이 기관 관계자마다 다름"
+  },
+  {
+   "ref": "e18",
+   "item": "CS-15",
+   "summary": "中国新闻网(2025-12-10): 상하이교통대 의대 부속 런지병원이 상하이 시내 첫 상시 운항 무인기 의료 검체 배송 항로를 열어 3개 원구 사이 검체(주로 혈액 표본)를 옮긴다. 동원→남원 직선 약 14.5km는 지상 약 45분이 무인기 약 23분, 북원→동원 약 4km는 약 19분이 약 8분. 같은 검색의 환구망 기사는 메이퇀 무인기·상하이 전신 등이 기술 지원을 맡았다고 적음. (분야: 병원)",
+   "figure": "14.5; 45→23; 4; 19→8",
+   "unit": "km; 분",
+   "evidence_type": "사실",
+   "source_name": "中国新闻网",
+   "source_type": "언론",
+   "url": "https://www.chinanews.com/sh/2025/12-10/10530899.shtml",
+   "location": "본문",
+   "source_date": "2025-12",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "이전에는 지상 차량이 4개 원구를 매일 왕복했다고 검색 요약에 나옴"
+  },
+  {
+   "ref": "e19",
+   "item": "CS-15",
+   "summary": "환구망 무인기 채널(央广网, 2025-12-10): 런지병원 무인기 항로 첫 비행은 12월 10일 오전 9시경이며, 동원→남원 지상 운송은 편도 약 45분·왕복 약 2시간이 걸려 무인기 23분으로 시효가 약 50% 나아졌다고 보도. 기술 지원은 메이퇀 무인기, 상하이 전신, 吉晨卫生. (분야: 병원)",
+   "figure": "23; 약 50%",
+   "unit": "분; 시효 개선",
+   "evidence_type": "주장",
+   "source_name": "环球网 无人机(央广网 기사)",
+   "source_type": "언론",
+   "url": "https://uav.huanqiu.com/article/4PUmHZJaCXg",
+   "location": "본문",
+   "source_date": "2025-12",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "기체 이름 '仁济001', 기종 미표기"
+  },
+  {
+   "ref": "e20",
+   "item": "CS-15",
+   "summary": "中国新闻网(2026-07-16): 충칭의대 부속 융촨병원은 무인기로 빨리 검사해야 하는 체액 검체를 원구 사이로 옮기며(다안→쉬안화 원구 편도 약 13분, 지상 차량 대비 거의 절반), 2024년 첫 비행 뒤 누적 500회 넘게, 총 4,300km 넘게 비행했다고 보도. 원내에서는 물류 로봇이 검사 검체·약품·일상 물자를 24시간 운반한다고 적음. (분야: 병원)",
+   "figure": "13; 500+; 4,300+",
+   "unit": "분; 회; km",
+   "evidence_type": "주장",
+   "source_name": "中国新闻网",
+   "source_type": "언론",
+   "url": "https://www.chinanews.com.cn/sh/2026/07-16/10660790.shtml",
+   "location": "본문",
+   "source_date": "2026-07",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "같은 검색 요약: 쓰촨대 화시병원 진장 원구 항로 하루 3편 6회 혈액 검체, 산둥 핑인현 인민병원 항로 약 3,000회 운행(원문 미확인)"
+  },
+  {
+   "ref": "e21",
+   "item": "CS-05",
+   "summary": "LOGISTICS TODAY(2025-06-05): 가와사키중공업과 게이오기주쿠대학병원이 2025-04-01부터 실내 배송 로봇 FORRO 2대로 의약품·검체 원내 배송을 24시간 운용한다고 발표. 엘리베이터·보안문과 연동해 최대 200m 경로를 다니며 도입 전 2개월 검증을 했다. (분야: 병원)",
+   "figure": "2; 200; 2",
+   "unit": "대; m(최대 경로); 개월(검증)",
+   "evidence_type": "사실",
+   "source_name": "LOGISTICS TODAY",
+   "source_type": "언론",
+   "url": "https://www.logi-today.com/787596",
+   "location": "본문",
+   "source_date": "2025-06",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "운용 개시 연도는 기사 날짜로 추정. FORRO의 다른 병원 사례(후지타의대, 요코하마시립미나토적십자병원)는 B7:e76, E7 자료에 있음"
+  },
+  {
+   "ref": "e22",
+   "item": "CS-05",
+   "summary": "군마대학 의학부 부속병원 보도자료(2026-06-15): 원내 물품 반송 로봇 'HACOBO'의 운용을 시작해 먼저 중앙진료동 2층 수혈부와 남병동 2층 검사부 사이 검체를 옮긴다. 검체 반송에 쓰던 천장 설치 자주대차가 노후해 유지보수 비용이 과제였던 것이 배경이며, 로봇은 사람·장애물을 감지해 멈추거나 진로를 바꾸고 음악·음성으로 접근을 알리며 엘리베이터 자동 호출·탑승이 된다. 환자 통행이 많은 시간대 안전성을 주행 시험으로 확인했다고 적음. (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "群馬大学 プレスリリース '院内物品搬送用ロボット「HACOBO」の運用を開始します'",
+   "source_type": "기업 자료",
+   "url": "https://www.gunma-u.ac.jp/wp-content/uploads/2026/06/press-HACOBO_R080615.pdf",
+   "location": "2. 背景, 3. 概要",
+   "source_date": "2026-06",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "제조사·대수 미기재. 같은 내용은 LOGISTICS TODAY(logi-today.com/964346, 2026-06-15)도 보도. 출처 유형은 대학병원 보도자료(기관 자료)"
+  },
+  {
+   "ref": "e23",
+   "item": "CS-05",
+   "summary": "LOGISTICS TODAY(2026-03-11): 오사카 경찰병원(오사카시 덴노지구)이 아스트렉로보틱스와 함께 최대 적재 200kg 자율 반송 로봇 'AI-MHOS'의 데모 주행을 16일부터 시작해 약제·검체·멸균물·의료폐기물 반송을 검증한다. 엘리베이터·자동문 연동으로 층을 넘는 주행이 가능하다고 하며 오사카상공회의소 실증 지원 사업의 하나. (분야: 병원)",
+   "figure": "200",
+   "unit": "kg(최대 적재)",
+   "evidence_type": "주장",
+   "source_name": "LOGISTICS TODAY",
+   "source_type": "언론",
+   "url": "https://www.logi-today.com/922525",
+   "location": "본문",
+   "source_date": "2026-03",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "대수·운용 개시일 미기재"
+  },
+  {
+   "ref": "e24",
+   "item": "CS-05",
+   "summary": "격륭회(格隆汇) 신정원 기업 칼럼: 허난성 상추시립병원(편제 병상 1,400, 동·서 2개 원구)에 신정원 물류 로봇 1대와 안내 로봇 1대가 '정식 투입'되어 약제부 약품, 검사과 검체, 수술실 소모품, 의료폐기물, 무균 물자를 옮기고 엘리베이터를 스스로 불러 층을 넘는다고 소개. 기체 폭 55cm 이하, 물류 배송 효율 60% 이상 향상·안내 인건비 30% 절감을 '예상'으로 적었다. (분야: 병원)",
+   "figure": "1,400; 1+1; 55; 60%+; 30%",
+   "unit": "병상; 대; cm 이하; 예상 효율 향상; 예상 비용 절감",
+   "evidence_type": "주장",
+   "source_name": "格隆汇(新正源机器人 기업 칼럼)",
+   "source_type": "기업 자료",
+   "url": "https://m.gelonghui.com/p/4568520",
+   "location": "본문",
+   "source_date": "2026",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "페이지에 '7개월 전'만 표시되어 정확한 날짜 미확인. 신정원의 이리주 우의병원 사례는 E7 자료"
+  },
+  {
+   "ref": "e25",
+   "item": "RS-07",
+   "summary": "신정원(新正源) 기업 칼럼 '병원 배송 로봇이 복도·엘리베이터·병실에서 길을 막고 사람과 부딪히고 시간을 끌지 않을까': 중앙 배차가 실시간으로 경로를 짜고 급한 배송에 다른 로봇이 비키게 하며, 라이다·깊이 카메라·초음파와 범퍼 비상 제동, 보행 속도 정도 제한, 조명·화면·음성 알림으로 의도를 알린다고 설명. 100개 이상 병원 배치, 긴급 병리 검체 20분 이상→약 2분 사례, 간호사 하루 1~2시간 확보를 주장. 사람과 엘리베이터 동승·소음은 다루지 않음. (분야: 병원)",
+   "figure": "100+; 20+→약 2; 1~2",
+   "unit": "병원; 분; 시간/일",
+   "evidence_type": "주장",
+   "source_name": "格隆汇(新正源机器人 기업 칼럼)",
+   "source_type": "기업 자료",
+   "url": "https://m.gelonghui.com/p/3923753",
+   "location": "본문",
+   "source_date": "2026",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "날짜는 '9개월 전'만 표시. 홍보 글로, 독립 검증 수치 아님"
+  },
+  {
+   "ref": "e26",
+   "item": "RS-07",
+   "summary": "AP 기사(NBC News, 2004-07-06): 미국 병원에 자동 배송 로봇이 약 6다스~120대 있고 '도구가 아닌 장난감'으로 여겨져 받아들여지기 어려웠다고 적음. 휴스턴 VA 의료센터(6층·352병상)의 HelpMate 2대는 하루 최대 30회 다니며 영어·스페인어로 말하고, 간호 감독자는 간호 직원이 만족하며 대부분 사람은 그냥 쳐다본다고 했다. TUG는 엘리베이터에서 '비켜 주세요'라고 말하고, 버튼이 눌린(사람이 탄) 엘리베이터나 카트·침대로 무거운 엘리베이터에는 타지 않으며, 엘리베이터를 몇 분 기다리거나 종잇조각을 피해 벽에 붙어 기어가는 모습도 보도됐다. (분야: 병원)",
+   "figure": "약 72~120; 30; 352",
+   "unit": "대(미국 병원); 회/일; 병상",
+   "evidence_type": "사실",
+   "source_name": "NBC News(Associated Press) 'Robots gaining traction in hospitals'",
+   "source_type": "언론",
+   "url": "https://www.nbcnews.com/health/health-news/robots-gaining-traction-hospitals-flna1c9475445",
+   "location": "본문",
+   "source_date": "2004-07",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "검체 운반 관련: California Computer Research의 고정 경로 카트 RoboCart가 주로 검사실 안에서 혈액 검체를 옮긴다고 적음(CS-15). 2000년 버지니아대병원 연구는 사람 운반원 15명을 HelpMate 6대로 바꾸면 연 최대 21만8천 달러 절감으로 추정"
+  },
+  {
+   "ref": "e27",
+   "item": "RS-07",
+   "summary": "Health(London) 2024-12-04 게재 민족지 연구: 핀란드 한 병원 신경과 병동에 원격조종 인간형 돌봄 로봇 Välkky를 들여 간호사 초점집단 3회(2023-05)·면담 9건(2023-08)을 했다. 직원은 처음의 '기술 흥분'이 기능 한계를 알면서 식었고 일부는 일자리 대체를 걱정했다. 환자는 대체로 긍정적이었다. 엘리베이터 이용 때 직원이 문을 잡고 호출하고 깔개를 치웠으며, 와이파이가 끊기면 로봇이 느려지거나 멈춰 재시작이 필요했고 조작자가 로봇 머리의 모터 소리를 들었다고 했다. (분야: 병원)",
+   "figure": "3; 9",
+   "unit": "초점집단; 면담",
+   "evidence_type": "사실",
+   "source_name": "Health (London) 29(4):569-588 'Välkky's voyage on to a hospital ward'",
+   "source_type": "학술",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12235063/",
+   "location": "Findings",
+   "source_date": "2024-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "배송 로봇이 아니라 원격조종 돌봄 로봇. 검색 결과 URL은 www.ncbi.nlm.nih.gov/pmc/... 에서 리다이렉트"
+  },
+  {
+   "ref": "e28",
+   "item": "RS-07",
+   "summary": "Tornbjerg·Kanstrup(Studies in Health Technology and Informatics, 2021): 덴마크 중규모 병원이 2016년 지하에 MiR Hook 100 로봇을 들여 식기 카트를 옮기게 했고, 2020-05 직원 26명(주방 직원 16명) 면담과 관찰을 했다. 좁은 복도에서 로봇은 지정 차로(MiR 표시)를 지키지 못하고 사람·트럭·바닥 물건을 피하다 멈춰 직원이 짜증을 냈고, 주방 직원 16명 중 8명은 로봇을 믿지 못해 로봇 일을 직접 했다. 일부 운반원은 로봇을 끄거나 방에 가두거나 음식을 붓는 방해를 했고, 장애물 앞에서 멈춘 로봇이 배터리가 다 될 때까지 서 있기도 했다. 병원은 시범 운용 없이 설치했다. (분야: 병원)",
+   "figure": "26; 16; 8/16",
+   "unit": "면담; 주방 직원; 직접 수행한 직원",
+   "evidence_type": "사실",
+   "source_name": "Aalborg University 저장소 'How Socio-Technical Factors Can Undermine Expectations of Human-Robot Cooperation in Hospitals' (SHTI 286)",
+   "source_type": "학술",
+   "url": "https://vbn.aau.dk/ws/files/461098840/SHTI_286_SHTI210639.pdf",
+   "location": "3. Methods, 4.1~4.3, 5. Discussion",
+   "source_date": "2021",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "같은 현장의 후속 글은 E3:e1(ACM Interactions 2025, 7단계→28단계). PDF 내려받아 텍스트 추출로 확인"
+  },
+  {
+   "ref": "e29",
+   "item": "RS-07",
+   "summary": "탐페레대 소식(2023-09-25): 탐페레 TAYS 병원에서 Ceterio의 약품 운반 로봇 시험 단계에 2일간 맥락 탐구(물류 인력 관찰·집단 면담, 주변 사람 반응 관찰)를 했다. 직원은 로봇이 어디로 돌지 불확실했지만 기술을 반겼고, 공유 복도의 교통 규칙과 회전·우선권 신호를 더 분명히 하고 고장 시 알려 주기를 원했다. 한 참가자는 더 친근한 디자인을 제안했다. (분야: 병원)",
+   "figure": "2",
+   "unit": "일(맥락 탐구)",
+   "evidence_type": "의견",
+   "source_name": "Tampere University 뉴스 'Navigating future hospital logistics: exploring human-robot interactions at TAYS hospital with Ceterio'",
+   "source_type": "학술",
+   "url": "https://tuni.fi/en/news/navigating-future-hospital-logistics-exploring-human-robot-interactions-tays-hospital-ceterio",
+   "location": "본문",
+   "source_date": "2023-09",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "참가자 수 미기재. 협력사 Tuomi Logistiikka, AI Hub Tampere"
+  },
+  {
+   "ref": "e30",
+   "item": "RS-07",
+   "summary": "Frontiers in Robotics and AI(2025-11-03, 미쓰비시전기 선진기술개발센터): 오키나와 실증 숙박시설(Tap Hospitality Lab Okinawa)에서 YUNJI GOGO 배송 로봇(높이 0.98m)과 엘리베이터에 함께 타는 실험을 31명(평균 41.0세)에게 했다. 엘리베이터 문 옆 스피커 음성 안내는 엘리베이터·로봇에 대한 호감·지능·안전 인상 6개 척도 모두에 유의한 효과가 있고 체감 대기 시간을 줄였으나, 조명은 인상에 효과가 없고 체감 대기를 늘렸다. 빨간 불은 탑승 망설임이 가장 컸다(16명이 분명한 부정 반응). (분야: 호텔)",
+   "figure": "31; 42.5",
+   "unit": "명; 초(문 닫힘까지 평균)",
+   "evidence_type": "사실",
+   "source_name": "Frontiers in Robotics and AI 12 'Human-facility interaction improving people's understanding of service robots and elevators'",
+   "source_type": "학술",
+   "url": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1681187/full",
+   "location": "Experiment A·B Results",
+   "source_date": "2025-11",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "불안·불편을 직접 재지는 않았다고 WebFetch 요약. 소표본·1개 시설 한계를 저자가 적음"
+  },
+  {
+   "ref": "e31",
+   "item": "RS-07",
+   "summary": "IEEE RA-L 2026 승인 논문(서강대, 'Hey, Robot! Don't Cut in Line'): 국내 상용 배송 로봇 뉴비(56×67cm, 높이 69cm, 0.8m/s로 설정)를 연구자가 조종해 엘리베이터 문 앞에서 우연히 함께 있는 사람(InCop)과 마주치는 상황을 30명(피험자 내 설계)에게 보였다. 양보·새치기·선착순을 비교한 결과 이해관계자 종류와 관계없이 양보와 선착순이 더 받아들여지고 사교적이라고 평가됐고, 점심·저녁 피크에 사람들이 엘리베이터 줄을 서는 상황에서 로봇이 추가 긴장을 만든다고 적었다. (분야: 건물 배송·라스트마일)",
+   "figure": "30; 0.8",
+   "unit": "명; m/s",
+   "evidence_type": "사실",
+   "source_name": "IEEE Robotics and Automation Letters 저자 원고(DOI 10.1109/LRA.2026.3686647)",
+   "source_type": "학술",
+   "url": "https://08k26ny.github.io/nayoung/RA_L.pdf",
+   "location": "Abstract, I. Introduction, III. Participants·Delivery Robot",
+   "source_date": "2026-04",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "저자 공개 사본 PDF를 내려받아 텍스트 추출로 확인. 실제 건물 현장 관찰이 아닌 실험"
+  },
+  {
+   "ref": "e32",
+   "item": "RS-07",
+   "summary": "서정운·한종헌(디지털산업정보학회 논문지 20권 3호, 2024-09): 서빙로봇 서비스를 이용한 소비자 300명 온라인 설문(불성실 13명 제외)을 수정 IPA로 분석한 결과 서빙로봇에 대한 관심은 높지만 서비스는 아직 만족스럽지 않은 수준이고, 50·60대가 20·30대보다 관심이 높았다. (분야: 외식)",
+   "figure": "300",
+   "unit": "명(응답)",
+   "evidence_type": "사실",
+   "source_name": "디지털산업정보학회 논문지 '수정된 IPA 분석을 이용한 서빙로봇 선택속성 연구'",
+   "source_type": "학술",
+   "url": "https://koreascience.kr/article/JAKO202429145963379.pdf",
+   "location": "Abstract",
+   "source_date": "2024-09",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "고객 관점 연구. 종업원 관점 KCI 실증 논문은 이 검색에서 찾지 못함"
+  },
+  {
+   "ref": "e33",
+   "item": "RS-07",
+   "summary": "검색 결과 요약: 한국노동연구원 「노동리뷰」 2026년 2월호(251호) 글은 외식업 사업주·서비스 종사원·로봇 제작사 관계자 면접으로 서비스 로봇 도입 이유와 도입 후 노동과정 변화를 다루고, 도입 목적을 인력 대체와 업무 보조로 나눈다. 원자료는 2024년 한국노동연구원 보고서 「음식업 서비스 로봇 도입이 직무와 작업장 안전에 미치는 영향」. (분야: 외식)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "한국노동연구원 노동리뷰 251호(2026-02)",
+   "source_type": "학술",
+   "url": "https://repository.kli.re.kr/bitstream/2021.oak/11963/2/%EB%85%B8%EB%8F%99%EB%A6%AC%EB%B7%B0_no.251_2026.2_2.pdf",
+   "location": "",
+   "source_date": "2026-02",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "원문 PDF는 403으로 열지 못함. 공공 연구기관 간행물"
+  },
+  {
+   "ref": "e34",
+   "item": "RS-07",
+   "summary": "한정혜 외(서비스연구 14권 1호, 2024-03-31) 초록: 대학생 실험 참가자는 서빙로봇의 실수보다 다른 고객의 실수로 인한 서비스 실패를 더 불편하게 느꼈고, 직업윤리적 공감 모듈 유무에 따라 로봇 호감도는 차이가 없었으나 안전성 평가는 유의하게 달랐다. (분야: 외식)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "서비스연구 '푸드테크 서빙로봇의 서비스 실패에 대한 직업윤리적 대응에 대한 고객 평가 분석'",
+   "source_type": "학술",
+   "url": "https://koreascience.kr/article/JAKO202411774760484.page?lang=ko",
+   "location": "초록",
+   "source_date": "2024-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "표본 수는 페이지에 없음. 고객 관점"
+  },
+  {
+   "ref": "e35",
+   "item": "TE-M05",
+   "summary": "히타치 한국 보도자료(2026-02-23): 씨젠의료재단(1990년 설립, 전국 5개 검사센터)이 히타치하이테크 전처리 장비 LABOSPECT TS 6세트와 자동 분석기 LABOSPECT 008α 6세트, 타사 분석기를 묶은 통합 레이아웃 워크플로 자동화 시스템을 2025-10-08부터 본격 가동했다. 2017년 핵심 검사실 자동화를 들였으나 검체 수가 급격히 늘어 증설했다고 하며 '아시아 최대급'이라고 표현. 처리량 수치는 없음. (분야: 수탁검사센터)",
+   "figure": "6+6",
+   "unit": "세트(전처리+분석기)",
+   "evidence_type": "주장",
+   "source_name": "Hitachi 한국 보도자료",
+   "source_type": "기업 자료",
+   "url": "https://www.hitachi.com/ko-kr/press/20260223/",
+   "location": "본문",
+   "source_date": "2026-02",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "같은 내용 PDF(hitachi.com/content/dam/hitachi/kr/ko_kr/press/media/20260223.pdf)도 검색됨"
+  },
+  {
+   "ref": "e36",
+   "item": "TE-M05",
+   "summary": "코메디닷컴(2012-11-05): 한국로슈진단과 네오딘의학연구소가 대용량 검체 전처리 자동화 시스템 TTA(Task Target Automation)와 대용량 면역검사 장비 MODULAR를 구축하고 2012-11-02 가동 기념식을 했다. 네오딘의 검체 수가 2배 가까이 늘어난 것이 계기라고 보도. (분야: 수탁검사센터)",
+   "figure": "약 2배",
+   "unit": "검체 수 증가",
+   "evidence_type": "사실",
+   "source_name": "코메디닷컴",
+   "source_type": "언론",
+   "url": "https://kormedi.com/1204947/",
+   "location": "본문",
+   "source_date": "2012-11",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e37",
+   "item": "CS-15",
+   "summary": "환구망 무인기 채널(2025-12 중순): 산둥 핑인현 인민병원 부녀아동 원구→본원 옥상 직선 약 6km 항로(산둥성 첫 의료 검체 무인기 항로)는 지상 40여 분(정체 시 1시간 가까이)을 10여 분으로 줄였고, 글 시점까지 약 3,000회 안전 운항했다. 운영은 지난 저공경제발전집단, 화물칸 2~8℃ 항온, 장애물 회피·충돌 방지 센서·비상 낙하산, 베이더우+GPS. (분야: 병원)",
+   "figure": "6; 40여→10여; 약 3,000; 2~8",
+   "unit": "km; 분; 회; ℃",
+   "evidence_type": "주장",
+   "source_name": "环球网 无人机(中国网 기사 인용)",
+   "source_type": "언론",
+   "url": "https://uav.huanqiu.com/article/4PZl9LQEP94",
+   "location": "본문",
+   "source_date": "2025-12",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "기종 미표기"
+  },
+  {
+   "ref": "e38",
+   "item": "CS-15",
+   "summary": "환구망 무인기 채널(2025-11 전후, 과기일보 연결): 쓰촨 더양시 인민병원이 시내 구 원구와 징후 원구 사이에 검사 검체·긴급 약품용 공중 물류 통로를 만들어, 막히지 않을 때 차로 약 15분 거리를 무인기 8분에 옮긴다고 보도. 운영사·기종·운항 횟수는 없음. (분야: 병원)",
+   "figure": "15→8",
+   "unit": "분",
+   "evidence_type": "주장",
+   "source_name": "环球网 无人机",
+   "source_type": "언론",
+   "url": "https://uav.huanqiu.com/article/4P0xCAaREyu",
+   "location": "본문",
+   "source_date": "2025-11",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "게시일은 페이지 타임스탬프로 추정"
+  },
+  {
+   "ref": "e39",
+   "item": "CS-05",
+   "summary": "일본 후생노동과학연구 令和6년도 분담연구보고서 'ICT·로봇 도입·운용 비용과 효과 측정 조사: 12개 병원 인터뷰'는 전자 문진·음성 입력·RPA·RFID·반송 로봇·피킹 로봇 등 13개 기술의 도입 상황을 물었고, 반송 로봇을 도입한 병원은 12곳 중 없었으며 피킹 로봇은 1곳(F 병원 약제부)만 도입했다고 적었다. (분야: 병원)",
+   "figure": "0/12; 1/12",
+   "unit": "병원(반송 로봇; 피킹 로봇)",
+   "evidence_type": "사실",
+   "source_name": "厚生労働科学研究成果データベース 令和6年度分担研究報告書(202403010A-buntan1)",
+   "source_type": "공공·법령",
+   "url": "https://mhlw-grants.niph.go.jp/system/files/report_pdf/202403010A-buntan1.pdf",
+   "location": "연구요지, 결과 본문(⑥搬送ロボット)",
+   "source_date": "2025",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "같은 연구 사업의 令和7년도 보고서(반송 로봇 사례 A~C 병원)는 D8:e32·e33. PDF 내려받아 텍스트 추출로 확인"
+  },
+  {
+   "ref": "e40",
+   "item": "CS-05",
+   "summary": "검색 결과 요약: 지케이의대 가시와병원의 반송 로봇 1년 운용 실적을 다룬 기업 보도자료(PR TIMES, 닛칸공업신문 게재)가 있고, 검체·약제 반송을 로봇이 맡아 의사·간호사가 환자를 대할 시간을 확보한다고 적었다. 제조사·대수·수치는 확인하지 못함. (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "日刊工業新聞 企業リリース(PR TIMES)",
+   "source_type": "기업 자료",
+   "url": "https://www.nikkan.co.jp/releases/view/221980",
+   "location": "",
+   "source_date": "",
+   "lang": "ja",
+   "source_check": "검색 요약",
+   "note": "원문은 404로 열지 못함"
+  },
+  {
+   "ref": "e41",
+   "item": "RS-07",
+   "summary": "NIOSH 안전연구부 소속 연구의 체계적 문헌고찰(IISE Transactions on Occupational Ergonomics and Human Factors 12(1-2):6-27, 2024): 산업 환경에 적용되는 자율이동로봇과의 상호작용에서 안전 지각·신뢰를 다룬 논문 50편을 보니 거의 모든 실험이 통제된 실험실에서 이뤄졌고, 27종 로봇 중 상용 산업용 이동로봇은 2편뿐이었다. 행동 측정 70%, 생리 측정 8%, 가장 흔한 행동 측정은 사람-로봇 간 거리였다. 현장 연구·다수 로봇 연구 부족을 공백으로 들었다. (분야: 산업·창고)",
+   "figure": "50; 27; 2; 70%; 8%",
+   "unit": "편; 종; 편; 비율",
+   "evidence_type": "사실",
+   "source_name": "CDC Stacks(NIOSH) 'A Literature Review on Safety Perception and Trust During Human-Robot Interaction with Autonomous Mobile Robots That Apply to Industrial Environments'",
+   "source_type": "학술",
+   "url": "https://stacks.cdc.gov/view/cdc/207662",
+   "location": "초록",
+   "source_date": "2024",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e42",
+   "item": "RS-07",
+   "summary": "NIOSH 연구(Applied Ergonomics 135:104747, 2026): 모의 적재·하역 작업에서 AMR 선반 높이·이동 속도·궤적을 바꿔 지각된 안전, 정신 부하, 로봇 신뢰, 근접 행동, 작업 수행을 측정했고, AMR 속도와 궤적이 작업 결과에 가장 큰 영향을 주고 선반 높이에 따른 차이는 작았다고 요약. (분야: 산업·창고)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "CDC Stacks(NIOSH) 'Perceived Safety During Human-Robot Interaction with an Autonomous Mobile Robot'",
+   "source_type": "학술",
+   "url": "https://stacks.cdc.gov/view/cdc/257866",
+   "location": "초록",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "참가자 수는 초록 페이지에 없음"
+  },
+  {
+   "ref": "e43",
+   "item": "RS-07",
+   "summary": "Business Insider(Yahoo 캐나다 전재, 2022-10-19 갱신): 2022년 Harvard Business Review의 창고 노동자 77명 조사에서 노동자들은 창고 자동화를 부정보다 약간 더 긍정적으로 보았고, 일자리 상실과 기술 오작동 대응을 걱정하면서도 로봇이 일을 더 안전하고 생산적으로 만들 수 있다고 기대했다. 같은 기사는 부분 자동화된 아마존 창고의 부상률이 자동화와 함께 올랐다는 보도도 전했다. (분야: 창고)",
+   "figure": "77",
+   "unit": "명",
+   "evidence_type": "사실",
+   "source_name": "Business Insider(Yahoo News Canada 전재)",
+   "source_type": "언론",
+   "url": "https://ca.news.yahoo.com/warehouse-giants-amazon-others-desperate-130501353.html",
+   "location": "본문",
+   "source_date": "2022-10",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "HBR 원 조사는 확인하지 않은 2차 인용"
+  },
+  {
+   "ref": "e44",
+   "item": "RS-07",
+   "summary": "검색 결과 요약: 하셀트대(벨기에) 학술 세미나 초록 'From Implementation to Acceptance: Blue-Collar Perspectives on AMRs in Warehouse Operations'는 창고 2곳에서 반구조화 면담 20건을 했고, 기술 도입이나 시험 단계에서의 부정적 경험이 회의나 완전한 거부로 이어질 수 있으며 안전을 보장하고 보여 주는 것이 노동자 신뢰를 (다시) 얻는 첫걸음이라는 예비 결과를 적었다. (분야: 창고)",
+   "figure": "2; 20",
+   "unit": "창고; 면담",
+   "evidence_type": "의견",
+   "source_name": "Hasselt University document server(CEMS Research Seminar 초록)",
+   "source_type": "학술",
+   "url": "https://documentserver.uhasselt.be/bitstream/1942/48393/1/Abstract_CEMS%20Research%20Seminar%20SCML.docx",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "원문은 503으로 열지 못함. 분석 진행 중인 예비 결과"
+  }
+ ],
+ "not_found": [
+  {
+   "item": "TE-M05",
+   "queries": [
+    "진단검사의학과 검체 전자동화 TLA 트랙 도입 병원",
+    "第三方医学检验实验室 全自动流水线 样本 轨道 传输 投入使用",
+    "수탁검사기관 의료재단 검체 자동화 라인 분류 로봇 하루 검체 처리 도입"
+   ],
+   "note": "TLA 가격(구매가·리스료)과 설치 리드타임 미발견. 중국 제3자 검사기관(수탁) 개별 투입 사례는 이 검색에서 미발견(일반 기사만). 일본어 검색은 예산 소진으로 미실행"
+  },
+  {
+   "item": "TE-M05",
+   "queries": [
+    "lab automation sample transport track magnetic planar motor biotech pharmaceutical laboratory tubes carriers"
+   ],
+   "note": "병원 밖(제약·바이오) 쪽은 Biosero·Beckhoff 1건과 Roche 특허만 확인. 제약사 QC 실험실의 튜브 이송 트랙 구체 사례(사이트명·규모)는 미발견"
+  },
+  {
+   "item": "CS-15",
+   "queries": [
+    "병원 기송관 에어슈터 검체 이송 시스템 설치 교체"
+   ],
+   "note": "국내 기송관 공급·시공 업체명, 설치·교체 비용, 고장·중단 사례 미발견"
+  },
+  {
+   "item": "CS-05",
+   "queries": [
+    "医院 物流机器人 闲置 使用率低 护士 吐槽 电梯 等待",
+    "医院 智能物流机器人 正式投入使用 标本 药品 配送 乘梯 台 2026"
+   ],
+   "note": "중국 병원 물류 로봇의 유휴·중단 사례(반대 방향 사례)는 미발견, 결과 대부분이 제조사 홍보 글"
+  },
+  {
+   "item": "RS-07",
+   "queries": [
+    "병원 자율주행 배송로봇 간호사 인식 경험 연구 논문"
+   ],
+   "note": "국내 간호사·직원의 배송 로봇 인식·수용성 실증 논문은 이 검색에서 미발견(원자료 D5:e40 Lee 2022 병동 서비스 로봇 설문, 2026 SAGE 약제 배송 로봇 연구는 이미 있음)"
+  },
+  {
+   "item": "RS-07",
+   "queries": [
+    "서빙로봇 도입 외식업 종업원 인식 직무 연구 논문 KCI"
+   ],
+   "note": "외식업 종업원 관점의 KCI 실증 논문 미발견(고객 관점 논문만). 한국노동연구원 노동리뷰 원문은 403"
+  },
+  {
+   "item": "RS-07",
+   "queries": [
+    "배송로봇 엘리베이터 사람과 동승 불편 민원 입주민 반응"
+   ],
+   "note": "아파트·건물에서 로봇과 사람의 엘리베이터 동승 민원 기사 미발견(택배기사-입주민 승강기 갈등 기사만 나옴)"
+  },
+  {
+   "item": "RS-07",
+   "queries": [
+    "搬送ロボット 病院 導入 職員 アンケート 結果 看護師 評価 課題 すれ違い"
+   ],
+   "note": "일본 병원 반송 로봇의 직원 설문 결과·통로 엇갈림 문제를 보고한 자료 미발견(가나가와현 핸드북은 원자료에 이미 있음, 설문 항목만 확인)"
+  },
+  {
+   "item": "RS-07",
+   "queries": [
+    "study people sharing elevator with delivery robot passengers comfort behavior field observation",
+    "qualitative study hospital staff experiences autonomous delivery robots corridors obstruction workarounds acceptance interviews"
+   ],
+   "note": "실제 병원 엘리베이터에서 사람-로봇 동승을 현장 관찰한 연구는 미발견(호텔 실험·실험실 연구만). 소음 불만을 직접 다룬 병원 연구도 미발견"
+  }
+ ],
+ "tech_cards": [
+  {
+   "item": "TE-M05",
+   "기능": "진단검사실·수탁검사센터·제약·바이오 실험실 안에서 검체 튜브(또는 웰 플레이트)를 접수·분류·원심분리·마개 열기·분석기·냉장 보관 모듈 사이로 자동 이송하는 트랙(검사실 전자동화, TLA). 검사실 밖(병동·채혈실→검사실) 이송은 기송관·자율주행 로봇·드론이 맡는다(CS-15)(e1, e2, e12)",
+   "작동 원리": "(1) 랙 컨베이어: 여러 튜브를 담은 랙을 벨트로 이동(Roche CCM, Thermo TCAutomation), (2) 단일 캐리어(퍽) 컨베이어: 튜브 1개씩 퍽에 꽂아 벨트로 이동, RFID 라우팅(Beckman Power Express, Siemens Aptio), (3) 자율 주행 단일 캐리어(Abbott GLP iCAR), (4) 자기 이송면: 이송면 아래 전자기 액추에이터가 영구자석 캐리어를 움직이고 Hall 센서로 위치 감지, 제어부가 경로를 계산(Roche 특허 US10352953B2), (5) 자기부상 평면 무버(Beckhoff XPlanar, 6자유도)로 실험실 워크셀 간 플레이트 이송(e2, e7, e8)",
+   "대표 제품·공급사": "Roche(cobas Connection Modules·UCM2·TTA), Abbott(GLP systems Track), Beckman Coulter(Power Express), Siemens Healthineers(Aptio), Thermo Fisher(TCAutomation), Hitachi High-Tech(LABOSPECT TS), A&T, Inpeco(GC녹십자의료재단 래비노 트랙 구성사 중 하나, F3:e6), 중국 迈瑞·安图·亚辉龙·迈克 등. 실험실 자동화: Beckhoff XPlanar + Biosero(e1, e2, e7, e9, e35)",
+   "용량·처리량": "최대 트랙 처리량(튜브/시간): Abbott GLP 8,000, Siemens Aptio 3,600, Roche CCM 레인당 1,400, Beckman Power Express 1,200, Thermo TCAutomation 1,200. 냉장 저장 모듈 5,000~21,000튜브(e2). GC녹십자의료재단 HVS 최대 61만 개 검체 보관(F3:e6). 중국 서부전구총의원 라인 시간당 8,000여 항목(e10). XPlanar 무버 최고 3m/s(e7)",
+   "크기·설치 조건": "설치에 검사실 공간 리모델링이 흔히 필요, 한 연구는 검사 공간 45% 감소 보고(e3). 2층 수직 통합 사례(GC녹십자, F3:e6), Roche CCM 수직 트랙(e2). 국내 300병상 미만 종합병원 검사실 18곳은 인편 중심(기송관 4곳, 덤웨이터 3곳)이고 자주대차·컨베이어는 없었음(e13)",
+   "다룰 수 있는 품목": "채혈 튜브(혈청·혈장·전혈), 마이크로플레이트·웰 플레이트(실험실 자동화). 비정형·특수 튜브는 처리 어려움(e3, e7)",
+   "적용 사례": "[병원 검사실] 국내 2024년 상급종합 36/47(77%)·종합병원 58/331(18%) TLA 운영(e1), 국제성모병원 Roche TLA(2026-03, e4), 건양대병원(2023-09, e5), 순천향대 천안병원 CCM+UCM2(2025, e6), 고려대 안산병원(F3:e5), 중국 약 2,000개 라인(2020년 말, e9), 서부전구총의원(2026-09, e10) / [수탁검사센터] 국내 대형 수탁기관·검진센터 21/52(40%)(e1), 씨젠의료재단 LABOSPECT 6+6세트(2025-10, e35), 네오딘의학연구소 Roche TTA(2012, e36), GC녹십자의료재단 래비노 트랙(2025-07, F3:e6) / [제약·바이오 실험실] Biosero 워크셀의 XPlanar 플레이트 이송(2024~, e7)",
+   "연동 방식": "LIS(검사정보시스템) 연동, 타사 분석기 연결 가능 여부가 시스템마다 다름(개방형 Abbott·Beckman·Siemens·Thermo, 폐쇄형 Roche CCM)(e2, e3). 실험실 자동화는 EtherCAT·TwinCAT 제어와 Green Button Go 오케스트레이션(e7)",
+   "안전·인증": "",
+   "위생": "검사 후 검체를 트랙에서 자동 냉장 보관·폐기(e6)",
+   "유지보수": "대형 TLA는 수동 장비보다 유지보수 부담이 크고, 장비 고장 시 검사실 운영이 크게 흔들림(e3)",
+   "가격": "초기 비용(장비·기반 공사)이 크다고만 서술, 금액 미확인(e3). 중국 기사도 외산 라인이 '가격이 높다'고만 적음(e9)",
+   "리드타임": "",
+   "알려진 문제": "Siemens Aptio·Roche CCM 공기 압축기 소음, 일부 시스템 검체 상태 확인 불가, 폐쇄형은 자유 라우팅 불가·전처리 모듈 2개 제한, 비정형 튜브 처리와 LIS 연동 어려움(e2, e3). 중국은 외산 5개사가 약 90% 점유, 대부분 라인이 폐쇄형이라 서로 호환되지 않는다는 지적(e9)",
+   "evidence_refs": [
+    "e1",
+    "e2",
+    "e3",
+    "e4",
+    "e5",
+    "e6",
+    "e7",
+    "e8",
+    "e9",
+    "e10",
+    "e13",
+    "e35",
+    "e36",
+    "F3:e5",
+    "F3:e6"
+   ]
+  }
+ ],
+ "players": [
+  {
+   "name": "Roche Diagnostics(한국로슈진단 포함)",
+   "country": "CH",
+   "category": "PC14",
+   "product": "cobas Connection Modules(CCM), UCM2, TTA, 자기 이송면 특허",
+   "url": "https://synapse.koreamed.org/articles/1516092326",
+   "medical_reference": "국제성모병원(2026-03~), 순천향대 천안병원(2025~), 네오딘의학연구소(2012~); 국내 TLA 점유율 39%(2024)",
+   "api": "",
+   "note": "CCM은 랙 컨베이어 폐쇄형(Ann Lab Med 표 2)",
+   "evidence_refs": [
+    "e1",
+    "e2",
+    "e4",
+    "e6",
+    "e8",
+    "e36"
+   ]
+  },
+  {
+   "name": "Abbott",
+   "country": "US",
+   "category": "PC14",
+   "product": "GLP systems Track(자율 주행 단일 캐리어, 3D 트랙)",
+   "url": "https://synapse.koreamed.org/articles/1516092326",
+   "medical_reference": "국내 점유율 7%(2024)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e1",
+    "e2"
+   ]
+  },
+  {
+   "name": "Beckman Coulter",
+   "country": "US",
+   "category": "PC14",
+   "product": "Power Express(단일 캐리어 컨베이어, RFID 튜브 라우팅)",
+   "url": "https://synapse.koreamed.org/articles/1516092326",
+   "medical_reference": "국내 점유율 14%(2024)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e1",
+    "e2"
+   ]
+  },
+  {
+   "name": "Siemens Healthineers",
+   "country": "DE",
+   "category": "PC14",
+   "product": "Aptio Automation(퍽 컨베이어)",
+   "url": "https://synapse.koreamed.org/articles/1516092326",
+   "medical_reference": "국내 점유율 13%(2024)",
+   "api": "",
+   "note": "공기 압축기 소음이 한계로 적힘",
+   "evidence_refs": [
+    "e1",
+    "e2"
+   ]
+  },
+  {
+   "name": "Thermo Fisher Scientific",
+   "country": "US",
+   "category": "PC14",
+   "product": "TCAutomation(랙 컨베이어, RFID 캐리어)",
+   "url": "https://synapse.koreamed.org/articles/1516092326",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e2"
+   ]
+  },
+  {
+   "name": "Hitachi High-Tech",
+   "country": "JP",
+   "category": "PC14",
+   "product": "LABOSPECT TS(전처리), LABOSPECT 008α(분석기)",
+   "url": "https://www.hitachi.com/ko-kr/press/20260223/",
+   "medical_reference": "씨젠의료재단(2017~, 2025-10 증설); 국내 TLA 점유율 13%(2024); 중국 첫 생화학 라인(2001, 저장대 제1부속병원, 검색 요약)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e1",
+    "e9",
+    "e35"
+   ]
+  },
+  {
+   "name": "A&T Corporation",
+   "country": "JP",
+   "category": "PC14",
+   "product": "검체 검사 자동화 시스템",
+   "url": "https://synapse.koreamed.org/articles/1516092326",
+   "medical_reference": "국내 TLA 점유율 12%(2024)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e1"
+   ]
+  },
+  {
+   "name": "迈瑞医疗(Mindray)",
+   "country": "CN",
+   "category": "PC14",
+   "product": "迈瑞智检 검사 자동화 라인",
+   "url": "https://www.jiemian.com/article/8468104.html",
+   "medical_reference": "약 90개 병원 설치, 70%가 3급 병원(2022-06)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "name": "安图生物(Autobio)",
+   "country": "CN",
+   "category": "PC14",
+   "product": "Autolas A-1 Series 검사 자동화 라인",
+   "url": "https://www.jiemian.com/article/8468104.html",
+   "medical_reference": "누적 105세트(2021-12-31)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "name": "亚辉龙(YHLO)",
+   "country": "CN",
+   "category": "PC14",
+   "product": "검사 자동화 라인",
+   "url": "https://www.jiemian.com/article/8468104.html",
+   "medical_reference": "누적 27개 라인",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "name": "迈克生物(Maccura)",
+   "country": "CN",
+   "category": "PC14",
+   "product": "혈액·생화학면역 라인",
+   "url": "https://www.jiemian.com/article/8468104.html",
+   "medical_reference": "보고기간 67개 라인 출고",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "name": "Beckhoff Automation",
+   "country": "DE",
+   "category": "PC14",
+   "product": "XPlanar 자기부상 평면 이송 시스템",
+   "url": "https://www.beckhoff.com/ar-eg/company/applications-and-references/streamlining-smarter-labs.html",
+   "medical_reference": "",
+   "api": "EtherCAT, TwinCAT",
+   "note": "실험실 자동화(Biosero) 적용",
+   "evidence_refs": [
+    "e7"
+   ]
+  },
+  {
+   "name": "Biosero",
+   "country": "US",
+   "category": "PC20",
+   "product": "실험실 자동화 워크셀, Green Button Go 오케스트레이션 소프트웨어",
+   "url": "https://www.beckhoff.com/ar-eg/company/applications-and-references/streamlining-smarter-labs.html",
+   "medical_reference": "",
+   "api": "Green Button Go",
+   "note": "제약·바이오·DNA 검사 고객",
+   "evidence_refs": [
+    "e7"
+   ]
+  },
+  {
+   "name": "Sarstedt",
+   "country": "DE",
+   "category": "PC14",
+   "product": "Tempus600/Tempus1800 단일 튜브 기송관",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11141344",
+   "medical_reference": "베이징 푸와이병원 비교 연구(2024)",
+   "api": "",
+   "note": "sarstedt.com 브로슈어 파일명(Tempus1800)이 검색 결과에 나옴. PDF는 404로 열지 못함",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "Swisslog Healthcare",
+   "country": "CH",
+   "category": "PC14",
+   "product": "TransLogic 기송관",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11141344",
+   "medical_reference": "베이징 푸와이병원 응급검사실(비교 연구 2024)",
+   "api": "",
+   "note": "원자료 B7 등에 이미 있음",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "국토교통부·항공안전기술원(드론실증도시 구축사업)",
+   "country": "KR",
+   "category": "PC24",
+   "product": "2025년 드론실증도시 구축사업",
+   "url": "https://supple.kr/news/cmwufchxdu654kwp8gqbxr697",
+   "medical_reference": "국군대전병원 혈액·검체 드론 실증(2025)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e14",
+    "e15"
+   ]
+  },
+  {
+   "name": "윌로그",
+   "country": "KR",
+   "category": "PC25",
+   "product": "온습도·충격 실시간 모니터링 플랫폼",
+   "url": "https://www.dailypharm.com/user/news/4486",
+   "medical_reference": "대전 의료용 드론배송 실증 참여(검색 요약)",
+   "api": "",
+   "note": "검색 요약 기준(byline.network 기사 제목)",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "태경전자",
+   "country": "KR",
+   "category": "PC26",
+   "product": "드론 실증 참여",
+   "url": "https://www.dailypharm.com/user/news/4486",
+   "medical_reference": "국군대전병원 드론 실증 공동 참여(검색 요약)",
+   "api": "",
+   "note": "검색 요약 기준",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "KAIST",
+   "country": "KR",
+   "category": "PC22",
+   "product": "검체·혈액 응급 운송용 의무 드론 연구",
+   "url": "https://supple.kr/news/cmwufchxdu654kwp8gqbxr697",
+   "medical_reference": "국군대전병원과 공동 연구",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "name": "Matternet",
+   "country": "US",
+   "category": "PC26",
+   "product": "의료 검체 운반 드론",
+   "url": "https://techcrunch.com/2019/07/30/drone-crash-near-kids-leads-swiss-post-and-matternet-to-suspend-autonomous-deliveries",
+   "medical_reference": "스위스 병원(취리히·루가노) 검체 운송, 2019 중단 후 재개 예정",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "Swiss Post",
+   "country": "CH",
+   "category": "PC26",
+   "product": "병원 검체 드론 운송 서비스 운영",
+   "url": "https://techcrunch.com/2019/07/30/drone-crash-near-kids-leads-swiss-post-and-matternet-to-suspend-autonomous-deliveries",
+   "medical_reference": "스위스 병원 고객(2019 중단)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "美团无人机(Meituan Drone)",
+   "country": "CN",
+   "category": "PC26",
+   "product": "의료 검체 무인기 배송 기술 지원",
+   "url": "https://uav.huanqiu.com/article/4PUmHZJaCXg",
+   "medical_reference": "상하이 런지병원 3개 원구 항로(2025-12~)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "济南低空经济发展集团",
+   "country": "CN",
+   "category": "PC26",
+   "product": "의료 검체 무인기 항로 운영",
+   "url": "https://uav.huanqiu.com/article/4PZl9LQEP94",
+   "medical_reference": "핑인현 인민병원(약 3,000회 운항)",
+   "api": "",
+   "note": "济南能源 산하",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "name": "川崎重工業(Kawasaki Heavy Industries)",
+   "country": "JP",
+   "category": "PC01",
+   "product": "실내 배송 서비스 로봇 FORRO",
+   "url": "https://www.logi-today.com/787596",
+   "medical_reference": "게이오기주쿠대학병원 2대(2025-04~, 운영 중 보도)",
+   "api": "엘리베이터·보안문 연동",
+   "note": "다른 병원 사례는 B7·E7·F10 자료",
+   "evidence_refs": [
+    "e21"
+   ]
+  },
+  {
+   "name": "アーストレックロボティクス",
+   "country": "JP",
+   "category": "PC01",
+   "product": "자율 반송 로봇 AI-MHOS(최대 200kg)",
+   "url": "https://www.logi-today.com/922525",
+   "medical_reference": "오사카 경찰병원 데모(2026-03~)",
+   "api": "엘리베이터·자동문 연동(주장)",
+   "note": "",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "name": "大阪商工会議所",
+   "country": "JP",
+   "category": "PC24",
+   "product": "실증 실험 지원 사업",
+   "url": "https://www.logi-today.com/922525",
+   "medical_reference": "오사카 경찰병원 AI-MHOS 실증 지원",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "name": "新正源机器人(苏州)",
+   "country": "CN",
+   "category": "PC01",
+   "product": "병원 물류 배송 로봇, 안내 로봇, 중앙 배차",
+   "url": "https://m.gelonghui.com/p/4568520",
+   "medical_reference": "상추시립병원(물류 1·안내 1대), 100개 이상 병원 주장, 이리주 우의병원(E7)",
+   "api": "엘리베이터 제어 연동(주장)",
+   "note": "2018년 설립",
+   "evidence_refs": [
+    "e24",
+    "e25"
+   ]
+  },
+  {
+   "name": "Aethon(현 ST Engineering Aethon)",
+   "country": "US",
+   "category": "PC01",
+   "product": "TUG",
+   "url": "https://www.nbcnews.com/health/health-news/robots-gaining-traction-hospitals-flna1c9475445",
+   "medical_reference": "2004년 병원 5대 운영, VA 병원 연방 계약",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "name": "Cardinal Health(HelpMate)",
+   "country": "US",
+   "category": "PC01",
+   "product": "HelpMate 병원 운반 로봇(과거 제품)",
+   "url": "https://www.nbcnews.com/health/health-news/robots-gaining-traction-hospitals-flna1c9475445",
+   "medical_reference": "휴스턴 VA 의료센터 2대, Montefiore 약 5년 사용(2004 기준)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "name": "California Computer Research",
+   "country": "US",
+   "category": "PC14",
+   "product": "RoboCart(고정 경로 카트, 검사실 혈액 검체 운반)",
+   "url": "https://www.nbcnews.com/health/health-news/robots-gaining-traction-hospitals-flna1c9475445",
+   "medical_reference": "",
+   "api": "",
+   "note": "2004 기사 기준",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "name": "Mobile Industrial Robots(MiR)",
+   "country": "DK",
+   "category": "PC02",
+   "product": "MiR Hook 100",
+   "url": "https://vbn.aau.dk/ws/files/461098840/SHTI_286_SHTI210639.pdf",
+   "medical_reference": "덴마크 중규모 병원 지하 식기 카트 운반(2016~)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "name": "Ceterio Oy",
+   "country": "FI",
+   "category": "PC01",
+   "product": "병원 약품 운반 로봇",
+   "url": "https://tuni.fi/en/news/navigating-future-hospital-logistics-exploring-human-robot-interactions-tays-hospital-ceterio",
+   "medical_reference": "TAYS 병원 시험(2023)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e29"
+   ]
+  },
+  {
+   "name": "Tuomi Logistiikka Oy",
+   "country": "FI",
+   "category": "PC19",
+   "product": "병원 물류 서비스",
+   "url": "https://tuni.fi/en/news/navigating-future-hospital-logistics-exploring-human-robot-interactions-tays-hospital-ceterio",
+   "medical_reference": "TAYS 로봇 시험 협력사",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e29"
+   ]
+  },
+  {
+   "name": "Tampere University(AI Hub Tampere)",
+   "country": "FI",
+   "category": "PC22",
+   "product": "병원 물류 HRI 현장 연구",
+   "url": "https://tuni.fi/en/news/navigating-future-hospital-logistics-exploring-human-robot-interactions-tays-hospital-ceterio",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e29"
+   ]
+  },
+  {
+   "name": "Aalborg University 계획학과",
+   "country": "DK",
+   "category": "PC22",
+   "product": "병원 로봇 협업 민족지 연구",
+   "url": "https://vbn.aau.dk/ws/files/461098840/SHTI_286_SHTI210639.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "name": "三菱電機 先端技術総合研究所",
+   "country": "JP",
+   "category": "PC04",
+   "product": "로봇-엘리베이터 동승 음성·조명 안내(Human-facility interaction)",
+   "url": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1681187/full",
+   "medical_reference": "",
+   "api": "",
+   "note": "실험 장소 오키나와 숙박시설",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "name": "云迹科技(YUNJI Technology)",
+   "country": "CN",
+   "category": "PC01",
+   "product": "배송 로봇 GOGO",
+   "url": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2025.1681187/full",
+   "medical_reference": "",
+   "api": "",
+   "note": "호텔 실험에 쓰임",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "name": "뉴빌리티(Neubility)",
+   "country": "KR",
+   "category": "PC01",
+   "product": "배송 로봇 뉴비(Neubie)",
+   "url": "https://08k26ny.github.io/nayoung/RA_L.pdf",
+   "medical_reference": "충남대병원 실증(F10·D7 자료)",
+   "api": "",
+   "note": "엘리베이터 줄서기 실험에 쓰임",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "name": "서강대학교 전자공학과",
+   "country": "KR",
+   "category": "PC22",
+   "product": "배송 로봇 엘리베이터 대기 행동 HRI 연구",
+   "url": "https://08k26ny.github.io/nayoung/RA_L.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "name": "NIOSH(미국 국립산업안전보건연구원) 안전연구부",
+   "country": "US",
+   "category": "PC24",
+   "product": "AMR 인간-로봇 상호작용 안전 연구",
+   "url": "https://stacks.cdc.gov/view/cdc/207662",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e41",
+    "e42"
+   ]
+  },
+  {
+   "name": "한국노동연구원",
+   "country": "KR",
+   "category": "PC22",
+   "product": "음식업 서비스 로봇 도입 노동 연구",
+   "url": "https://repository.kli.re.kr/bitstream/2021.oak/11963/2/%EB%85%B8%EB%8F%99%EB%A6%AC%EB%B7%B0_no.251_2026.2_2.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "원문 403",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "Hasselt University",
+   "country": "BE",
+   "category": "PC22",
+   "product": "창고 AMR 노동자 수용성 연구",
+   "url": "https://documentserver.uhasselt.be/bitstream/1942/48393/1/Abstract_CEMS%20Research%20Seminar%20SCML.docx",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e44"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "TE-M05",
+   "where": "가톨릭관동대 국제성모병원(한국, 분야: 병원 검사실)",
+   "what": "Roche 자동화 솔루션 기반 TLA(임상화학·면역 분석 장비 연결), 자동채혈 장비 GNT9 4→5대",
+   "period": "2026-03-25~",
+   "status": "운영 중",
+   "detail": "접수·분류·운반·분석·결과 보고까지 자동화했다고 보도. 트랙 길이·처리량은 미공개(2026-03 기사 시점)",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "item": "TE-M05",
+   "where": "건양대병원 진단검사의학과(한국, 분야: 병원 검사실)",
+   "what": "검체검사 자동화시스템(TLA), 생화학·면역 분석기 연결",
+   "period": "2023-09-18~",
+   "status": "불명",
+   "detail": "공급사·처리량 미기재. 같은 병원은 2021-06 기송관도 가동(e11)",
+   "evidence_refs": [
+    "e5",
+    "e11"
+   ]
+  },
+  {
+   "item": "TE-M05",
+   "where": "순천향대 천안병원 새 병원(한국, 1,000병상, 분야: 병원 검사실)",
+   "what": "cobas Connection Modules(CCM) 확장 + UCM2(병원 측 '국내 첫')",
+   "period": "2025-07 개원~",
+   "status": "불명",
+   "detail": "채혈부터 운반·분류·검사·보관·폐기 자동화, 검사 후 트랙에서 자동 냉장 보관. 처리량 수치 없음",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "item": "TE-M05",
+   "where": "서부전구총의원 검사과(중국 청두, 분야: 병원 검사실)",
+   "what": "전자동 생화학·면역 검사 라인(폐쇄 트랙+로봇팔)",
+   "period": "2026-09~",
+   "status": "운영 중",
+   "detail": "시간당 최고 8,000여 항목(기존 단독 장비 약 1,000여 항목), 100여 개 검사 항목. 제조사 미기재",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "item": "TE-M05",
+   "where": "씨젠의료재단(한국, 분야: 수탁검사센터)",
+   "what": "히타치하이테크 LABOSPECT TS 6세트 + LABOSPECT 008α 6세트 + 타사 분석기 통합 워크플로 자동화",
+   "period": "2017 1차 도입, 2025-10-08 증설 가동~",
+   "status": "운영 중",
+   "detail": "검체 수 급증으로 증설했다고 함. 처리량 수치 미공개(2026-02 보도자료 시점)",
+   "evidence_refs": [
+    "e35"
+   ]
+  },
+  {
+   "item": "TE-M05",
+   "where": "네오딘의학연구소(한국, 분야: 수탁검사센터)",
+   "what": "Roche TTA 대용량 검체 전처리 자동화 + MODULAR 면역검사",
+   "period": "2012-11~",
+   "status": "불명",
+   "detail": "검체 수가 2배 가까이 늘어 도입했다고 보도",
+   "evidence_refs": [
+    "e36"
+   ]
+  },
+  {
+   "item": "TE-M05",
+   "where": "Biosero 고객 실험실(미국 등, 분야: 제약·바이오 실험실)",
+   "what": "Beckhoff XPlanar 자기부상 무버로 워크셀 간 웰 플레이트 이송",
+   "period": "2024 검토~",
+   "status": "불명",
+   "detail": "무버 최고 3m/s·6자유도. 고객은 연구실부터 바이오·제약 생산, 대규모 DNA 검사까지라고 소개. 구체 고객명·대수 미공개",
+   "evidence_refs": [
+    "e7"
+   ]
+  },
+  {
+   "item": "CS-15",
+   "where": "건양대병원(한국, 분야: 병원)",
+   "what": "기송관(pneumatic tube) — 진단검사의학과·입원실·약제팀·검진센터·외래 연결, 검체·의약품 운송",
+   "period": "2021-06~",
+   "status": "불명",
+   "detail": "감염 예방을 도입 이유로 듦. 스테이션 수·공급사 미기재",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "item": "CS-15",
+   "where": "푸와이병원 응급검사실(중국 베이징, 분야: 병원)",
+   "what": "Swisslog 기송관과 단일 튜브 기송관 Tempus600 비교 연구",
+   "period": "2024 연구 게재",
+   "status": "불명",
+   "detail": "검사실 밖 이동 수동 1711초, Swisslog 147초, Tempus600 58초. 용혈·결과 차이 없음(건강 자원자 30명)",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "item": "CS-15",
+   "where": "국군대전병원–적십자 대전(세종충남)혈액원(한국 대전, 분야: 병원·혈액원)",
+   "what": "국토교통부 '2025년 드론실증도시 구축사업' 혈액·검체 드론 배송 실증",
+   "period": "2025",
+   "status": "불명",
+   "detail": "15km 구간, 차량 약 50분→15분 이내(보도). 이후 KAIST와 의무 드론 개발, 국내 드론 핵심 부품 대부분 중국산이 문제로 보도",
+   "evidence_refs": [
+    "e14",
+    "e15"
+   ]
+  },
+  {
+   "item": "CS-15",
+   "where": "취리히대병원·루가노 EOC 병원 그룹(스위스, 분야: 병원)",
+   "what": "스위스포스트·Matternet 검체 운반 드론",
+   "period": "~2019-05 중단, 2020-01 재개 예정 보도",
+   "status": "불명",
+   "detail": "2019-01·05 두 차례 추락(낙하산 줄 절단, 유치원생 약 150피트 거리) 후 해당 기종 전면 운항 중단. 누적 약 3,000회 비행. 병원명은 검색 요약 기준",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "item": "CS-15",
+   "where": "AIIMS 리시케시→코트드와르 기지병원(인도 우타라칸드, 분야: 병원)",
+   "what": "혈액 성분 운반 드론 시험",
+   "period": "2023-08 추락",
+   "status": "불명",
+   "detail": "약 55km 구간 중 15~20km 앞 숲에 추락, 적재 2.5kg. 원인은 기술 결함·악천후로 설명이 엇갈림",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "item": "CS-15",
+   "where": "상하이교통대 의대 부속 런지병원 3개 원구(중국, 분야: 병원)",
+   "what": "상시 운항 무인기 검체(주로 혈액) 배송 항로, 메이퇀 무인기 기술 지원",
+   "period": "2025-12-10~",
+   "status": "운영 중",
+   "detail": "동원→남원 약 14.5km 45분→23분, 북원→동원 약 4km 19분→8분. 같은 병원의 약국→병동 궤도식 배송은 E7 자료",
+   "evidence_refs": [
+    "e18",
+    "e19"
+   ]
+  },
+  {
+   "item": "CS-15",
+   "where": "충칭의대 부속 융촨병원(중국, 분야: 병원)",
+   "what": "원구 간 체액 검체 무인기 운송 + 원내 물류 로봇",
+   "period": "2024 첫 비행~",
+   "status": "운영 중",
+   "detail": "누적 500회+·4,300km+(2026-07 보도). 다안→쉬안화 원구 약 13분",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "item": "CS-15",
+   "where": "핑인현 인민병원(중국 산둥 지난, 분야: 병원)",
+   "what": "원구 간 의료 검체 무인기 항로(지난 저공경제발전집단 운영)",
+   "period": "~2025-12",
+   "status": "운영 중",
+   "detail": "약 6km, 40여 분→10여 분, 약 3,000회 운항, 2~8℃ 항온 화물칸",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "item": "CS-15",
+   "where": "더양시 인민병원(중국 쓰촨, 분야: 병원)",
+   "what": "원구 간 검사 검체·긴급 약품 무인기 배송",
+   "period": "~2025-11",
+   "status": "불명",
+   "detail": "차 약 15분 거리를 8분",
+   "evidence_refs": [
+    "e38"
+   ]
+  },
+  {
+   "item": "CS-15",
+   "where": "군마대학 의학부 부속병원(일본, 분야: 병원)",
+   "what": "검체 반송용 천장 설치 자주대차(기존 설비)",
+   "period": "불명~",
+   "status": "불명",
+   "detail": "노후화로 유지보수 비용이 과제가 되어 2026-06 자율 반송 로봇 HACOBO로 보완을 시작(수혈부–검사부 검체)",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "item": "CS-05",
+   "where": "게이오기주쿠대학병원(일본 도쿄, 분야: 병원)",
+   "what": "가와사키중공업 FORRO 2대, 의약품·검체 원내 배송",
+   "period": "2025-04-01~",
+   "status": "운영 중",
+   "detail": "24시간, 엘리베이터·보안문 연동, 최대 200m 경로, 사전 검증 2개월(2025-06 보도 시점)",
+   "evidence_refs": [
+    "e21"
+   ]
+  },
+  {
+   "item": "CS-05",
+   "where": "군마대학 의학부 부속병원(일본 마에바시, 분야: 병원)",
+   "what": "원내 물품 반송 로봇 HACOBO, 먼저 수혈부–검사부 검체 반송",
+   "period": "2026-06-15 발표~",
+   "status": "운영 중",
+   "detail": "장애물 감지 정지·회피, 음악·음성 알림, 엘리베이터 자동 호출. 혼잡 시간대 주행 시험. 향후 병동 간 약제·검체·재료·서류로 확대 검토. 제조사·대수 미기재",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "item": "CS-05",
+   "where": "오사카 경찰병원(일본 오사카시, 분야: 병원)",
+   "what": "아스트렉로보틱스 자율 반송 로봇 AI-MHOS(최대 200kg) 데모 주행",
+   "period": "2026-03 데모~",
+   "status": "불명",
+   "detail": "약제·검체·멸균물·의료폐기물 반송 검증, 오사카상공회의소 실증 지원",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "item": "CS-05",
+   "where": "상추시립병원(중국 허난, 1,400병상, 분야: 병원)",
+   "what": "신정원 물류 로봇 1대 + 안내 로봇 1대",
+   "period": "2026 추정~",
+   "status": "불명",
+   "detail": "약품·검체·수술 소모품·의료폐기물·무균 물자, 자율 승강기 호출. 효율 60%+ 향상은 '예상'(기업 칼럼)",
+   "evidence_refs": [
+    "e24"
+   ]
+  },
+  {
+   "item": "CS-05",
+   "where": "지케이의대 가시와병원(일본 지바, 분야: 병원)",
+   "what": "검체·약제 반송 로봇(제조사 미확인)",
+   "period": "불명(1년 운용 실적 보도)",
+   "status": "불명",
+   "detail": "검색 요약만 확인, 원문 404",
+   "evidence_refs": [
+    "e40"
+   ]
+  },
+  {
+   "item": "RS-07",
+   "where": "덴마크 중규모 병원 지하(분야: 병원 급식 물류)",
+   "what": "MiR Hook 100으로 식기 카트 운반",
+   "period": "2016~(2020-05 현장 연구)",
+   "status": "불명",
+   "detail": "주방 직원 16명 중 8명이 로봇 일을 직접 함, 일부 운반원이 로봇을 끄거나 가두는 방해, 장애물 앞 정지로 배터리 소진. 시범 운용 없이 설치",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "item": "RS-07",
+   "where": "TAYS 병원(핀란드 탐페레, 분야: 병원)",
+   "what": "Ceterio 약품 운반 로봇 시험",
+   "period": "2023",
+   "status": "불명",
+   "detail": "직원은 수용적이었으나 회전·우선권 신호, 고장 표시, 복도 교통 규칙을 요구",
+   "evidence_refs": [
+    "e29"
+   ]
+  },
+  {
+   "item": "RS-07",
+   "where": "Michael E. DeBakey VA Medical Center(미국 휴스턴, 6층·352병상, 분야: 병원)",
+   "what": "HelpMate 2대(하루 최대 30회)",
+   "period": "~2004",
+   "status": "불명",
+   "detail": "영어·스페인어 음성. 간호 직원 만족, 대부분은 쳐다본다는 감독자 발언(AP 2004)",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "item": "RS-07",
+   "where": "Tap Hospitality Lab Okinawa(일본, 분야: 호텔)",
+   "what": "미쓰비시전기 엘리베이터 음성·조명 안내 + YUNJI GOGO 배송 로봇 동승 실험",
+   "period": "2025 논문",
+   "status": "불명",
+   "detail": "31명 실험, 음성 안내가 인상·체감 대기에 유의한 효과",
+   "evidence_refs": [
+    "e30"
+   ]
+  }
+ ],
+ "collection_notes": [
+  "검색 18회(한국어 7, 영어 5, 중국어 4, 일본어 2). 사이트 내부 검색은 쓰지 않음. 원문 열기 실패: medicaltimes(503), kukinews(403), sarstedt 브로슈어(404), mobihealthnews(403), SAGE(403, 원자료에 이미 있음), KLI 노동리뷰(403), nikkan 릴리스(404), Hasselt docx(503), ANA 오키나와 혈액 드론(응답 없음)",
+  "국내 TLA 운영 기관 수(2024, 115곳)는 Ann Lab Med 리뷰에 원 출처 표기 없이 실림(e1). 수탁기관 대용량 자동화의 1일 처리 능력 수치(검색 요약: 이원의료재단 Roche CCM 1일 최대 2만 검체, SCL 하루 최대 2만 건)는 원문 URL과 연결하지 못해 근거로 기록하지 않음",
+  "검체 이송 수단이 병원 규모에 따라 갈림: 300병상 미만 종합병원 18곳은 인편 중심(기송관 4곳)(e13), 대학병원은 기송관(건양대)·천장 자주대차(군마대, 노후화로 로봇 보완)·자율주행 로봇(국내 원자료 다수)·원구 간 드론(중국 5곳 이상)으로 다양함",
+  "드론 검체 운송은 중국에서 2024~2025년 병원 원구 간 상시 항로가 빠르게 늘었고(런지·융촨·핑인·더양·화시), 같은 시기 국내는 국토부 실증 단계(대전). 해외 중단·사고 사례: 스위스포스트·Matternet(2019 두 차례 추락 후 중단), AIIMS 리시케시(2023 추락)",
+  "대전 드론 실증 관련 수치가 기사마다 다름: 차량 50분→15분 이내(서플), 총 67회·시속 50~79km(쿠키뉴스 검색 요약, 원문 403). 쿠키뉴스 제목 날짜와 본문 승인일이 다르다는 검색 요약도 있음",
+  "일본 병원 반송 로봇은 2025~2026년 대학병원 도입 발표가 이어짐(게이오 FORRO, 군마대 HACOBO, 오사카 경찰병원 AI-MHOS 데모)이지만, 후생노동과학연구 12개 병원 인터뷰(令和6년도)에서는 반송 로봇 도입 병원이 0곳이었음(e39). 표본 선정 방식(설문 응답 병원 중 선정)에 유의",
+  "HRI 현장 연구에서 반복되는 문제: 좁은 복도에서 로봇의 정지·회피가 직원 속도를 늦춤, 직원이 로봇 일을 직접 하거나(덴마크 16명 중 8명) 방해, 회전·우선권 신호 요구(TAYS), 엘리베이터에서 사람 우선·탑승 판단(TUG 2004, 서강대 RA-L 2026), 와이파이 단절(핀란드). 덴마크 병원은 시범 운용 없이 설치했다고 저자가 적음",
+  "병원 밖 HRI 연구는 대부분 실험실·모의 실험(NIOSH 리뷰: 50편 중 거의 전부 통제 실험)이고, 창고 노동자 면담·설문(Hasselt 20건, HBR 77명)은 소규모",
+  "더 훑을 만한 출처: RISS·DBpia의 국내 간호사 로봇 수용성 논문(사이트 내부 검색), 한국노동연구원 2024 보고서 '음식업 서비스 로봇 도입이 직무와 작업장 안전에 미치는 영향' 원문, Krummheuer 등 덴마크 병원 로봇 후속 연구(Interactions 2025는 E3:e1), Ljungblad 등 'Hospital robot at work' 초기 연구(ResearchGate 검색 결과에 나옴), Mutlu·Forlizzi(2008) 병원 배송 로봇 부서별 수용 차이 연구(Aalborg 논문 인용)"
+ ]
+}

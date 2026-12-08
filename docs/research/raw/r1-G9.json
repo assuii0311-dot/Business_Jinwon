@@ -1,0 +1,992 @@
+{
+ "batch": "G9",
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "CS-14",
+   "summary": "히타치 도입 사례: 파나소닉 니가타 공장은 구내 물류(부품 보관·반송)를 자동화하려고 선반 반송 로봇 Racrew 10대, 입·출고 스테이션 2곳, 가변식 보관 선반 98대(5단·6단)를 들여 약 1,000품목을 프리 로케이션으로 관리한다. 입고 시 2차원 코드 부착·등록, 출고 시 부품 인수 카드를 핸디 단말로 읽으면 선반이 스테이션으로 오고 프로젝션 매핑으로 피킹을 안내하며, 피킹 후 카드와 대조해 제조 현장으로 보낸다. 효과로 작업자 수 약 33% 감소, 피킹 효율 약 2배, 보관 능력 약 1.6배, 입고 작업 효율 약 3배, 설비 제작·테스트·설치 공기 약 1개월을 든다 (분야: 제조 부품 공급)",
+   "figure": "10 / 2 / 98 / 약 1,000 / 약 33 / 약 2 / 약 1.6 / 약 3 / 약 1",
+   "unit": "대 / 곳 / 대 / 품목 / % / 배 / 배 / 배 / 개월",
+   "evidence_type": "주장",
+   "source_name": "히타치 인더스트리 도입 사례(파나소닉 니가타 공장)",
+   "source_type": "기업 자료",
+   "url": "https://www.hitachi.co.jp/products/infrastructure/portal/industry/factory_automation/case/case2.html",
+   "location": "導入ソリューション·導入効果·導入プロセス 섹션",
+   "source_date": "",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "게시 연도 미표기. WebFetch 결과가 문자 깨짐이라 curl로 받아 Shift_JIS로 디코딩해 확인. 같은 히타치 Racrew 계열 사례는 E4:e12(MonotaRO), E4:e45(小西医療器)"
+  },
+  {
+   "ref": "e2",
+   "item": "CS-14",
+   "summary": "TU Wien MBA 석사논문(2017, Ford 발렌시아 공장 사례): 트림 라인 A1의 14개 작업장에 465개 부품을 공급하는 경우를 수학 모델로 비교해 연간 비용이 라인사이드 적치 1,414,226유로·시퀀싱 132,376.6유로(합계 1,546,602유로) 대 키팅 2,561,777유로(230 작업일 기준)로 키팅이 더 높았고, 키팅 투자비는 1,910,000유로(AGV 1,320,000유로, 오버헤드 컨베이어 590,000유로), 키팅 준비 공간 1,723m²로 계산했다. 라인사이드 재공 재고 가치는 52,933유로→3,270유로. 계층분석(AHP)에서는 라인사이드 공간 절감 가중치가 커서 키팅을 택하는 결론을 냈고, 설계안은 중앙 키팅 구역·피커투파트·오더 카드·표시등·다단 트롤리·오버헤드 컨베이어·AGV 랙 이동이다 (분야: 자동차 제조)",
+   "figure": "465 / 14 / 1,546,602 / 2,561,777 / 1,910,000 / 1,723",
+   "unit": "개 부품 / 작업장 / 유로/년 / 유로/년 / 유로 / m²",
+   "evidence_type": "추정",
+   "source_name": "Fastnacht, 'Application of part kitting methodology in high variation automotive assembly processes – Case study at Ford Motor Company Valencia, Spain', TU Wien Professional MBA Automotive Industry 석사논문",
+   "source_type": "학술",
+   "url": "https://repositum.tuwien.at/bitstream/20.500.12708/7406/2/Fastnacht%20Benjamin%20-%202017%20-%20Application%20of%20part%20kitting%20methodology%20in%20high...pdf",
+   "location": "6.1절 표 6.3, 6.2절, 7장",
+   "source_date": "2017-09",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "모델 계산값. 같은 논문 6.1절은 Hanson & Medbo(2012)를 인용해 키트로 제시된 부품의 작업자 1개당 집기 시간이 부품 용기 대비 63% 짧고, Christmansson 외(2002)를 인용해 피커가 부품당 평균 9.6초가 걸린다고 적음. 발렌시아 공장 저장 구역 면적(키팅 트림 약 1,800m² 등)은 4.2절"
+  },
+  {
+   "ref": "e3",
+   "item": "CS-14",
+   "summary": "LOGI-TODAY(2026-05-28): FUJI(아이치현 지류시)가 SMT 공정의 생산 준비 구역에서 사람이 하던 키팅 작업(부품을 다 쓴 빈 릴 제거, 릴 ID 읽기, 테이프 전처리, 테이프 릴을 피더에 장착)을 자동화하는 'オートキッティングステーション'을 발표했다. 대상은 사용 빈도가 높은 8mm 테이프 부품이고 실장기 NXTR A모델·스마트 스토리지·AMR·자동창고와 연계한다. 처리 능력·인원 감소 수치는 기사에 없음 (분야: 전자 제조 SMT)",
+   "figure": "8",
+   "unit": "mm(테이프 폭)",
+   "evidence_type": "주장",
+   "source_name": "LOGI-TODAY",
+   "source_type": "언론",
+   "url": "https://www.logi-today.com/957501",
+   "location": "기사 본문",
+   "source_date": "2026-05",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "전자 산업에서 '키팅'이 부품 릴을 피더에 준비하는 작업을 가리키는 예"
+  },
+  {
+   "ref": "e4",
+   "item": "RS-05",
+   "summary": "Caputo·Pelagagge·Salini, 'A model for planning and economic comparison of manual and automated kitting systems', IJPR 59(3):885-908(2020) 저자 원고: 수작업 키팅, 자동창고(AS/RS)+수작업 키팅, RFID 오류 방지 보조, 로봇 피킹(Type I~IV)의 연간 등가 비용(설비 투자, 인력, 공간, 오류 수정 비용)을 비교하는 모델을 제시했다. 가전 제조 예제(부품 250종, 키트당 평균 15종, 완제품 45종, 연 5,000~40,000대)에서 생산량이 매우 적으면 수작업 인출(Type II·III)이, 많으면 자동 인출(Type I)이 유리하고, 로봇 피킹(Type IV)은 로봇으로 집을 수 있는 부품 비율이 30%일 때 전 구간에서 가장 비쌌으나 75%로 올리면 비슷하거나 낮아졌다. 오류 방지 자동화 투자는 단위 오류 비용이 높을 때만 정당화된다고 적는다 (분야: 제조 키팅)",
+   "figure": "250 / 15 / 5,000~40,000 / 30 / 75",
+   "unit": "부품 종 / 종/키트 / 대/년 / % / %",
+   "evidence_type": "추정",
+   "source_name": "International Journal of Production Research(저자 수락 원고, Roma Tre 저장소)",
+   "source_type": "학술",
+   "url": "https://iris.uniroma3.it/retrieve/3a15d15f-517b-45b3-bc83-f6a866a88225/IJPR%20kitting%20planning%20AAM.pdf",
+   "location": "초록, 5장 사례(표 1·2, 그림 6~8), 결론",
+   "source_date": "2020",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "표 1 가정값: AS/RS 크레인 80,000유로, 컨베이어 버퍼 30,000유로, AS/RS 제어 50,000유로, RFID 시스템 50,000유로, 태그 0.25유로/개, 인건비 110유로/일, 키팅 3초/품목. 저자들은 값이 공학적 판단에 따른 예시라고 밝힘"
+  },
+  {
+   "ref": "e5",
+   "item": "RS-05",
+   "summary": "Simões·Pinto·Silva, 'Innovative hybrid kitting systems for automotive manufacturing: performance analysis and optimisation', IJPR 63(19):7013-7038(2025-10): 사람과 로봇이 함께 키트를 만드는 비동기·순차 하이브리드 키팅 시스템을 제안하고 혼합정수계획으로 부품 배정을 최적화했으며, 자동차 제조사의 실제 데이터를 썼다. 피킹 오류가 늘수록 협업 구역 배정이 늘고 사이클 타임이 길어지며, 순차형이 사이클 타임에서 가장 좋고 비동기형은 키트 품질 우선 환경에 맞는다고 초록에 적는다 (분야: 자동차 제조)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "IDEAS/RePEc 서지 페이지(International Journal of Production Research)",
+   "source_type": "학술",
+   "url": "https://ideas.repec.org/a/taf/tprsxx/v63y2025i19p7013-7038.html",
+   "location": "초록",
+   "source_date": "2025-10",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "본문은 유료. 초록 수준만 확인. 같은 저자의 코임브라대 학위논문(estudogeral.sib.uc.pt)도 검색 결과에 나왔으나 열지 않음"
+  },
+  {
+   "ref": "e6",
+   "item": "RS-05",
+   "summary": "Alfred·Catchpole·Huffer·Fredendall·Taaffe, 'Work systems analysis of sterile processing: assembly', BMJ Quality & Safety 30(4):271-282(2020): 미국 남동부 700병상 대학병원(재처리 시설 2곳)에서 2016-07-01~2017-12-31 수술실이 보고한 트레이 결함 3,900건(수술 41,799건)을 분석했더니 55.0%(2,158건)가 조립 단계에서 생겼고, 전체 결함 중 기구 누락 17.6%(700건), 파손·손상·오작동 10.9%(435건), 잘못된 기구 8.5%(338건), 잘못 조립된 기구 7.1%(281건)였다. 관찰·면담은 2017-10~2018-10, 관찰된 통제 수단은 재교육·트레이 감사·명칭 표준화·기구 추적 시스템 정비 알림 등이며 효과는 평가하지 않았다 (분야: 병원 멸균공급)",
+   "figure": "700 / 3,900 / 41,799 / 55.0 / 17.6",
+   "unit": "병상 / 건 / 건 / % / %",
+   "evidence_type": "사실",
+   "source_name": "PubMed Central(BMJ Quality & Safety 게재 논문)",
+   "source_type": "학술",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7979531",
+   "location": "Methods, Results(Performance data, Observed controls)",
+   "source_date": "2020",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "결함 보고는 직원 보고 기반이라 과소 보고 가능성을 저자들이 언급. E6:e8(쑤저우 CSSD 포장 오류 1.18%), E6:e9(위스콘신 소아 수술실 관찰)와 함께 볼 자료"
+  },
+  {
+   "ref": "e7",
+   "item": "RS-05",
+   "summary": "Farrell, 'Understanding Errors in Sterile Processing of Surgical Instruments That Lead to Need for Immediate Use Sterilization in the Operating Room', Open Forum Infectious Diseases 5(Suppl 1):S630-S631(2018) 초록: 일리노이대 피오리아의 멸균공급부서(SPD)에서 30일 전향 조사 동안 트레이 17,348개를 처리(수술 1,868건)했고 조립 오류는 38건(기구 누락·오류 트레이 10개, 필터 위치 오류 10개 등)이었다 (분야: 병원 멸균공급)",
+   "figure": "17,348 / 1,868 / 38 / 10",
+   "unit": "트레이 / 수술 / 건 / 트레이",
+   "evidence_type": "사실",
+   "source_name": "PubMed Central(Open Forum Infectious Diseases 학회 초록)",
+   "source_type": "학술",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6252925",
+   "location": "Results",
+   "source_date": "2018-11",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "학회 초록. 비율(38/17,348≈0.22%)은 원문에 없는 계산값"
+  },
+  {
+   "ref": "e8",
+   "item": "RS-06",
+   "summary": "Hill 외(Duke 대학), 'Measuring intraoperative surgical instrument use with radio-frequency identification', JAMIA Open 5(1):ooac003(2022): Duke 대학병원과 외래수술센터 2곳에서 수동형 UHF(915MHz) 고압멸균 가능 Xerafy 태그(2×3×10mm)를 수술기구에 테이프로 붙이고 안테나 2개·리더 1대로 수술 중 기구 사용을 측정한 결과, 관찰자 기록 대비 민감도 93.8%, 특이도 80.8%, 코헨 카파 0.81이었다. 칼 손잡이처럼 납작한 기구가 가장 자주 누락됐고, 124개 기구 태깅에 5시간이 들었으며, 가격은 태그 3.79달러, 안테나 46.99달러, 리더 922.00달러였다. 사용 데이터로 유방 수술 트레이는 기구 62→37개, 수지 관절 수술 트레이는 121→53개로 줄였다 (분야: 병원 수술실)",
+   "figure": "93.8 / 80.8 / 0.81 / 3.79 / 46.99 / 922.00 / 5",
+   "unit": "% / % / 카파 / 달러/태그 / 달러/안테나 / 달러/리더 / 시간(124개 태깅)",
+   "evidence_type": "사실",
+   "source_name": "PubMed Central(JAMIA Open 게재 논문)",
+   "source_type": "학술",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8827029",
+   "location": "System design, Results, Discussion, Limitations",
+   "source_date": "2022",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "논문 안에서 증례 수 표기가 엇갈림(초록 유방 15건, 방법 25건 등). 비용 분석은 하지 않았다고 명시"
+  },
+  {
+   "ref": "e9",
+   "item": "RS-06",
+   "summary": "Yoshikawa 외, 'Prediction of the service life of surgical instruments from the surgical instrument management system log using radio frequency identification', BMC Health Services Research(2019-10-15): 일본적십자사 와카야마의료센터는 2013-07 세라믹 코팅 RFID 태그를 수술기구에 용접해 13.56MHz로 기구 상단 20cm 안에서 읽는 추적 시스템을 도입했고, 2013-09~2017-04 15개 진료과·수술 34,390건 로그를 분석했다. 시스템 오류는 월평균 1.6건이었고 같은 기간 수술기구 관련 의료사고는 없었다고 적는다. 쿠퍼 가위는 사용 169회를 넘으면 고장 확률 0.5, 224회를 넘으면 0.8을 넘는다고 추정 (분야: 병원 멸균공급)",
+   "figure": "13.56 / 20 / 34,390 / 1.6 / 169 / 224",
+   "unit": "MHz / cm / 건(수술) / 건/월(시스템 오류) / 회 / 회",
+   "evidence_type": "사실",
+   "source_name": "PubMed Central(BMC Health Services Research 게재 논문)",
+   "source_type": "학술",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6794753",
+   "location": "Methods(Target data, System structure), Results(Analysis II)",
+   "source_date": "2019-10",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "판독 정확도 자체는 보고하지 않음. 태그 내구성은 평가하지 않음"
+  },
+  {
+   "ref": "e10",
+   "item": "RS-06",
+   "summary": "MH&L(2018-11-06): Auburn 대학 RFID Lab과 GS1 US의 'Project Zipper'(EPC/RFID Retail Supply Chain Data Exchange Study)는 2017-06~2018-06 소매업체 5곳·브랜드 8곳의 물류센터 바코드 스캔 데이터와 RFID 태그 데이터를 100만 개 넘는 품목에서 비교해, 품목 단위 RFID를 쓰면 주문 정확도 99.9%를 낼 수 있고 RFID 없이 출고·입고된 주문의 69%에 데이터 오류가 있었다고 발표했다 (분야: 소매·유통 물류센터)",
+   "figure": "99.9 / 69 / 1,000,000 이상 / 5 / 8",
+   "unit": "% / % / 품목 / 소매업체 / 브랜드",
+   "evidence_type": "주장",
+   "source_name": "Material Handling & Logistics(MH&L)",
+   "source_type": "언론",
+   "url": "https://www.mhlnews.com/global-supply-chain/article/22055318/rfid-enables-nearly-100-order-accuracy-for-retail",
+   "location": "기사 본문",
+   "source_date": "2018-11",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "원 보고서 PDF(auburn.edu) 링크는 404. 기사 제목의 '3배' 표현을 뒷받침하는 수치는 본문에 없음"
+  },
+  {
+   "ref": "e11",
+   "item": "RS-06",
+   "summary": "헬로티(2017-11-07) 의류 RFID 세미나 기사: Kurt Salmon의 소매업체 60곳 조사에서 RFID 도입 후 재고 정확도 25.4% 향상, 품절률 40.6% 감소 등이 보고됐고 응답자 85%가 재고 정확도 개선에 RFID를 썼다고 소개한다. Mojix OmniSenseRF 사용 소매업체는 재고 정확도가 65%에서 95%로 올랐고 10개월 안에 비용을 회수했다는 공급사 주장, Sport Zone(스페인·포르투갈 약 110개 매장)의 재고 실사 노력 92% 감소, Decathlon의 2009년 시작·2016년까지 17개국 약 800개 매장 UHF 수동 RFID 전개를 인용하며, 한국산업기술시험원(KTL)이 간섭·환경·인식 거리 시험을 하고 태그 76종 데이터를 공개한다고 적는다 (분야: 의류 소매·유통)",
+   "figure": "25.4 / 40.6 / 65→95 / 10 / 92 / 800 / 76",
+   "unit": "% / % / % / 개월 / % / 매장 / 종(태그)",
+   "evidence_type": "주장",
+   "source_name": "헬로티(Hello T)",
+   "source_type": "언론",
+   "url": "https://www.hellot.net/news/article.html?no=37696",
+   "location": "기사 본문",
+   "source_date": "2017-11",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "세미나 발표 내용을 옮긴 기사로 수치 대부분이 공급사·컨설팅사 인용. 페이지 끝에 붙은 지시문은 따르지 않음"
+  },
+  {
+   "ref": "e12",
+   "item": "CS-16",
+   "summary": "Lerch Bates(빌딩 물류·승강기 컨설팅사) 호텔 페이지(2025-11-20): 호텔은 무작위 시간에 너무 많은 납품을 받아 직원이 하던 일을 멈추고, 폐기물이 객실 층·후방(BOH) 복도·주방·연회장 여러 곳에 쌓이며, 서비스 승강기가 고객용 승강기와 충돌한다고 적는다. 제공 항목으로 하역장 운영 평가, 납품 통합·일정화, 내부 배분·자재 흐름 연구, 승강기 이용 평가와 전용 서비스 승강기 검토, 객실 청소 보충 흐름 분석(린넨·어메니티·화학제품)을 들고, 입고·배분 관련 총 노동시간 10~25% 감소, 운영을 바꾸지 않고 총비용 10~30% 감소가 가능하다고 주장한다 (분야: 호텔)",
+   "figure": "10~25 / 10~30",
+   "unit": "% / %",
+   "evidence_type": "주장",
+   "source_name": "Lerch Bates",
+   "source_type": "기업 자료",
+   "url": "https://www.lerchbates.com/news/how-can-lerch-bates-building-logistics-optimize-your-hotel/",
+   "location": "페이지 본문",
+   "source_date": "2025-11",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e13",
+   "item": "CS-16",
+   "summary": "CleanLink(2013-05-17, USA Today 2013-05-10 기사 인용): Staybridge Suites 타임스스퀘어, Ritz-Carlton 샬럿, Renaissance 샬럿 사우스파크, 뉴어크 공항 Marriott, Waldorf Astoria 시카고, Sofitel 워싱턴 등이 큰 객실 청소 카트를 객실 안으로 들고 갈 수 있는 작은 가방으로 바꿨다. 이유로 복도 통행·안전 확보, 카트가 승강기·복도 벽을 긁는 손상, 무거운 카트로 인한 부상, 복도에 어메니티가 덜 보여 도난 감소와 고객에게 깔끔해 보이는 점을 들고, 린넨 보관실을 객실 가까이 옮겼다고 적는다. 수치는 없음 (분야: 호텔)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "CleanLink",
+   "source_type": "언론",
+   "url": "https://www.cleanlink.com/news/article/Hotels-Ditch-Housekeeping-Carts-In-Favor-Of-New-Option--15601",
+   "location": "기사 본문",
+   "source_date": "2013-05",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "호텔 이름은 기사에 나온 사업장으로, 지금도 같은 방식인지는 확인하지 않음"
+  },
+  {
+   "ref": "e14",
+   "item": "CS-16",
+   "summary": "Porsche Consulting 보도(2017-07-24): Royal Caribbean의 Anthem of the Seas(길이 350m, 16개 데크, 승객 약 5,000명·승무원 1,500명)는 뉴욕 인근 Cape Liberty 회항일에 06:50 시작, 07:05 식료품 트럭 도착, 16:00 출항 일정으로 움직이며, 트럭이 정해진 순서로 와서 신선식품을 정해진 시간에 내리고 하갑판 창고의 지정 자리로 바로 옮기며 통로를 비워 둔다. 조리사는 재료를 직접 가지러 가지 않고 물류 인력에게 주문해 배달받으며, 수하물 약 10,000개는 번호 체계로 승강기를 고르게 나눠 각 데크로 보낸다. 주방은 자동차 생산에서 가져온 선입선출을 쓴다 (분야: 크루즈)",
+   "figure": "350 / 16 / 5,000 / 1,500 / 10,000",
+   "unit": "m / 데크 / 명(승객) / 명(승무원) / 개(수하물)",
+   "evidence_type": "주장",
+   "source_name": "Porsche Newsroom(Porsche Consulting)",
+   "source_type": "기업 자료",
+   "url": "https://newsroom.porsche.com/en/company/porsche-consulting/porsche-consulting-cruise-ships-royal-caribbean-anthem-of-the-seas-processes-13991.html",
+   "location": "기사 본문",
+   "source_date": "2017-07",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "컨설팅사가 자기 프로젝트를 소개한 자료. 절감 시간 수치는 없음"
+  },
+  {
+   "ref": "e15",
+   "item": "CS-16",
+   "summary": "Inbound Logistics 'Cruise Control'(2017-01): Royal Caribbean 협력사 Hellmann Worldwide Logistics가 Port Everglades 인근 약 200,000ft² 통합센터에서 공급사 납품을 받아 선박별로 나누고, 낱개 품목은 배 안에서 보관 공간이 다른 범주(식품 건자재·호텔·선박 기술)별로 팔레트를 만들며, 하역 순서에 맞춰 트레일러 공간을 계획한다. 부두에서는 먼저 실을 것부터 트레일러를 줄 세우고(Norwegian은 냉동→농산물→건자재→기술·선박 품목 순), 보안 검사를 포함한 적재에 약 4시간이 걸리며, 선내 보관은 위생 때문에 강철 팔레트를 써서 나무 팔레트에서 옮겨 싣는다. 선박 간·범주 간 혼적은 하지 않는다. Oasis급 주간 보충 예: 커피 1,899lb, 치즈 7,397lb, 전구 1,000개, 교체 TV 30대, 화장지 10,272롤. 컨테이너 연 5,000개, 정시 99.96% (분야: 크루즈)",
+   "figure": "200,000 / 4 / 5,000 / 99.96 / 10,272",
+   "unit": "ft² / 시간(적재) / 컨테이너/년 / % / 롤/주",
+   "evidence_type": "주장",
+   "source_name": "Inbound Logistics",
+   "source_type": "언론",
+   "url": "https://www.inboundlogistics.com/articles/cruise-control/",
+   "location": "기사 본문",
+   "source_date": "2017-01",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "Norwegian은 마이애미·바르셀로나·함부르크 3곳에서 24척 공급"
+  },
+  {
+   "ref": "e16",
+   "item": "CS-16",
+   "summary": "한국의료복지건축학회지 28(2):17-(2022-06) '감염병전문병원의 시설 가이드라인에 관한 연구'(건립 중 감염병전문병원 4곳 현장·면담 조사): 병동부는 오염 코어와 일반 코어를 나누고, 음압구역 배식은 일반구역 배선용 엘리베이터→청결물 창고→입갱의실 또는 패스박스→음압 복도→병실→사용 후 패킹→음압 복도→폐기물처리실→오염 엘리베이터→서비스부 폐기물처리실→소독 후 원외 반출 순으로 움직인다. 청결물품은 간호사 입실 때 들고 가고 긴급·소규모 물품은 일반구역 간호사실에서 패스박스로 넘기며, 오염물품은 오염 엘리베이터로 서비스부에 내려 통과형 멸균기로 소독한 뒤 오염 하역장으로 나간다. 중환자부는 복도 분리형으로 일반 복도에는 의료진·청결물·치료된 환자, 오염 복도에는 감염 환자·오염물·검체가 다닌다 (분야: 병원)",
+   "figure": "4",
+   "unit": "곳(조사 병원)",
+   "evidence_type": "사실",
+   "source_name": "한국의료복지건축학회지(KoreaScience 게재 PDF)",
+   "source_type": "학술",
+   "url": "https://koreascience.kr/article/JAKO202217251805477.pdf",
+   "location": "4장 병동부 물품 동선, 중환자부 동선 및 공간구성(21~23쪽)",
+   "source_date": "2022-06",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "DOI 10.15682/jkiha.2022.28.2.17. 감염병원 특수 사례이나 청결·오염 물품 동선 분리와 전용 승강기·패스박스 운영이 구체적으로 적힘"
+  },
+  {
+   "ref": "e17",
+   "item": "CS-16",
+   "summary": "매거진HD(노태린앤어소시에이츠) 메디컬 플래너 칼럼(2022-11-28): 국내 병원은 입원환자·의료진용 엘리베이터를 병동층 중앙에 모으고 방문객 엘리베이터를 옆에 두는 경우가 많아 저층부에서 두 동선을 나누기 어렵고, 엘리베이터를 병동별로 분산하면 병동 안 환자 동선이 짧아지고 내원객 동선과 나누기 쉽다고 적는다. 간호사는 환자를 직접 보는 시간보다 약제·물류 업무에 더 많은 시간을 쓰므로 청결작업실·오물처리실·창고를 병동 안에 여러 세트로 나눠 배치해 이동량을 줄여야 한다는 의견 (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "의견",
+   "source_name": "매거진HD(노태린앤어소시에이츠)",
+   "source_type": "커뮤니티",
+   "url": "https://magazine-hd.tistory.com/356",
+   "location": "칼럼 본문",
+   "source_date": "2022-11",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "병원 설계사무소 사보 성격의 블로그 칼럼"
+  },
+  {
+   "ref": "e18",
+   "item": "PL-16",
+   "summary": "성균관대 기계공학부 Robotics Innovatory 연구 페이지: 산업통상자원부 과제(2022-05-16~2024-12-31) '다품종 랜덤 피스 피킹이 가능한 인식 기술 및 그리퍼 개발'로 공압 그리퍼(평행·회전 관절)와 전동 적응형 그리퍼(다수 회전 관절)를 합친 올인원 유니버설 그리퍼, RGB-D 기반 학습형 6D 자세 추정(사전 등록 없이 피킹 시작), 신경망 파지점 검출을 연구한다. 대표 논문으로 IEEE RA-L 2024(ReC-Gripper, CoAS-Net)를 든다. 의료 적용 언급은 없음 (분야: 제조·물류 피스 피킹)",
+   "figure": "2022-05-16~2024-12-31",
+   "unit": "과제 기간",
+   "evidence_type": "사실",
+   "source_name": "성균관대학교 Robotics Innovatory 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://swb.skku.edu/roboticsinnovatory/manipulator.do",
+   "location": "Manipulator 연구 페이지",
+   "source_date": "2024",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "출처 유형은 대학 홈페이지(기관 자료)로, 기존 코드에 맞춰 '기업 자료'로 둠"
+  },
+  {
+   "ref": "e19",
+   "item": "PL-16",
+   "summary": "KAIST 항공우주공학과 ARML(Aerospace Robotics and Mechanisms Laboratory) 소식(2025-12-01 게시): KIST 지능로봇연구단과 함께 얇은 PET 띠를 엮어 만든 직조형 소프트 그리퍼를 개발했고, 무게 130g으로 최대 100kg 물체를 잡으며(비슷한 무게의 기존 그리퍼는 최대 약 20kg), 제작에 10분이 안 걸린다고 소개한다. 논문은 Nature Communications 14:4633(2023-08). 적용 분야로 가정용 로봇(깨지기 쉬운 물건), 물류, 산업, 가사를 든다 (분야: 공통)",
+   "figure": "130 / 100 / 20 / 10",
+   "unit": "g / kg / kg / 분(제작)",
+   "evidence_type": "주장",
+   "source_name": "KAIST ARML 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://arml.kaist.ac.kr/notice/ultra-strong-soft-gripper-that-lifts-100kg/",
+   "location": "News & Gallery 게시물",
+   "source_date": "2025-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "같은 성과의 2023-09 언론 보도(v.daum.net)가 검색 결과에 함께 나옴"
+  },
+  {
+   "ref": "e20",
+   "item": "PL-16",
+   "summary": "로봇학회논문지 19(1):58-64(2024): 한양대 ERICA 융합로봇공학과·스마트융합공학부 연구진이 랙·피니언 평행 그리퍼 양쪽에 탈착식 보조 그리퍼 2개(얇은 천 형태용, 얇은 막대 형태용 팁)를 달아 작은 물체 파지 범위를 넓힌 시제품을 만들고 파지 실험으로 검증했다 (분야: 공통 소형 물체 파지)",
+   "figure": "2",
+   "unit": "개(보조 그리퍼)",
+   "evidence_type": "사실",
+   "source_name": "로봇학회논문지(KoreaScience)",
+   "source_type": "학술",
+   "url": "https://koreascience.kr/article/JAKO202409272562626.page",
+   "location": "초록",
+   "source_date": "2024-02",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "연구실명은 페이지에 없음. 물류·병원 적용 언급 없음"
+  },
+  {
+   "ref": "e21",
+   "item": "PL-16",
+   "summary": "노르웨이 서부응용과학대학(HVL) 연구 과제 RobotHandleS(Robotic Handling of Reusable Surgical Equipment) 페이지(2026-06-22 수정): 멸균공급부서에서 수술기구를 식별·파지·취급·정리하는 AI 로봇 시스템을 개발하며, 겹쳐 놓인 기구를 마커 없이 식별·취급하는 것이 목표다. HVL은 인식 기반 파지 학습과 얇고 반사되며 날카로운 기구용 전용 그리퍼 손가락을 맡는다. 참여 기관은 RetramS AS, Inventas AS, Omron Norge AS, NEC Corporation, Helse Førde, Helse Bergen. 기간·예산·성과는 페이지에 없음 (분야: 병원 멸균공급)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Western Norway University of Applied Sciences(HVL) 과제 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.hvl.no/en/research/project/robothandles/",
+   "location": "과제 소개",
+   "source_date": "2026-06",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "대학 과제 페이지. 연구실명은 페이지에 없음"
+  },
+  {
+   "ref": "e22",
+   "item": "PL-16",
+   "summary": "HMT(Health Management Technology)·Healthcare Innovation 게재 기고(2011-03-01, Adept Technology 측 필자): 컬럼비아대 의대 임상외과 교수가 세운 Robotic Systems and Technologies(뉴욕 브롱크스, 컬럼비아대·민간 초기 투자)의 PenelopeCS는 자기식 말단장치를 단 6축 Adept Viper 로봇과 비전(Bagel 소프트웨어)으로 멸균공급 청결 구역에서 기구를 세고 분류·검사하며 카운트 시트와 트레이를 대조하고 재고 시스템을 갱신한다. 뉴욕의 한 병원에서 시범 중이라 하고, 트레이 처리 비용 23% 감소, 18개월 미만 투자 회수를 창업자 전망으로 제시 (분야: 병원 멸균공급)",
+   "figure": "23 / 18",
+   "unit": "% / 개월",
+   "evidence_type": "주장",
+   "source_name": "Healthcare Innovation(HMT Mag)",
+   "source_type": "언론",
+   "url": "https://www.hcinnovationgroup.com/home/article/13003565/automating-sterile-supply-departments-protects-patients",
+   "location": "기사 본문",
+   "source_date": "2011-03",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "시범 병원명 미표기. 현재 운영 여부 미확인. 같은 기사의 다른 URL(…/13003548/…)도 검색 결과에 있음"
+  },
+  {
+   "ref": "e23",
+   "item": "PL-16",
+   "summary": "군마대학 의학부 부속병원 보도자료(2026-06-15): 원내 물품 반송 로봇 'HACOBO' 운용을 시작했다. 자율주행·장애물 회피, 음악·음성 주의 환기, 엘리베이터 자동 호출·탑승 기능이 있고, 먼저 중앙진료동 2층 수혈부와 남병동 2층 검사부 사이 검체 반송에 쓴다. 검체 반송용 천장 자주 대차(자주식 반송 설비)가 노후해 유지비가 과제였다는 배경을 들고, 앞으로 층간 병동 약제 반송, 병동→검사부 검체, 의료재료·서류 반송으로 넓힐 계획이라고 적는다. 제조사·대수는 미표기 (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "群馬大学 보도자료(PRESS RELEASE)",
+   "source_type": "공공·법령",
+   "url": "https://www.gunma-u.ac.jp/wp-content/uploads/2026/06/press-HACOBO_R080615.pdf",
+   "location": "1~2쪽",
+   "source_date": "2026-06",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "국립대학 병원 보도자료라 출처 유형을 공공으로 둠. 연구실 과제가 아니라 대학병원 도입 사례. LOGI-TODAY(logi-today.com/964346)도 같은 내용 보도(검색 결과)"
+  },
+  {
+   "ref": "e24",
+   "item": "PL-16",
+   "summary": "뉴시스(2025-12-16): 산업통상부 '2025년 로봇산업기술개발사업'으로 가정·의료 현장 특화 휴머노이드 로봇 개발 과제가 2025-12-12 착수회의를 열었다. 주관기관은 블루로빈, 참여기관은 서울대학교·부산대학교·한림대학교성심병원이며, 병원은 의료 현장·가정 연계 돌봄 서비스 로봇 시나리오 기획과 기능·성능·운영 요구사항 도출을 맡는다. 한림대의료원은 의약품·검체 운반 등에 의료서비스로봇을 이미 쓰고 있다고 밝혔다. 기간·예산은 기사에 없음 (분야: 병원·가정)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "뉴시스",
+   "source_type": "언론",
+   "url": "https://www.newsis.com/view/NISX20251216_0003442717",
+   "location": "기사 본문",
+   "source_date": "2025-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e25",
+   "item": "PL-16",
+   "summary": "벤처스퀘어(2026-02-25): 서울대 로보틱스 연구실 DYROS에서 2022년 분사한 블루로빈이 한림대학교성심병원(한림대의료원 커맨드센터 참여)과 업무협약을 맺고, M.AX 얼라이언스 AI 로봇 분과의 'AI 파운데이션 모델 기반 의료·가정 환경 특화 휴머노이드 로봇 개발'에서 블루로빈은 휴머노이드 플랫폼·AI 모델 적용, 병원은 서비스 시나리오 설계·의료 데이터 수집 환경 구축을 맡는다. 협약 후 목표로 의료 물류 자동화와 검증 모델 표준화를 든다 (분야: 병원)",
+   "figure": "2022",
+   "unit": "년(분사)",
+   "evidence_type": "주장",
+   "source_name": "벤처스퀘어",
+   "source_type": "언론",
+   "url": "https://www.venturesquare.net/1040619/",
+   "location": "기사 본문",
+   "source_date": "2026-02",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "같은 검색에서 나온 충남대병원(뉴빌리티)·고대구로병원·삼성창원병원 실증 기사는 기존 원자료에 이미 있어 다시 적지 않음"
+  },
+  {
+   "ref": "e26",
+   "item": "CS-14",
+   "summary": "一汽物流有限公司 'SPS智能拣选技术融入全流程智能化应用'(2023-05) 발표 자료: 홍치(红旗) 창칭 공장 1기 전 라인·2기 일부 공정, 웨이산·판룽 공장 일부가 SPS(세트 부품 공급, 키팅) 방식이고 폭스바겐 5개 지역 6개 공장의 부품 SPS 피킹 비율은 17%다. 기준 지표는 피킹 정확도 98.7%(목표 99% 이상), 인건비 0.08위안/개(목표 0.078), 피킹 효율 350개/인/시간(목표 400). 대책으로 비전 장착 피킹 갠트리, 7층 랙+AGV(물류 통로 50% 감소, 상자 간격 20mm), 전자표시기·프로젝션 보조 2점 피킹 스테이션, 공통 부품 사전 선별·주문 군집 알고리즘, AWCS 통합 스케줄링을 도입해 피킹 효율 16% 향상을 내세운다. 실적 지표는 스테이션 보충 240상자/시간, 입출고 240팔레트/시간, 인원 피킹 400부품/시간/인, SPS 피킹 비용 15% 절감 (분야: 자동차 제조)",
+   "figure": "17 / 98.7 / 350→400 / 16 / 240 / 15",
+   "unit": "% / % / 개/인/시간 / % / 상자/시간 / %",
+   "evidence_type": "주장",
+   "source_name": "一汽物流有限公司 발표 자료(file.jgvogel.cn 게재 PDF)",
+   "source_type": "기업 자료",
+   "url": "https://file.jgvogel.cn/125/upload/resources/file/392913.pdf",
+   "location": "1~4장(1~11쪽 표)",
+   "source_date": "2023-05",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "투자액과 오류율 감소 수치는 자료에 없음. 실험실 검증 후 홍치 창칭 공장 적용, 판룽·웨이산 공장·BC 창고로 확대했다고 적음"
+  },
+  {
+   "ref": "e27",
+   "item": "RS-05",
+   "summary": "Chalmers 공대 기술경영·경제학과 박사논문 'In-plant materials supply: Supporting the choice between kitting and continuous supply'(2012): 스웨덴 자동차 조립 공장 사례 연구와 실험 1건으로 키팅과 연속 공급(라인사이드 보충)을 비교했다. 조립에서는 키팅이 걷는 시간과 부품 찾는 시간을 줄여 작업 시간을 줄였으나, 논문 I의 두 사례에서는 키트 준비의 추가 취급·별도 위치에서의 추가 운반·잦은 키트 공급으로 늘어난 자재 공급 작업 시간이 조립 쪽 감소분을 넘어 공장 전체 작업 시간이 늘었다. 두 사례 모두 잘못된 부품이 든 키트가 조립 작업장에 배달된 일이 있었고, 키트 준비 구역에서 생긴 오류는 작업장에서 고치는 데 더 많은 자원이 든다고 적는다. 키트에 담는 부품 비율은 사례별로 100%·50%·22%·10% (분야: 자동차 제조)",
+   "figure": "100 / 50 / 22 / 10",
+   "unit": "%(키트에 담은 부품 비율, 사례 2.1~2.3b)",
+   "evidence_type": "사실",
+   "source_name": "Chalmers University of Technology 박사논문(Doktorsavhandlingar Ny serie nr 3335)",
+   "source_type": "학술",
+   "url": "https://publications.lib.chalmers.se/records/fulltext/155418.pdf",
+   "location": "초록, 4.1.1 Man-hour consumption, 4.1.2 Product quality(61~63쪽)",
+   "source_date": "2012",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "같은 연구 계열 자료는 E9:e28(Chalmers·Padua 협동로봇 키트 준비), F2:e49(키트 품질과 키트 준비 설계)"
+  },
+  {
+   "ref": "e28",
+   "item": "CS-14",
+   "summary": "网易号 '奥特能搬运设备' 게시글(2026-08-03, RGV 제조사 홍보 성격): 업계 조사 결과 순수 인력 방식의 부품 오피킹률이 대체로 0.8~1.5%이고, 한 완성차 1차 협력사 통계로 오출고 1건에 따른 라인 정지 비용이 분당 약 2,000위안이라고 적는다. 조사 기관·표본은 밝히지 않았고, 이어 레일 셔틀(RGV, 위치 정밀도 ±5mm, ATN-RGV1T·2T)을 소개한다 (분야: 자동차 부품 물류)",
+   "figure": "0.8~1.5 / 2,000",
+   "unit": "% / 위안/분",
+   "evidence_type": "주장",
+   "source_name": "网易号(奥特能搬运设备)",
+   "source_type": "기업 자료",
+   "url": "https://m.163.com/dy/article/L3D7F0710556BXDQ.html",
+   "location": "본문",
+   "source_date": "2026-08",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "수치 출처 불명. 제조사 홍보 글"
+  }
+ ],
+ "not_found": [
+  {
+   "item": "CS-14",
+   "queries": [
+    "자동차 부품 키팅 자동화 도입 사례 오출고 감소 생산성 키트",
+    "キッティング 自動化 事例 部品 工場 ロボット 導入効果 削減 時間"
+   ],
+   "note": "국내 공장의 키팅 특화 자동화 사례(키트 수·처리량·투자·오류율)는 미발견. 결과는 MES·스마트팩토리 사례(삼성SDS, Rockwell 한국어 페이지), 광진그룹 협동로봇(리베팅 공정), SK AX 북미 공장(E9:e36과 같은 사례)뿐. 일본어 검색은 FUJI SMT 키팅 1건만 키팅 직접 사례. 자동 키팅 라인 투자액·오류율은 Evana 기사(thomasnet 리다이렉트)와 MMH Magna 기사(403)가 열리지 않아 미확인"
+  },
+  {
+   "item": "CS-14",
+   "queries": [],
+   "note": "병원 쪽 미발견(검색 미실행): 병원 키트 조립(맞춤 시술 트레이) 자동화의 시간당 키트 수·투자 수치는 예산 소진으로 별도 검색하지 않음. 기존 자료 B6:e44·B6:e45(호기메디칼 로봇 키트 공장), C3:e43(호기 키트 품목 약 7,300종), B7:e57·C3:e42(Owens & Minor 온두라스 키팅 허브), B6:e43·B7:e59(RRD), F5(수술기구 트레이 자동 조립 연구) 참고"
+  },
+  {
+   "item": "RS-05",
+   "queries": [
+    "키팅 방식 라인공급 비교 부품 공급 방식 조립라인 연구 논문 키트 준비"
+   ],
+   "note": "한국어 키팅 설계 논문은 미발견(결과가 모두 영어 논문). KoreaScience 사이트 내부 검색('키팅')은 curl 시간 초과, WebFetch는 결과 없음 화면"
+  },
+  {
+   "item": "RS-06",
+   "queries": [
+    "RFID 재고 정확도 인식률 실증 결과 병원 의료기기 수술기구 RFID 도입 효과 논문",
+    "RFID 도입 매장 재고 실사 시간 단축 재고 정확도 99% 의류 물류센터 국내 사례"
+   ],
+   "note": "국내 병원 RFID 정확도 자료는 이미 수집된 URL(D7:e4 보스톤사이언티픽, D7:e5 쿡메디칼, B6:e38 분당서울대병원)만 나옴. 국내 동료심사 논문의 RFID 판독 정확도 실측은 미발견. 국내 의류 물류센터 RFID 정확도 수치(영원무역 등)도 미발견. Auburn RFID Lab 원 보고서 PDF는 404"
+  },
+  {
+   "item": "CS-16",
+   "queries": [
+    "호텔 하우스키핑 린넨 카트 어메니티 보충 직원 전용 동선 서비스 엘리베이터 백오브하우스 운영"
+   ],
+   "note": "국내 호텔 후방 물류(서비스 승강기, 린넨 카트 교환, 어메니티 보충 동선) 자료는 미발견. 결과는 하우스키핑 일반 업무를 다룬 SaaS 업체 블로그(smartorder.ai 등)뿐. 항공 기내식 쪽은 이번에 검색하지 않음(기존 F4:e8·e9·e19 참고). 고급 레스토랑 후방 물류는 예산 소진으로 미실행"
+  },
+  {
+   "item": "PL-16",
+   "queries": [
+    "물류 로봇 연구실 대학교 피킹 그리퍼 파지 연구 병원 물류 자동화 연구실 KAIST KIST 과제",
+    "병원 물류 로봇 개발 대학 연구팀 산학협력 국책과제 병원 내 물품 이송 로봇 실증 연구실",
+    "病院 物流 ロボット 研究室 大学 共同研究 ピッキング 搬送 医療材料 自動化"
+   ],
+   "note": "국내 대학 연구실 중 병원 물류 로봇·키팅을 직접 과제로 다루는 곳은 미발견(병원 실증은 병원+기업 컨소시엄 위주). 일본어 검색도 대학 연구실보다 대학병원 도입·기업 개발(2004 마쓰시타전공 병원 자율반송 로봇 논문)이 나옴. 중국어 연구실 검색은 예산 소진으로 미실행"
+  }
+ ],
+ "tech_cards": [],
+ "players": [
+  {
+   "name": "Università degli Studi Roma Tre(공학과) / Università dell'Aquila(산업·정보·경제공학과)",
+   "country": "IT",
+   "category": "PC22",
+   "product": "수작업·자동 키팅 시스템 계획·경제성 비교 모델 연구(IJPR 2020)",
+   "url": "https://iris.uniroma3.it/retrieve/3a15d15f-517b-45b3-bc83-f6a866a88225/IJPR%20kitting%20planning%20AAM.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "PL-16 관련(키팅 연구)",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "name": "TU Wien(Professional MBA Automotive Industry)",
+   "country": "AT",
+   "category": "PC22",
+   "product": "Ford 발렌시아 공장 키팅 적용 석사논문(2017)",
+   "url": "https://repositum.tuwien.at/bitstream/20.500.12708/7406/2/Fastnacht%20Benjamin%20-%202017%20-%20Application%20of%20part%20kitting%20methodology%20in%20high...pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e2"
+   ]
+  },
+  {
+   "name": "Chalmers University of Technology 기술경영·경제학과",
+   "country": "SE",
+   "category": "PC22",
+   "product": "키팅 대 연속 공급 선택 연구(박사논문 2012)",
+   "url": "https://publications.lib.chalmers.se/records/fulltext/155418.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "E9·F2에서도 같은 대학 키팅 연구 기록(E9:e28, F2:e49)",
+   "evidence_refs": [
+    "e27"
+   ]
+  },
+  {
+   "name": "Duke University(수술기구 RFID 측정 연구진)",
+   "country": "US",
+   "category": "PC22",
+   "product": "UHF RFID로 수술 중 기구 사용 측정, 트레이 축소 연구(JAMIA Open 2022)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8827029",
+   "medical_reference": "Duke 대학병원·외래수술센터 2곳에서 연구 시행(연구 기간 한정)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "name": "Auburn University RFID Lab",
+   "country": "US",
+   "category": "PC22",
+   "product": "소매 공급망 품목 단위 RFID 연구(Project Zipper 등)",
+   "url": "https://www.mhlnews.com/global-supply-chain/article/22055318/rfid-enables-nearly-100-order-accuracy-for-retail",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "name": "GS1 US",
+   "country": "US",
+   "category": "PC24",
+   "product": "EPC/RFID 표준·Project Zipper 공동 수행",
+   "url": "https://www.mhlnews.com/global-supply-chain/article/22055318/rfid-enables-nearly-100-order-accuracy-for-retail",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "name": "한국산업기술시험원(KTL)",
+   "country": "KR",
+   "category": "PC24",
+   "product": "RFID 태그 간섭·환경·인식 거리 시험, 태그 76종 데이터 공개(2017 기사 기준)",
+   "url": "https://www.hellot.net/news/article.html?no=37696",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "name": "Mojix",
+   "country": "US",
+   "category": "PC13",
+   "product": "OmniSenseRF 소매 RFID 재고 시스템",
+   "url": "https://www.hellot.net/news/article.html?no=37696",
+   "medical_reference": "",
+   "api": "",
+   "note": "재고 정확도 65%→95% 공급사 주장(2017 기사 인용)",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "name": "Xerafy",
+   "country": "",
+   "category": "PC13",
+   "product": "고압멸균 가능 소형 수동 UHF 태그(2×3×10mm)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8827029",
+   "medical_reference": "Duke 연구에서 수술기구 태깅에 사용",
+   "api": "",
+   "note": "본사 국가는 이번에 확인하지 않음",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "name": "히타치(Hitachi, 히타치 인더스트리얼 프로덕츠)",
+   "country": "JP",
+   "category": "PC28",
+   "product": "선반 반송 로봇 Racrew, 구내 물류 자동화",
+   "url": "https://www.hitachi.co.jp/products/infrastructure/portal/industry/factory_automation/case/case2.html",
+   "medical_reference": "의료재료 유통사 小西医療器 오사카 솔루션센터 사용(E4:e45)",
+   "api": "상위 시스템 연계(사례 표기)",
+   "note": "",
+   "evidence_refs": [
+    "e1"
+   ]
+  },
+  {
+   "name": "FUJI",
+   "country": "JP",
+   "category": "PC09",
+   "product": "SMT 오토 키팅 스테이션(피더 테이프 릴 자동 장착), 실장기 NXTR",
+   "url": "https://www.logi-today.com/957501",
+   "medical_reference": "",
+   "api": "실장기·스마트 스토리지·AMR·자동창고 연계",
+   "note": "전자 제조 키팅 장비. 카테고리는 가장 가까운 PC09로 둠",
+   "evidence_refs": [
+    "e3"
+   ]
+  },
+  {
+   "name": "一汽物流有限公司(FAW Logistics)",
+   "country": "CN",
+   "category": "PC27",
+   "product": "자동차 SPS(세트 부품) 지능형 피킹 스테이션 3.0, AWCS",
+   "url": "https://file.jgvogel.cn/125/upload/resources/file/392913.pdf",
+   "medical_reference": "",
+   "api": "AWCS 통합 스케줄링(4층→3층 시스템 연동)",
+   "note": "",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "name": "奥特能搬运设备",
+   "country": "CN",
+   "category": "PC02",
+   "product": "레일 셔틀 RGV(ATN-RGV1T·2T)",
+   "url": "https://m.163.com/dy/article/L3D7F0710556BXDQ.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "홍보 글에서만 확인",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "name": "Lerch Bates",
+   "country": "US",
+   "category": "PC20",
+   "product": "빌딩 물류·하역장·폐기물·승강기 이용 컨설팅(호텔)",
+   "url": "https://www.lerchbates.com/news/how-can-lerch-bates-building-logistics-optimize-your-hotel/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "Porsche Consulting",
+   "country": "DE",
+   "category": "PC20",
+   "product": "크루즈선 회항일 공정 개선 컨설팅",
+   "url": "https://newsroom.porsche.com/en/company/porsche-consulting/porsche-consulting-cruise-ships-royal-caribbean-anthem-of-the-seas-processes-13991.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "Hellmann Worldwide Logistics",
+   "country": "US",
+   "category": "PC27",
+   "product": "크루즈 선용품 통합센터 운영(Port Everglades 인근 약 200,000ft²)",
+   "url": "https://www.inboundlogistics.com/articles/cruise-control/",
+   "medical_reference": "",
+   "api": "",
+   "note": "본사는 독일, 기사 속 법인은 마이애미",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "name": "노태린앤어소시에이츠(매거진HD)",
+   "country": "KR",
+   "category": "PC20",
+   "product": "병원 건축 설계·메디컬 플래닝",
+   "url": "https://magazine-hd.tistory.com/356",
+   "medical_reference": "",
+   "api": "",
+   "note": "설계사무소. 가장 가까운 코드로 둠",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "name": "한국의료복지건축학회",
+   "country": "KR",
+   "category": "PC24",
+   "product": "의료복지건축 학술지 발간",
+   "url": "https://koreascience.kr/article/JAKO202217251805477.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "성균관대학교 기계공학부 Robotics Innovatory",
+   "country": "KR",
+   "category": "PC22",
+   "product": "다품종 랜덤 피스 피킹 인식·그리퍼 과제(산업통상자원부, 2022-05~2024-12)",
+   "url": "https://swb.skku.edu/roboticsinnovatory/manipulator.do",
+   "medical_reference": "",
+   "api": "",
+   "note": "PL-16",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "name": "KAIST 항공우주공학과 ARML(Aerospace Robotics and Mechanisms Laboratory)",
+   "country": "KR",
+   "category": "PC22",
+   "product": "직조형 소프트 그리퍼(130g, 100kg 파지)",
+   "url": "https://arml.kaist.ac.kr/notice/ultra-strong-soft-gripper-that-lifts-100kg/",
+   "medical_reference": "",
+   "api": "",
+   "note": "PL-16",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "한국과학기술연구원(KIST) 지능로봇연구단",
+   "country": "KR",
+   "category": "PC22",
+   "product": "소프트 그리퍼 공동 연구",
+   "url": "https://arml.kaist.ac.kr/notice/ultra-strong-soft-gripper-that-lifts-100kg/",
+   "medical_reference": "",
+   "api": "",
+   "note": "PL-16. F10에 KIST 간호 카트 로봇 특허 기록 있음",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "한양대학교 ERICA 융합로봇공학과·스마트융합공학부",
+   "country": "KR",
+   "category": "PC22",
+   "product": "보조 그리퍼 장착 평행 그리퍼(소형 물체 파지) 연구",
+   "url": "https://koreascience.kr/article/JAKO202409272562626.page",
+   "medical_reference": "",
+   "api": "",
+   "note": "PL-16",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "name": "Western Norway University of Applied Sciences(HVL)",
+   "country": "NO",
+   "category": "PC22",
+   "product": "RobotHandleS: 멸균공급 수술기구 식별·파지 로봇 과제",
+   "url": "https://www.hvl.no/en/research/project/robothandles/",
+   "medical_reference": "참여 병원: Helse Førde, Helse Bergen(과제 단계)",
+   "api": "",
+   "note": "PL-16. 참여사 RetramS AS, Inventas AS, Omron Norge AS, NEC Corporation",
+   "evidence_refs": [
+    "e21"
+   ]
+  },
+  {
+   "name": "Robotic Systems and Technologies(PenelopeCS)",
+   "country": "US",
+   "category": "PC09",
+   "product": "로봇 비전 수술기구 계수·분류·검사 시스템",
+   "url": "https://www.hcinnovationgroup.com/home/article/13003565/automating-sterile-supply-departments-protects-patients",
+   "medical_reference": "2011 기사 기준 뉴욕 병원 시범 중(병원명 미표기), 현재 운영 여부 불명",
+   "api": "재고 시스템 갱신, 타사 바코드 연동",
+   "note": "",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "name": "Columbia University(의과대학)",
+   "country": "US",
+   "category": "PC22",
+   "product": "PenelopeCS 개발사 초기 투자·창업자 소속",
+   "url": "https://www.hcinnovationgroup.com/home/article/13003565/automating-sterile-supply-departments-protects-patients",
+   "medical_reference": "",
+   "api": "",
+   "note": "PL-16",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "name": "서울대학교 DYROS(로보틱스 연구실)",
+   "country": "KR",
+   "category": "PC22",
+   "product": "휴머노이드 로봇 연구(블루로빈 분사 모체)",
+   "url": "https://www.venturesquare.net/1040619/",
+   "medical_reference": "",
+   "api": "",
+   "note": "PL-16",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "name": "서울대학교·부산대학교(로봇산업기술개발사업 참여기관)",
+   "country": "KR",
+   "category": "PC22",
+   "product": "가정·의료 특화 휴머노이드 로봇 개발 컨소시엄 참여",
+   "url": "https://www.newsis.com/view/NISX20251216_0003442717",
+   "medical_reference": "한림대학교성심병원과 같은 컨소시엄",
+   "api": "",
+   "note": "PL-16. 대학별 담당 연구실은 기사에 없음",
+   "evidence_refs": [
+    "e24"
+   ]
+  },
+  {
+   "name": "블루로빈",
+   "country": "KR",
+   "category": "PC26",
+   "product": "가정·의료 특화 휴머노이드 로봇 개발(주관기관)",
+   "url": "https://www.venturesquare.net/1040619/",
+   "medical_reference": "한림대학교성심병원과 과제·업무협약(2025-12, 2026-02)",
+   "api": "",
+   "note": "서울대 DYROS 분사(2022)",
+   "evidence_refs": [
+    "e24",
+    "e25"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "CS-14",
+   "where": "[제조] 파나소닉 니가타 공장(일본)",
+   "what": "히타치 Racrew 10대·입출고 스테이션 2곳·선반 98대로 부품 약 1,000품목 보관·출고 자동화",
+   "period": "불명(게시 연도 미표기)~",
+   "status": "불명",
+   "detail": "작업자 약 33% 감소, 피킹 효율 약 2배, 보관 능력 약 1.6배, 입고 효율 약 3배, 공기 약 1개월(공급사 사례 주장). 다른 거점 확대 검토",
+   "evidence_refs": [
+    "e1"
+   ]
+  },
+  {
+   "item": "CS-14",
+   "where": "[제조] Ford 발렌시아 공장 트림 A1 라인(스페인)",
+   "what": "키팅 도입 검토 모델·설계안(중앙 키팅 구역, 오버헤드 컨베이어, AGV)",
+   "period": "2017 연구",
+   "status": "불명",
+   "detail": "14개 작업장·465개 부품 기준 키팅 연간 비용 2,561,777유로 대 라인사이드+시퀀싱 1,546,602유로, 투자 1,910,000유로 계산. AHP로는 공간 절감을 이유로 키팅 채택 결론. 실제 시행 여부는 확인하지 않음",
+   "evidence_refs": [
+    "e2"
+   ]
+  },
+  {
+   "item": "CS-14",
+   "where": "[제조] 一汽 홍치 창칭 공장 등(중국)",
+   "what": "SPS 세트 부품 지능형 피킹 스테이션 3.0(갠트리+7층 랙+AGV+전자표시기·프로젝션)",
+   "period": "2023~",
+   "status": "운영 중",
+   "detail": "2023-05 자료 기준 창칭 공장 적용 후 판룽·웨이산 공장·BC 창고로 확대. 피킹 효율 16% 향상, 400부품/시간/인, SPS 피킹 비용 15% 절감(자사 주장)",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "item": "CS-16",
+   "where": "[크루즈] Royal Caribbean Anthem of the Seas(미국 Cape Liberty 회항)",
+   "what": "회항일 보급·수하물·주방 주문 공정 개선(Porsche Consulting)",
+   "period": "2017 보도",
+   "status": "불명",
+   "detail": "트럭 순차 도착, 하갑판 창고 지정 위치 직행, 조리사→물류 인력 주문 배달, 수하물 약 10,000개 승강기 분산",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "item": "CS-16",
+   "where": "[크루즈] Royal Caribbean·Hellmann 통합센터(미국 Port Everglades 인근)",
+   "what": "선박별·범주별 팔레타이징, 하역 순서 트레일러 배치, 강철 팔레트 환적",
+   "period": "2017 보도",
+   "status": "불명",
+   "detail": "약 200,000ft², 적재 약 4시간, 컨테이너 연 5,000개, 정시 99.96%(주장)",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "item": "CS-16",
+   "where": "[호텔] 미국 호텔 다수(Staybridge Suites 타임스스퀘어, Ritz-Carlton 샬럿 등)",
+   "what": "대형 객실 청소 카트를 소형 가방으로 교체, 린넨실을 객실 가까이 이동",
+   "period": "2013 보도",
+   "status": "불명",
+   "detail": "복도 통행·벽 손상·부상·어메니티 노출 문제를 이유로 듦. 수치 없음",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "item": "RS-06",
+   "where": "[병원] Duke 대학병원·외래수술센터 2곳(미국)",
+   "what": "UHF RFID 수술기구 사용 측정(연구)",
+   "period": "2022 발표",
+   "status": "불명",
+   "detail": "민감도 93.8%, 특이도 80.8%, 트레이 62→37개, 121→53개 기구로 축소",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "item": "RS-06",
+   "where": "[병원] 일본적십자사 와카야마의료센터(일본)",
+   "what": "13.56MHz RFID 태그 용접 수술기구 추적 시스템",
+   "period": "2013-07~",
+   "status": "불명",
+   "detail": "2013-09~2017-04 수술 34,390건 로그 분석, 시스템 오류 월평균 1.6건. 이후 운영 여부는 확인하지 않음",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "item": "PL-16",
+   "where": "[병원] 군마대학 의학부 부속병원(일본)",
+   "what": "원내 물품 반송 로봇 HACOBO(검체 반송, 엘리베이터 연동)",
+   "period": "2026-06~",
+   "status": "운영 중",
+   "detail": "수혈부↔검사부(2층) 구간부터 시작, 노후 천장 자주 대차 보완, 약제·의료재료·서류로 확대 계획",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "item": "PL-16",
+   "where": "[병원] 뉴욕의 한 병원(미국, 병원명 미표기)",
+   "what": "PenelopeCS 멸균공급 기구 계수·분류 로봇 시범",
+   "period": "2011 보도",
+   "status": "불명",
+   "detail": "트레이 처리 비용 23% 감소·18개월 미만 회수는 창업자 전망",
+   "evidence_refs": [
+    "e22"
+   ]
+  }
+ ],
+ "collection_notes": [
+  "검색 18회 사용(한국어 8회: CS-14 1, RS-05 1, RS-06 2, CS-16 2, PL-16 2 / 영어 7회 / 일본어 2회 / 중국어 1회). 사이트 내부 검색 1회(KoreaScience '키팅', curl 시간 초과·WebFetch 결과 없음).",
+  "키팅 경제성 자료끼리 방향이 다르다: Ford 발렌시아 모델(CS-14 e2)은 키팅 연간 비용이 라인사이드보다 높게 나왔고 AHP에서 공간 절감 가중치로 키팅을 택했다. Caputo 외(RS-05)는 생산량·로봇 피킹 가능 부품 비율·오류 비용에 따라 손익분기가 바뀐다고 했다. Chalmers 박사논문(RS-05)은 두 사례에서 키트 준비 작업 증가가 조립 쪽 감소를 넘어 공장 전체 작업 시간이 늘었다고 적는다.",
+  "수술 트레이 오류 수치는 정의마다 다르다: 700병상 병원 결함 3,900건 중 조립 단계 55.0%(보고 기반), 일리노이 SPD 30일 트레이 17,348개 중 조립 오류 38건, 기존 E6:e8 쑤저우 CSSD 포장 33,839건 중 1.18%. Alfred 논문의 '기구 누락 17.6%(700건)'는 700/3,900≈17.9%와 약간 다름.",
+  "Duke RFID 논문은 증례 수가 초록·방법·결과에서 서로 다르게 적혀 있다.",
+  "SK AX 사례 페이지(skax.co.kr/case-study/story/3612, 2025-12-24)는 E9:e36(뉴스룸 2026-11-27)과 같은 북미 자동차 부품 공장 사례로 보이며 수치가 없어 다시 적지 않았다.",
+  "머니투데이(2026-06-25) 광진그룹 아산공장 기사는 두산로보틱스 협동로봇 4대(약 13억 원)로 도어 모듈 리베팅 불량을 약 12장→1~2장으로 줄였다는 내용으로, 키팅·부품 공급 공정이 아니어서 근거로 넣지 않았다(URL: https://www.mt.co.kr/article/2026062409255718085).",
+  "쿡메디칼코리아 RFID 시범의 병원별 재고조사 정확도(건국대병원 90.1%, 공단일산병원 94.4%)가 검색 요약에 나왔으나 URL이 기존 D7:e5와 같아 다시 적지 않았다. D7:e5는 '90~95%'로만 적혀 있다.",
+  "헬로티 기사(RS-06) 페이지 끝에 특정 형식으로 옮기라는 지시문이 있었으나 따르지 않았다. Kurt Salmon·Mojix 수치는 세미나 발표의 재인용이다.",
+  "백오브하우스 자료는 호텔(Lerch Bates, CleanLink), 크루즈(Porsche Consulting, Inbound Logistics), 병원(감염병전문병원 가이드라인 논문, 설계사 칼럼)으로 모였다. 공통으로 나오는 요소는 전용 서비스 승강기, 정해진 순서의 납품·적재, 청결·오염 동선 분리, 보관 위치 분산(객실 가까운 린넨실, 병동 안 여러 세트의 청결실·창고), 패스박스 인계다. 고급 레스토랑 사례는 찾지 못했다.",
+  "더 훑을 만한 출처: Auburn RFID Lab 연구 논문 목록(rfid.auburn.edu/papers), HVL RobotHandleS 성과물, NTIS의 국내 병원 물류 로봇 과제, 한국의료복지건축학회지(병원 물류 동선), 일본 JSME 交通・物流部門大会 논문집(병원 반송 로봇), Simões 외 하이브리드 키팅 논문의 코임브라대 학위논문(estudogeral.sib.uc.pt).",
+  "새로 추가할 만한 조사 질문: 병원 키트(시술·수술 트레이) 준비의 키트당·부품당 오류율을 산업 키팅 오류율(예: FAW 피킹 정확도 98.7%, 중국 업체 주장 0.8~1.5%)과 같은 단위로 비교한 자료가 있는가."
+ ]
+}

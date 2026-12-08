@@ -1,0 +1,1666 @@
+{
+ "batch": "G10",
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "PL-07",
+   "summary": "Google Patents에서 출원인(assignee)=트위니로 검색하면 90건이 나오고(다른 출원인 결과도 섞여 있음), 1쪽에는 KR102018832B1 'Automatic driving cart'(우선일 2018-11-29, 등록 2019-11-04), KR102451123B1 엘리베이터 승하차 방법(우선일 2021-01-13, 등록 2022-10-06), KR102517351B1 임시 장애물 판별 운송 로봇(2022-08-19, 등록 2023-04-03), KR102688609B1 그룹 주문을 로봇별로 나눠 다중 주문 피킹을 수행하는 서버(2023-12-22, 등록 2024-07-25), KR20240074740A 작업 할당 서버와 로봇을 포함하는 피킹 시스템, WO2023140509A1 물류 운송용 사람 추종 로봇, WO2024096190A1 다중 로봇 교통 제어 방법이 있다 (분야: 공통)",
+   "figure": "90",
+   "unit": "건(Google Patents 검색 결과 수, 2026-12-08 조회)",
+   "evidence_type": "사실",
+   "source_name": "Google Patents 검색(assignee=트위니)",
+   "source_type": "특허",
+   "url": "https://patents.google.com/xhr/query?url=assignee%3D%ED%8A%B8%EC%9C%84%EB%8B%88%26num%3D20&exp=",
+   "location": "검색 결과 1쪽(20건)",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "결과 수는 패밀리 중복·다른 출원인(예: 삼성전자 KR101665567B1) 포함 수치라 실제 보유 건수와 다를 수 있음. 제목은 Google Patents 영문 표기. 화장품 추천 키오스크 특허(KR101987189B1)도 출원인 트위니로 나옴"
+  },
+  {
+   "ref": "e2",
+   "item": "PL-07",
+   "summary": "Google Patents 출원인=유진로봇 검색 결과는 193건이고, 1쪽에는 KR101083700B1 'Robotic system for restaurant serving'(우선일 2009-04-02, 등록 2011-11-16), KR102172602B1 라이다 기반 위치추정·지도작성(2017-10-23, 등록 2020-11-02), KR102240518B1 자체 보정 3D 스캐닝 라이다(2018-05-16, 등록 2021-04-15), KR101844744B1 이동 로봇 원격 제어(2016-01-20, 등록 2018-04-05), KR101311295B1 이동 로봇 바퀴 조립체, 청소 로봇 관련 특허 등이 있다 (분야: 공통)",
+   "figure": "193",
+   "unit": "건(Google Patents 검색 결과 수, 2026-12-08 조회)",
+   "evidence_type": "사실",
+   "source_name": "Google Patents 검색(assignee=유진로봇)",
+   "source_type": "특허",
+   "url": "https://patents.google.com/xhr/query?url=assignee%3D%EC%9C%A0%EC%A7%84%EB%A1%9C%EB%B4%87%26num%3D20&exp=",
+   "location": "검색 결과 1쪽(20건)",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "1쪽에 한국과학기술연구원 특허(KR100912104B1)도 섞여 있어 결과 수는 상한값. 1쪽에서 병원 배송(GoCart) 직접 특허는 보이지 않음"
+  },
+  {
+   "ref": "e3",
+   "item": "PL-07",
+   "summary": "Google Patents 출원인=로보티즈 검색 결과는 124건이고, 1쪽에는 KR102449394B1 'Unmanned transport robot capable of delivery to multiple destinations'(우선일 2021-06-21, 등록 2022-09-30), KR102341219B1 자율주행 이동 로봇 구동 모듈(2019-11-25, 등록 2021-12-20), WO2021107545A2 자율주행 이동 로봇, WO2021010612A1 이동 로봇 플랫폼 시스템과 운용 방법, 액추에이터·사이클로이드 감속기·그리퍼 특허가 있다 (분야: 공통)",
+   "figure": "124",
+   "unit": "건(Google Patents 검색 결과 수, 2026-12-08 조회)",
+   "evidence_type": "사실",
+   "source_name": "Google Patents 검색(assignee=로보티즈)",
+   "source_type": "특허",
+   "url": "https://patents.google.com/xhr/query?url=assignee%3D%EB%A1%9C%EB%B3%B4%ED%8B%B0%EC%A6%88%26num%3D20&exp=",
+   "location": "검색 결과 1쪽(20건)",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "결과 수는 패밀리·국제출원 중복 포함. 로보티즈 인코포레이티드(미국 법인) 출원도 함께 나옴"
+  },
+  {
+   "ref": "e4",
+   "item": "PL-07",
+   "summary": "Google Patents 출원인=제이브이엠 검색 결과는 438건이고, 1쪽에는 KR20120095196A 'Automatic warehousing and delivery management system for medicine'(우선일 2011-02-18), KR101194189B1 자동 약품 관리 시스템(2010-04-06, 등록 2012-10-25), KR20130015708A 처방약 자동 인출 시스템(2011-08-04), KR101177180B1 약품 관리 장치(2010-01-11, 등록 2012-08-24), KR101123656B1·KR102322987B1 약포 검사 장치, 자동 약품 포장기·정제 카세트 특허가 있다 (분야: 약국·의약품)",
+   "figure": "438",
+   "unit": "건(Google Patents 검색 결과 수, 2026-12-08 조회)",
+   "evidence_type": "사실",
+   "source_name": "Google Patents 검색(assignee=제이브이엠)",
+   "source_type": "특허",
+   "url": "https://patents.google.com/xhr/query?url=assignee%3D%EC%A0%9C%EC%9D%B4%EB%B8%8C%EC%9D%B4%EC%97%A0%26num%3D20&exp=",
+   "location": "검색 결과 1쪽(20건)",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "결과 수는 패밀리·해외 출원 중복 포함 수치"
+  },
+  {
+   "ref": "e5",
+   "item": "PL-07",
+   "summary": "Google Patents 출원인=Aethon 검색 결과 20건 중 Aethon, Inc.·ST Engineering Aethon 출원은 US8041455B2 'Robotic cart pulling vehicle'(우선일 2002-08-30, 등록 2011-10-18), US9679270B2 로봇 주문·배송 시스템 소프트웨어(2005-10-14, 등록 2017-06-13), US9618931B2 물품 보안 운송 시스템(2008-12-05, 등록 2017-04-11), US10217077B2 물품 상태 정보 제공(2009-12-07, 등록 2019-02-26), US9619617B2 자산 위치·상태 판별(2009-08-13, 등록 2017-04-11), US9223313B2 자율 이동 로봇 모니터링·진단·추적 도구(2011-09-22, 등록 2015-12-29), US20200223632A1 자율 이동 배송 로봇과 관리 연속성(chain of custody) 시스템(2019-01-11), US12515342B2 적재물에 따른 적응형 이동 로봇 동작(2021-11-15, 등록 2026-01-06)이다 (분야: 병원)",
+   "figure": "20",
+   "unit": "건(검색 결과 수, 다른 Aethon 명칭 출원인 포함)",
+   "evidence_type": "사실",
+   "source_name": "Google Patents 검색(assignee=Aethon)",
+   "source_type": "특허",
+   "url": "https://patents.google.com/xhr/query?url=assignee%3DAethon%26num%3D20&exp=",
+   "location": "검색 결과 1쪽(20건)",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "20건 중 Aethon Therapeutics·Aethon Sports·Osom Products 등 무관 출원인 결과가 섞여 있어 Aethon 로봇 관련은 약 11건(HK 패밀리 포함). 1쪽에 Inmar의 'hospital pharmacy trays' 출원(US20190333008A1)도 나옴"
+  },
+  {
+   "ref": "e6",
+   "item": "PL-07",
+   "summary": "Google Patents 출원인=Diligent Robotics 검색 결과는 9건이며, US11298825B2 'Systems, apparatus, and methods for robotic learning and execution of skills'(우선일 2017-02-25, 등록 2022-04-12)와 그 패밀리(US20250262761A1, EP4292775A2, WO2020047120A1), 엘리베이터 자동 탑승 항법 출원 CA3292095A1·AU2024268390A1(우선일 2023-05-11), 다중 센서 인지 모델 WO2025222202A1(우선일 2024-04-19)이다 (분야: 병원)",
+   "figure": "9",
+   "unit": "건(Google Patents 검색 결과 수, 2026-12-08 조회)",
+   "evidence_type": "사실",
+   "source_name": "Google Patents 검색(assignee=Diligent Robotics)",
+   "source_type": "특허",
+   "url": "https://patents.google.com/xhr/query?url=assignee%3DDiligent%2BRobotics%26num%3D20&exp=",
+   "location": "검색 결과 전체(9건)",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "등록 특허는 1쪽 기준 US11298825B2 1건만 등록일 표시"
+  },
+  {
+   "ref": "e7",
+   "item": "PL-07",
+   "summary": "Google Patents 출원인=Omnicell 검색 결과는 459건이고, 1쪽에는 US7675421B2 'RFID cabinet'(우선일 2004-07-29, 등록 2010-03-09), AU2013344345B2 RFID 리더 여러 대를 단 보관 캐비닛(2012-11-19, 등록 2017-03-23), US10839952B2 약품 분배 캐비닛 시스템(2011-05-02, 등록 2020-11-17), US12062012B2 분배 장치 재고 관리(2011-12-05, 등록 2024-08-13), US11361278B2 광학 감지 기반 재고 관리(2020-03-31, 등록 2022-06-14), US8812153B2 약품 분배 카트, 합병된 Aesynt의 US10029856B2 중앙 약국에서 약품 운송 장치(2012-10-12, 등록 2018-07-24)가 있다 (분야: 병원)",
+   "figure": "459",
+   "unit": "건(Google Patents 검색 결과 수, 2026-12-08 조회)",
+   "evidence_type": "사실",
+   "source_name": "Google Patents 검색(assignee=Omnicell)",
+   "source_type": "특허",
+   "url": "https://patents.google.com/xhr/query?url=assignee%3DOmnicell%26num%3D20&exp=",
+   "location": "검색 결과 1쪽(20건)",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "결과 수는 패밀리·해외 출원 중복 포함. Aesynt Incorporated 명의 출원도 결과에 포함됨"
+  },
+  {
+   "ref": "e8",
+   "item": "PL-07",
+   "summary": "Google Patents 출원인=深圳市普渡科技有限公司(Pudu) 검색 결과는 3,650건으로 표시되고, 1쪽에는 CN107671867B 지능형 배송 로봇(우선일 2017-10-11, 등록 2024-08-16), CN107538463B 엘리베이터 자동 승하차 로봇(2017-10-11, 등록 2021-12-28), CN112947414B 로봇 스케줄링 방법(2021-01-26, 등록 2024-01-19), CN112894757B 로봇 자동 픽업 방법, 대만 디자인 TWD226624S 운반 로봇·TWD213223S 퇴식(回收) 배송 로봇이 있다 (분야: 공통)",
+   "figure": "3650",
+   "unit": "건(Google Patents 검색 결과 수 표시값, 2026-12-08 조회)",
+   "evidence_type": "사실",
+   "source_name": "Google Patents 검색(assignee=深圳市普渡科技有限公司)",
+   "source_type": "특허",
+   "url": "https://patents.google.com/xhr/query?url=assignee%3D%E6%B7%B1%E5%9C%B3%E5%B8%82%E6%99%AE%E6%B8%A1%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%26num%3D20&exp=",
+   "location": "검색 결과 1쪽(20건)",
+   "source_date": "2026-12",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "출원인명을 따옴표 없이 넣어 '科技有限公司' 등 토큰이 다른 출원인과 겹쳤을 수 있어 3,650건은 상한값으로 봐야 함. 1쪽에 深圳市普渡怒放科技有限公司 출원도 섞임. 따옴표 재검색은 503으로 실패"
+  },
+  {
+   "ref": "e10",
+   "item": "TE-E12",
+   "summary": "공공데이터포털 '전국안심택배함표준데이터'(지방자치단체 제공, 등록 2020-09-15, 수정 2025-07-10, 반기 갱신)는 범죄 예방을 위해 공공장소에 설치한 무인택배함 정보를 시설명·주소·위경도·요일별 운영시각·무료이용시간·연체료·제어방식구분코드·사용방법·택배함종류코드·칸개수·칸 깊이·너비·높이·설치일자·관리기관 항목으로 제공한다 (분야: 공공·생활 택배)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "공공데이터포털(data.go.kr)",
+   "source_type": "공공·법령",
+   "url": "https://www.data.go.kr/data/15034534/standard.do",
+   "location": "데이터셋 상세 페이지 항목 목록",
+   "source_date": "2025-07",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "병원 직원용 락커 자료는 아님. 검색 요약에는 광양의 병원 주차장 옆 택배함 행이 있다고 나왔으나 원문 데이터에서 확인하지 않음. 국내 병원 직원용 스마트 락커 도입 기사는 이번에도 못 찾음"
+  },
+  {
+   "ref": "e11",
+   "item": "TE-F05",
+   "summary": "데일리팜(2025-09-30): 약국 체인 참약사가 솔루엠과 '스마트약국' PoC를 시작해 수원스타약국, 참약사 성북1호점, 솔스퀘어 내 티라노약국 3곳에 설치를 마쳤다. 매대마다 소형 ESL 태그를 달아 중앙 서버에서 가격·재고·프로모션 정보를 실시간으로 바꾸고, 주요 위치에 13.3인치 대형 ESL 디스플레이를 두며, BLE 트래킹으로 고객 동선·체류 시간을 익명 수집한다 (분야: 약국)",
+   "figure": "3",
+   "unit": "곳(설치 약국)",
+   "evidence_type": "사실",
+   "source_name": "데일리팜",
+   "source_type": "언론",
+   "url": "https://dailypharm.com/user/news/1618",
+   "location": "기사 본문",
+   "source_date": "2025-09",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "ESL 개수·규격·기간은 기사에 없음. 피킹용 LED 점멸·위치 표시 언급 없음"
+  },
+  {
+   "ref": "e12",
+   "item": "TE-F05",
+   "summary": "ZKONG 보도(2026-04-29): 중국 ZKONG(Hangzhou Zkong Networks)이 GC그룹 계열 헬스케어 IT 기업 유비케어와 제휴해 한국 약국에 ESL을 공급하며, 현재 계획은 약 100개 약국이다. 클라우드 ESL 플랫폼으로 실시간 가격 갱신·가격 표준화, 다점포 중앙 관리, POS·ERP 연동을 내세우고, 유비케어가 국내 약국의 약 50%에 닿는다고 적었다 (분야: 약국)",
+   "figure": "100",
+   "unit": "곳(계획 약국 수, 약)",
+   "evidence_type": "주장",
+   "source_name": "ZKONG 뉴스",
+   "source_type": "기업 자료",
+   "url": "https://www.zkong.com/news/zkong-partners-with-ub-care-to-advance-esl-adoption-in-south-koreas-pharmacy-digitalization.html",
+   "location": "보도 본문",
+   "source_date": "2026-04",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "재고·위치 점멸 기능 언급 없음. 단계적 확대라고만 하고 설치 일정은 없음"
+  },
+  {
+   "ref": "e13",
+   "item": "TE-F05",
+   "summary": "아시아경제 영문판(2025-12-01): ESL 업체 텔리카(Tellica)가 창고형 약국 메가팩토리와 스마트약국 모델을 만들기로 했고, 메가팩토리 성남점에 텔리카 ESL이 설치돼 있다. ESL로 가격·상품 정보를 디지털 관리해 종이 가격표 교체를 대신하고, 중앙 서버에서 가격·재고·프로모션을 실시간 갱신하며, 멀티비전 사이니지와 일별 판매 데이터 AI 분석을 함께 쓴다 (분야: 약국)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "아시아경제(The Asia Business Daily)",
+   "source_type": "언론",
+   "url": "https://view.asiae.co.kr/en/article/2025120110103535509",
+   "location": "기사 본문",
+   "source_date": "2025-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "매장 수·ESL 수량 없음. 위치 점멸 피킹 언급 없음"
+  },
+  {
+   "ref": "e14",
+   "item": "TE-F02",
+   "summary": "숭실대 연구(대한의료정보학회지 15권 3호, 2009, 303~312쪽)는 국내 한 대형병원의 바코드 투약 확인 시스템(환자 손목 1차원 바코드, 약품·혈액백 2차원 바코드, 무선 PDA)을 다뤘다. 14개 병동에 적용해 항암제 처방 약 85%·수혈 처방 약 10%에 썼고, 파일럿(2009-04~07) 동안 바코드 판독 이용률이 항암제 68%→81%, 수혈 65%→77%로 올랐으며, 장애 115건 중 바코드 판독 혼동 53%, PDA 배터리 방전 19%였다. 시범 기간 장애 분류는 PDA 오작동 47%, 배터리 방전 24%, 판독 혼동 15%였다 (분야: 병원)",
+   "figure": "115",
+   "unit": "건(파일럿 기간 장애)",
+   "evidence_type": "사실",
+   "source_name": "Journal of Korean Society of Medical Informatics(KoreaMed Synapse)",
+   "source_type": "학술",
+   "url": "https://synapse.koreamed.org/articles/1035536",
+   "location": "초록·본문 결과",
+   "source_date": "2009-09",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "피킹이 아닌 투약 시점 스캔 검증이며 최근 3년 자료가 아님. 같은 논문이 e-hir.org(number=526)에도 있음. 병동 무선 AP 약 800대 사용"
+  },
+  {
+   "ref": "e15",
+   "item": "TE-N07",
+   "summary": "LG유플러스 보도자료(2023-11-15) 'U+로봇 고도화': 실시간 관제·원격제어·사용량 통계 플랫폼에 4단계 데이터 파이프라인을 두고 로봇 사용·로봇 품질·케어 고객 3개 주제 리포트를 만들며, 실시간 에러 정보로 주행·부품·연동 에러를 수집한다. 개선 전에는 고객이 고객센터에 상황을 설명하고 A/S 기사가 주행 테스트로 원인을 찾느라 시간이 오래 걸렸으나, 개선 후 대리점이 문제를 미리 파악하고 방문한다고 밝혔다 (분야: 외식 서빙·공통)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "LG 보도자료(LG유플러스)",
+   "source_type": "기업 자료",
+   "url": "https://www.lg.co.kr/media/release/26991",
+   "location": "보도자료 본문",
+   "source_date": "2023-11",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "가동률·고장 건수·로봇 대수 같은 수치는 없음. 국내 서비스 로봇 실측 가동률 공개 자료는 이번에도 못 찾음. 관련: 자영업자 114명 설문(서빙 로봇 사용 중단 57.7%, 기기 오류 이유, C7 원자료 hankyung 2026042674661), 카카오모빌리티·로보티즈 호텔 가동률 8배(F6 원자료)"
+  },
+  {
+   "ref": "e16",
+   "item": "TE-N08",
+   "summary": "머니투데이(2025-04-08): 로봇 무선충전 솔루션 'ELYX'를 개발한 에타일렉트로닉스가 KC 전자파 적합성 인증시험을 통과했다고 밝히며 '국내 최초'라고 소개했다 (분야: 공통)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "머니투데이",
+   "source_type": "언론",
+   "url": "https://www.mt.co.kr/future/2025/04/08/2025040810491910327",
+   "location": "기사 본문",
+   "source_date": "2025-04",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "기사에 취득 기간·비용·시험기관은 없음"
+  },
+  {
+   "ref": "e17",
+   "item": "TE-N08",
+   "summary": "벤처스퀘어(2025-12-31): 에타일렉트로닉스는 2024년 9월부터 과기정통부와 전자파 적합성 시험 기준·안전성 검증 방법을 검토하며 인증 기준 마련에 참여했고, 2025년 3월 무선충전기 인증 기준을 50W 이하에서 1kW 이하로 넓히는 제도 개선을 이끈 뒤, 2025년 4월 KC 인증을 받은 로봇 무선충전 솔루션 ELYX를 출시했다 (분야: 공통)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "벤처스퀘어",
+   "source_type": "언론",
+   "url": "https://www.venturesquare.net/1030047/",
+   "location": "기사 본문",
+   "source_date": "2025-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "기준 자체가 없던 품목이라 기준 마련(2024-09)부터 인증(2025-04)까지 약 7개월이 걸린 흐름이 기사에서 읽히나, 순수 시험·인증 소요 기간과 비용은 기사에 없음. 연도는 기사 날짜로 추정"
+  },
+  {
+   "ref": "e18",
+   "item": "TE-N08",
+   "summary": "SBS Biz(2026-09-08): 국무회의 의결로 자체 생산 공장이 없는 로봇 등 첨단산업 설계·개발기업도 KS 인증을 받을 수 있게 되며, 공포 후 6개월 유예를 거쳐 내년 3월부터 시행된다. 기존에는 공장 보유를 전제로 심사해 설계·개발 중심 기업은 인증을 받기 어려웠고, 개정안은 생산방식별로 심사 유형을 나누며 중소기업·소상공인에게 인증 비용과 시험·검사장비를 무료 지원하고 우수 기업은 정기심사를 면제한다 (분야: 공통)",
+   "figure": "6",
+   "unit": "개월(공포 후 유예)",
+   "evidence_type": "사실",
+   "source_name": "SBS Biz",
+   "source_type": "언론",
+   "url": "https://biz.sbs.co.kr/amp/article/20000333413",
+   "location": "기사 본문",
+   "source_date": "2026-09",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "KS 인증(임의 인증)에 관한 내용으로 KC 의무 인증과는 별개. 시행 시점은 기사 연도 기준 2027-03으로 보임"
+  },
+  {
+   "ref": "e19",
+   "item": "TE-N08",
+   "summary": "MTN(2026-02-18) 기사는 국내에 휴머노이드 로봇에 관한 명확한 안전 규정이 없다고 쓰고, 명시되지 않은 신기술은 포지티브 규제 아래 현장 활용이 어렵다며 에이로봇이 받은 규제 샌드박스 승인이 특정 지역 한시 조치라고 전한다. 같은 기사에 유니트리 G1 대당 3,000만원대, 에이로봇 산업 현장용 모델 상한 7,000만원이 나온다 (분야: 제조·공통)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "의견",
+   "source_name": "MTN 머니투데이방송",
+   "source_type": "언론",
+   "url": "https://news.mtn.co.kr/news-detail/2026021516001844040",
+   "location": "기사 본문",
+   "source_date": "2026-02",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "KC 인증 기간·비용 수치는 없음. 국내 로봇 업체의 KC 취득 기간·비용 인터뷰 사례는 이번에도 못 찾음"
+  },
+  {
+   "ref": "e20",
+   "item": "PL-07",
+   "summary": "Google Patents 출원인=클로봇 검색 결과는 71건이고, 1쪽에는 KR102573512B1 이동 로봇 엘리베이터 탑승 방법·서버(우선일 2022-11-09, 등록 2023-09-04), KR102848423B1 공간 내 무인 이동체의 엘리베이터 이용 제어 서버(2022-12-26, 등록 2025-08-21), KR102585350B1 무인 이동체 탑승 판단(2022-09-22, 등록 2023-10-10), KR102479390B1 회피 불가 장애물 대응 이동 제어 서버(2021-04-12, 등록 2022-12-20), KR102593662B1 장애 상황 유형별 판단·관리(2020-06-18, 등록 2023-10-25), KR102568651B1 다중 로봇 경로 생성용 위상 지도(2022-10-26, 등록 2023-08-22), KR20230101219A gRPC 기반 이종 로봇 제어, KR20200036073A 클라우드 로봇 서비스 통합 관리가 있다 (분야: 공통)",
+   "figure": "71",
+   "unit": "건(Google Patents 검색 결과 수, 2026-12-08 조회)",
+   "evidence_type": "사실",
+   "source_name": "Google Patents 검색(assignee=클로봇)",
+   "source_type": "특허",
+   "url": "https://patents.google.com/xhr/query?url=assignee%3D%ED%81%B4%EB%A1%9C%EB%B4%87%26num%3D20&exp=",
+   "location": "검색 결과 1쪽(20건)",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "1쪽에 서울시립대·한국기술교육대 출원 2건이 섞여 있어 결과 수는 상한값. 첫 시도는 503, 재시도에서 열림"
+  },
+  {
+   "ref": "e21",
+   "item": "PL-07",
+   "summary": "Google Patents 출원인=\"擎朗\"(Keenon) 검색 결과는 1,824건이고, 1쪽에는 上海擎朗智能科技 CN111906780B 물품 배송 방법·로봇(우선일 2020-06-30, 등록 2022-04-01), CN111899131B 물품 배송 방법·장치(2020-06-30, 등록 2024-04-09), CN112757303A 로봇 제어 방법·운송 시스템(2021-01-15), CN111645075B 소독 로봇 제어(2020-06-08, 등록 2022-03-25), CN106468553B 랜드마크 기반 위치추정(2016-08-30, 등록 2019-11-12), CN114035584B 장애물 감지(2021-11-18, 등록 2024-03-29)와 계열사 武汉擎朗·泰州擎朗의 청소 로봇·경로 최적화 출원이 있다 (분야: 공통)",
+   "figure": "1824",
+   "unit": "건(Google Patents 검색 결과 수, 2026-12-08 조회)",
+   "evidence_type": "사실",
+   "source_name": "Google Patents 검색(assignee=\"擎朗\")",
+   "source_type": "특허",
+   "url": "https://patents.google.com/xhr/query?url=assignee%3D%22%E6%93%8E%E6%9C%97%22%26num%3D20&exp=",
+   "location": "검색 결과 1쪽(20건)",
+   "source_date": "2026-12",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "실용신안(U)·공개(A)·등록(B)·패밀리 중복이 모두 포함된 수치. 계열사(武汉·泰州) 출원 포함. 첫 시도 503, 재시도에서 열림"
+  },
+  {
+   "ref": "e22",
+   "item": "PL-07",
+   "summary": "Google Patents 출원인=Swisslog, 키워드 hospital 검색 결과는 41건이고, 1쪽에는 Swisslog Healthcare Solutions US8641329B2 기송관 구역 교환 시스템(우선일 2010-08-25, 등록 2014-02-04), Translogic Corporation US9656815B2 캐리어·적재물 식별 기반 기송관 제어(2012-09-13, 등록 2017-05-23), Swisslog Logistics US9651458B2 AGV 센서 자동 안전 검증(2014-09-19, 등록 2017-05-16), Swisslog Italia US11897640B2 정맥주사 조제 기계(2016-03-07, 등록 2024-02-13)·EP3304504A1 자동 보관·분배 시스템과 피킹 유닛, 스위스로그 코리아 WO2018052160A1 약품 분배기(2016-09-19), 上海瑞仕格医疗科技 CN215754507U 약품 분배 기구(2021-09-08, 등록 2022-02-08)가 있다 (분야: 병원)",
+   "figure": "41",
+   "unit": "건(Google Patents 검색 결과 수, 2026-12-08 조회)",
+   "evidence_type": "사실",
+   "source_name": "Google Patents 검색(assignee=Swisslog, q=hospital)",
+   "source_type": "특허",
+   "url": "https://patents.google.com/xhr/query?url=assignee%3DSwisslog%26q%3D(hospital)%26num%3D20&exp=",
+   "location": "검색 결과 1쪽(20건)",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "hospital 키워드로 좁힌 수치라 Swisslog 전체 보유 건수가 아님. 기송관 특허 일부는 Translogic Corporation 명의(e30 참조)"
+  },
+  {
+   "ref": "e23",
+   "item": "PL-07",
+   "summary": "쿠키뉴스(2022-01, 특허청 자료 인용)에 따르면 물류로봇 관련 특허출원은 2016~2020년 연평균 29% 늘었고, 출원인은 내국인 78%·외국인 22%이며, 국내 출원인 유형은 중소기업 32%, 대기업 22%, 대학·연구소 15%, 개인 8% 순이다. 대기업 출원은 주춤했지만 중소기업 출원은 2018년 이후 연평균 90% 늘었다 (분야: 공통)",
+   "figure": "29",
+   "unit": "%(2016~2020 연평균 출원 증가율)",
+   "evidence_type": "사실",
+   "source_name": "쿠키뉴스(특허청 자료 인용)",
+   "source_type": "언론",
+   "url": "https://www.kukinews.com/article/view/kuk202201280041",
+   "location": "기사 본문",
+   "source_date": "2022-01",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "기사 원문은 403으로 열리지 않음. 같은 내용의 KDI 경제정보센터 자료(eiec.kdi.re.kr num=290730)는 503"
+  },
+  {
+   "ref": "e24",
+   "item": "PL-07",
+   "summary": "서울신문(2020-10-26)은 특허청 집계로 2011~2020년 8월 서비스 로봇 특허출원이 496건이며, 2011~2015년 연평균 21건에서 2019년 109건으로 늘었고 2020년 8월까지 84건이라고 전한다. 출원인은 대기업 31%(152건), 중소기업 31%(152건), 대학·연구소 18%(91건), 개인 15%(73건), 외국인 5%(27건)이고, 분야는 안내·접객 51.3%(254건), 물류·배송 161건, 헬스케어 80건이다 (분야: 공통)",
+   "figure": "161",
+   "unit": "건(물류·배송 서비스 로봇 출원, 2011~2020-08)",
+   "evidence_type": "사실",
+   "source_name": "서울신문",
+   "source_type": "언론",
+   "url": "https://m.go.seoul.co.kr/news/2020/10/26/20201026500073",
+   "location": "기사 본문",
+   "source_date": "2020-10",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "기사에 개별 출원인 이름은 없음"
+  },
+  {
+   "ref": "e25",
+   "item": "PL-10",
+   "summary": "조달청 '용역 카탈로그계약 특수조건'(조달청 공고 제2026-18호, 2026-01-08 개정)은 용역에 임차·대여를 포함하고, 카탈로그 계약을 품질·기능·과업이 비슷한 용역을 2인 이상과 계약해 수요기관이 고르게 하는 방식으로 정의하며, 계약 상품을 종합쇼핑몰(shop.g2b.go.kr)에 등록한다(제2조, 제4조). 계약기간은 계약서에 따르고(제5조), 계약기간이 1년 6개월을 넘으면 매 1년 6개월마다 30일 이내 중간점검을 할 수 있으며(제16조), 세부품명 기준 계약상대자가 1인만 남으면 2개사 이상 등록될 때까지 판매를 중지할 수 있다(제20조 제1호) (분야: 공공기관 공통)",
+   "figure": "2",
+   "unit": "개사 이상(세부품명별 계약상대자)",
+   "evidence_type": "사실",
+   "source_name": "국가법령정보센터(조달청 공고)",
+   "source_type": "공공·법령",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=160904837",
+   "location": "제2조, 제4조, 제5조, 제16조, 제20조",
+   "source_date": "2026-01",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "PDF(23쪽) 내려받아 텍스트 추출. F9:e13(업무처리규정)의 짝 문서로 F9 메모에 '미열람'으로 남아 있던 파일. 서빙·배송 로봇 임대 상품의 등록 업체·가격은 이 문서에 없음"
+  },
+  {
+   "ref": "e26",
+   "item": "TE-E12",
+   "summary": "RFID Journal(2024-09-17): 포르투갈 북부 Centro Hospitalar de Entre Douro e Vouga(1차 진료시설 포함 450병상)는 Polytex의 RFID 유니폼 디스펜서를 수술 부문부터 도입했다. 직원이 지문으로 인증하면 로봇팔이 맞는 사이즈를 6초 안에 내주고, 반납하지 않으면 새 세트를 받을 수 없다. 디스펜서 용량은 D200 약 600벌, D300 약 1,200벌이며, 세탁량 15% 감소, 의류 구매비 연 약 15만 유로에서 절반 이하로 감소, ROI 약 2년 이하 예상을 보고했다. 도입 전에는 직원이 유니폼을 쌓아 두는 문제(한 직원이 50벌 보관)가 있었다 (분야: 병원)",
+   "figure": "600",
+   "unit": "벌(D200 디스펜서 용량, 약)",
+   "evidence_type": "주장",
+   "source_name": "RFID Journal",
+   "source_type": "언론",
+   "url": "https://www.rfidjournal.com/?p=221662",
+   "location": "기사 본문",
+   "source_date": "2024-09",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "디스펜서 대수는 기사에 없음. 세탁량 2톤 감소(주 16톤) 문장은 원문이 엉켜 있어 불확실"
+  },
+  {
+   "ref": "e27",
+   "item": "TE-E12",
+   "summary": "RFID Journal(2023-08-09): IRG Systems(기구·생산), Pozi Technologies(시스템·소프트웨어), Keonn(RFID 리더·안테나)이 만든 작업복 RFID 스마트 캐비닛을 헝가리 한 시립병원(세탁 서비스의 일부로 의료진 유니폼 지급)과 한 산업체가 쓰고 있다. 사용자는 터치스크린에서 PIN·출입카드로 인증해 사이즈를 고르면 해당 문이 열리고, 문이 닫히면 남은 태그를 읽어 사라진 태그를 마지막 사용자에게 지급된 것으로 기록한다. 사용한 옷은 수거함에 넣으면 동작 센서가 RFID 읽기를 시작하고, 서버는 클라우드·로컬, 통신은 WLAN·LAN·셀룰러다. 비용은 전담 세탁 인력 1명 인건비와 비슷한 수준을 목표로 했다고 한다 (분야: 병원·제조)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "RFID Journal",
+   "source_type": "언론",
+   "url": "https://www.rfidjournal.com/?p=200121",
+   "location": "기사 본문",
+   "source_date": "2023-08",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "캐비닛 대수·정확도·가격 수치는 없음. 같은 검색에 나온 R.W. Martin 수술복 디스펜서 기사(rfidjournal p=225274)는 F1 원자료에 이미 있음"
+  },
+  {
+   "ref": "e28",
+   "item": "PL-17",
+   "summary": "미국 보훈부(VA) 설계 지침 PG 18-3 Topic 18(2023-07-01)은 A/E가 의료 운송 물류 컨설턴트(MTLC)를 VA 승인을 받아 두도록 하고, MTLC는 자재관리·식음 수령·폐기물·사람·물자 수직·수평 이송·멸균공급·자동·수동 물자 취급의 연구·설계·시공관리를 5년 이상 해 왔고 비슷한 범위의 완공·가동 중 의료시설 3곳 이상 실적이 있어야 한다(AGV·AMR·기송관·쓰레기·린넨 기송 시스템도 각 3건 실적, 없으면 전문 하도 컨설턴트 지정). 장비 공급사나 그 직원은 MTLC가 될 수 없고 설계는 특정 제품에 묶이지 않아야 한다. 표 18-1은 연면적 200,000 BGSF 이상이면 운송물류분석(TLA), 100,000 BGSF 이상이면 자재관리분석(MMA), 50,000 BGSF 이상이면 폐기물관리분석을 요구한다 (분야: 병원)",
+   "figure": "3",
+   "unit": "곳(완공·가동 중 의료시설 실적 최소)",
+   "evidence_type": "사실",
+   "source_name": "U.S. Department of Veterans Affairs PG 18-3 (WBDG 게시)",
+   "source_type": "공공·법령",
+   "url": "https://www.wbdg.org/FFC/VA/VAPROC/pg18_3_18.pdf",
+   "location": "1. Scope, 2.A~F, Table 18-1, 3.A~B",
+   "source_date": "2023-07",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "wbdg.org 주소는 nibs-s3-wbdg3-production.s3.us-east-1.amazonaws.com 으로 리다이렉트되며, PDF를 내려받아 텍스트 추출. VA는 플레이어 DB에 P-472로 있음"
+  },
+  {
+   "ref": "e29",
+   "item": "PL-17",
+   "summary": "독일 Fraunhofer IML의 병원 물류 서비스는 병동 공급 프로세스 개별 설계(보관 투명성·재고 비용), 입지·보관·물류 흐름·운송을 아우르는 병원 내부 물류 시스템 계획·분석·설계, 병원 전체 자원·인력·물자 흐름을 스케줄링하는 물류 관제센터 구축, 개원 전 공급 프로세스·물류 공간·기술 시스템을 정하는 물류 운영 개념, 개선 여지를 찾아 우선순위를 매기는 '물류 점검(logistics check)'으로 구성된다 (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Fraunhofer IML",
+   "source_type": "기업 자료",
+   "url": "https://www.iml.fraunhofer.de/en/fields_of_activity/logistics--traffic--environment/health_care_logistics_en/hospital-logistics.html",
+   "location": "Hospital logistics 서비스 목록",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "연구소 페이지로 참고 병원·수치는 없음. 기관 유형은 연구소(PC22)이나 PL-17 지시에 따라 PC20으로도 기록"
+  },
+  {
+   "ref": "e30",
+   "item": "PL-17",
+   "summary": "Swisslog Healthcare 미국 사이트의 '계획·설계 분석' 컨설팅 주소는 TransLogic Corporation의 'Design Assist' 페이지로 넘어간다. Design Assist는 기본설계·계획설계 초기에 건축가·발주자·CM과 함께 들어가 송풍기·스테이션·관로·전력·공간·서비스 접근·시스템 성능 시뮬레이션과 3D 모델을 만들고 설계 도면을 보완하는 기송관(pneumatic tube) 전용 서비스이며, 엔지니어링 인증 설계는 아니라고 밝힌다 (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "TransLogic Corporation",
+   "source_type": "기업 자료",
+   "url": "https://www.translogic.com/en/services/design-assist",
+   "location": "Design Assist 페이지",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "검색 요약에는 Swisslog 페이지가 기송관 타당성·스테이션 배치 SDA와 워크플로 분석을 제공하고 SDA 후 용량 10~15% 개선을 주장한다고 나왔으나, 해당 URL은 TransLogic로 리다이렉트되어 원문에서 그 수치는 확인 못 함. 가격 언급 없음"
+  },
+  {
+   "ref": "e31",
+   "item": "PL-17",
+   "summary": "한국보건산업진흥원 스마트병원 사업 페이지는 사업성과 항목에 '지능형 물류 관리'(세부 적용 모델: 스마트 재고관리 시스템)를 두고 컨설팅 성과 링크를 달아 두었으며, 맞춤형 확산 지원 자문단 선도병원으로 삼성서울병원을, 외래 선도모델에 '인공지능기반 물류이송시스템(배송 로봇)'을 적었다 (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "한국보건산업진흥원(KHIDI)",
+   "source_type": "공공·법령",
+   "url": "https://www.khidi.or.kr/smart-hospital",
+   "location": "스마트병원 사업성과·선도모델 목록",
+   "source_date": "",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "사업 연도·수행 업체·예산은 페이지에 없음. 컨설팅 성과 상세 페이지는 열지 않음"
+  },
+  {
+   "ref": "e32",
+   "item": "PL-17",
+   "summary": "아시아경제 영문판(2023-05-18): 현대무벡스가 사토리우스코리아오퍼레이션스와 송도 캠퍼스 자동창고 공급 계약을 맺었다. 스태커 크레인·미니로드·RTV 자동창고에 분배(DAS)·제어(WCS) 시스템을 넣고 생산 라인별 필요 자재를 묶는 피킹 기능을 두며 2025년 완공 예정이라고 했다 (분야: 바이오 제조)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "아시아경제(The Asia Business Daily)",
+   "source_type": "언론",
+   "url": "https://view.asiae.co.kr/en/article/2023051808550375280",
+   "location": "기사 본문",
+   "source_date": "2023-05",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "용량·계약금액은 기사에 없음. 설계·컨설팅 범위를 따로 적지 않은 SI 공급 계약"
+  },
+  {
+   "ref": "e33",
+   "item": "PL-17",
+   "summary": "바이라인네트워크(2026-11-02): 콜로세움은 물류센터 운영자가 센터 현황 10개 항목을 넣으면 약 56개 설비 패키지 중 약 9개를 추천하고 현장 진단·상담으로 구성을 확정하는 '볼트 CRM'을 내놓았으며, 같은 데이터로 제안서·ROI 분석·3D 시뮬레이션을 만든다. 기존 방식은 제안서 약 3주, 견적 비교 최대 3개월, 전체 4~6개월이 걸린다고 하고 이를 4~5일 이내로 줄이는 것이 목표다. 물류센터 65곳 이상, 설비 업체 25곳(아세테크 포함)과 제휴했고, 오토스토어 빈 단위 보관료가 팔레트보다 약 3.5~4.8배 높다고 분석했다 (분야: 이커머스 풀필먼트)",
+   "figure": "4~6",
+   "unit": "개월(기존 자동화 설비 검토 기간)",
+   "evidence_type": "주장",
+   "source_name": "바이라인네트워크",
+   "source_type": "언론",
+   "url": "https://byline.network/2026/11/02_291827373/",
+   "location": "기사 본문",
+   "source_date": "2026-11",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "서비스 가격 없음. 같은 기사 다른 주소(byline.network/?p=9004111222625715)도 검색에 나옴"
+  },
+  {
+   "ref": "e34",
+   "item": "PL-17",
+   "summary": "지멘스 한국어 '디지털 물류 컨설팅' 페이지는 물류 전략·계획(공급망 대안 설계), 물류 디지털 트윈(시나리오 시뮬레이션·최적화), 물류 운영(제조·구매 결정 등 비즈니스 사례 평가) 세 영역을 소개하고, 500개 이상 프로젝트, TOP CONSULTANT 상 7회 수상을 내세운다 (분야: 공통)",
+   "figure": "500",
+   "unit": "개 이상(프로젝트)",
+   "evidence_type": "주장",
+   "source_name": "Siemens Korea",
+   "source_type": "기업 자료",
+   "url": "https://www.siemens.com/ko-kr/products/digital-logistics/consulting/",
+   "location": "디지털 물류 컨설팅 개요",
+   "source_date": "",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "의료·병원 언급 없음"
+  },
+  {
+   "ref": "e35",
+   "item": "PL-17",
+   "summary": "한국생산성본부(KPC) 교육과정 '데이터 분석을 통한 물류 자동화시스템 설계 및 구축'(2024-12-16~17, 2일 14시간)은 정가 540,000원(KPC 유료 법인회원 490,000원, 비환급)이며, AS/RS·미니로드·셔틀·컨베이어·AGV·AMR·GTP·풋월·로봇 피킹, WMS·WCS·PLC, 물류센터 프로젝트 단계와 타당성 분석·컨설팅 방법·물동량 흐름도, 도소매·이커머스·헬스케어·화장품·패션·산업 현장 사례를 다룬다 (분야: 공통)",
+   "figure": "540000",
+   "unit": "원(정가, 2일 과정)",
+   "evidence_type": "사실",
+   "source_name": "한국생산성본부",
+   "source_type": "기업 자료",
+   "url": "https://www.kpc.or.kr/PTWED003_dtil_view.do?ecno=43527",
+   "location": "과정 상세(일정·수강료·커리큘럼)",
+   "source_date": "2024-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "페이지 안 다른 표에는 510,000원(일반·특별회원)도 있어 금액 표기가 엇갈림. 강사 소속은 없음"
+  },
+  {
+   "ref": "e36",
+   "item": "PL-17",
+   "summary": "LogiToday(2018) 보도: 시미즈건설(清水建設)이 방 배치 등 변수를 바꿔 가며 반복 시뮬레이션해 병원 내 물류 동선을 보여 주는 '병원물류동선계획지원시스템(サプライくん)'을 개발했고, 병원 동선 평가·계획 컨설팅도 하겠다고 밝혔으며, 컨설팅 비용은 병원 규모에 따라 다르지만 200병상 규모에서 100만 엔 정도를 예상한다고 했다 (분야: 병원)",
+   "figure": "1000000",
+   "unit": "엔(200병상 규모 컨설팅 비용 예상, 2018)",
+   "evidence_type": "주장",
+   "source_name": "LOGISTICS TODAY",
+   "source_type": "언론",
+   "url": "https://www.logi-today.com/323257",
+   "location": "기사 본문",
+   "source_date": "2018",
+   "lang": "ja",
+   "source_check": "검색 요약",
+   "note": "기사 원문과 AMP 주소 모두 404로 열리지 않음. 현재 서비스 운영 여부 미확인"
+  },
+  {
+   "ref": "e37",
+   "item": "PL-17",
+   "summary": "건강계(健康界, 2025-06-06) 기사는 병원 물류 전송 시스템 업체 曼彻彼斯智慧科技(广州)·德列孚·深圳辉熙智能과 초기 수입 브랜드(欧泰, 오스트리아 舒密, 瑞士格, 爱华康)를 들며, 업체가 신축·증개축 병원마다 맞춤 방안을 만든다고 쓴다. 수치로는 기송관 5~8m/s·5kg 이내로 원내 물자 이송의 약 20%, 레일 카트 15~20kg으로 약 60%, 중형 박스 물류 70kg(500병상 이상), 1,500병상 병원에서 이송 인력 40여 명 절감·10년 인건비 약 3,000만 위안·약 6년 회수, 兴义市人民医院(1,500병상) 레일 물류 5년 넘게 월 약 2만 회 운행, 同济医院 光谷院区 기송관 직선 600m 2분 이내를 든다 (분야: 병원)",
+   "figure": "6",
+   "unit": "년(1,500병상 기준 투자 회수, 기사 주장)",
+   "evidence_type": "주장",
+   "source_name": "健康界(cn-healthcare)",
+   "source_type": "언론",
+   "url": "https://www.cn-healthcare.com/articlewm/20250606/wap-content-1651460.html",
+   "location": "기사 본문",
+   "source_date": "2025-06",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "작성자 미기재, 曼彻彼斯 사례 중심이라 업체 홍보 성격. 국내(중국) 1,000곳 넘는 병원이 물류 전송 시스템을 설치했다는 문장 포함"
+  },
+  {
+   "ref": "e38",
+   "item": "PL-17",
+   "summary": "世展网 게재 글(2024-06-04, 温州市中心医院 기건과 작성)은 双屿院区 증개축 공사에서 검체는 기송관으로 동쪽 외래·입원동에서 서쪽 검사과로 보내고, 입원동 수직 이송은 박스 물류로 주방·병동·정맥주사 조제실·약품창고·약국을 잇고, 각 층에 로봇 통로를 미리 두어 로봇-박스 물류 연결을 시범 후 늘리는 '조합식 물류'를 계획했다고 쓴다. 건물은 동서 약 250m, 남북 약 50~90m이고 글 작성 시점에 시공 중이었다 (분야: 병원)",
+   "figure": "250",
+   "unit": "m(건물 동서 길이, 약)",
+   "evidence_type": "사실",
+   "source_name": "世展网(shifair.com)",
+   "source_type": "언론",
+   "url": "https://www.shifair.com/informationDetails/265832.html",
+   "location": "본문",
+   "source_date": "2024-06",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "계획·설계·컨설팅 업체명은 없음. 병상 수·스테이션 수 없음"
+  },
+  {
+   "ref": "e39",
+   "item": "PL-17",
+   "summary": "Buro Happold의 '의료 운영·폐기물·물류' 컨설팅은 폐기물·물류 운영 감사·평가, 이해관계자·데이터 평가, 건축 설계 지원, 신기술 검토, 기송식 폐기물 처리 공간 계획, AGV 설계 통합을 서비스로 든다. 실적으로 Heatherwood Hospital(영국, 9,800만 파운드 재개발, 2022-03 개원)의 사람·물자 흐름 시뮬레이션, 아이슬란드 Landspitali 병원의 AGV 물품 배송 시스템 설계와 폐기물·린넨 진공 수거 시스템 개발·사람 흐름 분석, OMA와의 'Hospital of the Future' 시제품(자동 물품·폐기물 시스템)을 소개한다 (분야: 병원)",
+   "figure": "98",
+   "unit": "백만 파운드(Heatherwood 재개발 사업비)",
+   "evidence_type": "주장",
+   "source_name": "Buro Happold",
+   "source_type": "기업 자료",
+   "url": "https://www.burohappold.com/specialisms/waste-management-consulting/healthcare-operations-waste-and-logistics/",
+   "location": "서비스 목록·프로젝트 소개",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "컨설팅 비용 정보 없음"
+  },
+  {
+   "ref": "e40",
+   "item": "PL-17",
+   "summary": "WSP의 '의료 물류(logistics in healthcare)' 서비스 페이지는 AGV와 기송관이 병원 설계를 바꾸는 시스템의 예라고 하고, 향후 배치 변화에 대비해 실 위치 대안을 평가한다고 소개한다 (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "WSP",
+   "source_type": "기업 자료",
+   "url": "https://www.wsp.com/en-us/services/logistics-in-healthcare",
+   "location": "서비스 소개",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "원문은 403으로 열리지 않음. 같은 페이지가 캐나다·중국·중동·동남아 지역판으로도 검색됨"
+  }
+ ],
+ "not_found": [
+  {
+   "item": "PL-10",
+   "queries": [
+    "조달청 나라장터 종합쇼핑몰 배송로봇 임대서비스 등록 업체 월 임대료",
+    "\"배송로봇\" 조달청 임대 카탈로그 계약 종합쇼핑몰 서빙로봇 엘리베이터 연동 유지보수 2025",
+    "로봇 임대서비스 나라장터 종합쇼핑몰 등록 공공기관 서빙로봇 배송로봇 계약 업체 선정",
+    "자율주행로봇 서빙 배송로봇 임대서비스 카탈로그 구매입찰 공고 조달청 공고번호 2025 참가자격"
+   ],
+   "note": "TE-A16과 공통. 조달청 종합쇼핑몰 AMR 서빙·배송 로봇 임대서비스 카탈로그 계약의 등록 업체와 월 임대료는 이번에도 확인 못 함. 직접 열기 시도: pps.go.kr 보도자료(WebFetch 503, curl 연결 끊김), shop.g2b.go.kr(SSO 로그인으로 리다이렉트), 정책브리핑 보도자료 목록(검색어 파라미터가 먹지 않음). 순찰로봇 임대서비스 나라장터 등록 기사(이미 B8:e42로 있음, 원문 재확인 결과 업체·임대료 없음)만 다시 확인. 공고번호·참가자격 검색에서는 용역 카탈로그계약 특수조건(e25)만 새로 확보"
+  },
+  {
+   "item": "TE-A16",
+   "queries": [
+    "조달청 나라장터 종합쇼핑몰 배송로봇 임대서비스 등록 업체 월 임대료",
+    "로봇 임대서비스 나라장터 종합쇼핑몰 등록 공공기관 서빙로봇 배송로봇 계약 업체 선정"
+   ],
+   "note": "병원 쪽·병원 밖(공공기관) 쪽 모두: 조달 카탈로그 등록 업체·월 임대료 미확인. PL-10 메모 참조"
+  },
+  {
+   "item": "TE-E03",
+   "queries": [
+    "병원 RFID 스마트 캐비닛 치료재료 자동 재고관리 도입 2024 2025",
+    "수술실 진료재료 RFID 캐비닛 국내 병원 첫 도입 스마트 물품관리 시스템 기사",
+    "국산 RFID 스마트 캐비닛 의료용 개발 출시 병원 공급 계약 2025 2026 재고 자동 인식"
+   ],
+   "note": "병원 쪽: 최근 3년 국내 병원·의원의 RFID 캐비닛 도입 기사 미발견. 검색에 나온 국내 자료(쿡메디칼·보스톤사이언티픽 RFID 치료재료 관리, 분당서울대병원 수술기구 RFID 추적, 한미IT 스마트 캐비닛)는 모두 이미 원자료에 있음(D7:e4~e7, B6:e38, C5:e22). medicaltimes.com은 이번에도 503. 국산 의료용 RFID 캐비닛 출시·공급 계약(2025~2026)도 미발견. GII 'RFID 스마트 캐비닛 시장' 보고서 페이지(giikorea.co.kr ires1620799)는 403"
+  },
+  {
+   "item": "TE-E12",
+   "queries": [
+    "병원 직원 스마트 락커 무인 보관함 도입 택배 물품 수령 병원 2024",
+    "병원 수술복 가운 자동 지급 회수 시스템 무인 사물함 도입 직원 RFID"
+   ],
+   "note": "병원 쪽: 국내 병원 직원용 스마트 락커 도입 기사 미발견. 공공 안심택배함 데이터셋(e10)만 확보. 수술복·유니폼 RFID 지급함은 해외 사례(포르투갈·헝가리 병원, e26·e27)만 나오고 국내 병원 도입 기사는 없음"
+  },
+  {
+   "item": "TE-F05",
+   "queries": [
+    "전자가격표시기 ESL 약국 병원 약제부 도입 전자선반라벨 위치 표시 국내"
+   ],
+   "note": "병원 쪽: 국내 병원·의원의 ESL 위치 표시(LED 점멸) 운영 사례 미발견. 국내 약국 ESL 도입 기사 3건(e11~e13)은 가격·재고·프로모션 표시 용도이고 위치 점멸 피킹 언급 없음"
+  },
+  {
+   "item": "TE-F02",
+   "queries": [
+    "병원 물류 PDA 바코드 스캔 불출 검수 시스템 구축 진료재료 SPD 국내 병원 2024 2025"
+   ],
+   "note": "병원 쪽: 최근 3년 국내 병원·의원의 스캔 검증 피킹(진료재료·키트) 도입 기사 미발견. 검색 결과는 환자 확인용 PDA(건양대병원 2021, 삼육부산병원 2024, 한림대의료원)와 2008년 통합물류 바코드 기사(B4 원자료) 위주. 2009년 바코드 투약 확인 논문(e14)만 새로 기록"
+  },
+  {
+   "item": "TE-N07",
+   "queries": [
+    "서비스로봇 실증사업 결과 고장 가동률 오류 건수 서빙로봇 배송로봇 현장 운영 문제 보고서"
+   ],
+   "note": "병원 쪽·병원 밖 쪽 모두: 국내 서비스 로봇 실측 가동률·MTBF·고장 건수를 담은 실증사업 결과 보고서 미발견. 원격 관제 에러 수집 보도자료(e15)만 추가"
+  },
+  {
+   "item": "TE-N08",
+   "queries": [
+    "로봇 스타트업 KC인증 받는데 개월 비용 천만원 전자파 인증 인터뷰 서빙로봇 배송로봇 출시 지연"
+   ],
+   "note": "국내 로봇 업체가 KC 취득에 든 기간·비용을 직접 밝힌 인터뷰·지원사업 결과 보고 미발견. 기준 마련부터 KC 취득까지의 흐름(e16, e17)과 KS 인증 제도 변경(e18)만 확보"
+  },
+  {
+   "item": "PL-07",
+   "queries": [
+    "특허청 배송로봇 서빙로봇 특허출원 동향 출원인 순위 국내 기업",
+    "(Google Patents 사이트 내부) assignee=트위니·유진로봇·로보티즈·제이브이엠·클로봇·Aethon·Diligent Robotics·Omnicell·深圳市普渡科技有限公司·\"擎朗\"·Swisslog+hospital",
+    "(KIPRIS 사이트 내부) AP=[트위니]"
+   ],
+   "note": "업체별 국내 등록 특허의 정확한 건수(패밀리 중복 제거)는 확인 못 함: KIPRIS 결과 화면이 자바스크립트로 불러와져 '총 0건'만 보임. 2023~2026년 배송·서빙 로봇 출원인 순위를 다룬 특허청 자료도 미발견(2020·2022 보도만, e23·e24). 의원 물류 자동화와 직접 관련된 특허를 가진 국내 업체는 이번 출원인 검색 1쪽에서 보이지 않음. 예산상 LG전자·Panasonic(HOSPI)·BD·Pudu 따옴표 재검색은 미실행"
+  },
+  {
+   "item": "PL-17",
+   "queries": [
+    "신축 병원 물류 컨설팅 물류동선 설계 업체 SPD 자동화 설비 계획 용역",
+    "病院 院内物流 コンサルティング SPD 導入支援 物流動線 設計 搬送システム 計画 支援 実績",
+    "医院物流规划咨询 公司 医院智慧物流 顶层设计 气动物流 AGV 物流系统 咨询服务 案例",
+    "물류 컨설팅 회사 물류센터 설계 자동화 도입 컨설팅 중소기업 풀필먼트 레이아웃 시뮬레이션 수행 실적"
+   ],
+   "note": "국내 독립 병원 물류 컨설팅 업체와 공개 실적·비용은 미발견(SI·공공기관만). 일본은 시미즈건설 2018 기사(검색 요약, 원문 404)만, 중국은 업체명 나열 기사만 있고 컨설팅 서비스 범위·비용을 밝힌 페이지는 미발견. 소규모 의원·소형 풀필먼트 대상 컨설팅 단가 자료도 미발견"
+  }
+ ],
+ "tech_cards": [
+  {
+   "item": "TE-A16",
+   "기능": "로봇을 렌탈·리스·구독으로 쓰는 계약 조건(기간, 포함 범위, 보험, 해지)",
+   "작동 원리": "상품 유형은 판매형(일시불·할부+월 서비스 이용료), 임대형(단말 임대료+서비스 이용료), 유예형(할부+만기 잔금)으로 나뉨(KT E6:e25). 렌탈 요금 단계에 따라 방문 점검·소모품·보험 포함 범위가 달라짐(KT 방역로봇 E6:e28) / 공공 조달 경로(용역 카탈로그 계약): 세부품명별 2인 이상 계약상대자를 종합쇼핑몰에 등록해 수요기관이 고르게 하고, 1인만 남으면 판매중지, 계약기간 1년 6개월 초과 시 중간점검(e25; 업무처리규정 F9:e13)",
+   "대표 제품·공급사": "KT(AI서빙·방역·실내배송로봇), 비로보틱스·LG전자(1차 B8), 그루메엑스·SoftBank Robotics(Keenbot), 아이리스오야마(B8:e15·E6:e17), United Robotics Group, RobotLAB, Autobot Rentals, 빅웨이브로보틱스(B3:e34)",
+   "용량·처리량": "",
+   "크기·설치 조건": "KT 설치비 50만원(660㎡ 초과 시 66㎡당 1만원), 실내배송로봇 설치비 450만원/대·엘리베이터 연동비 500만원/대·자동문 연동 180만원~(E6:e26, E6:e27). URG는 고객이 안전한 운영 환경·인터넷·교육받은 운용자 제공(E6:e30)",
+   "다룰 수 있는 품목": "KT 실내배송로봇 정의: 음식·음료·어매니티·검체·서류(E6:e27)",
+   "적용 사례": "[병원] KT 실내배송로봇 약관에 검체 배송 포함(E6:e27), Aethon TUG 리스 월 $1,500~1,800·RaaS 월 $3,500(B8:e11·E6:e12), LG 클로이 서브봇 3년 월 66만원(B8:e6), 한림대성심병원 사용량 기반 RaaS(B3:e34), 아이리스오야마 Servi 병원 도입(B8:e27) / [외식] KT 서빙로봇 임대 12·24·36개월 월 90만·80만·60만원(E6:e25), 배민 비로보틱스 36개월 월 29.9만원(보험 포함 B8:e1), Keenbot T5 최저 36개월(E6:e29) / [호텔] Autobot Rentals(E6:e32) / [창고] FreightWaves 9개월~3~4년(E6:e14), Pio 3년(B7:e11), Brightpick 최소 3년(B7:e13) / [공공기관] 조달청이 순찰로봇 임대서비스를 나라장터 종합쇼핑몰에 등록(2026-04 기사, 유지보수·기술 지원 포함, 업체·임대료 미기재, B8:e42). AMR 서빙·배송 로봇 임대서비스 카탈로그(F9:e12)의 등록 업체·월 임대료는 G10 재확인에서도 미확인",
+   "연동 방식": "KT: 관제플랫폼·로보케어앱, KT 무선상품 필수(E6:e27)",
+   "안전·인증": "",
+   "위생": "",
+   "유지보수": "KT 방역로봇 임대형은 분기 1회 방문케어 포함, 고객 사유 AS 출동비 3만원·수리비 실비(E6:e26, E6:e28). Keenbot: 고장 시 교환기 발송, 고객 과실·옥외 사용·외장 파손·소모품 등 13개 사유는 유상(E6:e29). URG: 마모·노화 포함 유지보수, 고객·제3자 귀책 수리는 고객 부담, 정비 중 정지는 감액 사유 아님(E6:e30). RobotLAB: 지원 4단계, 미국 내 보증 수리 운송비 고객 부담(E6:e31)",
+   "가격": "KT 서빙 임대 월 60만~90만원·판매 2,000만원, 방역 임대 월 60만~95만원, 실내배송 판매 4,525만원(E6:e25, E6:e27, E6:e28). 국내 서빙로봇 구독 월 30만~60만원(B8:e5), 일본 배선 로봇 월 3만~10만 엔(B8:e16)",
+   "리드타임": "Keenbot 첫 달 무상 기간(E6:e29). URG 인도 후 3일 내 결함 통보(E6:e30)",
+   "알려진 문제": "중도 해지 부담: KT 임대형 위약금=총 이용료×잔여 비율×60%+철거비 50만원(E6:e26), Keenbot 잔여 렌탈료 전액 일시 지급(E6:e29), RobotLAB 3개월분·첫해 전액, 자사 금융 잔액 50%(E6:e31), URG 반납 지연 125%(E6:e30). 국내 외식업 렌탈 위약금 분쟁 다수(C7:e3). 보험: KT 방역로봇은 손해보험 포함 명시, 서빙·배송로봇 조항은 '영업배상 가입 시 보험사 약관'으로만 언급(E6:e26), Keenbot·URG·RobotLAB 문서에는 보험 조항 없음. 납품 후 회사 책임 아닌 멸실·훼손은 고객 부담(Keenbot E6:e29) / 조달 종합쇼핑몰(shop.g2b.go.kr)은 로그인 없이 상품·가격을 볼 수 없고 pps.go.kr 보도자료도 열리지 않아 공공 임대 단가 확인이 막혀 있음(G10 not_found)",
+   "evidence_refs": [
+    "E6:e25",
+    "E6:e26",
+    "E6:e27",
+    "E6:e28",
+    "E6:e29",
+    "E6:e30",
+    "E6:e31",
+    "E6:e32",
+    "E6:e14",
+    "B8:e1",
+    "B8:e5",
+    "B8:e6",
+    "B8:e11",
+    "B8:e12",
+    "B8:e16",
+    "B3:e34",
+    "C7:e3",
+    "B8:e42",
+    "e25",
+    "F9:e12",
+    "F9:e13"
+   ]
+  },
+  {
+   "item": "TE-E03",
+   "기능": "캐비닛 안 품목에 붙인 RFID 태그를 캐비닛 내부 리더·안테나가 읽어, 넣고 뺄 때 누가 무엇을 언제 꺼냈는지 자동으로 기록하고 재고·유효기간·재주문을 관리한다(F1:e3, F1:e4, C5:e42, C5:e43). 바코드 스캔이나 버튼 입력 없이 출납 기록을 남기는 것이 바코드형 캐비닛(TE-E02)과 다른 점.",
+   "작동 원리": "품목마다 수동 UHF 태그(EPC 코드)를 붙이고, 캐비닛 안 리더·안테나(이득 3·6·9·12dBi, 사각지대 최소화 배치)가 문을 닫을 때나 주기적으로 읽어 이전 목록과의 차이로 꺼낸 품목·사용자를 계산한다(F1:e4, C5 카드). Spectrum Health 사례는 품목 투입, 간호사의 인출·반납 때 읽고 유효기간 경고를 보냈다(F1:e2). 사용자 인증 뒤 문이 열린다(C5:e42). 한 캐비닛에 태그가 많으면 전자파 간섭으로 인식 오류가 생겨 칸막이·차폐 설계가 필요하다(B7:e64). 실험실 시약장형은 RFID 리더와 센서를 붙여 DB로 관리하고 이상 시 모바일 경고를 보낸다(F1:e48). / 작업복 RFID 캐비닛 예: 문이 닫힌 뒤 남은 태그를 읽어 사라진 태그를 마지막 사용자 지급으로 기록하고, 캐비닛마다 RF 필드를 가둬 칸 단위 재고를 냄(e27)",
+   "대표 제품·공급사": "[병원] BD(CareFusion) Pyxis ProcedureStation RFID(F1:e2), Terso Solutions RFID 캐비닛·냉장고(C5:e42, C5:e43), Cardinal Health RFID(C5 카드), Omnicell RFID Cabinet(C5 카드), StocKey(B4:e37), 新智物连(중국, F1:e3), 斯科信息 Cykeo(중국, F1:e4), 한미IT 스마트 캐비닛(기존 데일리팜 자료). [태그·리더] Zebra(F1:e1), Avery Dennison(B7), Trace-ID 저가 금속 부착 태그(F1:e6), HID IQ OM 150(F1:e6). / [유니폼·작업복] Polytex RFID 디스펜서(e26), IRG Systems·Pozi Technologies·Keonn 작업복 캐비닛(e27)",
+   "용량·처리량": "정확도: Texas Children's 캐비닛 재고 정확도 99.99%(공급사 직원 기고, F1:e1), Spectrum Health 약 95%→거의 100%(설치 약 6개월 후, F1:e2), 新智物连 재고 정확도 99% 이상(주장, F1:e3), Owens & Minor 개방 구조 최대 99.9%(주장, C5 카드). 태깅 시간 품목당 약 2분→7초(F1:e1). Spectrum 카테터실 캐비닛 4대(F1:e2). Cykeo 스마트 캐비닛 연간 출하 근 1만 대(주장, F1:e4).",
+   "크기·설치 조건": "Terso: 모든 장치 인터넷 연결 필수, 사이트 적격성 점검(공간·전원·네트워크 포트·방화벽) 2~4시간(C5:e42). 금속 표면에는 표준 태그가 잘 동작하지 않아 금속 부착용 태그 필요(F1:e5, F1:e6).",
+   "다룰 수 있는 품목": "스텐트(개당 최대 평균 약 2,000달러, F1:e2), 임플란트·생물제제·정형외과 소모품(C5:e43), 고가 특수의약품·응고인자(F1:e1, C5:e44), 병원 약품·기구·소모품·린넨(F1:e3, F1:e4), 공구·전력 설비·도서·창고 물품(F1:e4), 실험실 시약·생물 실험 물품(F1:e48, B7:e64), 총기·의약품 같은 특수자산(F1:e7).",
+   "적용 사례": "[병원] Texas Children's Hospital 약제 RFID·캐비닛(정확도 99.99%, 응고인자 연 1,400만 달러 절감, F1:e1; Terso 페이지의 '미국 대형 소아병원' 사례와 같은 수치, C5:e44) / Spectrum Health Meijer Heart Center 카테터실 Pyxis ProcedureStation RFID 4대(2009~, F1:e2) / 스페인 Cruces 병원 StocKey RFID 캐비닛(B4:e37) / Adventist Health White Memorial 카테터실 Cardinal RFID(C5 카드) / 중국 병원명 미상 사례(수술 준비 20분 단축 주장, F1:e3). [실험실] 한국 생물 실험실 RFID 캐비닛 연구(B7:e64), 시약장 RFID·센서 관리 시스템 연구(F1:e48). [제조·공구·전력·창고] Cykeo 출하량의 약 3분의 2가 의료 외 산업·전력·도서관·창고·공구 관리(주장, F1:e4). [공공·군] 총기·의약품 스마트 캐비닛 연구(2011, F1:e7). / [병원 유니폼] 포르투갈·헝가리 병원 RFID 유니폼 지급함(e26, e27; TE-E12 카드 참조) / [국내 병원] 최근 3년 국내 병원·의원 RFID 캐비닛 도입 기사는 G10 재확인에서도 미발견(기존 국내 자료: D7:e4~e7, C5:e22)",
+   "연동 방식": "Terso Jetstream·Stratosphere 오픈 API, API 원격 문 열림(C5:e42). Pyxis ORIS·MMIS·EHR 연동(C5 카드). Texas Children's는 하이브리드 스캐너·데스크톱 프린터로 태깅하고 다른 소아병원 7곳과 재고 데이터 공유(F1:e1).",
+   "안전·인증": "",
+   "위생": "",
+   "유지보수": "태그는 대부분 재사용 불가 1회용이라 계속 사야 한다(C5:e42). Spectrum은 초기 시스템을 무상으로 받았으나 새 태그 비용은 병원이 부담(F1:e2).",
+   "가격": "태그 단가(판매사 가이드, 2023): 수동 UHF 인레이·라벨 0.04~0.25달러, 금속 부착용 0.75~5.00달러, 내구·특수 3~15달러, 능동 15~50달러 이상. 표준 라벨 1,000개 0.15~0.25, 1만 개 0.10~0.15, 5만 개 0.07~0.10, 10만 개 이상 0.04~0.07달러(F1:e5). 저가 금속 부착 태그 소량 20~55센트(Trace-ID), HID IQ OM 150 0.52달러 게시(F1:e6). 캐비닛 가격은 공개 자료 없음(Terso 영업 문의, C5:e42). / 작업복 RFID 캐비닛은 전담 세탁 인력 1명 인건비와 비슷한 비용을 목표로 했다는 개발사 설명(e27)",
+   "리드타임": "",
+   "알려진 문제": "다수 태그 간 전자파 간섭으로 인식 오류(B7:e64). 금속 위 표준 태그 불안정 → 더 비싼 금속용 태그 필요(F1:e5). 태그 비용이 계속 든다(F1:e2, C5:e42). 비용·기술 안정성·프라이버시를 과제로 든 업체 자료(F1:e3). 공개 정확도 수치는 대부분 공급사 또는 단일 병원 자료(F1:e1, F1:e2, F1:e3).",
+   "evidence_refs": [
+    "F1:e1",
+    "F1:e2",
+    "F1:e3",
+    "F1:e4",
+    "F1:e5",
+    "F1:e6",
+    "F1:e7",
+    "F1:e48",
+    "C5:e42",
+    "C5:e43",
+    "C5:e44",
+    "B4:e37",
+    "B7:e64",
+    "e26",
+    "e27",
+    "D7:e4",
+    "D7:e5",
+    "D7:e6",
+    "D7:e7",
+    "C5:e22"
+   ]
+  },
+  {
+   "item": "TE-E12",
+   "기능": "보내는 쪽(약사, 택배 기사, 직원, 매장 직원)이 칸에 물건을 넣으면 받는 사람에게 코드·링크 알림이 가고, 받는 사람이 인증해 시간 제약 없이 꺼내 가는 무인 수령 락커. 사용 이력을 남긴다.",
+   "작동 원리": "칸마다 전자 잠금(카나덴은 무선 스마트 락으로 열 사이 배선 없음, F1:e37). 넣는 쪽: 운송장을 스캔해 칸을 고르고 도어락을 연다(F1:e35), 별매 조작 태블릿 안내(F1:e37), 양면형은 뒤쪽에서 넣고 앞쪽에서 꺼냄(F1:e38). 받는 쪽 인증: 락커 코드 전자 알림(F1:e29), 이메일 QR+문자 숫자 코드+생년월일+결제(F1:e31), 문자 링크+병원 Wi-Fi+생년월일(F1:e30), ID+비밀번호(F1:e36), NFC 태그 스캔(F1:e35), QR·수령 코드(F1:e38), 배지 출입 구역 안에 설치(F1:e29). 냉장 칸(F1:e31), 거래 카메라 기록(F1:e31), 충격 센서 경보(F1:e35). / 유니폼 디스펜서: 지문 인증 후 로봇팔이 맞는 사이즈를 6초 안에 내주고, 반납하지 않으면 새 세트를 받을 수 없음(e26). 작업복 캐비닛: 터치스크린 PIN·출입카드 인증 후 해당 문 열림, 사용한 옷을 수거함에 넣으면 동작 센서가 RFID 읽기 시작(e27)",
+   "대표 제품·공급사": "Parcel Pending by Quadient(F1:e32), Pitney Bowes Japan 풀타임@box(F1:e36), カナデン 오피스용 멀티 락커(F1:e37), インタセクト・コミュニケーションズ 양면형(F1:e38), Synapxe PILBOX(F1:e33 메모), BD Rowa Pickup(F1:e16), Apex 클릭앤콜렉트 대형 칸(B5:e16), Selectivend ClearVision(B5:e24). / Polytex 유니폼 디스펜서 D200·D300(e26), IRG Systems·Pozi Technologies·Keonn 작업복 스마트 캐비닛(e27)",
+   "용량·처리량": "한국 논문 시스템당 최대 64함(F1:e34). 카나덴 최소 2열~최대 99함(F1:e37). 양면형 기본 6실·12문(F1:e38). Denver Health 3대(F1:e31). / Polytex D200 약 600벌, D300 약 1,200벌(e26). 국내 공공 안심택배함 데이터는 칸 개수·칸 깊이·너비·높이를 항목으로 둠(e10)",
+   "크기·설치 조건": "양면형 폭 82.5×깊이 40×높이 100cm, 실 수·크기 변경 가능, 큰 공사 없음(F1:e38). 풀타임@box 함 크기 SS·S·M·L 4종, 설치 후 증설(F1:e36). 카나덴 S~XL 4종 열 단위 조합(F1:e37). Selectivend 20칸 30 1/8×25 3/8×73 5/16in(B5:e24).",
+   "다룰 수 있는 품목": "처방약(냉장 포함, F1:e31; 냉장·냉동·통제약물·대형은 제외하는 곳도 있음, F1:e30), 개인 택배·소포(F1:e32, F1:e34, F1:e35), 비품·시설 열쇠(F1:e36), 테이크아웃·EC 상품·세탁물(F1:e38). / 직원 유니폼·수술복·린넨(e26, e27)",
+   "적용 사례": "[병원 직원] Phoebe Putney Memorial Hospital 직원 약제 락커(2025-10, F1:e29) / Singapore General Hospital 직원 24시간 약 수령 락커(검색 요약, F1:e33) / NHS 병원 직원 개인 택배 락커 제안(Parcel Pending, F1:e32). [병원 환자] Guy's Hospital Boots 외래약국 락커(F1:e30) / Denver Health 외래약국 락커 3대(2022-07, F1:e31). [사무실] Pitney Bowes 풀타임@box(F1:e36), 카나덴 오피스 락커(F1:e37). [택배·공동주택] 한국 스마트 택배함 연구 2건(F1:e34, F1:e35). [소매·외식] 양면형 락커 테이크아웃·BOPIS·푸드코트(F1:e38). [물류] Parcel Pending 락커 네트워크(F1:e32). 국내 병원 직원 락커·사내 택배함 연동 사례는 찾지 못함. / [병원 직원 유니폼] 포르투갈 Centro Hospitalar de Entre Douro e Vouga Polytex 유니폼 디스펜서(수술 부문부터, 2024 기사, e26), 헝가리 시립병원 작업복 RFID 캐비닛(2023 기사, e27) / [제조] 산업체 작업복 캐비닛(e27) / [공공 택배] 국내 전국안심택배함 표준데이터(지자체 공공장소 무인택배함, e10) / [국내 병원] 국내 병원 직원용 스마트 락커·유니폼 지급함 기사는 G10 재확인에서도 미발견",
+   "연동 방식": "풀타임@box: 법인 시스템 SSO, 사내 SNS·비즈니스 채팅(비품 빈 상태·도착 알림), 비품·열쇠 대여 예약 시스템, 조직·직원 데이터 API(F1:e36). Pitney Bowes UK는 맞춤 흐름에 API를 쓸 수 있다고 안내(F1:e36 메모). 카나덴 메일 통지(사진·해제 코드)(F1:e37). 양면형은 네트워크·POS 연동 없이 단독(F1:e38). 한국 시제품은 Wi-Fi로 서버(Spring, Firebase)와 통신(F1:e35). 병원 약제: 약사 조제 완료 후 전자 알림(F1:e29), 이메일·문자(F1:e31). / Polytex Total Care Manager·Cloud TCM, 세탁 카트 리더·출입구 안테나(e26). 작업복 캐비닛은 클라우드·로컬 서버, WLAN·LAN·셀룰러, 지급함·수거함을 터미널이 제어(e27)",
+   "안전·인증": "Denver 카메라 기록(F1:e31). Guy's 한 번 닫으면 재개방 불가(F1:e30). 한국 논문은 무선통신 보안 강화 알고리즘 제안(F1:e34).",
+   "위생": "",
+   "유지보수": "Parcel Pending이 설치·유지보수·지원 담당(주장, F1:e32).",
+   "가격": "Parcel Pending은 병원 투자 없이 설치 가능하다고 주장(F1:e32). 중국 스마트 락커 FOB 900~1,800달러(B5:e25). 다른 제품은 가격 문의. / 작업복 캐비닛 비용 목표는 전담 세탁 인력 1명 인건비 수준(e27). 포르투갈 병원 의류 구매비 연 약 15만 유로→절반 이하, ROI 약 2년 이하 예상(e26)",
+   "리드타임": "",
+   "알려진 문제": "스마트폰이 없거나 냉장·통제약물·대형 약, 상담이 필요한 경우 락커 수령 불가(F1:e30). 무선통신 보안 취약 지적(F1:e34). 수령 기한(72시간, F1:e30) 이후 처리 방식은 자료에 없음. / 도입 전 직원의 유니폼 사재기(한 직원이 50벌 보관)와 연간 분실(e26)",
+   "evidence_refs": [
+    "F1:e29",
+    "F1:e30",
+    "F1:e31",
+    "F1:e32",
+    "F1:e33",
+    "F1:e34",
+    "F1:e35",
+    "F1:e36",
+    "F1:e37",
+    "F1:e38",
+    "F1:e16",
+    "B5:e16",
+    "B5:e24",
+    "B5:e25",
+    "e10",
+    "e26",
+    "e27"
+   ]
+  },
+  {
+   "item": "TE-F05",
+   "기능": "선반·빈의 전자라벨(ESL)을 위치 표시와 피킹 지시에 쓰는 방식: LED 점멸로 집을 위치를 알리고, 버튼으로 피킹 완료나 보충 요청을 받음",
+   "작동 원리": "서버(CMS)가 작업 오더나 작업자 PDA 위치(블루투스)에 따라 해당 SKU 라벨 LED를 점멸(최대 7색으로 동시 주문 구분, F2:e1). 출고 순서대로 점멸하고 작업자가 버튼으로 확인(F2:e2). 앱에서 상품 스캔 후 Flash 실행(F2:e3). 사무실에서 원격 점멸(F2:e7). 라벨 버튼으로 보충 주문 생성, 중복 누름은 중복 주문 안 됨(F2:e8). 라벨에 품목번호·이름·최소·최대·위치·QR 표시(F2:e8). 배터리 구동 무선",
+   "대표 제품·공급사": "SoluM Newton 시리즈·Industrial Tag(KR, F2:e1, F2:e2), Delfi Technologies Breece(DK, F2:e3), 아이닉스(JP, F2:e4), Tecsys ESL+(F2:e6), eTurns eLabel(F2:e8), VueMed(MultiCare 공동 발표, F2:e7). e-ink 무선 표시기 Voodoo(B6:e7) / 솔루엠(참약사 스마트약국, e11), ZKONG(유비케어 제휴, e12), 텔리카(메가팩토리, e13)",
+   "용량·처리량": "DAU D&D 피킹 리드타임 40분→10분, 2인 1조→1인(F2:e2). 아이닉스 상품 찾기 시간 60% 단축, 피킹 오류 70% 감소, 라벨 갱신 시간 85% 감소(F2:e4). 모두 공급사 주장",
+   "크기·설치 조건": "기존 빈·선반에 최소 개조로 부착(F2:e6). 블루투스 위치 추적은 별도 인프라 없이 가능하다는 주장(F2:e1)",
+   "다룰 수 있는 품목": "선반·빈에 보관하는 품목 전반(카테터 등 진료재료, 다품종 부품, 매장 상품)",
+   "적용 사례": "[병원] MultiCare Health System 비급성·분산 거점 ESL 보충 자동화와 원격 점멸(2026-11 웨비나, F2:e7), Tecsys ESL+ 발표(2025-06, 위치 점등은 향후 예정, F2:e6), 블루투스 SIG가 의료 용도로 조제·투약 관리, 재고, 재주문 자동화를 나열(F2:e5) / [의원·클리닉] eTurns eLabel 버튼 보충(F2:e8) / [약국] 유효기간 임박 약 빨간 점멸 설정(F2:e9, 검색 요약) / [제조] DAU D&D 공장 창고(F2:e2) / [물류센터] 아이닉스 물류 현장(F2:e4) / [소매·매장 후방] BAUHAUS Roskilde, 독일 Raiffeisen 클릭앤컬렉트 피킹(F2:e3), SoluM 매장 출고 피킹(F2:e1) / 국내 병원·의원의 ESL 위치 표시 사례는 미발견 / [국내 약국] 참약사 3개 약국 솔루엠 ESL PoC(2025-09, e11), 메가팩토리 성남점 텔리카 ESL(2025-12, e13), 유비케어-ZKONG 약 100개 약국 계획(2026-04, e12) — 모두 가격·재고·프로모션 표시 용도이며 LED 위치 점멸 피킹 언급 없음 / [국내 병원] 국내 병원·의원 ESL 위치 표시 사례는 G10 재확인에서도 미발견",
+   "연동 방식": "Tecsys Elite POU(RFID 칸반·케이스카트)와 기본 연동(F2:e6). 보충 주문을 선호 공급사로 자동 발주 가능(F2:e8). PDA 블루투스·CMS(F2:e1). WMS·ERP 연동은 TE-F03 카드 참조 / ZKONG 클라우드 ESL 플랫폼 POS·ERP 연동, 다점포 중앙 관리(e12). 참약사 PoC는 중앙 서버 갱신과 BLE 트래킹(고객 동선·체류 시간 익명 수집) 병행(e11)",
+   "안전·인증": "",
+   "위생": "",
+   "유지보수": "LED 점멸이 배터리 소모 요인이며 타사 라벨은 하루 1시간 점멸 시 배터리 수명이 2~3년 줄어든다는 SoluM 주장(F2:e9, 검색 요약)",
+   "가격": "ESL 라벨당 약 5~20달러 이상, Newton M3 2.2인치 8~10달러(소매 POS 업체 블로그, D8:e19). DAU D&D ROI 약 5개월(F2:e2). 병원용 제품 가격은 미공개",
+   "리드타임": "",
+   "알려진 문제": "병원용 ESL+는 발표 시점에 품목 위치 LED 안내가 없음(F2:e6). 점멸 빈도와 배터리 수명이 맞물림(F2:e9). 효과 수치는 모두 공급사 자료",
+   "evidence_refs": [
+    "F2:e1",
+    "F2:e2",
+    "F2:e3",
+    "F2:e4",
+    "F2:e5",
+    "F2:e6",
+    "F2:e7",
+    "F2:e8",
+    "F2:e9",
+    "D8:e19",
+    "B6:e7",
+    "e11",
+    "e12",
+    "e13"
+   ]
+  },
+  {
+   "item": "TE-F02",
+   "기능": "집은 물품·위치·주문(환자·세트)을 바코드나 RFID로 읽어 맞는지 확인하고 소비·로트를 기록하는 피킹 검증",
+   "작동 원리": "선반(로케이션) 바코드를 먼저 찍고 물품 바코드를 찍어 위치·수량 관리(F2:e21). 보험청구 물품은 검수 때 라벨 실을 발행해 붙이고 払出 때 실 판독으로 로트 등록(F2:e17). 약품을 꺼낼 때 바코드 확인(ADC, F2:e42). 링 스캐너로 작업자와 목적지 설비 연결, 음성으로 수량 입력(F2:e10). 스캐너 입력을 키보드 웨지로 재고 앱에 넘김(F2:e22). 수술 전날 피킹하며 바코드 스캔(B6:e48)",
+   "대표 제품·공급사": "SEUIC CRUISE1-HC(의료용 모바일 컴퓨터, F2:e20), 포인트모바일 PM90(F2:e22), 스마트폰+블루투스 링 스캐너(F2:e21), Unitech(F2:e23), 박스히어로·클로브AI(재고 앱, F2:e21, F2:e22)",
+   "용량·처리량": "대만 물류사 하루 1,500개 이상 패키지 출고(F2:e23, 검색 요약)",
+   "크기·설치 조건": "휴대 단말·링 스캐너, 통신 끊김 시 기기 저장 후 ERP 전송(F2:e21) / 병동 바코드 확인에 무선 AP 약 800대를 쓴 국내 병원 사례(2009, e14)",
+   "다룰 수 있는 품목": "바코드·라벨 실이 붙은 진료재료·의약품·일반 재고 품목. 1D·2D 바코드(F2:e21)",
+   "적용 사례": "[병원] 仙台市立病院 라벨 실 확인·로트 등록 후 払出(F2:e17) / 산둥성 3차 병원 SPD 입고 검수·간호사 스캔 보충 요청(F2:e20) / 아주대병원 ADC 바코드 확인(2019-06~, F2:e42) / 경희대 동서신의학병원 바코드·PDA 통합물류(2008, B4:e32) / 일본 병원 RFID 수술재료 공급(2018, F2:e24) / 미국 병원 케이스카트 전날 스캔 피킹(B6:e48) / [물류센터·이커머스] CJ대한통운 링 스캐너+스마트글라스 케이스 피킹(F2:e10), 대만 물류 PDA 포장 출고(F2:e23) / [소규모 창고] 스마트폰+링 스캐너(F2:e21), 박스히어로+PM90 입고 스캔(F2:e22) / [국내 병원 투약] 국내 한 대형병원 PDA 바코드 투약·수혈 확인(14개 병동, 2009 파일럿, e14) / [국내 병원·의원 피킹] 최근 3년 국내 스캔 검증 피킹 기사는 G10 재확인에서도 미발견(환자 확인용 PDA 기사만 나옴)",
+   "연동 방식": "키보드 웨지(Result type Keyboard Event, Terminator LF, F2:e22). 오프라인 저장 후 ERP 자동 전송(F2:e21). 병원 물류시스템 실 판독(F2:e17). 바코드 정보를 구매대행 시스템으로 전송(B4:e32)",
+   "안전·인증": "",
+   "위생": "",
+   "유지보수": "",
+   "가격": "산업용 PDA 한 대당 100~200만 원(F2:e21). 스마트폰+링 스캐너는 PDA 대비 초기 투자 90% 이상 절감 가능이라는 업체 주장(F2:e21)",
+   "리드타임": "",
+   "알려진 문제": "수술실처럼 바쁜 곳에서 바코드 스캔 방식 가납·재고관리는 평균 1~2시간이 걸려 월 1회도 어렵다는 업체 발언(이번 검색 요약, 같은 기사 D7:e6). PDA 스캔이 느리고 데이터 전송이 늦다는 사례(F2:e23). RFID는 잘못 폐기돼 식별할 수 없게 되는 품목 처리가 과제(F2:e24) / 국내 병원 PDA 바코드 확인 파일럿 장애 115건 중 바코드 판독 혼동 53%, PDA 배터리 방전 19%; 시범 기간엔 PDA 오작동 47%, 배터리 방전 24%, 판독 혼동 15%(2009, e14)",
+   "evidence_refs": [
+    "F2:e10",
+    "F2:e17",
+    "F2:e20",
+    "F2:e21",
+    "F2:e22",
+    "F2:e23",
+    "F2:e24",
+    "F2:e42",
+    "B4:e32",
+    "B6:e48",
+    "D7:e6",
+    "e14"
+   ]
+  },
+  {
+   "item": "TE-N07",
+   "기능": "장비가 정해진 조건에서 정해진 시간·횟수 동안 기능을 유지하는지 확인하는 시험(연속 동작·내구, 수명·가속 수명, 환경 시험)과 고장 간격 지표(MTBF·MCBF·MTTR·가용도) 산정",
+   "작동 원리": "MCBF 시험 예(반도체 다관절 로봇 EFEM): 연속운전 프로그램 동작속도 100%, 가속 하중 2배, 100,000사이클을 돌리며 초기·50,000·100,000 사이클에서 축별 토크 기준값, 소음 55dB 이하(2m), 감속기·LM가이드·볼스크류·벨트·풀리·케이블 파손 여부를 판정. 같은 표준에 파티클, 반복정밀도(0.1mm 이하), 부하상태 처짐(±1mm 이하) 시험 포함(F8:e29). 신뢰성 시험 분류: 환경(온습도·진동·충격·먼지·염수·부식), 기구, 전기, 불량 분석, HALT·가속 수명(F8:e31). 운영 지표: 가용도, MTBF, MTTR, 서비스 이벤트 수(E3:e4), 피킹 성공률(E9:e14), 속도·범위·신뢰성 3R(E9:e17)",
+   "대표 제품·공급사": "[국내 시험기관] KTL 로봇시험인증센터(협동로봇 원스톱 시험인증, 시험설비 11종, D4:e11), KETI 신뢰성 평가·고장분석(F8:e33), 엘레멘트코리아(KOLAS, F8:e31), 넴코코리아(F8:e34), 한국로봇산업진흥원(반려로봇 KS 인증 진행 전망, F8:e47)",
+   "용량·처리량": "",
+   "크기·설치 조건": "표준 대기조건 15~35℃, 25~75%RH, 86~106kPa, 후처리 1~2시간 대기(F8:e29)",
+   "다룰 수 있는 품목": "",
+   "적용 사례": "[병원] 배송 로봇 부품별 점검 주기(배터리 18~24개월 교체, LiDAR 500 가동시간 재보정, 구동 모터 2주, 안전 시스템 월 1회, F8:e30), 고려대 구로병원 배송 로봇 실패 원인 분석(B3:e21), 병원 로봇 사람 지원 요청 기록 분석(E3:e2) — 병원 로봇 실측 MTBF·가동률 공개 수치는 나오지 않음 / [제조] 반도체 EFEM MCBF 100,000사이클 시험(F8:e29), 하모닉 감속기·액추에이터 내구 시제품 장기 시험(F8:e32), AGV 신뢰성 지표(E3:e4) / [풀필먼트] 피킹 성공률 98% 미만 시 점검(E9:e14) / [개인 서비스] 반려로봇 KS 인증 심사·사후관리(F8:e47) / [외식 서빙] U+로봇 원격 관제 에러 수집(e15), 자영업자 114명 설문에서 서빙 로봇 사용 경험자 57.7%가 사용 중단·이유로 기기 오류(C7:e5) / [호텔] 카카오모빌리티·로보티즈 호텔 배송로봇 가동률 약 8배·배송 성공률 100% 주장(F6:e36) — 국내 서비스 로봇 실측 가동률·MTBF 공개 자료는 G10 재확인에서도 미발견",
+   "연동 방식": "",
+   "안전·인증": "협동로봇 ISO 10218-1(D4:e11), 반려로봇 KS 인증(F8:e47), KOLAS 인정 성적서의 국내외 공인 효력(F8:e31), 시험 규격 IEC·MIL-STD·KS·ISO(F8:e31)",
+   "위생": "",
+   "유지보수": "병원 배송 로봇 일·주·월·분기·연 점검 항목(F8:e30) / 원격 관제로 주행·부품·연동 에러를 실시간 수집해 대리점이 문제를 미리 파악하고 방문(LG유플러스 U+로봇, 2023, e15)",
+   "가격": "신뢰성 시험 공개 수수료표는 나오지 않음. KTL 원스톱 서비스로 인증 비용 약 1억 원 절감 주장(D4:e11)",
+   "리드타임": "진동·온습도 시험 '수일 이내', 가속 수명·장시간 내구 시험 '수주 이상'(F8:e31). KTL 원스톱으로 인증 기간 1년 6개월 이상 단축 주장(D4:e11)",
+   "알려진 문제": "병원 로봇의 실측 MTBF·가동률은 공개 자료에서 찾기 어려움(e30은 정의·목표치 없이 점검 주기만 제시). 논문 표 제목에 '1000,000사이클' 오기(F8:e29)",
+   "evidence_refs": [
+    "D4:e11",
+    "F8:e29",
+    "F8:e30",
+    "F8:e31",
+    "F8:e32",
+    "F8:e33",
+    "F8:e34",
+    "F8:e47",
+    "B3:e21",
+    "E3:e2",
+    "E3:e4",
+    "E9:e14",
+    "E9:e17",
+    "e15",
+    "C7:e5",
+    "F6:e36"
+   ]
+  },
+  {
+   "item": "TE-N08",
+   "기능": "자체 제작 장비를 국내 판매·설치하기 전 받는 KC 전기안전(전기용품안전관리법: 안전인증·안전확인·공급자적합성확인)과 전자파적합성(전파법: 적합인증·적합등록·자기적합확인) 시험·인증 / 배터리 탑재 로봇은 배터리 안전(UN 38.3, IEC 62133, KC 62133)까지 묶여 시험 범위가 늘어남(F8:e46). 개인 서비스 로봇 일부(반려로봇)는 KS 인증 대상 품목으로 지정(F8:e47)",
+   "작동 원리": "전기안전: 품목이 시행규칙 별표 3·4·5에 있으면 해당 제도로 시험기관 제품시험(안전확인은 시험 후 신고, 안전인증은 시험+공장심사). 전자파: 고시 별표 1 대상이면 지정시험기관 EMC 시험성적서로 적합등록(즉시처리) 또는 적합인증(5일). 모터·센서·제어기 조립 장치는 별표 4의 자동판매기·서비스기기, 고시 별표 1의 자판기·이동형/고정형 로봇기기 등으로 분류될 수 있음",
+   "대표 제품·공급사": "시험·인증기관: KTL, KTC, KTR(안전인증·공장심사 3곳), KCL; EMC 지정시험기관: KTL, KTC, KTR, RAPA, TTA, ETRI, UL코리아, 엘레멘트코리아, 넴코코리아(KTC 협약 안전확인 시험기관) 등 / KTL 로봇시험인증센터(협동로봇 원스톱 시험인증, D4:e11), 엘레멘트코리아(F8:e46), 크몽 KC인증 대행(F8:e45), 국가기술표준원·한국로봇산업진흥원(KS 반려로봇, F8:e47)",
+   "용량·처리량": "",
+   "크기·설치 조건": "EMC 수수료는 무게로 구분: 소형 20kg 이하, 중형 20~50kg, 대형 50kg 이상, 150kg 이상은 대형3상 요율(KTL 2025-06)",
+   "다룰 수 있는 품목": "",
+   "적용 사례": "[병원] 파나소닉 병원 반송 로봇 HOSPi가 2016-04 JET에서 ISO 13482·JIS B 8445·JIS B 8446-1 인증(D4:e57); KIRIA 서비스로봇 실증사업은 GMP·KC(전기안전·전자파)·실외이동로봇 운행안전인증·KS B 7317 확인서 등 필수 인증을 실증 전 획득하도록 요구(D4:e15); 엘레멘트코리아는 병원에서 사람을 보조하는 로봇을 필수 인증 대상 예로 듦(F8:e46) / [물류·호텔] 물류창고 자율주행 로봇, 호텔 보조 로봇(F8:e46); 자판기와 이동형·고정형 로봇기기는 KTL EMC 수수료표상 디지털기기류 적합성평가 대상(C1:e26, C1:e32) / [제조] 협동로봇 ISO 10218-1 원스톱 인증(KTL, D4:e11) / [개인 서비스] 반려로봇 KS 인증 지정(2026-04, F8:e47). 배송·서빙·병원 물류로봇의 실제 KC 취득 기간·비용 사례는 이번 검색에서 나오지 않음 / [로봇 충전 인프라] 에타일렉트로닉스 로봇 무선충전기: 2024-09 과기정통부와 EMC 시험 기준 검토 → 2025-03 무선충전기 인증 기준 50W 이하→1kW 이하 확대 → 2025-04 KC 전자파 적합성 통과·출시(e16, e17)",
+   "연동 방식": "",
+   "안전·인증": "전기용품 1,000V 이하 대상. 정격입력 10kW 초과, 기계·기구에 부착되는 특수구조, 방폭형은 다수 분류에서 제외. EMC는 경공업·농업·산업 환경 사용 기기, 의료기기법상 의료기기, 특수구조 등을 생활가전기기류에서 제외(KTL 표). 고시 제2023-24호(2023-12-29 공포, 6개월 후 시행)로 산업안전보건법상 기계 등 산업환경 기기가 EMC 대상에서 빠졌다는 제조사 안내(야마하, 1차 r1-B3 e20, B3:e20). 산업용 로봇·컨베이어는 산업안전보건법 자율안전확인 대상 / 전기안전 IEC 60204-1(절연 내력·접지 연속성·누설전류·온도 상승·단락 보호), EMC 무선 탑재 시 RED, 배터리 UN 38.3·IEC 62133·KC 62133(F8:e46). 반려로봇 KS: 상호작용 성능, 위급 대응, 배터리 과열·내열·내화, 공장 품질경영(F8:e47). 협동로봇 ISO 10218-1(D4:e11) / 공장 없는 로봇 설계·개발기업도 KS 인증을 받도록 제도 개정(2026-09 국무회의 의결, 공포 후 6개월 뒤 시행, 생산방식별 심사 유형, e18). 국내 휴머노이드 안전 규정 부재 지적(2026-02 기사, e19)",
+   "위생": "",
+   "유지보수": "적합등록·자기적합확인 서류는 제조·판매 중단 후 5년 보관(전파법 시행령 제77조의3). 변경 시 변경신고(적합등록 55,000원 또는 2,000원) / 반려로봇 KS 인증 사후관리 3년 단위·1년 정기심사·시판품 조사, 품질 문제 시 표시·판매 정지 가능(F8:e47)",
+   "가격": "법정: 안전인증서·안전확인신고증명서 발급 각 50,000원, 공장심사 200,000원/공장, 공급자적합성확인신고 10,000원/모델; 적합인증 신청 165,000원, 적합등록 55,000원. 시험비: KTC 안전확인 전기기기(전동력) 1,083,706원, 복합기기 1,149,264원, 제어소자 1,111,400원. EMC: KTL 디지털기기류 일반환경 소형 1,958천원~대형3상 5,347천원(모드 추가 0.5배), 가정용 전동기기류 1,288~3,883천원; UL코리아 KS C 9814-1 600,000원·9814-2 800,000원, KS C 9610-6-x 600,000~800,000원, 무선 특정소출력 1,300,000~1,800,000원. 컨설팅 안내: 수십만~수백만 원 / 크몽 KC인증 대행: 시험비 실비+컨설팅비, DELUXE 200,000원(15일), PREMIUM 500,000원(45일), 부적합 시 컨설팅비 환불 불가(F8:e45). KTL 원스톱 서비스로 인증 비용 약 1억 원 절감 주장(D4:e11) / KS 인증은 중소기업·소상공인에게 인증 비용·시험·검사장비 무료 지원 예정(e18)",
+   "리드타임": "법정 처리기간: 안전인증 45일 이내(시험 30일 초과 시 연장), 안전확인시험 준용; 적합등록 즉시, 적합인증 5일. 실제 시험 시간: UL코리아 EMC 2~5일(1모드, 셋팅 완료 후, 성적서 발행 미포함); KTL 항목별 1~4시간. 컨설팅 안내 1~3개월, 대행 상품 14·28일 / 전기안전·EMC·배터리 시험 준비 최소 3~6개월 이상, 수출 계획 시 양산 6~9개월 전부터(F8:e46). KTL 원스톱으로 인증 기간 1년 6개월 이상 단축 주장(D4:e11). 대행 패키지 15·45일(F8:e45) / 기준이 없던 품목은 기준 마련 참여부터 KC 통과까지 약 7개월(2024-09~2025-04, e17 기사 흐름에서 읽은 기간)",
+   "알려진 문제": "시험기관 수수료는 모드 수·무게·전원(3상)·부적합 재시험에 따라 늘어남. 1대만 제작해 판매·설치하는 경우를 위한 면제 조항은 전기안전(연구개발·전시 등만)과 전파(시험용 10대, 연구개발 1,500대, 개인 반입 1대 등) 모두 목록에 없음. 일회성 100개 이하 안전인증 대상은 공장심사만 면제 / 배터리·무선 모듈이 있으면 전기안전·EMC 외 시험이 더해져 비용·기간이 늘어남(F8:e46) / 국내 로봇 업체가 실제 KC 취득 기간·비용을 밝힌 인터뷰·지원사업 결과 자료는 G10 재확인에서도 미발견",
+   "evidence_refs": [
+    "C1:e28",
+    "C1:e29",
+    "C1:e30",
+    "C1:e31",
+    "C1:e32",
+    "C1:e33",
+    "C1:e34",
+    "C1:e35",
+    "C1:e36",
+    "C1:e37",
+    "C1:e26",
+    "C1:e21",
+    "C1:e23",
+    "C1:e25",
+    "D4:e11",
+    "F8:e45",
+    "F8:e46",
+    "F8:e47",
+    "D4:e15",
+    "D4:e57",
+    "C1:e26",
+    "e16",
+    "e17",
+    "e18",
+    "e19"
+   ]
+  }
+ ],
+ "players": [
+  {
+   "name": "주식회사 트위니",
+   "country": "KR",
+   "category": "PC01",
+   "product": "나르고 시리즈 자율주행 운송·추종 로봇",
+   "url": "https://patents.google.com/xhr/query?url=assignee%3D%ED%8A%B8%EC%9C%84%EB%8B%88%26num%3D20&exp=",
+   "medical_reference": "",
+   "api": "",
+   "note": "특허: Google Patents 출원인 검색 90건(노이즈 포함). 대표 KR102018832B1 자율주행 카트, KR102451123B1 엘리베이터 승하차, KR102688609B1 다중 주문 피킹 서버",
+   "evidence_refs": [
+    "e1"
+   ]
+  },
+  {
+   "name": "주식회사 유진로봇",
+   "country": "KR",
+   "category": "PC01",
+   "product": "GoCart 배송 로봇, 라이다 센서",
+   "url": "https://patents.google.com/xhr/query?url=assignee%3D%EC%9C%A0%EC%A7%84%EB%A1%9C%EB%B4%87%26num%3D20&exp=",
+   "medical_reference": "",
+   "api": "",
+   "note": "특허: Google Patents 출원인 검색 193건. 대표 KR101083700B1 레스토랑 서빙 로봇 시스템, KR102172602B1 라이다 위치추정·지도작성, KR102240518B1 자체 보정 3D 라이다",
+   "evidence_refs": [
+    "e2"
+   ]
+  },
+  {
+   "name": "(주)로보티즈",
+   "country": "KR",
+   "category": "PC01",
+   "product": "자율주행 배송 로봇, 다이나믹셀 액추에이터",
+   "url": "https://patents.google.com/xhr/query?url=assignee%3D%EB%A1%9C%EB%B3%B4%ED%8B%B0%EC%A6%88%26num%3D20&exp=",
+   "medical_reference": "",
+   "api": "",
+   "note": "특허: Google Patents 출원인 검색 124건. 대표 KR102449394B1 다중 목적지 배송 무인 운송 로봇, KR102341219B1 자율주행 로봇 구동 모듈",
+   "evidence_refs": [
+    "e3"
+   ]
+  },
+  {
+   "name": "(주)제이브이엠",
+   "country": "KR",
+   "category": "PC06",
+   "product": "자동 약품 포장기, 약품 관리 시스템",
+   "url": "https://patents.google.com/xhr/query?url=assignee%3D%EC%A0%9C%EC%9D%B4%EB%B8%8C%EC%9D%B4%EC%97%A0%26num%3D20&exp=",
+   "medical_reference": "",
+   "api": "",
+   "note": "특허: Google Patents 출원인 검색 438건. 대표 KR20120095196A 약품 자동 입출고·배송 관리 시스템, KR101194189B1 자동 약품 관리 시스템",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "name": "ST Engineering Aethon",
+   "country": "US",
+   "category": "PC01",
+   "product": "TUG 병원 배송 로봇",
+   "url": "https://patents.google.com/xhr/query?url=assignee%3DAethon%26num%3D20&exp=",
+   "medical_reference": "",
+   "api": "",
+   "note": "특허: Google Patents 'Aethon' 출원인 검색 20건 중 로봇 관련 약 11건. 대표 US8041455B2 카트 견인 로봇, US9618931B2 물품 보안 운송, US20200223632A1 배송 로봇 관리 연속성",
+   "evidence_refs": [
+    "e5"
+   ]
+  },
+  {
+   "name": "Diligent Robotics",
+   "country": "US",
+   "category": "PC01",
+   "product": "Moxi 병원 업무 보조 로봇",
+   "url": "https://patents.google.com/xhr/query?url=assignee%3DDiligent%2BRobotics%26num%3D20&exp=",
+   "medical_reference": "",
+   "api": "",
+   "note": "특허: Google Patents 출원인 검색 9건. 대표 US11298825B2 로봇 기술 학습·실행, 엘리베이터 자동 탑승 출원(CA3292095A1)",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "name": "Omnicell",
+   "country": "US",
+   "category": "PC05",
+   "product": "약품 분배 캐비닛, RFID 캐비닛",
+   "url": "https://patents.google.com/xhr/query?url=assignee%3DOmnicell%26num%3D20&exp=",
+   "medical_reference": "",
+   "api": "",
+   "note": "특허: Google Patents 출원인 검색 459건(Aesynt 포함). 대표 US7675421B2 RFID cabinet, AU2013344345B2 다중 RFID 리더 보관 캐비닛",
+   "evidence_refs": [
+    "e7"
+   ]
+  },
+  {
+   "name": "深圳市普渡科技有限公司(Pudu Robotics)",
+   "country": "CN",
+   "category": "PC01",
+   "product": "배송·서빙 로봇",
+   "url": "https://patents.google.com/xhr/query?url=assignee%3D%E6%B7%B1%E5%9C%B3%E5%B8%82%E6%99%AE%E6%B8%A1%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%26num%3D20&exp=",
+   "medical_reference": "",
+   "api": "",
+   "note": "특허: Google Patents 검색 표시값 3,650건(따옴표 없는 검색이라 상한값). 대표 CN107671867B 지능형 배송 로봇, CN107538463B 엘리베이터 자동 승하차 로봇",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "name": "上海擎朗智能科技有限公司(Keenon Robotics)",
+   "country": "CN",
+   "category": "PC01",
+   "product": "서빙·배송 로봇",
+   "url": "https://patents.google.com/xhr/query?url=assignee%3D%22%E6%93%8E%E6%9C%97%22%26num%3D20&exp=",
+   "medical_reference": "",
+   "api": "",
+   "note": "특허: Google Patents \"擎朗\" 출원인 검색 1,824건(계열사 포함). 대표 CN111906780B·CN111899131B 물품 배송 방법",
+   "evidence_refs": [
+    "e21"
+   ]
+  },
+  {
+   "name": "주식회사 클로봇",
+   "country": "KR",
+   "category": "PC17",
+   "product": "로봇 관제·이종 로봇 통합 제어",
+   "url": "https://patents.google.com/xhr/query?url=assignee%3D%ED%81%B4%EB%A1%9C%EB%B4%87%26num%3D20&exp=",
+   "medical_reference": "",
+   "api": "gRPC 기반 이종 로봇 제어 출원(KR20230101219A)",
+   "note": "특허: Google Patents 출원인 검색 71건. 대표 KR102573512B1·KR102848423B1 엘리베이터 탑승·이용 제어",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "name": "Swisslog(Swisslog Healthcare·Swisslog Italia·스위스로그 코리아)",
+   "country": "CH",
+   "category": "PC06",
+   "product": "기송관, 약국 자동화, AGV",
+   "url": "https://patents.google.com/xhr/query?url=assignee%3DSwisslog%26q%3D(hospital)%26num%3D20&exp=",
+   "medical_reference": "",
+   "api": "",
+   "note": "특허: Google Patents Swisslog+hospital 검색 41건. 대표 US8641329B2 기송관 구역 교환, US9651458B2 AGV 센서 안전 검증, WO2018052160A1(스위스로그 코리아) 약품 분배기",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "name": "TransLogic Corporation",
+   "country": "US",
+   "category": "PC20",
+   "product": "기송관 시스템, Design Assist 설계 지원",
+   "url": "https://www.translogic.com/en/services/design-assist",
+   "medical_reference": "",
+   "api": "",
+   "note": "Swisslog Healthcare 미국 기송관 컨설팅 페이지가 이 회사로 리다이렉트됨. 기송관 특허 US9656815B2 명의 회사. 본업은 기송관 제조(PC14 성격)",
+   "evidence_refs": [
+    "e30",
+    "e22"
+   ]
+  },
+  {
+   "name": "Fraunhofer IML",
+   "country": "DE",
+   "category": "PC20",
+   "product": "병원 물류 계획·물류 점검·관제센터 설계",
+   "url": "https://www.iml.fraunhofer.de/en/fields_of_activity/logistics--traffic--environment/health_care_logistics_en/hospital-logistics.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "연구소(PC22 성격)로 컨설팅 제공",
+   "evidence_refs": [
+    "e29"
+   ]
+  },
+  {
+   "name": "Buro Happold",
+   "country": "",
+   "category": "PC20",
+   "product": "의료 운영·폐기물·물류 컨설팅, AGV 설계 통합",
+   "url": "https://www.burohappold.com/specialisms/waste-management-consulting/healthcare-operations-waste-and-logistics/",
+   "medical_reference": "Heatherwood Hospital(영국) 흐름 시뮬레이션, Landspitali(아이슬란드) AGV 배송 설계·진공 수거",
+   "api": "",
+   "note": "국가는 이번 자료에서 확인하지 않아 빈칸",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "name": "WSP",
+   "country": "",
+   "category": "PC20",
+   "product": "의료 물류 계획(AGV·기송관 반영 설계)",
+   "url": "https://www.wsp.com/en-us/services/logistics-in-healthcare",
+   "medical_reference": "",
+   "api": "",
+   "note": "페이지 403, 검색 요약만; 국가는 이번 자료에서 확인하지 않아 빈칸",
+   "evidence_refs": [
+    "e40"
+   ]
+  },
+  {
+   "name": "清水建設(Shimizu Corporation)",
+   "country": "JP",
+   "category": "PC20",
+   "product": "병원물류동선계획지원시스템(サプライくん), 동선 컨설팅",
+   "url": "https://www.logi-today.com/323257",
+   "medical_reference": "",
+   "api": "",
+   "note": "2018 기사 검색 요약(원문 404). 200병상 100만 엔 예상",
+   "evidence_refs": [
+    "e36"
+   ]
+  },
+  {
+   "name": "U.S. Department of Veterans Affairs",
+   "country": "US",
+   "category": "PC24",
+   "product": "PG 18-3 운송·물류 설계 지침(MTLC 요건)",
+   "url": "https://www.wbdg.org/FFC/VA/VAPROC/pg18_3_18.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "의료 운송 물류 컨설턴트 자격 요건을 정한 발주처",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "name": "한국보건산업진흥원",
+   "country": "KR",
+   "category": "PC24",
+   "product": "스마트병원 선도모델·확산 지원(지능형 물류 관리)",
+   "url": "https://www.khidi.or.kr/smart-hospital",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "name": "현대무벡스",
+   "country": "KR",
+   "category": "PC20",
+   "product": "자동창고·WCS·DAS SI",
+   "url": "https://view.asiae.co.kr/en/article/2023051808550375280",
+   "medical_reference": "",
+   "api": "",
+   "note": "사토리우스 송도 캠퍼스 자동창고(바이오 제조)",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "주식회사 콜로세움코퍼레이션",
+   "country": "KR",
+   "category": "PC20",
+   "product": "볼트 CRM(설비 패키지 추천·ROI·3D 시뮬레이션), 볼트 스토리지",
+   "url": "https://byline.network/2026/11/02_291827373/",
+   "medical_reference": "",
+   "api": "볼트 플로우: 라벨 프린터·스캐너부터 PTL·AMR·오토스토어, OMS·WMS 커넥터 개발 중",
+   "note": "PC27 성격도 있음",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "(주)아세테크",
+   "country": "KR",
+   "category": "PC20",
+   "product": "물류 설비 운영(오토스토어)",
+   "url": "https://byline.network/2026/11/02_291827373/",
+   "medical_reference": "",
+   "api": "",
+   "note": "콜로세움 제휴 설비 업체, 볼트 스토리지 시범 운영",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "Siemens 디지털 물류 컨설팅",
+   "country": "DE",
+   "category": "PC20",
+   "product": "물류 전략·디지털 트윈·운영 컨설팅",
+   "url": "https://www.siemens.com/ko-kr/products/digital-logistics/consulting/",
+   "medical_reference": "",
+   "api": "",
+   "note": "500개 이상 프로젝트 주장",
+   "evidence_refs": [
+    "e34"
+   ]
+  },
+  {
+   "name": "한국생산성본부(KPC)",
+   "country": "KR",
+   "category": "PC24",
+   "product": "물류 자동화시스템 설계·구축 교육과정",
+   "url": "https://www.kpc.or.kr/PTWED003_dtil_view.do?ecno=43527",
+   "medical_reference": "",
+   "api": "",
+   "note": "2일 과정 54만원",
+   "evidence_refs": [
+    "e35"
+   ]
+  },
+  {
+   "name": "曼彻彼斯智慧科技(广州)有限公司",
+   "country": "CN",
+   "category": "PC20",
+   "product": "병원 물류 전송 시스템(기송관·레일·박스) 계획·공급",
+   "url": "https://www.cn-healthcare.com/articlewm/20250606/wap-content-1651460.html",
+   "medical_reference": "同济医院 光谷院区 등 기사 사례",
+   "api": "",
+   "note": "PC14 성격",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "name": "德列孚",
+   "country": "CN",
+   "category": "PC14",
+   "product": "병원 물류 전송 시스템",
+   "url": "https://www.cn-healthcare.com/articlewm/20250606/wap-content-1651460.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "기사에 이름만 나옴",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "name": "深圳辉熙智能",
+   "country": "CN",
+   "category": "PC14",
+   "product": "병원 물류 전송 시스템",
+   "url": "https://www.cn-healthcare.com/articlewm/20250606/wap-content-1651460.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "기사에 이름만 나옴",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "name": "조달청",
+   "country": "KR",
+   "category": "PC24",
+   "product": "나라장터 종합쇼핑몰 로봇 임대서비스(순찰로봇, AMR 서빙·배송)",
+   "url": "https://dazabi.com/insurance_magazine/article.php?id=17698",
+   "medical_reference": "",
+   "api": "",
+   "note": "용역 카탈로그계약 특수조건(e25). 순찰로봇 임대 등록 기사는 B8:e42",
+   "evidence_refs": [
+    "B8:e42",
+    "e25"
+   ]
+  },
+  {
+   "name": "솔루엠(SoluM)",
+   "country": "KR",
+   "category": "PC12",
+   "product": "ESL 태그·13.3인치 대형 ESL",
+   "url": "https://dailypharm.com/user/news/1618",
+   "medical_reference": "",
+   "api": "",
+   "note": "참약사 스마트약국 PoC",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "name": "참약사",
+   "country": "KR",
+   "category": "PC26",
+   "product": "약국 체인(스마트약국 PoC)",
+   "url": "https://dailypharm.com/user/news/1618",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "name": "ZKONG(Hangzhou Zkong Networks)",
+   "country": "CN",
+   "category": "PC12",
+   "product": "클라우드 ESL",
+   "url": "https://www.zkong.com/news/zkong-partners-with-ub-care-to-advance-esl-adoption-in-south-koreas-pharmacy-digitalization.html",
+   "medical_reference": "",
+   "api": "POS·ERP 연동",
+   "note": "유비케어와 제휴",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "유비케어(UB Care, 현 GC메디아이)",
+   "country": "KR",
+   "category": "PC18",
+   "product": "약국·의원 IT 플랫폼, ESL 유통",
+   "url": "https://www.zkong.com/news/zkong-partners-with-ub-care-to-advance-esl-adoption-in-south-koreas-pharmacy-digitalization.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "약 100개 약국 ESL 계획",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "텔리카(Tellica)",
+   "country": "KR",
+   "category": "PC12",
+   "product": "ESL·AI 매장 분석",
+   "url": "https://view.asiae.co.kr/en/article/2025120110103535509",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "메가팩토리",
+   "country": "KR",
+   "category": "PC26",
+   "product": "창고형 약국",
+   "url": "https://view.asiae.co.kr/en/article/2025120110103535509",
+   "medical_reference": "",
+   "api": "",
+   "note": "성남점 ESL 설치",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "Polytex",
+   "country": "",
+   "category": "PC05",
+   "product": "RFID 유니폼 디스펜서(D200·D300), Total Care Manager",
+   "url": "https://www.rfidjournal.com/?p=221662",
+   "medical_reference": "Centro Hospitalar de Entre Douro e Vouga(포르투갈), 2024 기사 시점 운영",
+   "api": "",
+   "note": "국가는 이번 자료에서 확인하지 않아 빈칸",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "name": "IRG Systems",
+   "country": "",
+   "category": "PC05",
+   "product": "작업복 RFID 스마트 캐비닛 기구·생산",
+   "url": "https://www.rfidjournal.com/?p=200121",
+   "medical_reference": "헝가리 시립병원(2023 기사)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e27"
+   ]
+  },
+  {
+   "name": "Pozi Technologies(PoziTech)",
+   "country": "",
+   "category": "PC16",
+   "product": "작업복 캐비닛 소프트웨어·전자",
+   "url": "https://www.rfidjournal.com/?p=200121",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e27"
+   ]
+  },
+  {
+   "name": "Keonn",
+   "country": "",
+   "category": "PC13",
+   "product": "RFID 리더·안테나",
+   "url": "https://www.rfidjournal.com/?p=200121",
+   "medical_reference": "",
+   "api": "",
+   "note": "국가는 이번 자료에서 확인하지 않아 빈칸",
+   "evidence_refs": [
+    "e27"
+   ]
+  },
+  {
+   "name": "LG유플러스",
+   "country": "KR",
+   "category": "PC01",
+   "product": "U+로봇 원격 관제 플랫폼",
+   "url": "https://www.lg.co.kr/media/release/26991",
+   "medical_reference": "",
+   "api": "실시간 관제·원격제어·사용량 통계",
+   "note": "",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "name": "에타일렉트로닉스",
+   "country": "KR",
+   "category": "PC03",
+   "product": "로봇 무선충전 ELYX, ELYX Link",
+   "url": "https://www.mt.co.kr/future/2025/04/08/2025040810491910327",
+   "medical_reference": "",
+   "api": "",
+   "note": "로봇 충전 인프라. KC 전자파 적합성 통과(2025-04)",
+   "evidence_refs": [
+    "e16",
+    "e17"
+   ]
+  },
+  {
+   "name": "에이로봇",
+   "country": "KR",
+   "category": "PC10",
+   "product": "산업 현장용 휴머노이드",
+   "url": "https://news.mtn.co.kr/news-detail/2026021516001844040",
+   "medical_reference": "",
+   "api": "",
+   "note": "규제 샌드박스 한시 승인",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "숭실대학교 산업정보시스템공학과",
+   "country": "KR",
+   "category": "PC22",
+   "product": "바코드 투약 시스템 연구",
+   "url": "https://synapse.koreamed.org/articles/1035536",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e14"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "PL-10",
+   "where": "[공공기관] 한국 조달청 나라장터 종합쇼핑몰",
+   "what": "순찰로봇 임대서비스 등록(유지보수·기술 지원 포함)",
+   "period": "2026-04 기사 시점 등록",
+   "status": "불명",
+   "detail": "등록 업체·임대료·이용 실적은 기사에 없음. AMR 서빙·배송로봇 임대 카탈로그(F9:e12)의 등록 결과도 미확인. 원문(다자비 보험 매거진 2026-04-17)을 다시 열어 보니 360도 카메라·열화상 센서·이상 행동 알림 순찰로봇, 단기~장기 임대 기간 조정, 유지보수·기술 지원 포함이라고 적혀 있고 업체·가격은 없음",
+   "evidence_refs": [
+    "B8:e42"
+   ]
+  },
+  {
+   "item": "TE-E12",
+   "where": "[병원] 포르투갈 Centro Hospitalar de Entre Douro e Vouga",
+   "what": "Polytex RFID 유니폼 디스펜서·세탁 전 주기 관리(수술 부문부터)",
+   "period": "2024-09 기사 이전~",
+   "status": "운영 중",
+   "detail": "지문 인증, 로봇팔 6초 이내 지급, 미반납 시 재지급 불가. 세탁량 15% 감소, 의류 구매비 연 약 15만 유로→절반 이하, ROI 약 2년 예상(병원·업체 발언)",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "item": "TE-E12",
+   "where": "[병원] 헝가리 한 시립병원 / [제조] 한 산업체",
+   "what": "작업복 RFID 스마트 캐비닛(지급함+수거함)",
+   "period": "2023-08 기사 시점",
+   "status": "불명",
+   "detail": "PIN·출입카드 인증, 태그 차이로 지급 기록, 수거함 동작 센서. 대수·효과 수치 없음",
+   "evidence_refs": [
+    "e27"
+   ]
+  },
+  {
+   "item": "TE-F05",
+   "where": "[약국] 한국 참약사 3개 약국(수원스타약국, 성북1호점, 티라노약국)",
+   "what": "솔루엠 ESL·대형 ESL 디스플레이·BLE 트래킹 스마트약국 PoC",
+   "period": "2025-09~",
+   "status": "불명",
+   "detail": "가격·재고·프로모션 서버 갱신. 위치 점멸 피킹 언급 없음",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "item": "TE-F05",
+   "where": "[약국] 한국 메가팩토리 성남점",
+   "what": "텔리카 ESL·멀티비전·AI 분석",
+   "period": "2025-12 기사 시점 설치",
+   "status": "운영 중",
+   "detail": "종이 가격표 교체 대체, 일별 판매 데이터 분석. 매장 확대 계획",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "item": "TE-F05",
+   "where": "[약국] 한국 약국 약 100곳(유비케어 계획)",
+   "what": "ZKONG 클라우드 ESL",
+   "period": "2026-04 제휴 발표~",
+   "status": "불명",
+   "detail": "단계적 확대 계획, 설치 일정 미공개",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "item": "TE-F02",
+   "where": "[병원] 한국 한 대형병원(14개 병동)",
+   "what": "PDA 바코드 투약·수혈 확인 시스템",
+   "period": "2009-04~07 파일럿",
+   "status": "불명",
+   "detail": "판독 이용률 항암제 68→81%, 수혈 65→77%. 장애 115건(판독 혼동 53%, 배터리 방전 19%)",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "item": "PL-17",
+   "where": "[병원] 영국 Heatherwood Hospital",
+   "what": "Buro Happold 사람·물자 흐름 시뮬레이션",
+   "period": "2022-03 개원",
+   "status": "운영 중",
+   "detail": "9,800만 파운드 재개발(Frimley Health NHS Foundation Trust)",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "item": "PL-17",
+   "where": "[병원] 아이슬란드 Landspitali 병원",
+   "what": "Buro Happold AGV 물품 배송 시스템 설계, 폐기물·린넨 진공 수거, 사람 흐름 분석",
+   "period": "",
+   "status": "불명",
+   "detail": "설계 단계 정보만 있음",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "item": "PL-17",
+   "where": "[병원] 중국 温州市中心医院 双屿院区",
+   "what": "기송관+박스 물류+로봇 통로 예약의 조합식 물류",
+   "period": "2024-06 시공 중",
+   "status": "불명",
+   "detail": "건물 동서 약 250m. 로봇은 시범 후 증설 계획",
+   "evidence_refs": [
+    "e38"
+   ]
+  },
+  {
+   "item": "PL-17",
+   "where": "[병원] 중국 兴义市人民医院(1,500병상)",
+   "what": "레일 카트 물류",
+   "period": "5년 이상(2025 기사 기준)",
+   "status": "운영 중",
+   "detail": "월 약 2만 회 운행(업체 기사 수치)",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "item": "PL-17",
+   "where": "[바이오 제조] 사토리우스 송도 캠퍼스(한국)",
+   "what": "현대무벡스 스태커 크레인·미니로드·RTV 자동창고, DAS·WCS",
+   "period": "2023-05 계약, 2025 완공 예정",
+   "status": "불명",
+   "detail": "생산 라인별 자재 피킹 기능",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "item": "PL-17",
+   "where": "[이커머스 풀필먼트] 콜로세움 제휴 센터(아세테크)",
+   "what": "볼트 CRM 설비 추천·볼트 스토리지(오토스토어 빈 단위 보관)",
+   "period": "2026-11 기사 시점 시범",
+   "status": "운영 중",
+   "detail": "셀러 2곳 유치 시범. 제휴 물류센터 65곳 이상, 설비 업체 25곳",
+   "evidence_refs": [
+    "e33"
+   ]
+  }
+ ],
+ "collection_notes": [
+  "PL-07: KIPRIS 검색 화면(kipris.or.kr/khome/search/searchResult.do)은 자바스크립트로 결과를 불러와 WebFetch로는 '총 0건'만 보임. Google Patents xhr/query(WebFetch)로 출원인 검색을 했고, 결과 수는 패밀리·공개/등록·다른 출원인을 모두 포함한 표시값이라 '보유 특허 건수'와 같지 않음. 같은 방식으로 연달아 조회하면 503(속도 제한)이 나며, curl 직접 호출은 'Sorry' 차단 페이지가 나옴",
+  "PL-07: 5차 F10(RS-08·RS-09)은 주제어 검색이었고 이번 G10은 출원인 검색이라 겹치는 특허 번호는 없음(F10의 CJ대한통운·노블로지스·KIST·广州赛特·KUKA 등은 다시 조회하지 않음). 플레이어 DB 롱리스트의 '특허' 열은 비어 있어 이번 결과를 채울 수 있음. 출원인명 표기(주식회사/(주), 영문명, 계열사)가 갈려 이름별 재검색이 필요함",
+  "PL-10/TE-A16: pps.go.kr은 WebFetch 503, curl은 프록시 터널 중간 끊김(ws_closed_mid_exchange)으로 이번에도 열리지 않음. shop.g2b.go.kr은 SSO 로그인으로 리다이렉트되어 상품 목록을 볼 수 없음. 공공데이터포털의 조달청 종합쇼핑몰 품목·계약 정보 API(인증키 필요)나 조달데이터허브가 남은 경로",
+  "TE-E03·TE-E12·TE-F05·TE-F02 국내 재확인: 한국어 검색 7회에서 나온 국내 자료는 대부분 2008~2019년 기사이거나 이미 원자료에 있는 것이었음. 국내 약국 ESL 기사(2025~2026)는 새로 나왔으나 모두 가격·재고 표시 용도. 국내 병원 직원용 락커·RFID 캐비닛·스캔 검증 피킹의 최근 3년 기사는 못 찾음. medicaltimes.com은 계속 503",
+  "TE-N07/TE-N08: 국내 서비스 로봇의 실측 가동률·고장 자료와 KC 취득 기간·비용을 업체가 직접 밝힌 기사는 못 찾음. 기준 자체가 없던 품목(로봇 무선충전 1kW)이 기준 개정부터 KC 통과까지 약 7개월 걸린 흐름(e16, e17)이 유일한 간접 사례. KIRIA 실증사업 최종보고서(NTIS)가 남은 경로",
+  "PL-17: 해외 병원 물류 컨설팅은 설계 지침(VA PG 18-3)에서 '장비 공급사는 컨설턴트가 될 수 없다'고 정할 만큼 독립 컨설턴트 역할이 정해져 있는 반면, 국내 검색에서는 독립 병원 물류 컨설팅 업체를 찾지 못하고 SI(CJ올리브네트웍스 EPC, 현대무벡스)와 공공기관 컨설팅(KHIDI)만 나옴. Swisslog Healthcare 미국 기송관 컨설팅 페이지가 TransLogic Corporation 사이트로 넘어가는 점은 사업 구조 변화로 보이나 이번에 확인하지 않음",
+  "기술 카드 7장(TE-A16, TE-E03, TE-E12, TE-F05, TE-F02, TE-N07, TE-N08)은 원자료 최신 카드(E6, F1, F2, F8)를 그대로 유지하고 G10 내용을 ' / '로 덧붙인 전체 카드다. 기존 카드 본문과 evidence_refs의 묶음 표시 없는 ref(예: e25)는 출처 묶음을 붙여 'E6:e25'처럼 바꿨고, 묶음 표시 없는 ref는 이 G10 파일의 근거다",
+  "검색 횟수: WebSearch 20회(한국어 16, 영어 2, 일본어 1, 중국어 1). 사이트 내부 검색: Google Patents 출원인 검색 16회(성공 11, 503 3, curl 2 중 1회 차단), KIPRIS 1회(결과 미표시), 나라장터 종합쇼핑몰 1회(SSO 리다이렉트), 정책브리핑 보도자료 목록 1회(검색어 미반영)"
+ ]
+}

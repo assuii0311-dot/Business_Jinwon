@@ -1,0 +1,1977 @@
+{
+ "batch": "G3",
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "TE-I03",
+   "summary": "Adafruit의 13.56MHz NFC 흰색 태그(NTAG213 칩, 지름 25mm×두께 0.9mm, 사용자 읽기·쓰기 메모리 144바이트)는 1~9개 $2.95, 10~99개 $2.66, 100개 이상 $2.36에 게시돼 있다. (분야: 공통)",
+   "figure": "2.95 / 2.66 / 2.36",
+   "unit": "USD/개(1~9개 / 10~99개 / 100개 이상)",
+   "evidence_type": "사실",
+   "source_name": "Adafruit 제품 페이지(13.56MHz RFID/NFC White Tag - NTAG213 Chip)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.adafruit.com/products/4033",
+   "location": "제품 페이지 가격·사양",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "소매 소량 가격. 국내 원화 단가는 검색에서 나오지 않음"
+  },
+  {
+   "ref": "e2",
+   "item": "TE-I03",
+   "summary": "검색 결과 요약: atlasRFIDstore가 Vulcan RFID 'Cinder' NFC 라벨(NXP NTAG213)을 $0.18에 게시하고, Avery Dennison Smartrac Circus NFC 웻 인레이(NTAG213)는 최소 주문 수량 10만 개로 표시된다. (분야: 공통)",
+   "figure": "0.18",
+   "unit": "USD/개",
+   "evidence_type": "사실",
+   "source_name": "atlasRFIDstore 제품 페이지(Vulcan RFID Cinder NFC Label)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.atlasrfidstore.com/vulcan-rfid-cinder-nfc-label-nxp-ntag213/",
+   "location": "제품 페이지(검색 결과 요약)",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "페이지 열기 403. 수량 구간·통화 조건은 확인하지 못함"
+  },
+  {
+   "ref": "e3",
+   "item": "TE-I03",
+   "summary": "JMIR mHealth uHealth(2014) 논문: Brigham and Women's Hospital 연구팀이 환자 손목밴드·간호사 사원증·약 포장에 상용 NFC 태그를 붙이고 7인치 Nexus 태블릿(Android 4.0)으로 투약하는 시제품을 바코드 투약(BCMA)과 비교했다. 시뮬레이션 센터에서 간호사 20명 교차 비교 결과 평균 시나리오 시간 NFC 202.4초·BCMA 182.0초(P=.09), 스캔 시도 7.6회·6.5회. 19명(95%)이 쉽다고 답했다. 블리스터 포장은 태그를 방해해 비닐봉지에 넣고 봉지에 태그를 붙였고, 약 태깅은 수작업이라 대규모로는 어렵다고 적었다. (분야: 병원)",
+   "figure": "202.4 / 182.0; 7.6 / 6.5; 20",
+   "unit": "초(평균 시나리오 시간 NFC/BCMA); 회(스캔 시도); 명(간호사)",
+   "evidence_type": "사실",
+   "source_name": "JMIR mHealth and uHealth(PMC4114445)",
+   "source_type": "학술",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4114445",
+   "location": "Methods·Results·Limitations",
+   "source_date": "2014",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "시뮬레이션 파일럿. 태그 단가 언급 없음. 실제 환자 대상 2차 파일럿 결과는 찾지 못함"
+  },
+  {
+   "ref": "e4",
+   "item": "TE-I03",
+   "summary": "mHealth(2016) 아일랜드 코크(University College Cork 등) 개념 증명 연구: NFC 태블릿 처방·투약·검토와 NFC 환자 팔찌(인적사항·알레르기·투약 이력 표시)를 시뮬레이션 병동에서 종이 방식과 비교했다(2014년 9·12월, 학생 89명). 투약 오류는 회차당 종이 2.30건·NFC 0.80건(P=0.015), 처방 오류 4.09건·0.22건, 약사 검토는 4.14건·4.53건(유의하지 않음). NFC 태그는 개당 약 €0.50~€2.00으로 적었고, 예기치 않은 로그아웃·태그 스캔 실패가 보고됐다. (분야: 병원)",
+   "figure": "2.30 / 0.80; 0.50~2.00",
+   "unit": "건/회차(투약 오류 종이/NFC); EUR/태그",
+   "evidence_type": "사실",
+   "source_name": "mHealth Vol 2(2016), O'Connell 외 'Near field communications technology and the potential to reduce medication errors through multidisciplinary application'",
+   "source_type": "학술",
+   "url": "https://mhealth.amegroups.org/article/view/11036/html",
+   "location": "Methods·Results·Discussion",
+   "source_date": "2016-07",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "참가자는 졸업반 학생, 시뮬레이션 병동. 태그 단가는 저자 기재값"
+  },
+  {
+   "ref": "e5",
+   "item": "TE-I03",
+   "summary": "일본 フェニックス(Phoenix)의 'NFC 물품관리 시스템 S105(TagriMo)'는 기존 Android 스마트폰과 IC 태그로 창고 입출고, 물류센터 재고, 트럭 적재·하역 검수를 관리하며 한 번에 태그 하나를 대서 오독을 줄인다고 소개한다. 용례로 공구·계측기 대출, IT 자산·문서, 점검 이력, 의료기기·의약품(유효기간·로트를 태그에 저장), 렌탈품을 든다. 가격·납기는 문의형. (분야: 물류)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "IPROS 제품 페이지(フェニックス)",
+   "source_type": "기업 자료",
+   "url": "https://pr.mono.ipros.com/en/phoenix-group/product/detail/2001614757",
+   "location": "제품 상세",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "도입처 이름은 없음"
+  },
+  {
+   "ref": "e6",
+   "item": "TE-I03",
+   "summary": "LG경제연구원 보고서 보도자료(2011-04-17) 'NFC, 모바일 서비스의 한계를 넘는다': NFC는 13.56MHz RFID의 일종으로 10cm 이내에서만 동작하고 전송 속도 106~848kbps, 연결 시간 약 0.1초이며 태그·리더/라이터·P2P 역할을 모두 한다. 용도로 결제·티켓, 출입, 진품 확인, 진료 기록 관리, 실내 위치 안내를 들고, 칩셋 가격이 2~3천 원 수준으로 내려갔다고 적었다. (분야: 공통)",
+   "figure": "10; 106~848; 0.1; 2,000~3,000",
+   "unit": "cm(동작 거리); kbps; 초(연결 시간); 원(칩셋 가격, 2011)",
+   "evidence_type": "사실",
+   "source_name": "뉴스와이어(LG경제연구원 보도자료)",
+   "source_type": "업계 보고서",
+   "url": "https://www.newswire.co.kr/newsRead.php?no=539148",
+   "location": "보도자료 본문",
+   "source_date": "2011-04",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "2011년 시점 자료. 칩셋 가격은 휴대폰 탑재 칩셋 기준(태그 단가 아님)"
+  },
+  {
+   "ref": "e7",
+   "item": "TE-I06",
+   "summary": "Sensors(2023, 23권 1124) 이탈리아 파르마대 논문: 상용 UWB 키트 Qorvo MDEK1001로 RTLS를 꾸려 실험실과 파르마 제조사 창고(41×28m)에서 시험했다. 실험실 평균 위치 오차는 모든 시험에서 1m 미만, 응답 지연 2초 미만. 앵커를 약 20×20m 격자로 두면 금속 자산 위 태그 위치에 따라 판독 성공률 61~97%. 태그 배터리는 0.1Hz 보고 기준 약 500일(Qorvo 추정 도구, 600mAh)로 적었고, 실제 배치에는 케이스 보강과 약 200태그 다중 시험이 더 필요하다고 했다. (분야: 제조 창고)",
+   "figure": "<1; <2; 61~97; 41×28; 500",
+   "unit": "m(평균 위치 오차); 초(지연); %(판독 성공률); m(시험 창고); 일(배터리 추정)",
+   "evidence_type": "사실",
+   "source_name": "Volpi 외, Sensors 2023, 23, 1124 'Low-Cost UWB Based Real-Time Locating System'",
+   "source_type": "학술",
+   "url": "https://air.unipr.it/bitstream/11381/2940192/12/Low-Cost%20UWB%20Based%20Real-Time%20Locating%20System-compresso.pdf",
+   "location": "8. Conclusions, 5장 현장 시험",
+   "source_date": "2023",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "PDF 내려받아 텍스트 추출로 확인"
+  },
+  {
+   "ref": "e8",
+   "item": "TE-I06",
+   "summary": "같은 논문 표 11(41×28m 창고, 앵커 12개, 자산 태그 100개 가정, 저자 시장 조사): Qorvo MDEK1001은 위치 정확도 10cm·인프라 약 360유로·태그 약 2,000유로, Zebra Dart UWB는 30cm·인프라 약 18,000유로·태그 약 10,000유로, Siemens SIMATIC RTLS는 20cm·인프라 약 14,000유로·태그 약 20,000유로로 비교했다. 저자는 인프라 비용이 Zebra의 50분의 1, Siemens의 약 40분의 1이라고 적었다. (분야: 제조 창고)",
+   "figure": "360 / 18,000 / 14,000; 2,000 / 10,000 / 20,000; 10 / 30 / 20",
+   "unit": "EUR(인프라 Qorvo/Zebra/Siemens); EUR(태그 100개); cm(정확도 표기)",
+   "evidence_type": "추정",
+   "source_name": "Volpi 외, Sensors 2023, 23, 1124",
+   "source_type": "학술",
+   "url": "https://air.unipr.it/bitstream/11381/2940192/12/Low-Cost%20UWB%20Based%20Real-Time%20Locating%20System-compresso.pdf",
+   "location": "7. Economic Assessment, Table 11",
+   "source_date": "2023",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "표가 PDF 텍스트 추출에서 열 순서가 섞여 있어 본문 문장(50배·약 40배)으로 인프라 값 배정을 확인함. 태그 값 배정은 같은 열 순서로 읽은 것. 설치 인건비·소프트웨어는 포함 여부 불명"
+  },
+  {
+   "ref": "e9",
+   "item": "TE-I06",
+   "summary": "BMC Medical Informatics and Decision Making(2018) 분당서울대병원 연구: 기존 Wi-Fi(전 병동)에 BLE 비콘 98개(응급실 53, 병동 31, 중환자실 4, 기타 9)를 천장에 달고 능동 태그 약 400개(66×40×25mm, AA 2개)를 수액펌프 200대·환자감시장치 160대·방광스캐너 15대·응급실 산소 거치대 등에 붙였다(개발 2013-11~2014-11). 태그는 하루 16회 보고, 알칼리 AA로 약 100일마다 교체, 비콘은 약 1년. 간호사 117명 설문에서 정확도 2.9/5(응급실 2.4), 다른 층·방으로 표시되는 오류, 큰 태그의 탈락, 배터리 교체 부담이 보고됐다. (분야: 병원)",
+   "figure": "98; 400; 100; 2.9",
+   "unit": "개(BLE 비콘); 개(태그); 일(태그 배터리 교체 주기); 점/5(정확도 평가)",
+   "evidence_type": "사실",
+   "source_name": "Yoo 외, BMC Med Inform Decis Mak 2018 'Real-time location system-based asset tracking in the healthcare field: lessons learned from a feasibility study'",
+   "source_type": "학술",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6131815",
+   "location": "Methods·Results·Discussion",
+   "source_date": "2018",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "정량 정확도·비용은 보고하지 않음. 저가 품목에는 태그 단가가 높다는 언급만 있음"
+  },
+  {
+   "ref": "e10",
+   "item": "TE-I06",
+   "summary": "Midmark RTLS 글(2026-01-30): Wi-Fi는 구역 수준 5~15m, BLE는 '방 근처' 3~5m 정확도로 자산 추적·직원 비상호출에 쓰이고, IR·UWB·초음파는 방·병상 단위 확실성을 주지만 비싸다고 설명한다. Wi-Fi·BLE는 기존 인프라를 쓰는 저비용으로 묘사하나 금액은 없다. 의료 RTLS 시장을 2025년 약 22.5억 달러→2030년 51.2억 달러로 인용(Mordor Intelligence). (분야: 병원)",
+   "figure": "5~15; 3~5; 2.25→5.12",
+   "unit": "m(Wi-Fi); m(BLE); 십억 USD(시장 전망 2025→2030)",
+   "evidence_type": "주장",
+   "source_name": "Midmark 블로그 'Choosing the Right RTLS Tech Mix'",
+   "source_type": "기업 자료",
+   "url": "https://www.midmark.com/medical/rtls/choosing-the-right-rtls-tech-mix--where-the-latest-technology-fits---why-multi-tech-matters",
+   "location": "본문 기술별 설명",
+   "source_date": "2026-01",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "RTLS 공급사 자료. 시장 규모는 제3자 추정 인용"
+  },
+  {
+   "ref": "e11",
+   "item": "TE-I06",
+   "summary": "검색 결과 요약: Silicon Labs 사례 페이지는 Emanate Wireless의 BLE 출입구(초크포인트) 방식 병원 RTLS가 방당 인프라 비용을 1,000달러 넘던 수준에서 약 100달러로 낮추고 방 단위 정확도 99.9%를 냈다고 소개한다. (분야: 병원)",
+   "figure": ">1,000 → 약 100; 99.9",
+   "unit": "USD/방(인프라); %(방 단위 정확도)",
+   "evidence_type": "주장",
+   "source_name": "Silicon Labs 사례 연구(Emanate Wireless)",
+   "source_type": "기업 자료",
+   "url": "https://www.silabs.com/applications/case-studies/emanate-wireless-achieves-clinical-grade-rtls-for-hospitals",
+   "location": "사례 본문(검색 요약)",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "페이지 열기 403. 칩 공급사·RTLS 업체 자체 주장"
+  },
+  {
+   "ref": "e12",
+   "item": "TE-I06",
+   "summary": "물류신문(2024-06-10): 아이모브의 지게차 안전 관제 'IM Sure'가 쥴릭파마코리아 안성 물류센터(2024년 5월 개소, 최고 10m 5단 랙)에 적용돼 UWB 태그로 지게차-교차로, 지게차-지게차, 지게차-보행자 거리를 재 위험 시 경광등·스피커로 경고하고, 지게차 운행 데이터(IMOB 100s)로 충돌 우려가 없으면 경고음을 울리지 않는다고 소개한다. 정확도·대수·가격은 없다. (분야: 의약품 유통 물류센터)",
+   "figure": "10",
+   "unit": "m(랙 최고 높이)",
+   "evidence_type": "주장",
+   "source_name": "물류신문",
+   "source_type": "언론",
+   "url": "https://www.klnews.co.kr/news/articleView.html?idxno=312606",
+   "location": "기사 본문",
+   "source_date": "2024-06",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "업체 홍보성 기사"
+  },
+  {
+   "ref": "e13",
+   "item": "TE-I06",
+   "summary": "전자신문(2020-07-14): 지오플랜이 UWB 위치기반 스마트 IoT 안전 시스템을 한국남부발전 신인천빛드림본부(주요 설비 구역·관리동·발전동)에 처음 공급했다. 오차 범위 30cm 이내이고 BLE보다 무선 간섭과 오차가 적다고 하며, 작업자 출입·안전 모니터링, 지게차 충돌 방지, 태그가 5분 넘게 움직이지 않으면 자동 비상 알림 기능을 든다. 가격은 없다. (분야: 발전소·산업 현장)",
+   "figure": "30",
+   "unit": "cm(오차 범위)",
+   "evidence_type": "주장",
+   "source_name": "전자신문",
+   "source_type": "언론",
+   "url": "https://m.etnews.com/20200714000184",
+   "location": "기사 본문",
+   "source_date": "2020-07",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e14",
+   "item": "TE-I06",
+   "summary": "지디넷코리아(2026-06-11): 현대차그룹 사내 육성에서 분사한 웨어비는 UWB 고정밀 위치 센서로 작업자와 산업용 차량 위치를 오차 10cm 이내로 파악하며, 기아 화성 PBV 컨버전센터 생산라인에서 지게차-작업자 충돌 방지 실증을 진행 중이라고 보도됐다. (분야: 제조)",
+   "figure": "10",
+   "unit": "cm(오차 범위)",
+   "evidence_type": "주장",
+   "source_name": "지디넷코리아",
+   "source_type": "언론",
+   "url": "https://zdnet.co.kr/view/?no=20260611090537",
+   "location": "기사 본문(웨어비 단락)",
+   "source_date": "2026-06",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "실증 단계"
+  },
+  {
+   "ref": "e15",
+   "item": "TE-I06",
+   "summary": "산업일보(2026-10-21) AMXPO 2026: 비엠솔루션은 작업 공간에 UWB 앵커를 약 25m 간격으로 달고 체결 공구에 UWB 태그를 붙여 볼트별 토크·체결 위치·시간·각도를 기록하는 시스템을 전시했고, 대형 가스터빈 최종 케이싱 조립에 적용했다고 소개했다. 정확도·가격·도입처 이름은 없다. (분야: 제조)",
+   "figure": "25",
+   "unit": "m(UWB 앵커 간격)",
+   "evidence_type": "주장",
+   "source_name": "산업일보(kidd.co.kr)",
+   "source_type": "언론",
+   "url": "https://kidd.co.kr/news/247821",
+   "location": "기사 본문",
+   "source_date": "2026-10",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e16",
+   "item": "TE-K02",
+   "summary": "Antimicrobial Resistance and Infection Control(2021) 빈 종합병원(1,728병상) 현장 연구: Clean Room Solutions의 UV-C 소독 로봇 UVD-R(254nm 램프 8개, 사전 지도 따라 자율 이동, 사람 감지 시 소등)을 외래 대기실 2곳(각 137m²)에서 2020-07-23~08-02 시험했다. 표면 제염률은 수작업 청소·소독만 50.0%(32/64)에서 로봇 추가 시 96.9%(62/64). 1회 20~25분, 정지점마다 3분. 그림자 부위는 약 25mJ/cm²(측정 75~100mJ/cm²), 정지기 C. auris는 효과적으로 죽지 않았다. 지도 작성 후 가구 이동·움직임 감지·인터넷 끊김으로 잦은 개입, 앱 2개를 거쳐야 하는 조작, 출입 통제 어려움, 높은 비용을 들어 저자는 일상 사용 준비가 안 됐다고 결론. (분야: 병원)",
+   "figure": "50.0 → 96.9; 20~25; 137",
+   "unit": "%(표면 제염률 수작업→로봇 추가); 분/회; m²(구역당)",
+   "evidence_type": "사실",
+   "source_name": "Antimicrobial Resistance and Infection Control 2021(PMC8164075)",
+   "source_type": "학술",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8164075",
+   "location": "Methods·Results·Discussion",
+   "source_date": "2021",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "로봇 가격 수치는 없음('costly' 서술)"
+  },
+  {
+   "ref": "e17",
+   "item": "TE-K02",
+   "summary": "Penn Today(2016-10-05): 펜실베이니아대병원 혈액암 병동에서 자외선 살균 로봇을 쓴 뒤 C. difficile 전파가 25% 줄었고 같은 기간 로봇을 쓰지 않은 병동은 16% 늘었으며, 병실 회전 시간에 악영향이 없었다고 발표했다. 연간 의료비 절감을 35만~150만 달러로 추정. 로봇 브랜드·대수는 기사에 없다. (분야: 병원)",
+   "figure": "-25; +16; 350,000~1,500,000",
+   "unit": "%(C. diff 전파 변화, 로봇 병동); %(비교 병동); USD/년(절감 추정)",
+   "evidence_type": "주장",
+   "source_name": "Penn Today(펜실베이니아대)",
+   "source_type": "언론",
+   "url": "https://penntoday.upenn.edu/news/uv-light-robots-cut-c-diff-transmissions-25-percent-cancer-patient-floors-penn-study-finds",
+   "location": "기사 본문",
+   "source_date": "2016-10",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "2015 ID Week 발표 자료 기반 기관 보도. 검색 요약상 MRSA에는 효과가 없었다는 내용이 있으나 원문 기사에서는 확인하지 못함"
+  },
+  {
+   "ref": "e18",
+   "item": "TE-K02",
+   "summary": "지디넷코리아(2022-04-14): LG전자가 자율주행·장애물 회피로 벽을 따라 이동하며 몸체 좌우 UV-C 램프로 손이 닿는 표면을 살균하는 'LG 클로이 UV-C봇'을 출시했다. 인터텍 인증 기준 50cm 이내에서 폐렴막대균·황색포도상구균·녹농균 등 99.999% 제거, 전용 앱으로 진행 상태·작업 완료 알림. 서울 성동구청·제주도서관·병원 등에 공급 예정이며 호텔·병원처럼 분리된 공간이 많은 건물용으로 소개됐다. 가격은 없다. (분야: 병원·호텔·공공시설)",
+   "figure": "99.999; 50",
+   "unit": "%(세균 제거, 인터텍 인증); cm(거리)",
+   "evidence_type": "주장",
+   "source_name": "지디넷코리아",
+   "source_type": "언론",
+   "url": "https://zdnet.co.kr/view/?no=20220414093132",
+   "location": "기사 본문",
+   "source_date": "2022-04",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "현재 판매 상태는 확인하지 못함"
+  },
+  {
+   "ref": "e19",
+   "item": "TE-K02",
+   "summary": "전자신문(2023-09-27): 뉴로메카가 이동 로봇 '모비' 하부 UVC 램프로 바닥을, 로봇팔 끝 UVC 도구로 벽면·가구 사이를 살균하는 방역 로봇과, KIRO·포스텍과 함께 협동로봇 Indy로 소독제를 바르고 닦으며 UVC도 쬐는 이동형 방역 로봇을 개발했다. 포항성모병원·경북대병원에서 테스트베드를 운영 중이라고 밝혔고, 성능 수치·가격은 없다. (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "전자신문",
+   "source_type": "언론",
+   "url": "https://www.etnews.com/20230927000141",
+   "location": "기사 본문",
+   "source_date": "2023-09",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e20",
+   "item": "TE-K02",
+   "summary": "로봇신문(2023-01-16 발표): 성균관대 교원 창업 기업 케이스랩이 병원 등에 납품 중인 UV-C 방역로봇과 물류 로봇을 동행퓨어가 공공기관·병원 대상 렌탈로 운영하는 협약을 맺었다. 빛이 닿지 않는 곳까지 99.99% 살균, 24시간 광촉매 공기 살균을 주장하며 렌탈료·기간은 없다. (분야: 병원·공공기관)",
+   "figure": "99.99",
+   "unit": "%(살균 주장)",
+   "evidence_type": "주장",
+   "source_name": "로봇신문",
+   "source_type": "언론",
+   "url": "http://www.irobotnews.com/news/articleView.html?idxno=30569",
+   "location": "기사 본문",
+   "source_date": "2023-01",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "모델명 없음"
+  },
+  {
+   "ref": "e21",
+   "item": "TE-K02",
+   "summary": "영국 Asmech Systems(UV Technology Limited와 협력)의 UV-C 제품 제염 터널은 304 스테인리스, 상·하·측면 램프 카세트와 오픈 피치 스테인리스 벨트, IP65 제어반·IP54 안정기 판넬로 구성되고 카세트 외 전 부품을 물세척할 수 있으며 베이커리·과일 가공에 맞춤(bespoke) 제작한다고 소개한다. 가격·제염 수치는 없다. (분야: 식품 가공)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "packaging-labelling.com(Asmech Systems 제품 페이지)",
+   "source_type": "기업 자료",
+   "url": "https://www.packaging-labelling.com/products/asmech-systems-inc/uv-c-product-decontamination-tunnels",
+   "location": "제품 설명",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "크레이트·토트 언급은 없음"
+  },
+  {
+   "ref": "e22",
+   "item": "TE-K02",
+   "summary": "검색 결과 요약: 인도 IndiaMART에 UV 소독 컨베이어가 대당 ₹1,00,000~₹1,50,000(스테인리스, 석영관 선택)으로 게시돼 있고, 독일 Dinies의 소독 터널은 254nm UV-C 360° 소독과 운송 크레이트 소독을 용도로 든다(MedicalExpo). 중고 시장에는 2021년식 진동식 UV-C 터널(75W 램프 20개)이 €15,000, 4.3m UV 터널 컨베이어가 $20,000으로 올라와 있다. (분야: 식품·물류 크레이트)",
+   "figure": "100,000~150,000; 15,000; 20,000",
+   "unit": "INR/대(신품); EUR(중고 진동 터널); USD(중고 4.3m 터널)",
+   "evidence_type": "사실",
+   "source_name": "IndiaMART UV conveyor 분류 페이지",
+   "source_type": "조달·가격 데이터",
+   "url": "https://m.indiamart.com/impcat/uv-conveyor.html",
+   "location": "목록(검색 결과 요약)",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "IndiaMART 429, MedicalExpo 403, 중고 사이트 본문 비어 있음. 모두 검색 결과 요약으로만 확인. Dinies URL: https://www.medicalexpo.com/prod/dinies-technologies-gmbh/product-131279-1141777.html, 중고 진동 터널 URL: https://www.machineseeker.com/femia-m/i-22771890"
+  },
+  {
+   "ref": "e23",
+   "item": "TE-L04",
+   "summary": "컴퓨존 판매 페이지: Syscall(씨스콜) 무선호출벨 판매가 3,450원(정가 4,000원), 통신거리 30~50m, 배터리 부족 알람, 무게 40g, 7×7×1.3cm. (분야: 식당·병원 공통)",
+   "figure": "3,450; 4,000; 30~50",
+   "unit": "원(판매가); 원(정가); m(통신거리)",
+   "evidence_type": "사실",
+   "source_name": "컴퓨존 상품 페이지(Syscall 무선호출벨)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1347853",
+   "location": "상품 상세(가격·사양)",
+   "source_date": "2026-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "같은 상품의 검색 결과 요약은 4,850원(표시가 5,000원)으로 달랐음. 페이지 한글 인코딩이 깨져 상품명 일부를 판독"
+  },
+  {
+   "ref": "e24",
+   "item": "TE-L04",
+   "summary": "컴퓨존 판매 페이지: 호출벨 수신 모니터 SR-A2001(2자리 1구 표시, DC 12V, 280×145×40mm, 600g, 원산지 한국 표기) 판매가 78,100원(정가 83,100원). 같은 시리즈 SR-A2002·SR-A2003이 있다. (분야: 식당·병원 공통)",
+   "figure": "78,100; 83,100",
+   "unit": "원(판매가); 원(정가)",
+   "evidence_type": "사실",
+   "source_name": "컴퓨존 상품 페이지(씨스콜 호출벨 수신모니터 SR-A2001)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=543287",
+   "location": "상품 상세(가격·사양)",
+   "source_date": "2026-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "검색 결과 요약은 79,110원(표시가 83,110원). 수신 거리·연동 벨 수는 페이지 인코딩 문제로 확인 못함"
+  },
+  {
+   "ref": "e25",
+   "item": "TE-L04",
+   "summary": "미국 특허 US7996109B2(Aethon, 2006-10-16 출원, 2011-08-09 등록, 현 ST Engineering Aethon): 병원 운반 로봇(TUG)이 방에 다가가면 RF 신호로 방 안 무선 알림기(annunciator)를 울려 소리·불빛으로 도착을 알리고, 자리를 자주 비우는 수령자에게는 로봇이 접근 시 호출하는 페이저를 주며, 일반 페이징 없이 이메일·문자를 자동 발송하는 방식과 원격 헬프데스크가 이 알림(로봇이 멈췄을 때 포함)을 감시하는 방식을 적는다. 서랍별 잠금 비밀번호 코드, 카트 키패드 접근 코드도 기술한다. (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Google Patents US7996109B2",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/US7996109B2/en",
+   "location": "Description(알림·헬프데스크·잠금 코드 단락)",
+   "source_date": "2011-08",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "특허 명세서 서술이며 실제 제품 기능 여부는 별도 확인 필요"
+  },
+  {
+   "ref": "e26",
+   "item": "TE-L04",
+   "summary": "브런치 창업 매거진 글(2026-08-13): 케어마인더(2024년 8월 설립)의 '케어링크'는 환자가 호출벨 대신 버튼을 누르고 음성으로 요청하면 AI가 분석해 단순 정보 요청은 태블릿에서 처리하고 간호 인력이 필요한 요청은 적절한 인력에게 자동 배분한다. 삼성서울병원과 2023년 1월 서비스 디자인 프로젝트로 시작해 임상 검증을 마쳤고 식약처 비의료기기 판정을 받았다고 소개한다. 알림 단말 설명은 없다. (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "의견",
+   "source_name": "브런치(모두의 창업자를 위한 안내서 S2E4)",
+   "source_type": "커뮤니티",
+   "url": "https://brunch.co.kr/@honey0922/45",
+   "location": "본문",
+   "source_date": "2026-08",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "블로그 전언(기업 주장 재인용). 환자→간호사 호출이며 직원 간 호출은 아님"
+  },
+  {
+   "ref": "e27",
+   "item": "TE-L04",
+   "summary": "지디넷코리아(2023-10-27): 알지티는 서빙로봇 '써봇'을 스마트폰·스마트워치로 원격 작동하는 연동을 연내 출시하고, 테이블 오더·키오스크·호출벨·진동벨·로봇 컨트롤러 같은 기존 외식업 시스템을 스마트 기기와 써봇 사이에 두는 3자 연동도 지원한다고 밝혔다. 써봇과 직접 연동되는 시스템이 10개 이상이며 다수 업장 베타 테스트를 마쳤다고 했다. (분야: 식당)",
+   "figure": "10",
+   "unit": "개 이상(직접 연동 시스템)",
+   "evidence_type": "주장",
+   "source_name": "지디넷코리아",
+   "source_type": "언론",
+   "url": "https://zdnet.co.kr/view/?no=20231027093145",
+   "location": "기사 본문",
+   "source_date": "2023-10",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "매장 수·가격 없음"
+  },
+  {
+   "ref": "e28",
+   "item": "TE-L04",
+   "summary": "로봇신문(2023-04-25): LG유플러스 'U+서빙로봇'(LG 클로이 서브봇 3세대)은 손님이 테이블 태블릿으로 주문하고 식사 후 호출벨을 누르면 로봇이 와 그릇을 싣고 가는 테이블오더·호출벨 연동을 하며, 출시 예정 앱으로 특정 테이블·퇴식·대기·충전 장소로 원격 호출할 수 있다고 소개했다. 최대 적재 40kg, 완충 11시간, 같은 공간 10대 이상 동작, 10인치 디스플레이. (분야: 식당)",
+   "figure": "40; 11; 10",
+   "unit": "kg(최대 적재); 시간(연속 주행); 대 이상(동시 운용)",
+   "evidence_type": "주장",
+   "source_name": "로봇신문",
+   "source_type": "언론",
+   "url": "http://www.irobotnews.com/news/articleView.html?idxno=31448",
+   "location": "기사 본문",
+   "source_date": "2023-04",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "월 이용료 미기재"
+  },
+  {
+   "ref": "e29",
+   "item": "TE-L04",
+   "summary": "Motorola Solutions 블로그: The Container Store가 Theatro 음성 플랫폼(유니폼에 다는 소형 웨어러블+이어셋, 가상 비서 TIVA)을 매장 전반에 도입해 1:1·그룹·전사 음성 통신, 관리자 방송·업무 배정, 기존 업무 시스템 연동으로 재고·위치·가격 조회를 한다고 소개한다. 응답 시간·보행 시간이 줄었다고 하나 수치·가격은 없다. (분야: 소매 매장)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Motorola Solutions 블로그(Container Store·Theatro)",
+   "source_type": "기업 자료",
+   "url": "https://www.motorolasolutions.com/en_us/blog/reinventing-operations-container-store-theatro",
+   "location": "본문",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "게시일 미표기(저작권 연도 2026). 매장 수 미기재"
+  },
+  {
+   "ref": "e30",
+   "item": "TE-L04",
+   "summary": "검색 결과 요약: Zebra 사용 사례 자료는 매장 직원이 웨어러블의 PTT(푸시투토크) 버튼을 눌러 Workcloud Sync로 청소 팀에 바로 알리는 흐름(급한 유출물 처리)과, 관리자가 모바일 컴퓨터에서 직원 웨어러블로 업무를 보내는 흐름을 소개한다. (분야: 소매 매장)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Zebra Use Case Library 'Urgent spill cleanup and hazard response'",
+   "source_type": "기업 자료",
+   "url": "https://www.zebra.com/us/en/resource-library/use-case-library/urgent-spill-cleanup-and-hazard-response.html",
+   "location": "사용 사례(검색 결과 요약)",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "페이지 열기 406"
+  },
+  {
+   "ref": "e31",
+   "item": "TE-L05",
+   "summary": "슈나이더 일렉트릭(APC) 한국 제품 페이지: APC Back-UPS BX1200MI-GR은 1200VA·최대 650W, 230V, AVR(자동 전압 조정), Schuko 콘센트 4구, LED 상태 표시, 상용 전원·UPS 전원 전환 시 알람, 데이터 라인 보호 기능을 갖는다. 가격은 '구입문의'이며 전환 시간·런타임은 페이지에 없다. (분야: 공통)",
+   "figure": "1200; 650; 4",
+   "unit": "VA; W(최대); 구(콘센트)",
+   "evidence_type": "주장",
+   "source_name": "Schneider Electric 한국 제품 페이지(BX1200MI-GR)",
+   "source_type": "기업 자료",
+   "url": "https://www.se.com/kr/ko/product/BX1200MI-GR/",
+   "location": "제품 사양·주요 기능",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e32",
+   "item": "TE-L05",
+   "summary": "검색 결과 요약(다나와 가격비교): 1kVA급 온라인(이중변환) UPS 델타 NX1K 496,000원(다른 목록 486,000원), ABB PowerValue 11T G2 1kVA 480,000원, 라인인터랙티브 APC Back-UPS 1200VA/650W(BX1200MI-GR) 204,040원(쿠팡 기준 표기), APC Smart-UPS 1000VA/600W 467,310~527,000원. 검색 요약의 블로그 후기는 ABB 제품을 컴퓨터·방송 기기·서버·NAS·의료기기용으로 소개. (분야: 공통)",
+   "figure": "496,000; 480,000; 204,040; 467,310~527,000",
+   "unit": "원(델타 NX1K; ABB 1kVA; APC BX1200MI-GR; APC Smart-UPS 1000VA)",
+   "evidence_type": "사실",
+   "source_name": "다나와 UPS 가격비교 목록",
+   "source_type": "조달·가격 데이터",
+   "url": "https://prod.danawa.com/list/?cate=11324022",
+   "location": "UPS 분류 목록(검색 결과 요약)",
+   "source_date": "2026-12",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "다나와 페이지 403으로 원문 확인 못함. 가격은 시점·판매처에 따라 바뀜"
+  },
+  {
+   "ref": "e33",
+   "item": "TE-L05",
+   "summary": "검색 결과 요약: CyberPower 의료용 UPS M1100XL(1100VA/880W, 병원 등급 콘센트 6구)은 UL 60601-1 인증, 절연 변압기로 누설 전류 100µA 미만, 반부하 최대 25분 런타임을 내세우며 환자 진료 구역·의료 카트·간호 스테이션·검사 장비용으로 소개되고, 판매가 $979.95로 게시된 곳이 있다. (분야: 병원)",
+   "figure": "1100/880; <100; 25; 979.95",
+   "unit": "VA/W; µA(누설 전류); 분(반부하); USD",
+   "evidence_type": "주장",
+   "source_name": "CyberPower Hospital/Medical UPS 제품 페이지(M1100XL)",
+   "source_type": "기업 자료",
+   "url": "https://www.cyberpowersystems.com/product/ups/hospital-medical-ups/m1100xl/",
+   "location": "제품 페이지(검색 결과 요약)",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "제조사 페이지 405, 판매처(atlasRFIDstore, connection.com) 403. 가격은 판매처 게시값(검색 요약)"
+  },
+  {
+   "ref": "e34",
+   "item": "TE-L05",
+   "summary": "검색 결과 요약: Tripp Lite(Eaton) 의료용 라인인터랙티브 UPS SMART1200XLHGL(1kVA/750W, 리튬 배터리)은 누설 전류 100µA 미만, 반부하 28분·전부하 10분 런타임을, 2.2kVA SMART2500XLHG는 반부하 13분·전부하 4분과 함께 '전원에서 자주 분리되는 이동 카트처럼 잦은 충·방전 용도로 만든 것이 아니다'라는 주의를 게시한다. 1kVA 의료용 SMX1200XLHG는 CDW에서 $1,084.99, 2200VA 모델은 Eaton 사이트 평균가 $2,697.70로 표시됐다. (분야: 병원)",
+   "figure": "28 / 10; 13 / 4; 1,084.99; 2,697.70",
+   "unit": "분(SMART1200XLHGL 반/전부하); 분(SMART2500XLHG 반/전부하); USD(SMX1200XLHG); USD(2200VA 평균가)",
+   "evidence_type": "주장",
+   "source_name": "Tripp Lite(Eaton) 제품 페이지 SMART2500XLHG·SMART1200XLHGL",
+   "source_type": "기업 자료",
+   "url": "https://blog.tripplite.com/smartpro-120v-2-2kva-1-92kw-ul-60601-1-medical-grade-line-interactive-ups-extended-run-snmpwebcard-option-full-isolation-usb-db9-serial~SMART2500XLHG",
+   "location": "제품 페이지(검색 결과 요약)",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "페이지가 eaton.com으로 리디렉트되어 원문 확인 못함. SMART1200XLHGL URL: https://tripplite.eaton.com/smartpro-120v-1kva-750w-medical-grade-line-interactive-tower-ups-4-outlets-lithium-battery~SMART1200XLHGL"
+  },
+  {
+   "ref": "e35",
+   "item": "TE-L05",
+   "summary": "검색 결과 요약: Dell의 소매 엣지 검증 설계 가이드(inVia Robotics) 'inVia System Unscheduled Outage' 절은 계획되지 않은 중단을 (1) 서버·네트워크를 받치는 UPS 배터리보다 오래가는 창고 전체 정전과 (2) 서버-로봇 통신을 쓸모없게 만드는 네트워크 전체 중단으로 나눠 다룬다. (분야: 풀필먼트·소매 엣지)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Dell Technologies InfoHub 'Dell Validated Design for Retail Edge Design Guide with inVia Robotics'",
+   "source_type": "기업 자료",
+   "url": "https://infohub.delltechnologies.com/en-us/l/dell-validated-design-for-retail-edge-design-guide-with-invia-robotics/invia-system-unscheduled-outage",
+   "location": "inVia System Unscheduled Outage 절(검색 결과 요약)",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "원 URL은 dell.com 랜딩 페이지로 리디렉트되어 본문을 열지 못함. 복구 절차·UPS 용량 권고는 확인 못함"
+  },
+  {
+   "ref": "e36",
+   "item": "TE-L05",
+   "summary": "검색 결과 요약: 로봇 원격 운영 플랫폼 InOrbit의 데이터 백필 기능 발표(automate.org)는 로봇이 Wi-Fi 연결을 잃어도 보통 연결 없이 계속 작동하며, 연결이 끊긴 동안의 로봇 데이터를 나중에 채워 넣는다고 설명한다. (분야: 공통)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Association for Advancing Automation(automate.org) 뉴스",
+   "source_type": "언론",
+   "url": "https://www.automate.org/news/inorbit-releases-data-backfill-saving-robot-data-once-thought-lost",
+   "location": "기사 본문(검색 결과 요약)",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "페이지 403. 정전 자체가 아니라 통신 단절 시 동작에 관한 서술"
+  },
+  {
+   "ref": "e37",
+   "item": "TE-N05",
+   "summary": "Raspberry Pi 뉴스(2023-03-24): 이집트 의료기기 제조사 Bio Business(직원 49명)는 Compute Module 4와 RP2040 마이크로컨트롤러를 환자 감시 장치(IoT 기능 추가), CPAP와 함께 쓰는 산소 수치 표시 휴대 모니터, 사용자가 유량을 조절하는 산소발생기에 넣었고, 첫 주문으로 RP2040 14,000개를 샀다. 기사에 CE·ISO 13485·FDA 등 인증 언급은 없다. (분야: 의료기기 제조)",
+   "figure": "14,000; 49",
+   "unit": "개(RP2040 첫 주문); 명(직원)",
+   "evidence_type": "주장",
+   "source_name": "Raspberry Pi 뉴스 'Medical equipment manufacturer Bio Business scaled up with Raspberry Pi'",
+   "source_type": "기업 자료",
+   "url": "https://www.raspberrypi.com/news/medical-equipment-manufacturer-bio-business-scaled-up-with-raspberry-pi/",
+   "location": "기사 본문",
+   "source_date": "2023-03",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "보드 공급사가 쓴 고객 사례"
+  },
+  {
+   "ref": "e38",
+   "item": "TE-N05",
+   "summary": "Raspberry Pi 고객 사례(2026-07 게시 PDF): 이탈리아 스타트업 Fast Medical Devices는 수의사용 휴대형 AI 초음파 'OneSight'의 MVP를 Compute Module 5, CM5 IO Board, RP2040으로 만들었다. 자체 영상 수집 보드가 초음파 프로브 영상을 USB-UVC로 넘기고, CM5는 팬 없는 방수 의료용 외함에 들어가며, 불필요 구성요소를 뺀 자체 OS·CI/CD·무선 업데이트·보안 부팅을 쓴다. 파일럿 동물병원에서 시험 중이고 CE 인증과 확대 배치를 준비하며, 이후 자체 의료용 하드웨어 플랫폼으로 바꿀 계획이라고 적었다. 고성능 GPU PC는 크기·가격·전력 때문에 배제했다고 한다. (분야: 동물병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Raspberry Pi Customer story 'OneSight AI-powered ultrasound'",
+   "source_type": "기업 자료",
+   "url": "https://www.raspberrypi.com/app/uploads/2026/07/Raspberry-Pi_OneSight-AI-powered-ultrasound_Case-Study.pdf",
+   "location": "1~4쪽(The solution, Why Raspberry Pi?, The results)",
+   "source_date": "2026-07",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "PDF 내려받아 텍스트 추출로 확인. 인증 취득 전(준비 중) 단계"
+  },
+  {
+   "ref": "e39",
+   "item": "TE-N05",
+   "summary": "Raspberry Pi 산업용 컴플라이언스 페이지: 모듈 인증을 80개국 이상에서 보유하고, 모듈을 넣은 호스트 장치의 인증 과정(시험 구성, 문서, 인증 관리, 라벨링)을 Global Market Access 팀이 맡아 줄 수 있으며, 외부 안테나를 쓰는 CM4·CM5 제품은 기존 인증 갱신이나 신규 취득을 돕는다고 안내한다. 수수료는 적혀 있지 않다. (분야: 공통)",
+   "figure": "80",
+   "unit": "개국 이상(모듈 인증)",
+   "evidence_type": "주장",
+   "source_name": "Raspberry Pi 'Product compliance' 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.raspberrypi.com/for-industry/compliance/",
+   "location": "본문",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "FDA 등 의료기기 인허가는 언급 없음"
+  },
+  {
+   "ref": "e40",
+   "item": "TE-N05",
+   "summary": "Raspberry Pi Compute Module 5 제품 페이지: $67.50부터 판매, '최소 2036년 1월까지 생산 유지'를 명시하고, 무선 옵션은 인증된 무선 모듈을 쓰며 적합성 문서를 pip.raspberrypi.com에서 제공한다. 산업 사례로 KUNBUS RevPi Connect 5(산업용 모듈형 플랫폼)와 1U 랙 서버를 든다. (분야: 공통)",
+   "figure": "67.50; 2036-01",
+   "unit": "USD(시작가); 생산 유지 최소 시점",
+   "evidence_type": "사실",
+   "source_name": "Raspberry Pi Compute Module 5 제품 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.raspberrypi.com/products/compute-module-5/",
+   "location": "제품 페이지(가격·생산 기간·컴플라이언스)",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "동작 온도는 페이지에 없음"
+  },
+  {
+   "ref": "e41",
+   "item": "TE-N05",
+   "summary": "Espressif 인증서 목록 페이지(482건): ESP32-WROOM-32E 모듈은 FCC(2020-04-17), Wi-Fi(2020-05-19), MIC(2020-08-05), BQB(2020-08-10), NCC·KCC(2021-01-28), SRRC(2025-04-23), IC(2025-08-20), CE(2025-12-18) 등 무선 인증을 갖고, ESP32-S3-WROOM-1도 FCC·CE·KCC(2022-04-02)·SRRC 등을 갖는다. 목록에는 IEC 60730/60335 안전 인증, ISO 9001, PSA 보안 인증 항목도 있으나 완제품 인증 책임에 대한 문구는 없다. (분야: 공통)",
+   "figure": "482",
+   "unit": "건(인증서 항목)",
+   "evidence_type": "사실",
+   "source_name": "Espressif Certificates 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.espressif.com/en/certificates",
+   "location": "모듈별 인증서 목록",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "페이지가 곧 닫히고 새 문서 사이트로 옮긴다고 안내"
+  },
+  {
+   "ref": "e42",
+   "item": "TE-N05",
+   "summary": "엘레파츠 판매 페이지: '[KC인증] ESP32-WROOM-32E 4MB(MAC 주소 각인)'(Espressif, ESP32-D0WD-V3, Wi-Fi 802.11b/g/n, BLE 4.2·BT Classic, UART/I2C/SPI/ADC/DAC/GPIO, 아두이노 지원)는 VAT 별도 1개 5,400원, 10개 이상 4,490.91원, 50개 이상 4,309.09원, 100개 이상 4,036.36원, 650개 이상 3,763.64원이다. KC 번호는 '상세설명참조'로만 표기. (분야: 공통)",
+   "figure": "5,400; 4,036.36; 3,763.64",
+   "unit": "원/개(VAT 별도, 1개; 100개 이상; 650개 이상)",
+   "evidence_type": "사실",
+   "source_name": "엘레파츠 상품 페이지(ESP32-WROOM-32E)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.eleparts.co.kr/goods/view?no=10391552",
+   "location": "상품 상세(가격·사양)",
+   "source_date": "2026-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e43",
+   "item": "TE-N05",
+   "summary": "엘레파츠 판매 페이지: 라즈베리파이 3B(SC0022, 원산지 영국)는 VAT 별도 55,400원(포함 60,940원)이며 전자상거래 고시 표에 KC 인증번호 MSIP-CMM-P2R-RPI32를 적는다. (분야: 공통)",
+   "figure": "55,400; 60,940",
+   "unit": "원(VAT 별도; 포함)",
+   "evidence_type": "사실",
+   "source_name": "엘레파츠 상품 페이지(라즈베리파이 3B)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://eleparts.co.kr/goods/view?no=3824868",
+   "location": "상품 상세·전자상거래 고시 표",
+   "source_date": "2026-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "검색 요약은 이 번호를 'KC 자율안전'으로 표기했으나 페이지 요약에서 인증 종류는 확인 못함"
+  },
+  {
+   "ref": "e44",
+   "item": "TE-N05",
+   "summary": "Arduino Pro 'Arduino Opta' 페이지: Finder와 함께 만든 산업용 IoT 마이크로 PLC(Opta Lite·RS485·WiFi)로, Arduino PLC IDE에서 IEC 61131-3 PLC 언어와 아두이노 스케치를 모두 쓸 수 있고 로드셀·비전과 묶어 컨베이어 흐름 제어, 예지 정비에 쓴다고 소개한다. 인증은 '산업 인증'과 X.509 보안 준수라고만 적고 가격은 스토어 링크로 대신한다. (분야: 제조)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Arduino Pro 제품 페이지(Arduino Opta)",
+   "source_type": "기업 자료",
+   "url": "https://www.arduino.cc/pro/hardware-arduino-opta/",
+   "location": "제품 소개",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e45",
+   "item": "TE-N05",
+   "summary": "검색 결과 요약: Hackster.io의 스마트 사물함 자판기 제작 사례 글은 ESP32 같은 MCU가 네트워킹은 감당하지만 사용자 화면의 복잡성과 로컬 암호화 로직에는 버거울 것이라며 Compute Module 4를 골랐다고 적는다. (분야: 키오스크·자판기)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "의견",
+   "source_name": "Hackster.io 'Case Study: Building a Secure Smart Locker Vending Machine'",
+   "source_type": "커뮤니티",
+   "url": "https://www.hackster.io/Himanshudada/case-study-building-a-secure-smart-locker-vending-machine-8251eb",
+   "location": "본문(검색 결과 요약)",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "페이지 403. 단일 작성자 글"
+  },
+  {
+   "ref": "e46",
+   "item": "TE-N05",
+   "summary": "검색 결과 요약: MDDI(2012) 기사는 영국 Emblation이 마이크로파 발생기의 제어 플랫폼으로 Raspberry Pi를 쓴다고 전하며, 공급사 제품·공정의 수명과 일관성이 의료기기 제조사의 주된 관심사라고 적는다. (분야: 의료기기 제조)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "MDDI Online 'Firm Leverages Raspberry Pi for Medical Controller Applications'",
+   "source_type": "언론",
+   "url": "https://www.mddionline.com/general-hospital/firm-leverages-raspberry-pi-for-medical-controller-applications",
+   "location": "기사 본문(검색 결과 요약)",
+   "source_date": "2012",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "페이지 403. 오래된 자료"
+  }
+ ],
+ "not_found": [
+  {
+   "item": "TE-I03",
+   "queries": [
+    "NFC 태그 단가 NTAG213 스티커 개당 가격",
+    "NFC 태그 자산관리 물류 재고 도입 사례 스마트폰 태깅"
+   ],
+   "note": "한국어 검색 2회 모두 국내 원화 단가·국내 물류 도입 사례가 나오지 않음(해외 쇼핑몰·학회 논문 위주). 소매 매장 NFC 도입 사례는 이번 수집에서 미발견. inews24 기사(738457)는 403으로 열지 못함"
+  },
+  {
+   "item": "TE-I06",
+   "queries": [
+    "병원 RTLS 구축 UWB BLE 위치추적 정확도 비용 도입",
+    "hospital RTLS implementation cost per bed infrared BLE room-level accuracy infusion pump tracking ROI"
+   ],
+   "note": "국내 병원 RTLS 구축 비용(원화)·조달 계약 기록은 찾지 못함. 한국어 검색이 영문 특허·논문 위주로 반환됨. 독립 기관의 병상당 비용 연구도 찾지 못함(공급사 추정만). Silicon Labs·Emanate 페이지는 403"
+  },
+  {
+   "item": "TE-K02",
+   "queries": [
+    "UV-C tunnel conveyor tote crate disinfection warehouse food processing price",
+    "UV 살균 로봇 병원 도입 자외선 소독 로봇"
+   ],
+   "note": "병원 밖 쪽: 물류 토트·다크스토어 전용 UV 소독 도입 사례와 UV 소독 캐비닛(태블릿·기구 보관형) 제품·가격은 미발견(캐비닛은 별도 검색 미실행, 예산 배분). 로봇 가격 수치도 미발견. Hoenle·Dinies·DirectIndustry 403, IndiaMART 429, 메디칼타임즈(시그니파이 천장형 UV-C) 503"
+  },
+  {
+   "item": "TE-L04",
+   "queries": [
+    "병원 의원 직원 호출 무선 호출벨 진동 손목시계 호출기 간호사",
+    "hospital delivery robot arrival notification staff smartphone Vocera text message pickup PIN integration",
+    "wearable voice communicator retail store warehouse associates alerts integration Theatro push-to-talk robot notification"
+   ],
+   "note": "의원 직원 간 호출(진동 워치·무선 호출) 국내 도입 기사, 무전기 TTS 음성 알림 연동, 카카오톡·슬랙·팀즈 같은 메신저로 로봇·장비 알림을 보내는 사례, 창고 작업자용 로봇 도착 알림 사례는 미발견. 첫 검색은 심전도 손목시계 기사만 반환. 메디칼타임즈(무선 너스콜 게이트웨이 2중 연결 기사, ID 1168282) 503, SAGE 병원 약품 로봇 논문 403"
+  },
+  {
+   "item": "TE-L05",
+   "queries": [
+    "UPS 무정전전원장치 1kVA 가격 병원 의원 정전 대비 서버 의료장비",
+    "autonomous mobile robots power outage fleet server Wi-Fi access points UPS backup warehouse hospital robots stop",
+    "medical grade UPS IEC 60601-1 leakage current patient vicinity clinic cart price runtime"
+   ],
+   "note": "소형 의원·소형 창고의 실제 UPS 구성 사례(기사·후기)와 병원 운반 로봇·스마트 캐비닛이 정전 때 어떻게 동작했는지의 운영 기록은 미발견. 국내 의료기관 비상전원 법령 조문은 law.go.kr 화면에서 본문을 읽지 못해 확인 못함(의료법 시행규칙 2026-06-12 시행본 확인까지만). 다나와·CyberPower·Eaton 페이지 403/405로 가격·사양은 모두 검색 요약"
+  },
+  {
+   "item": "TE-N05",
+   "queries": [
+    "Raspberry Pi Compute Module inside FDA cleared medical device or kiosk industrial product case study ESP32 certification",
+    "라즈베리파이 아두이노 ESP32 산업용 키오스크 의료기기 적용 KC 인증 임베디드 보드 국산"
+   ],
+   "note": "FDA 510(k)·CE MDR·식약처 허가를 받은 라즈베리파이·ESP32 기반 의료기기 기록, 국내 키오스크·자판기·스마트 캐비닛 제품에 오픈 하드웨어를 쓴 사례 기사, 국산 산업용 SBC 제품은 미발견(한국어 검색은 쇼핑몰 상품 페이지만 반환). 산업용 SBC(Advantech 등) 인증·가격은 예산 소진으로 미검색. Hackster·MDDI 403"
+  }
+ ],
+ "tech_cards": [
+  {
+   "item": "TE-I03",
+   "기능": "13.56MHz 근거리 무선(NFC) 태그를 스마트폰·태블릿·전용 리더에 가까이 대어 하나씩 읽어 물품·약·환자·직원·보관칸을 식별하고 기록을 남기거나 인증·잠금 해제에 쓰는 식별",
+   "작동 원리": "13.56MHz 대역 RFID의 일종으로 10cm 이내에서 동작, 전송 속도 106~848kbps, 연결 약 0.1초, 태그·리더/라이터·P2P 모드(e6). 태그는 배터리 없는 수동형이며 NTAG213은 사용자 메모리 144바이트(e1). 한 번에 태그 하나만 대서 읽는 방식이라 의도하지 않은 오독을 줄인다고 설명됨(e5)",
+   "대표 제품·공급사": "태그 칩 NXP NTAG213(e2), 소매 태그 Adafruit(e1), 라벨 Vulcan RFID Cinder·Avery Dennison Smartrac Circus 인레이(e2), 스마트폰 물품관리 フェニックス TagriMo S105(e5). 로봇 인계 칸 인증에 NFC를 쓰는 예: Pudu FlashBot(B3:e17), United Robotics uLog Locker(C4:e24)",
+   "용량·처리량": "한 번에 태그 1개 판독(e5). BWH 시뮬레이션에서 투약 1건 평균 202.4초·스캔 7.6회(e3)",
+   "크기·설치 조건": "NTAG213 코인 태그 지름 25mm·두께 0.9mm(e1). 판독 거리 10cm 이내(e6)",
+   "다룰 수 있는 품목": "약 포장(블리스터는 비닐봉지에 넣어 부착), 환자 손목밴드, 직원 사원증(e3), 공구·계측기·IT 자산·의료기기·의약품·렌탈품(e5), 택배함(F1:e35), 시약장(F1:e48)",
+   "적용 사례": "[병원] BWH 시뮬레이션 NFC 투약 확인(간호사 20명, e3) / 아일랜드 코크 시뮬레이션 병동 NFC 처방·투약(투약 오류 2.30→0.80건/회차, e4) / 국내 학회 논문 NFC·센서 시약 관리(F1:e48) / [물류] フェニックス TagriMo 창고 입출고·재고·적재 검수(e5) / 국내 학회 논문 NFC 스마트 무인 택배함(F1:e35) / [로봇 인계] Pudu FlashBot·uLog Locker 칸 인증(B3:e17, C4:e24) / [소매] 이번 수집에서 도입 사례는 찾지 못함",
+   "연동 방식": "Android 스마트폰·태블릿 앱(e3, e5), 로봇 화면 NFC 카드 인증(C4:e24)",
+   "안전·인증": "",
+   "위생": "",
+   "유지보수": "",
+   "가격": "[태그] Adafruit NTAG213 25mm $2.95(1~9개)·$2.66(10~99개)·$2.36(100개 이상)(e1) / Vulcan Cinder NFC 라벨 $0.18(검색 요약, e2) / 코크 연구 기재 €0.50~€2.00/태그(e4) / Smartrac 웻 인레이 최소 주문 10만 개(e2) / [시스템] TagriMo 가격 문의형(e5) / 국내 원화 단가는 찾지 못함",
+   "리드타임": "TagriMo 납기 문의형(e5)",
+   "알려진 문제": "블리스터 포일 포장에서 판독 간섭(e3). 약 포장 태깅이 수작업이라 대규모 적용이 어렵다고 저자 기재(e3). 시제품 로그아웃·태그 스캔 실패(e4). 2014년 시점 모든 모바일 기기가 NFC를 지원하지 않음(e3)",
+   "evidence_refs": [
+    "e1",
+    "e2",
+    "e3",
+    "e4",
+    "e5",
+    "e6",
+    "B3:e17",
+    "C4:e24",
+    "F1:e35",
+    "F1:e48"
+   ]
+  },
+  {
+   "item": "TE-I06",
+   "기능": "사람·자산·카트·지게차에 단 태그의 실내 위치를 실시간(또는 주기적)으로 계산해 지도·대시보드에 보여주는 실시간 위치 추적 시스템(RTLS). UWB, BLE, Wi-Fi, IR(적외선), 초음파, 이들의 복합",
+   "작동 원리": "UWB: 고정 앵커와 태그 사이 양방향 거리 측정(two-way ranging)으로 위치 계산, 기본 앵커 4개(e7). BLE: 천장 비콘·브리지와 태그 신호 세기·도래각, 또는 출입구(초크포인트) 통과 감지(e9, e11). Wi-Fi: 기존 AP 신호 세기로 구역 추정(e9, e10). IR: 방마다 적외선 송신기로 방·병상 단위 확정(e10, E3:e10)",
+   "대표 제품·공급사": "[UWB] Qorvo MDEK1001, Zebra Dart UWB, Siemens SIMATIC RTLS(e8), 국내 지오플랜(e13)·웨어비(e14)·아이모브(e12)·비엠솔루션(e15) / [BLE·IR·Wi-Fi 병원] Midmark CareFlow(e10, E3:e10), Emanate Wireless(e11), 에어키 Wi-Fi RTLS(C8:e37), Awarepoint(E3:e8), AeroScout(B6:e72)",
+   "용량·처리량": "Qorvo 시스템 약 200태그 같은 구역 관리 확인 필요(e7). 분당서울대병원 태그 하루 16회 보고(e9). Johns Hopkins 자산 태그 14,000개 이상·센서 5,100개(E3:e10)",
+   "크기·설치 조건": "UWB 앵커 약 20×20m 격자(e7) 또는 약 25m 간격(e15). 분당서울대병원 BLE 비콘 98개 천장 부착, 태그 66×40×25mm·AA 2개(e9)",
+   "다룰 수 있는 품목": "수액펌프·환자감시장치·방광스캐너·산소 거치대·태블릿(e9), 재공·자산·금속 대차(e7), 지게차·보행 작업자(e12, e13, e14), 체결 공구(e15), EVS 카트(E3:e10)",
+   "적용 사례": "[병원] 분당서울대병원 BLE+Wi-Fi 자산 추적 파일럿(e9) / 삼성서울병원 Wi-Fi RTLS 태그 700여 개(C8:e37) / 용인세브란스 BLE RTLS 접촉자 추적(C8:e38, D3:e41) / Johns Hopkins IR+RF(E3:e10) / [제조·창고] 파르마 제조사 창고 UWB 시험(e7) / 기아 화성 PBV 라인 UWB 충돌 방지 실증(e14) / 가스터빈 조립 UWB 체결 이력(e15) / [의약품 유통 물류센터] 쥴릭파마코리아 안성 UWB 지게차 경고(e12) / [발전소] 한국남부발전 UWB 안전(e13)",
+   "연동 방식": "Qorvo 태그 Bluetooth 통합 통신(e7). 병원은 기존 Wi-Fi 인프라 활용(e9, e10)",
+   "안전·인증": "",
+   "위생": "",
+   "유지보수": "BLE 태그 알칼리 AA 약 100일·리튬폴리머 약 20일, 비콘 약 1년마다 배터리 교체(e9). UWB 태그 0.1Hz 보고 시 약 500일 추정(e7)",
+   "가격": "[UWB 창고 41×28m, 저자 시장 조사] 인프라 Qorvo 약 360유로·Zebra 약 18,000유로·Siemens 약 14,000유로, 태그 100개 약 2,000·10,000·20,000유로(e8) / [BLE 병원] 방당 인프라 1,000달러 초과→약 100달러(검색 요약, e11) / Wi-Fi·BLE 저비용, IR·UWB 고비용이라는 정성 서술(e10) / 국내 병원 구축비는 찾지 못함",
+   "리드타임": "",
+   "알려진 문제": "BLE+Wi-Fi 병원 파일럿에서 다른 층·방 표시 오류, 큰 태그 탈락, 배터리 교체 부담, 간호사 만족도 2.7~3.4/5(e9). UWB는 금속 자산 위 태그 위치에 따라 판독 성공률 61~97%, 케이스 보강 필요(e7). 위치 공유에 대한 직원 불안·노조 협의(C8:e38). 개인위치정보 법규(D2:e53, D3:e29)",
+   "evidence_refs": [
+    "e7",
+    "e8",
+    "e9",
+    "e10",
+    "e11",
+    "e12",
+    "e13",
+    "e14",
+    "e15",
+    "C8:e37",
+    "C8:e38",
+    "D3:e41",
+    "E3:e8",
+    "E3:e10",
+    "B6:e72",
+    "D2:e53",
+    "D3:e29"
+   ]
+  },
+  {
+   "item": "TE-K02",
+   "기능": "UV-C(주로 254nm) 자외선을 표면·물품·공기에 쬐어 미생물을 줄이는 소독 장치. 형태는 자율주행 로봇 탑재형, 로봇팔 끝 UVC 도구, 컨베이어 터널형, 패스박스·캐비닛 내장 램프",
+   "작동 원리": "UV-C 램프(254nm) 조사, 세기는 거리 제곱에 반비례하고 직접 닿지 않는 그림자 부위는 선량이 낮다(e16). 로봇형은 사전 지도 경로를 자율 이동하며 정지점마다 조사하고 사람 감지 시 소등(e16). 터널형은 상·하·측면 램프 사이로 벨트가 물품을 통과시킴(e21). 패스박스는 UV 램프 소켓을 두고 작업 후 약 30분 점등(C6:e7)",
+   "대표 제품·공급사": "[로봇] Clean Room Solutions UVD-R(e16), LG 클로이 UV-C봇(e18), 뉴로메카 모비·Indy 방역 로봇(e19), 케이스랩 UV-C 방역로봇(e20) / [터널] Asmech Systems·UV Technology(e21), Dinies(e22)",
+   "용량·처리량": "UVD-R 137m² 구역당 1회 20~25분(e16)",
+   "크기·설치 조건": "로봇형은 무인 상태 출입 통제 필요(e16). 터널형은 IP65 제어반, 물세척 가능 구조(e21)",
+   "다룰 수 있는 품목": "병실·대기실 표면(e16, e17), 손 닿는 물건 표면(e18), 벽면·가구 사이·바닥(e19), 베이커리·과일 등 식품(e21), 운송 크레이트(e22), 패스박스 이송 의료 물품(C6:e7)",
+   "적용 사례": "[병원] 빈 종합병원 외래 대기실 UVD-R 시험(e16) / 펜실베이니아대병원 혈액암 병동(e17) / 포항성모병원·경북대병원 뉴로메카 테스트베드(e19) / LG UV-C봇 병원 공급 예정(e18) / 케이스랩 병원 납품·렌탈(e20) / 병원 클린룸 패스박스 UV 램프(C6:e7) / [식품] Asmech 베이커리·과일 가공 UV-C 터널(e21) / [물류] Dinies 운송 크레이트 소독 터널(검색 요약, e22) / [호텔·공공] LG UV-C봇 호텔·구청·도서관(e18) / 물류 토트 전용 UV 소독 도입 사례는 찾지 못함",
+   "연동 방식": "전용 앱으로 진행 상태·작업 구역·완료 알림(e18). UVD-R은 앱 2개를 거쳐 시작(e16)",
+   "안전·인증": "사람 감지 시 소등(e16). LG UV-C봇 살균 효과는 인터텍 인증 표기(e18)",
+   "위생": "UV-C는 잔류 소독제가 없다고 설명(e20). 터널형 304 스테인리스·물세척(e21)",
+   "유지보수": "",
+   "가격": "[로봇] 가격 수치 미확인, 빈 연구는 '비싸다'고만 기재(e16) / [터널] IndiaMART 대당 ₹1,00,000~1,50,000, 중고 진동 터널 €15,000, 중고 4.3m 터널 $20,000(검색 요약, e22) / [렌탈] 케이스랩-동행퓨어 렌탈, 요금 미공개(e20)",
+   "리드타임": "",
+   "알려진 문제": "그림자 부위 선량 부족(약 25mJ/cm²), 정지기 C. auris 미사멸, 가구 이동·움직임 감지·인터넷 끊김으로 잦은 개입, 조작 복잡(e16). 직접 빛이 닿지 않으면 효과 저하(e16)",
+   "evidence_refs": [
+    "e16",
+    "e17",
+    "e18",
+    "e19",
+    "e20",
+    "e21",
+    "e22",
+    "C6:e7"
+   ]
+  },
+  {
+   "item": "TE-L04",
+   "기능": "사람(직원·손님·환자)이나 장비·로봇이 다른 사람을 부르거나 상태를 알리는 호출·알림 수단: 무선 호출벨·수신 모니터·진동벨, 너스콜, 음성 웨어러블·PTT 무전, 방 안 알림기·페이저, 이메일·문자·메신저 알림",
+   "작동 원리": "무선 호출벨: 버튼 송신기가 RF로 수신 모니터에 번호를 띄움(통신거리 30~50m, e23·e24). 로봇 도착 알림: 로봇이 접근하면 RF로 방 안 알림기를 울리거나 수령자 페이저 호출, 페이징 시스템 없으면 이메일·문자 자동 발송, 원격 헬프데스크가 정지 알림 감시(e25). 음성 웨어러블: 소형 단말+이어셋으로 1:1·그룹·전사 음성, 가상 비서 조회(e29), PTT 버튼으로 담당 팀 호출(e30). 서빙로봇: 호출벨·테이블오더 신호로 로봇 출동(e27, e28)",
+   "대표 제품·공급사": "[호출벨] 씨스콜 무선호출벨·수신 모니터 SR-A2001(e23, e24) / [너스콜] CARECOM BCAC(C8:e40), 일본 IPROS 등재 ジーコム·エクセルエンジニアリング 등(C8:e39), Honeywell(C8 player) / [음성·PTT] Theatro·Motorola Solutions(e29), Zebra Workcloud Sync(e30) / [로봇 연동] ST Engineering Aethon TUG(e25), 알지티 써봇(e27), LG유플러스 U+서빙로봇(e28) / [AI 호출 배분] 케어마인더 케어링크(e26)",
+   "용량·처리량": "U+서빙로봇 같은 공간 10대 이상(e28). 써봇 직접 연동 시스템 10개 이상(e27)",
+   "크기·설치 조건": "무선호출벨 7×7×1.3cm·40g, 수신 모니터 280×145×40mm·600g·DC 12V(e23, e24)",
+   "다룰 수 있는 품목": "",
+   "적용 사례": "[병원] Aethon TUG 도착 알림기·페이저·이메일/문자(특허, e25) / 삼성서울병원 케어링크 음성 호출(블로그, e26) / 일본 너스콜 제품군(C8:e39, C8:e40) / 의원 예약 알림톡(D3:e43), 치과 전자차트 원내 메신저(D6:e32) / 병의원 냉장고 정전·온도 알림 문자(F7:e19) / [식당] U+서빙로봇·써봇 호출벨·진동벨·스마트워치 연동(e27, e28) / [소매 매장] The Container Store Theatro 음성 웨어러블(e29), Zebra PTT 청소팀 호출(e30) / [창고] 창고 작업자용 로봇 도착 알림·무전 TTS 연동 사례는 찾지 못함",
+   "연동 방식": "RF 호출벨→수신 모니터(e23, e24), 로봇 RF→방 알림기, 페이저, 이메일·문자(e25), 테이블오더·키오스크·호출벨·진동벨·스마트워치 3자 연동(e27), 업무 시스템 연동 음성 조회(e29)",
+   "안전·인증": "케어링크 식약처 비의료기기 판정(블로그 전언, e26)",
+   "위생": "",
+   "유지보수": "무선호출벨 배터리 부족 알람(e23)",
+   "가격": "[호출벨] 씨스콜 무선호출벨 3,450원(정가 4,000원), 수신 모니터 SR-A2001 78,100원(정가 83,100원)(컴퓨존, e23·e24) / [음성 웨어러블] Theatro 가격 문의형(e29) / [서빙로봇] 월 이용료 미기재(e28)",
+   "리드타임": "",
+   "알려진 문제": "수령자가 자리를 비우는 문제를 페이저로 보완한다고 특허에 적힘(e25). 같은 상품 가격이 검색 요약과 판매 페이지에서 다름(e23, e24)",
+   "evidence_refs": [
+    "e23",
+    "e24",
+    "e25",
+    "e26",
+    "e27",
+    "e28",
+    "e29",
+    "e30",
+    "C8:e39",
+    "C8:e40",
+    "D3:e43",
+    "D6:e32",
+    "F7:e19"
+   ]
+  },
+  {
+   "item": "TE-L05",
+   "기능": "정전·순간 전압 강하 때 장비(서버·네트워크 장비·PC·키오스크·캐비닛 제어기·의료기기·냉장고)에 배터리 전원을 이어 주는 무정전전원장치(UPS)와, 정전 시 로봇·캐비닛·문·컨베이어가 어떻게 동작하는지의 구성",
+   "작동 원리": "라인인터랙티브: 평소 상용 전원을 AVR로 보정해 내보내다 정전 시 배터리로 전환(전환 시 알람, e31). 온라인(이중변환): 상시 인버터 출력(e32 제품 분류). 의료용: 절연 변압기로 누설 전류를 100µA 미만으로 낮춤(e33, e34)",
+   "대표 제품·공급사": "[일반] APC Back-UPS BX1200MI-GR·Smart-UPS 1000VA(e31, e32), 델타 NX1K, ABB PowerValue 11T G2(e32) / [의료용] CyberPower M1100XL(e33), Tripp Lite SMART1200XLHGL·SMART2500XLHG·SMX1200XLHG(e34)",
+   "용량·처리량": "APC BX1200MI-GR 1200VA/650W(e31). 의료용 M1100XL 1100VA/880W 반부하 최대 25분(e33), SMART1200XLHGL 반부하 28분·전부하 10분, SMART2500XLHG(2.2kVA) 반부하 13분·전부하 4분(e34)",
+   "크기·설치 조건": "",
+   "다룰 수 있는 품목": "",
+   "적용 사례": "[병원] 의료용 UPS를 환자 진료 구역·의료 카트·간호 스테이션·검사 장비용으로 소개(e33) / 백신 보관 가이드라인 정전 대비 발전기·UPS 권장(C2:e15) / VA PG 18-10 병원 AGV·AMR 제어 컴퓨터 핫 백업·UPS로 정전 시 안전 전환(C4:e60) / 백신 냉장고 정전 알람(C5:e8), 병의원 온도 모니터링 정전 시 문자 알림·센서 메모리 저장 후 복구 시 전송(F7:e19) / [풀필먼트·소매 엣지] inVia 로봇 시스템 가이드가 'UPS 배터리보다 긴 창고 정전'과 '네트워크 중단'을 따로 다룸(e35) / [공통] 로봇은 Wi-Fi가 끊겨도 보통 계속 작동한다는 플랫폼사 설명(e36) / [정전 시 주변 장비 동작] 패스박스 전자석 잠금은 정전 시 풀림(C6:e1), 전동 서랍은 정전 시 손으로 열림(F4:e4), 승강기 EV 어댑터는 정전 시 미동작(F6:e8), 컨베이어는 정전·전압강하 시 화물 이탈·역주행 방지장치 의무(D4:e22) / 소형 의원·소형 창고 UPS 구성 사례 기사는 찾지 못함",
+   "연동 방식": "SNMP 웹카드 옵션(SMART2500XLHG 제품명, e34), 데이터 라인 보호(e31)",
+   "안전·인증": "의료용 UPS UL 60601-1(e33, e34). 국내는 무정전전원장치(10kVA 이하)가 전기용품안전관리법 시행규칙 별표 4 안전확인대상 전기용품(C1:e18)",
+   "위생": "",
+   "유지보수": "SMART2500XLHG는 이동 카트처럼 잦은 충·방전 용도가 아니라고 표기(e34)",
+   "가격": "[국내, 검색 요약] 델타 NX1K 1kVA 온라인 486,000~496,000원, ABB 1kVA 480,000원, APC BX1200MI-GR 204,040원, APC Smart-UPS 1000VA 467,310~527,000원(e32) / [미국 의료용, 검색 요약] CyberPower M1100XL $979.95(e33), Tripp Lite SMX1200XLHG $1,084.99, 2200VA 평균가 $2,697.70(e34) / APC 한국 페이지는 '구입문의'(e31)",
+   "리드타임": "",
+   "알려진 문제": "UPS 배터리보다 긴 정전은 서버·네트워크까지 멈춰 로봇 시스템이 중단되는 시나리오로 따로 다뤄짐(e35). 정전 시 승강기 EV 어댑터 미동작(F6:e8)",
+   "evidence_refs": [
+    "e31",
+    "e32",
+    "e33",
+    "e34",
+    "e35",
+    "e36",
+    "C1:e18",
+    "C2:e15",
+    "C4:e60",
+    "C5:e8",
+    "C6:e1",
+    "F4:e4",
+    "F6:e8",
+    "D4:e22",
+    "F7:e19"
+   ]
+  },
+  {
+   "item": "TE-N05",
+   "기능": "소형 장비(캐비닛, 사물함·자판기, 키오스크, 인계 장치, 소형 의료기기)의 입출력·화면·통신·로직을 맡는 제어 보드와 오픈 하드웨어: 마이크로컨트롤러(Arduino, ESP32, RP2040), 단일 보드 컴퓨터·컴퓨트 모듈(Raspberry Pi, CM4·CM5), 이를 산업용으로 감싼 제품(RevPi, Arduino Opta), GPU 내장 모듈(Jetson)",
+   "작동 원리": "MCU(ESP32·RP2040·Arduino)는 GPIO·UART·I2C·SPI·ADC로 센서·잠금·릴레이를 직접 제어하고 ESP32는 Wi-Fi·BLE를 내장(e41, e42). 컴퓨트 모듈(CM5)은 리눅스 OS로 화면·영상 처리·암호화·네트워크를 맡고 PCIe로 AI 가속기를 붙임(e38, e40). 산업용 래핑 제품은 DIN 레일 외함·필드버스·IEC 61131-3 프로그래밍을 더함(e44, F7:e29)",
+   "대표 제품·공급사": "Raspberry Pi CM4·CM5·RP2040·Pi 3B(e37, e38, e40, e43), Espressif ESP32-WROOM-32E·ESP32-S3-WROOM-1(e41, e42), Arduino Opta(Finder 공동, e44), KUNBUS Revolution Pi(F7:e29, e40), NVIDIA Jetson AGX Orin(E3:e25), 국내 유통 엘레파츠·디바이스마트(e42, e43)",
+   "용량·처리량": "",
+   "크기·설치 조건": "CM5는 팬 없는 방수 의료용 외함에 넣어 사용한 사례(e38). Opta·RevPi는 DIN 레일형(e44, F7:e29)",
+   "다룰 수 있는 품목": "",
+   "적용 사례": "[의료기기] Bio Business 환자 감시 장치·산소발생기(CM4·RP2040, e37) / Emblation 마이크로파 발생기 제어(검색 요약, e46) / [동물병원] Fast Medical Devices OneSight 휴대형 초음파 파일럿(CM5, e38) / [병원 연구] CMU 수술실 물품 로봇 ORB에 Jetson AGX Orin(E3:e25) / NewIcon 병원 약제부 저장·인출 Beckhoff IPC(F7:e30) / [키오스크·자판기] 스마트 사물함 자판기 CM4 선택(검색 요약, e45) / [소매] 무인 매장 스마트 카트 라즈베리파이(국내 논문, F5:e24) / [제조] Arduino Opta 컨베이어 흐름 제어·예지 정비(e44), RevPi 산업 제어(F7:e29) / 국내 의료기기·키오스크에 오픈 하드웨어를 쓴 사례 기사는 찾지 못함",
+   "연동 방식": "Wi-Fi 802.11b/g/n·BLE 4.2·BT Classic(ESP32, e42), USB-UVC 영상 입력·PCIe(CM5, e38), RS485·Wi-Fi(Opta, e44), IEC 61131-3(e44)",
+   "안전·인증": "[모듈 무선 인증] ESP32-WROOM-32E FCC·CE·KCC·IC·SRRC 등, 목록에 IEC 60730/60335 안전 인증 항목도 있음(e41) / 국내 판매 ESP32 모듈 'KC인증' 표기(e42), 라즈베리파이 3B KC 번호 MSIP-CMM-P2R-RPI32(e43) / Raspberry Pi 80개국 이상 모듈 인증·호스트 장치 인증 대행(e39) / [완제품] 부품 인증과 별도로 완제품 KC 전기안전·전자파 인증 필요(C1·F8 TE-N08 카드) / 의료기기 인허가(FDA·CE MDR·식약처)를 받은 오픈 하드웨어 기반 제품 기록은 이번 수집에서 확인 못함(OneSight는 CE 준비 중, e38)",
+   "위생": "CM5를 팬 없는 방수 외함에 넣어 소독하기 쉽게 했다고 기재(e38)",
+   "유지보수": "CI/CD로 OS 이미지 일괄 기록, 무선 업데이트·보안 부팅·서명 업데이트(e38). CM5 최소 2036년 1월까지 생산 유지(e40). 의료기기 제조사는 부품 수명·일관성을 주요 관심사로 든다(e46)",
+   "가격": "[국내] ESP32-WROOM-32E 모듈 VAT 별도 1개 5,400원·100개 이상 4,036.36원·650개 이상 3,763.64원(e42), 라즈베리파이 3B 55,400원(VAT 별도)(e43) / [해외] CM5 $67.50부터(e40), RevPi Core SE €286·Connect 5 €581(F7:e29) / Arduino Opta 가격 미확인(e44)",
+   "리드타임": "",
+   "알려진 문제": "MCU(ESP32)는 복잡한 화면·로컬 암호화에 버겁다는 의견(검색 요약, e45). Bio Business는 RP2040 첫 주문이 회사 규모에 비해 큰 지출이었다고 함(e37). 오픈 하드웨어 기반 MVP를 인증 제품으로 옮길 때 자체 의료용 하드웨어로 바꾸는 계획(e38)",
+   "evidence_refs": [
+    "e37",
+    "e38",
+    "e39",
+    "e40",
+    "e41",
+    "e42",
+    "e43",
+    "e44",
+    "e45",
+    "e46",
+    "F7:e29",
+    "F7:e30",
+    "E3:e25",
+    "F5:e24"
+   ]
+  }
+ ],
+ "players": [
+  {
+   "name": "Adafruit Industries",
+   "country": "US",
+   "category": "PC13",
+   "product": "NTAG213 NFC 태그·카드 소매 판매",
+   "url": "https://www.adafruit.com/products/4033",
+   "medical_reference": "",
+   "api": "",
+   "note": "전자부품 소매",
+   "evidence_refs": [
+    "e1"
+   ]
+  },
+  {
+   "name": "atlasRFIDstore",
+   "country": "US",
+   "category": "PC13",
+   "product": "RFID·NFC 태그·라벨·리더 판매",
+   "url": "https://www.atlasrfidstore.com/vulcan-rfid-cinder-nfc-label-nxp-ntag213/",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e2"
+   ]
+  },
+  {
+   "name": "Vulcan RFID",
+   "country": "US",
+   "category": "PC13",
+   "product": "Cinder NFC 라벨(NTAG213)",
+   "url": "https://www.atlasrfidstore.com/vulcan-rfid-cinder-nfc-label-nxp-ntag213/",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e2"
+   ]
+  },
+  {
+   "name": "NXP Semiconductors",
+   "country": "NL",
+   "category": "PC13",
+   "product": "NTAG213 NFC 태그 칩",
+   "url": "https://www.atlasrfidstore.com/vulcan-rfid-cinder-nfc-label-nxp-ntag213/",
+   "medical_reference": "",
+   "api": "",
+   "note": "제품명 표기로 확인",
+   "evidence_refs": [
+    "e2"
+   ]
+  },
+  {
+   "name": "Avery Dennison Smartrac",
+   "country": "US",
+   "category": "PC13",
+   "product": "Circus NFC 웻 인레이(NTAG213, 최소 주문 10만 개)",
+   "url": "https://www.atlasrfidstore.com/avery-dennison-smartrac-circus-nfc-wet-inlay-nxp-ntag213/",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e2"
+   ]
+  },
+  {
+   "name": "フェニックス(Phoenix)",
+   "country": "JP",
+   "category": "PC13",
+   "product": "NFC 물품관리 시스템 S105(TagriMo), RFID·바코드 자동인식",
+   "url": "https://pr.mono.ipros.com/en/phoenix-group/product/detail/2001614757",
+   "medical_reference": "",
+   "api": "Android 스마트폰 앱",
+   "note": "1984년 설립 표기",
+   "evidence_refs": [
+    "e5"
+   ]
+  },
+  {
+   "name": "Brigham and Women's Hospital 연구팀",
+   "country": "US",
+   "category": "PC22",
+   "product": "NFC 투약 태블릿 시제품 연구",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4114445",
+   "medical_reference": "시뮬레이션 센터 파일럿(2014 논문)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e3"
+   ]
+  },
+  {
+   "name": "University College Cork 연구팀",
+   "country": "IE",
+   "category": "PC22",
+   "product": "NFC 처방·투약·검토 시스템 개념 증명",
+   "url": "https://mhealth.amegroups.org/article/view/11036/html",
+   "medical_reference": "시뮬레이션 병동(2014 시험)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "name": "LG경제연구원",
+   "country": "KR",
+   "category": "PC22",
+   "product": "NFC 동향 보고서(2011)",
+   "url": "https://www.newswire.co.kr/newsRead.php?no=539148",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "name": "Qorvo",
+   "country": "US",
+   "category": "PC25",
+   "product": "UWB 개발 키트 MDEK1001",
+   "url": "https://air.unipr.it/bitstream/11381/2940192/12/Low-Cost%20UWB%20Based%20Real-Time%20Locating%20System-compresso.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e7",
+    "e8"
+   ]
+  },
+  {
+   "name": "Zebra Technologies",
+   "country": "US",
+   "category": "PC25",
+   "product": "Dart UWB RTLS; Workcloud Sync(웨어러블 PTT·업무 배정)",
+   "url": "https://air.unipr.it/bitstream/11381/2940192/12/Low-Cost%20UWB%20Based%20Real-Time%20Locating%20System-compresso.pdf",
+   "medical_reference": "Hull University Teaching Hospitals 자산 가시성 사례가 기존 원자료에 있음(Zebra 성공 사례 URL)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e8",
+    "e30"
+   ]
+  },
+  {
+   "name": "Siemens",
+   "country": "DE",
+   "category": "PC25",
+   "product": "SIMATIC RTLS",
+   "url": "https://air.unipr.it/bitstream/11381/2940192/12/Low-Cost%20UWB%20Based%20Real-Time%20Locating%20System-compresso.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "name": "University of Parma 공학·건축학과",
+   "country": "IT",
+   "category": "PC22",
+   "product": "저가 UWB RTLS 현장 시험·경제성 평가",
+   "url": "https://air.unipr.it/bitstream/11381/2940192/12/Low-Cost%20UWB%20Based%20Real-Time%20Locating%20System-compresso.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e7",
+    "e8"
+   ]
+  },
+  {
+   "name": "분당서울대학교병원",
+   "country": "KR",
+   "category": "PC22",
+   "product": "BLE+Wi-Fi RTLS 자산 추적 타당성 연구",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6131815",
+   "medical_reference": "2013~2014 개발·파일럿, 현재 상태 불명",
+   "api": "",
+   "note": "공급사명은 요약에서 확인하지 못함",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "name": "Midmark RTLS",
+   "country": "US",
+   "category": "PC25",
+   "product": "IR·BLE·Wi-Fi 복합 RTLS",
+   "url": "https://www.midmark.com/medical/rtls/choosing-the-right-rtls-tech-mix--where-the-latest-technology-fits---why-multi-tech-matters",
+   "medical_reference": "Johns Hopkins Hospital(E3:e10)",
+   "api": "",
+   "note": "E3 원자료와 같은 회사",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "name": "Emanate Wireless",
+   "country": "US",
+   "category": "PC25",
+   "product": "BLE 출입구 방식 병원 RTLS",
+   "url": "https://www.silabs.com/applications/case-studies/emanate-wireless-achieves-clinical-grade-rtls-for-hospitals",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "name": "Silicon Labs",
+   "country": "US",
+   "category": "PC25",
+   "product": "BLE SoC(사례 게시)",
+   "url": "https://www.silabs.com/applications/case-studies/emanate-wireless-achieves-clinical-grade-rtls-for-hospitals",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "name": "아이모브(IMOB)",
+   "country": "KR",
+   "category": "PC25",
+   "product": "지게차 안전 관제 IM Sure(UWB 태그 경고, AI 카메라, 스마트 락)",
+   "url": "https://www.klnews.co.kr/news/articleView.html?idxno=312606",
+   "medical_reference": "",
+   "api": "",
+   "note": "안성 상설 쇼룸 표기",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "쥴릭파마코리아",
+   "country": "KR",
+   "category": "PC19",
+   "product": "의약품 유통(안성 물류센터)",
+   "url": "https://www.klnews.co.kr/news/articleView.html?idxno=312606",
+   "medical_reference": "",
+   "api": "",
+   "note": "UWB 지게차 경고 도입처",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "지오플랜",
+   "country": "KR",
+   "category": "PC25",
+   "product": "UWB 위치기반 스마트 IoT 안전·출입 시스템(Clever Office)",
+   "url": "https://m.etnews.com/20200714000184",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "웨어비",
+   "country": "KR",
+   "category": "PC25",
+   "product": "UWB 고정밀 위치 센서(작업자·산업 차량 충돌 방지)",
+   "url": "https://zdnet.co.kr/view/?no=20260611090537",
+   "medical_reference": "",
+   "api": "",
+   "note": "현대차그룹 제로원 분사",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "비엠솔루션",
+   "country": "KR",
+   "category": "PC25",
+   "product": "UWB 볼트 체결 이력 관리 시스템",
+   "url": "https://kidd.co.kr/news/247821",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "name": "Clean Room Solutions",
+   "country": "",
+   "category": "PC26",
+   "product": "UV-C 소독 로봇 UVD-R",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8164075",
+   "medical_reference": "빈 종합병원 외래 대기실 현장 시험(2020), 저자 결론 '일상 사용 준비 안 됨'",
+   "api": "",
+   "note": "국가는 논문 요약에서 확인 못함",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "Medical University of Vienna·Vienna General Hospital 연구팀",
+   "country": "AT",
+   "category": "PC22",
+   "product": "UV-C 로봇 현장 평가 연구",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8164075",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "Penn Medicine(Hospital of the University of Pennsylvania)",
+   "country": "US",
+   "category": "PC22",
+   "product": "UV 살균 로봇 C. diff 연구",
+   "url": "https://penntoday.upenn.edu/news/uv-light-robots-cut-c-diff-transmissions-25-percent-cancer-patient-floors-penn-study-finds",
+   "medical_reference": "혈액암 병동(2015 발표)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "name": "LG전자",
+   "country": "KR",
+   "category": "PC01",
+   "product": "LG 클로이 UV-C봇(자율주행 UV-C 살균 로봇)",
+   "url": "https://zdnet.co.kr/view/?no=20220414093132",
+   "medical_reference": "2022년 병원 공급 예정 보도, 병원명·현재 상태 불명",
+   "api": "전용 앱(상태·완료 알림)",
+   "note": "",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "name": "뉴로메카",
+   "country": "KR",
+   "category": "PC10",
+   "product": "모비 기반 UVC 방역 로봇, Indy 기반 이동형 방역 로봇",
+   "url": "https://www.etnews.com/20230927000141",
+   "medical_reference": "포항성모병원·경북대병원 테스트베드(2023 보도)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "한국로봇융합연구원(KIRO)",
+   "country": "KR",
+   "category": "PC22",
+   "product": "이동형 방역 로봇 공동 개발",
+   "url": "https://www.etnews.com/20230927000141",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "포항공과대학교(POSTECH)",
+   "country": "KR",
+   "category": "PC22",
+   "product": "이동형 방역 로봇 공동 개발",
+   "url": "https://www.etnews.com/20230927000141",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "케이스랩",
+   "country": "KR",
+   "category": "PC26",
+   "product": "UV-C 방역로봇, 물류 로봇",
+   "url": "http://www.irobotnews.com/news/articleView.html?idxno=30569",
+   "medical_reference": "병원 등 납품 보도(병원명 없음), 강북삼성병원과 협력 추진",
+   "api": "",
+   "note": "성균관대 교원 창업(2018)",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "name": "동행퓨어",
+   "country": "KR",
+   "category": "PC23",
+   "product": "서비스 로봇 렌탈(방역·물류 로봇)",
+   "url": "http://www.irobotnews.com/news/articleView.html?idxno=30569",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "name": "Asmech Systems",
+   "country": "GB",
+   "category": "PC14",
+   "product": "UV-C 제품 제염 터널·컨베이어(식품)",
+   "url": "https://www.packaging-labelling.com/products/asmech-systems-inc/uv-c-product-decontamination-tunnels",
+   "medical_reference": "",
+   "api": "",
+   "note": "UV Technology Limited와 협력",
+   "evidence_refs": [
+    "e21"
+   ]
+  },
+  {
+   "name": "UV Technology Limited",
+   "country": "GB",
+   "category": "PC14",
+   "product": "UV-C 제염 기술",
+   "url": "https://www.packaging-labelling.com/products/asmech-systems-inc/uv-c-product-decontamination-tunnels",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e21"
+   ]
+  },
+  {
+   "name": "Dinies Technologies",
+   "country": "DE",
+   "category": "PC14",
+   "product": "UV-C 소독 터널(운송 크레이트 포함)",
+   "url": "https://www.medicalexpo.com/prod/dinies-technologies-gmbh/product-131279-1141777.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "name": "씨스콜(Syscall)",
+   "country": "KR",
+   "category": "PC25",
+   "product": "무선호출벨, 호출벨 수신 모니터 SR-A2001~2003, 도움벨",
+   "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=543287",
+   "medical_reference": "",
+   "api": "",
+   "note": "서빙로봇 호출벨 연동 대상 브랜드로 알려져 있으나 이번 수집에서 원문 확인 못함",
+   "evidence_refs": [
+    "e23",
+    "e24"
+   ]
+  },
+  {
+   "name": "컴퓨존",
+   "country": "KR",
+   "category": "PC25",
+   "product": "호출벨 등 전자제품 온라인 유통",
+   "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1347853",
+   "medical_reference": "",
+   "api": "",
+   "note": "유통사",
+   "evidence_refs": [
+    "e23",
+    "e24"
+   ]
+  },
+  {
+   "name": "ST Engineering Aethon",
+   "country": "US",
+   "category": "PC01",
+   "product": "TUG 병원 운반 로봇(알림기·페이저·이메일/문자 알림, 원격 헬프데스크)",
+   "url": "https://patents.google.com/patent/US7996109B2/en",
+   "medical_reference": "",
+   "api": "",
+   "note": "특허 기준",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "name": "케어마인더",
+   "country": "KR",
+   "category": "PC25",
+   "product": "케어링크(음성 요청 AI 분석·간호 인력 자동 배분)",
+   "url": "https://brunch.co.kr/@honey0922/45",
+   "medical_reference": "삼성서울병원 임상 검증 완료(블로그 전언), 현재 운영 여부 불명",
+   "api": "",
+   "note": "2024-08 설립",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "name": "알지티",
+   "country": "KR",
+   "category": "PC01",
+   "product": "서빙로봇 써봇(스마트폰·스마트워치·호출벨·진동벨·테이블오더 연동)",
+   "url": "https://zdnet.co.kr/view/?no=20231027093145",
+   "medical_reference": "",
+   "api": "10개 이상 외식업 시스템 직접 연동(주장)",
+   "note": "",
+   "evidence_refs": [
+    "e27"
+   ]
+  },
+  {
+   "name": "LG유플러스",
+   "country": "KR",
+   "category": "PC01",
+   "product": "U+서빙로봇(LG 클로이 서브봇, 테이블오더·호출벨 연동)",
+   "url": "http://www.irobotnews.com/news/articleView.html?idxno=31448",
+   "medical_reference": "",
+   "api": "테이블오더·호출벨 연동, 원격 호출 앱",
+   "note": "",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "name": "Theatro",
+   "country": "US",
+   "category": "PC25",
+   "product": "음성 웨어러블 플랫폼(TIVA)",
+   "url": "https://www.motorolasolutions.com/en_us/blog/reinventing-operations-container-store-theatro",
+   "medical_reference": "",
+   "api": "기존 업무 시스템 연동(재고·위치·가격)",
+   "note": "Motorola Solutions 플랫폼으로 소개",
+   "evidence_refs": [
+    "e29"
+   ]
+  },
+  {
+   "name": "Motorola Solutions",
+   "country": "US",
+   "category": "PC25",
+   "product": "Theatro 음성 플랫폼, TLK 25 웨어러블 무전",
+   "url": "https://www.motorolasolutions.com/en_us/blog/reinventing-operations-container-store-theatro",
+   "medical_reference": "",
+   "api": "",
+   "note": "TLK 25는 검색 요약으로만 확인",
+   "evidence_refs": [
+    "e29"
+   ]
+  },
+  {
+   "name": "The Container Store",
+   "country": "US",
+   "category": "PC26",
+   "product": "수납용품 소매(Theatro 음성 웨어러블 도입)",
+   "url": "https://www.motorolasolutions.com/en_us/blog/reinventing-operations-container-store-theatro",
+   "medical_reference": "",
+   "api": "",
+   "note": "도입처",
+   "evidence_refs": [
+    "e29"
+   ]
+  },
+  {
+   "name": "Schneider Electric(APC)",
+   "country": "FR",
+   "category": "PC26",
+   "product": "APC Back-UPS·Smart-UPS",
+   "url": "https://www.se.com/kr/ko/product/BX1200MI-GR/",
+   "medical_reference": "",
+   "api": "",
+   "note": "전원 장비(카테고리 코드에 전원 항목이 없어 PC26으로 둠)",
+   "evidence_refs": [
+    "e31",
+    "e32"
+   ]
+  },
+  {
+   "name": "Delta Electronics",
+   "country": "TW",
+   "category": "PC26",
+   "product": "온라인 UPS NX1K(1kVA)",
+   "url": "https://prod.danawa.com/list/?cate=11324022",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "ABB",
+   "country": "CH",
+   "category": "PC26",
+   "product": "PowerValue 11T G2 1kVA 온라인 UPS",
+   "url": "https://prod.danawa.com/list/?cate=11324022",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "다나와",
+   "country": "KR",
+   "category": "PC26",
+   "product": "가격비교 서비스",
+   "url": "https://prod.danawa.com/list/?cate=11324022",
+   "medical_reference": "",
+   "api": "",
+   "note": "가격 출처(403)",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "CyberPower Systems",
+   "country": "TW",
+   "category": "PC26",
+   "product": "의료용 UPS M1100XL·M750L·M550L(UL 60601-1)",
+   "url": "https://www.cyberpowersystems.com/product/ups/hospital-medical-ups/m1100xl/",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "Tripp Lite(Eaton)",
+   "country": "US",
+   "category": "PC26",
+   "product": "의료용 SmartPro UPS(SMART1200XLHGL, SMART2500XLHG, SMX1200XLHG)",
+   "url": "https://tripplite.eaton.com/smartpro-120v-1kva-750w-medical-grade-line-interactive-tower-ups-4-outlets-lithium-battery~SMART1200XLHGL",
+   "medical_reference": "",
+   "api": "SNMP 웹카드 옵션(SMART2500XLHG 제품명 표기)",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e34"
+   ]
+  },
+  {
+   "name": "inVia Robotics",
+   "country": "US",
+   "category": "PC28",
+   "product": "창고 피킹 로봇 시스템(Dell 소매 엣지 검증 설계)",
+   "url": "https://infohub.delltechnologies.com/en-us/l/dell-validated-design-for-retail-edge-design-guide-with-invia-robotics/invia-system-unscheduled-outage",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e35"
+   ]
+  },
+  {
+   "name": "Dell Technologies",
+   "country": "US",
+   "category": "PC20",
+   "product": "소매 엣지 검증 설계(inVia Robotics 서버·네트워크)",
+   "url": "https://infohub.delltechnologies.com/en-us/l/dell-validated-design-for-retail-edge-design-guide-with-invia-robotics/invia-system-unscheduled-outage",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e35"
+   ]
+  },
+  {
+   "name": "InOrbit",
+   "country": "US",
+   "category": "PC17",
+   "product": "로봇 원격 운영 플랫폼(데이터 백필)",
+   "url": "https://www.automate.org/news/inorbit-releases-data-backfill-saving-robot-data-once-thought-lost",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e36"
+   ]
+  },
+  {
+   "name": "Raspberry Pi Ltd",
+   "country": "GB",
+   "category": "PC21",
+   "product": "Compute Module 4·5, RP2040, 라즈베리파이 보드, 호스트 장치 인증 지원(Global Market Access)",
+   "url": "https://www.raspberrypi.com/for-industry/compliance/",
+   "medical_reference": "의료기기 제조사 사례(Bio Business, Fast Medical Devices) 게시",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e37",
+    "e38",
+    "e39",
+    "e40",
+    "e43"
+   ]
+  },
+  {
+   "name": "Bio Business",
+   "country": "EG",
+   "category": "PC26",
+   "product": "환자 감시 장치, CPAP용 산소 모니터, 산소발생기(CM4·RP2040 내장)",
+   "url": "https://www.raspberrypi.com/news/medical-equipment-manufacturer-bio-business-scaled-up-with-raspberry-pi/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "name": "Fast Medical Devices",
+   "country": "IT",
+   "category": "PC26",
+   "product": "수의사용 AI 초음파 OneSight(CM5 기반 MVP)",
+   "url": "https://www.raspberrypi.com/app/uploads/2026/07/Raspberry-Pi_OneSight-AI-powered-ultrasound_Case-Study.pdf",
+   "medical_reference": "파일럿 동물병원 시험 중(2026)",
+   "api": "",
+   "note": "CE 인증 준비 중",
+   "evidence_refs": [
+    "e38"
+   ]
+  },
+  {
+   "name": "Espressif Systems",
+   "country": "CN",
+   "category": "PC21",
+   "product": "ESP32 계열 Wi-Fi·BLE SoC·모듈(ESP32-WROOM-32E, ESP32-S3-WROOM-1)",
+   "url": "https://www.espressif.com/en/certificates",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e41",
+    "e42"
+   ]
+  },
+  {
+   "name": "엘레파츠",
+   "country": "KR",
+   "category": "PC21",
+   "product": "전자부품·오픈소스 하드웨어 온라인 유통",
+   "url": "https://www.eleparts.co.kr/goods/view?no=10391552",
+   "medical_reference": "",
+   "api": "",
+   "note": "유통사",
+   "evidence_refs": [
+    "e42",
+    "e43"
+   ]
+  },
+  {
+   "name": "디바이스마트",
+   "country": "KR",
+   "category": "PC21",
+   "product": "전자부품·개발 보드 온라인 유통(ESP32 개발 보드 등)",
+   "url": "https://www.devicemart.co.kr/goods/view?no=15267423",
+   "medical_reference": "",
+   "api": "",
+   "note": "상세 본문은 확인 못함",
+   "evidence_refs": []
+  },
+  {
+   "name": "Arduino",
+   "country": "IT",
+   "category": "PC21",
+   "product": "Arduino Opta 마이크로 PLC, Arduino Pro",
+   "url": "https://www.arduino.cc/pro/hardware-arduino-opta/",
+   "medical_reference": "",
+   "api": "IEC 61131-3(Arduino PLC IDE)",
+   "note": "",
+   "evidence_refs": [
+    "e44"
+   ]
+  },
+  {
+   "name": "Finder",
+   "country": "IT",
+   "category": "PC21",
+   "product": "Arduino Opta 공동 개발(산업·빌딩 자동화 기기)",
+   "url": "https://www.arduino.cc/pro/hardware-arduino-opta/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e44"
+   ]
+  },
+  {
+   "name": "Emblation",
+   "country": "GB",
+   "category": "PC26",
+   "product": "마이크로파 의료 발생기(Raspberry Pi 제어 플랫폼)",
+   "url": "https://www.mddionline.com/general-hospital/firm-leverages-raspberry-pi-for-medical-controller-applications",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약(2012)",
+   "evidence_refs": [
+    "e46"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "TE-I03",
+   "where": "[병원] Brigham and Women's Hospital 시뮬레이션 센터(미국)",
+   "what": "NFC 태그(환자 손목밴드·사원증·약 포장)+태블릿 투약 확인 시제품",
+   "period": "2014 논문",
+   "status": "불명",
+   "detail": "분야: 병원. 간호사 20명 교차 시험, 시간·스캔 횟수는 바코드와 유의차 없음, 사용성 95% 긍정. 블리스터 포일 간섭, 수작업 태깅 부담. 실환자 2차 파일럿 결과는 찾지 못함",
+   "evidence_refs": [
+    "e3"
+   ]
+  },
+  {
+   "item": "TE-I03",
+   "where": "[병원] 아일랜드 코크 시뮬레이션 병동(University College Cork 등)",
+   "what": "NFC 태블릿 처방·투약·검토, NFC 환자 팔찌",
+   "period": "2014-09, 2014-12 시험",
+   "status": "불명",
+   "detail": "분야: 병원. 학생 89명. 투약 오류 회차당 2.30→0.80건(종이→NFC). 로그아웃·스캔 실패 글리치 보고. 개념 증명 단계",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "item": "TE-I06",
+   "where": "[병원] 분당서울대병원(한국) 응급실·병동·중환자실",
+   "what": "Wi-Fi+BLE 비콘 98개 RTLS, 태그 약 400개로 수액펌프·환자감시장치·방광스캐너 등 추적",
+   "period": "2013-11~2014-11 개발, 이후 파일럿",
+   "status": "불명",
+   "detail": "분야: 병원. 간호사 117명 설문 정확도 2.9/5, 다른 층·방 표시 오류, 태그 탈락, 알칼리 AA 약 100일 교체 부담. 저자는 작은 태그·정확도 개선과 관리 지원이 필요하다고 결론",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "item": "TE-I06",
+   "where": "[제조 창고] 이탈리아 파르마 제조사 창고(41×28m)",
+   "what": "Qorvo MDEK1001 UWB 저가 RTLS 현장 시험(재공·자산)",
+   "period": "2023 논문",
+   "status": "불명",
+   "detail": "분야: 제조. 앵커 약 20×20m 격자, 금속 자산 위 판독 성공률 61~97%. 인프라 약 360유로(앵커 12개) 추정. 케이스 보강·다중 태그 시험 필요",
+   "evidence_refs": [
+    "e7",
+    "e8"
+   ]
+  },
+  {
+   "item": "TE-I06",
+   "where": "[의약품 유통 물류센터] 쥴릭파마코리아 안성 물류센터(한국)",
+   "what": "아이모브 IM Sure UWB 지게차-보행자·교차로 경고",
+   "period": "2024-05 개소 시점 보도",
+   "status": "불명",
+   "detail": "분야: 의약품 유통. 10m 5단 랙, 하이리치 지게차. 정확도·대수 미기재",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "item": "TE-I06",
+   "where": "[산업 현장] 한국남부발전 신인천빛드림본부",
+   "what": "지오플랜 UWB 작업자 안전·출입·지게차 충돌 방지",
+   "period": "2020-07 공급",
+   "status": "불명",
+   "detail": "분야: 발전소. 오차 30cm 이내 주장, 태그 5분 무동작 시 비상 알림",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "item": "TE-I06",
+   "where": "[제조] 기아 화성 PBV 컨버전센터 생산라인",
+   "what": "웨어비 UWB 지게차-작업자 충돌 방지 실증",
+   "period": "2026-06 보도 시점 진행 중",
+   "status": "운영 중",
+   "detail": "분야: 제조. 오차 10cm 이내 주장. 실증 단계",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "item": "TE-K02",
+   "where": "[병원] Vienna General Hospital 외래 대기실 2곳(오스트리아)",
+   "what": "Clean Room Solutions UVD-R UV-C 로봇, 수작업 청소 뒤 추가 소독",
+   "period": "2020-07-23~2020-08-02 시험",
+   "status": "중단",
+   "detail": "분야: 병원. 표면 제염률 50.0%→96.9%. 잦은 개입·조작 복잡·출입 통제 어려움·그림자·비용으로 저자는 일상 통합 준비가 안 됐다고 결론(시험 종료)",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "item": "TE-K02",
+   "where": "[병원] 펜실베이니아대병원 혈액암 병동(미국)",
+   "what": "자외선 살균 로봇(브랜드 미기재) 병실 소독",
+   "period": "2015 발표",
+   "status": "불명",
+   "detail": "분야: 병원. C. diff 전파 25% 감소, 비교 병동 16% 증가, 연간 35만~150만 달러 절감 추정(기관 발표)",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "item": "TE-K02",
+   "where": "[병원] 포항성모병원·경북대병원(한국)",
+   "what": "뉴로메카 UVC 방역 로봇 테스트베드",
+   "period": "2023-09 보도",
+   "status": "불명",
+   "detail": "분야: 병원. 현장 실증 단계, 수치 미공개",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "item": "TE-L04",
+   "where": "[소매 매장] The Container Store 매장(미국)",
+   "what": "Theatro 음성 웨어러블로 직원 간 호출·방송·업무 배정·재고 조회",
+   "period": "불명",
+   "status": "불명",
+   "detail": "분야: 소매. 매장 전반 도입이라고 하나 매장 수·기기 수·효과 수치 없음",
+   "evidence_refs": [
+    "e29"
+   ]
+  },
+  {
+   "item": "TE-L04",
+   "where": "[식당] LG유플러스 U+서빙로봇 이용 매장(한국)",
+   "what": "테이블오더·호출벨 연동 서빙·퇴식 로봇 호출",
+   "period": "2023-04 출시",
+   "status": "불명",
+   "detail": "분야: 외식. 호출벨을 누르면 로봇이 와서 그릇 수거, 앱 원격 호출(출시 예정 표기)",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "item": "TE-L04",
+   "where": "[병원] 삼성서울병원(한국)",
+   "what": "케어마인더 케어링크 음성 요청·간호 인력 배분",
+   "period": "2023-01 프로젝트 시작~임상 검증",
+   "status": "불명",
+   "detail": "분야: 병원. 블로그 전언, 운영 규모·지속 여부 미확인",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "item": "TE-N05",
+   "where": "[의료기기 제조] Bio Business(이집트)",
+   "what": "CM4·RP2040을 환자 감시 장치·산소 모니터·산소발생기에 내장",
+   "period": "2023-03 보도",
+   "status": "불명",
+   "detail": "분야: 의료기기 제조. RP2040 첫 주문 14,000개. 인증 정보 없음",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "item": "TE-N05",
+   "where": "[동물병원] Fast Medical Devices OneSight 파일럿 동물병원(이탈리아 등)",
+   "what": "CM5 기반 휴대형 AI 초음파 MVP",
+   "period": "2026-07 사례 게시 시점 파일럿",
+   "status": "운영 중",
+   "detail": "분야: 동물병원. 파일럿 클리닉 시험, 연속 운용에 유지보수가 적었다고 주장. CE 인증 준비, 이후 자체 의료용 하드웨어로 전환 계획",
+   "evidence_refs": [
+    "e38"
+   ]
+  }
+ ],
+ "collection_notes": [
+  "NFC 태그 단가는 소매 소량(Adafruit 개당 $2.36~2.95)과 라벨 대량($0.18, 검색 요약), 논문 기재값(€0.50~2.00) 사이 폭이 크다. 국내 원화 단가 자료는 검색에서 나오지 않았다.",
+  "RTLS 정확도는 같은 BLE라도 자료마다 다르다: Midmark는 3~5m, 검색 결과의 Kontakt.io 글은 15~30피트로 표기(검색 요약, 미기록), Emanate는 출입구 방식으로 방 단위 99.9%를 주장.",
+  "UWB 비용 비교(파르마대 논문)는 개발 키트(Qorvo MDEK1001)와 상용 산업 시스템을 같은 표에 놓은 저자 시장 조사이며, 설치·소프트웨어·인건비 포함 여부는 적혀 있지 않다.",
+  "UV-C 로봇의 효과는 기관 발표(펜실베이니아대 C. diff 25% 감소)와 독립 현장 연구(빈, 표면 제염률은 올랐으나 '일상 사용 준비 안 됨' 결론)가 다른 방향을 보인다.",
+  "국내 UV-C 방역 로봇 기사는 2020~2023년(코로나19 시기)에 몰려 있고 이후 운영 상태를 알려 주는 자료는 찾지 못했다.",
+  "서빙로봇-호출벨 연동은 국내 식당에서 2022~2023년 기사로 여러 회사(LG유플러스, 알지티, 배민 비로보틱스, 브이디컴퍼니)가 확인되나, 병원·창고에서 같은 방식(호출벨로 로봇 호출)을 쓰는 자료는 찾지 못했다.",
+  "씨스콜 호출벨 가격은 검색 결과 요약과 판매 페이지 값이 달라(4,850원 vs 3,450원 등) 판매 페이지 값을 기록했다.",
+  "UPS 가격·사양은 대부분 판매·비교 사이트가 403이라 검색 요약으로만 남겼다. 같은 제품의 가격이 판매처마다 다르게 표시된다(델타 NX1K 486,000원/496,000원, APC Smart-UPS 1000VA 467,310원/527,000원).",
+  "정전 시 주변 장비 동작(패스박스 잠금 해제, 전동 서랍 수동 개방, 승강기 어댑터 미동작, 컨베이어 역주행 방지)은 기존 원자료 여러 항목에 흩어져 있어 TE-L05 카드에 묶어 연결했다.",
+  "오픈 하드웨어 의료 사례는 보드 공급사(Raspberry Pi)가 게시한 고객 사례 위주이며, 인허가 취득 여부는 사례 안에 적혀 있지 않거나 '준비 중'이다.",
+  "ESP32 모듈의 국내 'KC인증' 표기는 판매 페이지에 있으나 KC 번호는 '상세설명참조'로만 표기돼 번호를 확인하지 못했다. Espressif 목록에는 ESP32-WROOM-32E의 KCC 인증(2021-01-28)이 있다.",
+  "G3 묶음 WebSearch 20회 사용(한국어 10회). 별도로 allowed_domains에 접근 불가 도메인이 들어가 API 400 오류로 실행되지 않은 호출 2회가 있었다(검색 미실행, 같은 검색어로 도메인을 빼고 다시 실행). 사이트 내부 검색 페이지는 쓰지 않았다(0회).",
+  "도메인 제한 없는 한국어 검색은 영문 특허·논문·해외 쇼핑몰을 주로 돌려줬고, allowed_domains에 국내 언론·쇼핑몰 도메인을 넣었을 때 국내 자료가 나왔다.",
+  "403·405·429·503으로 열지 못한 사이트가 많았다(atlasRFIDstore, Silicon Labs, Hoenle, MedicalExpo, DirectIndustry, IndiaMART, 메디칼타임즈, 다나와, CyberPower, Eaton, connection.com, Hackster, MDDI, SAGE, inews24). 이들에서 온 내용은 source_check를 '검색 요약'으로 적었다.",
+  "PDF 3건(파르마대 UWB 논문, OneSight 사례, 미확인 UV 컨베이어 브로셔)은 WebFetch가 저장한 파일을 작업 폴더로 복사해 pdftotext로 읽었다. UV 컨베이어 브로셔(GermAwayUV)는 제조사·가격을 판독하지 못해 기록하지 않았다.",
+  "더 훑을 만한 출처: 나라장터(무선 호출벨·UPS·UV 소독기 조달 단가), 국내 병원 RTLS 구축 입찰 공고, Raspberry Pi pip.raspberrypi.com 적합성 문서, Espressif 새 문서 사이트의 인증 목록, ECRI UV 소독 비용 자료."
+ ]
+}
