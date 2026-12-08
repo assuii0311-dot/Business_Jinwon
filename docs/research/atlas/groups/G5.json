@@ -1,0 +1,4573 @@
+{
+ "group": "G5",
+ "types": [
+  {
+   "id": "TE-I01",
+   "class": "I 식별·추적",
+   "name": "2D 바코드 판독",
+   "name_en": "2D barcode scanning",
+   "what": "2D·1D 코드를 읽어 품목·유효기간·로트·일련번호를 얻는 판독",
+   "looks": "손잡이형 스캐너 16.5~17.5×6.6×9~9.9cm·161.6~214g, 산업용 무선 IP65 리더",
+   "how": "이미저가 코드를 촬영·디코딩, 들면 핸드헬드·내려놓으면 핸즈프리. 고정형은 라인 위 판독",
+   "flow": [
+    "식별·추적",
+    "입고",
+    "출고·불출"
+   ],
+   "scale": "스캐너 1대부터(USB·RS232·블루투스 연결), 고정형은 컨베이어 라인에 설치(EV-1920, EV-1936)",
+   "size": "DS2208-HC 16.5×6.6×9.9cm·161.6g, DS2278-HC 17.5×6.6×9.0cm·214g(EV-1920)",
+   "capacity": "판독 거리 DataMatrix 10mil 0.8~15.7cm·QR 20mil 0~27.9cm·UPC 13mil 1.3~36.8cm(EV-1920)",
+   "price": "스캐너 가격 자료 없음; 바코드·QR로 공급내역을 보고하는 국내 앱 무료(2024-02, EV-1134)",
+   "price_type": "자료 없음",
+   "hospital": "손목밴드·약 용기·IV 백·검체 트레이 판독(EV-1920), 심도자실·수술실 UDI 스캔(CA-533); ADC 서랍에 2D 바코드 스캐너 포함(EV-0664), 검사실 협동로봇이 시료를 바코드 스캐너에 넣음(EV-1653), 중국 병원 물류 코드 스캔 출고·수령 서명(EV-1355)",
+   "other": "도매 출하 일련번호 보고(EV-1919), 도매 시설 DSCSA 판독(CA-531), 제조 원자재 팔레트(CA-532), 도매 입고 라인(EV-1936); 3PL 풀필먼트 입고 스캔 터널(Cognex, EV-1469)",
+   "korea": "의약품 도매 출하 시 2D 바코드 스캔·RFID로 심평원 일련번호 보고(EV-1919), 의약품 일련번호 2015-01 시행·(01)(17)(10)(21) 구조(EV-1137, EV-1138); 의약품 표준코드(KD코드) 13자리·전문약 GS1-128(EV-1136); 의료기기 UDI=UDI-DI+UDI-PI(로트·일련번호·제조연월)(EV-1128), 바코드는 EAN-13·GS1-128·GS1 DataMatrix 중 하나, RFID 쓰면 바코드 병기(EV-1135); UDI 표시 등급별 2019-07~2022-07(EV-1129, EV-1132); 공급내역 보고 앱 바코드·QR(EV-1134); 포인트모바일 PM90(P-1528)",
+   "cases": {
+    "hospital": 1,
+    "other": 2,
+    "examples": [
+     "CA-533",
+     "CA-531",
+     "CA-532"
+    ]
+   },
+   "watch": "2D 코드 옆 숫자가 함께 읽혀 일련번호 끝에 '[GS' 붙는 오류(EV-1919); 다중 바코드 라벨·일부 멸균 임플란트 스캔 불가·scan fatigue(EV-1923); 일본 의료기관 GS1 실운용 어려움(EV-1924)",
+   "variants": [
+    {
+     "name": "의료용 핸드헬드 이미저",
+     "name_en": "healthcare handheld imager",
+     "what": "소독 가능 하우징 유선·무선 스캐너(EV-1920)",
+     "looks": "손잡이형 16.5×6.6×9.9cm·161.6g, IP52, 스탠드에 두면 핸즈프리(EV-1920)",
+     "examples": [
+      "DS2208-HC·DS2278-HC(Zebra)"
+     ],
+     "search_en": "healthcare 2D barcode scanner Zebra DS2208-HC"
+    },
+    {
+     "name": "산업용 무선 2D 리더",
+     "name_en": "industrial cordless 2D reader",
+     "what": "IP65 무선 리더로 팔레트 라벨 판독(EV-1922)",
+     "looks": "무선·IP65 산업용 손잡이형 리더(EV-1922)",
+     "examples": [
+      "PowerScan PM8500(Datalogic)"
+     ],
+     "search_en": "industrial cordless 2D barcode reader Datalogic PowerScan PM8500"
+    },
+    {
+     "name": "고정형 라인 리더",
+     "name_en": "fixed-mount line reader",
+     "what": "컨베이어 위 카톤 코드를 자동 판독(EV-1936)",
+     "looks": "롤러 컨베이어 위 고정 리더, 광전센서·PLC와 함께 배치(EV-1936)",
+     "examples": [
+      "SR-2000(Keyence)",
+      "스캔 터널(Cognex)"
+     ],
+     "search_en": "fixed mount barcode reader conveyor Keyence SR-2000"
+    },
+    {
+     "name": "바코드 판독 SDK",
+     "name_en": "barcode reading SDK",
+     "what": "카메라 기기에 넣는 판독 소프트웨어(EV-1925)",
+     "looks": "소프트웨어(전용 하드웨어 없음)(EV-1925)",
+     "examples": [
+      "Dynamsoft Barcode SDK(Dynamsoft)"
+     ],
+     "search_en": "barcode scanner SDK pharmaceutical Dynamsoft"
+    },
+    {
+     "name": "스캐너 내장 모바일 컴퓨터",
+     "name_en": "mobile computer with scanner",
+     "what": "스캐너가 든 휴대 단말(PDA)(P-1528, P-1525)",
+     "looks": "스캐너 내장 휴대 단말(치수 자료 없음)(P-1528)",
+     "examples": [
+      "PM90(포인트모바일)",
+      "CRUISE1-HC(SEUIC)"
+     ],
+     "search_en": "healthcare mobile computer barcode PDA Point Mobile PM90 SEUIC"
+    }
+   ],
+   "products": [
+    {
+     "name": "DS2208-HC·DS2278-HC",
+     "maker": "Zebra Technologies",
+     "country": "US",
+     "field": "병원",
+     "url": "https://www.zebra.com/content/dam/zebra_dam/ko/spec-sheets/ds2200-hc-spec-sheet-ko-kr.pdf",
+     "url_note": "",
+     "src": "EV-1920"
+    },
+    {
+     "name": "PowerScan PM8500",
+     "maker": "Datalogic",
+     "country": "IT",
+     "field": "병원 밖",
+     "url": "https://www.datalogic.com/eng/media-center/success-stories/data-matrix-the-active-ingredient-for-proper-pharmaceutical-tracking-datalogic-csd-807.html",
+     "url_note": "",
+     "src": "EV-1922"
+    },
+    {
+     "name": "SR-2000 바코드 리더",
+     "maker": "Keyence",
+     "country": "JP",
+     "field": "병원 밖",
+     "url": "https://www.vision-systems.com/boards-software/article/14271072/www.flir.com/iis/machine-vision/",
+     "url_note": "제품 페이지 없음, 사례 기사",
+     "src": "EV-1936"
+    },
+    {
+     "name": "Dynamsoft Barcode SDK",
+     "maker": "Dynamsoft",
+     "country": "CA",
+     "field": "병원 밖",
+     "url": "https://www.dynamsoft.com/blog/insights/scan-speed-vs-accuracy-pharma-compliance/",
+     "url_note": "",
+     "src": "EV-1925"
+    },
+    {
+     "name": "PM90 모바일 컴퓨터",
+     "maker": "포인트모바일",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://www.boxhero.io/docs/documentation/ko/resources/guides/pointmobile-pm90",
+     "url_note": "",
+     "src": "P-1528"
+    },
+    {
+     "name": "CRUISE1-HC 의료용 모바일 컴퓨터",
+     "maker": "SEUIC",
+     "country": "CN",
+     "field": "병원",
+     "url": "https://www.seuic.com/en/cases-medicine/hospital-spd-consumables-management.html",
+     "url_note": "",
+     "src": "P-1525"
+    },
+    {
+     "name": "PDA·포장 관리 솔루션",
+     "maker": "Unitech",
+     "country": "TW",
+     "field": "병원 밖",
+     "url": "https://ute.com/us/solution/category/Warehousing/PackingManagement",
+     "url_note": "",
+     "src": "P-1529"
+    }
+   ],
+   "videos": [],
+   "search_en": "2D barcode scanner healthcare Zebra DS2208-HC Datalogic PowerScan PM8500",
+   "evidence": [
+    "EV-1919",
+    "EV-1920",
+    "EV-1921",
+    "EV-1922",
+    "EV-1923",
+    "EV-1924",
+    "EV-1925",
+    "EV-1936",
+    "EV-1134",
+    "EV-0664",
+    "EV-1653",
+    "EV-1355",
+    "EV-1469",
+    "EV-1137",
+    "EV-1138",
+    "EV-1136",
+    "EV-1128",
+    "EV-1135",
+    "EV-1129",
+    "EV-1132"
+   ],
+   "flags": [
+    "EV-1925 원문에 없음: 99.9% 이상 판독률 수치가 원문에 없어 쓰지 않음",
+    "EV-1924 페이지 바뀜·삭제: 일본 후생노동성 자료 404, 검색 요약만"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-I02",
+   "class": "I 식별·추적",
+   "name": "UHF·HF RFID",
+   "name_en": "UHF/HF RFID",
+   "what": "전파로 태그를 비접촉·비가시선으로 읽고 여러 개를 한 번에 세는 식별",
+   "looks": "라벨·인레이 태그, 금속용 온메탈 태그, 천장·도크 고정형 리더+안테나, RFID 캐비닛",
+   "how": "리더가 전파로 태그를 읽음. 니어필드 보통 30cm 이내, UHF 파필드 수 m(EV-1926)",
+   "flow": [
+    "식별·추적",
+    "보관",
+    "입고"
+   ],
+   "scale": "태그 낱개~대량 구매, 리더·안테나 설치 필요. 수동 라벨은 리더 아래를 지나야 읽혀 리더 다수(EV-1927, EV-1931)",
+   "size": "설치 조건: 캠퍼스 고정형 리더 650대+·안테나 400개+(EV-1931); 캐비닛은 인터넷 연결·사이트 점검(공간·전원·네트워크 포트) 2~4시간(EV-0683); 태그 치수 자료 없음",
+   "capacity": "표기 판독 거리 라벨·인레이 5~30ft, 온메탈 3~20ft, 반수동 최대 100ft, 능동 100~300ft+(EV-1927); 치료재료 실사 바코드 대비 10~20배 빠름·정확도 90~95%(검색 요약, EV-1170); HF 리드 헤드 0~55mm(EV-1351); 캐비닛 전체 재고 몇 초·99.99% 주장(EV-0341)",
+   "price": "수동 라벨 $0.04~0.25, 온메탈 $0.75~5, 능동 $15~50+/태그(2023-12, EV-1927); 표준 UHF 약 5센트(EV-1928); 저가 온메탈 20~55센트(2024-03, EV-1929); 리더 내장 캐비닛 병원당 수천만 원(인도네시아, 검색 요약, EV-1170); Terso 캐비닛은 영업 문의(EV-0683)",
+   "price_type": "구매",
+   "hospital": "자산 20여 종 위치 추적(CA-534), 재고 추적으로 재고 가치 약 50만 달러 감소(CA-535), 캠퍼스 자산 추적(CA-536); RFID 캐비닛 감독 시간 995→428분(-58%)(EV-0149), 카테터실 캐비닛 30분마다 재고·수기 조사 시간 -67%(EV-0686), 로봇 운반 상자 RFID 파일럿(EV-1349), 유통기한 손실 감소(EV-0150)",
+   "other": "Walmart 공급사·제조 금속 재공품 온메탈 시험(EV-1928), 식품 유통 크레이트(CA-545), 원예 트레이(CA-546), 치과 RFID 캐비닛(P-301); 제약사 500여 종 RFID·선반 레일 스캐너(EV-1172), AGV·AMR HF 리드 헤드(EV-1351)",
+   "korea": "건국대병원·공단일산병원 치료재료 RFID 시범(쿡메디칼, 검색 요약, EV-1170, EV-1171), 한미약품·한미IT 프리즈마·스마트 캐비닛(2012, EV-1172); 의료기기 RFID는 SGTIN-96/198·바코드 병기 규정(EV-1135); 한국어 공급사 자료(EV-1926, EV-1930)",
+   "cases": {
+    "hospital": 3,
+    "other": 2,
+    "examples": [
+     "CA-535",
+     "CA-536",
+     "CA-545"
+    ]
+   },
+   "watch": "금속 면에서 표준 UHF 라벨 판독 불안정(EV-1927, EV-1928); 금속·액체 성분 물품 오검출 가능(EV-1932 원문); 소량 구매 시 단가 최대 5배(EV-1927); 캐비닛 안 전자파 간섭 인식 오류(EV-0356); 액체가 전파를 흡수해 유리 용기는 여러 번 움직여야 읽힘, 네트워크 실시간 전달 83%(EV-1349); 꺼낼 때 버튼 누르는 이전 방식은 응급 시 미입력(EV-0686)",
+   "variants": [
+    {
+     "name": "수동 UHF 라벨·인레이",
+     "name_en": "passive UHF label/inlay",
+     "what": "표준 태그, 고정 리더 아래 통과 시 판독(EV-1931)",
+     "looks": "라벨·인레이형 태그(치수 자료 없음)(EV-1927)",
+     "examples": [
+      "Zebra 수동 RFID 라벨(Zebra)"
+     ],
+     "search_en": "passive UHF RFID label hospital asset tracking Zebra"
+    },
+    {
+     "name": "온메탈 태그",
+     "name_en": "on-metal tag",
+     "what": "금속 물품용 UHF 태그(EV-1927, EV-1928)",
+     "looks": "스페이서·페라이트층으로 안테나를 금속면에서 띄운 태그(EV-1927)",
+     "examples": [
+      "Universal Eco Mini(Metalcraft)",
+      "저가 온메탈 태그(Trace-ID)"
+     ],
+     "search_en": "on-metal UHF RFID tag Metalcraft Universal Eco Mini"
+    },
+    {
+     "name": "고정형 리더·안테나망",
+     "name_en": "fixed reader network",
+     "what": "천장·도크·컨베이어 통과 물품 자동 판독(EV-1931, EV-1963)",
+     "looks": "천장·도크 문 위·컨베이어 아래 고정 리더+안테나(EV-1931, EV-1963)",
+     "examples": [
+      "FX7500(Zebra)",
+      "고정형 UHF 리더(Impinj)"
+     ],
+     "search_en": "fixed UHF RFID reader Zebra FX7500 Impinj"
+    },
+    {
+     "name": "용기 내장 리더",
+     "name_en": "in-box RFID reader",
+     "what": "운반 상자 안 품목을 상자 속 리더로 판독(P-1212)",
+     "looks": "운반 상자(Systainer3 외함) 안 UHF 리더(P-1212, P-1213)",
+     "examples": [
+      "R4320C(CAEN RFID)"
+     ],
+     "search_en": "UHF RFID reader in box hospital robot CAEN R4320C"
+    },
+    {
+     "name": "RFID 스마트 캐비닛",
+     "name_en": "RFID smart cabinet",
+     "what": "넣고 뺀 재고를 캐비닛이 자동 집계(EV-1762)",
+     "looks": "리더 내장 보관 캐비닛(시연 영상, EV-1762)",
+     "examples": [
+      "Ivoclar Inventory System(Ivoclar)",
+      "Basiq Flow(Basiq Dental)",
+      "Terso RFID 캐비닛(Terso Solutions)"
+     ],
+     "search_en": "RFID smart cabinet hospital inventory Pentalym Ivoclar"
+    },
+    {
+     "name": "HF 리드 헤드",
+     "name_en": "HF RFID read head",
+     "what": "로봇 위에서 캐리어 밑면 태그만 0~55mm로 판독(EV-1351)",
+     "looks": "AGV·AMR 차체 위에 붙이는 HF(13.56MHz) 리드/라이트 헤드(EV-1351)",
+     "examples": [
+      "IQH1-F61-V1(Pepperl+Fuchs)"
+     ],
+     "search_en": "HF RFID read head AGV carrier Pepperl+Fuchs IQH1"
+    }
+   ],
+   "products": [
+    {
+     "name": "FX7500 고정형 리더",
+     "maker": "Zebra Technologies",
+     "country": "US",
+     "field": "병원",
+     "url": "https://www.zebra.com/kr/ko/resource-library/success-stories/hull-university-teaching-hospital-improves-workflows-with-real-time-visibility-of-assets.html",
+     "url_note": "원문 대조 '열리지 않음' 주소(다른 주소 없음)",
+     "src": "EV-1931"
+    },
+    {
+     "name": "고정형 UHF RFID 리더",
+     "maker": "Impinj",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://www.rfidjournal.com/?p=68457",
+     "url_note": "제품 페이지 없음, 사례 기사",
+     "src": "P-1615"
+    },
+    {
+     "name": "Universal Eco Mini·Eco Mini Plus",
+     "maker": "Metalcraft",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://www.rfidjournal.com/?p=201884",
+     "url_note": "제품 페이지 없음, 기사",
+     "src": "P-1614"
+    },
+    {
+     "name": "저가 온메탈 UHF 태그",
+     "maker": "Trace-ID",
+     "country": "US",
+     "field": "공통",
+     "url": "https://www.rfidjournal.com/?p=202562",
+     "url_note": "제품 페이지 없음, 기사",
+     "src": "P-1456"
+    },
+    {
+     "name": "R4320C UHF 리더",
+     "maker": "CAEN RFID",
+     "country": "IT",
+     "field": "병원",
+     "url": "https://www.iris.unicampus.it/retrieve/f0124249-43e3-4091-a844-11c1871e59d3/Design_and_Performance_Evaluation_of_a_Modular_Mobile_Robot.pdf",
+     "url_note": "논문(HOSBOT 파일럿)",
+     "src": "P-1212"
+    },
+    {
+     "name": "Ivoclar Inventory System(RFID 캐비닛)",
+     "maker": "Ivoclar",
+     "country": "LI",
+     "field": "병원",
+     "url": "https://www.ivoclar.com/it_ch/inventorysystem",
+     "url_note": "",
+     "src": "P-301"
+    },
+    {
+     "name": "Basiq Flow(치과 RFID 재고관리)",
+     "maker": "Basiq Dental / SQUARE Concepts",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://nordic.dental-tribune.com/prod/basiq-dental-basiq-flow/",
+     "url_note": "",
+     "src": "P-302"
+    },
+    {
+     "name": "의료용 RFID 태그",
+     "maker": "Avery Dennison",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://rfid.averydennison.com/content/dam/rfid/ko/News%20&%20Insights/Insights/case%20studies/Healthcare-case-study-zero-hassle-maximum-control_KO.pdf",
+     "url_note": "",
+     "src": "P-168"
+    },
+    {
+     "name": "Terso RFID 캐비닛·Jetstream",
+     "maker": "Terso Solutions",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.tersosolutions.com/faq",
+     "url_note": "FAQ 페이지",
+     "src": "EV-0683"
+    },
+    {
+     "name": "IQH1-F61-V1 HF 리드 헤드",
+     "maker": "Pepperl+Fuchs",
+     "country": "DE",
+     "field": "병원 밖",
+     "url": "https://www.pepperl-fuchs.com/nl-be/ga3184",
+     "url_note": "",
+     "src": "EV-1351"
+    }
+   ],
+   "videos": [
+    {
+     "title": "Pentalym RFID Smart Cabinet overview 외 RFID 캐비닛 시연(원문 대조: 열리지 않음)",
+     "url": "https://www.youtube.com/watch?v=TrNa6Ebr5go",
+     "src": "EV-1762"
+    }
+   ],
+   "search_en": "UHF RFID tag reader hospital asset tracking Zebra FX7500 Impinj",
+   "evidence": [
+    "EV-1926",
+    "EV-1927",
+    "EV-1928",
+    "EV-1929",
+    "EV-1930",
+    "EV-1931",
+    "EV-1932",
+    "EV-1963",
+    "EV-1964",
+    "EV-1762",
+    "EV-0683",
+    "EV-1170",
+    "EV-1351",
+    "EV-0341",
+    "EV-0149",
+    "EV-0686",
+    "EV-1349",
+    "EV-0150",
+    "EV-1172",
+    "EV-1171",
+    "EV-1135",
+    "EV-0356"
+   ],
+   "flags": [
+    "EV-1932 원문에 없음: '물이 UHF 추적의 큰 문제' 문장 없음. 원문은 금속·액체 성분 물품이 오검출을 낼 수 있고 UHF는 금속·액체 곁에서도 판독력이 좋다고 적음 → 메모 값 사용, 카드의 '물·체액에 의한 UHF 성능 저하' 미사용",
+    "EV-1926·EV-1931 열리지 않음(검색 요약 값)",
+    "EV-1170·EV-1171 열리지 않음(메디칼타임즈 503, 검색 요약 값)",
+    "EV-0356: '여러 물품을 한 캐비닛에' 표현은 초록에 없음 → 원문 '전자파 간섭으로 인식 오류' 값만 사용"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-I03",
+   "class": "I 식별·추적",
+   "name": "NFC",
+   "name_en": "NFC tagging",
+   "what": "13.56MHz 태그를 폰·리더에 10cm 안으로 대어 하나씩 읽는 식별·인증",
+   "looks": "지름 25mm·두께 0.9mm 코인 태그, NFC 라벨, Android 스마트폰·7인치 태블릿",
+   "how": "배터리 없는 수동 태그를 10cm 안에 대면 약 0.1초 연결, 한 번에 태그 하나(EV-2241, EV-2240)",
+   "flow": [
+    "식별·추적",
+    "입고",
+    "출고·불출"
+   ],
+   "scale": "태그 1개·기존 Android 스마트폰부터(EV-2236, EV-2240)",
+   "size": "NTAG213 코인 태그 Ø25mm×0.9mm(EV-2236)",
+   "capacity": "한 번에 태그 1개, 사용자 메모리 144바이트, 전송 106~848kbps(EV-2236, EV-2240, EV-2241)",
+   "price": "NTAG213 태그 $2.36~2.95/개(2026, EV-2236); NFC 라벨 $0.18(검색 요약, EV-2237); €0.50~2.00/태그(2016 논문, EV-2239); TagriMo 문의형(EV-2240)",
+   "price_type": "구매",
+   "hospital": "손목밴드·사원증·약 포장 NFC 투약 확인 시뮬레이션(CA-629), NFC 처방·투약 시뮬레이션 병동(CA-630)",
+   "other": "창고 입출고·재고·적재 검수, 공구·의료기기 대출 관리(EV-2240); 배송 로봇 칸 비밀번호·휴대폰·NFC 인증(EV-0081 메모), 로봇 상부 락커 NFC 카드·QR 인증(EV-0604), 무인 택배함 NFC 태그 스캔(연구, EV-1709), 시약장 NFC/센서 관리(연구, EV-1722)",
+   "korea": "국내 제품·도입 자료 없음. 국내 연구: NFC 보고서(2011, EV-2241), NFC 태그 스캔 무인 택배함(2020, EV-1709), NFC/센서 시약 관리(2016, EV-1722)",
+   "cases": {
+    "hospital": 2,
+    "other": 0,
+    "examples": [
+     "CA-629",
+     "CA-630"
+    ]
+   },
+   "watch": "블리스터 포일 포장 판독 간섭·약 태깅 수작업(EV-2238); 예기치 않은 로그아웃·태그 스캔 실패(EV-2239)",
+   "variants": [
+    {
+     "name": "NFC 태그·라벨",
+     "name_en": "NFC tag/label",
+     "what": "물품·손목밴드에 붙이는 수동 태그(EV-2236)",
+     "looks": "Ø25mm×0.9mm 코인 태그, 라벨형(EV-2236, EV-2237)",
+     "examples": [
+      "NTAG213 태그(Adafruit)",
+      "Cinder NFC 라벨(Vulcan RFID)"
+     ],
+     "search_en": "NFC tag NTAG213 sticker label"
+    },
+    {
+     "name": "스마트폰 물품관리 시스템",
+     "name_en": "smartphone NFC asset system",
+     "what": "폰으로 태그를 읽어 입출고·재고 관리(EV-2240)",
+     "looks": "기존 Android 스마트폰+IC 태그(EV-2240)",
+     "examples": [
+      "TagriMo S105(フェニックス)"
+     ],
+     "search_en": "NFC inventory management smartphone TagriMo"
+    },
+    {
+     "name": "태블릿 투약 확인",
+     "name_en": "NFC tablet medication check",
+     "what": "환자·직원·약 태그를 태블릿으로 대조(EV-2238)",
+     "looks": "7인치 Android 태블릿+손목밴드·사원증·약 포장 태그(EV-2238)",
+     "examples": [
+      "BWH 시제품(연구용)"
+     ],
+     "search_en": "NFC medication administration tablet wristband"
+    },
+    {
+     "name": "로봇 칸 NFC 인증",
+     "name_en": "robot compartment NFC auth",
+     "what": "배송 로봇 잠금 칸을 NFC 카드·태그로 엶(EV-0081, EV-0604)",
+     "looks": "로봇 잠금 칸, 7인치 화면+NFC·QR 인증(EV-0604)",
+     "examples": [
+      "FlashBot(Pudu)",
+      "uLog Locker(United Robotics Group)"
+     ],
+     "search_en": "delivery robot locker NFC authentication Pudu FlashBot uLog Locker"
+    }
+   ],
+   "products": [
+    {
+     "name": "13.56MHz NFC 태그 NTAG213",
+     "maker": "Adafruit Industries",
+     "country": "US",
+     "field": "공통",
+     "url": "https://www.adafruit.com/products/4033",
+     "url_note": "",
+     "src": "EV-2236"
+    },
+    {
+     "name": "Cinder NFC 라벨",
+     "maker": "Vulcan RFID",
+     "country": "US",
+     "field": "공통",
+     "url": "https://www.atlasrfidstore.com/vulcan-rfid-cinder-nfc-label-nxp-ntag213/",
+     "url_note": "원문 대조 '열리지 않음' 주소(다른 주소 없음)",
+     "src": "EV-2237"
+    },
+    {
+     "name": "NTAG213 태그 칩",
+     "maker": "NXP Semiconductors",
+     "country": "NL",
+     "field": "공통",
+     "url": "https://www.atlasrfidstore.com/vulcan-rfid-cinder-nfc-label-nxp-ntag213/",
+     "url_note": "원문 대조 '열리지 않음' 주소(다른 주소 없음)",
+     "src": "P-1832"
+    },
+    {
+     "name": "Circus NFC 웻 인레이",
+     "maker": "Avery Dennison Smartrac",
+     "country": "US",
+     "field": "공통",
+     "url": "https://www.atlasrfidstore.com/avery-dennison-smartrac-circus-nfc-wet-inlay-nxp-ntag213/",
+     "url_note": "",
+     "src": "P-1833"
+    },
+    {
+     "name": "TagriMo S105",
+     "maker": "フェニックス(Phoenix)",
+     "country": "JP",
+     "field": "병원 밖",
+     "url": "https://pr.mono.ipros.com/en/phoenix-group/product/detail/2001614757",
+     "url_note": "",
+     "src": "EV-2240"
+    },
+    {
+     "name": "uLog Locker(NFC·QR 인증 칸)",
+     "maker": "United Robotics Group",
+     "country": "자료 없음",
+     "field": "공통",
+     "url": "https://unitedrobotics.group/en/robots/ulog-locker",
+     "url_note": "",
+     "src": "EV-0604"
+    },
+    {
+     "name": "FlashBot(비밀번호·휴대폰·NFC 인증 칸)",
+     "maker": "Pudu Robotics",
+     "country": "자료 없음",
+     "field": "공통",
+     "url": "https://www.robotlab.com/store/pudu-flashbot/",
+     "url_note": "리셀러 판매 페이지",
+     "src": "EV-0081"
+    }
+   ],
+   "videos": [],
+   "search_en": "NFC tag smartphone inventory NTAG213 TagriMo",
+   "evidence": [
+    "EV-2236",
+    "EV-2237",
+    "EV-2238",
+    "EV-2239",
+    "EV-2240",
+    "EV-2241",
+    "EV-0081",
+    "EV-0604",
+    "EV-1709",
+    "EV-1722"
+   ],
+   "flags": [
+    "EV-2237 열리지 않음(가격은 검색 요약)",
+    "EV-0081 일부 다름: 정가 $20,000·$28,000 두 표기, 층당 10kg은 FlashBot Max 값, 칸 내 물품 제거 감지·KONE·OTIS는 FlashBot 아님 → 메모 값(비밀번호·휴대폰·NFC 인증, 잠금 칸)만 사용"
+   ],
+   "data_level": "보통"
+  },
+  {
+   "id": "TE-I04",
+   "class": "I 식별·추적",
+   "name": "비전 인식·OCR",
+   "name_en": "machine vision and OCR",
+   "what": "카메라로 품목을 알아보거나 유효기간·로트 글자를 읽는(OCR) 식별",
+   "looks": "컬러 GigE 카메라+5000K LED·확산판, GPU PC, 광전센서를 단 컨베이어 판독대",
+   "how": "검출 모델이 글자 영역을 찾아 OCR·비전언어모델로 넘기고 형식·날짜 규칙 검사",
+   "flow": [
+    "식별·추적",
+    "입고",
+    "키팅·피킹"
+   ],
+   "scale": "입고 지점 1곳(카메라·조명·GPU PC·PLC)부터, 소프트웨어형은 포장 이미지만 필요(EV-1936, EV-1933)",
+   "size": "자료 없음",
+   "capacity": "도입 전 2명이 카톤 200개 3시간(EV-1936); 검출 mAP 91.2%(문자 판독 정확도 아님, EV-1933); 수술기구 31종 인식(EV-1937); 파우치 검사 카메라 3대·분당 최대 320포(EV-0753); 키팅 셀 사이클 40→25초(검색 요약, EV-1656)",
+   "price": "자료 없음",
+   "price_type": "자료 없음",
+   "hospital": "멸균공급 수술기구 인식·트레이 담기 연구(EV-1937), 조제기 라벨 판독 특허(EV-1934), 병원 매장 계산대 없는 결제(P-1899); ADC 카메라 책임 추적 Titan Vision(개발 중, EV-0665)",
+   "other": "도매 물류센터 입고 카톤 유효기간 판독(CA-537), 의약품 포장 배치·유효기간 검증(EV-1933), 매장 선반 스캔(P-1412); 조제 파우치 정제 개수·모양·색 비전 검사(EV-0753), 식품 소매 20여 매장 선반 스캔 로봇 시험(EV-1616), 제조 키팅 3D 비전(검색 요약, EV-1656)",
+   "korea": "국내 대학 연구 송장 OCR 배송 로봇(EV-1945)·YOLO+OCR 건물 내 배송(EV-1946), 코그넥스 코리아 In-Sight 3800(P-709)",
+   "cases": {
+    "hospital": 0,
+    "other": 1,
+    "examples": [
+     "CA-537"
+    ]
+   },
+   "watch": "신뢰도 미달 시 사람이 로트·유효기간 수동 입력(EV-1934); 양각 문자는 일반 OCR로 읽기 어려움(EV-1935); 도입 후 오류율 미공개(EV-1936)",
+   "variants": [
+    {
+     "name": "입고 라인 OCR 스테이션",
+     "name_en": "inbound OCR station",
+     "what": "컨베이어 카톤 유효기간 자동 판독·리젝트(EV-1936)",
+     "looks": "GigE 카메라·LED·GPU PC·광전센서·PLC 리젝트 분기(EV-1936)",
+     "examples": [
+      "Neurala VIA+IHI물류산업시스템(Neurala)"
+     ],
+     "search_en": "expiry date OCR conveyor carton inspection Neurala VIA"
+    },
+    {
+     "name": "AI 소프트웨어형 OCR 검증",
+     "name_en": "AI OCR verification software",
+     "what": "포장 사진에서 배치·유효기간을 읽고 검사(EV-1933)",
+     "looks": "소프트웨어(전용 기기 없음)(EV-1933)",
+     "examples": [
+      "RF-DETR+Gemini 흐름(Roboflow)"
+     ],
+     "search_en": "lot code expiry date OCR verification Roboflow"
+    },
+    {
+     "name": "수술기구 비전+로봇팔",
+     "name_en": "surgical instrument vision robot",
+     "what": "기구 인식 후 로봇팔로 트레이에 담음(EV-1937)",
+     "looks": "위에서 내려다보는 카메라+6축 로봇팔·전자석 그리퍼(EV-1937)",
+     "examples": [
+      "연구 시스템(Stäubli TX2-60L 사용)"
+     ],
+     "search_en": "surgical instrument recognition robot tray assembly"
+    },
+    {
+     "name": "스마트 비전 카메라",
+     "name_en": "smart vision camera",
+     "what": "카메라 안에서 검사·OCR 처리(P-709)",
+     "looks": "자료 없음",
+     "examples": [
+      "In-Sight 3800(코그넥스)"
+     ],
+     "search_en": "smart vision camera OCR Cognex In-Sight 3800"
+    },
+    {
+     "name": "선반 스캔 로봇·선반 카메라",
+     "name_en": "shelf scanning robot/camera",
+     "what": "매장 선반을 찍어 결품 감지(P-1412, P-1411)",
+     "looks": "선반을 촬영하는 이동 로봇·선반 카메라(P-1412, P-1411)",
+     "examples": [
+      "Tally(Simbe Robotics)",
+      "Focal Systems 선반 카메라"
+     ],
+     "search_en": "shelf scanning robot Simbe Tally Focal Systems"
+    },
+    {
+     "name": "카메라 빈",
+     "name_en": "camera bin",
+     "what": "빈 속 카메라로 부품 재고 확인(P-1413)",
+     "looks": "카메라를 단 부품 빈(P-1413)",
+     "examples": [
+      "iBin(Würth Industrie Service)"
+     ],
+     "search_en": "camera bin inventory Wurth iBin"
+    },
+    {
+     "name": "파우치 비전 검사기",
+     "name_en": "pouch vision inspection",
+     "what": "조제 파우치 정제를 처방과 대조(EV-0753)",
+     "looks": "카메라 3대를 단 파우치 검사 장치(EV-0753)",
+     "examples": [
+      "PACVision EX(McKesson Canada)"
+     ],
+     "search_en": "pharmacy pouch inspection vision PACVision EX"
+    }
+   ],
+   "products": [
+    {
+     "name": "VIA 비전 검사 AI",
+     "maker": "Neurala",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://www.vision-systems.com/boards-software/article/14271072/www.flir.com/iis/machine-vision/",
+     "url_note": "제품 페이지 없음, 사례 기사",
+     "src": "P-1621"
+    },
+    {
+     "name": "BFS-PGE-50S5C-C 머신비전 카메라",
+     "maker": "Teledyne FLIR",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://www.vision-systems.com/boards-software/article/14271072/www.flir.com/iis/machine-vision/",
+     "url_note": "제품 페이지 없음, 사례 기사",
+     "src": "P-1622"
+    },
+    {
+     "name": "수술기구 검사·카운팅 비전 AI",
+     "maker": "Roboflow",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://roboflow.com/ai/surgical-instrument-inspection",
+     "url_note": "",
+     "src": "P-237"
+    },
+    {
+     "name": "In-Sight 3800",
+     "maker": "코그넥스 코리아",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://www.hellot.net/news/article.html?no=111955",
+     "url_note": "제품 페이지 없음, 기사",
+     "src": "P-709"
+    },
+    {
+     "name": "Tally 선반 스캔 로봇",
+     "maker": "Simbe Robotics",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://www.simberobotics.com/resources/insights/how-a-leading-grocer-improved-on-shelf-availability-and-drove-store-profitability",
+     "url_note": "",
+     "src": "P-1412"
+    },
+    {
+     "name": "선반 카메라 결품 감지",
+     "maker": "Focal Systems",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://www.retailtouchpoints.com/topics/inventory-merchandising/walmart-canada-rolls-out-ai-powered-out-of-stock-detection-to-all-locations",
+     "url_note": "기사",
+     "src": "P-1411"
+    },
+    {
+     "name": "3D 스테레오 비전(키팅 셀)",
+     "maker": "Roboception",
+     "country": "DE",
+     "field": "병원 밖",
+     "url": "https://www.automate.org/case-studies/automated-kitting-solution-with-3d-robot-vision/boa",
+     "url_note": "원문 대조 '열리지 않음' 주소(다른 주소 없음)",
+     "src": "P-1444"
+    },
+    {
+     "name": "iBin 카메라 빈",
+     "maker": "Würth Industrie Service",
+     "country": "DE",
+     "field": "병원 밖",
+     "url": "https://www.wuerth-industrie.com/web/en/wuerthindustrie/cteile_management/kanban/kanban_steuerung/ibin_intelligenterbehaelter/ibin.php",
+     "url_note": "",
+     "src": "P-1413"
+    },
+    {
+     "name": "Just Walk Out(병원 매장)",
+     "maker": "Amazon",
+     "country": "US",
+     "field": "병원",
+     "url": "https://www.cnbc.com/2024/01/11/amazons-cashierless-checkout-is-coming-to-hospitals.html",
+     "url_note": "기사",
+     "src": "P-1899"
+    },
+    {
+     "name": "PACVision EX 파우치 검사",
+     "maker": "McKesson Canada",
+     "country": "CA",
+     "field": "병원 밖",
+     "url": "https://www.mckesson.ca/pacvision-ex",
+     "url_note": "",
+     "src": "EV-0753"
+    }
+   ],
+   "videos": [],
+   "search_en": "expiry date OCR machine vision conveyor Neurala Cognex In-Sight",
+   "evidence": [
+    "EV-1933",
+    "EV-1934",
+    "EV-1935",
+    "EV-1936",
+    "EV-1937",
+    "EV-1938",
+    "EV-1945",
+    "EV-1946",
+    "EV-0753",
+    "EV-1656",
+    "EV-0665",
+    "EV-1616"
+   ],
+   "flags": [
+    "EV-1938 열리지 않음(검색 요약)",
+    "EV-1656 열리지 않음(automate.org 403, 검색 요약 값)",
+    "EV-0665 Titan Vision은 '개발 중, 일반 출시 전'"
+   ],
+   "data_level": "보통"
+  },
+  {
+   "id": "TE-I05",
+   "class": "I 식별·추적",
+   "name": "중량 기반 수량 판정",
+   "name_en": "weight-based counting",
+   "what": "총무게를 평균 단중으로 나눠 개수를 세거나 꺼낸·넣은 수를 계산",
+   "looks": "계수 저울, 선반·빈 아래 로드셀, 무게 매트, 로드셀 선반 쇼케이스·스마트 카트",
+   "how": "용기 영점→기준 표본으로 평균 단중 산출→총무게÷단중으로 개수(EV-1939, EV-1940)",
+   "flow": [
+    "식별·추적",
+    "보관",
+    "출고·불출"
+   ],
+   "scale": "매트 1장부터(단3×4, 하루 1회 계측 시 5년, Wi-Fi 2.4GHz)(EV-1610); 치과 의원 1곳 매트 100대 도입 예(P-1409)",
+   "size": "무게 매트 A3 30×40×4cm(500kg)~A6 14.8×10.5×3.5cm(2kg), IPX3·0~35℃(EV-1610); 락커 칸 저울 5/25/50lb(EV-0172)",
+   "capacity": "n<3,000·변동계수≤0.05·표본 25개면 표준편차 최대 30개, 50개면 21.3개 미만(EV-1939); 알약 무게 변동 1%면 오차 확률 0.001% 미만(EV-1941); 매트 A5·A6 ±(1g+계측중량×0.15%)(EV-1610); 락커 저울 분해능 1g/5g/10g(EV-0172); 무게 센서 2개+ 플랫폼, 2g 정제 용기 12g 증가→6정(특허, EV-1947)",
+   "price": "자료 없음",
+   "price_type": "자료 없음",
+   "hospital": "의료용품 가중 빈 재고 감시(P-1407), 병원·치과 무게 매트 재고·자동 발주(P-1409); 약품 스테이션 뚜껑 용기 무게로 꺼낸 개수 계산(특허, EV-1947), 캐비닛 칸 단위 SupplyScale(EV-0171), 응급실·중환자 구역 가중 빈(검색 요약, EV-1607)",
+   "other": "창고 부품 100~3,500개 무게 계수(EV-1939), 약국 알약 계수 트레이 특허(EV-1941), 무인매장 카트·쇼케이스(EV-1942, EV-1943); 선반 저울 재고 관리(검색 요약, EV-0203), 칸 저울 락커(EV-0172), 공구 커넥티드 락커(EV-0173), 원료의약품·부형제 무게 감시(EV-1609), 배송 로봇 칸 무게 감소로 배송 완료 판정(특허, EV-1343)",
+   "korea": "국내 대학 연구 스마트 카트 무게 교차 검증(EV-1942), 국내 쇼케이스 판매사 로드셀 설명(EV-1943); LG전자 배송 로봇 칸 무게 센서 미국 특허(EV-1343)",
+   "cases": {
+    "hospital": 0,
+    "other": 0,
+    "examples": []
+   },
+   "watch": "부품 무게 변동 크거나 교정 표본 작거나 분해능 거칠면 오차 증가(EV-1939, EV-1940); 아주 가벼운 품목은 락커 저울이 감지 못할 수 있음(EV-0173); 공조 급기구 근처 가벼운 품목 빈 수량 오류·빈 사이 간격 필요(EV-1607); 겹쳐 진열 시 무게 인식 어려움(EV-1943); 병원 현장 정확도 실측 자료 없음",
+   "variants": [
+    {
+     "name": "계수 저울",
+     "name_en": "counting scale",
+     "what": "표본으로 단중을 잡고 개수 표시(EV-1939, EV-1940)",
+     "looks": "용기를 올려 영점 맞추고 표본을 다는 저울(EV-1939)",
+     "examples": [
+      "APW 최적화 계수 저울(Mettler-Toledo)"
+     ],
+     "search_en": "counting scale piece counting Mettler Toledo"
+    },
+    {
+     "name": "가중 빈·선반 저울",
+     "name_en": "weighing bin/shelf",
+     "what": "빈·선반 무게로 재고·보충 시점 감시(P-1407, P-1414)",
+     "looks": "빈·선반 아래 로드셀(P-1408, P-214)",
+     "examples": [
+      "SmartBin(Bossard)",
+      "SmartShelf(Mettler Toledo)",
+      "LSM 로드셀(FUTEK)"
+     ],
+     "search_en": "weight sensing bin inventory Bossard SmartBin Mettler SmartShelf"
+    },
+    {
+     "name": "무게 매트",
+     "name_en": "weight mat",
+     "what": "매트 위 물품 무게로 재고·자동 발주(P-1409)",
+     "looks": "물품 밑에 까는 중량 매트(P-1409)",
+     "examples": [
+      "SmartMat Cloud(エスマット)"
+     ],
+     "search_en": "smart mat weight inventory SmartMat Cloud hospital"
+    },
+    {
+     "name": "영상+무게 무인 판매",
+     "name_en": "vision plus weight retail",
+     "what": "영상 인식을 무게로 교차 검증(EV-1942, EV-1943)",
+     "looks": "AI 카메라+선반 로드셀 쇼케이스, 무게 센서 카트(EV-1943, EV-1942)",
+     "examples": [
+      "스마트 도어 쇼케이스(한성쇼케이스)"
+     ],
+     "search_en": "smart vending showcase load cell camera unmanned store"
+    },
+    {
+     "name": "알약 계수 트레이",
+     "name_en": "pill counting tray",
+     "what": "알약 무게로 개수 판정(특허, EV-1941)",
+     "looks": "반자동 알약 계수 트레이(특허, 치수 자료 없음)(EV-1941)",
+     "examples": [
+      "US 10,238,578 특허 트레이"
+     ],
+     "search_en": "semi-automatic pill counting tray scale"
+    },
+    {
+     "name": "저울 칸 락커·캐비닛",
+     "name_en": "scale-based locker/cabinet",
+     "what": "칸 바닥 저울로 꺼낸 수량 계산(EV-0172, EV-0171)",
+     "looks": "모터 래치·LED 상태등 칸 락커, 칸 저울 5/25/50lb(EV-0172)",
+     "examples": [
+      "AutoLocker FX Scale(AutoCrib)",
+      "SupplyScale(SupplyPro)"
+     ],
+     "search_en": "weight based locker AutoCrib AutoLocker FX Scale SupplyPro SupplyScale"
+    }
+   ],
+   "products": [
+    {
+     "name": "SmartShelf 선반 저울",
+     "maker": "Mettler Toledo",
+     "country": "CH",
+     "field": "공통",
+     "url": "https://www.mt.com/my/en/home/products/Industrial_Weighing_Solutions/bench-scales/smartshelf-inventory-management-system.html",
+     "url_note": "원문 대조 '열리지 않음' 주소(다른 주소 없음)",
+     "src": "P-214"
+    },
+    {
+     "name": "LSM 소형 로드셀",
+     "maker": "FUTEK Advanced Sensor Technology",
+     "country": "US",
+     "field": "공통",
+     "url": "https://www.futek.com/applications/Weight-Sensors-for-Inventory-Management",
+     "url_note": "",
+     "src": "P-1408"
+    },
+    {
+     "name": "SmartBin Cloud·SmartBin flex",
+     "maker": "Bossard",
+     "country": "CH",
+     "field": "병원 밖",
+     "url": "https://www.bossard.com/ch-en/smart-factory-logistics/systems/smartbin-cloud",
+     "url_note": "",
+     "src": "P-1414"
+    },
+    {
+     "name": "SmartMat Cloud",
+     "maker": "エスマット(S-Mat)",
+     "country": "JP",
+     "field": "병원",
+     "url": "https://www.smartmat.io/hubfs/Document/SmartMatCloud_WebDoc.pdf",
+     "url_note": "",
+     "src": "P-1409"
+    },
+    {
+     "name": "가중 빈 의료용품 재고 감시",
+     "maker": "PAR Excellence Systems",
+     "country": "US",
+     "field": "병원",
+     "url": "https://patents.justia.com/assignee/par-excellence-systems-inc",
+     "url_note": "특허 목록(제품 페이지 미확인)",
+     "src": "P-1407"
+    },
+    {
+     "name": "스마트 도어 쇼케이스",
+     "maker": "한성쇼케이스",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://blog.hansungshowcase.kr/post-d120c932",
+     "url_note": "원문 대조 '페이지 바뀜·삭제' 주소(다른 주소 없음)",
+     "src": "EV-1943"
+    },
+    {
+     "name": "AutoLocker FX Scale",
+     "maker": "AutoCrib",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://cdn.dgisupply.ca/pdf/vending/AutoLocker_FX_Scale.pdf",
+     "url_note": "유통사 게시 사양서",
+     "src": "EV-0172"
+    },
+    {
+     "name": "SmartDrawer·SupplySystem(SupplyScale 옵션)",
+     "maker": "SupplyPro",
+     "country": "자료 없음",
+     "field": "공통",
+     "url": "https://supplypro.com/Content/pdfs/2026 SupplyPro Product Brochure_spreads version.pdf",
+     "url_note": "",
+     "src": "EV-0171"
+    }
+   ],
+   "videos": [],
+   "search_en": "weight based counting scale load cell bin SmartMat Mettler Toledo",
+   "evidence": [
+    "EV-1939",
+    "EV-1940",
+    "EV-1941",
+    "EV-1942",
+    "EV-1943",
+    "EV-1944",
+    "EV-1610",
+    "EV-0172",
+    "EV-1947",
+    "EV-0171",
+    "EV-1607",
+    "EV-0203",
+    "EV-0173",
+    "EV-1609",
+    "EV-1343"
+   ],
+   "flags": [
+    "EV-1940 열리지 않음(검색 요약)",
+    "EV-1943 페이지 바뀜·삭제(404, 검색 요약)",
+    "EV-0173·EV-0203 열리지 않음, EV-1607 페이지 바뀜·삭제(검색 요약 값)"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-I06",
+   "class": "I 식별·추적",
+   "name": "RTLS",
+   "name_en": "real-time locating system",
+   "what": "사람·자산·카트에 단 태그의 실내 위치를 실시간 계산해 지도로 표시",
+   "looks": "천장 BLE 비콘·UWB 앵커와 66×40×25mm 배터리 태그(AA 2개), 지도 대시보드",
+   "how": "UWB 앵커-태그 거리 측정, BLE 신호·출입구 통과, Wi-Fi AP 신호, IR로 방 확정",
+   "flow": [
+    "식별·추적"
+   ],
+   "scale": "UWB 앵커 약 20×20m 격자 또는 약 25m 간격(EV-2242, EV-2250); 병원 BLE 파일럿 비콘 98개·태그 약 400개(EV-2244); 병원 신관 센서 5,100개·자산 태그 14,000개+(EV-1371); 수술부 리더 112개·트레이 태그 150개(EV-1369)",
+   "size": "BLE 태그 66×40×25mm·AA 2개(EV-2244)",
+   "capacity": "태그 하루 16회 보고(EV-2244); UWB 실험실 평균 오차 1m 미만·지연 2초 미만(EV-2242); 정확도 Wi-Fi 5~15m, BLE 3~5m(EV-2245); 접촉자 조사 CCTV 5명 770분·381명 vs RTLS 2명 10분·918명(EV-1010); Wi-Fi RTLS 주요 구역 99% 이상 주장(EV-0835); 트레이 능동 태그 1~3m(EV-1369)",
+   "price": "41×28m 창고 UWB 인프라 Qorvo 약 360유로·Zebra 약 18,000유로·Siemens 약 14,000유로, 태그 100개 2,000~20,000유로(2023 저자 조사, EV-2243); BLE 방당 인프라 >$1,000→약 $100(검색 요약, EV-2246)",
+   "price_type": "구매",
+   "hospital": "수액펌프·환자감시장치 등 자산 추적 파일럿(CA-631), IR+RF 자산 태그 14,000개+(P-1231), 병동 이동자산 Wi-Fi RTLS(P-692); 환경미화 카트 8시간 30대→60대+ 채움(EV-1371), 수술기구 트레이 위치 추적(EV-1369), 원내 감염 접촉자 추적(EV-1010)",
+   "other": "제조 창고 재공·자산(CA-632), 물류센터·발전소·공장 지게차-보행자 충돌 경고(CA-633, CA-634, CA-635), 체결 공구 이력(EV-2250)",
+   "korea": "분당서울대병원 BLE+Wi-Fi 파일럿(CA-631), 삼성서울병원 Wi-Fi RTLS 태그 700여 개(EV-0835), 용인세브란스병원 BLE RTLS 접촉자 추적(EV-0836, EV-1010), 국내 UWB 아이모브·지오플랜·웨어비·비엠솔루션(EV-2247~EV-2250); 개인위치정보는 동의 필요·사업 등록·신고(위치정보법, EV-0998, EV-0962)",
+   "cases": {
+    "hospital": 1,
+    "other": 4,
+    "examples": [
+     "CA-631",
+     "CA-633",
+     "CA-632"
+    ]
+   },
+   "watch": "다른 층·방 표시 오류, 큰 태그 탈락, AA 약 100일 교체 부담, 정확도 평가 2.9/5(EV-2244); UWB 금속 자산 위 판독 성공률 61~97%(EV-2242); 직원 위치 공유 불안으로 설명회·열람 규정·노조 서명 필요(EV-0836); 확산에 운영비·인력·개인정보·윤리 검토 필요(EV-1010)",
+   "variants": [
+    {
+     "name": "UWB RTLS",
+     "name_en": "UWB RTLS",
+     "what": "앵커-태그 거리 측정, 오차 10~30cm 주장(EV-2248, EV-2249)",
+     "looks": "벽·천장 앵커(약 20~25m 간격)+태그(EV-2242, EV-2250)",
+     "examples": [
+      "MDEK1001(Qorvo)",
+      "IM Sure(아이모브)",
+      "Dart UWB(Zebra)"
+     ],
+     "search_en": "UWB RTLS anchor tag forklift Qorvo MDEK1001 Zebra Dart"
+    },
+    {
+     "name": "BLE+Wi-Fi RTLS",
+     "name_en": "BLE and Wi-Fi RTLS",
+     "what": "기존 Wi-Fi에 BLE 비콘을 더해 자산 위치 추적(EV-2244)",
+     "looks": "천장 BLE 비콘+66×40×25mm 태그(EV-2244)",
+     "examples": [
+      "스마트 스페이스(에어키)"
+     ],
+     "search_en": "BLE beacon Wi-Fi RTLS hospital asset tracking"
+    },
+    {
+     "name": "BLE 출입구 방식",
+     "name_en": "BLE chokepoint RTLS",
+     "what": "출입구 통과로 방 단위 위치 판정(EV-2246)",
+     "looks": "출입구 BLE 장치+태그(검색 요약, EV-2246)",
+     "examples": [
+      "Emanate Wireless RTLS"
+     ],
+     "search_en": "BLE chokepoint RTLS hospital Emanate Wireless"
+    },
+    {
+     "name": "IR+RF 방 단위 RTLS",
+     "name_en": "IR/RF room-level RTLS",
+     "what": "방·병상 단위 위치 확정, 비용 높음(EV-2245)",
+     "looks": "방별 IR 장치+RF 태그(EV-2245, P-1231)",
+     "examples": [
+      "CareFlow RTLS(Midmark)"
+     ],
+     "search_en": "infrared RTLS hospital room level Midmark CareFlow"
+    }
+   ],
+   "products": [
+    {
+     "name": "MDEK1001 UWB 키트",
+     "maker": "Qorvo",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://air.unipr.it/bitstream/11381/2940192/12/Low-Cost%20UWB%20Based%20Real-Time%20Locating%20System-compresso.pdf",
+     "url_note": "논문(제품 페이지 없음)",
+     "src": "EV-2242"
+    },
+    {
+     "name": "CareFlow RTLS",
+     "maker": "Midmark",
+     "country": "US",
+     "field": "병원",
+     "url": "https://www.midmark.com/medical/rtls/choosing-the-right-rtls-tech-mix--where-the-latest-technology-fits---why-multi-tech-matters",
+     "url_note": "",
+     "src": "EV-2245"
+    },
+    {
+     "name": "BLE 출입구 RTLS",
+     "maker": "Emanate Wireless",
+     "country": "US",
+     "field": "병원",
+     "url": "https://www.silabs.com/applications/case-studies/emanate-wireless-achieves-clinical-grade-rtls-for-hospitals",
+     "url_note": "원문 대조 '열리지 않음' 주소(다른 주소 없음)",
+     "src": "EV-2246"
+    },
+    {
+     "name": "스마트 스페이스 Wi-Fi RTLS",
+     "maker": "에어키",
+     "country": "KR",
+     "field": "병원",
+     "url": "https://byline.network/2022/03/15-171",
+     "url_note": "기사",
+     "src": "P-692"
+    },
+    {
+     "name": "IM Sure 지게차 안전 관제",
+     "maker": "아이모브",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://www.klnews.co.kr/news/articleView.html?idxno=312606",
+     "url_note": "기사",
+     "src": "EV-2247"
+    },
+    {
+     "name": "UWB 스마트 IoT 안전 시스템",
+     "maker": "지오플랜",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://m.etnews.com/20200714000184",
+     "url_note": "기사",
+     "src": "EV-2248"
+    },
+    {
+     "name": "UWB 고정밀 위치 센서",
+     "maker": "웨어비",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://zdnet.co.kr/view/?no=20260611090537",
+     "url_note": "기사",
+     "src": "EV-2249"
+    },
+    {
+     "name": "UWB 볼트 체결 이력 관리",
+     "maker": "비엠솔루션",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://kidd.co.kr/news/247821",
+     "url_note": "기사",
+     "src": "EV-2250"
+    },
+    {
+     "name": "RTLS(SmartRack 위치 파악)",
+     "maker": "MYSPHERA",
+     "country": "ES",
+     "field": "병원",
+     "url": "https://www.iris.unicampus.it/retrieve/f0124249-43e3-4091-a844-11c1871e59d3/Design_and_Performance_Evaluation_of_a_Modular_Mobile_Robot.pdf",
+     "url_note": "논문(HOSBOT 파일럿)",
+     "src": "P-1214"
+    }
+   ],
+   "videos": [],
+   "search_en": "RTLS hospital asset tracking BLE UWB Midmark CareFlow Qorvo",
+   "evidence": [
+    "EV-2242",
+    "EV-2243",
+    "EV-2244",
+    "EV-2245",
+    "EV-2246",
+    "EV-2247",
+    "EV-2248",
+    "EV-2249",
+    "EV-2250",
+    "EV-1371",
+    "EV-1369",
+    "EV-1010",
+    "EV-0835",
+    "EV-0836",
+    "EV-0998",
+    "EV-0962"
+   ],
+   "flags": [
+    "EV-2246 열리지 않음(방당 비용·정확도는 검색 요약)"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-I07",
+   "class": "I 식별·추적",
+   "name": "직원 인증",
+   "name_en": "staff authentication",
+   "what": "보관함·로봇 칸·보안 구역을 열 직원을 카드·생체·PIN으로 확인",
+   "looks": "얼굴인식·지문·카드 단말기, 캐비닛 장착 지문 센서, 모바일 출입 카드",
+   "how": "카드를 대거나 얼굴·지문을 읽어 서버와 대조. ID·카드·지문 조합, 주·대체 지문 저장",
+   "flow": [
+    "식별·추적",
+    "출고·불출",
+    "수취·전달"
+   ],
+   "scale": "출입통제 소프트웨어 1~20 Door 라이선스부터(EV-1955)",
+   "size": "단말 치수 자료 없음; 벽걸이 RFID 잠금 캐비닛은 Wi-Fi가 있으면 데이터 배선 불필요(EV-0661)",
+   "capacity": "얼굴인식 0.3초 본인 인증(EV-1953); 행정타운 단말기·리더·컨트롤러 약 1,700대(EV-1954)",
+   "price": "BioStar 2 v2.0 3자단가 Basic 1~20 Door 2,323,000원~Enterprise 1~1000 Door 15,488,000원, 유지관리 연 325,000원부터(VAT 포함, 2026-02, EV-1955); 단말기 단가 자료 없음; 국산 마약류 보관함(지문·비밀번호)은 1억 원 넘는 미국 제품의 20~40%(업체 설명, EV-0474)",
+   "price_type": "구매",
+   "hospital": "약품 캐비닛 생체 인증(CA-540), 병동 출입 얼굴인식(CA-538), 불출 장치 ID·카드·지문 인증 특허(EV-1952); 배송 로봇 서랍 지정맥 인증·HIS 연동(EV-0077), 로봇 칸 PIN 필수·지문 선택(EV-1399), 마약보관함 사원증 바코드·지정맥(EV-0655), ADC 지문·ID 불출 기록(EV-0465), 벽걸이 캐비닛 배지 태그(EV-0661)",
+   "other": "보건의료 행정시설 카드+얼굴 복합 인증·마스크 인식(CA-539); 보호구 자판기 사원증·지문(EV-0165), 동물병원 캐비닛 지문 ID(EV-0344 메모)",
+   "korea": "한림대동탄성심병원 얼굴인식 병동 출입(CA-538), 오송 행정타운 슈프리마·카티스(CA-539), 슈프리마 조달 카탈로그(EV-1955); 용인세브란스 LG 클로이 서브봇 지정맥(EV-0077), 보라매병원 ADC 지문(EV-0465), 대구동산병원 엔케이어드밴스 보관함(EV-0474), 제이브이엠 D-Station(2027 상반기 출시, EV-0655), 웰킵스 세이프벤(EV-0165)",
+   "cases": {
+    "hospital": 2,
+    "other": 1,
+    "examples": [
+     "CA-538",
+     "CA-540",
+     "CA-539"
+    ]
+   },
+   "watch": "일반 지문 센서 의료 현장 실패율 최대 20%(건조 피부·장갑·세정제, 공급사 주장, EV-1950); Pyxis 생체 인증 성공 거의 최대 80%(EV-1951); 출입증 휴대·양도·동반 출입(EV-1953)",
+   "variants": [
+    {
+     "name": "얼굴인식 단말기",
+     "name_en": "face recognition terminal",
+     "what": "비접촉 본인 인증, 마스크 착용 인식 사례(EV-1954)",
+     "looks": "벽·출입구 단말기, 발열 체크 겸용 사례(EV-1954)",
+     "examples": [
+      "FaceStation F2(슈프리마)",
+      "BioStation 3(슈프리마)"
+     ],
+     "search_en": "face recognition access control terminal Suprema FaceStation F2"
+    },
+    {
+     "name": "다중분광 지문 센서",
+     "name_en": "multispectral fingerprint sensor",
+     "what": "피부 아래까지 읽어 장갑 위로도 판독 주장(EV-1950)",
+     "looks": "약품 캐비닛에 장착하는 지문 센서(EV-1951)",
+     "examples": [
+      "Lumidigm 센서(Lumidigm)"
+     ],
+     "search_en": "multispectral fingerprint sensor medication cabinet Lumidigm"
+    },
+    {
+     "name": "카드·모바일 출입 카드 리더",
+     "name_en": "card/mobile credential reader",
+     "what": "RF·NFC·BLE 카드를 대어 인증(EV-1955)",
+     "looks": "카드 리더 단말, NFC·BLE 동시 지원 모바일 카드(EV-1955)",
+     "examples": [
+      "XPass 2(슈프리마)",
+      "모바일 출입 카드(슈프리마)"
+     ],
+     "search_en": "RFID card reader access control Suprema XPass 2 mobile access"
+    },
+    {
+     "name": "출입통제 소프트웨어",
+     "name_en": "access control software",
+     "what": "Door별 권한 부여·기록, API·SDK 연동(EV-1955)",
+     "looks": "서버 소프트웨어(Door 수 단위 라이선스)(EV-1955)",
+     "examples": [
+      "BioStar 2(슈프리마)"
+     ],
+     "search_en": "access control software BioStar 2"
+    },
+    {
+     "name": "지정맥 인증",
+     "name_en": "finger vein authentication",
+     "what": "손가락 정맥으로 서랍·보관함을 엶(EV-0077, EV-0655)",
+     "looks": "로봇 서랍·마약보관함에 붙은 지정맥 인증부(EV-0077, EV-0655)",
+     "examples": [
+      "클로이 서브봇 서랍형(LG전자)",
+      "D-Station(제이브이엠)"
+     ],
+     "search_en": "finger vein authentication hospital delivery robot drawer"
+    },
+    {
+     "name": "배지 RFID 잠금 캐비닛·카트",
+     "name_en": "badge RFID lock cabinet/cart",
+     "what": "직원 배지 태그로 문·서랍을 열고 기록(EV-0661)",
+     "looks": "벽걸이 캐비닛·카트 서랍 전자잠금(EV-0661)",
+     "examples": [
+      "WALLAroo RFID Lock(Carstens)",
+      "N-Sight(Capsa)"
+     ],
+     "search_en": "RFID badge lock medical cabinet cart Carstens Capsa N-Sight"
+    }
+   ],
+   "products": [
+    {
+     "name": "FaceStation F2·BioStation 3",
+     "maker": "슈프리마",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://supremainc.com/uploadfiles/Marketing_Materials/[KR] 260209_조달 카탈로그_view_압축.pdf",
+     "url_note": "",
+     "src": "EV-1955"
+    },
+    {
+     "name": "XPass 2·모바일 출입 카드",
+     "maker": "슈프리마",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://supremainc.com/uploadfiles/Marketing_Materials/[KR] 260209_조달 카탈로그_view_압축.pdf",
+     "url_note": "",
+     "src": "EV-1955"
+    },
+    {
+     "name": "BioStar 2",
+     "maker": "슈프리마",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://supremainc.com/uploadfiles/Marketing_Materials/[KR] 260209_조달 카탈로그_view_압축.pdf",
+     "url_note": "",
+     "src": "EV-1955"
+    },
+    {
+     "name": "다중분광 지문 센서",
+     "maker": "Lumidigm",
+     "country": "US",
+     "field": "병원",
+     "url": "https://www.securityinfowatch.com/home/article/10473265/hospitals-can-finally-put-a-finger-on-biometrics",
+     "url_note": "기고 기사",
+     "src": "EV-1950"
+    },
+    {
+     "name": "Pyxis 캐비닛 생체 인증",
+     "maker": "CareFusion",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.secureidnews.com/?p=14553",
+     "url_note": "원문 대조 '열리지 않음' 주소(다른 주소 없음)",
+     "src": "EV-1951"
+    },
+    {
+     "name": "방문객 솔루션",
+     "maker": "카티스",
+     "country": "자료 없음",
+     "field": "공통",
+     "url": "http://www.boannews.com/news/articleView.html?idxno=98867",
+     "url_note": "기사",
+     "src": "EV-1954"
+    },
+    {
+     "name": "TUG 약제 배송 칸(PIN·지문)",
+     "maker": "Aethon",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://aethon.com/mobile-robots-for-hospital-pharmacy/",
+     "url_note": "",
+     "src": "EV-1399"
+    },
+    {
+     "name": "클로이 서브봇 서랍형(지정맥)",
+     "maker": "LG전자",
+     "country": "KR",
+     "field": "병원",
+     "url": "https://medigatenews.com/news/2531311611",
+     "url_note": "기사",
+     "src": "EV-0077"
+    },
+    {
+     "name": "D-Station 스마트 마약보관함",
+     "maker": "제이브이엠",
+     "country": "KR",
+     "field": "병원",
+     "url": "https://www.medigatenews.com/news/1954765419",
+     "url_note": "기사(출시 전)",
+     "src": "EV-0655"
+    },
+    {
+     "name": "마약류 의약품 보관함(지문·비밀번호)",
+     "maker": "엔케이어드밴스",
+     "country": "KR",
+     "field": "병원",
+     "url": "https://www.imaeil.com/page/view/2025082116270200946",
+     "url_note": "기사",
+     "src": "EV-0474"
+    }
+   ],
+   "videos": [],
+   "search_en": "staff authentication face recognition fingerprint access control Suprema Lumidigm",
+   "evidence": [
+    "EV-1950",
+    "EV-1951",
+    "EV-1952",
+    "EV-1953",
+    "EV-1954",
+    "EV-1955",
+    "EV-0661",
+    "EV-0474",
+    "EV-0077",
+    "EV-1399",
+    "EV-0655",
+    "EV-0465",
+    "EV-0165",
+    "EV-0344"
+   ],
+   "flags": [
+    "EV-1951 열리지 않음(검색 요약)",
+    "EV-0344 일부 다름: 원문에 PIN 접근·감사 추적·통제약물 대사·'실시간 재고' 문구 없음 → 메모 값(지문 ID, 자동 재주문)만 사용"
+   ],
+   "data_level": "보통"
+  },
+  {
+   "id": "TE-I08",
+   "class": "I 식별·추적",
+   "name": "트레이 영구 식별",
+   "name_en": "permanent tray/instrument ID",
+   "what": "세척·고압증기멸균을 반복해도 읽히는 트레이·기구·재사용 용기 식별자",
+   "looks": "기구 표면 레이저 2D 마크, 10×3.5×1mm급 내열 UHF 태그, 용기에 융착한 인몰드 라벨",
+   "how": "어닐링 레이저 마크나 내열 UHF 태그를 붙여 리더로 판독, 트레이 태그로 멸균기 입출 기록",
+   "flow": [
+    "식별·추적",
+    "위생·환경",
+    "반송·회수"
+   ],
+   "scale": "태그 단품·200개 팩 구매(EV-0732), PCB 태그 1,000개 이상 단가(EV-0733), 리더 필요",
+   "size": "AD Steri 안테나 12×22~15×30mm(EV-0731), PCB 태그 10×3.5×1mm(EV-0733), IML 안테나 41×12·70×9.4mm·Ø24.8mm(EV-1965)",
+   "capacity": "판독 거리 10cm~1m(EV-0735), 0.2~1m(EV-0733); 인몰드 트레이 최대 1,000개 일괄 판독(EV-1964)",
+   "price": "Xerafy ROSWELL 200개 $4,141.80(개당 약 $20.70)·단품 $35.82(검색 요약, EV-0732); 말레이시아 PCB 태그 $1.20~1.90(1,000개+, EV-0733)",
+   "price_type": "구매",
+   "hospital": "수술기구 UDI 레이저 마킹 500회 세척 후 판독(EV-0287), 멸균기 입출 자동 기록(EV-0730), 멸균 트레이 RFID 추적(P-1230, P-1228); 수술세트 RFID 트래킹으로 멸균 의뢰 오류 월 10.3→3.8건(EV-0251)",
+   "other": "식품 유통 재사용 크레이트 UHF 태그 2개(CA-545), 원예 재사용 트레이 인몰드 RFID(CA-546), 팔레트·운송 용기·식기 IML(EV-1965)",
+   "korea": "분당서울대병원 RFID 수술기구 트래킹(2023-04, 중앙공급실 여러 곳 RFID 장비, EV-0251); Getinge T-DOC 2000 한국 사이트 게시(P-239), HID 한국어 페이지(EV-0734, 열리지 않음)",
+   "cases": {
+    "hospital": 0,
+    "other": 2,
+    "examples": [
+     "CA-545",
+     "CA-546"
+    ]
+   },
+   "watch": "마킹이 닳으면 추적성 손상(EV-0289); 바코드 라벨은 습기·열로 벗겨지고 대부분 태그도 멸균 못 견딤(EV-0730); 크레이트 태그 탈락·액체 내용물 시 효과 저하(EV-1966)",
+   "variants": [
+    {
+     "name": "레이저 마킹 2D 코드",
+     "name_en": "laser-marked 2D code",
+     "what": "기구에 새긴 UDI, 500회 멸균·세척 후 판독(EV-0287)",
+     "looks": "빔 초점을 흐려 만든 고대비·무손상 어닐링 마크(EV-0290)",
+     "examples": [
+      "FOBA 레이저 마킹(FOBA)",
+      "레이저 마커(Keyence)"
+     ],
+     "search_en": "UDI laser marking surgical instruments FOBA Keyence"
+    },
+    {
+     "name": "오토클레이브 내열 UHF 태그",
+     "name_en": "autoclavable UHF tag",
+     "what": "134°C 600회+ 등 멸균 견딤 표기(EV-0284, EV-0734)",
+     "looks": "기구·트레이에 붙이는 소형 PCB 태그(10×3.5×1mm 예, EV-0733)",
+     "examples": [
+      "MICRO Medical(Xerafy)",
+      "수술기구용 RFID 태그(Murata)"
+     ],
+     "search_en": "autoclavable RFID tag surgical instrument Xerafy Murata"
+    },
+    {
+     "name": "멸균 라벨형 UHF 태그",
+     "name_en": "sterilization-proof RFID label",
+     "what": "121°C 20분 증기·EtO 견딤 표기(EV-0731)",
+     "looks": "안테나 12×22~15×30mm 라벨형(EV-0731)",
+     "examples": [
+      "AD Steri(Avery Dennison)"
+     ],
+     "search_en": "RFID label sterilization Avery Dennison AD Steri"
+    },
+    {
+     "name": "인몰드(IML) RFID 라벨",
+     "name_en": "in-mold RFID label",
+     "what": "사출 때 용기에 융착해 영구 식별(EV-1964, EV-1965)",
+     "looks": "용기·트레이 벽에 융착된 라벨, 안테나 41×12mm 등(EV-1965)",
+     "examples": [
+      "inotec 인몰드 라벨(inotec)",
+      "AD Anchor U9 IML(Avery Dennison)"
+     ],
+     "search_en": "in-mold RFID label reusable plastic tray inotec Avery Dennison"
+    },
+    {
+     "name": "재사용 크레이트 부착 태그",
+     "name_en": "RFID tag on reusable crate",
+     "what": "같은 EPC 태그 2개로 크레이트 추적(EV-1963)",
+     "looks": "크레이트 바닥 양쪽에 같은 EPC 태그 2개(EV-1963)",
+     "examples": [
+      "Avery Dennison 태그+Impinj 리더(Reynolds 사례)"
+     ],
+     "search_en": "reusable crate RFID tracking Impinj"
+    },
+    {
+     "name": "기존 2D 코드 판독 사용 횟수",
+     "name_en": "reading OEM 2D code for use count",
+     "what": "로봇 팔 2D 코드를 읽어 사용 횟수 집계(EV-0291 원문)",
+     "looks": "제조사가 이미 새긴 2D 매트릭스 코드(EV-0291)",
+     "examples": [
+      "CensiTrac(Censis)"
+     ],
+     "search_en": "Censis CensiTrac da Vinci 2D code"
+    }
+   ],
+   "products": [
+    {
+     "name": "MICRO Medical RFID 태그",
+     "maker": "Xerafy",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.atlasrfidstore.com/xerafy-micro-medical-rfid-tag-nxp-ucode-9/",
+     "url_note": "원문 대조 '열리지 않음' 주소(다른 주소 없음)",
+     "src": "EV-0284"
+    },
+    {
+     "name": "ROSWELL Autoclavable RFID 태그",
+     "maker": "Xerafy",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.atlasrfidstore.com/xerafy-roswell-autoclavable-rfid-tag-higgs-9/",
+     "url_note": "원문 대조 '열리지 않음' 주소(다른 주소 없음)",
+     "src": "EV-0732"
+    },
+    {
+     "name": "AD Steri UHF 라벨",
+     "maker": "Avery Dennison Smartrac",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://rfid.averydennison.com/en/home/product-finder/steri.html",
+     "url_note": "",
+     "src": "EV-0731"
+    },
+    {
+     "name": "수술기구용 소형 RFID 태그",
+     "maker": "Murata",
+     "country": "JP",
+     "field": "병원",
+     "url": "https://solution.murata.com/en-eu/service/rfid-solution/solution/case-study/surgical-instruments",
+     "url_note": "",
+     "src": "EV-0735"
+    },
+    {
+     "name": "오토클레이브 표기 PCB UHF 태그",
+     "maker": "SID GLOBAL SDN. BHD.",
+     "country": "MY",
+     "field": "병원",
+     "url": "https://www.alibaba.co.uk/product-detail/Autoclavable-RFID-tag-For-Medical-Device_50037867943.html",
+     "url_note": "",
+     "src": "EV-0733"
+    },
+    {
+     "name": "레이저 마커(수술기구 2D 코드)",
+     "maker": "KEYENCE",
+     "country": "JP",
+     "field": "병원",
+     "url": "https://www.keyence.com/products/marker/laser-marker/resources/laser-marking-resources/the-best-systems-for-precisely-laser-marking-surgical-instruments.jsp",
+     "url_note": "",
+     "src": "EV-0290"
+    },
+    {
+     "name": "UDI 레이저 마킹",
+     "maker": "FOBA Laser Marking",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.laserfocusworld.com/industrial-laser-solutions/article/14215954/tests-on-surgical-instruments-demonstrate-udi-laser-marking-durability",
+     "url_note": "제품 페이지 없음, 시험 기사",
+     "src": "P-264"
+    },
+    {
+     "name": "RFID 인몰드 라벨",
+     "maker": "inotec",
+     "country": "DE",
+     "field": "병원 밖",
+     "url": "https://reusables.org/wp-content/uploads/2026/02/inotec-group.pdf",
+     "url_note": "",
+     "src": "EV-1964"
+    },
+    {
+     "name": "AD Anchor·Line·Spiral U9 IML",
+     "maker": "Avery Dennison",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://www.packagingeurope.com/rfid-enabled-in-mold-labels-from-avery-dennison-track-reusable-plastic-packs/",
+     "url_note": "기사",
+     "src": "EV-1965"
+    },
+    {
+     "name": "X-Tracking 멸균 트레이 추적",
+     "maker": "Lyngsoe Systems",
+     "country": "DK",
+     "field": "병원",
+     "url": "https://lyngsoesystems.com/logistics/hospitals/sterile-goods-tracking",
+     "url_note": "",
+     "src": "P-1230"
+    }
+   ],
+   "videos": [],
+   "search_en": "autoclavable RFID tag surgical tray tracking Xerafy laser marking UDI",
+   "evidence": [
+    "EV-0283",
+    "EV-0284",
+    "EV-0285",
+    "EV-0286",
+    "EV-0287",
+    "EV-0288",
+    "EV-0289",
+    "EV-0290",
+    "EV-0291",
+    "EV-0730",
+    "EV-0731",
+    "EV-0732",
+    "EV-0733",
+    "EV-0734",
+    "EV-0735",
+    "EV-0736",
+    "EV-0737",
+    "EV-1963",
+    "EV-1964",
+    "EV-1965",
+    "EV-1966",
+    "EV-0251"
+   ],
+   "flags": [
+    "EV-0290 일부 다름: 원문에 '반복 오토클레이브 후에도 스테인리스·티타늄에서 안 바램' 문장 없음(어닐링 마크가 까다로운 시험 사이클을 견딘다고만 적음), Trotec 내용 없음 → 원문 값만 사용",
+    "EV-0291 일부 다름: 대상은 da Vinci 기구가 아니라 로봇 팔, 코드는 2D 매트릭스 → 메모 값 사용",
+    "EV-0283·EV-0284·EV-0288·EV-0732·EV-0734 열리지 않음(판매처·사이트 차단, 검색 요약 값)",
+    "EV-0251 일부 다름: '고정형 안테나·휴대용 리더' 표현 없음(원문 '중앙공급실 여러 곳에 설치된 RFID 장비') → 메모 값 사용"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-J01",
+   "class": "J 용기·트레이·수납 표준",
+   "name": "ISO 모듈 용기",
+   "name_en": "ISO modular basket/tray",
+   "what": "ISO 600×400 모듈 캐비닛·카트·랙에 끼우는 바스켓·트레이·서랍 용기",
+   "looks": "600×400mm, 높이 50·100·200mm PC·ABS 바스켓·트레이, 스테인리스 와이어 바스켓",
+   "how": "ISO 3394 600×400 기본 모듈과 분할 치수(300·200·150×400)에 맞춰 같은 틀에 끼움",
+   "flow": [
+    "보관",
+    "키팅·피킹",
+    "운반"
+   ],
+   "scale": "바스켓 1개 단위 온라인 구매(EV-0129); ISO 600×400 캐비닛·카트·랙 필요(EV-0131)",
+   "size": "600×400mm(분할 300·200·150×400), 높이 50/100/200mm; PC 600×400×100 자중 0.9kg, ABS 약 1.2kg(EV-0127, EV-1860, EV-0130)",
+   "capacity": "PC 바스켓 하중 35kg(EV-1860); ABS 트레이 시스템 최대 60kg(EV-0128); ABS 바스켓 25kg(EV-1861)",
+   "price": "LISTA PC 600×400×50mm 29.40 CHF(VAT 포함, 2026-12-08 원문 대조, EV-0129); Hammerlit 맞춤 빈 가격 문의(EV-0132)",
+   "price_type": "구매",
+   "hospital": "중앙 약국→병동·침상 약품·의료기기 보관·운반(회사 설명, EV-1861), 약품 바스켓(EV-0147), CSSD 바스켓(EV-0131)",
+   "other": "ISO 모듈 바스켓 자체의 병원 밖 사례 자료 없음(같은 600×400 계열 KLT는 제조, EV-1270)",
+   "korea": "국내 판매처 자료 없음(한국어 검색 미발견, EV-1861)",
+   "cases": {
+    "hospital": 0,
+    "other": 0,
+    "examples": []
+   },
+   "watch": "제조사마다 사용 온도 표기 다름(-40~120°C, -20~95°C, EV-1860, EV-1861); ISO 3394는 포장 치수 표준으로 의료 전용 아님(EV-0127)",
+   "variants": [
+    {
+     "name": "PC 바스켓",
+     "name_en": "polycarbonate ISO basket",
+     "what": "-40~120°C, 저온·고온 세척 표기(EV-1860)",
+     "looks": "폴리카보네이트 600×400×100mm·0.9kg, 서랍 스토퍼 일체(EV-1860)",
+     "examples": [
+      "ISO 모듈 바스켓 78.001.000(LISTA)",
+      "PC ISO 빈 M1611H(Hammerlit)"
+     ],
+     "search_en": "ISO modular basket polycarbonate 600x400 LISTA"
+    },
+    {
+     "name": "ABS 바스켓·트레이",
+     "name_en": "ABS ISO basket/tray",
+     "what": "병원 약품·의료기기 보관·운반(EV-1861)",
+     "looks": "ABS 600×400×100mm 약 1.2kg 연청색(EV-0130), 청색 ABS(EV-1861)",
+     "examples": [
+      "46005(ZARGES)",
+      "56209(Mdose)",
+      "ISO6040 트레이(Topmodul)"
+     ],
+     "search_en": "ISO 6040 ABS basket hospital ZARGES Topmodul"
+    },
+    {
+     "name": "CSSD 칸막이 바스켓",
+     "name_en": "CSSD basket with dividers",
+     "what": "멸균공급 기구용 바스켓(EV-0131)",
+     "looks": "의료용 ABS 600×400×200mm, 탈착식 칸막이(EV-0131)",
+     "examples": [
+      "E16B(Fangge Medical)"
+     ],
+     "search_en": "CSSD basket ISO 600x400 dividers Fangge"
+    },
+    {
+     "name": "스테인리스 와이어 바스켓",
+     "name_en": "stainless wire basket",
+     "what": "ISO 모듈 와이어 바스켓(EV-0128)",
+     "looks": "스테인리스 와이어(치수 자료 없음)(EV-0128)",
+     "examples": [
+      "와이어 바스켓(Topmodul)"
+     ],
+     "search_en": "ISO modular stainless wire basket hospital"
+    }
+   ],
+   "products": [
+    {
+     "name": "PC ISO 모듈 바스켓 600×400×50",
+     "maker": "LISTA",
+     "country": "CH",
+     "field": "공통",
+     "url": "https://shop-ch.lista.com/en/ISO-modular-basket-WxDxH-600x400x50mm-closed-at-the-sides-closed-at-the-bottom-35kg-polycarbonate-2489954.html",
+     "url_note": "",
+     "src": "EV-0129"
+    },
+    {
+     "name": "ABS 모듈 바스켓 46005",
+     "maker": "ZARGES",
+     "country": "DE",
+     "field": "병원",
+     "url": "https://www.zarges.com/en/products/medical/modular-system",
+     "url_note": "",
+     "src": "P-140"
+    },
+    {
+     "name": "ISO6040 PC·ABS 트레이·바스켓",
+     "maker": "Topmodul(Tongde Medical Technology)",
+     "country": "CN",
+     "field": "병원",
+     "url": "https://www.medicalexpo.com/prod/tongde-medical-technology-ganzhou-co-ltd/product-4580602-1130751.html",
+     "url_note": "원문 대조 '열리지 않음' 주소(다른 주소 없음)",
+     "src": "EV-1861"
+    },
+    {
+     "name": "CSSD 바스켓 E16B",
+     "maker": "Fangge Medical",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.medicalexpo.com/prod/fangge-medical/product-124997-2803063.html",
+     "url_note": "원문 대조 '열리지 않음' 주소(다른 주소 없음)",
+     "src": "EV-0131"
+    },
+    {
+     "name": "ABS 바스켓 56209",
+     "maker": "Mdose",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.medicalexpo.com/prod/mdose/product-301001-1180300.html",
+     "url_note": "",
+     "src": "P-152"
+    },
+    {
+     "name": "PC ISO 빈 M1611H",
+     "maker": "Hammerlit",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.medicalexpo.com/prod/hammerlit/product-68679-851105.html",
+     "url_note": "원문 대조 '열리지 않음' 주소(다른 주소 없음)",
+     "src": "EV-0132"
+    },
+    {
+     "name": "약품 바스켓·ISO 운반 트롤리",
+     "maker": "Belintra",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://healthmanagement.org/products/view/transport-trolley-with-basket-open-structure-18005-belintra",
+     "url_note": "",
+     "src": "P-148"
+    },
+    {
+     "name": "ISO 400×600 모듈 바스켓·트레이(ScanMo)",
+     "maker": "ScanModul",
+     "country": "DK",
+     "field": "병원",
+     "url": "https://medicalexpo.com/soc/scanmodul-104122.html",
+     "url_note": "",
+     "src": "P-139"
+    }
+   ],
+   "videos": [],
+   "search_en": "ISO 600x400 modular basket hospital LISTA ZARGES Topmodul",
+   "evidence": [
+    "EV-0127",
+    "EV-0128",
+    "EV-0129",
+    "EV-0130",
+    "EV-0131",
+    "EV-0132",
+    "EV-0147",
+    "EV-1860",
+    "EV-1861",
+    "EV-1270"
+   ],
+   "flags": [
+    "EV-0129 일부 다름: 가격이 71.35 CHF가 아니라 29.40 CHF(VAT 포함, 2026-12-08 조회) → 원문 값 사용(카드 값 미사용)",
+    "EV-0127·0128·0130·0131·0132·0147·1861 열리지 않음(검색 요약 값)"
+   ],
+   "data_level": "보통"
+  },
+  {
+   "id": "TE-J02",
+   "class": "J 용기·트레이·수납 표준",
+   "name": "유로박스·KLT 토트",
+   "name_en": "Euro container / VDA KLT tote",
+   "what": "VDA 4500 소형 적재 용기(KLT)와 600×400 계열 유로박스 표준 토트",
+   "looks": "PP 상자 600×400×147.5/213/280mm, 위 상자 발이 아래 테두리에 15mm 겹쳐 쌓임",
+   "how": "1,200×800 팔레트를 나누는 치수로 쌓고, 바닥 구조로 R-KLT·RL-KLT(배수 구멍)·ESD형 구분",
+   "flow": [
+    "보관",
+    "운반",
+    "반송·회수"
+   ],
+   "scale": "유로박스 4개 1팩·최소 순액 500유로(EV-1299); RL-KLT 최소 1,000개(EV-1272)",
+   "size": "외곽 600×400×147.5(내 544×359×129.5)~600×400×280mm, 300×200·400×300 계열; 자중 1.8kg(EV-1271, EV-1272)",
+   "capacity": "RL-KLT 6147 25.2L(EV-1272); 유로박스 600×400×145 26L·최대 20kg(EV-1299); 팔레트당 6147 64개·3147 256개(EV-1271)",
+   "price": "Utz RL-KLT 17.45 CHF/개(VAT 별도, 최소 1,000개, 2026-12, EV-1272); kaiserkraft 18.48 EUR/개(VAT 별도, 2026-12, EV-1299); RS Korea 65L 덮개 용기 49,725원(검색 요약, EV-1300)",
+   "price_type": "구매",
+   "hospital": "약제부 로봇 병동 보충 박스 출구 4개·하루 약 10박스(CA-504), 청결품·불결품 부서별 반송(EV-1869); KLT 규격 명시 병원 사례 없음",
+   "other": "자동차 산업 풀링 표준 용기(EV-1271), 전자 부품 ESD 상자(EV-1300)",
+   "korea": "RS Korea에서 600×400 유로 컨테이너·ESD 상자 판매(검색 요약, EV-1300); 국내 KLT 전문 공급사 단가 자료 없음",
+   "cases": {
+    "hospital": 1,
+    "other": 0,
+    "examples": [
+     "CA-504"
+    ]
+   },
+   "watch": "공칭과 실치수 차이(600×400→594×396, EV-1270); 공급사별 내치수 표기 차이(129.5 vs 144mm, EV-1271, EV-1272); 병원 자료는 박스 규격 미기재(EV-1868, EV-1869)",
+   "variants": [
+    {
+     "name": "RL-KLT",
+     "name_en": "RL-KLT smooth-base",
+     "what": "매끈한 바닥·배수 구멍, 세척 쉬움 주장(EV-1271)",
+     "looks": "막힌 벽·매끈한 바닥에 배수 구멍, 신호청색(EV-1272)",
+     "examples": [
+      "RL-KLT 6147(Georg Utz)",
+      "RL-KLT(DE-PACK)"
+     ],
+     "search_en": "RL-KLT VDA small load carrier Utz DE-PACK"
+    },
+    {
+     "name": "R-KLT",
+     "name_en": "R-KLT composite base",
+     "what": "바닥이 복합 구조인 KLT(EV-1271)",
+     "looks": "복합(Verbund) 바닥 PP 상자(EV-1271)",
+     "examples": [
+      "R-KLT(DE-PACK)"
+     ],
+     "search_en": "R-KLT VDA 4500 container"
+    },
+    {
+     "name": "ESD 상자",
+     "name_en": "ESD container",
+     "what": "전도성 PP 전자 부품 상자(EV-1271, EV-1300)",
+     "looks": "전도성 PP 600×400×100mm 등(EV-1300)",
+     "examples": [
+      "ESD KLT(DE-PACK)",
+      "ESD 상자(EUROSTAT)"
+     ],
+     "search_en": "ESD euro container conductive PP"
+    },
+    {
+     "name": "일반 유로박스",
+     "name_en": "standard Euro box",
+     "what": "막힌 벽·바닥 적층 상자(EV-1299)",
+     "looks": "600×400×145mm PP, 내치수 558×358×142mm(EV-1299)",
+     "examples": [
+      "유로박스 848671 10(kaiserkraft)"
+     ],
+     "search_en": "euro stacking container 600x400 kaiserkraft"
+    }
+   ],
+   "products": [
+    {
+     "name": "RL-KLT 6147",
+     "maker": "Georg Utz AG",
+     "country": "CH",
+     "field": "병원 밖",
+     "url": "https://utzgroup.ch/small-load-carrier-rl-klt-600-400-147-mm-21281707",
+     "url_note": "",
+     "src": "EV-1272"
+    },
+    {
+     "name": "R-KLT·RL-KLT·ESD KLT",
+     "maker": "DE-PACK",
+     "country": "DE",
+     "field": "병원 밖",
+     "url": "https://de-pack.de/sites/default/files/2019-11/de-pack-kleinladungstraeger-klt.pdf",
+     "url_note": "",
+     "src": "EV-1271"
+    },
+    {
+     "name": "유로박스 600×400×145",
+     "maker": "kaiserkraft",
+     "country": "DE",
+     "field": "공통",
+     "url": "https://www.export.kaiserkraft.com/containers-for-storage/stacking-containers-and-boxes/euro-box-pallet/lxwxh-600-x-400-x-145-mm/p/M31950554",
+     "url_note": "",
+     "src": "EV-1299"
+    },
+    {
+     "name": "RS PRO 65L 부착 덮개 용기",
+     "maker": "RS Components Korea(유통)",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://kr.rs-online.com/web/p/storage-boxes/1783352",
+     "url_note": "원문 대조 '열리지 않음' 주소(다른 주소 없음)",
+     "src": "EV-1300"
+    },
+    {
+     "name": "EUROSTAT ESD 상자 600×400×100",
+     "maker": "EUROSTAT(RS Korea 유통)",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://kr.rs-online.com/web/p/storage-boxes/1783352",
+     "url_note": "원문 대조 '열리지 않음' 주소(다른 주소 없음)",
+     "src": "EV-1300"
+    }
+   ],
+   "videos": [],
+   "search_en": "VDA KLT euro container 600x400 Utz RL-KLT kaiserkraft",
+   "evidence": [
+    "EV-1270",
+    "EV-1271",
+    "EV-1272",
+    "EV-1299",
+    "EV-1300",
+    "EV-1868",
+    "EV-1869"
+   ],
+   "flags": [
+    "EV-1300 열리지 않음(국내 가격은 검색 요약)"
+   ],
+   "data_level": "보통"
+  },
+  {
+   "id": "TE-J03",
+   "class": "J 용기·트레이·수납 표준",
+   "name": "의료용 트레이 재질",
+   "name_en": "medical tray materials",
+   "what": "시술·기구 세트를 담아 세척·멸균·운반하는 트레이·멸균 컨테이너 재질별 형태",
+   "looks": "스테인리스 300×200×30mm 드레싱 트레이, PP 320×260×70mm~, 멸균 컨테이너 580×280mm",
+   "how": "재질별 반복 증기멸균 내성: PP·PA·PC 100회 미만, PSU 500회 미만, PPSU·PEEK 1,000회+",
+   "flow": [
+    "키팅·피킹",
+    "위생·환경",
+    "운반"
+   ],
+   "scale": "트레이 1개 단위 구매(UNFPA 1개 평균가 EV-0727, 일본 쇼핑몰 낱개 EV-0725)",
+   "size": "멸균 컨테이너 1/1 580×280(높이 100~260)·3/4 465×280·1/2 285×280mm(EV-0724); 스테인리스 300×200×30mm(EV-0727); PP 320×260×70~540×435×130mm(EV-0726)",
+   "capacity": "자료 없음",
+   "price": "스테인리스 드레싱 트레이 $9.14~11.75(EV-0727); UNICEF 트레이 $5.73~9.47(페이지 바뀜, EV-0728); WPI 스테인리스 $152·폴리머 $60(EV-0723); PP 트레이 ¥2,090(세포함, EV-0725)",
+   "price_type": "구매",
+   "hospital": "PPSU 수술기구 트레이(EV-0722), 처치실 SUS304 트레이(EV-0729), 일회용 시술 트레이 성형(EV-0292), 조달 스테인리스 트레이(EV-0727)",
+   "other": "급식 스테인리스·멜라민·PC·PP 식판(EV-1862), 업소용 PBT 식기(EV-1863), 실험실 PP 트레이(EV-0725)",
+   "korea": "국내 판매업체 블로그의 병원 쟁반·급식 그릇 재질 비교(EV-0729, EV-1862); 국내 제조사 자료 없음",
+   "cases": {
+    "hospital": 0,
+    "other": 0,
+    "examples": []
+   },
+   "watch": "양극산화 알루미늄 고pH 세정 퇴색(EV-0719, EV-0722); PP·PC 반복 증기멸균 100회 미만(EV-0720); 저가 SUS201 소독약 부식(EV-0729)",
+   "variants": [
+    {
+     "name": "스테인리스 트레이",
+     "name_en": "stainless steel tray",
+     "what": "121°C 오토클레이브 가능 재사용 트레이(EV-0727)",
+     "looks": "오스테나이트계 0.8mm 이상, 300×200×30mm, 뚜껑형도 있음(EV-0727, EV-0728)",
+     "examples": [
+      "드레싱 트레이 ITM-1000566(UNFPA 조달)",
+      "WP-4372(WPI)"
+     ],
+     "search_en": "stainless steel instrument tray autoclavable"
+    },
+    {
+     "name": "PP 범용 트레이",
+     "name_en": "polypropylene tray",
+     "what": "최고 135°C, 오토클레이브 가능 표기(EV-0726)",
+     "looks": "PP 320×260×70mm~540×435×130mm(EV-0726)",
+     "examples": [
+      "PP 범용 트레이(TARSONS)",
+      "汎用トレー PP(Kaunet)"
+     ],
+     "search_en": "polypropylene tray autoclavable laboratory"
+    },
+    {
+     "name": "PPSU 수술기구 트레이",
+     "name_en": "PPSU surgical tray",
+     "what": "증기멸균 1,000회+ 견딤 표기 소재(EV-0720)",
+     "looks": "PPSU 성형 트레이, 소재 8색(EV-0719)",
+     "examples": [
+      "PPSU 트레이(Legacy Medical Solutions)",
+      "TECASON P MT(Ensinger)"
+     ],
+     "search_en": "PPSU surgical instrument tray Radel"
+    },
+    {
+     "name": "멸균 컨테이너",
+     "name_en": "sterilization container",
+     "what": "기구 세트를 담아 멸균·보관하는 용기(EV-0724)",
+     "looks": "1/1 외경 580×280mm·높이 100~260mm 등 3규격, 식별 라벨 부속(EV-0724)",
+     "examples": [
+      "멸균 컨테이너 1/1·3/4·1/2(SBH Surgical)"
+     ],
+     "search_en": "rigid sterilization container SBH"
+    },
+    {
+     "name": "일회용 시술 트레이",
+     "name_en": "disposable procedure tray",
+     "what": "열성형·사출 포장용 시술 트레이(EV-0292)",
+     "looks": "열성형·사출 성형 포장 트레이(EV-0292)",
+     "examples": [
+      "시술 트레이(Brentwood Industries)"
+     ],
+     "search_en": "medical procedure tray thermoformed packaging"
+    },
+    {
+     "name": "급식 식판·식기(병원 밖 참고)",
+     "name_en": "foodservice tray/tableware",
+     "what": "세척·내열 문제를 같이 가진 급식 용기(EV-1862)",
+     "looks": "스테인리스 304 식판, PBT·멜라민·PC 식기(EV-1862, EV-1863)",
+     "examples": [
+      "PBT 식기(LUSINI)"
+     ],
+     "search_en": "stainless steel food tray PBT tableware"
+    }
+   ],
+   "products": [
+    {
+     "name": "스테인리스 드레싱 트레이 30×20×3cm",
+     "maker": "UNFPA 조달 카탈로그",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://globalsupply.unfpa.org/products/tray-dressing-stainless-steel-30-x-20-x-3cm-1000566.html",
+     "url_note": "",
+     "src": "EV-0727"
+    },
+    {
+     "name": "스테인리스 기구 트레이(뚜껑)",
+     "maker": "UNICEF 공급 카탈로그",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://supply.unicef.org/s0278000.html",
+     "url_note": "원문 대조 '페이지 바뀜·삭제' 주소(다른 주소 없음)",
+     "src": "EV-0728"
+    },
+    {
+     "name": "WP-4372 스테인리스 멸균 트레이",
+     "maker": "World Precision Instruments",
+     "country": "US",
+     "field": "병원",
+     "url": "https://www.wpiinc.com/blog/post/sterilization-trays-ss-or-plastic",
+     "url_note": "",
+     "src": "EV-0723"
+    },
+    {
+     "name": "PPSU 수술기구 트레이",
+     "maker": "Legacy Medical Solutions",
+     "country": "US",
+     "field": "병원",
+     "url": "https://www.todaysmedicaldevelopments.com/news/solvay-legacy-medical-surgical-instrument-tray-020919/",
+     "url_note": "원문 대조 '열리지 않음' 주소(다른 주소 없음)",
+     "src": "EV-0722"
+    },
+    {
+     "name": "TECAPRO MT·TECASON P MT 트레이 소재",
+     "maker": "Ensinger",
+     "country": "DE",
+     "field": "병원",
+     "url": "https://www.ensingerplastics.com/en/medical/applications/surgical-caddies-trays",
+     "url_note": "",
+     "src": "EV-0719"
+    },
+    {
+     "name": "멸균 컨테이너 1/1·3/4·1/2",
+     "maker": "SBH Surgical",
+     "country": "US",
+     "field": "병원",
+     "url": "https://sbhsurgical.com/wp-content/uploads/2022/02/SBH-Sterilization-Containers-2021_web-1.pdf",
+     "url_note": "",
+     "src": "EV-0724"
+    },
+    {
+     "name": "汎用トレー PP 320×260×70",
+     "maker": "Kaunet(유통)",
+     "country": "JP",
+     "field": "공통",
+     "url": "https://www.kaunet.com/kaunet/goods/35464921/",
+     "url_note": "",
+     "src": "EV-0725"
+    },
+    {
+     "name": "시술 트레이 성형",
+     "maker": "Brentwood Industries",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.brentwoodindustries.com/products/medical/medical-packaging/procedure-trays",
+     "url_note": "",
+     "src": "EV-0292"
+    },
+    {
+     "name": "업소용 PBT 식기",
+     "maker": "LUSINI",
+     "country": "DE",
+     "field": "병원 밖",
+     "url": "https://www.lusini.com/en/pdp/127630",
+     "url_note": "원문 대조 '열리지 않음' 주소(다른 주소 없음)",
+     "src": "EV-1863"
+    },
+    {
+     "name": "의료용 케이스·트레이(캐디) 위탁 제조",
+     "maker": "Arcamed",
+     "country": "US",
+     "field": "병원",
+     "url": "https://engineering.purdue.edu/IE/corporatepartners/Spring_24_Capstone_Posters/Poster_Team_05.pdf",
+     "url_note": "학생 포스터",
+     "src": "P-1534"
+    }
+   ],
+   "videos": [],
+   "search_en": "surgical instrument tray stainless PPSU sterilization container",
+   "evidence": [
+    "EV-0292",
+    "EV-0719",
+    "EV-0720",
+    "EV-0721",
+    "EV-0722",
+    "EV-0723",
+    "EV-0724",
+    "EV-0725",
+    "EV-0726",
+    "EV-0727",
+    "EV-0728",
+    "EV-0729",
+    "EV-1862",
+    "EV-1863"
+   ],
+   "flags": [
+    "EV-0722·EV-0726·EV-1863 열리지 않음(검색 요약 값)",
+    "EV-0728 페이지 바뀜·삭제(UNICEF 수치 확인 못 함)",
+    "EV-0723 폴리머 내열 약 74°C 서술은 EV-0725·EV-0726 PP 135°C 표기와 어긋남"
+   ],
+   "data_level": "보통"
+  },
+  {
+   "id": "TE-J04",
+   "class": "J 용기·트레이·수납 표준",
+   "name": "뚜껑·봉인 제품",
+   "name_en": "lids and tamper-evident seals",
+   "what": "트레이·토트·카트용 뚜껑, 번호 실, 탬퍼 라벨·백 등 개봉 흔적 표시 제품",
+   "looks": "약 2인치 노란 플라스틱 번호 실(7자리), VOID 라벨, 풀타이트·와이어 실, 40×40mm 스티커",
+   "how": "서랍 앞 잠금바를 일회용 번호 실로 닫고, 당기면 끊어져 열리며 끊긴 실이 개봉 흔적(EV-1803)",
+   "flow": [
+    "보관",
+    "운반",
+    "수취·전달"
+   ],
+   "scale": "실 100개 팩(EV-1803), 스티커 1,000매(EV-1807) 단위",
+   "size": "번호 실 약 2인치·7자리(EV-1803); 배달 스티커 40×40mm(EV-1807); 뚜껑 기구 트레이 225×125×50·310×195×60mm(EV-0728); 의료폐기물 합성수지 용기 두께 0.6mm 이상·봉투 0.03mm 이상(EV-0976)",
+   "capacity": "잠금 운반 상자(Systainer3) 적재 20kg(EV-1349); 의료폐기물 합성수지 용기 관통시험 1.5kgf 이상(EV-0976); 봉인 제품 용량 자료 없음",
+   "price": "배달 안심 스티커 1,000매 12,000원(2026-12, EV-1807); 뚜껑 기구 트레이 $5.73·$9.40(페이지 바뀜, EV-0728); 의료용 번호 실 가격 자료 없음",
+   "price_type": "구매",
+   "hospital": "응급카트 번호 실·점검표 기록(CA-491), 크래시카트·수술 키트·약품 캐비닛 실 봉인, 토트 풀타이트 실(EV-1805); 로봇 운반 상자 뚜껑 열림 감지·리니어 액추에이터 잠금(EV-1349), 마약류 토트·준비 키트·의료폐기물 탬퍼 라벨·실(EV-1802)",
+   "other": "진단 키트 잠긴 토트·임상시험 일련번호(EV-1805), 배달 포장 안심 스티커(EV-1807)",
+   "korea": "팩스토리 배달 안심 스티커(EV-1807); 의료폐기물 합성수지 용기는 겉뚜껑을 닫으면 양손으로 열 수 없어야 함(폐기물관리법 시행규칙 별표 8의3, EV-0976); 의료용 봉인 국내 제품 자료 없음",
+   "cases": {
+    "hospital": 1,
+    "other": 0,
+    "examples": [
+     "CA-491"
+    ]
+   },
+   "watch": "변조된 카트, 자물쇠·두꺼운 테이프 사용이 안전사고 요인으로 언급(EV-1803); 실 번호를 점검 기록과 대조해야 개봉 확인(EV-1803); 실은 잠금장치가 아니고 내용물·진품·무균을 확인해주지 않음(EV-1802)",
+   "variants": [
+    {
+     "name": "브레이크어웨이 번호 실",
+     "name_en": "breakaway numbered seal",
+     "what": "당기면 끊어지는 일회용 번호 실(EV-1803)",
+     "looks": "약 2인치 노란 플라스틱, 7자리 번호(EV-1803)",
+     "examples": [
+      "BASEALS-100(Harloff)",
+      "브레이크어웨이 실 2970014458(AliMed)"
+     ],
+     "search_en": "crash cart breakaway numbered seal Harloff"
+    },
+    {
+     "name": "탬퍼 라벨·보안 백",
+     "name_en": "tamper-evident label/bag",
+     "what": "떼면 흔적이 남는 라벨·테이프·백(P-1530, EV-1805)",
+     "looks": "VOID·번호 라벨, 보안 테이프, 종이 백(P-1530)",
+     "examples": [
+      "VOID 라벨·SealSafe 백(TamperTech)"
+     ],
+     "search_en": "tamper evident VOID label hospital TamperTech"
+    },
+    {
+     "name": "풀타이트·와이어·패드락 실",
+     "name_en": "pull-tight/wire/padlock seal",
+     "what": "토트·카톤 운송 중 간섭 표시(EV-1805)",
+     "looks": "플라스틱 풀타이트 실, 와이어·패드락·바코드 실(EV-1805)",
+     "examples": [
+      "풀타이트·바코드 실(AC&M)"
+     ],
+     "search_en": "pull tight seal tote tamper evident"
+    },
+    {
+     "name": "뚜껑 있는 트레이·토트",
+     "name_en": "lidded tray/tote",
+     "what": "덮개로 내용물 보호, 실로 잠금(EV-0728, EV-1318)",
+     "looks": "스테인리스 뚜껑 트레이 225×125×50mm 등, 미끄럼 덮개 토트(EV-0728, EV-1318)",
+     "examples": [
+      "뚜껑 기구 트레이(UNICEF 조달)",
+      "토트 덮개(Health Care Logistics)"
+     ],
+     "search_en": "lidded instrument tray pharmacy tote lid"
+    },
+    {
+     "name": "배달 안심 스티커",
+     "name_en": "delivery tamper sticker",
+     "what": "배달 포장 개봉 방지 스티커(EV-1807)",
+     "looks": "40×40mm 스티커, 1,000매 단위(EV-1807)",
+     "examples": [
+      "안심배달 스티커(팩스토리)"
+     ],
+     "search_en": "food delivery tamper evident sticker"
+    },
+    {
+     "name": "뚜껑 열림 감지·잠금 상자",
+     "name_en": "sensing and locking box",
+     "what": "뚜껑 열림 감지·전동 잠금 운반 상자(EV-1349)",
+     "looks": "상용 용기(Systainer3)에 포토다이오드·리니어 액추에이터 잠금(EV-1349)",
+     "examples": [
+      "SmartBox(HOSBOT, Systainer3 외함)"
+     ],
+     "search_en": "locking smart box lid sensor hospital robot Systainer"
+    }
+   ],
+   "products": [
+    {
+     "name": "BASEALS-100 번호 실·MPA3030B07 카트",
+     "maker": "Harloff",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://casrai.org/guides/crash-cart-lock",
+     "url_note": "가이드 페이지(제품 페이지 없음)",
+     "src": "EV-1803"
+    },
+    {
+     "name": "브레이크어웨이 실 100개 팩 2970014458",
+     "maker": "AliMed",
+     "country": "US",
+     "field": "병원",
+     "url": "https://casrai.org/guides/crash-cart-lock",
+     "url_note": "가이드 페이지(제품 페이지 없음)",
+     "src": "EV-1803"
+    },
+    {
+     "name": "VOID·번호 라벨, 크래시카트 실",
+     "maker": "TamperTech",
+     "country": "GB",
+     "field": "병원",
+     "url": "https://tampertech.com/industries/healthcare/",
+     "url_note": "",
+     "src": "P-1530"
+    },
+    {
+     "name": "풀타이트·패드락·바코드·와이어 실",
+     "maker": "American Casting & Manufacturing",
+     "country": "US",
+     "field": "공통",
+     "url": "https://seals.com/tamper-seals-hospitals-biomedical-research",
+     "url_note": "",
+     "src": "EV-1805"
+    },
+    {
+     "name": "Seals and Unique Security Solutions 카탈로그",
+     "maker": "Health Care Logistics",
+     "country": "US",
+     "field": "병원",
+     "url": "https://issuu.com/healthcarelogistics/docs/security_seals_e37b028fc01888",
+     "url_note": "본문 제품 정보 확인 안 됨",
+     "src": "EV-1806"
+    },
+    {
+     "name": "안심배달 스티커 40×40mm",
+     "maker": "팩스토리",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://www.foodspring.co.kr/goods/detail/608243",
+     "url_note": "",
+     "src": "EV-1807"
+    },
+    {
+     "name": "뚜껑 있는 기구 트레이",
+     "maker": "UNICEF 공급 카탈로그",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://supply.unicef.org/s0278000.html",
+     "url_note": "원문 대조 '페이지 바뀜·삭제' 주소(다른 주소 없음)",
+     "src": "EV-0728"
+    },
+    {
+     "name": "Systainer3 용기(SmartBox 외함)",
+     "maker": "Festool",
+     "country": "DE",
+     "field": "병원",
+     "url": "https://www.iris.unicampus.it/retrieve/f0124249-43e3-4091-a844-11c1871e59d3/Design_and_Performance_Evaluation_of_a_Modular_Mobile_Robot.pdf",
+     "url_note": "논문(HOSBOT 파일럿)",
+     "src": "EV-1349"
+    }
+   ],
+   "videos": [],
+   "search_en": "tamper evident seal crash cart numbered seal tote lid",
+   "evidence": [
+    "EV-1803",
+    "EV-1805",
+    "EV-1806",
+    "EV-1807",
+    "EV-0728",
+    "EV-1318",
+    "EV-0976",
+    "EV-1349",
+    "EV-1802"
+   ],
+   "flags": [
+    "EV-0728 페이지 바뀜·삭제(가격 확인 못 함)",
+    "EV-1318 열리지 않음(본문 확인 불가, 검색 요약)"
+   ],
+   "data_level": "보통"
+  },
+  {
+   "id": "TE-J05",
+   "class": "J 용기·트레이·수납 표준",
+   "name": "적층·네스팅",
+   "name_en": "stack-and-nest containers",
+   "what": "찼을 땐 쌓고 비면 겹쳐 넣어 회수·보관 부피를 줄이는 용기 구조",
+   "looks": "비대칭 측벽 토트(180° 돌리면 겹침), 경첩 분할 덮개가 달린 부착 덮개 용기(ALC)",
+   "how": "180° 회전으로 적층↔네스팅 전환, 또는 덮개를 열어 아래로 접으면 깊게 네스팅",
+   "flow": [
+    "반송·회수",
+    "보관",
+    "운반"
+   ],
+   "scale": "3개·6개 케이스 단위(EV-1317)",
+   "size": "ORBIS SN3024-15 내부 바닥 25.8×20.8in·높이 15.1in(EV-1302); AliMed 11×6×18in~19.5×15×29.5in 7종(EV-1317)",
+   "capacity": "BITO 적재 20kg(변형 최대 50kg)·적층 최대 300kg(EV-1301); ORBIS 토트당 70lb·적층 300lb·네스팅 4.5:1(EV-1302); 토트 적층·해체 장치 분당 최대 20개(EV-0275)",
+   "price": "AliMed Quantum Stack and Nest Tote $197.58~386.52(개당·케이스당 불명확, 2026-12, EV-1317)",
+   "price_type": "구매",
+   "hospital": "의료기관 구매자 대상 스택·네스트 토트 판매(EV-1317), 약제부 네스팅 토트(검색 요약, EV-1318)",
+   "other": "제조·식품 가공·유통 토트(EV-1302), 자동 창고용 리브형·이중 바닥(EV-1301), 회수 물류 빈 용기 보관(EV-1304); 분류기 투입단 빈 트레이 디스태커(특허, EV-0270)",
+   "korea": "국내 자료 없음",
+   "cases": {
+    "hospital": 0,
+    "other": 0,
+    "examples": []
+   },
+   "watch": "공간 절감률 64~81%로 공급사마다 다르고 모두 자사 주장(EV-1301, EV-1303); 같은 BITO 페이지 안 적재 하중 표기 불일치(EV-1301); 병원 토트 세척·회수 운영 자료 없음",
+   "variants": [
+    {
+     "name": "180° 회전형",
+     "name_en": "180-degree stack/nest",
+     "what": "돌려 놓으면 적층·네스팅 전환(EV-1301, EV-1304)",
+     "looks": "비대칭 형상, 빗금 측면·손잡이로 상태 구별(EV-1301)",
+     "examples": [
+      "U-Turn(BITO)",
+      "Stack-N-Nest SN3024-15(ORBIS)"
+     ],
+     "search_en": "stack and nest container BITO U-Turn ORBIS"
+    },
+    {
+     "name": "부착 덮개 용기(ALC)",
+     "name_en": "attached lid container",
+     "what": "덮개 닫으면 적층, 열어 접으면 네스팅(EV-1304)",
+     "looks": "측벽에 경첩으로 붙은 분할·맞물림 덮개(EV-1304)",
+     "examples": [
+      "Integra ALC(Schoeller Allibert)",
+      "ALC(ORBIS)"
+     ],
+     "search_en": "attached lid container ALC Schoeller Allibert"
+    },
+    {
+     "name": "토트 스태커·디스태커",
+     "name_en": "tote stacker/destacker",
+     "what": "빈 토트를 자동으로 쌓거나 한 장씩 분리(EV-0275, EV-0270)",
+     "looks": "공압·전동 구동 소형 설치면적 장치(EV-0275)",
+     "examples": [
+      "Hi-Speed Tote Stacker & De-Stacker(Huron Technology)",
+      "Tray destacker 특허(Rapistan Systems)"
+     ],
+     "search_en": "tote stacker destacker Huron Technology"
+    }
+   ],
+   "products": [
+    {
+     "name": "U-Turn 적층·네스팅 용기",
+     "maker": "BITO-Lagertechnik",
+     "country": "DE",
+     "field": "병원 밖",
+     "url": "https://www.bito.com/en-gb/solutions/new-products/stack-and-nest-container/",
+     "url_note": "",
+     "src": "EV-1301"
+    },
+    {
+     "name": "LEWISBins+ Stack-N-Nest SN3024-15",
+     "maker": "ORBIS Corporation",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://www.orbiscorporation.com/en-us/spec-sheet/11330/",
+     "url_note": "",
+     "src": "EV-1302"
+    },
+    {
+     "name": "Stack/Nest·Integra ALC",
+     "maker": "Schoeller Allibert",
+     "country": "NL",
+     "field": "공통",
+     "url": "https://schoellerallibert.com/se/products/stack-nest/",
+     "url_note": "원문 대조 '열리지 않음' 주소(다른 주소 없음)",
+     "src": "EV-1303"
+    },
+    {
+     "name": "Quantum Stack and Nest Tote",
+     "maker": "Quantum Storage Systems(AliMed 판매)",
+     "country": "US",
+     "field": "병원",
+     "url": "https://www.alimed.com/products/quantum-stack-and-nest-tote",
+     "url_note": "",
+     "src": "EV-1317"
+    },
+    {
+     "name": "Boxes, Totes, Cases 카탈로그 토트",
+     "maker": "Health Care Logistics",
+     "country": "US",
+     "field": "병원",
+     "url": "https://issuu.com/healthcarelogistics/docs/boxes_totes_cases",
+     "url_note": "원문 대조 '열리지 않음' 주소(다른 주소 없음)",
+     "src": "EV-1318"
+    },
+    {
+     "name": "적층·네스팅 용기(온라인 판매)",
+     "maker": "Boxic24",
+     "country": "DE",
+     "field": "공통",
+     "url": "https://boxic24.com/english/ratgeber/stack-nest-container",
+     "url_note": "원문 대조 '열리지 않음' 주소(다른 주소 없음)",
+     "src": "EV-1305"
+    },
+    {
+     "name": "Hi-Speed Tote Stacker & De-Stacker",
+     "maker": "Huron Technology",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://newequipment.com/home/product/55121195/72906-hi-speed-tote-stacker",
+     "url_note": "제품 소개 기사",
+     "src": "EV-0275"
+    }
+   ],
+   "videos": [],
+   "search_en": "stack and nest tote container BITO U-Turn ORBIS attached lid container",
+   "evidence": [
+    "EV-1301",
+    "EV-1302",
+    "EV-1303",
+    "EV-1304",
+    "EV-1305",
+    "EV-1317",
+    "EV-1318",
+    "EV-0275",
+    "EV-0270"
+   ],
+   "flags": [
+    "EV-1303·EV-1305·EV-1318 열리지 않음(검색 요약 값)"
+   ],
+   "data_level": "보통"
+  },
+  {
+   "id": "TE-J06",
+   "class": "J 용기·트레이·수납 표준",
+   "name": "일회용·다회용 운영",
+   "name_en": "single-use vs reusable container operation",
+   "what": "운반 용기를 한 번 쓰고 버리거나, 회수·세척해 다시 쓰는 운영 방식",
+   "looks": "접이식 재사용 택배 상자(안치수 415×280×160mm), 다회용 보냉백, 재사용 플라스틱 토트",
+   "how": "배송→문 앞·반납함에 내놓고 QR 반납 신청→수거→7~9단계 세척·검수→재공급",
+   "flow": [
+    "반송·회수",
+    "위생·환경",
+    "운반"
+   ],
+   "scale": "순환포장 300개 시범(EV-1852); 병원 토트 11,000개 운영(EV-1855)",
+   "size": "순환택배포장 안치수 415×280×160mm, PE 시트·발포폼, 접이식(EV-1852)",
+   "capacity": "서울 배달 다회용기 2024년 15개 구 128,149건 감축(EV-1849); 신선식품 주문 약 70% 프레시백, 100회 후 폐기(EV-1853); 재사용 가운 RFID로 75회 이하만 멸균(EV-1006); 수술기구 연 손실 5% 미만 추정(EV-1366)",
+   "price": "다회용 택배 상자 배송 원가 일회용 대비 +169원(3.9%, 2022, EV-1851); 순환포장 1회 8,919원(회수율 50%)·4,510원(90%), 손익분기 22~33회(2020, EV-1852); 병원 토트 $14.50/개(1990년대, EV-1855)",
+   "price_type": "혼합",
+   "hospital": "재사용 토트 JIT 배송·유통사 반환(CA-509, CA-510), 환자 소지품 재사용 통(CA-511), 재사용 주사침 용기(CA-512); 재사용 가운 수거·세탁·멸균 매일 배송(EV-1006), 한의 비위험 기구 재사용 트레이·부항컵(EV-0990), 수술기구 세트 중앙멸균부 순환(EV-1366)",
+   "other": "배달 다회용기(CA-505), 다회용 택배 상자(CA-506, CA-507), 신선식품 보냉백(CA-508); 제조 통함 13.56MHz RFID 순환 관리 약 3,000개(EV-1373)",
+   "korea": "서울시 배달 다회용기 25개 전 자치구(CA-505), 환경부 다회용 택배 시범(CA-506), 쿠팡 프레시백(CA-508); 일회용 의료기기 재사용 금지(의료법 제4조, 주사침·주사기·수액세트 등, EV-0532, EV-0531), 의료폐기물 전용용기 재사용 금지·봉투형 75% 미만 충전(EV-0971), 재사용 의료가운(스테리케어, EV-1006)",
+   "cases": {
+    "hospital": 4,
+    "other": 4,
+    "examples": [
+     "CA-509",
+     "CA-505",
+     "CA-508"
+    ]
+   },
+   "watch": "순환포장 회수율 48%·수작업 생산성 저하·개별 회수 비용(EV-1852); 프레시백 미회수 약 10%(업계 추정, EV-1853); 토트 분실·마모로 해마다 5~7% 대체(EV-1855); 통함 분실·반납 지연·고객처 체류(EV-1373); 재사용 드레이프는 치료재료 등록·수가 인정 전 사용 어려움(EV-1006)",
+   "variants": [
+    {
+     "name": "병원 재사용 토트(JIT)",
+     "name_en": "hospital reusable tote",
+     "what": "유통사가 토트로 배송하고 회수(EV-1854, EV-1855)",
+     "looks": "재사용 플라스틱 토트(규격 자료 없음)(EV-1854)",
+     "examples": [
+      "UCLA Health 재사용 토트(사례)",
+      "Kaiser Permanente 토트(사례)"
+     ],
+     "search_en": "hospital reusable tote supply distribution"
+    },
+    {
+     "name": "배달 다회용기",
+     "name_en": "reusable food delivery container",
+     "what": "QR 반납, 수거·세척 후 재공급(EV-1848, EV-1849)",
+     "looks": "뚜껑 있는 다회용 용기와 회수 가방(EV-1848)",
+     "examples": [
+      "잇그린 배달 다회용기"
+     ],
+     "search_en": "reusable food delivery container return QR"
+    },
+    {
+     "name": "접이식 순환택배포장",
+     "name_en": "foldable reusable shipping box",
+     "what": "배송망으로 회수해 재사용하는 택배 상자(EV-1852)",
+     "looks": "안치수 415×280×160mm, PE 시트·발포폼, 1회용 시건장치(EV-1852)",
+     "examples": [
+      "순환택배포장(로지스올)"
+     ],
+     "search_en": "foldable reusable parcel box"
+    },
+    {
+     "name": "다회용 보냉백",
+     "name_en": "reusable insulated bag",
+     "what": "신선식품 배송 후 회수·세척(EV-1853)",
+     "looks": "폴리에스터·알루미늄 코팅 복합 소재 가방(EV-1853)",
+     "examples": [
+      "프레시백(쿠팡)",
+      "다회용백(컬리)"
+     ],
+     "search_en": "reusable insulated delivery bag Coupang Fresh Bag"
+    },
+    {
+     "name": "재사용 주사침 용기",
+     "name_en": "reusable sharps container",
+     "what": "멸균·재조립해 다시 쓰는 주사침 용기(EV-1854)",
+     "looks": "자료 없음",
+     "examples": [
+      "재사용 주사침 용기(Stericycle)"
+     ],
+     "search_en": "reusable sharps container Stericycle"
+    },
+    {
+     "name": "RFID 횟수 관리 재사용품",
+     "name_en": "RFID-counted reusable item",
+     "what": "RFID로 사용 횟수를 세어 한도 내만 재사용(EV-1006)",
+     "looks": "RFID 단 재사용 의료가운(EV-1006)",
+     "examples": [
+      "재사용 의료가운(스테리케어)"
+     ],
+     "search_en": "reusable surgical gown RFID wash count"
+    }
+   ],
+   "products": [
+    {
+     "name": "배달 다회용기 대여·수거·세척",
+     "maker": "잇그린",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://mediahub.seoul.go.kr/archives/2002889",
+     "url_note": "공공 보도(제품 페이지 없음)",
+     "src": "EV-1848"
+    },
+    {
+     "name": "순환택배포장",
+     "maker": "로지스올",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://koreascience.kr/article/JAKO202025551105395.pdf",
+     "url_note": "논문",
+     "src": "EV-1852"
+    },
+    {
+     "name": "프레시백",
+     "maker": "쿠팡",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://www.etoday.co.kr/news/view/2471168",
+     "url_note": "기사",
+     "src": "EV-1853"
+    },
+    {
+     "name": "다회용백",
+     "maker": "컬리",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://www.etoday.co.kr/news/view/2471168",
+     "url_note": "기사",
+     "src": "EV-1853"
+    },
+    {
+     "name": "재사용 주사침 용기 프로그램",
+     "maker": "Stericycle",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.massdevice.com/news/novation-goes-green-with-reusable-packaging-healthcare",
+     "url_note": "원문 대조 '열리지 않음' 주소(다른 주소 없음)",
+     "src": "EV-1857"
+    },
+    {
+     "name": "재사용 의료가운 세탁·멸균 서비스",
+     "maker": "스테리케어",
+     "country": "KR",
+     "field": "병원",
+     "url": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1161620",
+     "url_note": "인터뷰 기사",
+     "src": "EV-1006"
+    }
+   ],
+   "videos": [],
+   "search_en": "reusable tote returnable packaging hospital reusable delivery container",
+   "evidence": [
+    "EV-1848",
+    "EV-1849",
+    "EV-1850",
+    "EV-1851",
+    "EV-1852",
+    "EV-1853",
+    "EV-1854",
+    "EV-1855",
+    "EV-1856",
+    "EV-1857",
+    "EV-1006",
+    "EV-1366",
+    "EV-0990",
+    "EV-1373",
+    "EV-0532",
+    "EV-0531",
+    "EV-0971"
+   ],
+   "flags": [
+    "EV-1855·EV-1857 열리지 않음(검색 요약 값)"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-K01",
+   "class": "K 위생·환경",
+   "name": "장비 표면 소독 내성",
+   "name_en": "disinfectant resistance of equipment surfaces",
+   "what": "로봇·장비 외장이 소독제·세척제·고압 세척에 반복 노출돼도 견디는 정도",
+   "looks": "스테인리스 워시다운 델타 로봇(IP69K), 흰색 에폭시 도장·벨로즈로 축을 감싼 SCARA",
+   "how": "재질과 소독제의 화학적 호환성에 좌우. IP69K는 고압·고온 분사 침투 보호만 다룸",
+   "flow": [
+    "위생·환경",
+    "부품·요소기술"
+   ],
+   "scale": "자료 없음",
+   "size": "식품 로봇 예: 델타 도달 1,200mm, SCARA 도달 900mm(EV-2016)",
+   "capacity": "DR-3iB/6 최대 1,500psi 세척·가반 6kg, SR-12iA/C 가반 12kg(EV-2016)",
+   "price": "자료 없음(비호환 비용: 한 병원 한 기기 410만 달러, Class II 리콜 1건 처리 2,985달러, EV-2014)",
+   "price_type": "자료 없음",
+   "hospital": "의료기기 하우징이 소독제로 균열·변색, 고장 비용 사례 인용(EV-2013, EV-2014); 응급실 투입 물류 로봇 10개 부위 중 5곳 소독 전 기준 초과, 소독 티슈 닦기로 전 부위 기준 이하(EV-1021)",
+   "other": "식품 공장 IP69K 워시다운 로봇·NSF H1 윤활(EV-2016), 육가공 강알칼리·산 세제 세척(EV-2017)",
+   "korea": "청소·소독할 수 있는 장비·표면만 설치·사용, 불가능한 장비는 구입 금지(한의의료기관 감염관리 매뉴얼 2025.5, EV-0987); 국내 제품 자료 없음",
+   "cases": {
+    "hospital": 0,
+    "other": 0,
+    "examples": []
+   },
+   "watch": "하우징 균열·크레이징·변색, 라벨 지워짐·면판 풀림·작동 불능(EV-2013, EV-2014); 표면 호환성 평가 업계 표준 없음(EV-2013); IP 등급만으로 세제 내성 알 수 없음(EV-2015); 로봇 서랍 안 곰팡이 과증식, 과산화수소 무접촉 분무는 곰팡이 미제거·일부 부위 기준 초과(EV-1021)",
+   "variants": [
+    {
+     "name": "IP69K 스테인리스 워시다운 로봇",
+     "name_en": "IP69K stainless washdown robot",
+     "what": "고압·고온 세척과 강한 세제를 견디는 사양(EV-2016, EV-2017)",
+     "looks": "스테인리스 델타 로봇, 가반 6kg·도달 1,200mm(EV-2016)",
+     "examples": [
+      "DR-3iB/6(FANUC)",
+      "IRB 360 스테인리스 워시다운(ABB)"
+     ],
+     "search_en": "IP69K stainless washdown delta robot FANUC DR-3iB ABB IRB 360"
+    },
+    {
+     "name": "IP65 에폭시 도장·벨로즈 로봇",
+     "name_en": "IP65 epoxy-coated robot",
+     "what": "축을 벨로즈로 보호한 식품용 SCARA(EV-2016)",
+     "looks": "흰색 에폭시 도장, Z축 벨로즈, 가반 12kg·도달 900mm(EV-2016)",
+     "examples": [
+      "SR-12iA/C(FANUC)"
+     ],
+     "search_en": "hygienic SCARA robot epoxy FANUC SR-12iA/C"
+    },
+    {
+     "name": "소독제 내성 하우징 소재",
+     "name_en": "disinfectant-resistant housing plastic",
+     "what": "소독제 내성을 24시간에 예측 시험한다는 소재(EV-2013)",
+     "looks": "의료기기 하우징용 플라스틱(형상 자료 없음)(EV-2013)",
+     "examples": [
+      "내성 시험 소재(Eastman)"
+     ],
+     "search_en": "disinfectant resistant medical device housing plastic Eastman"
+    }
+   ],
+   "products": [
+    {
+     "name": "DR-3iB/6 스테인리스 델타 로봇",
+     "maker": "FANUC",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://www.automationworld.com/factory/robotics/news/55328271/fanuc-america-robotic-automation-meets-hygiene-standards-fanucs-solutions-for-food-industry-challenges",
+     "url_note": "기사",
+     "src": "EV-2016"
+    },
+    {
+     "name": "SR-12iA/C SCARA",
+     "maker": "FANUC",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://www.automationworld.com/factory/robotics/news/55328271/fanuc-america-robotic-automation-meets-hygiene-standards-fanucs-solutions-for-food-industry-challenges",
+     "url_note": "기사",
+     "src": "EV-2016"
+    },
+    {
+     "name": "IRB 360 스테인리스 워시다운",
+     "maker": "ABB",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://tech-community.robotics.abb.com/t/irb-360-with-standard-protection-in-food-industry/7460",
+     "url_note": "사용자 커뮤니티 글",
+     "src": "EV-2017"
+    },
+    {
+     "name": "소독제 내성 시험 플라스틱",
+     "maker": "Eastman",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://infectioncontroltoday.com/view/industry-driving-surface-compatibility-research-and-education",
+     "url_note": "인터뷰 기사",
+     "src": "EV-2013"
+    }
+   ],
+   "videos": [],
+   "search_en": "disinfectant compatibility medical device housing IP69K washdown robot",
+   "evidence": [
+    "EV-2013",
+    "EV-2014",
+    "EV-2015",
+    "EV-2016",
+    "EV-2017",
+    "EV-1021",
+    "EV-0987"
+   ],
+   "flags": [],
+   "data_level": "보통"
+  },
+  {
+   "id": "TE-K02",
+   "class": "K 위생·환경",
+   "name": "UV 소독 장치",
+   "name_en": "UV-C disinfection device",
+   "what": "UV-C(주로 254nm)를 표면·물품에 쬐어 미생물을 줄이는 소독 장치",
+   "looks": "254nm 램프 8개 자율주행 로봇, 몸체 좌우 램프 로봇, 상·하·측면 램프 컨베이어 터널",
+   "how": "램프 조사, 직접 닿지 않는 그림자는 선량 낮음. 로봇은 정지점마다 조사, 사람 감지 시 소등",
+   "flow": [
+    "위생·환경"
+   ],
+   "scale": "로봇 1대 렌탈 가능(EV-2255); 로봇형은 무인 상태 출입 통제 필요(EV-2251)",
+   "size": "패스박스는 스테인리스·UV 램프 소켓(시공사 의견, EV-0706); 로봇 치수 자료 없음",
+   "capacity": "UVD-R 137m² 구역당 1회 20~25분, 정지점마다 3분(EV-2251); 패스박스 작업 후 UV 약 30분 점등(EV-0706)",
+   "price": "인도 UV 소독 컨베이어 목록 ₹40,000~₹6,50,000, 스테인리스 품목 ₹1,25,000~₹3,25,000(2026-12 원문 대조, EV-2257); 로봇 가격 자료 없음, 렌탈료 미공개(EV-2255)",
+   "price_type": "혼합",
+   "hospital": "외래 대기실 수작업 후 추가 소독(CA-636), 혈액암 병동 병실 소독(CA-637), 국내 병원 테스트베드(CA-638)",
+   "other": "베이커리·과일 가공 UV-C 터널(EV-2256), 호텔·구청·도서관 로봇 공급 예정(EV-2253)",
+   "korea": "LG 클로이 UV-C봇(EV-2253), 뉴로메카 방역 로봇 포항성모병원·경북대병원(CA-638), 케이스랩 렌탈(EV-2255)",
+   "cases": {
+    "hospital": 3,
+    "other": 0,
+    "examples": [
+     "CA-636",
+     "CA-637",
+     "CA-638"
+    ]
+   },
+   "watch": "그림자 부위 약 25mJ/cm²·정지기 C. auris 미사멸(EV-2251); 가구 이동·움직임 감지·인터넷 끊김으로 잦은 개입, 앱 2개 조작(EV-2251); 높은 비용(EV-2251)",
+   "variants": [
+    {
+     "name": "자율주행 UV-C 로봇",
+     "name_en": "autonomous UV-C robot",
+     "what": "지도 경로로 이동하며 조사, 사람 감지 시 소등(EV-2251)",
+     "looks": "254nm 램프 8개 탑재 이동 로봇, 몸체 좌우 램프형(EV-2251, EV-2253)",
+     "examples": [
+      "UVD-R(Clean Room Solutions)",
+      "클로이 UV-C봇(LG전자)"
+     ],
+     "search_en": "UV-C disinfection robot hospital UVD-R LG CLOi UV-C"
+    },
+    {
+     "name": "로봇팔 UVC 방역 로봇",
+     "name_en": "mobile manipulator UVC robot",
+     "what": "바닥은 하부 램프, 벽·가구 틈은 팔 끝 도구(EV-2254)",
+     "looks": "이동 로봇 하부 UVC 램프+협동로봇 팔 끝 UVC 도구(EV-2254)",
+     "examples": [
+      "모비·Indy 방역 로봇(뉴로메카)"
+     ],
+     "search_en": "mobile manipulator UVC disinfection robot Neuromeka"
+    },
+    {
+     "name": "UV-C 컨베이어 터널",
+     "name_en": "UV-C conveyor tunnel",
+     "what": "벨트로 물품을 램프 사이로 통과(EV-2256)",
+     "looks": "304 스테인리스, 상·하·측면 램프 카세트, IP65 제어반(EV-2256)",
+     "examples": [
+      "UV-C 제염 터널(Asmech Systems)"
+     ],
+     "search_en": "UV-C conveyor tunnel decontamination Asmech"
+    },
+    {
+     "name": "UV 램프 내장 패스박스",
+     "name_en": "pass box with UV lamp",
+     "what": "물품을 넘기는 이중문 상자에 UV 램프(P-517)",
+     "looks": "SUS304, 이중문 인터록, UV 램프(P-517)",
+     "examples": [
+      "AM-E-PB(AMCAREMED)"
+     ],
+     "search_en": "cleanroom pass box UV lamp interlock"
+    }
+   ],
+   "products": [
+    {
+     "name": "UVD-R UV-C 로봇",
+     "maker": "Clean Room Solutions",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8164075",
+     "url_note": "논문(제품 페이지 없음)",
+     "src": "EV-2251"
+    },
+    {
+     "name": "클로이 UV-C봇",
+     "maker": "LG전자",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://zdnet.co.kr/view/?no=20220414093132",
+     "url_note": "기사",
+     "src": "EV-2253"
+    },
+    {
+     "name": "모비·Indy 방역 로봇",
+     "maker": "뉴로메카",
+     "country": "KR",
+     "field": "병원",
+     "url": "https://www.etnews.com/20230927000141",
+     "url_note": "기사",
+     "src": "EV-2254"
+    },
+    {
+     "name": "UV-C 방역로봇(렌탈)",
+     "maker": "케이스랩",
+     "country": "KR",
+     "field": "병원",
+     "url": "http://www.irobotnews.com/news/articleView.html?idxno=30569",
+     "url_note": "기사",
+     "src": "EV-2255"
+    },
+    {
+     "name": "UV-C 제품 제염 터널",
+     "maker": "Asmech Systems",
+     "country": "GB",
+     "field": "병원 밖",
+     "url": "https://www.packaging-labelling.com/products/asmech-systems-inc/uv-c-product-decontamination-tunnels",
+     "url_note": "",
+     "src": "EV-2256"
+    },
+    {
+     "name": "UV 소독 컨베이어(목록)",
+     "maker": "IndiaMART 판매자들",
+     "country": "IN",
+     "field": "병원 밖",
+     "url": "https://m.indiamart.com/impcat/uv-conveyor.html",
+     "url_note": "",
+     "src": "EV-2257"
+    },
+    {
+     "name": "클린룸 패스박스 AM-E-PB",
+     "maker": "AMCAREMED Technology",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.medicalexpo.com/prod/amcaremed-technology/product-118167-1208456.html",
+     "url_note": "",
+     "src": "P-517"
+    }
+   ],
+   "videos": [],
+   "search_en": "UV-C disinfection robot hospital UVD-R LG CLOi UV-C conveyor tunnel",
+   "evidence": [
+    "EV-2251",
+    "EV-2252",
+    "EV-2253",
+    "EV-2254",
+    "EV-2255",
+    "EV-2256",
+    "EV-2257",
+    "EV-0706"
+   ],
+   "flags": [
+    "EV-2257 일부 다름: ₹1,00,000~1,50,000 단일 범위 표기 없음, 목록 ₹40,000~6,50,000·스테인리스 품목 ₹1,25,000~3,25,000; Dinies 터널·중고 €15,000·$20,000 매물은 이 주소에 없음 → 원문 값 사용, Dinies·중고가 미사용"
+   ],
+   "data_level": "보통"
+  },
+  {
+   "id": "TE-K03",
+   "class": "K 위생·환경",
+   "name": "트레이 세척기",
+   "name_en": "tray/crate/cart washer",
+   "what": "트레이·크레이트·토트·케이스 카트·멸균 컨테이너 자동 세척·소독·건조 장비",
+   "looks": "컨베이어 터널형(길이 2.5~16.5m), 카트가 들어가는 챔버형(W70×H94×D74인치 등)",
+   "how": "터널형은 벨트로 보내며 알칼리 분사→온수→헹굼, 챔버형은 분사암·제트 세척 후 헹굼·건조",
+   "flow": [
+    "위생·환경",
+    "반송·회수"
+   ],
+   "scale": "최소 주문 1대(EV-2018); 터널형 3x400VAC(EV-2019), 챔버형 피트 깊이 120mm(EV-2022)",
+   "size": "EKW-1500 2,500×1,200×2,100mm(EV-2019); BYXXJI-3 7,000×1,250×1,110mm(EV-2018); CS 750 S 2,900×3,050×2,250mm(EV-2022)",
+   "capacity": "터널 170~1,120개/h(EV-2019), 300~800개/h(EV-2018); 카트 8시간 43대(EV-2020)~192대(EV-2021), 카트 1대 약 8분(EV-2022); 병원 카트 세척기 3대로 하루 케이스 카트 110대 순환(EV-1376)",
+   "price": "중국산 바스켓 세척기 US$14,000~35,000/세트(2026, EV-2018); 국내 의료기구용세척기기(감염관리실 1식) 추정가 124,472,727원(2025-05, EV-2024), 실험용세척기 76,890,000원(EV-2026), 식기세척기 24,090,909원(EV-2027)",
+   "price_type": "구매",
+   "hospital": "카트·멸균 컨테이너 워셔-디스인펙터(EV-2020, EV-2022), 병원 워셔·영양팀 세척 시스템 구매(CA-569), 감염관리실(CA-567); AGV가 오염 케이스 카트를 CSSD 카트 세척기로 운반(EV-1306), 세척기 고장 시 손으로 닦기(정책, EV-1309)",
+   "other": "식품·물류 크레이트 세척(EV-2019, EV-2018), 실험실 세척기(CA-568), 대학식당 식기세척기(EV-2027)",
+   "korea": "나라장터 공고: 감염관리실 의료기구용세척기기 낙찰 엠케이티(CA-567), 전남대병원·강동경희대병원(CA-569), 실험용세척기(CA-568)",
+   "cases": {
+    "hospital": 2,
+    "other": 1,
+    "examples": [
+     "CA-567",
+     "CA-569",
+     "CA-568"
+    ]
+   },
+   "watch": "카트-워셔 호환표는 제조사 문의 필요(EV-2023); 게시 사양끼리 수치 불일치(EV-2018); AGV 승강기 대기·혼잡으로 오염 카트 지연·세척기 유휴(EV-1307, EV-1376)",
+   "variants": [
+    {
+     "name": "크레이트·바스켓 터널 세척기",
+     "name_en": "crate/basket tunnel washer",
+     "what": "용기를 벨트로 연속 세척(EV-2019, EV-2018)",
+     "looks": "길이 2.5m(EKW-1500)~16.5m(BYXXJI-8), 크레이트 600×400mm까지(EV-2019, EV-2018)",
+     "examples": [
+      "EKW-1500(Elpress)",
+      "BYXXJI-3(Shanghai Benyoud)"
+     ],
+     "search_en": "crate washer tunnel Elpress EKW basket washing machine"
+    },
+    {
+     "name": "카트·유틸리티 워셔-디스인펙터",
+     "name_en": "cart and utensil washer-disinfector",
+     "what": "카트·멸균 컨테이너를 챔버에서 세척·소독·건조(EV-2020, EV-2022)",
+     "looks": "카트가 들어가는 챔버, 회전 분사암 2개·제트 20개(EV-2020)",
+     "examples": [
+      "AMSCO 1215(STERIS)",
+      "Vision 1300(STERIS)",
+      "CS 750(Belimed)"
+     ],
+     "search_en": "hospital cart washer disinfector STERIS AMSCO Belimed CS 750"
+    }
+   ],
+   "products": [
+    {
+     "name": "EKW-1500 크레이트 세척기",
+     "maker": "Elpress",
+     "country": "NL",
+     "field": "병원 밖",
+     "url": "https://elpress.com/hubfs/Brochure-Industrial-Washing-Systems-EN.pdf",
+     "url_note": "",
+     "src": "EV-2019"
+    },
+    {
+     "name": "BYXXJI 바스켓 세척기",
+     "maker": "Shanghai Benyoud Machinery",
+     "country": "CN",
+     "field": "병원 밖",
+     "url": "https://beyond-machinery.en.made-in-china.com/product/vFMTxBncXLhH/China-Basket-Washing-Machine-for-Food-Beverage-Processing-for-Manufacturing-Plants.html",
+     "url_note": "",
+     "src": "EV-2018"
+    },
+    {
+     "name": "AMSCO 1215 카트 워셔-디스인펙터",
+     "maker": "STERIS",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://steris.com/healthcare/products/washing-and-decontamination-systems/hospital-cart-washers/amsco-1215-cart-and-utensil-washer-disinfector",
+     "url_note": "",
+     "src": "EV-2020"
+    },
+    {
+     "name": "Vision 1300 카트 워셔",
+     "maker": "STERIS",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.steris.com/healthcare/products/washing-and-decontamination-systems/hospital-cart-washers/vision-1300-series-cart-and-utensil-washer-disinfector",
+     "url_note": "근거 URL 호스트(tst.steris.com) 이름 확인 실패, 원문 대조 메모의 연 주소",
+     "src": "EV-2021"
+    },
+    {
+     "name": "CS 750 카트 세척기",
+     "maker": "Belimed",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://api.belimed.com/assets/33156",
+     "url_note": "",
+     "src": "EV-2022"
+    },
+    {
+     "name": "케이스 카트(워셔 맞춤)",
+     "maker": "Getinge",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.getinge.com/us/products/getinge-case-carts/",
+     "url_note": "",
+     "src": "EV-2023"
+    },
+    {
+     "name": "의료기구용세척기기(감염관리실 1식 낙찰)",
+     "maker": "엠케이티",
+     "country": "KR",
+     "field": "병원",
+     "url": "https://www.sankun.com/bid-info/M92SpJNv0ftZv-gJn0uECj9jkJLthtqFnXP95qDSyH4",
+     "url_note": "입찰 정보(제품 페이지 없음)",
+     "src": "EV-2024"
+    }
+   ],
+   "videos": [],
+   "search_en": "crate washer tunnel hospital cart washer STERIS AMSCO Elpress",
+   "evidence": [
+    "EV-2018",
+    "EV-2019",
+    "EV-2020",
+    "EV-2021",
+    "EV-2022",
+    "EV-2023",
+    "EV-2024",
+    "EV-2025",
+    "EV-2026",
+    "EV-2027",
+    "EV-1376",
+    "EV-1306",
+    "EV-1309",
+    "EV-1307"
+   ],
+   "flags": [
+    "EV-2023 일부 다름: '9100E 워셔 챔버 높이 2000mm(옵션 2200mm)'는 원문에 없음 → 미사용",
+    "EV-2021 입력 주소 호스트(tst.steris.com) 확인 실패, www.steris.com 같은 경로로 원문 확인",
+    "EV-1309: '케이스 사이마다·자동' 표현은 원문에 없음 → 원문(세척기 1사이클, 고장 시 손 닦기)만 사용"
+   ],
+   "data_level": "보통"
+  },
+  {
+   "id": "TE-K04",
+   "class": "K 위생·환경",
+   "name": "온습도 IoT 모니터링",
+   "name_en": "IoT temperature/humidity monitoring",
+   "what": "냉장고·보관실·운송 중 온습도를 자동 기록하고 이탈 시 문자·앱으로 알림",
+   "looks": "배터리 무선 센서+허브(이더넷+4G)·클라우드 대시보드, Wi-Fi 데이터로거",
+   "how": "센서가 주기 측정해 LoRaWAN·BLE·Wi-Fi·셀룰러로 전송, 범위 이탈 시 알림. 정전 땐 메모리 저장",
+   "flow": [
+    "위생·환경",
+    "보관"
+   ],
+   "scale": "허브 1+센서 2 스타터 월 $30(EV-2032); 게이트웨이 1대에 센서 최대 100개(EV-2033)",
+   "size": "자동온도기록장치는 냉장고·온도계와 별도 전원(질병청 가이드라인, EV-0643); 센서 치수 자료 없음",
+   "capacity": "게이트웨이당 센서 100개(EV-2033); 초 단위(EV-2030)~최소 1분 단위 전송(EV-2031); 허브-센서 약 1,200피트(EV-2032); DDL 자동 기록·최고/최저·이탈 시간·경보, 기록 5년 보관(EV-0643)",
+   "price": "GlacierGrid 센서당 월 $15(2026, EV-2032); Dragino $75+연 $84(검색 요약, EV-2034); Monnit 하루 1달러 미만(EV-2033); 국내 유통 Lascar ₩191,477~255,792, Omega 541,491원(검색 요약, EV-2035)",
+   "price_type": "혼합",
+   "hospital": "백신 위탁의료기관 150개소 중앙관제 시범(CA-570), 병원 백신 냉장고 통합 모니터링(EV-2030), 병의원 정전 알림(EV-2031)",
+   "other": "국가 백신 물류 모니터링(CA-571), 외식·리테일·시니어 리빙(EV-2032), 쿨러·창고·트럭(EV-2033)",
+   "korea": "엠투클라우드·심플랫폼·초이스테크놀로지·와이즈맥스·SK텔레시스(EV-2028~EV-2031, EV-2037); 질병청 백신 가이드라인 DDL 사용·주 1회 검토(EV-0643), 자동온도기록장치 활용 확대·온도이탈 시 격리·보고(2026-09, EV-0644)",
+   "cases": {
+    "hospital": 1,
+    "other": 1,
+    "examples": [
+     "CA-570",
+     "CA-571"
+    ]
+   },
+   "watch": "정전·인터넷 단절(EV-2031); 신선식품 쪽 영세 사업자 비용 부담(EV-2036); 판매처별 가격 차이(EV-2035)",
+   "variants": [
+    {
+     "name": "LoRaWAN 센서+허브 구독형",
+     "name_en": "LoRaWAN sensor subscription",
+     "what": "센서·허브를 월 구독으로 운영(EV-2032)",
+     "looks": "벽 투과 약 1,200피트 허브(이더넷+4G 백업)+배터리 센서(EV-2032)",
+     "examples": [
+      "GlacierGrid",
+      "Dragino 센서(SafetyCulture 판매)"
+     ],
+     "search_en": "LoRaWAN temperature monitoring sensor hub GlacierGrid"
+    },
+    {
+     "name": "셀룰러·이더넷 게이트웨이형",
+     "name_en": "cellular gateway sensors",
+     "what": "게이트웨이 1대에 센서 100개(EV-2033)",
+     "looks": "AA 배터리 센서(최대 10년)+4G·이더넷 게이트웨이(EV-2033)",
+     "examples": [
+      "ALTA 센서(Monnit)"
+     ],
+     "search_en": "wireless temperature sensor gateway Monnit ALTA"
+    },
+    {
+     "name": "Wi-Fi 데이터로거",
+     "name_en": "Wi-Fi data logger",
+     "what": "Wi-Fi로 직접 올리는 단독 로거(EV-2035)",
+     "looks": "단독 로거, 배터리 6개월 표기(EV-2035)",
+     "examples": [
+      "EL-IOT-SP-TH(Lascar)",
+      "OM-EL-WIFI-TH(Omega)"
+     ],
+     "search_en": "WiFi temperature humidity data logger Lascar EL-IOT"
+    },
+    {
+     "name": "병의원 냉장고 중앙관제 서비스",
+     "name_en": "clinic fridge monitoring service",
+     "what": "백신 냉장고 이탈 시 담당자 문자(EV-2029, EV-2030)",
+     "looks": "냉장고 센서+관제 CMS(PC·모바일)(EV-2030)",
+     "examples": [
+      "온도 관제 CMS(초이스테크놀로지)",
+      "라디오노드(와이즈맥스)"
+     ],
+     "search_en": "vaccine refrigerator temperature monitoring alarm clinic"
+    },
+    {
+     "name": "IoT 트레이(해동·유효기간 알림)",
+     "name_en": "IoT vaccine tray",
+     "what": "해동·사용 가능 시간·유효기간 알림(EV-2028)",
+     "looks": "IoT 트레이(치수 자료 없음)(EV-2028)",
+     "examples": [
+      "콜드케어 트레이(엠투클라우드)"
+     ],
+     "search_en": "IoT vaccine tray thaw timer cold chain"
+    }
+   ],
+   "products": [
+    {
+     "name": "LoRaWAN 온습도 모니터링",
+     "maker": "GlacierGrid",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://glaciergrid.com/monitoring",
+     "url_note": "",
+     "src": "EV-2032"
+    },
+    {
+     "name": "ALTA 무선 온도 센서·게이트웨이",
+     "maker": "Monnit",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://www.monnit.com/temperature-monitoring/cold-chain",
+     "url_note": "",
+     "src": "EV-2033"
+    },
+    {
+     "name": "LoRaWAN 온습도 센서",
+     "maker": "Dragino",
+     "country": "CN",
+     "field": "공통",
+     "url": "https://shop.safetyculture.com/products/dragino-temperature-humidity-sensor",
+     "url_note": "원문 대조 '열리지 않음' 주소(다른 주소 없음)",
+     "src": "EV-2034"
+    },
+    {
+     "name": "EL-IOT-SP-TH Wi-Fi 로거",
+     "maker": "Lascar Electronics",
+     "country": "GB",
+     "field": "공통",
+     "url": "https://kr.rs-online.com/web/p/data-loggers/0288139",
+     "url_note": "원문 대조 '열리지 않음' 주소(다른 주소 없음)",
+     "src": "EV-2035"
+    },
+    {
+     "name": "OM-EL-WIFI 데이터로거",
+     "maker": "DwyerOmega",
+     "country": "US",
+     "field": "공통",
+     "url": "https://kr.omega.com/pptst/OM-EL-WIFI_SERIES.html",
+     "url_note": "",
+     "src": "P-1706"
+    },
+    {
+     "name": "콜드케어 서비스·트레이",
+     "maker": "엠투클라우드",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://news.bizwatch.co.kr/article/healthcare/2026/08/24/0010",
+     "url_note": "기사",
+     "src": "EV-2028"
+    },
+    {
+     "name": "백신 콜드체인 중앙관제",
+     "maker": "심플랫폼",
+     "country": "KR",
+     "field": "병원",
+     "url": "https://newstomato.com/ReadNews.aspx?no=1057778",
+     "url_note": "기사",
+     "src": "EV-2029"
+    },
+    {
+     "name": "무선 콜드체인 관제 센서·CMS",
+     "maker": "초이스테크놀로지",
+     "country": "KR",
+     "field": "병원",
+     "url": "https://linkonbiz.com/en/product/3938",
+     "url_note": "",
+     "src": "EV-2030"
+    },
+    {
+     "name": "라디오노드 온도 모니터링",
+     "maker": "와이즈맥스",
+     "country": "KR",
+     "field": "병원",
+     "url": "https://www.medicaltimes.com/Main/view.html?ID=1107281",
+     "url_note": "원문 대조 '열리지 않음' 주소(다른 주소 없음)",
+     "src": "EV-2031"
+    },
+    {
+     "name": "에스로거 온습도·진동 단말",
+     "maker": "SK텔레시스",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://www.kukinews.com/article/view/kuk201910100260",
+     "url_note": "원문 대조 '열리지 않음' 주소(다른 주소 없음)",
+     "src": "EV-2037"
+    }
+   ],
+   "videos": [],
+   "search_en": "IoT temperature monitoring vaccine refrigerator wireless sensor GlacierGrid Monnit",
+   "evidence": [
+    "EV-2028",
+    "EV-2029",
+    "EV-2030",
+    "EV-2031",
+    "EV-2032",
+    "EV-2033",
+    "EV-2034",
+    "EV-2035",
+    "EV-2036",
+    "EV-2037",
+    "EV-0643",
+    "EV-0644"
+   ],
+   "flags": [
+    "EV-2031·EV-2034·EV-2035·EV-2037 열리지 않음(검색 요약 값)"
+   ],
+   "data_level": "보통"
+  },
+  {
+   "id": "TE-L01",
+   "class": "L 제어·안전·모니터링",
+   "name": "장비 제어기",
+   "name_en": "equipment controller (PLC/IPC)",
+   "what": "컨베이어·캐비닛·세척기 등 소형 장비의 입출력·모터·통신 제어 PLC·산업용 PC",
+   "looks": "DIN 레일에 다는 소형 PLC·임베디드 PC, 옆에 확장 I/O 모듈을 이어 붙이는 형태",
+   "how": "래더 등으로 짠 프로그램이 I/O·모션을 제어, Ethernet·Modbus·EtherCAT으로 상위 연동",
+   "flow": [
+    "제어·연동",
+    "부품·요소기술"
+   ],
+   "scale": "CPU 1대부터(CLICK $104), 프로그래밍 소프트웨어 무료(EV-2039)",
+   "size": "DIN 레일 장착형(EV-2041, EV-2042); 치수 자료 없음",
+   "capacity": "LS XGB 마이크로 CPU 입력 16·출력 16점, 확장 모듈 7개로 224점 추가(EV-2038); 자동문 제어기 도어 최대 700kg(EV-0609)",
+   "price": "CLICK $104, P1000 $123, BRX $213, LS XGB CPU $328부터(2026, EV-2039); FX5U 16점 ₩1,356,457.60, LOGO! 8 ₩189,974~(검색 요약, EV-2040); RevPi Core SE €286(2026-12, EV-2041)",
+   "price_type": "구매",
+   "hospital": "병원 약제부 약품 저장·인출 시스템을 산업용 PC·EtherCAT으로 제어(CA-572)",
+   "other": "제조·공통 PLC(EV-2038, EV-2039), 라즈베리파이 기반 산업용 IoT 제어기(EV-2041); AMR 토퍼 온보드 PLC·HMI, 도킹 디지털 I/O 핸드셰이크(EV-0592), 자동문 제어기 PROFINET·PROFIBUS(EV-0609), MiR Modbus TCP 미션 트리거(검색 요약, EV-0950)",
+   "korea": "RS코리아 FX5U·LOGO! 8 국내 가격(검색 요약, EV-2040); LS XBC 국내 가격 자료 없음; Siemens SIDOOR 한국어 제품 페이지(EV-0609)",
+   "cases": {
+    "hospital": 1,
+    "other": 0,
+    "examples": [
+     "CA-572"
+    ]
+   },
+   "watch": "MiR-UR Modbus TCP 연동에서 URCap이 UR을 멈춰 강제 종료, 간헐적 'modbus signal disconnect'(포럼, EV-0951)",
+   "variants": [
+    {
+     "name": "소형 PLC",
+     "name_en": "micro PLC",
+     "what": "래더 프로그램으로 I/O·모션 제어(EV-2038)",
+     "looks": "스택형 마이크로 CPU+확장 모듈 최대 7개(EV-2038)",
+     "examples": [
+      "XGB(LS Electric)",
+      "CLICK(AutomationDirect)",
+      "FX5U(미쓰비시)",
+      "LOGO! 8(지멘스)"
+     ],
+     "search_en": "micro PLC LS Electric XGB AutomationDirect CLICK"
+    },
+    {
+     "name": "라즈베리파이 기반 DIN 레일 제어기",
+     "name_en": "Raspberry Pi based DIN-rail controller",
+     "what": "컴퓨트 모듈 제어기에 I/O·필드버스 확장(EV-2041)",
+     "looks": "DIN 레일 본체+DIO·AIO·게이트웨이 모듈(EV-2041)",
+     "examples": [
+      "Revolution Pi(KUNBUS)"
+     ],
+     "search_en": "Revolution Pi industrial Raspberry Pi DIN rail"
+    },
+    {
+     "name": "산업용 PC·임베디드 PC",
+     "name_en": "industrial/embedded PC control",
+     "what": "제어·DB·이미지 처리·ERP 연동을 PC 한 대로(EV-2042)",
+     "looks": "중앙 산업용 PC+DIN 레일 임베디드 PC, EtherCAT 연결(EV-2042)",
+     "examples": [
+      "C6650·CX5020(Beckhoff)"
+     ],
+     "search_en": "Beckhoff industrial PC EtherCAT CX5020 pharmacy automation"
+    },
+    {
+     "name": "장비 연동 제어기",
+     "name_en": "device interface controller",
+     "what": "자동문·AMR 토퍼를 PLC 망과 잇는 제어기(EV-0609, EV-0592)",
+     "looks": "슬라이딩 도어 제어기, AMR 위 컨베이어 토퍼 PLC·HMI(EV-0609, EV-0592)",
+     "examples": [
+      "SIDOOR(Siemens)",
+      "AMR 토퍼(IKI)"
+     ],
+     "search_en": "automatic door controller PROFINET Siemens SIDOOR AMR topper PLC"
+    }
+   ],
+   "products": [
+    {
+     "name": "XGB PLC",
+     "maker": "LS Electric",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://www.automationdirect.com/ls/features",
+     "url_note": "",
+     "src": "EV-2038"
+    },
+    {
+     "name": "CLICK·Productivity·Do-more BRX PLC",
+     "maker": "AutomationDirect",
+     "country": "US",
+     "field": "공통",
+     "url": "https://www.automationdirect.com/programmable-logic-controllers",
+     "url_note": "",
+     "src": "EV-2039"
+    },
+    {
+     "name": "FX5U PLC",
+     "maker": "미쓰비시",
+     "country": "자료 없음",
+     "field": "공통",
+     "url": "https://kr.rs-online.com/web/c/automation-control-gear/plcs-hmis-industrial-computing/plcs-programmable-logic-controllers/",
+     "url_note": "원문 대조 '열리지 않음' 주소(다른 주소 없음)",
+     "src": "EV-2040"
+    },
+    {
+     "name": "LOGO! 8",
+     "maker": "Siemens",
+     "country": "DE",
+     "field": "공통",
+     "url": "https://kr.rs-online.com/web/c/automation-control-gear/plcs-hmis-industrial-computing/plcs-programmable-logic-controllers/",
+     "url_note": "원문 대조 '열리지 않음' 주소(다른 주소 없음)",
+     "src": "EV-2040"
+    },
+    {
+     "name": "Revolution Pi Core SE·Connect",
+     "maker": "KUNBUS",
+     "country": "DE",
+     "field": "공통",
+     "url": "https://revolutionpi.com/en/shop",
+     "url_note": "",
+     "src": "EV-2041"
+    },
+    {
+     "name": "C6650 산업용 PC·CX5020 임베디드 PC",
+     "maker": "Beckhoff",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.ethercat.org/jp/downloads/downloads_E6E5EF99A4194BD0827E8723DF94F427.htm",
+     "url_note": "원문 대조 '열리지 않음' 주소(다른 주소 없음)",
+     "src": "EV-2042"
+    },
+    {
+     "name": "SIDOOR 자동문 제어 장치",
+     "maker": "Siemens",
+     "country": "DE",
+     "field": "공통",
+     "url": "https://www.siemens.com/ko-kr/products/sinamics/sidoor-automatic-door-controls/",
+     "url_note": "",
+     "src": "EV-0609"
+    },
+    {
+     "name": "AMR 토퍼·인터페이스 컨베이어",
+     "maker": "IKI",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://www.iki.com/amr-agv-solutions/amr-toppers",
+     "url_note": "",
+     "src": "EV-0592"
+    }
+   ],
+   "videos": [],
+   "search_en": "PLC industrial controller DIN rail LS Electric XGB Revolution Pi Beckhoff",
+   "evidence": [
+    "EV-2038",
+    "EV-2039",
+    "EV-2040",
+    "EV-2041",
+    "EV-2042",
+    "EV-0609",
+    "EV-0592",
+    "EV-0950",
+    "EV-0951"
+   ],
+   "flags": [
+    "EV-2040·EV-2042 열리지 않음(검색 요약 값)",
+    "EV-0950 열리지 않음(검색 요약 값)"
+   ],
+   "data_level": "보통"
+  },
+  {
+   "id": "TE-L02",
+   "class": "L 제어·안전·모니터링",
+   "name": "안전 센서",
+   "name_en": "safety sensors for mobile robots",
+   "what": "이동 로봇·장비 주변 사람을 감지해 감속·정지시키는 안전 스캐너·초음파 센서",
+   "looks": "높이 80×길이 106.6×폭 117.5mm 소형 안전 레이저 스캐너, 차량 전방 초음파 센서",
+   "how": "레이저로 보호·경고 영역 감시, 침입 시 안전 출력(OSSD) 차단. 속도별 필드 세트 전환",
+   "flow": [
+    "부품·요소기술",
+    "운반"
+   ],
+   "scale": "센서 1대 단위 구매, 영국 재고 3~4영업일(검색 요약, EV-2045)",
+   "size": "nanoScan3 80×106.6×117.5mm(EV-2043)",
+   "capacity": "보호 영역 0.05~5.5m·275°, 필드 세트 70개(SX5, EV-2044); 초음파 최대 2,500mm·반응 99ms(EV-2046); 라이트 커튼 최대 감지 4m·응답 35.1ms(검색 요약, EV-0755)",
+   "price": "nanoScan3 £2,057.55(RS UK, VAT 별도)·€3,892(Farnell PT)·S$6,007.17·약 NZ$7,744(2026 검색 요약, EV-2045); 라이트 커튼 300빔 한 쌍 SGD 4,486.98(검색 요약, EV-0755)",
+   "price_type": "구매",
+   "hospital": "병원 오버헤드 롤 컨테이너 운반 차량 전방 초음파 안전 센서(CA-573); 병원 약제·검체 반송 로봇 ISO 13482 인증(2016, EV-1080), 병원 AGV 승강기·문 연동(브로슈어 주장, 검색 요약, EV-0075)",
+   "other": "물류창고·제조 AGV 충돌 방지 레이저 스캐너(EV-2043), 산업용 자율주행차 보호 영역(EV-2047); 피킹 스테이션 라이트 커튼·안전 경계(EV-1430)",
+   "korea": "Banner SX5 한국어 제품 페이지(EV-2044), 국내 매체 소개(EV-2043); 국산 제품 자료 없음; 산업용 로봇 1.8m 울타리, 불가 구간은 안전매트·광전자식 감응형 방호장치, 컨베이어 비상정지장치(산업안전보건기준 규칙, EV-1045)",
+   "cases": {
+    "hospital": 1,
+    "other": 0,
+    "examples": [
+     "CA-573"
+    ]
+   },
+   "watch": "높은 스캐너 비용(EV-2043); 차량 구조상 스캐너 설치 불가·모서리·샤프트 통과 시 손상(EV-2046); 설정 따라 보호 영역 10m 이상 차이(EV-2047)",
+   "variants": [
+    {
+     "name": "안전 레이저 스캐너",
+     "name_en": "safety laser scanner",
+     "what": "회전 레이저로 보호 영역 감시, OSSD 출력(EV-2044, EV-2047)",
+     "looks": "손바닥 크기 스캐너 80×106.6×117.5mm(nanoScan3), 275° 스캔(EV-2043, EV-2044)",
+     "examples": [
+      "nanoScan3(SICK)",
+      "PSENscan(Pilz)",
+      "SX5(Banner)",
+      "RSL 425(Leuze)"
+     ],
+     "search_en": "safety laser scanner AGV SICK nanoScan3 Banner SX5"
+    },
+    {
+     "name": "초음파 안전 센서",
+     "name_en": "ultrasonic safety sensor",
+     "what": "스캐너를 못 다는 차량 전방에 음장 보호 영역(EV-2046)",
+     "looks": "충돌 가드 앞 초음파 센서, 음장 개방각 ±17°·±5°(EV-2046)",
+     "examples": [
+      "USi-safety(Pepperl+Fuchs)"
+     ],
+     "search_en": "ultrasonic safety sensor automated guided vehicle Pepperl+Fuchs USi-safety"
+    },
+    {
+     "name": "안전 라이트 커튼",
+     "name_en": "safety light curtain",
+     "what": "작업 개구부를 감시하는 송수광기 한 쌍(EV-0755, EV-1430)",
+     "looks": "300빔(5mm 간격) 송수광기 한 쌍(EV-0755)",
+     "examples": [
+      "EZ-Array(Banner)"
+     ],
+     "search_en": "safety light curtain Banner EZ-Array"
+    }
+   ],
+   "products": [
+    {
+     "name": "nanoScan3 안전 레이저 스캐너",
+     "maker": "SICK",
+     "country": "자료 없음",
+     "field": "공통",
+     "url": "https://sick.com/blog-size-protective-field-industrial-autonomous-vehicle",
+     "url_note": "제조사 블로그(판매 페이지 EV-2045는 열리지 않음)",
+     "src": "EV-2047"
+    },
+    {
+     "name": "PSENscan",
+     "maker": "Pilz",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://kidd.co.kr/news/222989",
+     "url_note": "기사",
+     "src": "EV-2043"
+    },
+    {
+     "name": "RSL 425",
+     "maker": "Leuze",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://kidd.co.kr/news/222989",
+     "url_note": "기사",
+     "src": "EV-2043"
+    },
+    {
+     "name": "SX5 안전 스캐너",
+     "maker": "Banner Engineering",
+     "country": "자료 없음",
+     "field": "공통",
+     "url": "https://www.bannerengineering.com/kr/ko/products/machine-safety/safety-laser-scanners/sx-series.html",
+     "url_note": "",
+     "src": "EV-2044"
+    },
+    {
+     "name": "USi-safety 초음파 안전 센서",
+     "maker": "Pepperl+Fuchs",
+     "country": "DE",
+     "field": "병원",
+     "url": "https://www.pepperl-fuchs.com/en/ga2569",
+     "url_note": "",
+     "src": "EV-2046"
+    },
+    {
+     "name": "EZ-Array 라이트 커튼",
+     "maker": "Banner Engineering",
+     "country": "자료 없음",
+     "field": "공통",
+     "url": "https://sg.rs-online.com/web/p/light-curtains/0331589",
+     "url_note": "원문 대조 '열리지 않음' 주소(다른 주소 없음)",
+     "src": "EV-0755"
+    }
+   ],
+   "videos": [],
+   "search_en": "safety laser scanner AGV hospital ultrasonic safety sensor SICK nanoScan3",
+   "evidence": [
+    "EV-2043",
+    "EV-2044",
+    "EV-2045",
+    "EV-2046",
+    "EV-2047",
+    "EV-0755",
+    "EV-1080",
+    "EV-0075",
+    "EV-1430",
+    "EV-1045"
+   ],
+   "flags": [
+    "EV-2045 열리지 않음(가격은 검색 요약)",
+    "EV-0755·EV-0075 열리지 않음(검색 요약 값)"
+   ],
+   "data_level": "보통"
+  },
+  {
+   "id": "TE-L03",
+   "class": "L 제어·안전·모니터링",
+   "name": "원격 모니터링·진단",
+   "name_en": "remote robot monitoring and diagnostics",
+   "what": "배치된 로봇·장비의 상태·경보·로그를 원격으로 보고 조작·장애 대응하는 플랫폼",
+   "looks": "클라우드 대시보드·원격 지휘 센터(소프트웨어·서비스)",
+   "how": "로봇이 Wi-Fi·VPN·클라우드로 상태·경보를 올리고 지원 센터가 원격 해결·원격 조작",
+   "flow": [
+    "제어·연동",
+    "건물 연동"
+   ],
+   "scale": "무료 등급 사용자 1명·로봇 대수 무제한(EV-2050); Developer Edition 최대 8대(EV-2049)",
+   "size": "자료 없음(소프트웨어)",
+   "capacity": "TUG 경보 97% 이상 원격 해결(2015, 주장, EV-2052)",
+   "price": "Formant 차량당 월 $50~150·구축 $10,000~50,000(제3자 추정, EV-2051); InOrbit 정액 연간(금액 비공개, EV-2049); TUG 원격 지원은 구매·리스에 포함(2015, EV-2052); 병원 RaaS 로봇 1대 기본료 100여만원·최대 150만~200만원(EV-0098 메모); 서빙로봇 관제·AI 서비스 이용료 월 5만원, 임대형 월 60만~90만원에 포함(VAT 별도, 2024-07, EV-1534); 연간 유지보수 구매가의 5~15%(검색 요약, EV-1244); 플릿 매니저 연 €29,000부터(검색 요약, EV-0889)",
+   "price_type": "렌탈·구독",
+   "hospital": "TUG 원격 지휘 센터 24시간 경보 처리·경로 변경(CA-574), 병원 배송로봇 RaaS 운영(P-127), 카트 워셔 사이클 데이터 연동(EV-2020)",
+   "other": "건설·농업 현장 로봇 원격 관리(CA-575), 건물·매장 로봇 통합관제·엘리베이터·출입문 연동(EV-2048); 플릿 매니저 오픈 API·VDA 5050 제3자 플릿 연동(EV-0953), Open-RMF 플릿 16·승강기 4·도어 5종 어댑터(EV-0913)",
+   "korea": "KT 로봇 메이커스 통합관제·현장 A/S(EV-2048), 빅웨이브로보틱스 한림대성심병원 RaaS 운영(P-127); 빅웨이브로보틱스 승강기 연동 미들웨어 솔링크 링커(EV-0833)·사용량 기반 RaaS 요금(EV-0098), KT AI 로봇 이용약관 요금(EV-1534)",
+   "cases": {
+    "hospital": 1,
+    "other": 1,
+    "examples": [
+     "CA-574",
+     "CA-575"
+    ]
+   },
+   "watch": "주요 플랫폼 가격 비공개(EV-2049); 나머지 약 3% 경보는 현장 직원 필요(EV-2052); 승강기 제조사·모델에 따라 연동이 오래 걸리고 실패하기도 함(EV-0833)",
+   "variants": [
+    {
+     "name": "제조사 원격 지원 센터",
+     "name_en": "vendor remote command center",
+     "what": "24시간 센터가 경보를 원격 해결·경로 변경(EV-2052)",
+     "looks": "원격 지휘 센터(서비스), Wi-Fi+보안 VPN 연결(EV-2052)",
+     "examples": [
+      "TUG 원격 지휘 센터(Aethon)"
+     ],
+     "search_en": "Aethon TUG remote command center hospital robot"
+    },
+    {
+     "name": "클라우드 로봇 운영 플랫폼",
+     "name_en": "cloud robot operations platform",
+     "what": "여러 로봇을 대시보드로 감시·원격조작(EV-2049, EV-2050)",
+     "looks": "웹 대시보드 소프트웨어(EV-2049, EV-2050)",
+     "examples": [
+      "Formant",
+      "InOrbit",
+      "KINEXON Fleet Manager"
+     ],
+     "search_en": "robot fleet monitoring platform Formant InOrbit"
+    },
+    {
+     "name": "통합관제+현장 A/S 서비스",
+     "name_en": "integrated control with field service",
+     "what": "로봇·승강기·출입문 연동 관제와 A/S 묶음(EV-2048)",
+     "looks": "클라우드 관제 플랫폼+현장 서비스(EV-2048)",
+     "examples": [
+      "로봇 메이커스(KT)",
+      "마로솔(빅웨이브로보틱스)"
+     ],
+     "search_en": "robot integrated control platform elevator door KT"
+    },
+    {
+     "name": "장비 사이클 데이터 연동",
+     "name_en": "equipment cycle data reporting",
+     "what": "세척기 사이클 데이터를 추적 소프트웨어로 보고(EV-2020)",
+     "looks": "장비 연동 소프트웨어(EV-2020)",
+     "examples": [
+      "ConnectAssure(STERIS)"
+     ],
+     "search_en": "STERIS ConnectAssure washer cycle data"
+    },
+    {
+     "name": "설비보전 관리(CMMS)",
+     "name_en": "maintenance management software",
+     "what": "로봇 정비 일정 관리 소프트웨어(P-1733)",
+     "looks": "소프트웨어(P-1733)",
+     "examples": [
+      "Oxmaint"
+     ],
+     "search_en": "CMMS hospital delivery robot maintenance"
+    },
+    {
+     "name": "개방형 플릿 연동",
+     "name_en": "open fleet interoperability",
+     "what": "여러 제조사 로봇·승강기·도어를 어댑터로 묶음(EV-0913, EV-0953)",
+     "looks": "소프트웨어(오픈소스 어댑터·VDA 5050 커넥터)(EV-0913, EV-0953)",
+     "examples": [
+      "Open-RMF(open-rmf)",
+      "OTTO Fleet Manager(OTTO by Rockwell Automation)"
+     ],
+     "search_en": "Open-RMF fleet adapter elevator door VDA 5050"
+    }
+   ],
+   "products": [
+    {
+     "name": "TUG 원격 지휘 센터",
+     "maker": "Aethon",
+     "country": "US",
+     "field": "병원",
+     "url": "https://aethon.com/aethon-tug-autonomous-mobile-robot-discussed-ria-magazine/",
+     "url_note": "",
+     "src": "EV-2052"
+    },
+    {
+     "name": "Formant 원격 운영 플랫폼",
+     "maker": "Formant",
+     "country": "US",
+     "field": "공통",
+     "url": "https://www.therobotreport.com/formant-launches-new-freemium-level-for-solution/",
+     "url_note": "기사",
+     "src": "EV-2050"
+    },
+    {
+     "name": "InOrbit Developer Edition",
+     "maker": "InOrbit",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://developer.inorbit.ai/pricing-dev",
+     "url_note": "",
+     "src": "EV-2049"
+    },
+    {
+     "name": "로봇 메이커스",
+     "maker": "KT",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://www.itworld.co.kr/article/3553869/kt-mwc-2023서-로봇-메이커스-플랫폼-및-콜드체인-시스템.html",
+     "url_note": "기사",
+     "src": "EV-2048"
+    },
+    {
+     "name": "마로솔 로봇 통합 솔루션·RaaS",
+     "maker": "빅웨이브로보틱스",
+     "country": "KR",
+     "field": "병원",
+     "url": "https://byline.network/2024/10/14-375/",
+     "url_note": "기사",
+     "src": "P-127"
+    },
+    {
+     "name": "AMR & AGV Fleet Manager",
+     "maker": "KINEXON",
+     "country": "DE",
+     "field": "병원 밖",
+     "url": "https://mpi.motionminers.com/en/offerings/kinexon-amr-and-agv-fleet-manager",
+     "url_note": "원문 대조 '열리지 않음' 주소(다른 주소 없음)",
+     "src": "P-809"
+    },
+    {
+     "name": "ConnectAssure(세척기 연동)",
+     "maker": "STERIS",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://steris.com/healthcare/products/washing-and-decontamination-systems/hospital-cart-washers/amsco-1215-cart-and-utensil-washer-disinfector",
+     "url_note": "",
+     "src": "EV-2020"
+    },
+    {
+     "name": "CMMS(병원 배송 로봇 유지보수)",
+     "maker": "Oxmaint",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://oxmaint.com/industries/healthcare/hospital-delivery-robot-maintenance-scheduling",
+     "url_note": "",
+     "src": "P-1733"
+    },
+    {
+     "name": "OTTO Fleet Manager",
+     "maker": "OTTO by Rockwell Automation",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://ottomotors.com/blog/boosting-amr-productivity-with-centralized-integrations/",
+     "url_note": "제조사 블로그",
+     "src": "EV-0953"
+    },
+    {
+     "name": "Open-RMF 어댑터(플릿·승강기·도어)",
+     "maker": "Open-RMF",
+     "country": "자료 없음",
+     "field": "공통",
+     "url": "https://github.com/open-rmf/awesome_adapters",
+     "url_note": "",
+     "src": "EV-0913"
+    }
+   ],
+   "videos": [],
+   "search_en": "remote robot monitoring fleet management Aethon TUG command center Formant InOrbit",
+   "evidence": [
+    "EV-2048",
+    "EV-2049",
+    "EV-2050",
+    "EV-2051",
+    "EV-2052",
+    "EV-2020",
+    "EV-0098",
+    "EV-1534",
+    "EV-1244",
+    "EV-0889",
+    "EV-0953",
+    "EV-0913",
+    "EV-0833"
+   ],
+   "flags": [
+    "EV-0098 일부 다름: 과제명에 '및 확산' 없음, 과제 기간 2024-06~12는 기사에 없음 → 메모 값(기본료 100여만원, 최대 150만~200만원) 사용",
+    "EV-0889 열리지 않음(가격 본문 없음, 검색 요약 값), EV-1244 페이지 바뀜·삭제(검색 요약 값)"
+   ],
+   "data_level": "보통"
+  },
+  {
+   "id": "TE-L04",
+   "class": "L 제어·안전·모니터링",
+   "name": "알림·호출",
+   "name_en": "call and notification devices",
+   "what": "사람·로봇이 사람을 부르거나 도착·상태를 알리는 호출벨·너스콜·음성 단말",
+   "looks": "7×7×1.3cm·40g 무선 호출벨, 280×145×40mm 수신 모니터, 유니폼 부착 웨어러블+이어셋",
+   "how": "버튼 송신기가 RF로 수신 모니터에 번호 표시(30~50m). 로봇 접근 시 방 알림기·페이저·문자",
+   "flow": [
+    "수취·전달",
+    "제어·연동"
+   ],
+   "scale": "호출벨 1개·수신 모니터 1대부터(EV-2258, EV-2259)",
+   "size": "호출벨 7×7×1.3cm·40g, 수신 모니터 280×145×40mm·600g·DC 12V(EV-2258, EV-2259)",
+   "capacity": "통신거리 30~50m(EV-2258); 서빙로봇 같은 공간 10대 이상(EV-2263); 써봇 직접 연동 시스템 10개 이상(EV-2262)",
+   "price": "무선호출벨 3,450원(정가 4,000원), 수신 모니터 SR-A2001 78,100원(2026-12, EV-2258, EV-2259); 음성 웨어러블 가격 자료 없음; 예약 알림톡 비용 문자 대비 10%대(원장 발언, 2019, EV-1012); 원내 메신저 포함 치과 전자차트 월 33,000원(EV-1159)",
+   "price_type": "구매",
+   "hospital": "운반 로봇 도착 시 방 알림기·페이저·문자(EV-2260), 환자 음성 요청 AI 분석·인력 배분(CA-641), 너스콜(P-700, P-693); 너스콜 일반·긴급 호출 구분·이상 매트 센서·의료기기 연동(EV-0838), 일본 너스콜 8개사 게재(EV-0837)",
+   "other": "식당 호출벨→서빙로봇 출동(CA-640, EV-2262), 매장 음성 웨어러블 직원 호출(CA-639), PTT 청소팀 호출(EV-2265)",
+   "korea": "씨스콜 호출벨·수신 모니터(EV-2258, EV-2259), 케어마인더 케어링크 삼성서울병원(CA-641), U+서빙로봇·써봇 호출벨 연동(CA-640, EV-2262); 의원 예약 알림톡(EV-1012), 치과 전자차트 원내 메신저(EV-1159)",
+   "cases": {
+    "hospital": 1,
+    "other": 2,
+    "examples": [
+     "CA-641",
+     "CA-640",
+     "CA-639"
+    ]
+   },
+   "watch": "수령자가 자주 자리를 비워 페이저로 보완(특허, EV-2260); 케어링크 운영 규모·지속 여부 미확인(CA-641); 현장 접수 중심 의원은 알림톡 수요가 적어 도입 포기(EV-1012)",
+   "variants": [
+    {
+     "name": "무선 호출벨·수신 모니터",
+     "name_en": "wireless call bell and display",
+     "what": "버튼을 누르면 수신 모니터에 번호 표시(EV-2258, EV-2259)",
+     "looks": "7×7×1.3cm 버튼, 280×145×40mm 2자리 표시 모니터(EV-2258, EV-2259)",
+     "examples": [
+      "무선호출벨·SR-A2001(씨스콜)"
+     ],
+     "search_en": "wireless call bell receiver display restaurant Syscall"
+    },
+    {
+     "name": "너스콜",
+     "name_en": "nurse call system",
+     "what": "병실 호출·케어 관리(P-700, P-693)",
+     "looks": "무선·스마트폰 연동형 등(치수 자료 없음)(P-693)",
+     "examples": [
+      "BCAC(CARECOM)",
+      "Coco Helper(ジーコム)"
+     ],
+     "search_en": "nurse call system CARECOM BCAC wireless"
+    },
+    {
+     "name": "음성 웨어러블·PTT",
+     "name_en": "voice wearable / push-to-talk",
+     "what": "버튼·음성으로 직원 간 호출·방송·조회(EV-2264, EV-2265)",
+     "looks": "유니폼에 다는 소형 웨어러블+이어셋(EV-2264)",
+     "examples": [
+      "Theatro(Motorola Solutions)",
+      "Workcloud Sync(Zebra)"
+     ],
+     "search_en": "voice wearable retail staff communication Theatro"
+    },
+    {
+     "name": "로봇 도착 알림기·페이저",
+     "name_en": "robot arrival annunciator/pager",
+     "what": "로봇 접근 시 RF로 방 알림기·페이저 호출(EV-2260)",
+     "looks": "방 안 무선 알림기(소리·불빛), 수령자용 페이저(EV-2260)",
+     "examples": [
+      "TUG 알림(Aethon, 특허)"
+     ],
+     "search_en": "hospital delivery robot arrival notification pager TUG"
+    },
+    {
+     "name": "무선·무배터리 호출 버튼",
+     "name_en": "wireless battery-less button",
+     "what": "로봇 호출용 무배터리 버튼(P-678)",
+     "looks": "무선·무배터리 버튼(치수 자료 없음)(P-678)",
+     "examples": [
+      "DYNAMOTION 버튼"
+     ],
+     "search_en": "battery-less wireless button AMR call MiR"
+    },
+    {
+     "name": "AI 음성 요청 배분",
+     "name_en": "AI voice request routing",
+     "what": "환자 음성 요청을 분석해 인력 배분(EV-2261)",
+     "looks": "환자용 버튼+태블릿(EV-2261)",
+     "examples": [
+      "케어링크(케어마인더)"
+     ],
+     "search_en": "AI nurse call voice request routing"
+    }
+   ],
+   "products": [
+    {
+     "name": "무선호출벨",
+     "maker": "씨스콜(Syscall)",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1347853",
+     "url_note": "",
+     "src": "EV-2258"
+    },
+    {
+     "name": "호출벨 수신 모니터 SR-A2001",
+     "maker": "씨스콜(Syscall)",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=543287",
+     "url_note": "",
+     "src": "EV-2259"
+    },
+    {
+     "name": "BCAC 디지털 너스콜",
+     "maker": "CARECOM",
+     "country": "JP",
+     "field": "병원",
+     "url": "https://www.carecom.jp/global/solutions/nurse-call-bcac/",
+     "url_note": "",
+     "src": "P-700"
+    },
+    {
+     "name": "Coco Helper 무선 너스콜",
+     "maker": "ジーコム(G-COM)",
+     "country": "JP",
+     "field": "병원",
+     "url": "https://www.ipros.com/en/cg2/Nurse Call System/",
+     "url_note": "",
+     "src": "P-693"
+    },
+    {
+     "name": "Theatro 음성 웨어러블",
+     "maker": "Theatro·Motorola Solutions",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://www.motorolasolutions.com/en_us/blog/reinventing-operations-container-store-theatro",
+     "url_note": "",
+     "src": "EV-2264"
+    },
+    {
+     "name": "Workcloud Sync PTT",
+     "maker": "Zebra Technologies",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://www.zebra.com/us/en/resource-library/use-case-library/urgent-spill-cleanup-and-hazard-response.html",
+     "url_note": "원문 대조 '열리지 않음' 주소(다른 주소 없음)",
+     "src": "EV-2265"
+    },
+    {
+     "name": "무선·무배터리 버튼",
+     "maker": "DYNAMOTION",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://mobile-industrial-robots.com/products/mir-go/",
+     "url_note": "MiR Go 파트너 목록",
+     "src": "P-678"
+    },
+    {
+     "name": "케어링크",
+     "maker": "케어마인더",
+     "country": "KR",
+     "field": "병원",
+     "url": "https://brunch.co.kr/@honey0922/45",
+     "url_note": "블로그",
+     "src": "EV-2261"
+    },
+    {
+     "name": "U+서빙로봇(호출벨 연동)",
+     "maker": "LG유플러스",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "http://www.irobotnews.com/news/articleView.html?idxno=31448",
+     "url_note": "기사",
+     "src": "EV-2263"
+    },
+    {
+     "name": "써봇(호출벨·스마트워치 연동)",
+     "maker": "알지티",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://zdnet.co.kr/view/?no=20231027093145",
+     "url_note": "기사",
+     "src": "EV-2262"
+    }
+   ],
+   "videos": [],
+   "search_en": "wireless call bell nurse call hospital robot arrival notification Theatro",
+   "evidence": [
+    "EV-2258",
+    "EV-2259",
+    "EV-2260",
+    "EV-2261",
+    "EV-2262",
+    "EV-2263",
+    "EV-2264",
+    "EV-2265",
+    "EV-1012",
+    "EV-1159",
+    "EV-0838",
+    "EV-0837"
+   ],
+   "flags": [
+    "EV-2265 열리지 않음(검색 요약)",
+    "EV-2261 블로그 전언(커뮤니티 의견)"
+   ],
+   "data_level": "보통"
+  },
+  {
+   "id": "TE-L05",
+   "class": "L 제어·안전·모니터링",
+   "name": "UPS·전원",
+   "name_en": "UPS and power backup",
+   "what": "정전·순간 강하 때 장비에 배터리 전원을 잇는 UPS와 정전 시 동작 구성",
+   "looks": "콘센트 4구(Schuko)·병원 등급 6구 UPS 본체, LED 상태 표시, 의료용은 절연 변압기",
+   "how": "평소 상용 전원을 AVR로 보정하다 정전 시 배터리로 전환(라인인터랙티브), 온라인형은 상시 인버터",
+   "flow": [
+    "부품·요소기술",
+    "제어·연동"
+   ],
+   "scale": "1대 단위(1~2.2kVA급 제품, EV-2267, EV-2269)",
+   "size": "자료 없음",
+   "capacity": "BX1200MI-GR 1200VA/650W(EV-2266); 의료용 M1100XL 반부하 최대 25분(EV-2268); SMART1200XLHGL 반부하 28분·전부하 10분(EV-2269)",
+   "price": "국내 1kVA 온라인 델타 NX1K 486,000~496,000원·ABB 480,000원, APC BX1200MI-GR 204,040원(2026-12 검색 요약, EV-2267); 의료용 M1100XL $979.95, SMX1200XLHG $1,084.99(검색 요약, EV-2268, EV-2269)",
+   "price_type": "구매",
+   "hospital": "환자 진료 구역·의료 카트·간호 스테이션·검사 장비용 의료용 UPS(EV-2268); AGV 제어 컴퓨터 핫 백업·정전 시 안전 전환용 UPS(VA 설계 지침, EV-0639), 백신 냉장고 정전 알람·원격 알람 접점(EV-0649), 패스박스 전자석 잠금은 정전 시 풀림(EV-0700)",
+   "other": "창고 로봇 시스템 가이드가 UPS보다 긴 정전과 네트워크 중단을 따로 다룸(EV-2270), 로봇은 Wi-Fi가 끊겨도 보통 계속 작동(EV-2271); 전동 서랍은 정전 시 손으로 열림(EV-1873)",
+   "korea": "APC 한국 제품 페이지(EV-2266), 다나와 국내 가격(검색 요약, EV-2267); UPS(10kVA 이하)는 전기용품 안전확인 대상(EV-0437); 백신 보관 정전 대비 발전기·UPS 권장(질병청, EV-0497); 컨베이어 정전·전압강하 시 이탈·역주행 방지장치(산업안전보건기준 제191조, EV-1045)",
+   "cases": {
+    "hospital": 0,
+    "other": 0,
+    "examples": []
+   },
+   "watch": "UPS 배터리보다 긴 정전 시 서버·네트워크까지 멈춰 로봇 시스템 중단(EV-2270); 2.2kVA 의료용은 잦은 충·방전(이동 카트) 용도 아님(EV-2269); 정전 시 로봇 승강기 연동 어댑터 미동작(EV-1974)",
+   "variants": [
+    {
+     "name": "라인인터랙티브 UPS",
+     "name_en": "line-interactive UPS",
+     "what": "AVR 보정, 정전 시 배터리 전환·알람(EV-2266)",
+     "looks": "1200VA/650W, Schuko 4구, LED 상태 표시(EV-2266)",
+     "examples": [
+      "Back-UPS BX1200MI-GR(APC)"
+     ],
+     "search_en": "line interactive UPS APC Back-UPS BX1200MI"
+    },
+    {
+     "name": "온라인(이중변환) UPS",
+     "name_en": "online double-conversion UPS",
+     "what": "상시 인버터 출력(EV-2267)",
+     "looks": "1kVA급 본체(치수 자료 없음)(EV-2267)",
+     "examples": [
+      "NX1K(델타)",
+      "PowerValue 11T G2(ABB)"
+     ],
+     "search_en": "online double conversion UPS 1kVA Delta ABB PowerValue"
+    },
+    {
+     "name": "의료용 절연 UPS",
+     "name_en": "medical-grade isolated UPS",
+     "what": "UL 60601-1, 누설 전류 100µA 미만(EV-2268, EV-2269)",
+     "looks": "병원 등급 콘센트 6구, 절연 변압기 내장(EV-2268)",
+     "examples": [
+      "M1100XL(CyberPower)",
+      "SMART1200XLHGL(Tripp Lite)"
+     ],
+     "search_en": "medical grade UPS isolation transformer CyberPower M1100XL Tripp Lite"
+    },
+    {
+     "name": "정전 시 해제·수동 개방 잠금",
+     "name_en": "fail-safe lock on power loss",
+     "what": "정전되면 잠금이 풀리거나 손으로 열리는 구성(EV-0700, EV-1873)",
+     "looks": "패스박스 전자석 잠금, 전동 서랍(EV-0700, EV-1873)",
+     "examples": [
+      "PB06 패스스루(Airtech)",
+      "SERVO-DRIVE(Blum)"
+     ],
+     "search_en": "pass box interlock electromagnetic lock power failure release"
+    }
+   ],
+   "products": [
+    {
+     "name": "Back-UPS BX1200MI-GR",
+     "maker": "APC(Schneider Electric)",
+     "country": "자료 없음",
+     "field": "공통",
+     "url": "https://www.se.com/kr/ko/product/BX1200MI-GR/",
+     "url_note": "",
+     "src": "EV-2266"
+    },
+    {
+     "name": "Smart-UPS 1000VA",
+     "maker": "APC(Schneider Electric)",
+     "country": "자료 없음",
+     "field": "공통",
+     "url": "https://prod.danawa.com/list/?cate=11324022",
+     "url_note": "원문 대조 '열리지 않음' 주소(다른 주소 없음)",
+     "src": "EV-2267"
+    },
+    {
+     "name": "NX1K 1kVA 온라인 UPS",
+     "maker": "델타",
+     "country": "자료 없음",
+     "field": "공통",
+     "url": "https://prod.danawa.com/list/?cate=11324022",
+     "url_note": "원문 대조 '열리지 않음' 주소(다른 주소 없음)",
+     "src": "EV-2267"
+    },
+    {
+     "name": "PowerValue 11T G2 1kVA",
+     "maker": "ABB",
+     "country": "자료 없음",
+     "field": "공통",
+     "url": "https://prod.danawa.com/list/?cate=11324022",
+     "url_note": "원문 대조 '열리지 않음' 주소(다른 주소 없음)",
+     "src": "EV-2267"
+    },
+    {
+     "name": "M1100XL 의료용 UPS",
+     "maker": "CyberPower",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.cyberpowersystems.com/product/ups/hospital-medical-ups/m1100xl/",
+     "url_note": "원문 대조 '열리지 않음' 주소(다른 주소 없음)",
+     "src": "EV-2268"
+    },
+    {
+     "name": "SMART1200XLHGL·SMART2500XLHG 의료용 UPS",
+     "maker": "Tripp Lite(Eaton)",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://blog.tripplite.com/smartpro-120v-2-2kva-1-92kw-ul-60601-1-medical-grade-line-interactive-ups-extended-run-snmpwebcard-option-full-isolation-usb-db9-serial~SMART2500XLHG",
+     "url_note": "원문 대조 '열리지 않음' 주소(다른 주소 없음)",
+     "src": "EV-2269"
+    },
+    {
+     "name": "PB06 패스스루(정전 시 잠금 해제)",
+     "maker": "Airtech Japan",
+     "country": "JP",
+     "field": "공통",
+     "url": "https://www.airtech.co.jp/manager/wp-content/uploads/2026/06/Standard-pass-through-PB06-type.pdf",
+     "url_note": "",
+     "src": "EV-0700"
+    },
+    {
+     "name": "ARG12PV456 백신 냉장고(정전 알람)",
+     "maker": "Summit",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.cmecorp.com/arg12pv456-performance-series-pharma-vac-all-refrigerator-certified-to-the-nsf-456-vaccine-storage-standard.html",
+     "url_note": "유통사 판매 페이지",
+     "src": "EV-0649"
+    }
+   ],
+   "videos": [],
+   "search_en": "UPS line interactive medical grade UPS APC Back-UPS CyberPower M1100XL",
+   "evidence": [
+    "EV-2266",
+    "EV-2267",
+    "EV-2268",
+    "EV-2269",
+    "EV-2270",
+    "EV-2271",
+    "EV-0639",
+    "EV-0649",
+    "EV-0700",
+    "EV-1873",
+    "EV-0437",
+    "EV-0497",
+    "EV-1045",
+    "EV-1974"
+   ],
+   "flags": [
+    "EV-2267·EV-2268·EV-2269·EV-2271 열리지 않음, EV-2270 페이지 바뀜·삭제(검색 요약 값)"
+   ],
+   "data_level": "보통"
+  }
+ ],
+ "extra_types": [
+  {
+   "id": "NEW-G5-01",
+   "why_new": "I05(무게)·I04(비전)와 다른 낙하 감지 방식이 플레이어 목록에만 나옴(P-211, P-212), 어느 카드에도 없음",
+   "class": "I 식별·추적",
+   "name": "불출 낙하 감지 센서",
+   "name_en": "vending drop detection sensor",
+   "what": "자판기에서 상품이 실제로 떨어졌는지 감지하는 센서(P-211, P-212)",
+   "looks": "자판기에 다는 낙하 센서 보드·키트(P-211)",
+   "how": "자료 없음(낙하 감지 방식 상세 없음)",
+   "flow": [
+    "식별·추적",
+    "출고·불출"
+   ],
+   "scale": "자료 없음",
+   "size": "자료 없음",
+   "capacity": "자료 없음",
+   "price": "자료 없음",
+   "price_type": "자료 없음",
+   "hospital": "자료 없음",
+   "other": "자판기 상품 낙하 감지(P-212)",
+   "korea": "국내 자료 없음",
+   "cases": {
+    "hospital": 0,
+    "other": 0,
+    "examples": []
+   },
+   "watch": "자료 없음",
+   "variants": [
+    {
+     "name": "낙하 센서 보드",
+     "name_en": "drop sensor board",
+     "what": "자판기용 낙하 감지 보드·키트(P-211)",
+     "looks": "센서 보드·키트(P-211)",
+     "examples": [
+      "Drop Sensor Board(Vendnet USA)"
+     ],
+     "search_en": "vending machine drop sensor board"
+    }
+   ],
+   "products": [
+    {
+     "name": "Drop Sensor Board",
+     "maker": "Vendnet USA",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://vendnetusa.com/products/drop-sensor-board",
+     "url_note": "",
+     "src": "P-211"
+    },
+    {
+     "name": "자판기 상품 낙하 감지 센서 적용",
+     "maker": "Sensor Partners",
+     "country": "BE",
+     "field": "병원 밖",
+     "url": "https://sensorpartners.com/en/applications/fall-detection-product-in-sale-machine/",
+     "url_note": "",
+     "src": "P-212"
+    }
+   ],
+   "videos": [],
+   "search_en": "vending machine product drop detection sensor Vendnet",
+   "evidence": [],
+   "flags": [
+    "근거 EV 없음, 플레이어 ID만"
+   ],
+   "data_level": "얇음"
+  },
+  {
+   "id": "NEW-G5-02",
+   "why_new": "식별 카드(I01~I08)는 코드·태그·무게·비전 판독만 다룸. 포장 과정 영상 기록 솔루션이 플레이어에만 나옴(P-1535)",
+   "class": "I 식별·추적",
+   "name": "출고 포장 영상 기록",
+   "name_en": "packing video recording",
+   "what": "포장·출고 과정을 영상으로 남기는 기록 솔루션(P-1535)",
+   "looks": "자료 없음",
+   "how": "자료 없음",
+   "flow": [
+    "식별·추적",
+    "출고·불출"
+   ],
+   "scale": "자료 없음",
+   "size": "자료 없음",
+   "capacity": "자료 없음",
+   "price": "자료 없음",
+   "price_type": "자료 없음",
+   "hospital": "자료 없음",
+   "other": "포장·출고 영상 기록(P-1535)",
+   "korea": "리얼패킹 CMS 3.0(P-1535)",
+   "cases": {
+    "hospital": 0,
+    "other": 0,
+    "examples": []
+   },
+   "watch": "자료 없음",
+   "variants": [
+    {
+     "name": "포장 영상 기록 CMS",
+     "name_en": "packing video CMS",
+     "what": "포장·출고 영상 기록(P-1535)",
+     "looks": "자료 없음",
+     "examples": [
+      "CMS 3.0(리얼패킹)"
+     ],
+     "search_en": "packing station video recording ecommerce"
+    }
+   ],
+   "products": [
+    {
+     "name": "CMS 3.0 포장·출고 영상 기록",
+     "maker": "리얼패킹",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://brunch.co.kr/@connectus/526",
+     "url_note": "블로그",
+     "src": "P-1535"
+    }
+   ],
+   "videos": [],
+   "search_en": "packing video recording system ecommerce fulfillment",
+   "evidence": [],
+   "flags": [
+    "근거 EV 없음, 플레이어 ID만"
+   ],
+   "data_level": "얇음"
+  },
+  {
+   "id": "NEW-G5-03",
+   "why_new": "I05는 정지 상태 계수·재고 무게. 라인에서 움직이는 물품 무게 검사는 카드에 없고 플레이어에만 나옴(P-236)",
+   "class": "I 식별·추적",
+   "name": "동적 체크웨이어",
+   "name_en": "dynamic checkweigher",
+   "what": "흘러가는 물품의 무게를 재 검사하는 장비(P-236 제품군 이름 기준)",
+   "looks": "자료 없음",
+   "how": "자료 없음(제품군 이름만 확인)",
+   "flow": [
+    "식별·추적",
+    "출고·불출"
+   ],
+   "scale": "자료 없음",
+   "size": "자료 없음",
+   "capacity": "자료 없음",
+   "price": "자료 없음",
+   "price_type": "자료 없음",
+   "hospital": "자료 없음",
+   "other": "검사 라인 무게 검사(P-236)",
+   "korea": "국내 자료 없음",
+   "cases": {
+    "hospital": 0,
+    "other": 0,
+    "examples": []
+   },
+   "watch": "자료 없음",
+   "variants": [
+    {
+     "name": "동적 체크웨이어",
+     "name_en": "dynamic checkweigher",
+     "what": "라인 무게 검사(P-236)",
+     "looks": "자료 없음",
+     "examples": [
+      "동적 체크웨이어(Minebea Intec)"
+     ],
+     "search_en": "dynamic checkweigher conveyor Minebea Intec"
+    }
+   ],
+   "products": [
+    {
+     "name": "동적 체크웨이어",
+     "maker": "Minebea Intec",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://www.minebea-intec.com/en/inspection-solutions/dynamic-checkweighing",
+     "url_note": "",
+     "src": "P-236"
+    }
+   ],
+   "videos": [],
+   "search_en": "dynamic checkweigher conveyor Minebea Intec",
+   "evidence": [],
+   "flags": [
+    "근거 EV 없음, 플레이어 ID만"
+   ],
+   "data_level": "얇음"
+  },
+  {
+   "id": "NEW-G5-04",
+   "why_new": "L05는 전원, L03은 원격 관제. 로봇 통신용 무선 장비는 카드에 없음(P-1647, P-1648). 네트워크 중단을 별도 장애로 다룬 근거 있음(EV-2270)",
+   "class": "L 제어·안전·모니터링",
+   "name": "로봇용 무선 로밍 장비",
+   "name_en": "Wi-Fi roaming equipment for robots",
+   "what": "이동 로봇 Wi-Fi 끊김을 줄이는 무선 칩·래피드 로밍 라우터",
+   "looks": "자료 없음",
+   "how": "자료 없음(래피드 로밍 기능 이름만 확인)",
+   "flow": [
+    "제어·연동",
+    "부품·요소기술"
+   ],
+   "scale": "자료 없음",
+   "size": "자료 없음",
+   "capacity": "자료 없음",
+   "price": "자료 없음",
+   "price_type": "자료 없음",
+   "hospital": "자료 없음",
+   "other": "창고 로봇 시스템에서 네트워크 중단은 별도 장애 시나리오(EV-2270), 로봇은 Wi-Fi 끊겨도 보통 작동(EV-2271)",
+   "korea": "국내 자료 없음",
+   "cases": {
+    "hospital": 0,
+    "other": 0,
+    "examples": []
+   },
+   "watch": "UPS보다 긴 정전·네트워크 전체 중단 시 서버-로봇 통신 불능(EV-2270)",
+   "variants": [
+    {
+     "name": "로봇용 Wi-Fi 칩",
+     "name_en": "robot Wi-Fi chip",
+     "what": "스캔 코어로 로밍 끊김 감소 목적(P-1647)",
+     "looks": "자료 없음",
+     "examples": [
+      "Wi-Fi 7 칩(Synaptics)"
+     ],
+     "search_en": "Wi-Fi roaming autonomous mobile robot Synaptics"
+    },
+    {
+     "name": "래피드 로밍 산업용 라우터",
+     "name_en": "rapid roaming industrial router",
+     "what": "이동 장비용 무선 라우터(P-1648)",
+     "looks": "자료 없음",
+     "examples": [
+      "산업용 무선 라우터(Antaira)"
+     ],
+     "search_en": "rapid roaming industrial wireless router Antaira"
+    }
+   ],
+   "products": [
+    {
+     "name": "로봇용 Wi-Fi 7 칩",
+     "maker": "Synaptics",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://www.therobotreport.com/how-minimize-wi-fi-roaming-interruptions-autonomous-mobile-robots/",
+     "url_note": "기사",
+     "src": "P-1647"
+    },
+    {
+     "name": "래피드 로밍 산업용 무선 라우터",
+     "maker": "Antaira Technologies",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://www.isa.org/intech-home/2022/june-2022/departments/implementing-rapid-roaming-technology",
+     "url_note": "기사",
+     "src": "P-1648"
+    }
+   ],
+   "videos": [],
+   "search_en": "Wi-Fi roaming autonomous mobile robot industrial router",
+   "evidence": [
+    "EV-2270",
+    "EV-2271"
+   ],
+   "flags": [
+    "EV-2270 페이지 바뀜·삭제, EV-2271 열리지 않음(검색 요약)"
+   ],
+   "data_level": "얇음"
+  },
+  {
+   "id": "NEW-G5-05",
+   "why_new": "J01은 ISO 600×400 모듈, 이것은 일본 병원 사양서에 참고품으로 오른 정수 트레이·모듈(ISO 여부 미확인)로 카드에 없음(P-1401, P-1402)",
+   "class": "J 용기·트레이·수납 표준",
+   "name": "병원 정수 트레이·수납 모듈",
+   "name_en": "hospital par-level tray/storage module",
+   "what": "병원 부서 정수(定数) 재고를 담는 트레이·모듈 선반(P-1401, P-1402)",
+   "looks": "자료 없음(정수 트레이·모듈 선반·보안박스, PT64 시리즈 이름만)",
+   "how": "자료 없음",
+   "flow": [
+    "보관",
+    "키팅·피킹"
+   ],
+   "scale": "자료 없음",
+   "size": "자료 없음",
+   "capacity": "자료 없음",
+   "price": "자료 없음",
+   "price_type": "자료 없음",
+   "hospital": "시립병원 재료·약품 선반 사양서 참고품(2026, P-1401, P-1402)",
+   "other": "자료 없음",
+   "korea": "국내 자료 없음",
+   "cases": {
+    "hospital": 0,
+    "other": 0,
+    "examples": []
+   },
+   "watch": "자료 없음",
+   "variants": [
+    {
+     "name": "정수 트레이",
+     "name_en": "par-level tray",
+     "what": "부서 정수 물품용 트레이(P-1401)",
+     "looks": "자료 없음",
+     "examples": [
+      "テイスウトレー(ケルン)"
+     ],
+     "search_en": "hospital par level tray storage Japan"
+    },
+    {
+     "name": "의료 수납 모듈·트레이",
+     "name_en": "medical storage module tray",
+     "what": "모듈 선반용 트레이(P-1402)",
+     "looks": "자료 없음",
+     "examples": [
+      "PT64 시리즈(サカセ化学工業)"
+     ],
+     "search_en": "Sakase medical storage module tray PT64"
+    }
+   ],
+   "products": [
+    {
+     "name": "정수 트레이·모듈 선반·보안박스",
+     "maker": "ケルン",
+     "country": "JP",
+     "field": "병원",
+     "url": "https://www.city.chiba.jp/byoin/kikaku/documents/shiyousho_zairyouyakuhinndana.pdf",
+     "url_note": "병원 사양서(참고품)",
+     "src": "P-1401"
+    },
+    {
+     "name": "의료 수납 모듈·트레이 PT64",
+     "maker": "サカセ化学工業",
+     "country": "JP",
+     "field": "병원",
+     "url": "https://www.city.chiba.jp/byoin/kikaku/documents/shiyousho_zairyouyakuhinndana.pdf",
+     "url_note": "병원 사양서(참고품)",
+     "src": "P-1402"
+    }
+   ],
+   "videos": [],
+   "search_en": "hospital supply storage module tray Sakase Kern Japan",
+   "evidence": [],
+   "flags": [
+    "근거 EV 없음, 플레이어 ID만"
+   ],
+   "data_level": "얇음"
+  },
+  {
+   "id": "NEW-G5-06",
+   "why_new": "J01·J02는 서랍·적층 표준 용기, 벽·패널에 거는 빈은 카드에 없음(P-1396)",
+   "class": "J 용기·트레이·수납 표준",
+   "name": "루버 패널 걸이형 수납 빈",
+   "name_en": "louvered panel hanging bins",
+   "what": "루버 패널에 걸어 쓰는 수납 빈(의료 수납 카탈로그, P-1396)",
+   "looks": "루버 패널+걸이 빈(AkroBins·Insight 빈 이름만)(P-1396)",
+   "how": "자료 없음",
+   "flow": [
+    "보관",
+    "키팅·피킹"
+   ],
+   "scale": "자료 없음",
+   "size": "자료 없음",
+   "capacity": "자료 없음",
+   "price": "자료 없음",
+   "price_type": "자료 없음",
+   "hospital": "의료시설용 카탈로그 운영, 병원 사용처 미확인(P-1396)",
+   "other": "자료 없음",
+   "korea": "국내 자료 없음",
+   "cases": {
+    "hospital": 0,
+    "other": 0,
+    "examples": []
+   },
+   "watch": "자료 없음",
+   "variants": [
+    {
+     "name": "루버 패널+빈",
+     "name_en": "louvered panel with bins",
+     "what": "패널에 빈을 걸어 진열(P-1396)",
+     "looks": "자료 없음",
+     "examples": [
+      "AkroBins·Insight 빈(Akro-Mils)"
+     ],
+     "search_en": "Akro-Mils louvered panel AkroBins medical storage"
+    }
+   ],
+   "products": [
+    {
+     "name": "루버 패널·AkroBins",
+     "maker": "Akro-Mils",
+     "country": "US",
+     "field": "병원",
+     "url": "https://www.cmecorp.com/akro-mils-30636-36-w-x-19-h-louvered-panel-gray-4-per-ctn.html",
+     "url_note": "",
+     "src": "P-1396"
+    }
+   ],
+   "videos": [],
+   "search_en": "louvered panel hanging bins medical supply Akro-Mils",
+   "evidence": [],
+   "flags": [
+    "근거 EV 없음, 플레이어 ID만"
+   ],
+   "data_level": "얇음"
+  },
+  {
+   "id": "NEW-G5-07",
+   "why_new": "I04 비전 인식은 고정 카메라 판독, 착용형 AR 안내는 카드에 없음(P-1522)",
+   "class": "I 식별·추적",
+   "name": "AR 작업 안내",
+   "name_en": "AR guidance for instrument preparation",
+   "what": "착용형 AR 기기로 기구 준비 작업을 안내하는 방식(연구, P-1522)",
+   "looks": "자료 없음(HoloLens 2·Azure Kinect 사용)",
+   "how": "자료 없음",
+   "flow": [
+    "키팅·피킹",
+    "식별·추적"
+   ],
+   "scale": "자료 없음",
+   "size": "자료 없음",
+   "capacity": "자료 없음",
+   "price": "자료 없음",
+   "price_type": "자료 없음",
+   "hospital": "대학병원 소독간호사 대상 기구 준비 연구(2026, P-1522)",
+   "other": "자료 없음",
+   "korea": "국내 자료 없음",
+   "cases": {
+    "hospital": 0,
+    "other": 0,
+    "examples": []
+   },
+   "watch": "자료 없음",
+   "variants": [
+    {
+     "name": "AR 헤드셋 안내",
+     "name_en": "AR headset guidance",
+     "what": "기구 준비 AR 안내(P-1522)",
+     "looks": "자료 없음",
+     "examples": [
+      "HoloLens 2·Azure Kinect(Microsoft)"
+     ],
+     "search_en": "augmented reality surgical instrument preparation HoloLens"
+    }
+   ],
+   "products": [
+    {
+     "name": "HoloLens 2·Azure Kinect",
+     "maker": "Microsoft",
+     "country": "US",
+     "field": "병원",
+     "url": "https://arxiv.org/html/2606.04992",
+     "url_note": "연구 논문",
+     "src": "P-1522"
+    }
+   ],
+   "videos": [],
+   "search_en": "augmented reality instrument tray preparation HoloLens 2",
+   "evidence": [],
+   "flags": [
+    "근거 EV 없음, 플레이어 ID만"
+   ],
+   "data_level": "얇음"
+  }
+ ]
+}

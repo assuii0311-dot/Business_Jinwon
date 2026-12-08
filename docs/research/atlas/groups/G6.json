@@ -1,0 +1,4559 @@
+{
+ "group": "G6",
+ "types": [
+  {
+   "id": "TE-M01",
+   "class": "M 통합 시스템",
+   "name": "마이크로 풀필먼트 패키지",
+   "name_en": "Micro-fulfillment center (MFC) package",
+   "what": "좁은 공간에 고밀도 저장과 로봇 피킹을 묶은 근거리 주문 처리 설비",
+   "looks": "빈을 쌓은 그리드나 고층 랙과 로봇, 작업 포트·스테이션(Pio 빈 403×603×312mm)",
+   "how": "로봇이 빈·토트를 꺼내 작업 포트로 보내고 작업자나 로봇팔이 주문별로 피킹",
+   "flow": [
+    "보관",
+    "키팅·피킹",
+    "통합 시스템"
+   ],
+   "scale": "Pio P100 최소 로봇 3대·포트 2개, 천장 2.7m 이상, 표준 설치 최단 5일(EV-1481)",
+   "size": "Pio 빈 403×603×312mm·30kg(EV-1481); Skypod 랙 최대 14m(EV-1503); RENATUS 700평·보 아래 5.5m(EV-2009)",
+   "capacity": "Pio 작업자당 시간당 최대 170라인(EV-1481); RENATUS 최대 1만5,633버킷(63L)·6만 SKU, 스테이션 12곳(EV-2009); 서울시 MFC 구상 하루 3,600상자(EV-0312)",
+   "price": "AutoStore 소형 약 100만·평균 300만~600만·대형 5,000만 달러 이상(2025-07, EV-0301); Pio P100 8만5,999달러~(2024-05, EV-0304)·15만3,300달러~(2026-12, EV-1481)+월 4,996달러~; Brightpick 로봇당 월 2,190달러, 선불 로봇당 1,000달러·최소 7만 달러, 최소 3년(EV-0306)",
+   "price_type": "혼합",
+   "hospital": "일본 병원 SPD 거점 자동창고가 병원 안 분산 피킹을 집약(CA-564); 우한아동병원 약품 창고 HAIPICK 2대(P-1282)",
+   "other": "식료품·화장품 근거리 주문 처리: Kroger-Ocado CFC, Walmart LFC, 올리브영 도심 MFC(CA-060, CA-062, CA-063)",
+   "korea": "올리브영 MFC 12곳 운영(2024, EV-0311), 서울시 주유소 스마트 MFC 실증 구상(EV-0312)",
+   "cases": {
+    "hospital": 1,
+    "other": 7,
+    "examples": [
+     "CA-564",
+     "CA-060",
+     "CA-063"
+    ]
+   },
+   "watch": [
+    "Kroger CFC 3곳 폐쇄·26억 달러 비용(EV-0309)",
+    "Takeoff Chapter 11(EV-0295)",
+    "Fabric 40% 감원·서비스형 포기(EV-0293)"
+   ],
+   "variants": [
+    {
+     "name": "큐브 그리드형",
+     "name_en": "Cube grid AS/RS",
+     "what": "그리드 위 로봇이 쌓인 빈을 꺼내 포트로 전달",
+     "looks": "알루미늄 그리드 안에 빈을 쌓고 위를 로봇이 주행, 옆에 작업 포트(EV-1481)",
+     "examples": [
+      "AutoStore(AutoStore, Kardex 유통)",
+      "Pio P100(Pio)"
+     ],
+     "search_en": "cube storage grid robot AutoStore Pio P100"
+    },
+    {
+     "name": "랙 등반 로봇형",
+     "name_en": "Rack-climbing tote robot system",
+     "what": "로봇이 랙을 오르내려 토트를 스테이션으로 운반",
+     "looks": "고층 랙(최대 14m)을 오르는 토트 로봇, 작업 스테이션(EV-1503)",
+     "examples": [
+      "Skypod(Exotec)",
+      "Alphabot(Alert Innovation)"
+     ],
+     "search_en": "Exotec Skypod rack climbing robot"
+    },
+    {
+     "name": "AMR+로봇팔형",
+     "name_en": "AMR with onboard picking arm",
+     "what": "이동 로봇 위 로봇팔이 랙 사이에서 토트 간 낱개 피킹",
+     "looks": "이동 로봇 위에 로봇팔을 얹고 랙 선반의 토트 사이를 주행",
+     "examples": [
+      "Autopicker(Brightpick)"
+     ],
+     "search_en": "Brightpick Autopicker robot picking"
+    },
+    {
+     "name": "셔틀·승강기형 거점 자동창고",
+     "name_en": "Shuttle-and-lift integrated AS/RS",
+     "what": "셔틀·승강기가 버킷을 피킹 스테이션으로 보내는 거점형",
+     "looks": "셔틀 46대·승강기 7기·스테이션 12곳, 63L 버킷, 상설 중2층(EV-2009, EV-2010)",
+     "examples": [
+      "RENATUS(RENATUS ROBOTICS)"
+     ],
+     "search_en": "RENATUS ROBOTICS automated warehouse shuttle"
+    }
+   ],
+   "products": [
+    {
+     "name": "AutoStore 소형 시스템",
+     "maker": "AutoStore(Kardex 유통)",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://www.kardex.com/en-us/blog/how-much-does-autostore-cost",
+     "url_note": "",
+     "src": "EV-0301"
+    },
+    {
+     "name": "Pio P100",
+     "maker": "Pio(AutoStore 계열)",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://pio.com/faq",
+     "url_note": "",
+     "src": "EV-1481"
+    },
+    {
+     "name": "Skypod",
+     "maker": "Exotec",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://www.exotec.com/news/exotec-celebrates-10-years-of-innovation-driving-a-new-era-of-warehouse-technology/",
+     "url_note": "",
+     "src": "EV-0307"
+    },
+    {
+     "name": "Autopicker",
+     "maker": "Brightpick",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://brightpick.ai/resources/how-brightpicks-raas-works/",
+     "url_note": "",
+     "src": "EV-0306"
+    },
+    {
+     "name": "SymMicro",
+     "maker": "Symbotic",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://www.retailtouchpoints.com/?p=622084",
+     "url_note": "",
+     "src": "EV-0300"
+    },
+    {
+     "name": "RENATUS 통합형 자동창고",
+     "maker": "RENATUS ROBOTICS",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.logi-today.com/913093",
+     "url_note": "",
+     "src": "EV-2009"
+    },
+    {
+     "name": "HAIPICK A42C(약품 창고 2대)",
+     "maker": "Hai Robotics",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.casestudies.com/company/hai-robotics/case-study/wuhan-childrens-hospital-customer-case-study",
+     "url_note": "",
+     "src": "P-1282"
+    },
+    {
+     "name": "Ocado 기반 CFC",
+     "maker": "Ocado(Kroger 운영)",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://www.news4jax.com/business/2025/11/18/kroger-closing-automated-fulfillment-centers-as-it-tries-to-make-delivery-faster-and-cheaper/",
+     "url_note": "",
+     "src": "EV-0309"
+    }
+   ],
+   "videos": [
+    {
+     "title": "HaiPick Climb Evolved / Mettler Toledo & Arvato HaiPick Climb [영상 페이지 열리지 않음]",
+     "url": "https://www.youtube.com/watch?v=gmQEMB5O94w",
+     "src": "EV-1758"
+    }
+   ],
+   "search_en": "micro-fulfillment center robot AutoStore Exotec Skypod",
+   "evidence": [
+    "EV-0293",
+    "EV-0294",
+    "EV-0295",
+    "EV-0296",
+    "EV-0297",
+    "EV-0298",
+    "EV-0299",
+    "EV-0300",
+    "EV-0301",
+    "EV-0302",
+    "EV-0303",
+    "EV-0304",
+    "EV-0305",
+    "EV-0306",
+    "EV-0307",
+    "EV-0308",
+    "EV-0309",
+    "EV-0310",
+    "EV-0311",
+    "EV-0312",
+    "EV-1481",
+    "EV-1503",
+    "EV-2009",
+    "EV-2010"
+   ],
+   "flags": [
+    "EV-0302 일부 다름: AutoStore FAQ의 '최소 2'는 포트가 아니라 무선 AP. 포트 최소 2개는 Pio FAQ(EV-1481) 값으로 씀",
+    "EV-0306 일부 다름: 원문은 로봇당 월 2,190달러, '1,900~2,200달러' 범위 없음. 월 1,900달러(2025 출시)는 EV-0305(열리지 않음)에만 있음",
+    "EV-0307 일부 다름: 로봇 '1만 대'(이상 표현 없음), 고객 사이트 200곳 이상",
+    "EV-0299 일부 다름: 5.2억 달러는 Walmart가 Symbotic에 줄 개발 대가, 400 APD는 성능 조건부, 12년 계약·Alphabot 언급 없음",
+    "EV-0297 일부 다름: Attabotics 자산·부채 수치와 BIA 제출일은 원문에 없음, 2025-09-17 LaFayette Systems 전 자산 인수만 확인",
+    "EV-0295 일부 다름: 무역채무 1,290만 달러는 원문에 없음(DIP 약 960만 달러만)",
+    "EV-0296 일부 다름: 계열사 사건은 2025-12-11 일괄 종결, 본 사건은 진행 중(채권 이의 기한 2026-12-28)",
+    "EV-0303 페이지 바뀜·삭제: Pio 월 4,996달러·구매/구독 구분은 Pio FAQ(EV-1481)로 확인",
+    "EV-0298·EV-0305·EV-0308·EV-0310 열리지 않음(검색 요약)"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-M02",
+   "class": "M 통합 시스템",
+   "name": "병원 물류 통합 솔루션",
+   "name_en": "Integrated hospital logistics solution",
+   "what": "병원 안 운반·보관·불출 설비를 한 공급사·SI가 묶어 공급",
+   "looks": "기송관·궤도 소차·운송 로봇·중앙약국 로봇·병동 캐비닛을 재고 SW로 연결한 복합 구성",
+   "how": "물품별로 기송관·로봇 등 운반 수단을 나누고 엘리베이터·자동문·재고 SW와 연동",
+   "flow": [
+    "운반",
+    "건물 연동",
+    "통합 시스템"
+   ],
+   "scale": "병원 단위 복합 구성. 병원 규모별 적정 로봇 대수 기준 없음(EV-0338); HOSPI는 대규모 개보수 불필요 주장(EV-0324, 열리지 않음)",
+   "size": "자료 없음",
+   "capacity": "궤도 소차 적재 10~30kg(EV-0327); TransLogic 한 설치처 하루 1만 건 이상(EV-0315, 열리지 않음); 한림대성심병원 로봇 77대 누적 5만1,092건(EV-0334); 장쑤성종양병원 한 병동 재고 3,870→1,980개(EV-2012)",
+   "price": "장쑤성종양병원 스마트 캐비닛 2차 창고 도입 전후(위안): 하드웨어 15.6만→91만, 소프트웨어 0→9만, 유지보수 1.2만→8만, 인건비 234만→58.8만, 합계 250.8만→166.8만(2022 vs 2023년 1~8월, EV-2012)",
+   "price_type": "자료 없음",
+   "hospital": "약품·검체·혈액·서류·린넨·급식 운반과 약품·소모품 보관·불출을 병원 전체로 연결(CA-065, CA-070, CA-566)",
+   "other": "병원 밖 SPD 물류센터 자동창고가 병원용 의료재료를 집약 출하(CA-564). 병원 외 업종 사례 자료 없음",
+   "korea": "지엠에스 TUG·Alice-K 공급(EV-0331, 열리지 않음), 크림봇 멀티 벤더 통합(EV-0332), 한림대성심병원 11종 77대(EV-0334), 충남대병원 뉴빌리티 실내외 실증(EV-0335)",
+   "cases": {
+    "hospital": 11,
+    "other": 0,
+    "examples": [
+     "CA-065",
+     "CA-564",
+     "CA-566"
+    ]
+   },
+   "watch": [
+    "단일 방식으로 병원 전체 물자 처리 불가, 기송은 원내 물자의 약 20%만(EV-0329)",
+    "규모별 적정 로봇 대수 기준 없음(EV-0338)",
+    "스마트 캐비닛은 연휴 비축 불가·대형 병동 하루 2~3회 보충(EV-2012)"
+   ],
+   "variants": [
+    {
+     "name": "기송관",
+     "name_en": "Pneumatic tube system",
+     "what": "공기압 튜브로 캐리어에 담은 소형·긴급품 전송",
+     "looks": "층·건물을 잇는 튜브망과 캐리어·스테이션, 캐리어 최대 15lbs(2008, EV-0316)",
+     "examples": [
+      "TransLogic(Swisslog Healthcare)",
+      "기송관 캐리어(Air Log Rohrpost)"
+     ],
+     "search_en": "hospital pneumatic tube system Swisslog TransLogic"
+    },
+    {
+     "name": "궤도 소차",
+     "name_en": "Track-guided container vehicle",
+     "what": "레일 위 용기 차량이 부서·층 사이 물품 운반",
+     "looks": "레일을 달리는 용기형 소차, 적재 10~30kg(EV-0327)",
+     "examples": [
+      "궤도 물류(瑞华康源)",
+      "궤도 물류(Siemens)"
+     ],
+     "search_en": "hospital track vehicle rail container transport system"
+    },
+    {
+     "name": "병원 운송 로봇",
+     "name_en": "Hospital delivery robot (AGV/AMR)",
+     "what": "엘리베이터·자동문과 연동해 약품·검체를 자율 운반",
+     "looks": "자율주행 운반 로봇, 잠금 수납으로 승인 직원만 수령(ZenaRx, EV-0320)",
+     "examples": [
+      "TUG·ZenaRx(ST Engineering Aethon)",
+      "HOSPI(Panasonic)",
+      "Alice-K(지엠에스)"
+     ],
+     "search_en": "hospital delivery robot Aethon TUG Panasonic HOSPI"
+    },
+    {
+     "name": "중앙약국 자동화",
+     "name_en": "Central pharmacy automation",
+     "what": "중앙약국에서 약을 로봇·캐러셀로 보관·피킹",
+     "looks": "중앙약국 피킹 로봇과 회전 캐러셀 저장장치(EV-0321, EV-0314)",
+     "examples": [
+      "XR2·Pharmacy Carousel(Omnicell)",
+      "BoxPicker·PillPick(Swisslog Healthcare)"
+     ],
+     "search_en": "central pharmacy robot Omnicell XR2 Swisslog BoxPicker"
+    },
+    {
+     "name": "병동 스마트 캐비닛 2차 창고",
+     "name_en": "Ward smart-cabinet sub-store",
+     "what": "병동 소모품을 캐비닛에 두고 출납·보충을 자동 관리",
+     "looks": "병동 일반 소모품 스마트 캐비닛, HIS 연동(EV-2012)",
+     "examples": [
+      "스마트 2차 창고(장쑤성종양병원)",
+      "XT 소모품 캐비닛(Omnicell)"
+     ],
+     "search_en": "hospital RFID smart cabinet ward supply inventory"
+    },
+    {
+     "name": "무인 스마트 보관실",
+     "name_en": "Unmanned smart storeroom",
+     "what": "AI·비전·중량·생체 인식으로 소모품 무인 보관",
+     "looks": "비전·중량 센서·생체 인식을 단 무인 보관 창고(EV-2011)",
+     "examples": [
+      "화시병원 무인 보관 시스템(공급사 자료 없음)"
+     ],
+     "search_en": "unmanned smart storeroom hospital consumables vision weight sensor"
+    }
+   ],
+   "products": [
+    {
+     "name": "TransLogic 기송관·운송 시스템(TranspoNet)",
+     "maker": "Swisslog Healthcare",
+     "country": "CH",
+     "field": "병원",
+     "url": "https://www.kuka.com/-/media/swisslog-healthcare/documents/products-and-services/transport/transponet/transponet-overview_en_apac.pdf",
+     "url_note": "",
+     "src": "EV-0313"
+    },
+    {
+     "name": "BoxPicker·PillPick·Pharmacy Manager",
+     "maker": "Swisslog Healthcare",
+     "country": "CH",
+     "field": "병원",
+     "url": "https://www.swisslog-healthcare.com/en-au",
+     "url_note": "",
+     "src": "EV-0314"
+    },
+    {
+     "name": "ZenaRx(TUG T2 업그레이드)",
+     "maker": "ST Engineering Aethon",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://stengg.com/en/newsroom/news-releases/st-engineering-aethon-launches-zenarx-redefining-secure-delivery-of-medications-specimens",
+     "url_note": "",
+     "src": "EV-0320"
+    },
+    {
+     "name": "HOSPI·HOSPI Trail",
+     "maker": "Panasonic",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.panasonic.com/jp/company/ppe/hospi.html",
+     "url_note": "원문 대조 '열리지 않음'(접속 차단), 다른 주소 없음",
+     "src": "EV-0324"
+    },
+    {
+     "name": "XT 자동 공급 캐비닛",
+     "maker": "Omnicell",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.omnicell.com/points-of-care/xt-automated-supply-dispensing-cabinets/",
+     "url_note": "",
+     "src": "EV-0322"
+    },
+    {
+     "name": "Pyxis MedStation ES·Pyxis Logistics",
+     "maker": "BD",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.bd.com/en-us/products-and-solutions/solutions/medication-management-solutions/enterprise-medication-management-solution",
+     "url_note": "",
+     "src": "EV-0323"
+    },
+    {
+     "name": "병원 AMR(同济·浙一병원)",
+     "maker": "MiR(Mobile Industrial Robots)",
+     "country": "DK",
+     "field": "공통",
+     "url": "https://mobile-industrial-robots.com/cases/2-leading-hospitals",
+     "url_note": "",
+     "src": "EV-0330"
+    },
+    {
+     "name": "멀티 벤더 병원 로봇 통합",
+     "maker": "크림봇",
+     "country": "KR",
+     "field": "병원",
+     "url": "https://isplus.com/article/view/isp202610060064",
+     "url_note": "",
+     "src": "EV-0332"
+    },
+    {
+     "name": "기송관 캐리어",
+     "maker": "Air Log Rohrpost GmbH",
+     "country": "DE",
+     "field": "공통",
+     "url": "https://www.air-log.com/en/carriers.html",
+     "url_note": "",
+     "src": "P-1772"
+    },
+    {
+     "name": "병원 물류 전송 시스템(기송·레일·박스)",
+     "maker": "曼彻彼斯智慧科技",
+     "country": "CN",
+     "field": "병원",
+     "url": "https://www.cn-healthcare.com/articlewm/20250606/wap-content-1651460.html",
+     "url_note": "",
+     "src": "P-1799"
+    }
+   ],
+   "videos": [
+    {
+     "title": "Aethon TUG robots deliver medications in hospitals [영상 페이지 열리지 않음]",
+     "url": "https://www.youtube.com/watch?v=v7dE9AGiKQo",
+     "src": "EV-1753"
+    },
+    {
+     "title": "Meet Moxi the Robot from Diligent Robotics [영상 페이지 열리지 않음]",
+     "url": "https://www.youtube.com/watch?v=TAS0LpNR-Gw",
+     "src": "EV-1755"
+    },
+    {
+     "title": "한림대 강남성심병원 엘리베이터 타는 약제배송로봇(마로솔) [영상 페이지 열리지 않음]",
+     "url": "https://www.youtube.com/watch?v=VwNz0_jlVQI",
+     "src": "EV-1756"
+    },
+    {
+     "title": "병원 약품 이송, 이제 로봇이 합니다(크림봇) [영상 페이지 열리지 않음]",
+     "url": "https://www.youtube.com/watch?v=zYlX9QAVxQI",
+     "src": "EV-1757"
+    },
+    {
+     "title": "Pentalym RFID Smart Cabinet overview [영상 페이지 열리지 않음]",
+     "url": "https://www.youtube.com/watch?v=TrNa6Ebr5go",
+     "src": "EV-1762"
+    }
+   ],
+   "search_en": "hospital logistics automation pneumatic tube delivery robot Swisslog Aethon TUG",
+   "evidence": [
+    "EV-0313",
+    "EV-0314",
+    "EV-0315",
+    "EV-0316",
+    "EV-0317",
+    "EV-0318",
+    "EV-0319",
+    "EV-0320",
+    "EV-0321",
+    "EV-0322",
+    "EV-0323",
+    "EV-0324",
+    "EV-0325",
+    "EV-0326",
+    "EV-0327",
+    "EV-0328",
+    "EV-0329",
+    "EV-0330",
+    "EV-0331",
+    "EV-0332",
+    "EV-0333",
+    "EV-0334",
+    "EV-0335",
+    "EV-0336",
+    "EV-0337",
+    "EV-0338",
+    "EV-2009",
+    "EV-2010",
+    "EV-2011",
+    "EV-2012"
+   ],
+   "flags": [
+    "EV-0314 일부 다름: 원문에 AutoCarousel 없음(EvoTec이 나옴), PillPick은 기송관과 직접 통합으로 소개",
+    "EV-0321 일부 다름: '2025 출시'는 MedVision 항목, Central Pharmacy Manager에는 출시 연도 없음",
+    "EV-0322 일부 다름: XT 캐비닛의 로트·일련번호·유효기간 추적, 수술 환경 용도 문구 없음",
+    "EV-0323 일부 다름: Rowa는 링크에만, Cato와 제네바대학병원 사례 없음(고객 사례는 AdventHealth) → CA-074 쓰지 않음",
+    "EV-0327 일부 다름: 공개 부분은 기송·궤도 소차·로봇 3방식만, 중형 박스식·기송 20% 평가는 유료 부분. 20%는 EV-0329 문장",
+    "EV-0329 일부 다름: '단관 기송' 표현 없음, 천여 개 병원 물류 전송 시스템 설치는 확인",
+    "EV-0333 원문에 없음: 도구공간·고려대구로병원 실증·엘리베이터 직접 통신 내용 없음 → 도구공간 서술과 CA-066 쓰지 않음",
+    "EV-0335 일부 다름: 기사 입력 2026-09-30, 10월은 운영 시작 시점",
+    "EV-0315·EV-0316·EV-0324·EV-0331 열리지 않음(검색 요약)"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-M03",
+   "class": "M 통합 시스템",
+   "name": "스마트 약국 통합",
+   "name_en": "Integrated smart pharmacy automation",
+   "what": "처방 접수부터 보관·조제·검수·불출까지 약국 장비와 SW를 잇는 통합",
+   "looks": "RFID 토트 컨베이어, 잠금 디스펜싱 셀, 바이알 계수 로봇, 로봇팔, 접수 키오스크",
+   "how": "처방·WMS가 주문을 할당, 토트가 필요한 스테이션만 돌며 계수·라벨·검수 후 포장",
+   "flow": [
+    "키팅·피킹",
+    "식별·추적",
+    "통합 시스템"
+   ],
+   "scale": "지역약국은 키오스크 1대부터(EV-2302); BoxPicker 최소 2모듈(이중온도 3모듈, EV-1433); 중앙조제는 102,000 sq ft급 허브(EV-2299)",
+   "size": "BoxPicker 모듈 폭 1,230·깊이 1,602·높이 2,991mm, 최소 길이 3,525mm(EV-1433); Walmart 허브 102,000 sq ft(EV-2299); 징둥대약방 창고 2만㎡·고층 랙 12m(EV-2318)",
+   "capacity": "XR2 대당 평균 시간당 700개(텍사스아동병원, EV-1635); BoxPicker 시간당 최대 220회·최소 시스템 436박스(EV-1433); MENITH 분당 최대 120포(EV-0745); Geisinger 10시간 교대 최대 6,700건(EV-2298); Walmart 하루 최대 10만 건(EV-2299)",
+   "price": "독일 약국 피킹 로봇 입문형 약 7만 유로~·모듈형 10만 유로 초과·유지보수 월 400~500유로(2024-09, EV-1191); 주사제 ADS 1대 약 10억 원(2019, EV-2131); 약국 키오스크 월 9만~18만원·3년 약정(2019, EV-2302)",
+   "price_type": "혼합",
+   "hospital": "병원 약제부 자동조제분출기·주사약 자동분배·중앙약국 로봇·ADC·기송관 연결(EV-2296, EV-2297), 병원 계열 우편 약국(CA-653); 텍사스아동병원 XR2 5대 24시간 가동(EV-1635), 계명대 동산병원 주사제 ADS 2대(EV-2131)",
+   "other": "약국 체인 중앙조제 허브, 온라인 약국 창고, 지역약국 접수 키오스크(CA-654, CA-656, CA-657)",
+   "korea": "자동조제분출기 도입 병원 38곳·주사약 자동분배 6곳(2023, EV-2296), 온키오스크(EV-2302, EV-2303), 양산부산대병원 스마트물류창고 계획(EV-1495); 제이브이엠 ATDPS·MENITH·ADC INTIPharm(EV-0745, EV-0670), BD Rowa 국내 유통 트리콤솔루션(EV-1690), 문전약국 키오스크·ATC 각 3대(EV-0361)",
+   "cases": {
+    "hospital": 1,
+    "other": 5,
+    "examples": [
+     "CA-653",
+     "CA-654",
+     "CA-657"
+    ]
+   },
+   "watch": [
+    "인터페이스·SW·HW 장애 다운타임, 높은 초기·유지비(EV-2297)",
+    "중앙조제 처방 약 30%는 수작업(EV-2300)",
+    "약국 피킹 로봇은 인력 절감 기대가 어렵고 비용 상쇄에 고객 약 10% 증가 필요(EV-1191)"
+   ],
+   "variants": [
+    {
+     "name": "병원 약제부 자동화",
+     "name_en": "Hospital pharmacy automation",
+     "what": "중앙약국 로봇·캐러셀과 병동 ADC를 처방 전산과 연결",
+     "looks": "중앙약국 조제 로봇·캐러셀, 병동·ICU 분산 ADC, 기송관(EV-2297)",
+     "examples": [
+      "XR2·Pharmacy Carousel(Omnicell)",
+      "BoxPicker·PillPick(Swisslog Healthcare)",
+      "Pyxis(BD)"
+     ],
+     "search_en": "hospital pharmacy automation Omnicell XR2 Swisslog BoxPicker"
+    },
+    {
+     "name": "중앙조제·우편 약국 라인",
+     "name_en": "Central fill & mail-order pharmacy line",
+     "what": "토트가 계수·라벨·검수 스테이션을 도는 대량 조제",
+     "looks": "RFID 토트 컨베이어, 잠금 디스펜싱 셀, 바이알 계수 로봇, 로봇팔(EV-2298, EV-2300)",
+     "examples": [
+      "Parata 계수 로봇(BD, Geisinger 사용)",
+      "RoboPharma(Capsa Healthcare)"
+     ],
+     "search_en": "central fill pharmacy automation vial filling robot"
+    },
+    {
+     "name": "온라인 약국 풀필먼트 창고",
+     "name_en": "Online pharmacy fulfillment warehouse",
+     "what": "GSP 구역 분리 창고에서 컨베이어·전자라벨로 피킹",
+     "looks": "2만㎡, 고층 랙 12m, 바코드·RFID 컨베이어, 전자라벨 피킹(EV-2318)",
+     "examples": [
+      "징둥대약방 칭다오 창고(JD Health)"
+     ],
+     "search_en": "online pharmacy warehouse conveyor pick to light JD"
+    },
+    {
+     "name": "약국 접수·결제 키오스크",
+     "name_en": "Pharmacy prescription kiosk",
+     "what": "처방전 스캔·선결제 후 조제기로 전송하는 무인 접수기",
+     "looks": "9.7·15·21.5·43인치 화면 키오스크(EV-2302)",
+     "examples": [
+      "온키오스크(온라인팜·SK브로드밴드)"
+     ],
+     "search_en": "pharmacy prescription kiosk self check-in payment"
+    },
+    {
+     "name": "파우치 조제기(ATC)",
+     "name_en": "Automatic tablet dispensing & packaging",
+     "what": "처방에 맞춰 정제를 파우치로 자동 조제·포장",
+     "looks": "파우치형 조제기(JV-300NS~JV-576NS), 로봇팔 기반 신형 MENITH(EV-0745)",
+     "examples": [
+      "ATDPS·MENITH(제이브이엠)"
+     ],
+     "search_en": "automatic tablet dispensing packaging machine JVM MENITH"
+    },
+    {
+     "name": "완제품 박스 보관 로봇",
+     "name_en": "Pharmacy box storage & picking robot",
+     "what": "입고 박스를 측정·적재하고 처방 시 로봇이 꺼내 보냄",
+     "looks": "광학 스캐너로 박스 외형 측정, 그리퍼가 고밀도 적재, 피킹 팔이 컨베이어로 출고(EV-1689)",
+     "examples": [
+      "Vmax·Smart(BD Rowa, 트리콤솔루션 유통)"
+     ],
+     "search_en": "BD Rowa Vmax pharmacy storage robot"
+    }
+   ],
+   "products": [
+    {
+     "name": "XR2·Pharmacy Carousel·Central Pharmacy Manager",
+     "maker": "Omnicell",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.omnicell.com/products/pharmacy-carousel",
+     "url_note": "",
+     "src": "EV-1446"
+    },
+    {
+     "name": "BoxPicker BPS-200(사양서)·PillPick",
+     "maker": "Swisslog Healthcare",
+     "country": "CH",
+     "field": "병원",
+     "url": "https://www.swisslog-healthcare.com/-/media/swisslog-healthcare/documents/products-and-services/pharmacy-automation/boxpicker/bps-200-boxpicker-specification.pdf",
+     "url_note": "",
+     "src": "EV-1433"
+    },
+    {
+     "name": "Pyxis·Parata",
+     "maker": "BD",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.bd.com/en-us/products-and-solutions/solutions/medication-management-solutions/enterprise-medication-management-solution",
+     "url_note": "",
+     "src": "EV-0323"
+    },
+    {
+     "name": "BD Rowa Vmax(第二大阪けいさつ病院)",
+     "maker": "BD Rowa",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.yakuji.co.jp/entry112080.html",
+     "url_note": "",
+     "src": "P-1285"
+    },
+    {
+     "name": "RFID 약품 관리 캐비닛 AMiS-870",
+     "maker": "Advantech",
+     "country": "TW",
+     "field": "병원",
+     "url": "https://www.advantech.com/ko-kr/resources/case-study/copy-of-transforming-medication-management-with-advantech’s-automated-dispensing-cabinet",
+     "url_note": "",
+     "src": "P-316"
+    },
+    {
+     "name": "Central Fill and Mail Order",
+     "maker": "ScriptPro",
+     "country": "자료 없음",
+     "field": "공통",
+     "url": "https://scriptpro.com/central-fill-and-mail-order/",
+     "url_note": "원문 대조 '열리지 않음'(접속 차단), 다른 주소 없음",
+     "src": "EV-2301"
+    },
+    {
+     "name": "온키오스크",
+     "maker": "온라인팜·SK브로드밴드",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://www.dailypharm.com/user/news/74021",
+     "url_note": "",
+     "src": "EV-2302"
+    },
+    {
+     "name": "ATDPS·MENITH 파우치 조제기",
+     "maker": "제이브이엠(JVM)",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://www.komachine.com/ko/companies/JVM",
+     "url_note": "",
+     "src": "EV-0745"
+    },
+    {
+     "name": "BD Rowa Vmax·Smart(국내 유통)",
+     "maker": "트리콤솔루션",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://tricomsol.co.kr",
+     "url_note": "",
+     "src": "EV-1690"
+    }
+   ],
+   "videos": [
+    {
+     "title": "The pharmacy robot(Leicestershire Partnership NHS Trust) 외 약국 로봇 영상 [영상 페이지 열리지 않음]",
+     "url": "https://www.youtube.com/watch?v=6tsebHepp2k",
+     "src": "EV-1761"
+    }
+   ],
+   "search_en": "pharmacy automation robot central fill Omnicell XR2 BD Rowa",
+   "evidence": [
+    "EV-0228",
+    "EV-0314",
+    "EV-0321",
+    "EV-0323",
+    "EV-0361",
+    "EV-0670",
+    "EV-0745",
+    "EV-1191",
+    "EV-1433",
+    "EV-1446",
+    "EV-1495",
+    "EV-1635",
+    "EV-1636",
+    "EV-1689",
+    "EV-1690",
+    "EV-2131",
+    "EV-2286",
+    "EV-2296",
+    "EV-2297",
+    "EV-2298",
+    "EV-2299",
+    "EV-2300",
+    "EV-2301",
+    "EV-2302",
+    "EV-2303",
+    "EV-2315",
+    "EV-2318"
+   ],
+   "flags": [
+    "EV-0314 일부 다름: AutoCarousel 없음(EvoTec), 미국 사이트 설명 없음",
+    "EV-0321 일부 다름: '2025 출시'는 MedVision 항목",
+    "EV-0323 일부 다름: Rowa는 링크에만, Cato·제네바대학병원 사례 없음",
+    "EV-2301 열리지 않음(VA·ScriptPro·Capsa 수치는 검색 요약)",
+    "보충 근거(evidence_cited.md)로 XR2 시간당 700개(EV-1635), BoxPicker 최소 2모듈·사양(EV-1433), 독일 피킹 로봇 7만 유로(EV-1191) 채움",
+    "EV-0228 일부 다름: 원문은 기존 DPC에 AMR 접목(DPS는 대비 대상)",
+    "EV-1636 열리지 않음(The Christ Hospital XR2 오류율 0%는 검색 요약)",
+    "EV-1689: 브런치 커뮤니티 글(부산대병원·고려대 안산병원 ADS 수치는 회사·글쓴이 인용)"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-M04",
+   "class": "M 통합 시스템",
+   "name": "무인 매장·픽업 자동화(참고)",
+   "name_en": "Unmanned store & automated pickup",
+   "what": "직원 없이 상품·약을 고르거나 주문품을 찾아가게 하는 매장·픽업 설비",
+   "looks": "출입 인증 매장(카메라·선반 RFID), 높이 17피트 픽업 타워, 벽면형 로봇 보관함",
+   "how": "카메라·무게 센서·RFID가 집은 상품을 추적해 퇴장 시 결제, 보관함은 로봇이 주문품 반출",
+   "flow": [
+    "수취·전달",
+    "출고·불출",
+    "식별·추적"
+   ],
+   "scale": "기존 편의점에 장비 추가, 설치비 본사 부담·점주 사용료(이마트24, EV-2309)",
+   "size": "Walmart 픽업 타워 높이 17피트(EV-2313); 약국 키오스크 9.7~43인치(EV-2302); 징둥 자조 약품기 약 20㎡(EV-2317)",
+   "capacity": "Cleveron 보관함 택배 수령 10초(EV-2314); BayCare 병원 매장 영업시간 외 거래 37%(EV-2312); 징둥 약품기 1.2만여 박스·유리판 약 400장(EV-2317); MedCenter 하루 40~300건·90초 안 불출(EV-2292)",
+   "price": "이마트24 장비 설치비 본사 부담·점주 사용료(금액 없음, EV-2309); 약국 키오스크 월 9만~18만원(2019, EV-2302); 징둥 스마트 판매함 시장 평균 3만~5만 위안(2025-08, EV-2293)",
+   "price_type": "혼합",
+   "hospital": "병원 안 24시간 Just Walk Out 매장, 직원 사원증 결제(CA-662, CA-663, CA-664); 외래약국 약 수령 락커(P-1473); 병원 약 수령 락커 Guy's·Denver Health 3대·Phoebe Putney 직원용(EV-1704, EV-1705, EV-1703)",
+   "other": "편의점 하이브리드·완전 무인점, 대형마트 픽업 타워, 택배 보관함, 중국 스마트 약국(CA-660, CA-665, CA-666)",
+   "korea": "이마트24 1,680점·GS25 790점·CU 약 400점 하이브리드(2023, EV-2309, EV-2310), 약국 온키오스크(EV-2302). 국내 병원 무인 매장 자료 없음; 무인점포 약 1만2,000개(2025말 추산, EV-1200), 화상투약기 실증특례 조건부 승인(2022, EV-2282), 약사법상 약국 외 장소 의약품 판매 금지(EV-2286)",
+   "cases": {
+    "hospital": 3,
+    "other": 4,
+    "examples": [
+     "CA-662",
+     "CA-660",
+     "CA-665"
+    ]
+   },
+   "watch": [
+    "Walmart 픽업 타워 약 300대 철거·약 1,300대 휴면(EV-2313)",
+    "MedAvail 2024-01 정규직 약 40% 해고, 2024-02 파산 관련 공시(EV-2291)",
+    "무인 시간 주류·담배 판매 불가·화재 시 점주 출동(EV-2309), 무인카페 기계 오작동 반복으로 폐업(EV-1193)"
+   ],
+   "variants": [
+    {
+     "name": "무인·하이브리드 매장",
+     "name_en": "Cashierless & hybrid store",
+     "what": "출입 인증 후 셀프계산하거나 센서 추적으로 자동 결제",
+     "looks": "출입 인증 매장, 천장 카메라 또는 선반 RFID, AI 비전+무게 센서(EV-2309, EV-2311)",
+     "examples": [
+      "Just Walk Out(Amazon)",
+      "스마트코엑스점(이마트24)"
+     ],
+     "search_en": "Amazon Just Walk Out hospital store cashierless"
+    },
+    {
+     "name": "자동 픽업 타워·로봇 보관함",
+     "name_en": "Automated pickup tower & robotic parcel terminal",
+     "what": "주문품을 로봇이 꺼내 주는 무인 수령 설비",
+     "looks": "높이 17피트 타워, 벽면 설치형 로봇 보관함(Cleveron 402, EV-2313, EV-2314)",
+     "examples": [
+      "Cleveron 402·403(Cleveron)",
+      "Walmart 픽업 타워(Cleveron 제조·Bell & Howell 판매)"
+     ],
+     "search_en": "Cleveron robotic parcel terminal pickup tower"
+    },
+    {
+     "name": "약 수령 락커",
+     "name_en": "Medicine collection locker",
+     "what": "외래·직원 처방약을 칸에 넣어 두고 인증 수령",
+     "looks": "칸형 락커, 터치스크린 코드 입력·생년월일 확인, 거래 카메라 기록(EV-1705)",
+     "examples": [
+      "외래약국 락커(Boots, Guy's Hospital)",
+      "직원 약국 스마트 락커(Phoebe Putney)",
+      "처방약 수령 락커(Denver Health)"
+     ],
+     "search_en": "hospital pharmacy medicine collection locker"
+    },
+    {
+     "name": "약국 접수 키오스크",
+     "name_en": "Pharmacy kiosk",
+     "what": "처방전 바코드 스캔·선결제 후 조제기로 전송",
+     "looks": "9.7~43인치 화면 4종 키오스크(EV-2302)",
+     "examples": [
+      "온키오스크(온라인팜·SK브로드밴드)"
+     ],
+     "search_en": "pharmacy prescription kiosk payment"
+    },
+    {
+     "name": "무인 약 판매(수령)기",
+     "name_en": "Unattended medicine vending/pickup machine",
+     "what": "약국이 원격 관리하는 무인 약 판매·수령 기기",
+     "looks": "택배 보관함 같은 화면·수령 칸, 뒤쪽 밀폐 선반과 피킹 로봇팔(EV-2317)",
+     "examples": [
+      "자조 판매(수령) 약품기(JD Health)",
+      "MedCenter(MedAvail)",
+      "OTC 판매기 실증(다이쇼제약)"
+     ],
+     "search_en": "JD Health medicine vending machine unattended pharmacy"
+    },
+    {
+     "name": "휴머노이드 약국 로봇",
+     "name_en": "Humanoid pharmacy robot",
+     "what": "이동형 양팔 로봇이 약을 찾아 소분·포장(시연 미확인)",
+     "looks": "이동형 양팔 로봇(Galbot G1, P-1434)",
+     "examples": [
+      "Galbot G1(银河通用)"
+     ],
+     "search_en": "Galbot G1 humanoid pharmacy robot"
+    }
+   ],
+   "products": [
+    {
+     "name": "Just Walk Out",
+     "maker": "Amazon",
+     "country": "US",
+     "field": "공통",
+     "url": "https://www.justwalkout.com/resources/solving-healthcares-late-night-service-gap",
+     "url_note": "",
+     "src": "EV-2312"
+    },
+    {
+     "name": "Cleveron 402·403 로봇 보관함",
+     "maker": "Cleveron",
+     "country": "EE",
+     "field": "병원 밖",
+     "url": "https://cleveron.com/",
+     "url_note": "",
+     "src": "EV-2314"
+    },
+    {
+     "name": "Walmart 자동 픽업 타워",
+     "maker": "Bell & Howell(판매)",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://drugstorenews.com/walmart-reportedly-removing-its-automated-pickup-towers",
+     "url_note": "원문 대조 '열리지 않음'(접속 차단), 다른 주소 없음",
+     "src": "P-1902"
+    },
+    {
+     "name": "온키오스크",
+     "maker": "온라인팜·SK브로드밴드",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://www.dailypharm.com/user/news/74021",
+     "url_note": "",
+     "src": "EV-2302"
+    },
+    {
+     "name": "외래약국 약 수령 락커",
+     "maker": "Boots(Guy's Hospital)",
+     "country": "GB",
+     "field": "병원",
+     "url": "https://www.guysandstthomas.nhs.uk/our-services/pharmacy/medicine-collection-lockers",
+     "url_note": "",
+     "src": "EV-1704"
+    },
+    {
+     "name": "스마트 택배 락커(병원 배송 제안)",
+     "maker": "Parcel Pending by Quadient",
+     "country": "US",
+     "field": "병원",
+     "url": "https://www.parcelpending.com/en-gb/blog/rethinking-hospital-deliveries-to-support-nhs-productivity-goals/",
+     "url_note": "",
+     "src": "P-1468"
+    },
+    {
+     "name": "MedCenter(애리조나 시범)",
+     "maker": "MedAvail(Express Scripts 협력)",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://www.drugtopics.com/view/prescription-drugs-coming-machine-near-you",
+     "url_note": "",
+     "src": "EV-2292"
+    },
+    {
+     "name": "자조 판매(수령) 약품기",
+     "maker": "JD Health",
+     "country": "CN",
+     "field": "병원 밖",
+     "url": "https://news.10jqka.com.cn/20260212/c674747143.shtml",
+     "url_note": "",
+     "src": "EV-2317"
+    },
+    {
+     "name": "Galbot G1",
+     "maker": "银河通用(Galbot)",
+     "country": "CN",
+     "field": "병원 밖",
+     "url": "https://m.bjnews.com.cn/detail/1790598880129653.html",
+     "url_note": "",
+     "src": "P-1434"
+    },
+    {
+     "name": "처방약 수령 락커(외래약국 3대)",
+     "maker": "Denver Health",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.denverhealth.org/news/2022/07/new-pharmacy-lockers-safe-secure-and-saves-time",
+     "url_note": "",
+     "src": "EV-1705"
+    }
+   ],
+   "videos": [],
+   "search_en": "cashierless store Just Walk Out robotic pickup locker Cleveron",
+   "evidence": [
+    "EV-1193",
+    "EV-1200",
+    "EV-1690",
+    "EV-1703",
+    "EV-1704",
+    "EV-1705",
+    "EV-2282",
+    "EV-2286",
+    "EV-2287",
+    "EV-2291",
+    "EV-2292",
+    "EV-2293",
+    "EV-2302",
+    "EV-2303",
+    "EV-2309",
+    "EV-2310",
+    "EV-2311",
+    "EV-2312",
+    "EV-2313",
+    "EV-2314",
+    "EV-2316",
+    "EV-2317"
+   ],
+   "flags": [
+    "EV-2313 열리지 않음(Walmart 픽업 타워 수치는 검색 요약)",
+    "보충 근거로 징둥 판매기 약 20㎡·1.2만 박스(EV-2317), MedCenter 하루 40~300건(EV-2292), 판매함 3만~5만 위안(EV-2293) 채움",
+    "EV-2293: 3만~5만 위안은 중국기업가 인용 시장 평균가"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-M05",
+   "class": "M 통합 시스템",
+   "name": "실험실 검체 이송 트랙(참고)",
+   "name_en": "Total laboratory automation (TLA) sample track",
+   "what": "검사실 안에서 검체 튜브를 전처리·분석기·냉장 보관 사이로 자동 이송",
+   "looks": "분석기를 잇는 벨트 트랙, 튜브를 꽂은 랙·퍽 캐리어, 냉장 저장 모듈",
+   "how": "랙·퍽 캐리어가 벨트로 이동하거나 캐리어가 자율 주행, RFID로 경로 지정, LIS 연동",
+   "flow": [
+    "운반",
+    "보관",
+    "통합 시스템"
+   ],
+   "scale": "검사실 공간 리모델링이 흔히 필요(EV-2321)",
+   "size": "자료 없음(트랙 길이 기사 미기재, EV-2322)",
+   "capacity": "최대 트랙 처리량(튜브/시간): Abbott GLP 8,000, Siemens Aptio 3,600, Roche CCM 레인당 1,400, Beckman Power Express·Thermo 1,200; 냉장 모듈 5,000~21,000튜브(EV-2320); XPlanar 무버 최고 3m/s(EV-2325); GC녹십자 HVS 최대 61만 개 보관(EV-1833)",
+   "price": "금액 자료 없음. 장비·기반 공사 초기 비용이 크다는 서술만(EV-2321)",
+   "price_type": "자료 없음",
+   "hospital": "상급종합 36/47곳(77%)·종합병원 58/331곳(18%) TLA 운영(2024, EV-2319); 순천향대 천안병원 CCM+UCM2(CA-669); 고려대 안산병원 TLA 도입·검사실 면적 45% 이상 확대(2026, EV-1832)",
+   "other": "수탁검사센터 21/52곳(EV-2319, CA-671), 제약·바이오 실험실 웰 플레이트 이송(CA-673)",
+   "korea": "국내 115개 기관 TLA, 점유율 Roche 39%·Beckman 14%·Siemens 13%·Hitachi 13%·A&T 12%·Abbott 7%(EV-2319); 300병상 미만 종합병원 검사실 18곳은 인편 16·기송관 4·덤웨이터 3, 컨베이어 없음(2018 조사, EV-2331)",
+   "cases": {
+    "hospital": 4,
+    "other": 3,
+    "examples": [
+     "CA-669",
+     "CA-671",
+     "CA-673"
+    ]
+   },
+   "watch": [
+    "공기 압축기 소음, 비정형 튜브·LIS 연동 어려움(EV-2321)",
+    "고장 시 검사실 운영 크게 흔들림(EV-2321)",
+    "중국 시장 외산 5개사 약 90%(EV-2327)"
+   ],
+   "variants": [
+    {
+     "name": "랙 컨베이어형",
+     "name_en": "Rack conveyor track",
+     "what": "튜브 여러 개를 담은 랙을 벨트로 이동",
+     "looks": "튜브 여러 개를 꽂은 랙이 벨트 트랙을 이동, 수직 트랙(Roche CCM, EV-2320)",
+     "examples": [
+      "cobas Connection Modules(Roche)",
+      "TCAutomation(Thermo Fisher)"
+     ],
+     "search_en": "Roche cobas connection modules laboratory automation track"
+    },
+    {
+     "name": "단일 캐리어(퍽) 컨베이어형",
+     "name_en": "Single-tube puck conveyor",
+     "what": "튜브 1개씩 퍽에 꽂아 벨트로 이동, RFID 라우팅",
+     "looks": "튜브 1개를 꽂은 퍽 캐리어가 벨트 트랙을 이동(EV-2320)",
+     "examples": [
+      "Power Express(Beckman Coulter)",
+      "Aptio(Siemens Healthineers)"
+     ],
+     "search_en": "Beckman Coulter Power Express Siemens Aptio track"
+    },
+    {
+     "name": "자율 주행 캐리어형",
+     "name_en": "Self-propelled carrier track",
+     "what": "튜브 캐리어가 스스로 주행하는 3D 트랙",
+     "looks": "자율 주행 단일 캐리어(iCAR), 3D 트랙(EV-2320)",
+     "examples": [
+      "GLP systems Track(Abbott)"
+     ],
+     "search_en": "Abbott GLP systems Track iCAR"
+    },
+    {
+     "name": "자기 이송면형",
+     "name_en": "Magnetic transport surface",
+     "what": "이송면 아래 전자기 액추에이터가 자석 캐리어를 이동",
+     "looks": "평면 이송면 위 영구자석 캐리어, 아래 전자기 액추에이터(EV-2326)",
+     "examples": [
+      "US10352953B2 특허(Roche Diagnostics)"
+     ],
+     "search_en": "magnetic sample carrier transport surface laboratory"
+    },
+    {
+     "name": "자기부상 평면 무버",
+     "name_en": "Magnetic levitation planar mover",
+     "what": "자기부상 무버가 워크셀 사이로 웰 플레이트 이송",
+     "looks": "모터 타일 위 무버, 6자유도·리프트 최대 5mm·회전 360°(EV-2325)",
+     "examples": [
+      "XPlanar(Beckhoff, Biosero 워크셀)"
+     ],
+     "search_en": "Beckhoff XPlanar lab automation planar motor"
+    }
+   ],
+   "products": [
+    {
+     "name": "cobas Connection Modules·UCM2",
+     "maker": "Roche",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://view.asiae.co.kr/en/article/2025040314510341420",
+     "url_note": "",
+     "src": "EV-2324"
+    },
+    {
+     "name": "GLP systems Track",
+     "maker": "Abbott",
+     "country": "US",
+     "field": "병원",
+     "url": "https://synapse.koreamed.org/articles/1516092326",
+     "url_note": "",
+     "src": "EV-2320"
+    },
+    {
+     "name": "Power Express",
+     "maker": "Beckman Coulter",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://synapse.koreamed.org/articles/1516092326",
+     "url_note": "",
+     "src": "EV-2320"
+    },
+    {
+     "name": "Aptio",
+     "maker": "Siemens Healthineers",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://synapse.koreamed.org/articles/1516092326",
+     "url_note": "",
+     "src": "EV-2320"
+    },
+    {
+     "name": "LABOSPECT TS·LABOSPECT 008α",
+     "maker": "Hitachi High-Tech",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://www.hitachi.com/ko-kr/press/20260223/",
+     "url_note": "",
+     "src": "EV-2353"
+    },
+    {
+     "name": "TTA 대용량 전처리 자동화",
+     "maker": "Roche(한국로슈진단)",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://kormedi.com/1204947/",
+     "url_note": "",
+     "src": "EV-2354"
+    },
+    {
+     "name": "래비노 트랙(용인 진단검사센터)",
+     "maker": "GC녹십자의료재단",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://ceoscoredaily.com/page/view/2025070315524889959",
+     "url_note": "",
+     "src": "EV-1833"
+    },
+    {
+     "name": "XPlanar",
+     "maker": "Beckhoff Automation",
+     "country": "DE",
+     "field": "병원 밖",
+     "url": "https://www.beckhoff.com/ar-eg/company/applications-and-references/streamlining-smarter-labs.html",
+     "url_note": "",
+     "src": "EV-2325"
+    }
+   ],
+   "videos": [],
+   "search_en": "total laboratory automation track Roche cobas Abbott GLP",
+   "evidence": [
+    "EV-1832",
+    "EV-1833",
+    "EV-2319",
+    "EV-2320",
+    "EV-2321",
+    "EV-2322",
+    "EV-2323",
+    "EV-2324",
+    "EV-2325",
+    "EV-2326",
+    "EV-2327",
+    "EV-2328",
+    "EV-2331",
+    "EV-2353",
+    "EV-2354"
+   ],
+   "flags": [
+    "카드의 '폐쇄형 자유 라우팅 불가·중국 라인 상호 호환 안 됨'은 입력 근거 요약에 없어 뺌",
+    "보충 근거로 GC녹십자 HVS 61만 개·7개사 기술 통합(EV-1833) 채움, 트랙 길이·처리량은 원문에도 없음"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-N01",
+   "class": "N 장비 개발 요소기술",
+   "name": "디스펜싱 메커니즘",
+   "name_en": "Dispensing mechanism (vending & dispensing units)",
+   "what": "보관부에서 품목을 하나씩·정량으로 분리해 내보내는 기계 메커니즘",
+   "looks": "나선 코일 칸, 칸 달린 회전 캐러셀 드럼, X-Y 엘리베이터·갠트리 피커, 배출구",
+   "how": "나선 회전으로 밀어 떨어뜨리거나 드럼을 돌려 칸을 노출, 운반 장치가 집어 배출구로",
+   "flow": [
+    "출고·불출",
+    "부품·요소기술"
+   ],
+   "scale": "기기 1대 단위(스크럽 배출기 1대 400세트, EV-2092; RoboCrib TX750 바닥 10ft² 미만, EV-0192)",
+   "size": "RoboCrib TX750 바닥 10ft² 미만(EV-0192, 열리지 않음); 슬림형 주사약 払出 로봇 그림 주변 1000mm·750mm 표기(EV-2065); PHCbi 払出 유닛 1,000×1,000×1,800mm·568~647kg(EV-0741); 나선 코일 간격 11.2~116.3mm(EV-0155)",
+   "capacity": "RoboCrib VX1000 1,048 SKU, TX750 최대 900종·987빈·적재 1,200lb(EV-0192); Cintas 스크럽 배출기 400세트(EV-2092); PHC 컴팩트 시리즈 시간당 700施用 이상(EV-0740), 앰플·바이알 유닛 106~149카세트(EV-0741); BevMax Classic R290 280·360병·8초 배출(EV-0181)",
+   "price": "나선식 자판기 약 3,500~6,000달러, 엘리베이터식 약 7,500~12,000달러(EV-0178); SNBC XY 로봇팔+엘리베이터 4,000~4,500달러/대(EV-0185); 스크럽·PPE 배출기는 렌탈 프로그램(EV-2092, EV-2093)",
+   "price_type": "혼합",
+   "hospital": "약제부 주사약 앰플·바이알 払出 로봇(EV-2064, EV-2065), 사원증 인증 스크럽·PPE 배출기(CA-576, EV-2093), 병동 ADC(EV-2095); 柏厚生総合病院 PHCbi 도입 후 다음날 주사약 조제 종료 13시 넘김→11:30(EV-0742)",
+   "other": "산업 공구 자판기(나선·캐러셀), 식음료·의약품 자판기 델타·갠트리 픽업(EV-0192, EV-0193, EV-0194)",
+   "korea": "대일테크가 Omnicell ADC 국내 소개(2019, EV-2095, 열리지 않음). 국내 병동 소모품 무인 불출기 자료 없음",
+   "cases": {
+    "hospital": 1,
+    "other": 0,
+    "examples": [
+     "CA-576"
+    ]
+   },
+   "watch": [
+    "나선에 상품이 걸려 배출 실패(EV-0162), 나선식 낙하 충격으로 병 파손·캔 찌그러짐(EV-0178)",
+    "앰플 파손 손실 방지가 별도 기구 과제(EV-2065)",
+    "열린 선반 스크럽 사재기·분실(EV-2092)"
+   ],
+   "variants": [
+    {
+     "name": "나선(코일)식",
+     "name_en": "Helical coil dispenser",
+     "what": "코일 피치 사이 품목을 회전으로 밀어 앞으로 떨어뜨림",
+     "looks": "칸마다 나선 코일 트레이, 코일 간격 11.2~116.3mm(EV-0155), 2.5in 나선 피치 5~32개(EV-0154)",
+     "examples": [
+      "Merchant(Crane)",
+      "Express ToolBox(CribMaster)"
+     ],
+     "search_en": "helical coil spiral vending machine dispenser"
+    },
+    {
+     "name": "회전 캐러셀식",
+     "name_en": "Rotary carousel dispenser",
+     "what": "칸 달린 원형 드럼을 돌려 해당 칸만 문으로 노출",
+     "looks": "칸이 달린 원형 드럼, 19in 터치 화면(RoboCrib TX750, EV-0192)",
+     "examples": [
+      "RoboCrib VX1000·TX750(AutoCrib)",
+      "CribMaster X3(CribMaster)"
+     ],
+     "search_en": "AutoCrib RoboCrib carousel industrial vending"
+    },
+    {
+     "name": "엘리베이터·X-Y 픽업식",
+     "name_en": "Elevator & X-Y robotic dispenser",
+     "what": "운반 장치가 상품 위치로 가서 받아 배출구로 내림",
+     "looks": "승강 플랫폼이 상품을 받아 취출구로 내림, 광전 센서 확인(EV-0178), 문 아래 X-Y 배출 장치",
+     "examples": [
+      "BevMax(Crane)",
+      "XY 로봇팔+엘리베이터 자판기(SNBC)",
+      "drylin 갠트리(igus)"
+     ],
+     "search_en": "elevator vending machine XY robot arm SNBC"
+    },
+    {
+     "name": "주사약 払出 로봇",
+     "name_en": "Injectable ampoule/vial dispensing robot",
+     "what": "앰플·바이알을 환자별 트레이에 내보내는 약제부 장치",
+     "looks": "1,000×1,000×1,800mm 유닛, 106~149카세트, 트레이 공급·자동 수납 유닛(EV-0741)",
+     "examples": [
+      "주사약 払出 컴팩트 시리즈(PHCbi)",
+      "슬림형 주사약 払出 로봇(파나소닉 헬스케어)"
+     ],
+     "search_en": "injection drug dispensing robot ampoule vial PHC"
+    },
+    {
+     "name": "의류·PPE 배출기",
+     "name_en": "Scrub & PPE dispenser",
+     "what": "사원증 인증으로 스크럽·PPE를 내주고 반납을 받는 기기",
+     "looks": "스낵 자판기 플랫폼 개조형, 반납 도어(EV-2092, EV-2093)",
+     "examples": [
+      "스크럽 배출기(Cintas)",
+      "PPE·스크럽 자판기(Coinadrink)",
+      "scrubEX(scrubEX)"
+     ],
+     "search_en": "scrub dispensing machine hospital Cintas scrubEX"
+    }
+   ],
+   "products": [
+    {
+     "name": "RoboCrib VX1000·TX750",
+     "maker": "AutoCrib",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://www.tenaquip.com/services/auto-crib/robocrib-vx1000",
+     "url_note": "원문 대조 '열리지 않음'(접속 차단), 다른 주소 없음",
+     "src": "EV-0192"
+    },
+    {
+     "name": "Merchant(나선)·BevMax(X-Y) 자판기",
+     "maker": "Crane Payment Innovations",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://www.cranepi.com/sites/default/files/2023-03/Merchant%20Vending%20graphic%20%26%20configurations.pdf",
+     "url_note": "",
+     "src": "EV-0155"
+    },
+    {
+     "name": "Express ToolBox 나선 자판기",
+     "maker": "CribMaster",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://www.sourceatlantic.ca/userfiles/solutions%20pages/express-toolbox.pdf",
+     "url_note": "",
+     "src": "EV-0154"
+    },
+    {
+     "name": "XY 로봇팔+엘리베이터 자판기",
+     "maker": "SNBC(新北洋)",
+     "country": "CN",
+     "field": "병원 밖",
+     "url": "https://www.alibaba.fr/product-detail/SNBC-XY-Robotic-Arm-and-Elevator_1600156489189.html",
+     "url_note": "",
+     "src": "EV-0185"
+    },
+    {
+     "name": "drylin XYZ 갠트리(약품 배출 장치용)",
+     "maker": "igus",
+     "country": "DE",
+     "field": "공통",
+     "url": "https://www.igus.co.uk/info/automated-medicine-dispensing-system",
+     "url_note": "",
+     "src": "EV-0197"
+    },
+    {
+     "name": "주사약 払出 시스템 컴팩트 시리즈",
+     "maker": "PHC(PHCbi)",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.phchd.com/jp/biomedical/pharmacy/dispensary/ampoulepicker",
+     "url_note": "",
+     "src": "EV-0740"
+    },
+    {
+     "name": "슬림형 주사약 払出 로봇",
+     "maker": "파나소닉 헬스케어",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://tech.panasonic.com/jp/phd/pdf/technology-journal/v5603/p0108.pdf",
+     "url_note": "",
+     "src": "EV-2065"
+    },
+    {
+     "name": "스크럽 배출기(렌탈 프로그램)",
+     "maker": "Cintas",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.cintas.com/pdf/peconic-bay.pdf",
+     "url_note": "",
+     "src": "EV-2092"
+    },
+    {
+     "name": "PPE·스크럽 자판기",
+     "maker": "Coinadrink",
+     "country": "GB",
+     "field": "병원",
+     "url": "https://coin-a-drink.co.uk/solutions/ppe-vending-for-healthcare/",
+     "url_note": "",
+     "src": "EV-2093"
+    },
+    {
+     "name": "scrubEX 수술복 배출·반납기",
+     "maker": "scrubEX",
+     "country": "US",
+     "field": "병원",
+     "url": "https://bwhbulletin.org/2018/08/10/new-machines-on-the-block-scrubs-dispensers-save-time-money/",
+     "url_note": "",
+     "src": "P-1462"
+    }
+   ],
+   "videos": [],
+   "search_en": "vending dispensing mechanism helical coil carousel hospital scrub dispenser",
+   "evidence": [
+    "EV-0153",
+    "EV-0154",
+    "EV-0155",
+    "EV-0162",
+    "EV-0178",
+    "EV-0180",
+    "EV-0181",
+    "EV-0184",
+    "EV-0185",
+    "EV-0189",
+    "EV-0191",
+    "EV-0192",
+    "EV-0193",
+    "EV-0194",
+    "EV-0197",
+    "EV-0740",
+    "EV-0741",
+    "EV-0742",
+    "EV-2064",
+    "EV-2065",
+    "EV-2092",
+    "EV-2093",
+    "EV-2094",
+    "EV-2095"
+   ],
+   "flags": [
+    "EV-2094 원문에 없음: 탈의실 스크럽이 사라지고 24시간 배부 창구 운영비가 크다는 서술 없음(원문은 스크럽 추적이 어렵고 비싸며 계속 분실된다고 적음), US6439500도 없음",
+    "EV-0191: 원문 페이지는 US4600119 제목만 확인, 나머지 나선·걸이형 특허 번호는 이 주소에 없음",
+    "EV-0192·EV-0193·EV-2095 열리지 않음(검색 요약)",
+    "보충 근거로 코일 간격(EV-0155), 나선·엘리베이터 가격(EV-0178), 주사약 払出 사양(EV-0740, EV-0741) 채움",
+    "EV-0180 원문에 없음: 나선 단점·평벨트 설계 서술 없음 → 쓰지 않음",
+    "EV-0181 일부 다름: 280·360병은 BevMax Classic R290 Narrow·Wide 값, MEDIA2·723·713 표기와 '문 아래 X-Y' 서술 없음",
+    "EV-0162 일부 다름: '트레이 앞 끝 걸림'·'옆으로 미끄러짐' 구체 서술 없음(원문은 'gets hung up')",
+    "EV-0153·EV-0184 열리지 않음(검색 요약)"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-N02",
+   "class": "N 장비 개발 요소기술",
+   "name": "배출 감지",
+   "name_en": "Dispense (vend) detection sensing",
+   "what": "배출 뒤 품목이 실제로 나왔는지·몇 개·무엇인지 확인하는 감지",
+   "looks": "배출구 아래 광센서 보드·광커튼, 트랙 앞 반사형 센서, 선반 저울, 카메라",
+   "how": "광선 가림·반사광 감소·무게 변화·영상 차이로 배출 판정, 미감지 시 재시도·오류 기록",
+   "flow": [
+    "식별·추적",
+    "출고·불출",
+    "부품·요소기술"
+   ],
+   "scale": "부품 단위(낙하 센서 보드, 광커튼 한 쌍)로 자판기·캐비닛에 장착(EV-0198, EV-0755)",
+   "size": "Banner EZ-Array 300빔(5mm 간격), 최대 감지거리 4m, 응답 35.1ms(EV-0755, 열리지 않음)",
+   "capacity": "PACVision EX 분당 최대 320포·카메라 3대, PACVision C 분당 40포(EV-0753, EV-0754); 배출 실패 타임아웃 약 4.5초(EV-0752); AutoLocker FX Scale 저울당 5/25/50lb, 최소 분해능 1/5/10g(EV-0172)",
+   "price": "광커튼 300빔 한 쌍 SGD 4,486.98, 60빔 수광기 £950.94(EV-0755, 열리지 않음); 자판기용 낙하 센서 가격 자료 없음",
+   "price_type": "구매",
+   "hospital": "약품·소모품 스테이션 무게 기반 불출 계수, 약품 캐비닛 서랍 힘·닫힘 감지(특허, EV-1947, EV-1948, EV-1949)",
+   "other": "자판기 낙하·반사형 배출 감지, 약국 파우치 비전 검수(EV-0199, EV-0752, EV-0753); 주문 충전 라인 디스펜서별 광전 낙하 검출·오류 보고(EV-0738)",
+   "korea": "국내 실용신안 냉동 자판기 품절 검출장치(1990, EV-0202). 국내 배출 감지 제품 자료 없음",
+   "cases": {
+    "hospital": 0,
+    "other": 0,
+    "examples": []
+   },
+   "watch": [
+    "광커튼은 동시 다수 배출을 못 잡고 충격식은 속임수에 약함(EV-0752)",
+    "배출 센서가 막히거나 뿌옇게 되면 '돈은 받고 상품은 안 나옴'(EV-0163)",
+    "버튼식 기록은 사용자가 잊고 RFID는 태그 비용(EV-1947)"
+   ],
+   "variants": [
+    {
+     "name": "광센서 낙하 감지",
+     "name_en": "Optical drop sensor",
+     "what": "배출구 아래 광선이 낙하 상품에 가려지는지로 판정",
+     "looks": "배출구 아래를 가로지르는 송수광 센서 보드(EV-0198, EV-0199)",
+     "examples": [
+      "Drop Sensor Board(Vendnet USA)",
+      "EZ-Array 광커튼(Banner Engineering)"
+     ],
+     "search_en": "vending machine drop sensor optical vend sensing"
+    },
+    {
+     "name": "반사형 트랙 센서",
+     "name_en": "Reflective track sensor",
+     "what": "트랙 맨 앞 상품의 반사광 감소로 배출 판정",
+     "looks": "각 진열 트랙 앞 위쪽 반사형 광센서(EV-0752)",
+     "examples": [
+      "US12374180B2 특허(Ellenby Technologies)"
+     ],
+     "search_en": "vend detection reflective optical sensor inventory track"
+    },
+    {
+     "name": "중량(저울)식",
+     "name_en": "Weight-based detection",
+     "what": "선반·플랫폼 저울의 무게 변화로 꺼낸 수량 계산",
+     "looks": "칸 바닥 저울(5/25/50lb), 모터 래치·LED 상태등(EV-0172)",
+     "examples": [
+      "AutoLocker FX Scale(AutoCrib)",
+      "SupplyScale(SupplyPro)",
+      "SmartShelf(Mettler Toledo)"
+     ],
+     "search_en": "weight based dispensing smart shelf scale"
+    },
+    {
+     "name": "비전 검수",
+     "name_en": "Vision verification",
+     "what": "카메라 영상으로 배출 여부·개수·모양을 대조",
+     "looks": "카메라 3대로 파우치마다 정제 촬영(PACVision EX, EV-0753)",
+     "examples": [
+      "PACVision EX·C(McKesson)"
+     ],
+     "search_en": "PACVision pouch inspection camera pharmacy"
+    },
+    {
+     "name": "서랍 감지",
+     "name_en": "Drawer sensing",
+     "what": "서랍 닫힘·덮개·힘 센서로 맞는 서랍 인출 확인",
+     "looks": "서랍 마이크로스위치, 칸 덮개 광검출기, 가속도계 힘 센서(EV-1948, EV-1949)",
+     "examples": [
+      "US9443371 서랍 힘 감지(Aesynt/Omnicell)"
+     ],
+     "search_en": "medication cabinet drawer sensor accelerometer"
+    }
+   ],
+   "products": [
+    {
+     "name": "Drop Sensor Board",
+     "maker": "Vendnet USA",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://vendnetusa.com/products/drop-sensor-board",
+     "url_note": "",
+     "src": "EV-0198"
+    },
+    {
+     "name": "EZ-Array 광커튼 300빔",
+     "maker": "Banner Engineering",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://sg.rs-online.com/web/p/light-curtains/0331589",
+     "url_note": "원문 대조 '열리지 않음'(접속 차단), 다른 주소 없음",
+     "src": "EV-0755"
+    },
+    {
+     "name": "자판기 낙하 감지 적용",
+     "maker": "Sensor Partners",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://sensorpartners.com/en/applications/fall-detection-product-in-sale-machine/",
+     "url_note": "원문 대조 '열리지 않음'(접속 차단), 다른 주소 없음",
+     "src": "EV-0201"
+    },
+    {
+     "name": "반사형 배출 감지(US12374180B2)",
+     "maker": "Ellenby Technologies",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://patents.google.com/patent/US12374180B2/en",
+     "url_note": "",
+     "src": "EV-0752"
+    },
+    {
+     "name": "SmartShelf",
+     "maker": "Mettler Toledo",
+     "country": "자료 없음",
+     "field": "공통",
+     "url": "https://www.mt.com/my/en/home/products/Industrial_Weighing_Solutions/bench-scales/smartshelf-inventory-management-system.html",
+     "url_note": "원문 대조 '열리지 않음'(접속 차단), 다른 주소 없음",
+     "src": "EV-0203"
+    },
+    {
+     "name": "PACVision EX",
+     "maker": "McKesson Canada",
+     "country": "CA",
+     "field": "병원 밖",
+     "url": "https://www.mckesson.ca/pacvision-ex",
+     "url_note": "",
+     "src": "EV-0753"
+    },
+    {
+     "name": "무게 기반 불출 시스템(US8175746)",
+     "maker": "CareFusion 303",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://patentimages.storage.googleapis.com/08/cf/6f/d2585ff35db49b/US8175746.pdf",
+     "url_note": "",
+     "src": "EV-1947"
+    },
+    {
+     "name": "서랍 힘 감지 캐비닛(US9443371)",
+     "maker": "Aesynt(현 Omnicell)",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://patents.google.com/patent/US9443371",
+     "url_note": "",
+     "src": "EV-1948"
+    },
+    {
+     "name": "AutoLocker FX Scale",
+     "maker": "AutoCrib",
+     "country": "자료 없음",
+     "field": "공통",
+     "url": "https://cdn.dgisupply.ca/pdf/vending/AutoLocker_FX_Scale.pdf",
+     "url_note": "",
+     "src": "EV-0172"
+    },
+    {
+     "name": "SupplyScale(SmartDrawer·SupplySystem 옵션)",
+     "maker": "SupplyPro",
+     "country": "자료 없음",
+     "field": "공통",
+     "url": "https://supplypro.com/Content/pdfs/2026 SupplyPro Product Brochure_spreads version.pdf",
+     "url_note": "",
+     "src": "EV-0171"
+    }
+   ],
+   "videos": [],
+   "search_en": "vend detection drop sensor weight sensing dispensing cabinet",
+   "evidence": [
+    "EV-0163",
+    "EV-0171",
+    "EV-0172",
+    "EV-0173",
+    "EV-0178",
+    "EV-0198",
+    "EV-0199",
+    "EV-0200",
+    "EV-0201",
+    "EV-0202",
+    "EV-0203",
+    "EV-0738",
+    "EV-0741",
+    "EV-0751",
+    "EV-0752",
+    "EV-0753",
+    "EV-0754",
+    "EV-0755",
+    "EV-1947",
+    "EV-1948",
+    "EV-1949"
+   ],
+   "flags": [
+    "EV-0198 일부 다름: 원문은 'Drop Sensor Board' 제품만 확인, '범용'·교체용 3578·CB300 키트 없음",
+    "EV-0201·EV-0203·EV-0755 열리지 않음(검색 요약)",
+    "보충 근거로 AutoLocker FX Scale(EV-0172)·SupplyScale(EV-0171) 채움",
+    "EV-0173 열리지 않음: 아주 가벼운 품목은 락커 저울이 감지 못할 수 있다는 서술은 검색 요약"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-N03",
+   "class": "N 장비 개발 요소기술",
+   "name": "그리퍼",
+   "name_en": "Gripper / end effector for small packages",
+   "what": "로봇팔·갠트리 끝에서 소형 포장 물품을 집고 놓는 엔드이펙터",
+   "looks": "진공 발생기+흡착컵, 공압 주름 핑거 모듈(2~6개), 2지·다지 조",
+   "how": "음압으로 붙잡거나 압축공기·진공으로 주름 핑거를 닫고 열어 파지",
+   "flow": [
+    "키팅·피킹",
+    "부품·요소기술"
+   ],
+   "scale": "로봇팔 1대에 다는 부품, 압축공기·진공 공급 필요(EV-2053)",
+   "size": "mGrip Basic 그립 거리 100~350mm, 작업물 직경 최대 125mm 또는 100×300mm(EV-2053)",
+   "capacity": "ORB 흡착 회수 성공 80%·재입고 96%(모의 물품실, EV-1386); Galbot G1 주문당 68초·하루 400~500건(회사 수치, EV-1647); ABB Item Picker 시간당 최대 1,400개(검색 요약, EV-1648)",
+   "price": "중국 소프트·공압 그리퍼 FOB US$35~90/개, 진공 그리퍼 FOB US$54.8~103.8/개(2026, EV-2054, EV-2055); Schmalz 가격 미표시(EV-2053)",
+   "price_type": "구매",
+   "hospital": "약제부 무균 조제 로봇이 바이알·주사기·수액백을 핑거로 파지(특허, EV-2061); Moxi 시제품 Robotiq 적응형 그리퍼로 통에서 물품 집기(EV-1384), 모의 병원 물품실 흡착 그리퍼 ORB(EV-1386)",
+   "other": "블리스터 정제 충전·포장기 공급 흡착, 의약품 상자 피킹, 봉지 포장 흡착 풀필먼트(EV-2059, EV-2060, EV-2091, EV-2057); 약국 휴머노이드 Galbot G1 블리스터·병 파지(EV-1647)",
+   "korea": "Schmalz·Festo 한국어 판매 페이지(EV-2053, EV-2056), KAIST 소프트 그리퍼 연구(P-2086). 국내 제조사 제품 자료 없음",
+   "cases": {
+    "hospital": 0,
+    "other": 0,
+    "examples": []
+   },
+   "watch": [
+    "봉지 포장은 흡착 시 미끄러짐·벗겨짐, 흡착 플랜지 빨리 마모(EV-2057)",
+    "변형되는 물체 흡착 실패(ORB 회수 실패 4건 중 3건, EV-1386)",
+    "광택 포장 인식, 블리스터 손상, 시럽병·연포장 파지 위치·힘 문제(EV-1647)"
+   ],
+   "variants": [
+    {
+     "name": "진공 흡착 그리퍼",
+     "name_en": "Vacuum suction gripper",
+     "what": "진공 발생기와 흡착컵의 음압으로 붙잡음",
+     "looks": "초소형 진공 발생기+흡착컵, 3축 로봇 끝 흡착컵 열(EV-2056, EV-2060)",
+     "examples": [
+      "협동로봇 진공 키트(Festo)",
+      "진공 그리퍼(Shanghai Zeyou)",
+      "Robin 다중 흡착 엔드이펙터(Amazon Robotics)"
+     ],
+     "search_en": "vacuum suction gripper cobot Festo"
+    },
+    {
+     "name": "소프트 공압 핑거",
+     "name_en": "Soft pneumatic finger gripper",
+     "what": "압축공기·진공으로 주름 핑거를 닫고 열어 감싸 잡음",
+     "looks": "주름 핑거 모듈 2~6개를 원형·병렬 배치(EV-2053)",
+     "examples": [
+      "mGrip Basic(Schmalz)",
+      "소프트 로봇 그리퍼(Suzhou Egroeco)"
+     ],
+     "search_en": "Schmalz mGrip soft gripper"
+    },
+    {
+     "name": "기계식 핑거(2지·다지)",
+     "name_en": "Mechanical finger gripper",
+     "what": "조를 오므려 바이알·주사기·수액백을 잡음",
+     "looks": "바이알·주사기·수액백을 잡는 핑거 조(EV-2061)",
+     "examples": [
+      "APAS 조제 로봇 그리퍼(US8386070 특허)",
+      "Adaptive Gripper(Robotiq, Moxi 시제품)"
+     ],
+     "search_en": "pharmacy compounding robot gripper vial syringe"
+    },
+    {
+     "name": "흡착+점착·프롱 혼합형",
+     "name_en": "Hybrid suction gripper",
+     "what": "흡착면에 점착 요소·프롱을 더해 작은 물품을 집음",
+     "looks": "흡착면 옆 점착 요소(US12286314), 끝이 열린 흡착 프롱(US12151836)",
+     "examples": [
+      "피킹 장치 그리퍼(US12286314 특허)",
+      "정제 흡착 프롱(US12151836 특허)",
+      "Cartman 흡착+클로(ACRV·QUT)"
+     ],
+     "search_en": "suction gripper adhesive pharmaceutical package picking"
+    }
+   ],
+   "products": [
+    {
+     "name": "mGrip Basic",
+     "maker": "Schmalz",
+     "country": "자료 없음",
+     "field": "공통",
+     "url": "https://www.schmalz.com/ko-kr/products/automation-743270/other-gripping-technologies-746237/finger-grippers-312388/finger-grippers-mgrip-basic-742483",
+     "url_note": "",
+     "src": "EV-2053"
+    },
+    {
+     "name": "로봇 그리퍼 키트(진공 키트)",
+     "maker": "Festo",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://www.festo.com/kr/ko/e/solutions/automation-technologies/end-of-arm-tooling/robot-gripper-kits-id_326973",
+     "url_note": "원문 대조 '열리지 않음'(접속 차단), 다른 주소 없음",
+     "src": "EV-2056"
+    },
+    {
+     "name": "소프트·공압 그리퍼",
+     "maker": "Suzhou Egroeco Industry",
+     "country": "CN",
+     "field": "공통",
+     "url": "https://kr.made-in-china.com/co_egroeco",
+     "url_note": "",
+     "src": "EV-2054"
+    },
+    {
+     "name": "진공 그리퍼",
+     "maker": "Shanghai Zeyou Electrical Engineering",
+     "country": "CN",
+     "field": "공통",
+     "url": "https://kr.made-in-china.com/co_zeyourobot/",
+     "url_note": "",
+     "src": "EV-2055"
+    },
+    {
+     "name": "봉지 흡착 엔드이펙터(US12083669)",
+     "maker": "Ambi Robotics",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12083669",
+     "url_note": "",
+     "src": "EV-2057"
+    },
+    {
+     "name": "블리스터 팩 흡착 이송(US6948608)",
+     "maker": "Marchesini Group",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6948608",
+     "url_note": "",
+     "src": "EV-2060"
+    },
+    {
+     "name": "의약품 상자 피킹 그리퍼(US12286314)",
+     "maker": "자료 없음",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12286314",
+     "url_note": "",
+     "src": "EV-2091"
+    },
+    {
+     "name": "Robin 다중 흡착 피킹",
+     "maker": "Amazon Robotics",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://arxiv.org/abs/2506.09765",
+     "url_note": "",
+     "src": "EV-2062"
+    },
+    {
+     "name": "Cartman(흡착+클로, ARC 2017)",
+     "maker": "Australian Centre for Robotic Vision(QUT)",
+     "country": "AU",
+     "field": "병원 밖",
+     "url": "https://spectrum.ieee.org/aussies-win-amazon-robotics-challenge",
+     "url_note": "",
+     "src": "EV-2086"
+    },
+    {
+     "name": "직조형 소프트 그리퍼(연구)",
+     "maker": "KAIST ARML",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://arml.kaist.ac.kr/notice/ultra-strong-soft-gripper-that-lifts-100kg/",
+     "url_note": "",
+     "src": "P-2086"
+    }
+   ],
+   "videos": [],
+   "search_en": "soft gripper vacuum suction end effector Schmalz mGrip",
+   "evidence": [
+    "EV-1384",
+    "EV-1386",
+    "EV-1641",
+    "EV-1647",
+    "EV-1648",
+    "EV-1670",
+    "EV-2053",
+    "EV-2054",
+    "EV-2055",
+    "EV-2056",
+    "EV-2057",
+    "EV-2058",
+    "EV-2059",
+    "EV-2060",
+    "EV-2061",
+    "EV-2062",
+    "EV-2063",
+    "EV-2086",
+    "EV-2089",
+    "EV-2090",
+    "EV-2091"
+   ],
+   "flags": [
+    "EV-2061: 2지·다지 핑거 구분은 원문에서 확인 못 함, 라벨 분리는 팔을 바이알 축 아래로 이동",
+    "EV-2056·EV-2058 열리지 않음(검색 요약)",
+    "보충 근거로 Robin 200만 회 평가(EV-2062), ABB Item Picker(EV-1648), Robotiq(EV-1384), CZ EVS01 흡착(EV-1386) 채움",
+    "EV-1648·EV-1670 열리지 않음(검색 요약)",
+    "EV-1647: Galbot 수치는 회사 제공 초기 수치"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-N04",
+   "class": "N 장비 개발 요소기술",
+   "name": "기구 표준 부품",
+   "name_en": "Standard mechanical components (T-slot frame, linear motion)",
+   "what": "장비 골격·이동축·구동을 카탈로그 표준 부품으로 구성",
+   "looks": "T자 홈 알루미늄 압출 프로파일(2020·3030), LM가이드·볼나사, 전동 실린더",
+   "how": "프로파일을 브래킷·볼트로 조립해 프레임을 만들고 서보 모터+스크루로 직선 이동",
+   "flow": [
+    "부품·요소기술"
+   ],
+   "scale": "부품 단위 구매; 2000mm 이상 프레임은 운송 제한으로 배송 지연 가능(EV-2067)",
+   "size": "미스미 길이별 품번 HFS5-2020 800mm, KHFS5-2020 4000mm 등(EV-2067, 열리지 않음)",
+   "capacity": "서보 전동 실린더 TDN-065: 5kN(500kg), 최대 1000mm/s, 스트로크 1000mm(EV-2069)",
+   "price": "3030 프로파일 1m £20.75(EV-2099); TDN-065 $649 게시(EV-2069); 해외판매 리니어 액추에이터 308,000~440,000원·12,110~17,300원(EV-2068, 열리지 않음); 중국 도매 최소 500kg(EV-2100); MISUMI 경사 선반 랙 58,308~132,276엔(세별, 검색 요약, EV-1626)",
+   "price_type": "구매",
+   "hospital": "알루미늄 프레임 들것·병원 침대·작업대·보관 캐비닛(EV-2070), 의료용 컴퓨터 카트·워크스테이션(EV-2071); HOSBOT SmartBox 서랍 리니어 액추에이터 잠금(EV-1350), 소형 약국 의약품 배출 장치 drylin XYZ 갠트리(EV-0197)",
+   "other": "의료기기 공장 작업 스테이션·기계 가드, 실험실 랙·카트, 모빌리티 로봇 구동기(EV-2070, EV-2071, CA-581); 학생 시제품 PharmaX 3축 직교 갠트리 약국 배출 장치(EV-0196)",
+   "korea": "한국미스미 FA 프레임(EV-2067), 삼익THK LM가이드·볼나사(EV-2101), 에스비비테크 하모닉 감속기(EV-2083)",
+   "cases": {
+    "hospital": 0,
+    "other": 1,
+    "examples": [
+     "CA-581"
+    ]
+   },
+   "watch": [
+    "2000mm 이상 프레임 배송 지연(EV-2067)",
+    "세척·소독 쉽다는 주장은 시험 근거 없음(EV-2070)"
+   ],
+   "variants": [
+    {
+     "name": "T-슬롯 알루미늄 프로파일",
+     "name_en": "T-slot aluminum extrusion",
+     "what": "T자 홈 압출재를 브래킷·볼트로 조립하는 모듈 프레임",
+     "looks": "한 면 이상 T자 홈 알루미늄 압출재, 2020·3030 단면(EV-2072, EV-2099)",
+     "examples": [
+      "HFS5-2020·HFS6-3030(한국미스미)",
+      "T-슬롯 프레임(80/20 Inc.)"
+     ],
+     "search_en": "T-slot aluminum extrusion frame 80/20 MISUMI"
+    },
+    {
+     "name": "LM가이드·볼나사·직교좌표",
+     "name_en": "Linear guide, ball screw & cartesian robot",
+     "what": "레일과 나사축으로 정밀 직선 이동",
+     "looks": "LM가이드 레일·볼나사, 직교좌표 로봇(EV-2101)",
+     "examples": [
+      "LM가이드·볼나사(삼익THK)",
+      "drylin XYZ 갠트리(igus)",
+      "PharmaX 3축 갠트리(An-Najah 대학 시제품)"
+     ],
+     "search_en": "linear guide ball screw cartesian robot"
+    },
+    {
+     "name": "전동 실린더",
+     "name_en": "Servo electric cylinder",
+     "what": "서보 모터+스크루로 직선 추력을 내는 실린더",
+     "looks": "실린더형 본체, 스트로크 1000mm(TDN-065, EV-2069)",
+     "examples": [
+      "TDN-065(RCDrone 판매)"
+     ],
+     "search_en": "servo electric cylinder linear actuator"
+    },
+    {
+     "name": "감속기 일체형 액추에이터",
+     "name_en": "Harmonic gear actuator",
+     "what": "모터와 하모닉 감속기를 묶은 회전 구동기",
+     "looks": "모터·하모닉 감속기 일체형 구동기(EV-2083)",
+     "examples": [
+      "SSHG·M 액추에이터(에스비비테크)"
+     ],
+     "search_en": "harmonic drive actuator robot joint"
+    }
+   ],
+   "products": [
+    {
+     "name": "FA용 알루미늄 프레임 HFS5-2020·HFS6-3030",
+     "maker": "한국미스미",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://kr.misumi-ec.com/news/info/2020/03/-fa-6.html",
+     "url_note": "원문 대조 '열리지 않음'(접속 차단), 다른 주소 없음",
+     "src": "EV-2067"
+    },
+    {
+     "name": "T-슬롯 프레임 의료용 카트·워크스테이션",
+     "maker": "80/20 Inc.",
+     "country": "US",
+     "field": "병원",
+     "url": "https://8020.net/healthcare",
+     "url_note": "원문 대조 '열리지 않음'(접속 차단), 다른 주소 없음",
+     "src": "EV-2071"
+    },
+    {
+     "name": "의료용 알루미늄 프레임 구조물",
+     "maker": "Tavoron",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://tavoron.com/resources/blog/aluminum-framing-solutions-for-the-medical-industry/",
+     "url_note": "",
+     "src": "EV-2070"
+    },
+    {
+     "name": "3030 알루미늄 프로파일 1m",
+     "maker": "123-3D",
+     "country": "GB",
+     "field": "공통",
+     "url": "https://www.123-3d.co.uk/123-3D-Aluminium-profile-3030-extrusion-1m-length-123-3D-brand-i2331.html",
+     "url_note": "",
+     "src": "EV-2099"
+    },
+    {
+     "name": "LM가이드·볼나사·직교좌표 로봇",
+     "maker": "삼익THK",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "http://www.samickthk.co.kr/kr/index",
+     "url_note": "",
+     "src": "EV-2101"
+    },
+    {
+     "name": "하모닉 감속기 SSHG·SSCG, M 액추에이터",
+     "maker": "에스비비테크",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://hellot.net/mobile/article.html?no=110762",
+     "url_note": "",
+     "src": "EV-2083"
+    },
+    {
+     "name": "서보 전동 실린더 TDN-065",
+     "maker": "RCDrone(판매)",
+     "country": "자료 없음",
+     "field": "공통",
+     "url": "https://rcdrone.top/ko/collections/linear-motors",
+     "url_note": "",
+     "src": "EV-2069"
+    },
+    {
+     "name": "drylin XYZ 갠트리",
+     "maker": "igus",
+     "country": "DE",
+     "field": "공통",
+     "url": "https://www.igus.co.uk/info/automated-medicine-dispensing-system",
+     "url_note": "",
+     "src": "EV-0197"
+    },
+    {
+     "name": "산업 부품·경사 선반(MISUMI-VONA)",
+     "maker": "MISUMI",
+     "country": "JP",
+     "field": "병원 밖",
+     "url": "https://jp.misumi-ec.com/vona2/detail/223012815880/",
+     "url_note": "원문 대조 '열리지 않음'(403), 다른 주소 없음",
+     "src": "EV-1626"
+    }
+   ],
+   "videos": [],
+   "search_en": "aluminum T-slot profile linear guide actuator MISUMI 80/20",
+   "evidence": [
+    "EV-0183",
+    "EV-0196",
+    "EV-0197",
+    "EV-1350",
+    "EV-1626",
+    "EV-2067",
+    "EV-2068",
+    "EV-2069",
+    "EV-2070",
+    "EV-2071",
+    "EV-2072",
+    "EV-2083",
+    "EV-2099",
+    "EV-2100",
+    "EV-2101"
+   ],
+   "flags": [
+    "EV-2067·EV-2068·EV-2071 열리지 않음(검색 요약)",
+    "EV-2069: 원문 현재 페이지에 가격 $649.00 USD 표시(카드에는 가격 없음)",
+    "EV-0183 일부 다름: igus 백서에 약국 drylin 사례 없음(사례는 EV-0197 페이지)",
+    "보충 근거로 HOSBOT 잠금(EV-1350), MISUMI 경사 선반 가격(EV-1626, 열리지 않음) 채움"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-N05",
+   "class": "N 장비 개발 요소기술",
+   "name": "제어 보드·오픈 하드웨어",
+   "name_en": "Control boards & open hardware (MCU, SBC, compute module)",
+   "what": "소형 장비의 입출력·화면·통신·로직을 맡는 제어 보드와 오픈 하드웨어",
+   "looks": "Wi-Fi·BLE 내장 MCU 모듈, 리눅스 컴퓨트 모듈+IO 보드, DIN 레일형 마이크로 PLC",
+   "how": "MCU가 GPIO·UART·I2C로 센서·잠금을 직접 제어, 컴퓨트 모듈이 화면·영상·네트워크 담당",
+   "flow": [
+    "제어·연동",
+    "부품·요소기술"
+   ],
+   "scale": "모듈 1개부터 구매(ESP32 모듈 1개 5,400원, EV-2277)",
+   "size": "자료 없음",
+   "capacity": "자료 없음",
+   "price": "ESP32-WROOM-32E 1개 5,400원·100개 이상 4,036.36원·650개 이상 3,763.64원(VAT 별도, EV-2277); 라즈베리파이 3B 55,400원(EV-2278); CM5 $67.50~(EV-2275); RevPi Core SE €286·Connect 4 €448·Connect 5 €581(EV-2041)",
+   "price_type": "구매",
+   "hospital": "환자 감시 장치·산소발생기에 CM4·RP2040 내장(CA-642), 동물병원 휴대형 초음파 CM5 파일럿(CA-643); 약제부 저장·인출 시스템을 Beckhoff 산업용 PC·EtherCAT로 제어(검색 요약, EV-2042), 병원 물품실 로봇 ORB에 Jetson AGX Orin(EV-1386)",
+   "other": "컨베이어 흐름 제어·예지 정비 마이크로 PLC(EV-2279), 스마트 사물함 자판기 CM4(EV-2280); 라즈베리파이 스마트 쇼핑카트 YOLOv8+무게 센서(EV-1942)",
+   "korea": "엘레파츠 KC 표기 ESP32·라즈베리파이 판매(EV-2277, EV-2278), ESP32 모듈 KCC 인증(EV-2276), 디바이스마트(P-1873)",
+   "cases": {
+    "hospital": 1,
+    "other": 1,
+    "examples": [
+     "CA-642",
+     "CA-643"
+    ]
+   },
+   "watch": [
+    "MCU는 복잡한 화면·로컬 암호화에 버거움(EV-2280)",
+    "인증 제품화 때 자체 의료용 하드웨어로 교체 계획(EV-2273)"
+   ],
+   "variants": [
+    {
+     "name": "MCU 모듈",
+     "name_en": "Microcontroller module",
+     "what": "센서·잠금·릴레이를 직접 제어하는 저가 칩 모듈",
+     "looks": "Wi-Fi·BLE 내장 모듈, UART/I2C/SPI/ADC/GPIO 핀(EV-2277)",
+     "examples": [
+      "ESP32-WROOM-32E(Espressif)",
+      "RP2040(Raspberry Pi)"
+     ],
+     "search_en": "ESP32-WROOM-32E module"
+    },
+    {
+     "name": "컴퓨트 모듈·SBC",
+     "name_en": "Compute module & single-board computer",
+     "what": "리눅스로 화면·영상·암호화·네트워크를 맡는 보드",
+     "looks": "컴퓨트 모듈+IO 보드, 팬 없는 방수 의료용 외함 사례(EV-2273)",
+     "examples": [
+      "Compute Module 5(Raspberry Pi)",
+      "Raspberry Pi 3B(Raspberry Pi)",
+      "Jetson AGX Orin(NVIDIA, ORB 연구)"
+     ],
+     "search_en": "Raspberry Pi Compute Module 5 industrial"
+    },
+    {
+     "name": "산업용 마이크로 PLC",
+     "name_en": "Industrial micro PLC",
+     "what": "DIN 레일 외함·필드버스·PLC 언어를 더한 제어기",
+     "looks": "DIN 레일형 외함, RS485·Wi-Fi, IEC 61131-3(EV-2279)",
+     "examples": [
+      "Arduino Opta(Arduino·Finder)",
+      "RevPi Core·Connect(KUNBUS)"
+     ],
+     "search_en": "Arduino Opta micro PLC DIN rail"
+    }
+   ],
+   "products": [
+    {
+     "name": "ESP32-WROOM-32E 모듈",
+     "maker": "Espressif(엘레파츠 판매)",
+     "country": "CN",
+     "field": "공통",
+     "url": "https://www.eleparts.co.kr/goods/view?no=10391552",
+     "url_note": "",
+     "src": "EV-2277"
+    },
+    {
+     "name": "Compute Module 5",
+     "maker": "Raspberry Pi",
+     "country": "GB",
+     "field": "공통",
+     "url": "https://www.raspberrypi.com/products/compute-module-5/",
+     "url_note": "",
+     "src": "EV-2275"
+    },
+    {
+     "name": "Raspberry Pi 3B",
+     "maker": "Raspberry Pi(엘레파츠 판매)",
+     "country": "GB",
+     "field": "공통",
+     "url": "https://eleparts.co.kr/goods/view?no=3824868",
+     "url_note": "",
+     "src": "EV-2278"
+    },
+    {
+     "name": "Arduino Opta",
+     "maker": "Arduino·Finder",
+     "country": "IT",
+     "field": "병원 밖",
+     "url": "https://www.arduino.cc/pro/hardware-arduino-opta/",
+     "url_note": "",
+     "src": "EV-2279"
+    },
+    {
+     "name": "RevPi Core·Connect",
+     "maker": "KUNBUS",
+     "country": "DE",
+     "field": "병원 밖",
+     "url": "https://revolutionpi.com/en/shop",
+     "url_note": "",
+     "src": "EV-2041"
+    },
+    {
+     "name": "ESP32 개발 보드",
+     "maker": "디바이스마트(유통)",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://www.devicemart.co.kr/goods/view?no=15267423",
+     "url_note": "",
+     "src": "P-1873"
+    },
+    {
+     "name": "환자 감시 장치·산소발생기(CM4·RP2040)",
+     "maker": "Bio Business",
+     "country": "EG",
+     "field": "병원",
+     "url": "https://www.raspberrypi.com/news/medical-equipment-manufacturer-bio-business-scaled-up-with-raspberry-pi/",
+     "url_note": "",
+     "src": "EV-2272"
+    },
+    {
+     "name": "OneSight 휴대형 초음파(CM5)",
+     "maker": "Fast Medical Devices",
+     "country": "IT",
+     "field": "병원",
+     "url": "https://www.raspberrypi.com/app/uploads/2026/07/Raspberry-Pi_OneSight-AI-powered-ultrasound_Case-Study.pdf",
+     "url_note": "",
+     "src": "EV-2273"
+    },
+    {
+     "name": "산업용 PC·TwinCAT(약제부 자동화 제어)",
+     "maker": "Beckhoff Automation",
+     "country": "DE",
+     "field": "공통",
+     "url": "https://www.ethercat.org/jp/downloads/downloads_E6E5EF99A4194BD0827E8723DF94F427.htm",
+     "url_note": "원문 대조 '열리지 않음'(접속 차단), 다른 주소 없음",
+     "src": "EV-2042"
+    }
+   ],
+   "videos": [],
+   "search_en": "Raspberry Pi Compute Module ESP32 Arduino Opta control board",
+   "evidence": [
+    "EV-1386",
+    "EV-1942",
+    "EV-2041",
+    "EV-2042",
+    "EV-2272",
+    "EV-2273",
+    "EV-2274",
+    "EV-2275",
+    "EV-2276",
+    "EV-2277",
+    "EV-2278",
+    "EV-2279",
+    "EV-2280",
+    "EV-2281"
+   ],
+   "flags": [
+    "EV-2280·EV-2281 열리지 않음(검색 요약)",
+    "보충 근거로 Jetson AGX Orin(EV-1386), RevPi 가격(EV-2041) 채움",
+    "EV-2042 열리지 않음(NewIcon·Beckhoff 수치는 검색 요약)"
+   ],
+   "data_level": "보통"
+  },
+  {
+   "id": "TE-N06",
+   "class": "N 장비 개발 요소기술",
+   "name": "시제품 제작 방식",
+   "name_en": "Prototyping methods & services (3D printing, CNC, sheet metal)",
+   "what": "장비·부품 시제품을 3D 프린팅·CNC·판금 등으로 만드는 방식과 외주 경로",
+   "looks": "FDM·SLA·SLS 3D 프린터 출력물, CNC 절삭 부품, 병원 랩 PolyJet 프린터",
+   "how": "도면으로 3D 출력하거나 CNC 절삭(공차 ±0.05~0.1mm), 외주 플랫폼이 견적·생산 연결",
+   "flow": [
+    "부품·요소기술"
+   ],
+   "scale": "1개 단위 외주 가능(3D 시제품 개당 평균 약 3만 원, EV-2074)",
+   "size": "자료 없음",
+   "capacity": "North Manchester 원내 랩 예상 연 암 20건·외상 8~10건, 첫 4주 4건, 상근 3명(EV-2077); Protolabs CNC 최단 1일·판금 최대 500개(EV-0816), Hubs CNC 5영업일·3D 1영업일부터(EV-0817)",
+   "price": "크몽 3D프린팅 단가 5천~5만 원(평균 3만), 전체 5만 원~수백만 원(2025-09, EV-2073); 원내 해부 모델 약 2,200달러 vs 외주 약 2,500달러, 시설 연 운영비 213,450달러(EV-2076); 외주 연 £120K(EV-2077); 제품·기구 설계 외주 최저 3만·평균 30만·최고 92만 원(EV-0818); 울산 뿌리기업 현물 시제품 지원 2,000만 원 상당(2025, EV-0821)",
+   "price_type": "견적형",
+   "hospital": "병원 원내 3D 랩에서 해부·수술 계획 모델 제작(CA-577, CA-578, CA-579)",
+   "other": "하드웨어 개발 3D 출력·CNC 외주(크몽·숨고·JLC3DP, EV-2073, EV-2074, EV-2075)",
+   "korea": "크몽 3D프린팅 가격 가이드(EV-2073), 숨고 3D 프린팅(EV-2074), 캐파 제조 매칭(P-079), 에이치알티로보틱스 적층제조 서비스(P-618); 캐파 국내외 1만여 고객사(EV-0814), 마포 3D-FAB 6종 장비 지원(EV-0820), 메이커 스페이스 13개 내외 기관·기관당 7억 원 내외(EV-0824)",
+   "cases": {
+    "hospital": 3,
+    "other": 0,
+    "examples": [
+     "CA-577",
+     "CA-578",
+     "CA-579"
+    ]
+   },
+   "watch": [
+    "같은 페이지 안에서도 가격 범위 표현이 다름(EV-2073)",
+    "병원 원내 지그·기구 시제품 단가 자료 없음"
+   ],
+   "variants": [
+    {
+     "name": "3D 프린팅",
+     "name_en": "3D printing (FDM/SLA/SLS)",
+     "what": "도면을 층층이 쌓아 출력하는 시제품 제작",
+     "looks": "FDM 저가·단순, SLA 정밀·외관, SLS 내구·고가(EV-2073)",
+     "examples": [
+      "Form 4B(Formlabs)",
+      "PolyJet 프린터(North Manchester 병원 랩)"
+     ],
+     "search_en": "SLA 3D printer hospital lab Formlabs"
+    },
+    {
+     "name": "CNC 절삭",
+     "name_en": "CNC machining",
+     "what": "소재를 깎아 정밀 부품을 만드는 가공",
+     "looks": "절삭 가공 부품, 공차 ±0.05~0.1mm, 양극산화·도금 후처리(EV-2075)",
+     "examples": [
+      "CNC 가공 서비스(JLC3DP)"
+     ],
+     "search_en": "CNC machining prototype service"
+    },
+    {
+     "name": "외주·매칭 플랫폼",
+     "name_en": "Manufacturing marketplace",
+     "what": "견적·제작자를 온라인으로 연결하는 외주 경로",
+     "looks": "자료 없음",
+     "examples": [
+      "3D프린팅 외주(크몽)",
+      "3D 프린팅 고수(숨고)",
+      "제조 매칭(캐파)",
+      "즉시견적(Protolabs)",
+      "Hubs(Protolabs Network)"
+     ],
+     "search_en": "online manufacturing quote platform 3D printing CNC"
+    },
+    {
+     "name": "공공 시제품 제작 지원",
+     "name_en": "Public prototyping support programs",
+     "what": "공공기관이 장비·현물·자금으로 시제품 제작을 지원",
+     "looks": "MJF·SLA·MJP·FDM·PolyJet 산업용 3D프린터 6종(EV-0820)",
+     "examples": [
+      "3D프린팅 전문기술 활용지원(마포 3D-FAB)",
+      "시제품 제작 기술지원(한국생산기술연구원)"
+     ],
+     "search_en": "government prototyping support 3D printing center Korea"
+    }
+   ],
+   "products": [
+    {
+     "name": "3D프린팅 외주(가격 가이드)",
+     "maker": "크몽",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://kmong.com/prices/3d%ED%94%84%EB%A6%B0%ED%8C%85",
+     "url_note": "",
+     "src": "EV-2073"
+    },
+    {
+     "name": "3D 프린팅 고수 매칭",
+     "maker": "숨고",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://soomgo.com/a.%EC%9D%B8%EC%B2%9C-%EA%B3%84%EC%96%91%EA%B5%AC/3D-%ED%94%84%EB%A6%B0%ED%8C%85",
+     "url_note": "원문 대조 '열리지 않음'(접속 차단), 다른 주소 없음",
+     "src": "EV-2074"
+    },
+    {
+     "name": "3D 프린팅·CNC 출력 서비스",
+     "maker": "JLC3DP",
+     "country": "CN",
+     "field": "공통",
+     "url": "https://jlc3dp.com/kr/blog/3d-printing-vs-cnc-machining",
+     "url_note": "",
+     "src": "EV-2075"
+    },
+    {
+     "name": "Form 4B(SLA 프린터)",
+     "maker": "Formlabs",
+     "country": "US",
+     "field": "병원",
+     "url": "https://formlabs.com/blog/creating-3d-printing-hospital-lab/",
+     "url_note": "같은 주소의 EV-2079 원문 대조 '원문에 없음'(Form 4B 1대 시작 서술 없음)",
+     "src": "P-1731"
+    },
+    {
+     "name": "Mimics·ProPlan CMF(병원 랩)",
+     "maker": "Materialise",
+     "country": "BE",
+     "field": "병원",
+     "url": "https://www.materialise.com/en/inspiration/articles/medical-3d-printing-lab",
+     "url_note": "",
+     "src": "EV-2077"
+    },
+    {
+     "name": "FDA 허가 3D print studio",
+     "maker": "IU Health",
+     "country": "US",
+     "field": "병원",
+     "url": "https://3dprinting.com/news/iu-health-opens-fda-cleared-3d-print-studio-cutting-model-turnaround-to-24-hours/",
+     "url_note": "",
+     "src": "EV-2078"
+    },
+    {
+     "name": "제조 매칭 플랫폼",
+     "maker": "캐파(CAPA)",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://www.capa.ai",
+     "url_note": "",
+     "src": "EV-0814"
+    },
+    {
+     "name": "3D프린팅·적층제조 서비스",
+     "maker": "에이치알티로보틱스",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+     "url_note": "",
+     "src": "P-618"
+    },
+    {
+     "name": "사출·CNC·3D프린팅·판금 즉시견적",
+     "maker": "Protolabs",
+     "country": "자료 없음",
+     "field": "공통",
+     "url": "https://www.protolabs.com",
+     "url_note": "",
+     "src": "EV-0816"
+    },
+    {
+     "name": "Hubs 제조 네트워크",
+     "maker": "Hubs(Protolabs Network)",
+     "country": "자료 없음",
+     "field": "공통",
+     "url": "https://www.hubs.com",
+     "url_note": "",
+     "src": "EV-0817"
+    }
+   ],
+   "videos": [],
+   "search_en": "rapid prototyping 3D printing CNC service hospital 3D printing lab",
+   "evidence": [
+    "EV-0814",
+    "EV-0816",
+    "EV-0817",
+    "EV-0818",
+    "EV-0820",
+    "EV-0821",
+    "EV-0824",
+    "EV-0825",
+    "EV-2073",
+    "EV-2074",
+    "EV-2075",
+    "EV-2076",
+    "EV-2077",
+    "EV-2078",
+    "EV-2079"
+   ],
+   "flags": [
+    "EV-2079 원문에 없음: 'Form 4B 1대와 전문가 1명으로 시작' 없음(원문은 Form 3B 단일 프린터 솔루션 언급), ISO 13485·EU MDR 글은 다른 주소 → 카드의 병원 랩 시작 구성·인증 서술 뺌",
+    "EV-2074·EV-2076 열리지 않음(검색 요약)",
+    "보충 근거로 Protolabs·Hubs 납기(EV-0816, EV-0817), 설계 외주 3만~92만 원(EV-0818) 채움",
+    "EV-0824 일부 다름: '제조전문형 모델'·'2026년부터 도입'·'전년 8개' 원문에 없음 → 13개 내외·7억 원 내외만 씀",
+    "EV-0821: 테크컨택센터·진주 지원 내용은 다른 출처 → 울산 2,000만 원만 씀"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-N07",
+   "class": "N 장비 개발 요소기술",
+   "name": "신뢰성 시험 방법",
+   "name_en": "Reliability testing (MCBF/MTBF, environmental, accelerated life)",
+   "what": "정해진 조건·시간·횟수 동안 기능 유지 여부를 보는 시험과 고장 간격 지표",
+   "looks": "연속운전 시험대, 온습도·진동 챔버 시험, 구간별 토크·소음 측정",
+   "how": "동작속도 100%·가속 하중 2배로 10만 사이클을 돌리며 토크·소음·부품 파손 판정",
+   "flow": [
+    "부품·요소기술"
+   ],
+   "scale": "시험 의뢰 단위(KETI 의뢰서, EV-2084). 표준 대기조건 15~35℃·25~75%RH·86~106kPa(EV-2080)",
+   "size": "자료 없음",
+   "capacity": "EFEM MCBF 시험 100,000사이클, 소음 55dB 이하(2m), 반복정밀도 0.1mm 이하(EV-2080); 피킹 성공률 98% 아래면 그리퍼·카메라 로그 점검 권고(EV-1641)",
+   "price": "공개 수수료 자료 없음(EV-2082, EV-2084)",
+   "price_type": "자료 없음",
+   "hospital": "병원 배송 로봇 부품별 점검: 배터리 18~24개월 교체, LiDAR 500가동시간 재보정, 구동 모터 2주, 안전 시스템 월 1회(EV-2081); 고려대 구로병원 약 배송 로봇 122건 실패 대부분 승객·화물 방해(EV-0085, 열리지 않음), 병원 로봇 지원 요청 33,079건 시뮬레이션(EV-1363)",
+   "other": "반도체 EFEM MCBF 시험(EV-2080), 감속기 내구 시제품 장기 시험(CA-581), 서빙 로봇 원격 에러 수집(EV-2181); 호텔 로봇 가동률 약 8배·배송 성공률 100%(회사 주장, EV-2002), AGV 가용도·MTBF·MTTR 지표(EV-1365)",
+   "korea": "엘레멘트코리아(KOLAS)·KETI·넴코 신뢰성 시험(EV-2082, EV-2084, EV-2085), 반려로봇 KS 인증 지정(EV-2098); KTL 로봇시험인증센터 협동로봇 시험설비 11종(EV-1034)",
+   "cases": {
+    "hospital": 0,
+    "other": 1,
+    "examples": [
+     "CA-581"
+    ]
+   },
+   "watch": [
+    "서빙 로봇 사용 경험 자영업자 57.7%가 지금은 안 씀, 기기 오류 장애·운영비 증가(EV-0760)",
+    "병원 약 배송 로봇은 승강기가 붐빌수록 실패·배송 시간 증가(EV-0085)",
+    "가속 수명·장시간 내구 시험은 수주 이상 걸림(EV-2082)"
+   ],
+   "variants": [
+    {
+     "name": "사이클 내구(MCBF) 시험",
+     "name_en": "Cycle endurance (MCBF) test",
+     "what": "연속 동작으로 정한 사이클 동안 고장 여부 판정",
+     "looks": "연속운전 10만 사이클, 초기·5만·10만 사이클 토크·소음 측정(EV-2080)",
+     "examples": [
+      "EFEM 성능평가 MCBF 시험(조명·전기설비학회 논문)"
+     ],
+     "search_en": "MCBF cycle endurance test robot"
+    },
+    {
+     "name": "환경 시험",
+     "name_en": "Environmental test",
+     "what": "온습도·진동·충격·먼지·염수 조건에서 기능 확인",
+     "looks": "온습도·진동·충격·방진방수·염수 분무 시험(EV-2082, EV-2085)",
+     "examples": [
+      "환경 및 신뢰성 테스트(넴코)",
+      "신뢰성 시험(엘레멘트코리아)"
+     ],
+     "search_en": "environmental reliability testing vibration humidity"
+    },
+    {
+     "name": "가속 수명(HALT) 시험",
+     "name_en": "Accelerated life test (HALT)",
+     "what": "가혹 조건으로 수명·약점을 짧게 확인",
+     "looks": "자료 없음",
+     "examples": [
+      "HALT·가속 수명 시험(엘레멘트코리아)"
+     ],
+     "search_en": "HALT accelerated life testing"
+    },
+    {
+     "name": "현장 원격 모니터링",
+     "name_en": "Field reliability monitoring",
+     "what": "원격 관제로 주행·부품 에러를 모아 정비 판단",
+     "looks": "실시간 관제 플랫폼, 가용도·MTBF·MTTR·서비스 이벤트 지표(EV-2181, EV-1365)",
+     "examples": [
+      "U+로봇 관제(LG유플러스)",
+      "병원 배송 로봇 정비 일정(Oxmaint)"
+     ],
+     "search_en": "robot fleet remote monitoring error maintenance"
+    }
+   ],
+   "products": [
+    {
+     "name": "신뢰성 시험(KOLAS 성적서)",
+     "maker": "엘레멘트코리아",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://elementkorea.kr/%EC%8B%A0%EB%A2%B0%EC%84%B1-%EC%8B%9C%ED%97%98-%EC%84%B1%EC%A0%81%EC%84%9C-%EC%99%9C-%EB%B0%9B%EC%95%84%EC%95%BC-%ED%95%A0%EA%B9%8C/",
+     "url_note": "",
+     "src": "EV-2082"
+    },
+    {
+     "name": "환경 및 신뢰성 테스트",
+     "maker": "Nemko(넴코코리아)",
+     "country": "자료 없음",
+     "field": "공통",
+     "url": "https://www.nemko.com/ko/services/product-testing/reliability",
+     "url_note": "",
+     "src": "EV-2085"
+    },
+    {
+     "name": "신뢰성 평가·고장분석",
+     "maker": "한국전자기술연구원(KETI)",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://www.keti.re.kr/reliability/file_down/[양식]시험의뢰서(F)_241115.pdf",
+     "url_note": "",
+     "src": "EV-2084"
+    },
+    {
+     "name": "병원 배송 로봇 정비 CMMS",
+     "maker": "Oxmaint",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://oxmaint.com/industries/healthcare/hospital-delivery-robot-maintenance-scheduling",
+     "url_note": "",
+     "src": "EV-2081"
+    },
+    {
+     "name": "U+로봇 원격 관제",
+     "maker": "LG유플러스",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://www.lg.co.kr/media/release/26991",
+     "url_note": "",
+     "src": "EV-2181"
+    },
+    {
+     "name": "하모닉 감속기 내구 시험(품질 관리)",
+     "maker": "에스비비테크",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://hellot.net/mobile/article.html?no=110762",
+     "url_note": "",
+     "src": "EV-2083"
+    },
+    {
+     "name": "반려로봇 KS 인증",
+     "maker": "한국로봇산업진흥원(국가기술표준원 지정)",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://news.mtn.co.kr/news-detail/2026042014042480949",
+     "url_note": "",
+     "src": "EV-2098"
+    },
+    {
+     "name": "협동로봇 안전인증·성능시험(로봇시험인증센터)",
+     "maker": "한국산업기술시험원(KTL)",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://www.segye.com/newsView/20251107508337",
+     "url_note": "",
+     "src": "EV-1034"
+    }
+   ],
+   "videos": [],
+   "search_en": "robot reliability testing MTBF MCBF environmental test",
+   "evidence": [
+    "EV-0085",
+    "EV-0760",
+    "EV-1034",
+    "EV-1363",
+    "EV-1365",
+    "EV-1641",
+    "EV-1644",
+    "EV-2002",
+    "EV-2080",
+    "EV-2081",
+    "EV-2082",
+    "EV-2083",
+    "EV-2084",
+    "EV-2085",
+    "EV-2098",
+    "EV-2181"
+   ],
+   "flags": [
+    "EV-2080: 논문 표 제목 '1000,000사이클' 오기(카드 기록)",
+    "보충 근거로 KTL 로봇시험인증센터(EV-1034), 고려대 구로병원 사례(EV-0085), 호텔 로봇 가동률(EV-2002) 채움",
+    "EV-0085·EV-1644 열리지 않음(검색 요약)"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-N08",
+   "class": "N 장비 개발 요소기술",
+   "name": "장비 인증 시험 비용·기간",
+   "name_en": "Equipment certification cost & lead time (KC safety, EMC)",
+   "what": "자체 제작 장비를 판매·설치하기 전 받는 KC 전기안전·전자파 시험·인증",
+   "looks": "시험기관 제품시험·EMC 시험 후 성적서·인증서 발급, 기기에 KC 표시",
+   "how": "품목 분류→시험기관 제품시험→안전인증·안전확인 신고, EMC 성적서로 적합등록·인증",
+   "flow": [
+    "부품·요소기술"
+   ],
+   "scale": "모델 단위 신청(공급자적합성확인 모델당 1만 원, EV-0449); 100개 이하 일회성 생산은 공장심사 면제(EV-0440); 시험·품질검사용 10대·시장조사 견본 3대 적합성평가 면제(EV-0442)",
+   "size": "EMC 수수료 무게 구분: 소형 20kg 이하·중형 20~50kg·대형 50kg 이상(150kg 이상 3상)(EV-0451)",
+   "capacity": "자료 없음",
+   "price": "법정: 인증서·신고증명서 발급 각 5만 원, 공장심사 20만 원, 적합인증 16.5만·적합등록 5.5만 원(EV-0449, EV-0450); KTC 안전시험 1,083,706~1,553,185원(EV-0447); KTL EMC 디지털기기 소형 195.8만~대형3상 534.7만 원(2025-06, EV-0451); UL코리아 EMC 60만~250만 원(EV-0452); 대행 20만·50만 원+시험 실비(EV-2096)",
+   "price_type": "혼합",
+   "hospital": "병원에서 사람을 돕는 로봇을 필수 인증 대상 예로 듦(EV-2097); HOSPi JIS B 8445·ISO 13482 인증(JET, 2016, EV-1080), 실증사업은 GMP·KC·KS B 7317 등 필수 인증 사전 획득 요구(EV-1038)",
+   "other": "자판기·이동형/고정형 로봇기기 EMC 분류(EV-0451), 로봇 무선충전기 KC 전자파 통과(EV-2182), 반려로봇 KS 지정(EV-2098); 경공업·산업 환경 기기·10kW 초과 등은 생활가전 EMC 대상 제외(EV-0445)",
+   "korea": "국내 제도(KC 전기안전·전파법). 시험기관 KTC·KTL·KTR·UL코리아·엘레멘트코리아·넴코코리아(EV-0447, EV-0451, EV-0452, EV-0453, EV-0479); KTL 협동로봇 원스톱 시험인증으로 비용 약 1억 원·기간 1년 6개월 이상 단축 주장(EV-1034); 적합등록 즉시·적합인증 5일 처리(EV-0444)",
+   "cases": {
+    "hospital": 0,
+    "other": 0,
+    "examples": []
+   },
+   "watch": [
+    "모드 추가 0.5배·무게·3상에 따라 수수료 증가(EV-0451)",
+    "배터리·무선 모듈 시 시험 추가, 준비 최소 3~6개월(EV-2097)",
+    "기준 없던 품목은 기준 마련~KC 통과 약 7개월(EV-2183)"
+   ],
+   "variants": [
+    {
+     "name": "전기안전(KC 안전인증·안전확인)",
+     "name_en": "KC electrical safety",
+     "what": "시험기관 제품시험 후 안전인증 또는 안전확인 신고",
+     "looks": "제품시험(+안전인증은 공장심사), 인증서·신고증명서 발급(EV-0447, EV-0449)",
+     "examples": [
+      "안전확인 시험(KTC)",
+      "KC 안전확인 시험(넴코코리아)"
+     ],
+     "search_en": "KC electrical safety certification Korea"
+    },
+    {
+     "name": "전자파적합성(EMC)",
+     "name_en": "KC EMC conformity",
+     "what": "EMC 시험 성적서로 적합등록·적합인증",
+     "looks": "시험 성적서 제출, 적합등록 즉시·적합인증 5일 처리(EV-0454)",
+     "examples": [
+      "EMC 시험(KTL)",
+      "EMC 시험(UL코리아)"
+     ],
+     "search_en": "KC EMC certification Korea KTL"
+    },
+    {
+     "name": "배터리 안전",
+     "name_en": "Battery safety certification",
+     "what": "배터리 탑재 로봇의 운송·제품 안전 시험",
+     "looks": "자료 없음",
+     "examples": [
+      "UN 38.3·IEC 62133·KC 62133 시험(엘레멘트코리아)"
+     ],
+     "search_en": "UN 38.3 IEC 62133 battery certification robot"
+    },
+    {
+     "name": "인증 대행",
+     "name_en": "Certification consulting",
+     "what": "시험비 실비에 컨설팅비를 더해 취득을 대행",
+     "looks": "자료 없음",
+     "examples": [
+      "KC인증 대행(크몽)"
+     ],
+     "search_en": "KC certification consulting service"
+    }
+   ],
+   "products": [
+    {
+     "name": "안전확인 시험(전기기기)",
+     "maker": "한국기계전기전자시험연구원(KTC)",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://ktc.re.kr/web_united/program/file/download.asp?pagen=1471&ftype=11&fname=붙임2_안전확인대상전기용품시험수수료_KTC.hwp&fchecksum=1b0d6f34b605b1d7475f53a82c23a6d4e82413893f30dc1155d3170a38a797de",
+     "url_note": "",
+     "src": "EV-0447"
+    },
+    {
+     "name": "방송통신기자재 적합성평가 시험(EMC)",
+     "maker": "한국산업기술시험원(KTL)",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://customer.ktl.re.kr/afile/fileDownload/RAEmn",
+     "url_note": "",
+     "src": "EV-0451"
+    },
+    {
+     "name": "EMC·무선 시험",
+     "maker": "유엘코리아",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://korea.ul.com/wp-content/uploads/sites/29/2026/05/시험수수료-및-처리기간사이트-업로드용_20260420.pdf",
+     "url_note": "",
+     "src": "EV-0452"
+    },
+    {
+     "name": "KC 인증 시험·가이드",
+     "maker": "엘레멘트코리아",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://elementkorea.kr/?p=855",
+     "url_note": "",
+     "src": "EV-0453"
+    },
+    {
+     "name": "KC 안전확인 시험",
+     "maker": "넴코코리아",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://www.nemko.com/ko/blog/nemkokorea-kc2?hs_amp=true",
+     "url_note": "",
+     "src": "EV-0479"
+    },
+    {
+     "name": "인증서 변경·영문본 발급",
+     "maker": "한국화학융합시험연구원(KTR)",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://ktr.or.kr/customer-service/communityid/faq/list.do",
+     "url_note": "",
+     "src": "EV-0456"
+    },
+    {
+     "name": "KC인증 대행 서비스",
+     "maker": "크몽(판매자 상품)",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://kmong.com/gig/490435",
+     "url_note": "",
+     "src": "EV-2096"
+    },
+    {
+     "name": "로봇 무선충전 ELYX(KC 전자파 통과)",
+     "maker": "에타일렉트로닉스",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://www.mt.co.kr/future/2025/04/08/2025040810491910327",
+     "url_note": "",
+     "src": "EV-2182"
+    },
+    {
+     "name": "HOSPi(ISO 13482 인증)",
+     "maker": "파나소닉",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://news.panasonic.com/jp/press/jn160421-1",
+     "url_note": "",
+     "src": "EV-1080"
+    },
+    {
+     "name": "협동로봇 원스톱 시험인증",
+     "maker": "한국산업기술시험원(KTL) 로봇시험인증센터",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://www.segye.com/newsView/20251107508337",
+     "url_note": "",
+     "src": "EV-1034"
+    }
+   ],
+   "videos": [],
+   "search_en": "KC certification EMC electrical safety testing Korea robot",
+   "evidence": [
+    "EV-0440",
+    "EV-0442",
+    "EV-0444",
+    "EV-0445",
+    "EV-0447",
+    "EV-0448",
+    "EV-0449",
+    "EV-0450",
+    "EV-0451",
+    "EV-0452",
+    "EV-0453",
+    "EV-0454",
+    "EV-0455",
+    "EV-0456",
+    "EV-0479",
+    "EV-1034",
+    "EV-1038",
+    "EV-1080",
+    "EV-2096",
+    "EV-2097",
+    "EV-2098",
+    "EV-2182",
+    "EV-2183",
+    "EV-2184",
+    "EV-2185"
+   ],
+   "flags": [
+    "EV-0455 일부 다름: 크몽 gig/425901 작업일은 STANDARD 1일·DELUXE 12일·PREMIUM 12일, '14일·28일' 없음",
+    "보충 근거로 KTL 원스톱(EV-1034), HOSPi 인증(EV-1080), KIRIA 실증 요건(EV-1038) 채움",
+    "EV-1034: 비용 1억 원 절감은 KTL 주장"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-P01",
+   "class": "P 소규모 풀필먼트 시스템(비병원)",
+   "name": "소규모 풀필먼트 센터 구성",
+   "name_en": "Small fulfillment center configuration",
+   "what": "입고·보관·피킹·분류·포장·출고 공정을 설비별로 나눠 맡기는 소규모 센터 구성",
+   "looks": "수평 캐러셀·셔틀 AS/RS·큐브 창고, 피킹 AMR·GTP 작업대, 풋월·분류 AMR, 포장대",
+   "how": "공정마다 설비를 골라 잇고, 카트 연결 AMR이 주문 카트를 캐러셀→풋월로 순환 운반",
+   "flow": [
+    "입고",
+    "키팅·피킹",
+    "통합 시스템"
+   ],
+   "scale": "Waytek 100,000 sq ft에 AMR 3대·카트 32대(EV-1468); 동원아이팜 1,980㎡에 AMR 25대·피커 17명(EV-1480)",
+   "size": "동원아이팜 랙 간격 1.7~2m, 2m 미만 통로 교행(EV-1480); 양산부산대병원 병동 뒤편 약 5,400㎡(공용 포함, EV-1494)",
+   "capacity": "Waytek 컨베이어 시절 하루 800건→AMR 3대로 처리량 최대 25% 증가(EV-1468); 파스토 AMR 1대 시간당 약 50건(EV-1476); SHIP8 셔틀 AS/RS 27,000 로케이션(EV-1469); IU Health AutoStore 7,632빈·작업대 4개(EV-1470, 열리지 않음)",
+   "price": "자료 없음",
+   "price_type": "자료 없음",
+   "hospital": "IU Health 통합 서비스센터 AutoStore·GTP로 16개 병원 거점 공급(CA-350), 양산부산대병원 스마트 물류센터 EPC(CA-351)",
+   "other": "전기부품 유통 Waytek, 3PL SHIP8, 식품 유통 동원아이팜, 3PL ShipMonk(CA-348, CA-349, CA-352, CA-363)",
+   "korea": "동원아이팜 김포 AMR랩 AMR 25대(EV-1480), 양산부산대병원 CJ올리브네트웍스 스마트 물류센터(EV-1494), 파스토 용인(EV-1476)",
+   "cases": {
+    "hospital": 2,
+    "other": 4,
+    "examples": [
+     "CA-348",
+     "CA-350",
+     "CA-352"
+    ]
+   },
+   "watch": [
+    "자료 없음"
+   ],
+   "variants": [
+    {
+     "name": "카트 순환 AMR+캐러셀",
+     "name_en": "Cart-connect AMR with horizontal carousel",
+     "what": "AMR이 주문 카트를 캐러셀에서 풋월로 옮기고 빈 카트를 되돌림",
+     "looks": "수평 캐러셀 2대, 카트 연결 AMR 3대·카트 32대, 풋월(EV-1468)",
+     "examples": [
+      "Fetch CartConnect100(Zebra Technologies)"
+     ],
+     "search_en": "Zebra Fetch CartConnect100 AMR carousel fulfillment"
+    },
+    {
+     "name": "협동 피킹 AMR",
+     "name_en": "Collaborative picking AMR",
+     "what": "로봇이 이동을 맡고 작업자는 피커존에서 담기만 함",
+     "looks": "바구니 9개·정밀 중량 모듈·RFID 검수 AMR(EV-1480)",
+     "examples": [
+      "피킹 AMR(AMR랩)",
+      "LocusONE AMR(Locus Robotics)"
+     ],
+     "search_en": "collaborative picking AMR Locus Robotics"
+    },
+    {
+     "name": "다설비 복합형",
+     "name_en": "Multi-system fulfillment line",
+     "what": "공정별로 셔틀 AS/RS·로봇팔·분류 AMR·컨베이어를 조합",
+     "looks": "도크 13개·텔레스코픽 컨베이어·스캔 터널, 4층 셔틀 AS/RS, 로봇팔 4셀, 포장대 19개(EV-1469)",
+     "examples": [
+      "셔틀 AS/RS·분류 AMR(Geekplus)",
+      "로봇팔 피킹 셀(ABB, Mech-Mind 비전)"
+     ],
+     "search_en": "Geekplus shuttle ASRS sorting AMR 3PL"
+    },
+    {
+     "name": "병원 중앙 창고형",
+     "name_en": "Hospital consolidated service center",
+     "what": "병원군 물품을 한 센터에서 자동창고·GTP로 피킹해 공급",
+     "looks": "AutoStore 빈 7,632개·GTP 작업대 4개·컨베이어(EV-1470), 3D 큐브형 자동창고(EV-1494)",
+     "examples": [
+      "AutoStore(IU Health 통합 서비스센터)",
+      "3D 큐브형 자동창고(CJ올리브네트웍스)"
+     ],
+     "search_en": "hospital consolidated service center AutoStore"
+    }
+   ],
+   "products": [
+    {
+     "name": "Fetch CartConnect100·FetchCart",
+     "maker": "Zebra Technologies",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://www.robotics247.com/article/gaining_throughput_and_space_with_mobile_robots",
+     "url_note": "",
+     "src": "EV-1468"
+    },
+    {
+     "name": "분류 AMR·셔틀 AS/RS·GTP(SHIP8)",
+     "maker": "Geekplus",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://www.robotics247.com/article/multiple_robotics_systems_flex_to_peaks_and_fulfillment_flows_at_ship8_inc",
+     "url_note": "",
+     "src": "EV-1469"
+    },
+    {
+     "name": "피킹 AMR(동원아이팜 김포)",
+     "maker": "AMR랩",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://www.mt.co.kr/en/tech/2026/08/28/2026081808353870328",
+     "url_note": "",
+     "src": "EV-1480"
+    },
+    {
+     "name": "LocusONE AMR(RaaS)",
+     "maker": "Locus Robotics",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://locusrobotics.com/why-locus/robots-as-a-service",
+     "url_note": "",
+     "src": "EV-1521"
+    },
+    {
+     "name": "병원 스마트 물류센터(3D 큐브형 자동창고·의약품 자동창고)",
+     "maker": "CJ올리브네트웍스",
+     "country": "KR",
+     "field": "병원",
+     "url": "https://cjnews.cj.net/?p=39562",
+     "url_note": "",
+     "src": "EV-1494"
+    },
+    {
+     "name": "통합 서비스센터(AutoStore·GTP)",
+     "maker": "Indiana University Health",
+     "country": "US",
+     "field": "병원",
+     "url": "https://www.supplychaindive.com/news/hospital-supply-chain-self-distribution-analysis/512677/",
+     "url_note": "MMH 원문(EV-1470) '열리지 않음'(403) → players 출처 주소 사용",
+     "src": "P-1150"
+    },
+    {
+     "name": "DPC+AMR 피킹 시스템(특허)",
+     "maker": "동원아이팜",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://www.dailypharm.com/user/news/340750",
+     "url_note": "",
+     "src": "EV-0228"
+    }
+   ],
+   "videos": [
+    {
+     "title": "AMR Order Picking / 오더 피킹 작업영상(의약품 유통 물류 센터) [영상 페이지 열리지 않음]",
+     "url": "https://www.youtube.com/watch?v=famxQ0yFwYY",
+     "src": "EV-1759"
+    }
+   ],
+   "search_en": "small fulfillment center AMR carousel Zebra Fetch CartConnect Geekplus",
+   "evidence": [
+    "EV-0228",
+    "EV-1468",
+    "EV-1469",
+    "EV-1470",
+    "EV-1476",
+    "EV-1480",
+    "EV-1494",
+    "EV-1495",
+    "EV-1501",
+    "EV-1521"
+   ],
+   "flags": [
+    "EV-1470 열리지 않음(IU Health 수치는 검색 요약)",
+    "EV-1501 페이지 바뀜·삭제: ShipMonk 월 150만 건(Locus, 벤더 주장)은 새 주소를 못 찾음(CA-363 검색 요약)",
+    "EV-1469: SHIP8 시설은 1.1백만 sq ft로 소규모가 아님(공정별 구성 예로만 씀)",
+    "EV-0228 일부 다름: 원문은 기존 DPC에 AMR 접목(DPS는 대비 대상)"
+   ],
+   "data_level": "얇음"
+  },
+  {
+   "id": "TE-P02",
+   "class": "P 소규모 풀필먼트 시스템(비병원)",
+   "name": "다크스토어·퀵커머스 거점",
+   "name_en": "Dark store / quick-commerce micro hub",
+   "what": "도심 소형 창고에 소포장 상품을 두고 근거리 주문을 수십 분 안에 피킹·배송",
+   "looks": "이면도로·상가 임대 공간의 보관 랙과 냉장고, 냉동·냉장·상온 3구역, 배송 구역별 선반",
+   "how": "사람이 바코드 스캐너·로케이션 시스템으로 피킹하고 라이더가 배송, 고정 자동화는 거의 없음",
+   "flow": [
+    "보관",
+    "키팅·피킹",
+    "출고·불출"
+   ],
+   "scale": "인도 고처리 매장 현장 인력 17~20명(EV-1459); 每日优鲜 전치창마다 관리자 1·분류재고 5~10·배송 10~20명(EV-1463)",
+   "size": "인도 3,500~6,000 sq ft(EV-1459), Instamart 평균 3,475→4,217 sq ft(EV-1493); 每日优鲜 1.0 100~150㎡·2.0 300~400㎡(EV-1464), 약 300㎡(EV-1463)",
+   "capacity": "인도 한 곳 SKU 17,000개 이상·하루 최대 1,800건(EV-1459); Instamart 매장당 하루 1,034건(EV-1493); 叮咚 성숙 창고 하루 약 2,000건·평균 815건(EV-1463); 사람 피킹 시간당 약 150개(EV-1460)",
+   "price": "설비 가격 자료 없음. 운영비: 인도 100루피 주문에서 배송 40~50·매장 운영 20~25루피(EV-1460); 每日优鲜 순손실 2018~2020 22.32·29.1·16.5억 위안(EV-1490)",
+   "price_type": "자료 없음",
+   "hospital": "자료 없음(병원 안 소형 거점 사례 미발견, 카드 기재)",
+   "other": "배민 B마트 약 70곳, 每日优鲜·叮咚 전치창, 인도 6,563곳, 일본 다크스토어 철수(CA-340, CA-341, CA-342, CA-343, CA-366)",
+   "korea": "배민 B마트 도심형 물류센터(PPC) 약 70곳, 평균 배송 27분, 약 1만 종(2025, EV-1462)",
+   "cases": {
+    "hospital": 0,
+    "other": 5,
+    "examples": [
+     "CA-340",
+     "CA-343",
+     "CA-366"
+    ]
+   },
+   "watch": [
+    "每日优鲜 2022-07 9개 도시 철수·전치창 즉시배송 종료(EV-1490)",
+    "Getir 미국·영국·유럽 철수로 최소 6,000명 영향(EV-1488), Jokr 미국 주문당 최대 159달러 손실(EV-1489)",
+    "일본 Uber Eats Market 6곳 전부 폐점 등, 점포 중복·재고 위험·점포당 매출 부족(EV-1491)"
+   ],
+   "variants": [
+    {
+     "name": "수작업 다크스토어",
+     "name_en": "Manual dark store",
+     "what": "임대 공간에 랙·냉장고를 넣고 사람이 피킹, 라이더 배송",
+     "looks": "이면도로 임대 공간의 보관 랙과 냉장고(EV-1461), 3,500~6,000 sq ft(EV-1459)",
+     "examples": [
+      "B마트 PPC(우아한형제들)",
+      "Instamart(Swiggy)",
+      "Blinkit(Eternal)"
+     ],
+     "search_en": "dark store quick commerce Blinkit Swiggy Instamart"
+    },
+    {
+     "name": "3온도 구역 전치창",
+     "name_en": "Three-temperature front warehouse",
+     "what": "냉동·냉장·상온 구역과 배송 구역별 선반을 둔 중국형 거점",
+     "looks": "100~400㎡, 냉동·냉장·상온 3구역, 로케이션 스캐너·배송 구역별 선반(EV-1464)",
+     "examples": [
+      "전치창(每日优鲜)",
+      "전치창(叮咚买菜)"
+     ],
+     "search_en": "front warehouse China Missfresh Dingdong Maicai"
+    }
+   ],
+   "products": [
+    {
+     "name": "B마트 도심형 물류센터(PPC)",
+     "maker": "우아한형제들(배달의민족)",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://www.ceoscoredaily.com/page/view/2025040813440160749",
+     "url_note": "",
+     "src": "EV-1462"
+    },
+    {
+     "name": "Instamart 다크스토어",
+     "maker": "Swiggy",
+     "country": "IN",
+     "field": "병원 밖",
+     "url": "https://www.businesstoday.in/amp/magazine/deep-dive/story/quick-commerce-firms-go-big-on-dark-stores-517751-2026-02-24",
+     "url_note": "",
+     "src": "P-1292"
+    },
+    {
+     "name": "Blinkit 다크스토어",
+     "maker": "Eternal",
+     "country": "IN",
+     "field": "병원 밖",
+     "url": "https://www.businesstoday.in/amp/magazine/deep-dive/story/quick-commerce-firms-go-big-on-dark-stores-517751-2026-02-24",
+     "url_note": "",
+     "src": "P-1291"
+    },
+    {
+     "name": "Amazon Now MFC",
+     "maker": "Amazon",
+     "country": "IN",
+     "field": "병원 밖",
+     "url": "https://www.businesstoday.in/amp/magazine/deep-dive/story/quick-commerce-firms-go-big-on-dark-stores-517751-2026-02-24",
+     "url_note": "",
+     "src": "P-1296"
+    },
+    {
+     "name": "전치창 1.0·2.0",
+     "maker": "每日优鲜(Missfresh)",
+     "country": "CN",
+     "field": "병원 밖",
+     "url": "https://www.tmtpost.com/3962758.html",
+     "url_note": "",
+     "src": "EV-1464"
+    },
+    {
+     "name": "전치창",
+     "maker": "叮咚买菜(Dingdong Maicai)",
+     "country": "CN",
+     "field": "병원 밖",
+     "url": "https://www.qianzhan.com/analyst/detail/329/210721-0c8a678e.html",
+     "url_note": "",
+     "src": "EV-1463"
+    },
+    {
+     "name": "Wolt Market",
+     "maker": "Wolt Japan",
+     "country": "JP",
+     "field": "병원 밖",
+     "url": "https://www.businessinsider.jp/article/253129/",
+     "url_note": "",
+     "src": "EV-1492"
+    },
+    {
+     "name": "Getir 다크스토어(2024 미국·유럽 철수)",
+     "maker": "Getir",
+     "country": "TR",
+     "field": "병원 밖",
+     "url": "https://techcrunch.com/2024/04/29/getir-getout-instant-delivery/",
+     "url_note": "",
+     "src": "EV-1488"
+    }
+   ],
+   "videos": [],
+   "search_en": "dark store quick commerce micro warehouse Blinkit Instamart",
+   "evidence": [
+    "EV-1459",
+    "EV-1460",
+    "EV-1461",
+    "EV-1462",
+    "EV-1463",
+    "EV-1464",
+    "EV-1488",
+    "EV-1489",
+    "EV-1490",
+    "EV-1491",
+    "EV-1492",
+    "EV-1493",
+    "EV-1509"
+   ],
+   "flags": [
+    "EV-1509 일부 다름: '수작업 매장이 하루 800~1,000건 넘으면 자동화'는 원문에 없음, 2,000~8,000 sq ft·1,500~4,000 SKU·흑자 문턱 800~1,500건(의견)만 원문 확인",
+    "SKU 수가 출처마다 크게 다름(인도 17,000+ EV-1459 vs 1,500~4,000 EV-1509)",
+    "每日优鲜 전치창 수가 631·1,500·약 5,000곳으로 출처마다 다름(CA-341)",
+    "B마트 운영사 '우아한형제들'의 국가는 players(P-478) 값"
+   ],
+   "data_level": "보통"
+  },
+  {
+   "id": "TE-P03",
+   "class": "P 소규모 풀필먼트 시스템(비병원)",
+   "name": "매장 후방 자동화",
+   "name_en": "Store backroom automation",
+   "what": "매장 백야드의 진열 보충·매장 운반을 기계화하거나 처방 조제를 중앙 시설로 옮김",
+   "looks": "워크인 냉장고 뒤 SCARA 팔, 6륜 카트 견인 저상 AMR, 약국 중앙 조제 로봇 라인",
+   "how": "AI가 진열 로봇을 제어하고 실패 시 원격 복구, AMR은 AR 태그 목적지로 카트를 견인",
+   "flow": [
+    "운반",
+    "보관",
+    "출고·불출"
+   ],
+   "scale": "편의점 1점포 백야드에 로봇 1대(EV-1466); Walgreens MFC 11곳이 매장 4,800곳 지원(2025-02, EV-1465)",
+   "size": "Logiler Move 640×741×463mm·약 40kg, 1.5m 통로 주행(EV-1467)",
+   "capacity": "TX SCARA 하루 약 1,000개 음료·24시간(EV-1466); Logiler Move 견인 최대 약 250kg, 11일 80회·189분 절감(EV-1467); Walgreens 월 약 1,600만 건(EV-1465)",
+   "price": "설비 가격 자료 없음(Walgreens 약 5억 달러 절감·조제 비용 약 13% 감소는 회사 주장, EV-1465)",
+   "price_type": "자료 없음",
+   "hospital": "Hänel 병원 중앙 약국 Rotomat·Lean-Lift·Lockomat(병원명 미기재, EV-1472)",
+   "other": "약국 체인 중앙 조제, 편의점 음료 진열 로봇, 슈퍼 카트 견인 AMR, 세븐일레븐 시험(CA-344, CA-345, CA-346, CA-347)",
+   "korea": "국내 편의점·매장 후방 자동화 자료 없음",
+   "cases": {
+    "hospital": 0,
+    "other": 4,
+    "examples": [
+     "CA-344",
+     "CA-345",
+     "CA-346"
+    ]
+   },
+   "watch": [
+    "매장 문 개폐는 사람이 해야 하고 통로에 물건이 있으면 정지, 적재량이 사람보다 적음(EV-1467)",
+    "Walgreens MFC 처방 일부 누락·지연 보도(EV-1465)",
+    "Tesco UFC 25곳 목표를 접고 6곳째에서 계획 축소(EV-1505)"
+   ],
+   "variants": [
+    {
+     "name": "백야드 진열 로봇",
+     "name_en": "Backroom restocking robot",
+     "what": "워크인 냉장고 뒤에서 로봇팔이 음료를 진열 보충",
+     "looks": "백야드 수평다관절(SCARA) 팔, 실패 시 원격조작 전환(EV-1466)",
+     "examples": [
+      "TX SCARA(Telexistence)"
+     ],
+     "search_en": "Telexistence TX SCARA convenience store restocking robot"
+    },
+    {
+     "name": "카트 견인 AMR",
+     "name_en": "Cart-towing AMR",
+     "what": "백야드의 6륜 카트를 연결해 매장까지 운반하고 귀환",
+     "looks": "640×741×463mm 저상 AMR, AR 태그 목적지 지정(EV-1467)",
+     "examples": [
+      "Logiler Move(シーオス)"
+     ],
+     "search_en": "cart towing AMR retail backroom Logiler Move"
+    },
+    {
+     "name": "매장 부속 풀필먼트 구역",
+     "name_en": "Store-attached urban fulfillment centre",
+     "what": "대형 매장 안 전용 구역에서 온라인 주문을 피킹",
+     "looks": "대형 매장 안 분리된 전용 구역(EV-1505)",
+     "examples": [
+      "UFC(Tesco)"
+     ],
+     "search_en": "Tesco urban fulfilment centre store"
+    },
+    {
+     "name": "약국 체인 중앙 조제 MFC",
+     "name_en": "Central-fill pharmacy MFC",
+     "what": "캐니스터 로봇·로봇팔로 매장 처방을 중앙에서 조제",
+     "looks": "캐니스터 로봇 포드, 바이알 로봇팔, 컨베이어·바코드 스캐너, 수작업 스테이션(EV-1465)",
+     "examples": [
+      "처방 조제 MFC(Walgreens)"
+     ],
+     "search_en": "Walgreens micro-fulfillment center prescription robots"
+    },
+    {
+     "name": "병원 중앙 약국 보관",
+     "name_en": "Hospital central pharmacy storage",
+     "what": "수직 캐러셀·VLM 보관과 칸별 잠금 반출",
+     "looks": "Rotomat 수직 캐러셀, Lean-Lift VLM, 고른 칸만 열리는 Lockomat(EV-1472)",
+     "examples": [
+      "Rotomat·Lean-Lift·Lockomat(Hänel)"
+     ],
+     "search_en": "Hanel Rotomat Lean-Lift central pharmacy"
+    }
+   ],
+   "products": [
+    {
+     "name": "TX SCARA",
+     "maker": "Telexistence",
+     "country": "JP",
+     "field": "병원 밖",
+     "url": "https://www.watch.impress.co.jp/docs/news/1363434.html",
+     "url_note": "",
+     "src": "EV-1466"
+    },
+    {
+     "name": "Logiler Move",
+     "maker": "シーオス",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://www.pref.kanagawa.jp/documents/71550/robohon3-shougyou-shinadashi.pdf",
+     "url_note": "",
+     "src": "EV-1467"
+    },
+    {
+     "name": "Rotomat·Lean-Lift·Lockomat(중앙 약국)",
+     "maker": "Hänel",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.hanel.us/us/solutions/central-pharmacy",
+     "url_note": "",
+     "src": "EV-1472"
+    },
+    {
+     "name": "처방 조제 MFC",
+     "maker": "Walgreens",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://www.nbcnews.com/business/business-news/walgreens-doubles-prescription-filling-robots-cut-costs-free-pharmacis-rcna206316",
+     "url_note": "",
+     "src": "EV-1465"
+    },
+    {
+     "name": "UFC(매장 부속 도심 풀필먼트센터)",
+     "maker": "Tesco",
+     "country": "GB",
+     "field": "병원 밖",
+     "url": "https://internetretailing.net/tesco-open-five-ufcs-next-twelve-months",
+     "url_note": "",
+     "src": "EV-1504"
+    }
+   ],
+   "videos": [],
+   "search_en": "store backroom automation restocking robot Telexistence TX SCARA",
+   "evidence": [
+    "EV-1465",
+    "EV-1466",
+    "EV-1467",
+    "EV-1472",
+    "EV-1495",
+    "EV-1504",
+    "EV-1505",
+    "EV-1508"
+   ],
+   "flags": [
+    "EV-1508 열리지 않음(세븐일레븐 보충 로봇 시험은 검색 요약)",
+    "EV-1505: 원문 대조 '일치'이나 메모상 UFC 자동화 기술·매장 혼잡 감소 서술은 원문에 없음 → 쓰지 않음",
+    "EV-1504: Tesco UFC 기술 공급사·면적·처리량은 기사에 없음"
+   ],
+   "data_level": "보통"
+  },
+  {
+   "id": "TE-P04",
+   "class": "P 소규모 풀필먼트 시스템(비병원)",
+   "name": "국내 소형 풀필먼트 서비스",
+   "name_en": "Korean small-scale fulfillment services (e-commerce 3PL)",
+   "what": "판매자 재고를 맡아 입고·보관·피킹·포장·출고·반품을 대행하는 국내 소형 풀필먼트",
+   "looks": "AutoStore·AMR·소터·피킹 타워 센터부터 디지털 피킹 카트·수작업 포장대 센터까지",
+   "how": "판매 채널 주문을 API로 받아 WMS·OMS로 처리하고, 설비 수준은 사업자마다 다름",
+   "flow": [
+    "입고",
+    "키팅·피킹",
+    "출고·불출"
+   ],
+   "scale": "파스토 국내외 19개 센터(EV-1476), 품고 15곳·신규 센터 약 2개월 구축(EV-1496), 아이엠박스 도심 보관소(EV-1475)",
+   "size": "파스토 용인1 45,000㎡·용인2 42,500㎡(EV-1476); 쉐어그라운드 동대문 500평(2023 종료, EV-1506)",
+   "capacity": "파스토 AMR 50대가 피킹 약 70%, Sure Sort 시간당 2,400개, 피킹 타워 시간당 2,000건(EV-1476); CJ 안성 저온센터 판매자 112곳(EV-1497)",
+   "price": "파스토 입고 개당 50원, 보관 셀당 월 90~400원, 출고 2,700~4,500원(베이직, 부가세 별도, EV-1474); 아이엠박스 보관 월 5만 원~·택배 건당 2,500원(2021, EV-1475); ShipBob 맞춤 견적(EV-1499)",
+   "price_type": "혼합",
+   "hospital": "자료 없음",
+   "other": "파스토·교원스타트원·CJ대한통운·품고 운영, 일본 STOCKCREW(CA-353, CA-354, CA-355, CA-356, CA-362)",
+   "korea": "파스토 국토부 스마트물류센터 1등급(EV-1498); 수도권 물류센터 신규 허가 2023년 83건→2025년 14건(JLL코리아, EV-1477)",
+   "cases": {
+    "hospital": 0,
+    "other": 5,
+    "examples": [
+     "CA-353",
+     "CA-355",
+     "CA-356"
+    ]
+   },
+   "watch": [
+    "동대문 기반 풀필먼트 4곳 종료, 링크샵스 회생 뒤 셀러 환불 문제(EV-1506)",
+    "팀프레시 2025-04 자금 문제로 풀필먼트 종료 통보(EV-1507)",
+    "수도권 물류센터 신규 허가 급감(EV-1477)"
+   ],
+   "variants": [
+    {
+     "name": "자동화 설비형",
+     "name_en": "Automated fulfillment center",
+     "what": "AutoStore·AMR·소터·피킹 타워를 갖춘 센터",
+     "looks": "AutoStore 로봇 약 20대·빈 약 13,300개, AMR 50대, 분류기, 피킹 타워(EV-1476)",
+     "examples": [
+      "용인1·2센터(파스토)"
+     ],
+     "search_en": "FASSTO fulfillment center AutoStore AMR Korea"
+    },
+    {
+     "name": "시스템·수작업형",
+     "name_en": "System-driven manual fulfillment",
+     "what": "자체 WMS·OMS와 촬영·바코드 검수로 사람이 처리",
+     "looks": "검수·포장 촬영, 바코드 스캔, AI 박스 크기 추천(EV-1496)",
+     "examples": [
+      "품고 나우(두핸즈)",
+      "도심 보관소 풀필먼트(아이엠박스)"
+     ],
+     "search_en": "Korea e-commerce fulfillment WMS OMS 3PL"
+    },
+    {
+     "name": "디지털 피킹 카트 저온센터",
+     "name_en": "Cold-chain center with digital picking cart",
+     "what": "팔레트·콤비 랙과 디지털 피킹 카트, AI 포장으로 냉장·냉동 처리",
+     "looks": "팔레트 랙·콤비 랙, 디지털 피킹 카트, -18℃ 냉동실·무선 온습도 센서(EV-1497)",
+     "examples": [
+      "안성 B2C 저온센터 DPC·로이스 오팩(CJ대한통운)"
+     ],
+     "search_en": "cold chain e-commerce fulfillment digital picking cart"
+    },
+    {
+     "name": "플랫폼·RaaS형",
+     "name_en": "Platform & RaaS fulfillment",
+     "what": "파트너 창고에 시스템을 얹거나 설비를 월 구독으로 제공",
+     "looks": "자료 없음",
+     "examples": [
+      "아르고 센터 플렉스(테크타카)",
+      "파스토 브레인(파스토로보틱스)"
+     ],
+     "search_en": "warehouse RaaS fulfillment platform Korea"
+    }
+   ],
+   "products": [
+    {
+     "name": "파스토 풀필먼트(고도몰 게시 요금)",
+     "maker": "파스토(FASSTO)",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://www.godo.co.kr/echost/power/add/design/fassto-intro.gd",
+     "url_note": "",
+     "src": "EV-1474"
+    },
+    {
+     "name": "품고·품고 나우",
+     "maker": "두핸즈",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://www.venturesquare.net/1041535/",
+     "url_note": "",
+     "src": "EV-1496"
+    },
+    {
+     "name": "안성 B2C 저온센터(DPC·로이스 오팩)",
+     "maker": "CJ대한통운",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://news.bizwatch.co.kr/article/consumer/2026/09/09/0011",
+     "url_note": "",
+     "src": "EV-1497"
+    },
+    {
+     "name": "아르고 센터 플렉스",
+     "maker": "테크타카",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://zdnet.co.kr/view?no=20261128134500",
+     "url_note": "",
+     "src": "EV-1477"
+    },
+    {
+     "name": "도심 보관소 풀필먼트",
+     "maker": "아이엠박스",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://www.venturesquare.net/842040/",
+     "url_note": "",
+     "src": "EV-1475"
+    },
+    {
+     "name": "화장품·패션 풀필먼트(소터·AMR·봉함기)",
+     "maker": "교원스타트원",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://view.asiae.co.kr/en/article/2026082610580161018",
+     "url_note": "",
+     "src": "EV-1479"
+    },
+    {
+     "name": "ShipBob(해외 비교)",
+     "maker": "ShipBob",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://shipbob.com/pricing",
+     "url_note": "",
+     "src": "EV-1499"
+    },
+    {
+     "name": "EC 발송 대행(PA-AMR, 일본 비교)",
+     "maker": "STOCKCREW",
+     "country": "JP",
+     "field": "병원 밖",
+     "url": "https://stockcrew.co.jp/insights/stockcrew-robot-end-210402?hs_amp=true",
+     "url_note": "",
+     "src": "EV-1487"
+    }
+   ],
+   "videos": [],
+   "search_en": "e-commerce fulfillment service small business 3PL FASSTO ShipBob",
+   "evidence": [
+    "EV-1474",
+    "EV-1475",
+    "EV-1476",
+    "EV-1477",
+    "EV-1478",
+    "EV-1479",
+    "EV-1487",
+    "EV-1496",
+    "EV-1497",
+    "EV-1498",
+    "EV-1499",
+    "EV-1500",
+    "EV-1506",
+    "EV-1507"
+   ],
+   "flags": [
+    "EV-1500 열리지 않음: ShipBob·ShipMonk 월 최소 250~275달러는 제3자 추정 검색 요약 → 가격에 쓰지 않음",
+    "EV-1496: 품고 오출고율 0.001%는 회사 주장, 물리 설비 언급 없음"
+   ],
+   "data_level": "보통"
+  },
+  {
+   "id": "TE-P05",
+   "class": "P 소규모 풀필먼트 시스템(비병원)",
+   "name": "제조 키팅·라인 공급",
+   "name_en": "Manufacturing kitting & lineside supply (milk run)",
+   "what": "조립 라인에 부품을 키트·라인사이드 보충·밀크런으로 공급하는 방식과 자동화 설비",
+   "looks": "키팅 대차를 끄는 터거 AGV·AMR, 6륜 대차 견인 AGV, 슬림 스태커 케이스 피킹 로봇",
+   "how": "슈퍼마켓 구역에서 부품을 대차에 나누고 터거가 정해진 경로·주기나 호출에 따라 라인 공급",
+   "flow": [
+    "키팅·피킹",
+    "운반",
+    "반송·회수"
+   ],
+   "scale": "Whirlpool 터거 54대·하차 지점 약 24곳(EV-1659, 검색 요약); 무토 AGV XF 17대(EV-1673)",
+   "size": "샤프 슬림 스태커는 기존 선반 재사용, 바닥 10cm부터 취출(EV-1672)",
+   "capacity": "샤프 AGV 6륜 대차 연결 최대 500kg 견인(EV-1673); 경로당 20~30분 주기(EV-1659); Toyota 켄터키 연간 180만 개 이상 부품 운반(EV-1674, 검색 요약)",
+   "price": "공개 가격 자료 없음. GECOM 2년 ROI(주장, 검색 요약, EV-1660)",
+   "price_type": "자료 없음",
+   "hospital": "로봇 밀크런 병원 사례 자료 없음. 병원 투빈 시스템으로 간호사 물품 탐색 시간 50% 감소(EV-0133), 칸반 전환 위치당 평균 4만 달러 과잉 재고 회수(EV-0134)",
+   "other": "가전·자동차·농기계 라인 공급, 시설 간 견인(CA-436, CA-437, CA-438, CA-439, CA-440, CA-442, CA-443)",
+   "korea": "SK AX가 북미 자동차 부품 공장에 AMR·AFR+MCS 구축(EV-1663). 국내 공장 사례 자료 없음",
+   "cases": {
+    "hospital": 0,
+    "other": 9,
+    "examples": [
+     "CA-436",
+     "CA-440",
+     "CA-442"
+    ]
+   },
+   "watch": [
+    "MES 미연동으로 수동 호출이 일관되지 않아 제품 지연·현장 재고 적체(Rockwell, EV-1664)",
+    "표준 터거가 특정 팔레트에 맞지 않고 후방 스캐너가 없어 후진 도킹 안전 우려(GECOM, EV-1660)",
+    "공급사마다 대차·후크 규격이 달라 자동 연결에 화상 인식 필요(EV-1671)"
+   ],
+   "variants": [
+    {
+     "name": "터거 밀크런",
+     "name_en": "Tugger milk run",
+     "what": "터거가 정해진 경로를 주기적으로 돌며 부품 공급",
+     "looks": "부품 대차를 끄는 로봇 터거, 하차 지점 약 24곳(EV-1659)",
+     "examples": [
+      "OTTO AMR(Rockwell Automation)"
+     ],
+     "search_en": "tugger AGV milk run lineside delivery"
+    },
+    {
+     "name": "임무 기반 AMR 공급",
+     "name_en": "Mission-based AMR lineside supply",
+     "what": "호출·생산계획에 따라 AMR이 사용 지점으로 공급",
+     "looks": "상부 모듈로 카트 견인·리프트·선반·팔레트 운반(EV-1662)",
+     "examples": [
+      "MiR250·MiR1350·Pallet Lift(MiR)",
+      "MCS·AMR·AFR(SK AX)"
+     ],
+     "search_en": "MiR AMR automotive lineside JIT supply"
+    },
+    {
+     "name": "대차 자동 연결 AGV",
+     "name_en": "AGV with automatic cart hitching",
+     "what": "카메라+AI가 후크 구멍을 찾아 대차를 자동 연결",
+     "looks": "견인 후크 끝 카메라, UWB·RF 태그 위치 관리(EV-1671)",
+     "examples": [
+      "AGV 반송 실증(얀마아그리, NEDO)"
+     ],
+     "search_en": "AGV automatic cart coupling camera hook"
+    },
+    {
+     "name": "슬림 스태커 키팅",
+     "name_en": "Slim stacker robot storage",
+     "what": "기존 선반에서 부품 상자를 꺼내 키팅·슈터 공급",
+     "looks": "기존 선반 사이 슬림 스태커, 바닥 10cm부터 취출(EV-1672)",
+     "examples": [
+      "슬림 스태커 로봇 스토리지(샤프)"
+     ],
+     "search_en": "Sharp slim stacker robot storage kitting"
+    },
+    {
+     "name": "6륜 대차 견인 AGV",
+     "name_en": "Six-wheel cart towing AGV",
+     "what": "6륜 대차를 연결해 입출고 자동 반송",
+     "looks": "6륜 대차 연결 견인, 최대 500kg(EV-1673)",
+     "examples": [
+      "AGV XF 시리즈(샤프)"
+     ],
+     "search_en": "Sharp AGV XF cart towing"
+    }
+   ],
+   "products": [
+    {
+     "name": "MiR100·250·600·1350, Pallet Lift, MiR Fleet",
+     "maker": "Mobile Industrial Robots(MiR)",
+     "country": "DK",
+     "field": "병원 밖",
+     "url": "https://mobile-industrial-robots.com/industries/automotive-manufacturing/automotive-manufacturing",
+     "url_note": "",
+     "src": "EV-1662"
+    },
+    {
+     "name": "AGV XF 시리즈(무토 17대)",
+     "maker": "샤프(SHARP)",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://cgi.jp.sharp/business/case/agv/pdf/agv_detail_5.pdf",
+     "url_note": "",
+     "src": "EV-1673"
+    },
+    {
+     "name": "슬림 스태커 로봇 스토리지",
+     "maker": "샤프(SHARP)",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://jp.sharp/business/agv/scene/ssrss/",
+     "url_note": "",
+     "src": "EV-1672"
+    },
+    {
+     "name": "OTTO AMR",
+     "maker": "Rockwell Automation(OTTO Motors)",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://www.rockwellautomation.com/ko-kr/company/news/case-studies/autonomous-material-movement.html",
+     "url_note": "원문 대조 '열리지 않음'(접속 차단), 다른 주소 없음",
+     "src": "EV-1664"
+    },
+    {
+     "name": "MCS·Factory GUI·AMR/AFR 물류 체계",
+     "maker": "SK AX",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://www.skax.co.kr/company/news-room/20261127",
+     "url_note": "",
+     "src": "EV-1663"
+    },
+    {
+     "name": "AGV 배송 계획·후크 자동 연결(NEDO 실증)",
+     "maker": "얀마아그리",
+     "country": "JP",
+     "field": "병원 밖",
+     "url": "https://www.nedo.go.jp/content/800055031.pdf",
+     "url_note": "",
+     "src": "EV-1671"
+    },
+    {
+     "name": "Flexley Tug·Mover AMR",
+     "maker": "ABB Robotics",
+     "country": "CH",
+     "field": "공통",
+     "url": "https://www.abb.com/global/en/areas/robotics/applications/amr-applications/material-handling",
+     "url_note": "players 메모: 제품·뉴스 페이지 503으로 원문 미확인",
+     "src": "P-1186"
+    }
+   ],
+   "videos": [],
+   "search_en": "lineside delivery tugger AMR kitting milk run MiR",
+   "evidence": [
+    "EV-0133",
+    "EV-0134",
+    "EV-1659",
+    "EV-1660",
+    "EV-1661",
+    "EV-1662",
+    "EV-1663",
+    "EV-1664",
+    "EV-1671",
+    "EV-1672",
+    "EV-1673",
+    "EV-1674"
+   ],
+   "flags": [
+    "EV-1659·EV-1660·EV-1661·EV-1664·EV-1674 열리지 않음(검색 요약)",
+    "EV-0133·EV-0134 페이지 바뀜·삭제(병원 투빈·칸반 수치는 검색 요약, 보충 근거로 채움)",
+    "카드의 Seegrid·Creform은 기사 URL 표기만 있어 제품에서 뺌"
+   ],
+   "data_level": "보통"
+  },
+  {
+   "id": "TE-P06",
+   "class": "P 소규모 풀필먼트 시스템(비병원)",
+   "name": "소형 GTP·AS/RS 도입 사례",
+   "name_en": "Compact goods-to-person & AS/RS deployments",
+   "what": "작은 창고·약국·유통 거점에 고밀도 저장과 작업자 앞 반출(GTP)을 넣는 설비",
+   "looks": "빈을 쌓은 큐브 그리드, 랙을 오르는 상자 로봇, 행거식 크레인+AGV, VLM·수직 캐러셀",
+   "how": "로봇·크레인·리프트가 빈·상자·트레이를 꺼내 작업대나 개구부로 보내면 작업자가 피킹",
+   "flow": [
+    "보관",
+    "키팅·피킹"
+   ],
+   "scale": "Pio P100 최소 로봇 3대·포트 2개, 천장 2.7m 이상, 설치 최단 5일(EV-1481); ROMS 약 100㎡부터(EV-1486)",
+   "size": "Pio 빈 403×603×312mm·30kg(EV-1481); ROMS 설비 높이 4.7m(EV-1486); 闪攀 랙 간격 0.85m·높이 12m(EV-1502); Skypod 최대 14m(EV-1503)",
+   "capacity": "Pio 작업자당 시간당 최대 170라인, 빈 1,300~10,000개 이상(EV-1481, EV-1482); 闪攀 1,000㎡에서 시간당 4,000상자·3만 로케이션(EV-1502); RS Hyper 1,000㎡당 시간당 6,000상자(EV-1503)",
+   "price": "Pio P100 초기 153,300달러~(설치 별도)+월 4,996달러~(2026-12, EV-1481); 海柔·Geek+·Exotec 비공개(EV-1503); ROMS 사용 칸·아이템 수 기반 변동 요금(EV-1486)",
+   "price_type": "혼합",
+   "hospital": "LVHN Cedar Crest 약국 VLM(CA-360), 양산부산대병원 3D 큐브형 자동창고 계획(CA-351), 우한아동병원 HAIPICK 2대(P-1282)",
+   "other": "의료 유통 Medline AutoStore·Farmaenlace VLM, 재택의료 Santé Service VLM, 일본 EC ROMS(CA-357, CA-358, CA-359, CA-361)",
+   "korea": "파스토 용인1 AutoStore 로봇 약 20대·빈 약 13,300개(CA-353), 양산부산대병원 3D 큐브형 자동창고 계획(EV-1494)",
+   "cases": {
+    "hospital": 2,
+    "other": 5,
+    "examples": [
+     "CA-360",
+     "CA-358",
+     "CA-361"
+    ]
+   },
+   "watch": [
+    "Exotec 판매 규모가 출처마다 '14,000세트'와 '로봇 1만 대'로 다름(EV-1503)",
+    "Pio 초기 비용 게시가 시점별로 다름(EV-1481)"
+   ],
+   "variants": [
+    {
+     "name": "큐브형",
+     "name_en": "Cube storage AS/RS",
+     "what": "그리드 위 로봇이 쌓인 빈을 꺼내 포트로 전달",
+     "looks": "알루미늄 그리드에 빈(403×603×312mm)을 쌓고 작업 포트(EV-1481)",
+     "examples": [
+      "Pio P100(Pio)",
+      "Pio(Kardex 판매)"
+     ],
+     "search_en": "Pio P100 cube storage small warehouse"
+    },
+    {
+     "name": "상자 로봇(ACR)",
+     "name_en": "Autonomous case-handling robot",
+     "what": "로봇이 랙을 오르내려 상자를 작업대로 운반",
+     "looks": "랙 간격 0.85m·높이 12m 랙과 상자 로봇(EV-1502)",
+     "examples": [
+      "闪攀(海柔创新)",
+      "RS Hyper(Geek+)",
+      "Skypod(Exotec)"
+     ],
+     "search_en": "HaiPick Climb ACR Geek+ RS Hyper"
+    },
+    {
+     "name": "행거식 크레인+AGV",
+     "name_en": "Hanging crane with case AGV",
+     "what": "행거식 크레인이 컨테이너를 꺼내 AGV가 스테이션으로",
+     "looks": "설비 높이 4.7m, 컨테이너 간격 약 5cm·최대 8칸(EV-1486)",
+     "examples": [
+      "나노 스트림(ROMS)"
+     ],
+     "search_en": "ROMS nano stream automated warehouse"
+    },
+    {
+     "name": "VLM·수직 캐러셀",
+     "name_en": "Vertical lift module & vertical carousel",
+     "what": "트레이를 작업 개구부로 내려 주는 수직 보관기",
+     "looks": "수직 트레이 보관 타워와 작업 개구부, 칸 잠금 반출기(EV-1472)",
+     "examples": [
+      "Modula VLM(Modula, Bradford Systems 판매)",
+      "Lean-Lift·Rotomat(Hänel)"
+     ],
+     "search_en": "vertical lift module pharmacy Modula Hanel"
+    }
+   ],
+   "products": [
+    {
+     "name": "Pio P100",
+     "maker": "Pio(AutoStore 계열)",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://pio.com/faq",
+     "url_note": "",
+     "src": "EV-1481"
+    },
+    {
+     "name": "Pio(Kardex 판매)",
+     "maker": "Kardex",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://www.kardex.com/en-us/products/pio",
+     "url_note": "",
+     "src": "EV-1482"
+    },
+    {
+     "name": "闪攀(HaiPick Climb)",
+     "maker": "海柔创新(Hai Robotics)",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://www.tmtpost.com/7498237.html",
+     "url_note": "",
+     "src": "EV-1502"
+    },
+    {
+     "name": "HAIPICK A42C(우한아동병원 약품 창고 2대)",
+     "maker": "Hai Robotics",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.casestudies.com/company/hai-robotics/case-study/wuhan-childrens-hospital-customer-case-study",
+     "url_note": "",
+     "src": "P-1282"
+    },
+    {
+     "name": "RS Hyper",
+     "maker": "Geek+",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://news.10jqka.com.cn/20261116/c681877991.shtml",
+     "url_note": "",
+     "src": "EV-1503"
+    },
+    {
+     "name": "나노 스트림",
+     "maker": "ROMS",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://ecnomikata.com/original_news/51031/",
+     "url_note": "",
+     "src": "EV-1486"
+    },
+    {
+     "name": "Lean-Lift·Rotomat·Lockomat",
+     "maker": "Hänel",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.hanel.us/us/solutions/central-pharmacy",
+     "url_note": "",
+     "src": "EV-1472"
+    },
+    {
+     "name": "Modula VLM(멸균물품 수직 보관)",
+     "maker": "Bradford Systems",
+     "country": "US",
+     "field": "병원",
+     "url": "https://bradfordsystems.com/healthcare/vertical-sterile-supply/",
+     "url_note": "Modula 사례 페이지(EV-1471, EV-1485) '열리지 않음' → players 출처 주소 사용",
+     "src": "P-1263"
+    },
+    {
+     "name": "VLM·고밀도 선반 설치(LVHN)",
+     "maker": "Reynolds Business Systems",
+     "country": "US",
+     "field": "병원",
+     "url": "https://reynolds-nextjs.vercel.app/blog/lvhn-pharmacy-dispensing-accuracy",
+     "url_note": "",
+     "src": "EV-1484"
+    },
+    {
+     "name": "Kardex 병원 솔루션",
+     "maker": "Kardex",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.kardex.com/en-us/industry-segments/hospitals",
+     "url_note": "",
+     "src": "P-1286"
+    }
+   ],
+   "videos": [
+    {
+     "title": "HaiPick Climb Evolved / Mettler Toledo & Arvato HaiPick Climb [영상 페이지 열리지 않음]",
+     "url": "https://www.youtube.com/watch?v=gmQEMB5O94w",
+     "src": "EV-1758"
+    }
+   ],
+   "search_en": "compact goods-to-person AS/RS Pio vertical lift module",
+   "evidence": [
+    "EV-1471",
+    "EV-1472",
+    "EV-1473",
+    "EV-1476",
+    "EV-1481",
+    "EV-1482",
+    "EV-1483",
+    "EV-1484",
+    "EV-1485",
+    "EV-1486",
+    "EV-1494",
+    "EV-1502",
+    "EV-1503"
+   ],
+   "flags": [
+    "EV-1483 페이지 바뀜·삭제: Bastian Pio 그리드 37'1\"×12'2\"·로봇 2대 120라인은 원문 없음 → 쓰지 않음",
+    "EV-1471·EV-1473·EV-1485 열리지 않음(Santé Service·Medline·Farmaenlace 수치는 검색 요약)",
+    "EV-1484: LVHN은 이미지 캡션만, 정확도 99.9%는 일반 벤치마크"
+   ],
+   "data_level": "얇음"
+  },
+  {
+   "id": "TE-P07",
+   "class": "P 소규모 풀필먼트 시스템(비병원)",
+   "name": "창고 로봇 구독형 서비스",
+   "name_en": "Warehouse Robots-as-a-Service (RaaS)",
+   "what": "창고 피킹·운반·분류 로봇을 구매 대신 구독·월정액 렌탈로 제공하는 방식",
+   "looks": "협동 피킹 AMR, 토트 이송 로봇, 큐브 저장 그리드, 이동 선반 AGV, 분류 로봇팔",
+   "how": "공급사가 로봇을 소유하고 SW·유지보수·지원을 묶어 로봇당·처리량당 요금으로 과금",
+   "flow": [
+    "키팅·피킹",
+    "운반",
+    "통합 시스템"
+   ],
+   "scale": "Roboware 기체 5대·선반 100개·약 100평부터(EV-1531); Brightpick 선불 로봇당 1,000달러·최소 7만 달러(EV-0306)",
+   "size": "파스토 BX100 최소 폭 75cm 통로, 기존 랙·통로 유지(EV-1529)",
+   "capacity": "Locus 17,000대 이상·360곳 이상·누적 70억 피킹(추정, EV-1522); 플러스오토메이션 100거점·약 3,400대(EV-1532)",
+   "price": "Locus 로봇당 월 약 2,000달러(애널리스트 추정, EV-1522); Brightpick 로봇당 월 2,190달러(EV-0306); Pio 월 4,996달러~(EV-1481); 트위니 월 100만 원 수준(EV-1528); 시리우스 월 10만→5만 엔(2025-09, EV-1530)",
+   "price_type": "렌탈·구독",
+   "hospital": "BayCare 통합서비스센터 로봇 25대(공급사·구독 여부 미공개, CA-380), Tecsys가 병원 CSC용 Locus RaaS 소개(EV-1526)",
+   "other": "3PL·이커머스·제조·택배 분류 구독(CA-381, CA-382, CA-384, CA-385, CA-386)",
+   "korea": "트위니 월 100만 원 수준 구독형 렌탈(EV-1528), 파스토 FX100·BX100+파스토 브레인 월 구독(EV-1529)",
+   "cases": {
+    "hospital": 1,
+    "other": 6,
+    "examples": [
+     "CA-380",
+     "CA-381",
+     "CA-384"
+    ]
+   },
+   "watch": [
+    "단위 가격·최소 월 지출·계약 기간·해지 비용이 공개되지 않음(EV-1525)",
+    "고객사 Hollar가 이후 영업 중단(CA-383)",
+    "Tompkins는 환불 보증금을 받고 운송·기사 출동비는 고객 부담(EV-1523)"
+   ],
+   "variants": [
+    {
+     "name": "로봇당 정액 구독",
+     "name_en": "Per-robot subscription",
+     "what": "로봇 1대당 연·월 고정 요금, SW·유지보수 포함",
+     "looks": "협동 피킹 AMR과 관리 SW LocusONE(EV-1521)",
+     "examples": [
+      "LocusONE RaaS(Locus Robotics)",
+      "Autopicker(Brightpick)",
+      "FlexSwift(시리우스재팬)"
+     ],
+     "search_en": "Locus Robotics robots as a service per robot"
+    },
+    {
+     "name": "처리량 과금",
+     "name_en": "Pay-per-pick (throughput) pricing",
+     "what": "로봇이 토트를 가져올 때마다(주문 라인당) 과금",
+     "looks": "토트를 작업자 앞에 가져다 놓는 이송 로봇(EV-1524)",
+     "examples": [
+      "Picker(inVia Robotics)"
+     ],
+     "search_en": "inVia Robotics pay per pick RaaS"
+    },
+    {
+     "name": "하이브리드(구매+구독)",
+     "name_en": "Hybrid purchase plus subscription",
+     "what": "그리드·빈은 일회 구매, 로봇 임대는 월 구독",
+     "looks": "사전 구성 출하 그리드·빈, 월 임대 로봇, 성수기 부스터 로봇(EV-1482)",
+     "examples": [
+      "Pio(Pio, Kardex 판매)"
+     ],
+     "search_en": "Pio hybrid OPEX robot lease AutoStore"
+    },
+    {
+     "name": "분류 로봇 RaaS",
+     "name_en": "Sorting robot RaaS",
+     "what": "AI 로봇팔 소포 분류를 장기 구독 계약으로 제공",
+     "looks": "AI 로봇팔 소포 분류 셀(P-1357)",
+     "examples": [
+      "AI 분류 로봇(Ambi Robotics)"
+     ],
+     "search_en": "Ambi Robotics parcel sorting RaaS"
+    },
+    {
+     "name": "이동 선반 AGV 월정액",
+     "name_en": "Shelf-to-person AGV rental",
+     "what": "이동 선반 AGV를 월정액으로 빌려줌",
+     "looks": "선반을 들어 옮기는 AGV와 이동 선반(EV-1531)",
+     "examples": [
+      "Roboware·Butler(미쓰비시상사·GreyOrange)"
+     ],
+     "search_en": "GreyOrange Butler robot rental Roboware"
+    }
+   ],
+   "products": [
+    {
+     "name": "LocusONE RaaS",
+     "maker": "Locus Robotics",
+     "country": "자료 없음",
+     "field": "공통",
+     "url": "https://locusrobotics.com/why-locus/robots-as-a-service",
+     "url_note": "",
+     "src": "EV-1521"
+    },
+    {
+     "name": "Picker(주문 라인 과금)",
+     "maker": "inVia Robotics",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://techcrunch.com/2018/08/19/robotics-as-a-service-is-on-the-way-and-invia-robotics-is-leading-the-charge",
+     "url_note": "",
+     "src": "EV-1524"
+    },
+    {
+     "name": "Autopicker RaaS",
+     "maker": "Brightpick",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://brightpick.ai/resources/how-brightpicks-raas-works/",
+     "url_note": "",
+     "src": "EV-0306"
+    },
+    {
+     "name": "Pio(하이브리드 OPEX)",
+     "maker": "Pio(AutoStore 계열)",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://pio.com/faq",
+     "url_note": "",
+     "src": "EV-1481"
+    },
+    {
+     "name": "나르고 오더피킹 RaaS",
+     "maker": "트위니",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://www.hellot.net/mobile/article.html?no=111686",
+     "url_note": "",
+     "src": "EV-1528"
+    },
+    {
+     "name": "FASSTO FX100·BX100+파스토 브레인",
+     "maker": "파스토로보틱스",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://www.venturesquare.net/1123327/",
+     "url_note": "",
+     "src": "EV-1529"
+    },
+    {
+     "name": "FlexSwift 구독",
+     "maker": "시리우스재팬",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://www.logi-today.com/841671",
+     "url_note": "",
+     "src": "EV-1530"
+    },
+    {
+     "name": "Roboware(Butler 대여)",
+     "maker": "미쓰비시상사(GreyOrange 기체)",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://newswitch.jp/p/20800",
+     "url_note": "",
+     "src": "EV-1531"
+    },
+    {
+     "name": "AI 분류 로봇 RaaS",
+     "maker": "Ambi Robotics",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://www.freightwaves.com/news/rent-a-robot-concept-delivers-affordable-automation-to-logistics-warehouse-operators",
+     "url_note": "",
+     "src": "EV-1523"
+    },
+    {
+     "name": "다사 로봇 정액 구독",
+     "maker": "플러스오토메이션",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://monoist.itmedia.co.jp/mn/articles/2011/02/news049.html",
+     "url_note": "",
+     "src": "EV-1533"
+    }
+   ],
+   "videos": [],
+   "search_en": "warehouse robots as a service RaaS Locus Robotics inVia",
+   "evidence": [
+    "EV-0229",
+    "EV-0303",
+    "EV-0304",
+    "EV-0305",
+    "EV-0306",
+    "EV-1481",
+    "EV-1482",
+    "EV-1521",
+    "EV-1522",
+    "EV-1523",
+    "EV-1524",
+    "EV-1525",
+    "EV-1526",
+    "EV-1527",
+    "EV-1528",
+    "EV-1529",
+    "EV-1530",
+    "EV-1531",
+    "EV-1532",
+    "EV-1533"
+   ],
+   "flags": [
+    "EV-0306 일부 다름: 원문은 로봇당 월 2,190달러, '1,900~2,200달러' 범위 없음",
+    "EV-0229 원문에 없음: 피코이노베이션 평택센터 트위니 렌탈·피킹 인력 10→6명은 기사 본문에 없음 → 쓰지 않음",
+    "EV-0303 페이지 바뀜·삭제·EV-0305 열리지 않음: Pio 표준 3년 계약, Brightpick 월 1,900달러 출시는 확인 못 함",
+    "Pio 초기 비용 게시가 85,999달러(2024-05, EV-0304)와 153,300달러(2026-12, EV-1481)로 시점별로 다름"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-P08",
+   "class": "P 소규모 풀필먼트 시스템(비병원)",
+   "name": "레이아웃·슬로팅 설계",
+   "name_en": "Warehouse layout & slotting design",
+   "what": "소규모 창고·피킹 구역·약제부의 배치, 품목 위치 지정(슬로팅), 동선 설계",
+   "looks": "A등급 고속 피킹 구역, 가슴 높이 골든존, 보조 구역, 약제부 원형 연속 동선",
+   "how": "60~90일 판매 데이터로 ABC 등급을 나눠 위치를 정하고 월 점검·분기 재슬로팅",
+   "flow": [
+    "보관",
+    "키팅·피킹"
+   ],
+   "scale": "Shopify 예: 상위 A 약 15개 품목 고속 피킹 구역, 10~15피트 보조 구역(EV-1544)",
+   "size": "DoD 약제부 기준 입고 분해실 180 NSF, 입고 서류 스테이션 60 NSF, 쓰레기 보관 120 NSF(EV-1547)",
+   "capacity": "슬로팅으로 피킹 인건비 15~30% 절감 인용(EV-1544); CPU식 배치 피킹 14분 56초(시뮬레이션, EV-1545); 원형 집기 배치로 이동 거리 약 86.3% 감소(EV-1548, 열리지 않음)",
+   "price": "자료 없음",
+   "price_type": "자료 없음",
+   "hospital": "DoD 약제부 공간 기준(EV-1547), 504병상 외래약국 집기 시뮬레이션(EV-1548), 모리오카적십자병원 수술 재료 세트·피킹 리스트(EV-1520)",
+   "other": "Shopify 소규모 창고 슬로팅 절차(EV-1544), 팔레트 창고 CPU식 구역 배치(EV-1545)",
+   "korea": "국내 중소 창고 로케이션 관리 블로그(EV-1546, 일부 다름). 국내 병원 약제부 배치 자료 없음",
+   "cases": {
+    "hospital": 0,
+    "other": 0,
+    "examples": []
+   },
+   "watch": [
+    "회전율만으로 배치하면 무겁거나 깨지기 쉬운 품목이 불편한 높이에 놓임, 계절 슬로팅 후 원복 안 하면 배치 악화(EV-1544)",
+    "블로그 수치 출처 불명확(EV-1546)"
+   ],
+   "variants": [
+    {
+     "name": "ABC·골든존 슬로팅",
+     "name_en": "ABC velocity & golden-zone slotting",
+     "what": "회전율 등급별로 가슴 높이·가까운 곳에 배치",
+     "looks": "상위 A 고속 피킹 구역, 10~15피트 보조 구역, 가슴 높이 골든존(EV-1544)",
+     "examples": [
+      "ABC 분석 보고서(Shopify)"
+     ],
+     "search_en": "warehouse slotting ABC golden zone Shopify"
+    },
+    {
+     "name": "구역 배치(CPU·Flying-V)",
+     "name_en": "Zone layout (CPU, Flying-V)",
+     "what": "성능·효율·공유 구역으로 나눈 배치를 시뮬레이션 비교",
+     "looks": "직사각형, Flying-V, P·E·S 구역 배치(EV-1545)",
+     "examples": [
+      "CPU-Based Layout(Looms·Xie 논문)"
+     ],
+     "search_en": "CPU based layout picker-to-parts warehouse Flying-V"
+    },
+    {
+     "name": "약제부 원형 동선",
+     "name_en": "Circular pharmacy workflow layout",
+     "what": "입고→보관→분배→조립→검수→조제 원형 연속 동선",
+     "looks": "개방형 평면, 모듈형 집기, 대량 보관 옆 피킹 스테이션(EV-1547)",
+     "examples": [
+      "Space Planning Criteria Ch.550(미국 국방부)"
+     ],
+     "search_en": "hospital pharmacy layout space planning criteria"
+    },
+    {
+     "name": "수술 재료 피킹 리스트",
+     "name_en": "Surgical supply pick list",
+     "what": "수술별 재료 세트를 나누고 피킹 리스트로 준비",
+     "looks": "자료 없음",
+     "examples": [
+      "수술 재료 피킹 리스트(모리오카적십자병원·SPD 업자)"
+     ],
+     "search_en": "operating room supply pick list case cart"
+    }
+   ],
+   "products": [
+    {
+     "name": "창고 슬로팅 가이드·ABC 보고서",
+     "maker": "Shopify",
+     "country": "CA",
+     "field": "병원 밖",
+     "url": "https://www.shopify.com/enterprise/blog/warehouse-slotting",
+     "url_note": "",
+     "src": "EV-1544"
+    },
+    {
+     "name": "Space Planning Criteria Ch.550 Pharmacy",
+     "maker": "미국 국방부(DoD)",
+     "country": "US",
+     "field": "병원",
+     "url": "https://www.wbdg.org/FFC/DOD/MHSSC/ARCHIVES/spaceplanning_healthfac_550_2013.pdf",
+     "url_note": "",
+     "src": "EV-1547"
+    },
+    {
+     "name": "CPU-Based Layout Design(논문)",
+     "maker": "Looms·Xie",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://arxiv.org/abs/2506.04266",
+     "url_note": "",
+     "src": "EV-1545"
+    },
+    {
+     "name": "외래약국 집기 배치 시뮬레이션(논문)",
+     "maker": "Lin·Barker·Hassall·Gallelli",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.healthdesign.org/sites/default/files/article-pdfs/Lin_Barker_Hassall_Gallelli-1988-CHD-KPS_1.pdf",
+     "url_note": "원문 대조 '열리지 않음'(접속 차단), 다른 주소 없음",
+     "src": "EV-1548"
+    },
+    {
+     "name": "창고 로케이션 관리 글",
+     "maker": "tilnote",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://tilnote.io/pages/6a6ea868dc356629a87d243c",
+     "url_note": "",
+     "src": "EV-1546"
+    },
+    {
+     "name": "수술 재료 피킹 리스트(학회 초록)",
+     "maker": "모리오카적십자병원",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://redcross.repo.nii.ac.jp/record/17090/files/jrcmj7101_224.pdf",
+     "url_note": "",
+     "src": "EV-1520"
+    }
+   ],
+   "videos": [],
+   "search_en": "warehouse slotting layout design ABC analysis pharmacy layout",
+   "evidence": [
+    "EV-1520",
+    "EV-1544",
+    "EV-1545",
+    "EV-1546",
+    "EV-1547",
+    "EV-1548"
+   ],
+   "flags": [
+    "EV-1546 일부 다름: 원문 ABC는 매출 약 80%(A)·약 5%(C) 기준, '파레토·80/20' 표기·짧은 실사 주기·일괄 피킹 없음, C 품목은 '외곽·상부 랙'",
+    "EV-1548 열리지 않음(86.3%는 검색 요약)",
+    "카드의 e11(모리오카·기타미적십자병원 피킹 리스트)은 보충 근거 EV-1520으로 채움"
+   ],
+   "data_level": "보통"
+  }
+ ],
+ "extra_types": [
+  {
+   "id": "NEW-G6-01",
+   "why_new": "파스토 Sure Sort(EV-1476), 교원스타트원 3D·T 소터(EV-1479), SHIP8 분류 AMR(EV-1469), Pitney Bowes 분류 로봇 RaaS(EV-1523)가 자료에 나오나 G6 카드 21장에 분류 설비를 다루는 카드가 없음",
+   "class": "P 소규모 풀필먼트 시스템(비병원)",
+   "name": "소형 소터·분류 로봇",
+   "name_en": "Compact sorter & sorting robot",
+   "what": "피킹·포장 뒤 상품·소포를 주문·목적지별로 나누는 분류 설비",
+   "looks": "고속 분류기, 3D 소터·T 소터, 분류 AMR, AI 로봇팔 분류 셀(EV-1476, EV-1479, EV-1469)",
+   "how": "자료 없음(분류 방식 상세 서술 없음)",
+   "flow": [
+    "출고·불출"
+   ],
+   "scale": "자료 없음",
+   "size": "자료 없음",
+   "capacity": "Sure Sort 시간당 최대 2,400개(EV-1476); Pitney Bowes 허브 분류 처리량 거의 2배(CA-384)",
+   "price": "Pitney Bowes-Ambi Robotics 4년 2,300만 달러 RaaS 확장 계약(EV-1523)",
+   "price_type": "렌탈·구독",
+   "hospital": "자료 없음",
+   "other": "파스토·교원스타트원 풀필먼트, SHIP8 3PL, Pitney Bowes 택배 허브(CA-353, CA-354, CA-349, CA-384)",
+   "korea": "파스토 용인1 Sure Sort(EV-1476), 교원스타트원 3D 소터·T 소터(2025, EV-1479)",
+   "cases": {
+    "hospital": 0,
+    "other": 4,
+    "examples": [
+     "CA-353",
+     "CA-354",
+     "CA-384"
+    ]
+   },
+   "watch": [
+    "자료 없음"
+   ],
+   "variants": [
+    {
+     "name": "고속 분류기",
+     "name_en": "High-speed sorter",
+     "what": "상품을 주문별로 빠르게 나누는 분류기",
+     "looks": "고속 분류기(EV-1476)",
+     "examples": [
+      "Sure Sort(파스토 용인1 사용)"
+     ],
+     "search_en": "high speed sorter e-commerce fulfillment"
+    },
+    {
+     "name": "3D·T 소터",
+     "name_en": "3D sorter / T sorter",
+     "what": "풀필먼트 센터의 소형 분류 설비",
+     "looks": "자료 없음",
+     "examples": [
+      "3D 소터·T 소터(교원스타트원 도입)"
+     ],
+     "search_en": "T sorter 3D sorter fulfillment Korea"
+    },
+    {
+     "name": "분류 AMR",
+     "name_en": "Sorting AMR",
+     "what": "이동 로봇이 상품을 목적지 칸으로 나름",
+     "looks": "분류 AMR(EV-1469)",
+     "examples": [
+      "분류 AMR(Geekplus)"
+     ],
+     "search_en": "Geekplus sorting robot AMR"
+    },
+    {
+     "name": "AI 로봇팔 분류",
+     "name_en": "AI robotic parcel sorting",
+     "what": "로봇팔이 소포를 집어 목적지별로 분류",
+     "looks": "AI 로봇팔 소포 분류 셀(P-1357)",
+     "examples": [
+      "AI 분류 로봇(Ambi Robotics)"
+     ],
+     "search_en": "Ambi Robotics AmbiSort parcel sorting"
+    }
+   ],
+   "products": [
+    {
+     "name": "Sure Sort 고속 분류기(파스토 용인1)",
+     "maker": "자료 없음",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://m.etnews.com/20230918000307",
+     "url_note": "제조사 자료 없음",
+     "src": "EV-1476"
+    },
+    {
+     "name": "3D 소터·T 소터(교원스타트원)",
+     "maker": "자료 없음",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://view.asiae.co.kr/en/article/2026082610580161018",
+     "url_note": "제조사 자료 없음",
+     "src": "EV-1479"
+    },
+    {
+     "name": "분류 AMR(SHIP8)",
+     "maker": "Geekplus",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://www.robotics247.com/article/multiple_robotics_systems_flex_to_peaks_and_fulfillment_flows_at_ship8_inc",
+     "url_note": "",
+     "src": "EV-1469"
+    },
+    {
+     "name": "AI 분류 로봇 RaaS",
+     "maker": "Ambi Robotics",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://www.freightwaves.com/news/rent-a-robot-concept-delivers-affordable-automation-to-logistics-warehouse-operators",
+     "url_note": "",
+     "src": "EV-1523"
+    }
+   ],
+   "videos": [],
+   "search_en": "compact sorter sorting robot e-commerce Ambi Robotics Geekplus",
+   "evidence": [
+    "EV-1469",
+    "EV-1476",
+    "EV-1479",
+    "EV-1523"
+   ],
+   "flags": [
+    "분류기 제조사는 자료에 없음(Sure Sort·3D/T 소터)"
+   ],
+   "data_level": "얇음"
+  },
+  {
+   "id": "NEW-G6-02",
+   "why_new": "파스토 피킹 타워 자동 박스·테이핑·중량 검수(EV-1476), CJ대한통운 AI 포장 로이스 오팩(EV-1497), 교원스타트원 자동 봉함기·스마트 배거(EV-1479), 쿠팡 오토배거(P-710), Autobag Kit-Veyor(P-1536)가 나오나 G6 카드에 포장 설비 카드가 없음",
+   "class": "P 소규모 풀필먼트 시스템(비병원)",
+   "name": "자동 포장·봉함기",
+   "name_en": "Automated packing, bagging & sealing",
+   "what": "주문품에 맞는 박스·봉투를 고르고 담아 봉함·테이핑하는 포장 설비",
+   "looks": "자동 박스·테이핑·중량 검수 라인, 박스 크기 추천 포장 시스템, 자동 봉함기, 키트 포장 컨베이어",
+   "how": "AI가 박스 크기를 고르고 자동 봉함기·배거가 WMS·AMR과 연동해 포장(EV-1497, EV-1479)",
+   "flow": [
+    "출고·불출"
+   ],
+   "scale": "자료 없음",
+   "size": "자료 없음",
+   "capacity": "로이스 오팩 박스당 포장 1분 30초에서 10초 단축(EV-1497); 파스토 피킹 타워 합포장 포함 시간당 최대 2,000건(EV-1476)",
+   "price": "자료 없음",
+   "price_type": "자료 없음",
+   "hospital": "자료 없음",
+   "other": "이커머스 풀필먼트 포장(CA-353, CA-354, CA-355)",
+   "korea": "CJ대한통운 로이스 오팩(EV-1497), 교원스타트원 자동 봉함기(EV-1479), 쿠팡 오토배거(P-710), 파스토 자동 박스·테이핑(EV-1476)",
+   "cases": {
+    "hospital": 0,
+    "other": 3,
+    "examples": [
+     "CA-353",
+     "CA-354",
+     "CA-355"
+    ]
+   },
+   "watch": [
+    "자료 없음"
+   ],
+   "variants": [
+    {
+     "name": "자동 박스·테이핑 라인",
+     "name_en": "Auto boxing & taping line",
+     "what": "피킹 타워 뒤에서 박스 포장·테이핑·중량 검수",
+     "looks": "피킹 타워에 붙은 자동 박스·테이핑·중량 검수(EV-1476)",
+     "examples": [
+      "피킹 타워 포장 라인(파스토)"
+     ],
+     "search_en": "automatic box erecting taping weight check fulfillment"
+    },
+    {
+     "name": "AI 포장 시스템",
+     "name_en": "AI box-size packing system",
+     "what": "상품에 맞는 박스 크기를 골라 포장 시간을 줄임",
+     "looks": "자료 없음",
+     "examples": [
+      "로이스 오팩(CJ대한통운)"
+     ],
+     "search_en": "AI packing system box size recommendation"
+    },
+    {
+     "name": "자동 봉함기·배거",
+     "name_en": "Auto sealer & bagger",
+     "what": "봉투에 담아 자동으로 봉함",
+     "looks": "자료 없음",
+     "examples": [
+      "스마트 자동 봉함기(교원스타트원 도입)",
+      "오토배거(쿠팡 운영)"
+     ],
+     "search_en": "automatic bagger sealer e-commerce"
+    },
+    {
+     "name": "키트 계수·봉투 포장",
+     "name_en": "Kit counting & bagging",
+     "what": "부품을 세어 키트 봉투에 담는 포장기",
+     "looks": "키트 포장 컨베이어, 진동 볼 계수기(P-1536, P-1537)",
+     "examples": [
+      "Kit-Veyor(Autobag)",
+      "PP-60D2(Preferred Pack)"
+     ],
+     "search_en": "Autobag Kit-Veyor bagging system"
+    }
+   ],
+   "products": [
+    {
+     "name": "로이스 오팩 AI 포장",
+     "maker": "CJ대한통운",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://news.bizwatch.co.kr/article/consumer/2026/09/09/0011",
+     "url_note": "",
+     "src": "EV-1497"
+    },
+    {
+     "name": "스마트 자동 봉함기(교원스타트원 도입)",
+     "maker": "자료 없음",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://view.asiae.co.kr/en/article/2026082610580161018",
+     "url_note": "제조사 자료 없음",
+     "src": "EV-1479"
+    },
+    {
+     "name": "오토배거(물류센터 운영)",
+     "maker": "쿠팡",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://www.hellot.net/news/article.html?no=111955",
+     "url_note": "",
+     "src": "P-710"
+    },
+    {
+     "name": "Kit-Veyor 키트 포장 컨베이어",
+     "maker": "Autobag",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://shop.shippers-supply.com/UserFiles/resource/specs/Autobag-Kit-Veyor-Infeed-System.pdf",
+     "url_note": "",
+     "src": "P-1536"
+    },
+    {
+     "name": "PP-60D2 계수·포장기",
+     "maker": "Preferred Pack",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://officeequipmentmachineshop.com/item/222884",
+     "url_note": "",
+     "src": "P-1537"
+    },
+    {
+     "name": "피킹 타워 자동 박스·테이핑·중량 검수",
+     "maker": "파스토(FASSTO)",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://m.etnews.com/20230918000307",
+     "url_note": "",
+     "src": "EV-1476"
+    }
+   ],
+   "videos": [],
+   "search_en": "automated packing bagging machine e-commerce Autobag",
+   "evidence": [
+    "EV-1476",
+    "EV-1479",
+    "EV-1497"
+   ],
+   "flags": [
+    "P-1537: 제조사명이 페이지에 명확하지 않음(players 메모)"
+   ],
+   "data_level": "얇음"
+  },
+  {
+   "id": "NEW-G6-03",
+   "why_new": "CJ대한통운 디지털 피킹 카트(EV-1497), 동원아이팜 DPC+AMR(EV-0228), Omnicell 캐러셀 디지털 피킹 안내(EV-1446), Banner PTL110(P-225), SoluM 전자라벨 LED 피킹(P-1514)이 나오나 G6 카드에 피킹 지시 장치 카드가 없음",
+   "class": "P 소규모 풀필먼트 시스템(비병원)",
+   "name": "디지털 피킹 지원 장치",
+   "name_en": "Digital picking aids (pick-to-light, digital picking cart)",
+   "what": "피킹 위치·수량을 불빛·화면으로 알려 작업자 피킹을 돕는 장치",
+   "looks": "선반 칸의 pick-to-light 표시등, 위치·수량을 보여 주는 피킹 카트, 전자라벨 LED",
+   "how": "바코드 스캔이나 주문 할당에 따라 해당 칸 표시등·화면이 위치·수량을 안내(EV-1497)",
+   "flow": [
+    "키팅·피킹",
+    "식별·추적"
+   ],
+   "scale": "자료 없음",
+   "size": "자료 없음",
+   "capacity": "동원아이팜 DPC+AMR 작업 속도 30% 이상 향상(회사 주장, EV-0228)",
+   "price": "자료 없음",
+   "price_type": "자료 없음",
+   "hospital": "Omnicell Pharmacy Carousel 반출 시 디지털 피킹 안내(EV-1446)",
+   "other": "CJ대한통운 저온센터 DPC(CA-355), 의약품 유통 DPS 도입(EV-0229), 징둥대약방 전자라벨 피킹(EV-2318)",
+   "korea": "CJ대한통운 DPC(EV-1497), 동원아이팜 DPC+AMR 특허(EV-0228), 니어솔루션 DPS/DAS 전환 카트(P-707)",
+   "cases": {
+    "hospital": 0,
+    "other": 1,
+    "examples": [
+     "CA-355"
+    ]
+   },
+   "watch": [
+    "자료 없음"
+   ],
+   "variants": [
+    {
+     "name": "pick-to-light 표시등",
+     "name_en": "Pick-to-light",
+     "what": "칸마다 표시등이 켜져 집을 칸과 수량을 알림",
+     "looks": "자료 없음",
+     "examples": [
+      "PTL110(Banner Engineering)"
+     ],
+     "search_en": "pick to light kitting Banner PTL110"
+    },
+    {
+     "name": "디지털 피킹 카트",
+     "name_en": "Digital picking cart",
+     "what": "바코드 스캔 후 위치·수량을 카트에서 보여 줌",
+     "looks": "바코드 스캔 후 위치·수량을 보여 주는 카트(EV-1497)",
+     "examples": [
+      "DPC(CJ대한통운)",
+      "DPS/DAS 전환 카트(니어솔루션)"
+     ],
+     "search_en": "digital picking cart DPS DAS"
+    },
+    {
+     "name": "전자라벨 LED 피킹",
+     "name_en": "ESL LED picking",
+     "what": "전자라벨 LED로 부품 위치를 안내",
+     "looks": "자료 없음",
+     "examples": [
+      "전자라벨 LED 피킹(SoluM)"
+     ],
+     "search_en": "SoluM electronic shelf label LED picking factory"
+    },
+    {
+     "name": "디지털 피킹+AMR",
+     "name_en": "Digital picking with AMR",
+     "what": "로봇이 이동하고 작업자는 피커존에서 피킹",
+     "looks": "피커존과 자율주행 로봇(EV-0228)",
+     "examples": [
+      "자율주행로봇 피킹 시스템(동원아이팜)"
+     ],
+     "search_en": "AMR picking system pharmaceutical distribution"
+    }
+   ],
+   "products": [
+    {
+     "name": "PTL110 pick-to-light",
+     "maker": "Banner Engineering",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://bannerengineering.com/in/en/solutions/pick-to-light/kitting-and-sequencing.html",
+     "url_note": "",
+     "src": "P-225"
+    },
+    {
+     "name": "디지털 피킹 카트(DPC)",
+     "maker": "CJ대한통운",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://news.bizwatch.co.kr/article/consumer/2026/09/09/0011",
+     "url_note": "",
+     "src": "EV-1497"
+    },
+    {
+     "name": "전자라벨 LED 피킹(DAU D&D 공장 창고)",
+     "maker": "SoluM",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://www.solum-group.com/uk/en/resources/business-cases/insight-detail.manufacturing.Paperless-Factory-Enhancing-Logistics-Efficiency-through-Real-Time-Digital-Operations",
+     "url_note": "",
+     "src": "P-1514"
+    },
+    {
+     "name": "WES·DPS/DAS 전환 카트",
+     "maker": "니어솔루션",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://www.hellot.net/news/article.html?no=111955",
+     "url_note": "",
+     "src": "P-707"
+    },
+    {
+     "name": "자율주행로봇 피킹 시스템(DPC+AMR 특허)",
+     "maker": "동원아이팜",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://www.dailypharm.com/user/news/340750",
+     "url_note": "",
+     "src": "EV-0228"
+    },
+    {
+     "name": "Pharmacy Carousel(디지털 피킹 안내)",
+     "maker": "Omnicell",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.omnicell.com/products/pharmacy-carousel",
+     "url_note": "",
+     "src": "EV-1446"
+    }
+   ],
+   "videos": [],
+   "search_en": "pick to light digital picking cart Banner PTL110",
+   "evidence": [
+    "EV-0228",
+    "EV-0229",
+    "EV-1446",
+    "EV-1497",
+    "EV-2318"
+   ],
+   "flags": [
+    "EV-0228 일부 다름: 원문은 기존 DPC에 AMR 접목(DPS는 대비 대상)",
+    "EV-0229 원문에 없음(피코이노베이션 부분): DPS 도입 추세 문장만 원문 확인"
+   ],
+   "data_level": "얇음"
+  },
+  {
+   "id": "NEW-G6-04",
+   "why_new": "로봇 무선충전 솔루션 ELYX가 KC 전자파 인증을 통과하고(EV-2182) 무선충전기 인증 기준이 50W 이하→1kW 이하로 넓어졌다(EV-2183)는 자료가 있으나 G6 카드에 충전 설비 카드가 없음",
+   "class": "N 장비 개발 요소기술",
+   "name": "로봇 무선 충전기",
+   "name_en": "Wireless charger for mobile robots",
+   "what": "이동 로봇을 무선으로 충전하는 장치",
+   "looks": "자료 없음",
+   "how": "자료 없음",
+   "flow": [
+    "부품·요소기술"
+   ],
+   "scale": "자료 없음",
+   "size": "자료 없음",
+   "capacity": "무선충전기 인증 기준 50W 이하→1kW 이하로 확대(2025-03, EV-2183)",
+   "price": "자료 없음",
+   "price_type": "자료 없음",
+   "hospital": "자료 없음",
+   "other": "자료 없음",
+   "korea": "에타일렉트로닉스 ELYX KC 전자파 적합성 시험 통과(2025-04, EV-2182), 기준 마련~통과 약 7개월(EV-2183)",
+   "cases": {
+    "hospital": 0,
+    "other": 0,
+    "examples": []
+   },
+   "watch": [
+    "기준이 없던 품목이라 인증 기준 마련부터 KC 통과까지 약 7개월(EV-2183)"
+   ],
+   "variants": [],
+   "products": [
+    {
+     "name": "ELYX 로봇 무선충전",
+     "maker": "에타일렉트로닉스",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://www.mt.co.kr/future/2025/04/08/2025040810491910327",
+     "url_note": "",
+     "src": "EV-2182"
+    }
+   ],
+   "videos": [],
+   "search_en": "wireless charging mobile robot AMR charger",
+   "evidence": [
+    "EV-2182",
+    "EV-2183"
+   ],
+   "flags": [
+    "자료에 제품이 1개뿐이라 제품 3개 기준을 채우지 못함",
+    "형태·작동 방식 자료 없음"
+   ],
+   "data_level": "얇음"
+  }
+ ]
+}

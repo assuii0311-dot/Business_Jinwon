@@ -1,0 +1,206 @@
+"""Merge out/G#.json, validate IDs and URLs against the atlas inputs, write site data,
+standalone page and xlsx. Usage: python3 build_atlas.py <repo_research_dir>"""
+import json, re, sys, glob, os
+from urllib.parse import quote_plus
+from openpyxl import Workbook
+from openpyxl.styles import Font, Alignment, PatternFill
+from openpyxl.utils import get_column_letter
+
+BASE = os.path.dirname(os.path.abspath(__file__))
+REPO = sys.argv[1] if len(sys.argv) > 1 else None
+EXPECT = {"G1": 17, "G2": 26, "G3": 24, "G4": 28, "G5": 23, "G6": 21}
+
+ev_ids, ca_ids, p_ids, urls = set(), set(), set(), set()
+URL_RE = re.compile(r"https?://[^\s|<>\"]+")
+for f in glob.glob(f"{BASE}/in/G*/*.md"):
+    for line in open(f, encoding="utf-8"):
+        m = re.match(r"(EV-\d{4}|CA-\d{3,4}|P-\d{3,4})\s*\|", line)
+        if m:
+            i = m.group(1)
+            (ev_ids if i.startswith("EV") else ca_ids if i.startswith("CA") else p_ids).add(i)
+        for u in URL_RE.findall(line):
+            urls.add(u.rstrip(".,;)"))
+KNOWN = ev_ids | ca_ids | p_ids
+ALLTEXT = "\n".join(open(f, encoding="utf-8").read() for f in glob.glob(f"{BASE}/in/G*/*.md"))
+ID_RE = re.compile(r"(?<![A-Za-z0-9])(EV-\d{4}|CA-\d{3,4}|P-\d{3,4})(?![0-9])")
+
+stats = {"types": 0, "extra": 0, "variants": 0, "products": 0, "linked": 0,
+         "bad_ids": [], "bad_urls": [], "count_mismatch": []}
+recs = []
+
+def walk_ids(obj, where):
+    if isinstance(obj, str):
+        for i in ID_RE.findall(obj):
+            if i not in KNOWN:
+                stats["bad_ids"].append((where, i))
+    elif isinstance(obj, list):
+        for x in obj:
+            walk_ids(x, where)
+    elif isinstance(obj, dict):
+        for k, v in obj.items():
+            if not k.startswith("_"):
+                walk_ids(v, where)
+
+for g in sorted(EXPECT):
+    p = f"{BASE}/out/{g}.json"
+    d = json.load(open(p, encoding="utf-8"))
+    types, extra = d.get("types", []), d.get("extra_types", [])
+    if len(types) != EXPECT[g]:
+        stats["count_mismatch"].append((g, len(types), EXPECT[g]))
+    for t, new in [(t, 0) for t in types] + [(t, 1) for t in extra]:
+        t = dict(t)
+        for k in ("watch", "korea", "hospital", "other", "price", "size", "capacity", "scale"):
+            if isinstance(t.get(k), list):
+                t[k] = " / ".join(str(x) for x in t[k])
+        t["_grp"] = g
+        if new:
+            t["_new"] = 1
+        # url check: products and videos
+        for coll in ("products", "videos"):
+            for it in t.get(coll) or []:
+                u = (it.get("url") or "").strip()
+                if u and u.rstrip(".,;)") not in urls and u not in ALLTEXT:
+                    stats["bad_urls"].append((t["id"], u))
+                    it["url"] = ""
+                    it["url_note"] = ((it.get("url_note") or "") + " 주소가 입력 자료에 없어 뺐다").strip()
+                elif u:
+                    it["url"] = u.replace(" ", "%20")
+        t["evidence"] = [e for e in (t.get("evidence") or []) if e in KNOWN]
+        walk_ids(t, t.get("id"))
+        stats["types" if not new else "extra"] += 1
+        stats["variants"] += len(t.get("variants") or [])
+        stats["products"] += len(t.get("products") or [])
+        stats["linked"] += sum(1 for x in t.get("products") or [] if x.get("url"))
+        recs.append(t)
+
+# duplicates found when comparing new types across groups: source -> target (merged as a variant)
+MERGE = {
+    "NEW-G1-01": "TE-C03", "NEW-G1-02": "TE-B05", "NEW-G1-03": "TE-G05", "NEW-G1-04": "TE-O07",
+    "NEW-G1-05": "TE-H05", "NEW-G2-03": "TE-G05", "NEW-G3-06": "TE-H03", "NEW-G4-02": "TE-K02",
+    "NEW-G5-01": "TE-N02", "NEW-G5-04": "TE-C05", "NEW-G5-05": "TE-D01", "NEW-G5-06": "TE-D02",
+    "NEW-G5-07": "TE-F06", "NEW-G6-03": "TE-F03", "NEW-G6-04": "NEW-G2-01", "NEW-G4-03": "NEW-G2-02",
+}
+byid = {r["id"]: r for r in recs}
+merged_log = []
+for src, dst in MERGE.items():
+    S, T = byid[src], byid[dst]
+    ex = [f"{p.get('name')}({p.get('maker')})" if p.get("maker") else p.get("name") for p in (S.get("products") or [])][:4]
+    T.setdefault("variants", []).append({"name": S["name"], "name_en": S.get("name_en", ""), "what": S.get("what", ""),
+                                         "looks": S.get("looks", ""), "examples": ex, "search_en": S.get("search_en", ""),
+                                         "from": src})
+    T["variants"].extend(S.get("variants") or [])
+    have = {(p.get("name") or "").strip().lower() for p in T.get("products") or []}
+    for p in S.get("products") or []:
+        if (p.get("name") or "").strip().lower() not in have:
+            T.setdefault("products", []).append(p)
+    T["evidence"] = list(dict.fromkeys((T.get("evidence") or []) + (S.get("evidence") or [])))
+    vu = {v.get("url") for v in T.get("videos") or []}
+    T.setdefault("videos", []).extend(v for v in S.get("videos") or [] if v.get("url") not in vu)
+    T.setdefault("flags", []).append(f"{src}({S['name']})는 다른 묶음에서 새 유형으로 뽑혔으나 이 유형과 겹쳐 변형으로 합쳤다")
+    T.setdefault("merged_from", []).append(src)
+    merged_log.append((src, S["name"], dst, T["name"]))
+recs = [r for r in recs if r["id"] not in MERGE]
+stats["merged"] = [f"{a} {b} -> {c} {d}" for a, b, c, d in merged_log]
+stats["extra"] -= len(MERGE)
+stats["types_final"] = len(recs)
+stats["variants_final"] = sum(len(r.get("variants") or []) for r in recs)
+stats["products_final"] = sum(len(r.get("products") or []) for r in recs)
+stats["linked_final"] = sum(1 for r in recs for p in r.get("products") or [] if p.get("url"))
+ids = [r["id"] for r in recs]
+dup = sorted({i for i in ids if ids.count(i) > 1})
+stats["dup_ids"] = dup
+
+os.makedirs(f"{BASE}/site", exist_ok=True)
+body = "[\n" + ",\n".join(json.dumps(r, ensure_ascii=False) for r in recs) + "\n]\n"
+open(f"{BASE}/site/atlas.json", "w", encoding="utf-8").write(body)
+
+# standalone page with embedded data
+page = open(f"{BASE}/site/index.html", encoding="utf-8").read()
+emb = json.dumps(recs, ensure_ascii=False).replace("</", "<\\/")
+standalone = page.replace('<script type="application/json" id="embedded"></script>',
+                          '<script type="application/json" id="embedded">' + emb + "</script>")
+assert standalone != page
+open(f"{BASE}/site/device-atlas.html", "w", encoding="utf-8").write(standalone)
+
+# xlsx
+gi = lambda q: "https://www.google.com/search?tbm=isch&q=" + quote_plus(q) if q else ""
+yt = lambda q: "https://www.youtube.com/results?search_query=" + quote_plus(q) if q else ""
+wb = Workbook()
+ws0 = wb.active
+ws0.title = "읽는 법"
+for row in [
+    ["기기 유형 도감 (2026-12-08)"],
+    ["목적", "서비스 형상을 정하기 전에 기기 유형을 최대한 많이, 빨리 알아보기 위한 자료. 평가·추천이 아니다. 점수는 형상이 정해진 뒤 같은 유형 안에서만 매긴다."],
+    ["자료", "R1 기술 카드·근거·사례·플레이어 목록만 옮겼다. 각 값은 근거 ID(EV), 사례 ID(CA), 플레이어 ID(P)로 거슬러 간다."],
+    ["원문 대조", "원문 대조 결과가 '일부 다름'·'원문에 없음'인 근거는 대조 메모의 값을 썼고 '원문 대조' 칸에 적었다."],
+    ["새 유형", "어느 기술 카드에도 맞지 않아 근거·사례·플레이어에서 새로 뽑은 유형은 ID가 NEW-G#-nn 이다."],
+    ["도입 사례", "사례 기록부에 병원 도입 사례가 있으면 병원, 병원 밖 사례가 있으면 병원 밖. 병원·병원 밖 칸의 서술은 사례가 없어도 근거에 나온 쓰임을 적은 것이다."],
+    ["시트", "유형(한 줄에 유형 하나), 변형(유형 안의 형태), 제품(대표 제품과 링크)"],
+    ["집계", f"카드 유형 {stats['types']} + 새 유형 {stats['extra']} = {stats['types_final']}, 변형 {stats['variants_final']}, 제품 {stats['products_final']} (링크 {stats['linked_final']})"],
+    ["겹친 새 유형", "묶음끼리 겹친 새 유형 " + str(len(merged_log)) + "개는 가까운 유형의 변형으로 합쳤다: " + "; ".join(f"{a} {b} → {c}" for a, b, c, d in merged_log)],
+]:
+    ws0.append(row)
+ws0.column_dimensions["A"].width = 14
+ws0.column_dimensions["B"].width = 120
+ws0["A1"].font = Font(bold=True, size=14)
+
+def field(t):
+    c = t.get("cases") or {}
+    has = lambda s: bool(s) and not str(s).strip().startswith("자료 없음")
+    h = (c.get("hospital") or 0) > 0
+    o = (c.get("other") or 0) > 0
+    return "둘 다" if h and o else "병원만" if h else "병원 밖만" if o else "사례 없음"
+
+def sheet(name, head, rows, widths):
+    ws = wb.create_sheet(name)
+    ws.append(head)
+    for r in rows:
+        ws.append(r)
+    for i, w in enumerate(widths, 1):
+        ws.column_dimensions[get_column_letter(i)].width = w
+    for c in ws[1]:
+        c.font = Font(bold=True)
+        c.fill = PatternFill("solid", fgColor="D9F2E6")
+    for row in ws.iter_rows(min_row=2):
+        for c in row:
+            c.alignment = Alignment(wrap_text=True, vertical="top")
+    ws.freeze_panes = "C2"
+    ws.auto_filter.ref = ws.dimensions
+
+j = lambda x: ", ".join(x) if isinstance(x, list) else (x or "")
+sheet("유형", ["ID", "분류", "이름", "영어 이름", "새 유형", "무엇", "생김새", "작동", "흐름 단계", "도입 단위",
+              "크기", "용량", "가격", "가격 유형", "도입 사례", "병원", "병원 밖", "국내", "병원 사례 수",
+              "병원 밖 사례 수", "사례 예", "알려진 문제", "변형 수", "제품 수", "자료 두께", "새 유형인 이유",
+              "이미지 검색", "영상 검색", "근거", "원문 대조"],
+      [[t.get("id"), t.get("class"), t.get("name"), t.get("name_en"), "예" if t.get("_new") else "",
+        t.get("what"), t.get("looks"), t.get("how"), j(t.get("flow")), t.get("scale"), t.get("size"),
+        t.get("capacity"), t.get("price"), t.get("price_type"), field(t), t.get("hospital"), t.get("other"),
+        t.get("korea"), (t.get("cases") or {}).get("hospital"), (t.get("cases") or {}).get("other"),
+        j((t.get("cases") or {}).get("examples")), t.get("watch"), len(t.get("variants") or []),
+        len(t.get("products") or []), t.get("data_level"), t.get("why_new", ""),
+        gi(t.get("search_en")), yt(t.get("search_en")), j(t.get("evidence")), " / ".join(t.get("flags") or [])]
+       for t in recs],
+      [11, 16, 22, 22, 6, 36, 40, 40, 16, 24, 24, 24, 30, 10, 10, 36, 36, 30, 8, 8, 16, 30, 6, 6, 8, 30, 30, 30, 30, 40])
+sheet("변형", ["유형 ID", "유형 이름", "변형", "영어 이름", "무엇", "생김새", "제품 예", "검색어", "이미지 검색", "영상 검색"],
+      [[t.get("id"), t.get("name"), v.get("name"), v.get("name_en"), v.get("what"), v.get("looks"),
+        j(v.get("examples")), v.get("search_en"), gi(v.get("search_en")), yt(v.get("search_en"))]
+       for t in recs for v in (t.get("variants") or [])],
+      [11, 22, 22, 22, 36, 40, 36, 30, 30, 30])
+sheet("제품", ["유형 ID", "유형 이름", "제품", "회사", "국가", "분야", "URL", "URL 메모", "출처"],
+      [[t.get("id"), t.get("name"), p.get("name"), p.get("maker"), p.get("country"), p.get("field"),
+        p.get("url"), p.get("url_note"), p.get("src")]
+       for t in recs for p in (t.get("products") or [])],
+      [11, 22, 26, 20, 10, 10, 50, 24, 12])
+wb.save(f"{BASE}/site/device-atlas.xlsx")
+
+if REPO:
+    import shutil
+    for f in ("device-atlas.html", "device-atlas.xlsx"):
+        shutil.copy(f"{BASE}/site/{f}", f"{REPO}/{f}")
+    os.makedirs(f"{REPO}/atlas", exist_ok=True)
+    shutil.copy(f"{BASE}/site/atlas.json", f"{REPO}/atlas/atlas.json")
+    shutil.copy(f"{BASE}/ATLAS_RULES.md", f"{REPO}/atlas/ATLAS_RULES.md")
+
+print(json.dumps({k: (v if not isinstance(v, list) else (len(v), v[:12])) for k, v in stats.items()},
+                 ensure_ascii=False, indent=1))
+print("atlas.json bytes", len(body.encode()))

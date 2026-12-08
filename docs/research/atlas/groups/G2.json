@@ -1,0 +1,4920 @@
+{
+ "group": "G2",
+ "types": [
+  {
+   "id": "TE-B01",
+   "class": "B 인계·도킹",
+   "name": "컨베이어 탑(AMR 상부 롤러·벨트)",
+   "name_en": "AMR conveyor top module",
+   "what": "AMR 위 롤러·벨트로 스테이션과 토트·박스를 자동으로 주고받는 상부 모듈",
+   "looks": "AMR 상판의 롤러·벨트 면(800×420~1320×1050mm), 면 높이 450~1000mm, 앞뒤 화물 센서",
+   "how": "스테이션 앞 정렬·정지→신호 핸드셰이크→롤러 구동으로 밀어내기·받기, 센서·스토퍼로 정지",
+   "flow": [
+    "인계·도킹",
+    "운반"
+   ],
+   "scale": "AMR 1대+상부 모듈 1개부터, 상대편 고정 컨베이어·스테이션 필요(EV-0591, EV-0592)",
+   "size": "롤러 면 800×420mm(S)~1320×1050mm, 면 높이 450~1000mm, 전동 승강 545~785mm(EV-0582, EV-0581, EV-0584)",
+   "capacity": "롤러 25kg·벨트 50kg(Interroll)~1,100kg(Black Controls), 속도 0.11~0.30m/s(EV-0582, EV-0585)",
+   "price": "공개 가격 없음, ROEQ TR125는 딜러 문의(EV-0583)",
+   "price_type": "견적형",
+   "hospital": "CSSD에서 멸균 바스켓·컨테이너·랙을 운반·적재·하역하는 Getinge Envoy(EV-1864). 국내 병원 사례 없음(EV-1865)",
+   "other": "제조 공정 간 반송·작업대 높이 박스 인계(EV-0588, EV-0587), 팔레트 이송(EV-0585)",
+   "korea": "베어로보틱스 카티 100 컨베이어형 전시(EV-0587), 스피드플로어 AMR 탑재 컨베이어 모듈(P-646)",
+   "cases": {
+    "hospital": 0,
+    "other": 0,
+    "examples": []
+   },
+   "watch": "컨베이어 도킹 중 감속·떨림(EV-0599); 리셀러 페이지 수치 엇갈림(EV-0590); 국내 병원은 상하차를 사람이 해 안전사고 지적(EV-1865)",
+   "variants": [
+    {
+     "name": "롤러형(고정 높이)",
+     "name_en": "fixed-height roller top",
+     "what": "AMR 상판 전동 롤러로 토트·박스를 밀고 받음",
+     "looks": "롤러 면 925×580mm 등, 높이 수동 조절 600~750mm",
+     "examples": [
+      "ROEQ TR125(ROEQ)",
+      "Dimalog LD-60/90-RC-LW(Dimalog·OMRON)",
+      "Black Controls Conveyor Top Module(Black Controls)"
+     ],
+     "search_en": "AMR roller top module ROEQ TR125 Dimalog"
+    },
+    {
+     "name": "벨트형",
+     "name_en": "belt conveyor top",
+     "what": "벨트 면으로 소형 박스·비닐백을 주고받음",
+     "looks": "S 800×420mm·M 1000×620mm 벨트 면, 최대 50kg",
+     "examples": [
+      "Interroll AMR Top Module 벨트형(Interroll)"
+     ],
+     "search_en": "Interroll AMR top module belt LCP"
+    },
+    {
+     "name": "전동 승강 롤러형",
+     "name_en": "lifting roller top",
+     "what": "롤러 면 높이를 올려 높이가 다른 스테이션과 이송",
+     "looks": "롤러 면 1320×1050mm, 바닥~롤러 545~785mm(스트로크 240mm)",
+     "examples": [
+      "ROEQ TR1000 Auto(ROEQ)"
+     ],
+     "search_en": "ROEQ TR1000 Auto lifting roller AMR"
+    },
+    {
+     "name": "수직 기둥 다단 컨베이어형",
+     "name_en": "vertical-mast multi-level conveyor AMR",
+     "what": "기둥에 단 컨베이어 적재부로 작업대 높이에서 박스 인계",
+     "looks": "수직 기둥에 컨베이어 적재부 2개(각 15kg)",
+     "examples": [
+      "카티 100 컨베이어형(베어로보틱스)"
+     ],
+     "search_en": "Bear Robotics Carti 100 conveyor"
+    },
+    {
+     "name": "CSSD 적재·하역 로봇",
+     "name_en": "CSSD load/unload mobile robot",
+     "what": "멸균 바스켓·랙·세척 카트를 운반하고 싣고 내림",
+     "looks": "이송 방식·치수 미기재, Loader·Depot와 짝",
+     "examples": [
+      "Automatiq Envoy BC·SR-WC(Getinge)"
+     ],
+     "search_en": "Getinge Automatiq Envoy CSSD robot"
+    }
+   ],
+   "products": [
+    {
+     "name": "Roller Conveyor Top Module LD-60/90-RC-LW",
+     "maker": "Dimalog(OMRON 판매)",
+     "country": "FI",
+     "field": "병원 밖",
+     "url": "https://files.omron.eu/downloads/latest/datasheet/en/roller_conveyor_top_module_ld-60_90-rc-lw_datasheet_en.pdf",
+     "url_note": "",
+     "src": "EV-0581"
+    },
+    {
+     "name": "AMR Top Module(LCP)",
+     "maker": "Interroll",
+     "country": "CH",
+     "field": "병원 밖",
+     "url": "https://www.interroll.com/fileadmin/user_upload/Downloads__PDF_/AMR/AMR_Top_Module_EN.pdf",
+     "url_note": "",
+     "src": "EV-0582"
+    },
+    {
+     "name": "TR125 Manual",
+     "maker": "ROEQ",
+     "country": "DK",
+     "field": "병원 밖",
+     "url": "https://mobile-industrial-robots.com/products/mir-go/roeq-tr125-manual",
+     "url_note": "",
+     "src": "EV-0583"
+    },
+    {
+     "name": "TR1000 Auto",
+     "maker": "ROEQ",
+     "country": "DK",
+     "field": "병원 밖",
+     "url": "https://www.mobile-industrial-robots.com/products/mir-go/roeq-tr1000-auto",
+     "url_note": "",
+     "src": "EV-0584"
+    },
+    {
+     "name": "Conveyor Top Module(MiR600·1350용)",
+     "maker": "Black Controls",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://mobile-industrial-robots.com/products/mir-go/black-controls-company-conveyor-top-module",
+     "url_note": "",
+     "src": "EV-0585"
+    },
+    {
+     "name": "AMB-300 기반 롤러 AMR",
+     "maker": "SEER",
+     "country": "CN",
+     "field": "병원 밖",
+     "url": "https://kitairu.net/cn/business-services/computer-and-information-technology-services/884016.html",
+     "url_note": "제3자 게시 페이지",
+     "src": "EV-0589"
+    },
+    {
+     "name": "카티 100 컨베이어형",
+     "maker": "베어로보틱스",
+     "country": "KR/US",
+     "field": "병원 밖",
+     "url": "https://www.hellot.net/news/article.html?no=115034",
+     "url_note": "전시 기사",
+     "src": "EV-0587"
+    },
+    {
+     "name": "AMR+컨베이어 공정 간 반송 로봇",
+     "maker": "로봇뱅크",
+     "country": "JP",
+     "field": "병원 밖",
+     "url": "https://monoist.itmedia.co.jp/mn/articles/2407/25/news083.html",
+     "url_note": "기사",
+     "src": "EV-0588"
+    },
+    {
+     "name": "Automatiq Envoy BC·SR-WC",
+     "maker": "Getinge",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.getinge.com/tr/urunler-ve-cozumler/steril-yeniden-ileme/automated-solutions/",
+     "url_note": "",
+     "src": "EV-1864"
+    },
+    {
+     "name": "AMR 탑재형 컨베이어 모듈",
+     "maker": "스피드플로어",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://cdn.ems.coex.co.kr/event/1009/@20271009/cms/%5B%EC%B5%9C%EC%A2%85_%EA%B5%AD%EB%AC%B8%5D%20AW%202027%20%EC%B0%B8%EA%B0%80%EC%97%85%EC%B2%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.pdf",
+     "url_note": "전시 참가업체 목록 PDF",
+     "src": "P-646"
+    }
+   ],
+   "videos": [],
+   "search_en": "AMR conveyor top module roller ROEQ TR125 Interroll",
+   "evidence": [
+    "EV-0581",
+    "EV-0582",
+    "EV-0583",
+    "EV-0584",
+    "EV-0585",
+    "EV-0586",
+    "EV-0587",
+    "EV-0588",
+    "EV-0589",
+    "EV-0590",
+    "EV-0591",
+    "EV-0592",
+    "EV-0599",
+    "EV-1864",
+    "EV-1865"
+   ],
+   "flags": [
+    "EV-0590 열리지 않음: MSI 롤러 AMR 수치(150kg, 정밀도 ±50mm 귀속 엇갈림)는 검색 요약",
+    "EV-1865 열리지 않음: 국내 병원 상하차 안전 지적은 검색 요약"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-B02",
+   "class": "B 인계·도킹",
+   "name": "리프트 탑·셀프 로딩 모듈",
+   "name_en": "AMR lift top / shelf carrier",
+   "what": "AMR 상부 리프트·핀으로 선반·카트를 스스로 집어 싣고 내리는 모듈",
+   "looks": "AMR 상판의 승강판·핀(36.4mm 상승), 규격 선반(다리 높이 383mm) 밑으로 진입",
+   "how": "선반 다리를 스캐너 마커로 도킹→핀·리프트 올려 결합→운반→내려서 분리",
+   "flow": [
+    "인계·도킹",
+    "운반"
+   ],
+   "scale": "AMR 1대+모듈 1개부터, 규격 선반·카트 필요(MiR는 표준 선반 미제공, EV-1331)",
+   "size": "선반 길이 ≤790mm·폭 ≤800mm·다리 383mm(Shelf Carrier); 캐비닛형 800×580×1300/1800mm(EV-1331, EV-1346)",
+   "capacity": "Shelf Carrier 300kg(선반 포함), Shelf Lift 500/1250kg, NONEAD 250kg, ROEQ 리프터 510/760kg(EV-1331, EV-1359, EV-1360, EV-0586); TransCar 500kg·'20대로 하루 1,000건 이상' 주장(EV-1361)",
+   "price": "MiR Care Hook·Shelf 연 2회 점검 플랜 $4,499, 추가 로봇 $2,599(재판매사 전단, EV-1358); 모듈 단가 자료 없음",
+   "price_type": "자료 없음",
+   "hospital": "MiR250 선반 운반·멸균 기구·약품 운반 소개(EV-1866), 멸균품 10개 정차 지점 운반(CA-288), 카트형 물품장 병동 이송(CA-290); 분당서울대 AMR 6대가 약 250m 경로로 야간 의료물품 배송(EV-0099)",
+   "other": "물류·제조 중량 카트·랙 운반(CA-301, EV-1360); ROEQ TMC300 상부 모듈·카트·도킹스테이션을 MiR AMR과 사용(TE Esztergom 공장, EV-0831)",
+   "korea": "삼성창원병원 카트형 물품장·치료재료 카트 병동 운반·빈 카트 회수(EV-0782), 유진로봇 고카트180·250 양산 준비·ISO 13482(EV-0079), 카티 600 리프트형(EV-0587)",
+   "cases": {
+    "hospital": 2,
+    "other": 1,
+    "examples": [
+     "CA-288",
+     "CA-290",
+     "CA-301"
+    ]
+   },
+   "watch": "선반 다리 위치·재질이 규격을 벗어나면 주행마다 보호 정지, 규격 외 선반은 MiR 비지원(EV-1331)",
+   "variants": [
+    {
+     "name": "핀 결합 선반 캐리어",
+     "name_en": "pin-coupled shelf carrier",
+     "what": "핀을 선반 구멍에 끼워 선반 바퀴로 굴려 운반(들지 않음)",
+     "looks": "MiR250 상판 핀, 선반 핀 구멍 지름 30.9mm·지면 425mm 이상",
+     "examples": [
+      "MiR250 Shelf Carrier(MiR)"
+     ],
+     "search_en": "MiR250 Shelf Carrier"
+    },
+    {
+     "name": "잠입 리프트형",
+     "name_en": "under-ride lift top",
+     "what": "카트·선반 밑으로 들어가 들어 올려 운반",
+     "looks": "AMR 상판 승강판, 대차 하부 진입",
+     "examples": [
+      "MiR Shelf Lift(MiR)",
+      "TML500·TML750(ROEQ, OMRON MD용)",
+      "카티 600(베어로보틱스)"
+     ],
+     "search_en": "MiR Shelf Lift cart lifting AMR"
+    },
+    {
+     "name": "측면 잠금 리프트형",
+     "name_en": "side-lock lift top",
+     "what": "전동 푸시로드로 측면 연결 기구를 내밀어 랙을 잠그고 듦",
+     "looks": "상부 플랫폼+측면 연결 기구, 앞뒤 비상정지 2개",
+     "examples": [
+      "Lift Top System CB3(NONEAD)"
+     ],
+     "search_en": "NONEAD Lift Top CB3 MiR250"
+    },
+    {
+     "name": "상시 장착 잠금 캐비닛형",
+     "name_en": "fixed locked cabinet top",
+     "what": "AMR 위에 잠금 칸 캐비닛을 얹어 병원 물품 운반",
+     "looks": "칸 4/6개(각 360×480×390mm), 7인치 화면·RFID 리더",
+     "examples": [
+      "lifeline connected-cabinet(Lifelines)"
+     ],
+     "search_en": "lifeline connected cabinet MiR250 hospital"
+    }
+   ],
+   "products": [
+    {
+     "name": "MiR250 Shelf Carrier",
+     "maker": "Mobile Industrial Robots",
+     "country": "DK",
+     "field": "병원 밖",
+     "url": "https://download.astor.com.pl/dokumentacja/Mobile%20Industrial%20Robots/Opcje/MiR%20Shelf/Podr%C4%99czniki/mir250-shelf-carrier-user-guide-11-en.pdf",
+     "url_note": "대리점 게시 사용자 가이드 PDF",
+     "src": "EV-1331"
+    },
+    {
+     "name": "MiR Shelf Lift",
+     "maker": "Mobile Industrial Robots",
+     "country": "DK",
+     "field": "병원 밖",
+     "url": "https://mobile-industrial-robots.com/products/applications/mir-shelf-lift-600",
+     "url_note": "",
+     "src": "EV-1359"
+    },
+    {
+     "name": "Lift Top System CB3",
+     "maker": "NONEAD",
+     "country": "CN",
+     "field": "병원 밖",
+     "url": "https://mobile-industrial-robots.com/products/mir-go/nonead-lift-top-system-cb3",
+     "url_note": "",
+     "src": "EV-1360"
+    },
+    {
+     "name": "lifeline connected-cabinet",
+     "maker": "Lifelines",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://mobile-industrial-robots.com/products/mir-go/lifeline-connected-cabinet",
+     "url_note": "",
+     "src": "EV-1346"
+    },
+    {
+     "name": "TML500·TML750 리프터(OMRON MD용)",
+     "maker": "ROEQ",
+     "country": "DK",
+     "field": "병원 밖",
+     "url": "https://control.com/news/a-complete-transport-solution-omron-automation-launches-autonomous-mobile-robots-with-roeq-top-modules/",
+     "url_note": "기사",
+     "src": "EV-0586"
+    },
+    {
+     "name": "카티 600",
+     "maker": "베어로보틱스",
+     "country": "KR/US",
+     "field": "병원 밖",
+     "url": "https://www.hellot.net/news/article.html?no=115034",
+     "url_note": "전시 기사",
+     "src": "EV-0587"
+    },
+    {
+     "name": "TUG T3",
+     "maker": "Aethon",
+     "country": "US",
+     "field": "병원",
+     "url": "https://aethon.com/t3/",
+     "url_note": "",
+     "src": "EV-0624"
+    },
+    {
+     "name": "고카트180·250(GoCart)",
+     "maker": "유진로봇",
+     "country": "KR",
+     "field": "병원",
+     "url": "https://www.fnnews.com/news/202101180946538339",
+     "url_note": "기사",
+     "src": "EV-0079"
+    },
+    {
+     "name": "TransCar",
+     "maker": "OTSAW",
+     "country": "SG",
+     "field": "병원",
+     "url": "https://www.otsaw.com/transcar",
+     "url_note": "",
+     "src": "EV-1361"
+    }
+   ],
+   "videos": [],
+   "search_en": "AMR shelf lift top module MiR Shelf Carrier NONEAD",
+   "evidence": [
+    "EV-1331",
+    "EV-1346",
+    "EV-1359",
+    "EV-1360",
+    "EV-0586",
+    "EV-0587",
+    "EV-0624",
+    "EV-1274",
+    "EV-1866",
+    "EV-1867",
+    "EV-1332",
+    "EV-1334",
+    "EV-1348",
+    "EV-1358",
+    "EV-1361",
+    "EV-0079",
+    "EV-0089",
+    "EV-0099",
+    "EV-0782",
+    "EV-0831"
+   ],
+   "flags": [
+    "EV-1867 페이지 바뀜·삭제: GoCart 내용은 검색 요약",
+    "EV-1334 페이지 바뀜·삭제: 셸란 대학병원 사례는 검색 요약",
+    "EV-0079 일부 다름: 원문은 고카트180·250만(고카트500·FMS·전용 승강기 설명 없음)",
+    "EV-0089 원문에 없음: 실증 기간·카트형 물품장·빈 카트 회수는 원문에 없어 EV-0782로 확인",
+    "EV-0099 일부 다름: 6대·약 250m 배송, '직선 약 300m'·KT 5G 특화망 문구 없음"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-B03",
+   "class": "B 인계·도킹",
+   "name": "카트 자동 결합 장치",
+   "name_en": "automatic cart coupling for AMR",
+   "what": "운반 로봇이 카트를 사람 없이 잡고(결합) 목적지에서 놓는(분리) 장치",
+   "looks": "로봇 하부·후부의 결합판·래치·후크·팔, 카트 쪽 슬롯·QR 태그·지그·자석 커넥터",
+   "how": "태그·마커·반사 띠로 정렬→래치·후크·자석으로 결합(브레이크 해제)→분리 시 캐스터 잠김",
+   "flow": [
+    "인계·도킹",
+    "운반"
+   ],
+   "scale": "로봇 1대+결합부, 카트마다 결합판·태그·지그 부착(EV-1326, EV-1324, EV-1278)",
+   "size": "OMRON 카트 운반 본체 894×1073×383mm·81kg, 카트 22.7kg; HOSPI Trail 약 680×1085×1405mm(EV-1326, EV-1353)",
+   "capacity": "MiR250 Hook 500kg(EV-1323), OMRON 105/130kg, HOSBOT 견인 최소 100kg, SHARP 잠입 200/350kg·끌기 500kg, RETAINER 1,100kg(EV-1326, EV-1348, EV-1336, EV-1335)",
+   "price": "MiR250 Hook $42,000·리스 월 $1,167(제3자 사이트, 가격 출처 미표기, EV-1357); SHARP 가격 문의(EV-1336)",
+   "price_type": "혼합",
+   "hospital": "목적지 카트 자동 분리·캐스터 잠김 HOSPI Trail(EV-1353), 자석 결합 HOSBOT 파일럿(CA-294), 식기 카트 갈고리 운반(CA-302); Swisslog AGV 병원 기존 카트 재사용·RFID 태그 자동 결합(EV-0112)",
+   "other": "매장 후방 롤테이너 잠입 견인(EV-1336), 물류센터 카고차 견인(CA-276), 공장 대차 훅 자동 연결(CA-285)",
+   "korea": "국내 결합 장치 제품 자료 없음. 노블로지스 저상형 케이지 견인 로봇 특허(병원을 적용 현장으로 기재, P-1482)",
+   "cases": {
+    "hospital": 2,
+    "other": 2,
+    "examples": [
+     "CA-294",
+     "CA-302",
+     "CA-285"
+    ]
+   },
+   "watch": "이송 문제 감시·설비 인터록은 사용자 책임(OMRON, EV-1326); 대차·훅 구멍 형상이 제각각이면 자동 연결 어려움(EV-1320)",
+   "variants": [
+    {
+     "name": "결합판+전동 래치형",
+     "name_en": "latching coupling plate",
+     "what": "카트 밑에서 결합판을 래치로 물고 캐스터 브레이크를 풂",
+     "looks": "플랫폼 결합판·정렬 레이저·전동 래치, 카트 쪽 슬롯",
+     "examples": [
+      "LD Cart Transporter(OMRON)"
+     ],
+     "search_en": "OMRON LD Cart Transporter latch"
+    },
+    {
+     "name": "팔 그립형",
+     "name_en": "arm-grip hook",
+     "what": "상부 모듈 팔로 카트를 잡아 끌고 감",
+     "looks": "MiR250 위 견인 모듈, 카트에 QR·AprilTag",
+     "examples": [
+      "MiR Hook 250(MiR)"
+     ],
+     "search_en": "MiR Hook 250 cart towing"
+    },
+    {
+     "name": "잠입 후 후크 상승형",
+     "name_en": "under-ride hook",
+     "what": "롤테이너 밑으로 들어가 후크를 올려 프레임을 잡음",
+     "looks": "저상 AGV, 폭 850mm 롤테이너 하부 진입",
+     "examples": [
+      "AGV 표준 타입 자동 후크(SHARP)"
+     ],
+     "search_en": "SHARP AGV roll cage auto hook"
+    },
+    {
+     "name": "자석·형상 결합형",
+     "name_en": "magnetic coupling",
+     "what": "반사 띠로 센터링 후 원뿔 자석 커넥터로 카트와 결합",
+     "looks": "원뿔대 자석 커넥터 4쌍(각 약 80N), 10극 접점",
+     "examples": [
+      "HOSBOT SmartRack(ODIN 연구)"
+     ],
+     "search_en": "HOSBOT SmartRack magnetic coupling hospital"
+    },
+    {
+     "name": "별도 연결·분리 유닛형",
+     "name_en": "coupling unit for tow AGV",
+     "what": "마커로 대차 위치를 찾아 자동 연결·분리, 후진 주차",
+     "looks": "견인 AGV+연결·분리 유닛",
+     "examples": [
+      "RETAINER(四恩システム)+ACTDOM(쓰바키모토체인)"
+     ],
+     "search_en": "tow AGV automatic coupling unit"
+    },
+    {
+     "name": "지그 원터치 연결형",
+     "name_en": "jig hitch",
+     "what": "기존 카고대차에 지그를 달아 로봇과 원터치 연결",
+     "looks": "대차 하부 지그, 4륜 회전 캐스터 대차 지원",
+     "examples": [
+      "Begin⁺ JIG for T300(소프트뱅크로보틱스·모노리스)"
+     ],
+     "search_en": "Begin JIG T300 cage cart robot"
+    },
+    {
+     "name": "카메라 훅 자동 연결형",
+     "name_en": "camera-guided hook",
+     "what": "훅 끝 카메라 영상으로 AI가 훅 구멍을 찾아 연결",
+     "looks": "견인 AGV 훅 끝 카메라",
+     "examples": [
+      "얀마아그리 실증 AGV(NEDO)"
+     ],
+     "search_en": "AGV automatic hook coupling camera"
+    },
+    {
+     "name": "자동 분리·캐스터 잠금형",
+     "name_en": "auto-release cart drop",
+     "what": "목적지에서 카트를 떼어 두고 캐스터가 자동 잠김",
+     "looks": "로봇 약 680×1085×1405mm, 카트 약 60kg",
+     "examples": [
+      "HOSPI Trail(Panasonic)"
+     ],
+     "search_en": "Panasonic HOSPI Trail"
+    }
+   ],
+   "products": [
+    {
+     "name": "LD Cart Transporter",
+     "maker": "OMRON",
+     "country": "JP",
+     "field": "병원 밖",
+     "url": "https://assets.omron.com/m/65b76dca5a05032a/original/LD-Cart-Transporter-User-s-Guide.pdf",
+     "url_note": "",
+     "src": "EV-1326"
+    },
+    {
+     "name": "MiR250 Hook",
+     "maker": "Mobile Industrial Robots",
+     "country": "DK",
+     "field": "병원 밖",
+     "url": "https://mobile-industrial-robots.com/products/applications/mir250-hook",
+     "url_note": "",
+     "src": "EV-1323"
+    },
+    {
+     "name": "AGV 표준 타입 자동 후크",
+     "maker": "SHARP",
+     "country": "JP",
+     "field": "병원 밖",
+     "url": "https://jp.sharp/business/agv/products/standard/",
+     "url_note": "",
+     "src": "EV-1336"
+    },
+    {
+     "name": "RETAINER",
+     "maker": "四恩システム",
+     "country": "JP",
+     "field": "병원 밖",
+     "url": "https://www.logi-today.com/825815",
+     "url_note": "기사",
+     "src": "EV-1335"
+    },
+    {
+     "name": "ACTDOM(개발 중)",
+     "maker": "쓰바키모토체인",
+     "country": "JP",
+     "field": "병원 밖",
+     "url": "https://www.logi-today.com/825815",
+     "url_note": "기사",
+     "src": "EV-1335"
+    },
+    {
+     "name": "HOSPI Trail",
+     "maker": "Panasonic",
+     "country": "JP",
+     "field": "병원",
+     "url": "https://monoist.itmedia.co.jp/mn/articles/2310/03/news008.html",
+     "url_note": "기사. 제품 페이지(EV-1314)는 원문 대조 열리지 않음",
+     "src": "EV-1353"
+    },
+    {
+     "name": "HOSBOT SmartRack",
+     "maker": "ODIN 연구(Robotnik 공동)",
+     "country": "ES",
+     "field": "병원",
+     "url": "https://www.iris.unicampus.it/retrieve/f0124249-43e3-4091-a844-11c1871e59d3/Design_and_Performance_Evaluation_of_a_Modular_Mobile_Robot.pdf",
+     "url_note": "논문",
+     "src": "EV-1348"
+    },
+    {
+     "name": "Begin⁺ JIG for T300",
+     "maker": "소프트뱅크로보틱스·모노리스",
+     "country": "JP",
+     "field": "병원 밖",
+     "url": "https://www.logi-today.com/984188",
+     "url_note": "기사",
+     "src": "EV-1278"
+    },
+    {
+     "name": "저상형 케이지 견인 주행 로봇(특허)",
+     "maker": "노블로지스",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://patents.google.com/patent/KR102939780B1/ko",
+     "url_note": "특허",
+     "src": "P-1482"
+    }
+   ],
+   "videos": [],
+   "search_en": "AMR cart coupling latch hook OMRON Cart Transporter MiR Hook",
+   "evidence": [
+    "EV-1326",
+    "EV-1324",
+    "EV-1336",
+    "EV-1335",
+    "EV-1348",
+    "EV-1350",
+    "EV-1353",
+    "EV-1314",
+    "EV-1360",
+    "EV-1331",
+    "EV-1278",
+    "EV-1320",
+    "EV-1362",
+    "EV-0624",
+    "EV-1323",
+    "EV-1357",
+    "EV-0112"
+   ],
+   "flags": [
+    "EV-1314 열리지 않음: HOSPI Trail 제품 페이지는 검색 요약, 기사(EV-1353)로 확인"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-B04",
+   "class": "B 인계·도킹",
+   "name": "자동 개폐 칸(전동 문·서랍)",
+   "name_en": "motorized locking compartment on delivery robot",
+   "what": "배송 로봇 칸의 문·서랍을 전동으로 열고 닫거나 인증 후 잠금 해제",
+   "looks": "1~4칸 문·서랍 달린 세로형 로봇(약 46~56cm 폭, 높이 108~140cm), 접이식·갈매기날개 문",
+   "how": "도착 또는 비밀번호·NFC·QR 인증 시 모터·벨트로 문 개방, 꺼냄 감지 후 닫고 잠금",
+   "flow": [
+    "수취·전달",
+    "인계·도킹"
+   ],
+   "scale": "로봇 1대부터. 층간 이동은 승강기·자동문 연동 모듈 별도(EV-0601, EV-0604)",
+   "size": "LDLIM31 551×1,225×560mm·73kg, OrionStar 558×525×1375mm, KEENON W3 45.9×54.9×108.1cm, uLog 모듈 600×438×875mm(EV-0601, EV-0603, EV-0605, EV-0604), Pudu FlashBot 538×534×1052mm(EV-0081)",
+   "capacity": "LDLIM31 총 30kg·칸당 7.5kg(1~4칸), OrionStar 트레이당 69L·20kg, uLog 2칸 110L·50kg, KEENON T3 180L·40kg, Pudu 120L·60kg(EV-0601, EV-0603, EV-0604, EV-0605, EV-0606); 서랍형 서브봇 3칸 15kg(EV-0076), KEENON W3 20kg·최대 4칸 90L(EV-0080), HOSPI Cargo 60kg(개발 중, EV-0070)",
+   "price": "uLog 개별 산정, 구매 또는 월 요금 RaaS(EV-0604); 병원 로봇 대당 평균 수억 원 기사 서술(EV-1895); Pudu FlashBot 리셀러 표기 $20,000(사양 표)·$28,000(비교 표)(EV-0081)",
+   "price_type": "혼합",
+   "hospital": "서랍형 서브봇 지정맥 인증·HIS 연동으로 지정 인원만 개방(EV-1894), 병원 로봇 11종 77대 운용(CA-527); 용인세브란스병원 서랍형 서브봇 4대 공급(EV-0077)",
+   "other": "호텔·식음료 룸서비스 밀폐 배송(EV-0603, EV-0605), 아파트 단지 택배 로봇 트렁크(EV-1341)",
+   "korea": "LG전자 문형 서브봇 LDLIM31(미국 단종 표시)·서랍형 서브봇 병원 공급(EV-0601, EV-1894), 현대차·기아 병원 배송 로봇 개발 협약(EV-1895)",
+   "cases": {
+    "hospital": 1,
+    "other": 1,
+    "examples": [
+     "CA-118",
+     "CA-527"
+    ]
+   },
+   "watch": "같은 제품 적재 수치가 기사(칸당 30kg)와 제조사(칸당 7.5kg)에서 다름(EV-0600, EV-0601); 의료진 직접 효용 적다는 평가·경사·수동문 문제(EV-1895)",
+   "variants": [
+    {
+     "name": "슬라이드 전동 도어형",
+     "name_en": "sliding motorized door",
+     "what": "도어패널을 옆으로 밀어 열고 잠금 모터로 잠금",
+     "looks": "2×2 네 도어, 모터-풀리-평벨트-도어링크 구동",
+     "examples": [
+      "클로이 서브봇 LDLIM31(LG전자)"
+     ],
+     "search_en": "LG CLOi ServeBot LDLIM31 door type"
+    },
+    {
+     "name": "접이식 팰컨 윙 문형",
+     "name_en": "falcon-wing folding door",
+     "what": "비밀번호 입력 시 접이식 자동문이 열림",
+     "looks": "4단 접이식 문, 트레이당 69L",
+     "examples": [
+      "LuckiBot Pro Autodoor(OrionStar)"
+     ],
+     "search_en": "OrionStar LuckiBot Pro Autodoor"
+    },
+    {
+     "name": "전동 갈매기날개 문형",
+     "name_en": "electric gull-wing door",
+     "what": "대형 수납부를 갈매기날개 전동문으로 여닫음",
+     "looks": "120L 수납부, 카메라·NFC 칸 감지",
+     "examples": [
+      "대형 수납 배송 로봇(Pudu)"
+     ],
+     "search_en": "Pudu electric gull-wing door delivery robot"
+    },
+    {
+     "name": "독립 잠금 칸 모듈형",
+     "name_en": "independent locking compartments",
+     "what": "칸마다 전자 잠금, 인증 후 해당 칸만 열림",
+     "looks": "2~4칸 상부 모듈, 7인치 화면",
+     "examples": [
+      "uLog Locker(United Robotics Group)",
+      "BUTLERBOT W3(KEENON)"
+     ],
+     "search_en": "uLog Locker robot compartment"
+    },
+    {
+     "name": "잠금 서랍형",
+     "name_en": "locking drawers",
+     "what": "서랍을 인증한 사람만 열게 잠금",
+     "looks": "서랍 3칸 세로형 로봇, 지정맥 센서",
+     "examples": [
+      "서랍형 클로이 서브봇(LG전자)"
+     ],
+     "search_en": "LG CLOi ServeBot drawer type hospital"
+    }
+   ],
+   "products": [
+    {
+     "name": "클로이 서브봇 LDLIM31",
+     "maker": "LG전자",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://solutions.lg.com/us/cloi-servebot/lg-ldlim31",
+     "url_note": "",
+     "src": "EV-0601"
+    },
+    {
+     "name": "서랍형 클로이 서브봇",
+     "maker": "LG전자",
+     "country": "KR",
+     "field": "병원",
+     "url": "https://lg.co.kr/media/release/25593",
+     "url_note": "보도자료",
+     "src": "EV-1894"
+    },
+    {
+     "name": "LuckiBot Pro Autodoor",
+     "maker": "OrionStar",
+     "country": "CN",
+     "field": "병원 밖",
+     "url": "https://en.orionstar.com/autodoor.html",
+     "url_note": "",
+     "src": "EV-0603"
+    },
+    {
+     "name": "uLog Locker",
+     "maker": "United Robotics Group",
+     "country": "DE",
+     "field": "공통",
+     "url": "https://unitedrobotics.group/en/robots/ulog-locker",
+     "url_note": "",
+     "src": "EV-0604"
+    },
+    {
+     "name": "BUTLERBOT W3·DINERBOT T3",
+     "maker": "KEENON",
+     "country": "CN",
+     "field": "병원 밖",
+     "url": "https://techgropse.com/common/images/uploads/contact_us/Keenon_EN_Product%20Catalog1721815113.pdf",
+     "url_note": "제3자 게시 카탈로그",
+     "src": "EV-0605"
+    },
+    {
+     "name": "대형 수납 배송 로봇(갈매기날개 문)",
+     "maker": "Pudu Robotics",
+     "country": "CN",
+     "field": "병원 밖",
+     "url": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf",
+     "url_note": "",
+     "src": "EV-0606"
+    },
+    {
+     "name": "병원 특화 배송 로봇(개발 협약)",
+     "maker": "현대차·기아",
+     "country": "KR",
+     "field": "병원",
+     "url": "https://bizhankook.com/articles/29394.html",
+     "url_note": "기사",
+     "src": "EV-1895"
+    },
+    {
+     "name": "FlashBot",
+     "maker": "Pudu Robotics",
+     "country": "CN",
+     "field": "병원 밖",
+     "url": "https://www.robotlab.com/store/pudu-flashbot/",
+     "url_note": "리셀러 페이지",
+     "src": "EV-0081"
+    },
+    {
+     "name": "HOSPI·HOSPI Cargo(개발 중)",
+     "maker": "Panasonic",
+     "country": "JP",
+     "field": "병원",
+     "url": "https://news.panasonic.com/global/stories/2019/69861.html",
+     "url_note": "보도자료",
+     "src": "EV-0070"
+    }
+   ],
+   "videos": [],
+   "search_en": "delivery robot automatic door compartment LG CLOi ServeBot OrionStar Autodoor",
+   "evidence": [
+    "EV-0600",
+    "EV-0601",
+    "EV-0602",
+    "EV-0603",
+    "EV-0604",
+    "EV-0605",
+    "EV-0606",
+    "EV-1894",
+    "EV-1895",
+    "EV-1341",
+    "EV-0070",
+    "EV-0076",
+    "EV-0077",
+    "EV-0080",
+    "EV-0081"
+   ],
+   "flags": [
+    "EV-0070 일부 다름: 60kg은 개발 중 HOSPI Cargo(기본 HOSPI 20kg), 트레이 8×2열과 50L 컨테이너 3개 모두",
+    "EV-0076 일부 다름: 3칸 합계 15kg, 서랍당 5kg·승강기 문구 없음",
+    "EV-0081 일부 다름: FlashBot 가격 $20,000/$28,000 두 가지, 층당 10kg은 FlashBot Max 값"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-B05",
+   "class": "B 인계·도킹",
+   "name": "이동형 매니퓰레이터(모바일 로봇팔)",
+   "name_en": "mobile manipulator",
+   "what": "이동 베이스에 로봇팔·그리퍼를 얹어 물품을 집고 놓거나 문·버튼을 조작",
+   "looks": "AMR 베이스 위 6~7축 팔·그리퍼·카메라·라이다, 베이스에 칸막이 적재부(Moxi 키 약 4피트)",
+   "how": "목표 위치로 이동 후 비전·보정 격자로 위치 오차 보정, 흡착·적응형 그리퍼로 집어 옮김",
+   "flow": [
+    "키팅·피킹",
+    "인계·도킹",
+    "운반"
+   ],
+   "scale": "1대부터. 스테이션마다 보정 격자·평탄한 바닥·충전 로봇 교체 체계(EV-1388)",
+   "size": "Moxi 키 약 4피트(EV-1755), 그 외 치수 자료 없음",
+   "capacity": "ORB 회수 3분·재입고 2분, 성공률 80/96/92%(모의, EV-1386); ARChemist 성공률 90%(10회)·80%(5회)(EV-1390); OTTO 런타임 약 2시간(EV-1388)",
+   "price": "자료 없음",
+   "price_type": "자료 없음",
+   "hospital": "물품·검체·약품 배송, 승강기·문 개방 주장 Moxi(EV-1385), 검체 운반 TIAGo 시험(CA-312). 고정 팔+별도 이송 로봇 대조(CA-313)",
+   "other": "제조 키팅·공작기계 투입(EV-1388), 실험실 스테이션 간 시료 운반(EV-1390), 설비 도어 높이 적재(EV-0587)",
+   "korea": "코보시스 AMMR(AMR+협동로봇) 국내 전시(EV-0587), 레인보우로보틱스 삼성서울병원 컨소시엄 시연(P-045)",
+   "cases": {
+    "hospital": 1,
+    "other": 0,
+    "examples": [
+     "CA-312"
+    ]
+   },
+   "watch": "흡착 잡기 실패(물체 변형)·주행 오차 약 10cm(EV-1386); 도킹 반복 정밀도 수 cm·바닥 요철(EV-1388); 응급실처럼 예측 어려운 수요엔 맞지 않음(EV-1384)",
+   "variants": [
+    {
+     "name": "병원 배송형",
+     "name_en": "hospital delivery mobile manipulator",
+     "what": "통에서 물품을 집어 베이스 칸에 넣고 배송, 문·승강기 조작",
+     "looks": "Fetch Freight 베이스+Kinova Jaco2 팔+Robotiq 그리퍼",
+     "examples": [
+      "Moxi(Diligent Robotics)"
+     ],
+     "search_en": "Diligent Moxi hospital robot"
+    },
+    {
+     "name": "연구·서비스형",
+     "name_en": "research mobile manipulator",
+     "what": "모의 병원 물품실 회수·재입고, 검체 운반 시험",
+     "looks": "7자유도 팔+흡착 그리퍼(Fetch), 통·터치스크린(TIAGo)",
+     "examples": [
+      "Fetch 모바일 매니퓰레이터(Fetch Robotics)",
+      "TIAGo(PAL Robotics)"
+     ],
+     "search_en": "Fetch mobile manipulator TIAGo hospital"
+    },
+    {
+     "name": "AMR+협동로봇 결합형",
+     "name_en": "AMR with cobot",
+     "what": "협동로봇을 AMR 위·플랫폼에 얹어 키팅·설비 투입",
+     "looks": "협동로봇 플랫폼을 AMR이 들어 옮김, 스테이션 보정 격자",
+     "examples": [
+      "CRX-20iA/L+OTTO 100(FANUC·Capriol)",
+      "AMMR(코보시스)",
+      "MC600·MC250(Enabled Robotics)"
+     ],
+     "search_en": "FANUC CRX OTTO mobile cobot machine tending"
+    },
+    {
+     "name": "실험실형",
+     "name_en": "lab mobile manipulator",
+     "what": "실험실 스테이션 사이에서 시료를 운반",
+     "looks": "KUKA KMR 모바일 플랫폼",
+     "examples": [
+      "KMR(KUKA)"
+     ],
+     "search_en": "KUKA KMR mobile robot chemist"
+    },
+    {
+     "name": "휴머노이드형",
+     "name_en": "humanoid tote handler",
+     "what": "AMR과 컨베이어 사이에서 토트를 옮기고 빈 토트 보충",
+     "looks": "2족 휴머노이드(치수 자료 없음)",
+     "examples": [
+      "Digit(Agility Robotics)"
+     ],
+     "search_en": "Agility Digit tote AMR humanoid"
+    }
+   ],
+   "products": [
+    {
+     "name": "Moxi",
+     "maker": "Diligent Robotics",
+     "country": "US",
+     "field": "병원",
+     "url": "https://www.diligentrobots.com/moxi",
+     "url_note": "",
+     "src": "EV-1385"
+    },
+    {
+     "name": "TIAGo",
+     "maker": "PAL Robotics",
+     "country": "ES",
+     "field": "병원",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9445435/",
+     "url_note": "병원 시험 논문",
+     "src": "EV-1383"
+    },
+    {
+     "name": "Fetch 모바일 매니퓰레이터(ORB 실험)",
+     "maker": "Fetch Robotics",
+     "country": "US",
+     "field": "공통",
+     "url": "https://arxiv.org/html/2509.15600v1",
+     "url_note": "논문",
+     "src": "EV-1386"
+    },
+    {
+     "name": "CRX-20iA/L+OTTO 100",
+     "maker": "FANUC·Capriol",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://www.fanucamerica.com/articles/have-you-considered-mobile-cobots-for-machine-tending",
+     "url_note": "",
+     "src": "EV-1388"
+    },
+    {
+     "name": "KMR",
+     "maker": "KUKA",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://arxiv.org/pdf/2204.13571",
+     "url_note": "논문",
+     "src": "EV-1390"
+    },
+    {
+     "name": "AMMR",
+     "maker": "코보시스",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://www.hellot.net/news/article.html?no=115034",
+     "url_note": "전시 기사",
+     "src": "EV-0587"
+    },
+    {
+     "name": "MC600·MC250",
+     "maker": "Enabled Robotics",
+     "country": "DK",
+     "field": "병원 밖",
+     "url": "https://mobile-industrial-robots.com/products/mir-go/",
+     "url_note": "MiR Go 목록 페이지",
+     "src": "P-649"
+    },
+    {
+     "name": "Digit",
+     "maker": "Agility Robotics",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://agilityrobotics.com/solutions/amr-load-unload",
+     "url_note": "원문 대조 페이지 바뀜·삭제, 입력에 다른 주소 없음",
+     "src": "EV-1294"
+    }
+   ],
+   "videos": [
+    {
+     "title": "Meet Moxi the Robot from Diligent Robotics",
+     "url": "https://www.youtube.com/watch?v=TAS0LpNR-Gw",
+     "src": "EV-1755"
+    },
+    {
+     "title": "Agility Digit의 GXO 물류센터 투입(물류전문가 테오)",
+     "url": "https://www.youtube.com/watch?v=oE99NhaSk84",
+     "src": "EV-1760"
+    }
+   ],
+   "search_en": "mobile manipulator hospital Moxi Diligent TIAGo",
+   "evidence": [
+    "EV-1384",
+    "EV-1385",
+    "EV-1386",
+    "EV-1387",
+    "EV-1388",
+    "EV-1389",
+    "EV-1390",
+    "EV-1383",
+    "EV-0587",
+    "EV-1294",
+    "EV-1755",
+    "EV-1760"
+   ],
+   "flags": [
+    "EV-1390 일부 다름: 7자유도는 KMR 아닌 Franka Panda 팔, 원문 성공률 90%(10회)·80%(5회), PDF에 ICRA 2022 표기 없음",
+    "EV-1294 페이지 바뀜·삭제: Digit 토트 인계는 검색 요약",
+    "EV-1755·EV-1760 영상 원문 열리지 않음(검색 결과 기준)"
+   ],
+   "data_level": "보통"
+  },
+  {
+   "id": "TE-B06",
+   "class": "B 인계·도킹",
+   "name": "고정 측 도킹 스테이션",
+   "name_en": "AMR docking station / interface conveyor",
+   "what": "AMR과 고정 설비 사이 화물을 넘겨주는 고정 측 받침·컨베이어·정렬 기준물",
+   "looks": "바닥 고정 컨베이어(다리 640~800mm)+V-마커 판·IR 통신 모듈, 또는 팔레트·카트 스탠드",
+   "how": "기준물·바닥 코드로 정밀 정지→I/O 핸드셰이크→양쪽 컨베이어 동시 구동→완료 확인 후 언도킹",
+   "flow": [
+    "인계·도킹",
+    "제어·연동"
+   ],
+   "scale": "스테이션 1곳부터, 바닥 고정·높이 맞춤, AMR GPIO·I/O 배선(EV-0592, EV-0595)",
+   "size": "고정 측 다리 높이 640~800mm, V-마커 판 높이 90~110mm(최대 150mm)(EV-0582, EV-0591)",
+   "capacity": "Belimed WA 290 셔틀 1대가 세척소독기 최대 8대에 랙 적재, 셔틀 2대로 적재 측 랙 위치 최대 18개(EV-1839); 짝이 되는 AMR 탑 25~1,100kg(EV-0582, EV-0585)",
+   "price": "자료 없음",
+   "price_type": "자료 없음",
+   "hospital": "CSSD 로봇의 픽업·드롭·버퍼 스테이션 Depot·적재기 Loader(EV-1864); Belimed 세척소독기 랙 자동 적재·반송(EV-1839), Getinge Depot SR-WC 세척 카트·선반 랙 버퍼(EV-1840)",
+   "other": "제조·물류 팔레트·토트 인터페이스 컨베이어(EV-0592), 바닥 코드 정밀 도킹 AGV(EV-0594)",
+   "korea": "국내 자료 없음(국내 병원은 상하차를 사람이 함, EV-1865)",
+   "cases": {
+    "hospital": 0,
+    "other": 0,
+    "examples": []
+   },
+   "watch": "도킹 정밀도 방식별 차이: 일반 ±10~25mm, MiR250 마커 ±3mm, 바닥 코드 0.2mm(EV-0593, EV-0595, EV-0594); 회전 어긋남 시 화물 걸림(EV-0593); 도킹 중 떨림(EV-0599)",
+   "variants": [
+    {
+     "name": "인터페이스 컨베이어형",
+     "name_en": "fixed interface conveyor",
+     "what": "AMR 탑과 높이를 맞춘 고정 컨베이어로 화물 이송",
+     "looks": "바닥 고정 컨베이어+IR 모듈·V-마커, 넘겨주는 쪽 5mm 높게",
+     "examples": [
+      "LCP+IR 모듈(Interroll)",
+      "Interface Conveyor(IKI)",
+      "AMR Conveyor Interface(Melton Machine)"
+     ],
+     "search_en": "AMR interface conveyor docking Interroll IKI"
+    },
+    {
+     "name": "정밀 위치결정형",
+     "name_en": "precision positioning reference",
+     "what": "바닥 코드·형상 기준물로 AMR을 mm 단위로 세움",
+     "looks": "바닥 Data Matrix 테이프+판독 헤드, 레이저 인식 형상",
+     "examples": [
+      "safePGV(Pepperl+Fuchs)",
+      "CAPS(OMRON)",
+      "정밀 도킹 스테이션(ROEQ)"
+     ],
+     "search_en": "Pepperl+Fuchs safePGV AGV docking"
+    },
+    {
+     "name": "팔레트·카트 스탠드·리프트 스테이션형",
+     "name_en": "pallet stand / lift station",
+     "what": "AMR이 밑으로 들어가 팔레트·카트를 내려놓고 집는 받침",
+     "looks": "고정 받침대·리프트 스테이션",
+     "examples": [
+      "팔레트 리프트 스테이션(Link Devices)",
+      "SMART Pallet Station Lift(Robotic Innovation)",
+      "Conveyor Dock·Pallet Stand(Automated Motion)"
+     ],
+     "search_en": "AMR pallet stand lift station MiR"
+    },
+    {
+     "name": "CSSD 적재·버퍼 스테이션형",
+     "name_en": "CSSD loader and depot",
+     "what": "멸균 바스켓·랙의 픽업·드롭·버퍼와 적재·하역",
+     "looks": "세척·멸균 라인 앞 고정 스테이션",
+     "examples": [
+      "Automatiq Depot·Loader(Getinge)",
+      "WA 290 automation(Belimed)"
+     ],
+     "search_en": "Getinge Automatiq Depot Loader"
+    }
+   ],
+   "products": [
+    {
+     "name": "LCP AMR Top Quick Start(고정 LCP+IR 모듈+V-마커)",
+     "maker": "Interroll",
+     "country": "CH",
+     "field": "병원 밖",
+     "url": "https://www.interroll.com/fileadmin/user_upload/Downloads__PDF_/Conveyors___Sorters/AMR/1142921_DOCAMR03_LCP_AMR_Top_Quick_Start_Omron_EN.pdf",
+     "url_note": "",
+     "src": "EV-0591"
+    },
+    {
+     "name": "Interface Conveyor·AMR Toppers",
+     "maker": "IKI",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://www.iki.com/amr-agv-solutions/amr-toppers",
+     "url_note": "",
+     "src": "EV-0592"
+    },
+    {
+     "name": "safePGV",
+     "maker": "Pepperl+Fuchs",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://www.pepperl-fuchs.com/en/ga3142",
+     "url_note": "",
+     "src": "EV-0594"
+    },
+    {
+     "name": "CAPS(Cell Alignment Positioning System)",
+     "maker": "OMRON",
+     "country": "JP",
+     "field": "병원 밖",
+     "url": "https://www.roboticstomorrow.com/article/2022/01/how-to-choose-a-mobile-robot/18122",
+     "url_note": "기고문",
+     "src": "EV-0593"
+    },
+    {
+     "name": "Automatiq Depot·Loader",
+     "maker": "Getinge",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.getinge.com/tr/urunler-ve-cozumler/steril-yeniden-ileme/automated-solutions/",
+     "url_note": "",
+     "src": "EV-1864"
+    },
+    {
+     "name": "AMR Conveyor Interface",
+     "maker": "Melton Machine",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://mobile-industrial-robots.com/products/mir-go/",
+     "url_note": "MiR Go 목록 페이지",
+     "src": "P-665"
+    },
+    {
+     "name": "Conveyor Dock·Pallet Stand",
+     "maker": "Automated Motion",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://mobile-industrial-robots.com/products/mir-go/",
+     "url_note": "MiR Go 목록 페이지",
+     "src": "P-668"
+    },
+    {
+     "name": "팔레트 리프트 스테이션",
+     "maker": "Link Devices",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://mobile-industrial-robots.com/products/mir-go/",
+     "url_note": "MiR Go 목록 페이지",
+     "src": "P-653"
+    },
+    {
+     "name": "정밀 도킹 스테이션",
+     "maker": "ROEQ",
+     "country": "DK",
+     "field": "병원 밖",
+     "url": "https://mobile-industrial-robots.com/products/mir-go/roeq-precision-docking",
+     "url_note": "원문 대조 페이지 바뀜·삭제, 입력에 다른 주소 없음",
+     "src": "EV-0596"
+    },
+    {
+     "name": "WA 290 automation systems",
+     "maker": "Belimed",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://api.belimed.com/assets/22113",
+     "url_note": "브로셔",
+     "src": "EV-1839"
+    }
+   ],
+   "videos": [],
+   "search_en": "AMR docking station interface conveyor Interroll IKI",
+   "evidence": [
+    "EV-0591",
+    "EV-0582",
+    "EV-0592",
+    "EV-0593",
+    "EV-0594",
+    "EV-0595",
+    "EV-0596",
+    "EV-0597",
+    "EV-0598",
+    "EV-0599",
+    "EV-0585",
+    "EV-0587",
+    "EV-0589",
+    "EV-1864",
+    "EV-1865",
+    "EV-1839",
+    "EV-1840"
+   ],
+   "flags": [
+    "EV-0596 페이지 바뀜·삭제: ROEQ ±1mm는 미확인",
+    "EV-1865 열리지 않음: 검색 요약",
+    "카드 표시 EV-0089는 원문에 없음 판정이라 미사용"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-B07",
+   "class": "B 인계·도킹",
+   "name": "수령 인증 방식(칸 잠금 해제)",
+   "name_en": "recipient authentication for robot compartments",
+   "what": "로봇 칸·서랍 잠금을 지정된 수령인만 풀게 하는 인증과 그 기록",
+   "looks": "로봇 몸체의 터치 화면·키패드, RFID·NFC 리더, 지문·지정맥 센서, QR 읽는 카메라",
+   "how": "PIN·카드·생체·QR 인증→해당 칸만 잠금 해제→연 시각·꺼낸 시각·접근자 기록",
+   "flow": [
+    "수취·전달",
+    "식별·추적"
+   ],
+   "scale": "로봇 1대 단위, 병원정보시스템·관제 연동은 선택(EV-1894, EV-1350)",
+   "size": "lifeline 칸 4/6개 각 360×480×390mm, Relay 수납함 41L(EV-1346, EV-1340)",
+   "capacity": "Relay 월 3만 건·병원당 월 800건 이상 주장(EV-1340); 루이진병원 14,060건(2020-06~2021-06, EV-1345); 한림대성심 '나르미' 월평균 약 1,700건(EV-0096)",
+   "price": "자료 없음",
+   "price_type": "자료 없음",
+   "hospital": "약제부→병동 잠금 서랍(CA-291), 사번 카드 개함+PDA 서명(CA-292), RFID 인증 개폐 실증(CA-293); 듀크대병원 배지로 보안 칸 3개 개방(EV-1180), 고대구로병원 비밀번호+얼굴인식 이중 잠금(EV-0086)",
+   "other": "캠퍼스 배달 앱 '문 열기'(CA-297)·QR 로커(CA-298), 아파트 단지 비밀번호 트렁크(EV-1341)",
+   "korea": "LG전자 서랍형 서브봇 지정맥 인증·HIS 연동(EV-1894, EV-0077), 도구공간 비밀번호+얼굴인식(EV-0086), 한림대성심 비밀번호 보안(EV-0096), 로보티즈 개미 앱 해제(CA-297)",
+   "cases": {
+    "hospital": 3,
+    "other": 2,
+    "examples": [
+     "CA-291",
+     "CA-292",
+     "CA-297"
+    ]
+   },
+   "watch": "'인증 옵션'을 내세우나 해제 수단 미공개(EV-1340); 통제약물은 싣지 않는 병원 있음(EV-1339); 수업 직후 인파가 운영 변수(CA-297); 마약류·고가 의약품은 배송 대상에서 제외(EV-0096)",
+   "variants": [
+    {
+     "name": "PIN·비밀번호형",
+     "name_en": "PIN code unlock",
+     "what": "코드 입력 후 지정 칸만 열림",
+     "looks": "로봇 터치 화면·키패드",
+     "examples": [
+      "TUG·ZenaRx(Aethon)",
+      "LuckiBot Pro(OrionStar)",
+      "4칸 독립 잠금 ZenaRX(Aethon)"
+     ],
+     "search_en": "hospital robot drawer PIN Aethon TUG"
+    },
+    {
+     "name": "카드·RFID·NFC형",
+     "name_en": "badge RFID NFC unlock",
+     "what": "사번 카드·RFID 태그·NFC 카드를 대 칸을 엶",
+     "looks": "로봇에 내장한 카드 리더",
+     "examples": [
+      "루이진병원 운송 로봇",
+      "lifeline connected-cabinet(Lifelines)",
+      "uLog Locker(United Robotics Group)",
+      "Relay(Savioke)",
+      "FlashBot(Pudu)",
+      "HOSPI(Panasonic)"
+     ],
+     "search_en": "robot locker RFID badge unlock hospital"
+    },
+    {
+     "name": "생체 인증형",
+     "name_en": "biometric unlock",
+     "what": "지정맥·지문·얼굴로 수령인 확인 후 개방",
+     "looks": "지정맥 센서(서랍형), 지문 선택(2요소)",
+     "examples": [
+      "서랍형 클로이 서브봇(LG전자)",
+      "약제 로봇(Aethon)",
+      "배송 로봇(Ottonomy)",
+      "배송 로봇(도구공간)"
+     ],
+     "search_en": "delivery robot fingerprint vein authentication"
+    },
+    {
+     "name": "앱·QR형",
+     "name_en": "app or QR unlock",
+     "what": "스마트폰 QR·앱 버튼으로 적재함을 엶",
+     "looks": "로봇 카메라·앱 연동",
+     "examples": [
+      "CarriRo Deli(ZMP)",
+      "개미(로보티즈)"
+     ],
+     "search_en": "delivery robot QR code locker unlock ZMP"
+    },
+    {
+     "name": "발송인 원격 승인형",
+     "name_en": "sender remote approval",
+     "what": "수령인 사진·영상통화로 발송인이 앱에서 동의해야 열림",
+     "looks": "로봇 카메라·통신(특허)",
+     "examples": [
+      "배송 로봇 적재 모듈 특허(LG전자)"
+     ],
+     "search_en": "delivery robot remote approval unlock patent"
+    },
+    {
+     "name": "스캔 서명 기록형",
+     "name_en": "scan-and-sign record",
+     "what": "수령자가 코드를 스캔·서명하면 기록 자동 보관",
+     "looks": "PDA·코드 스캐너",
+     "examples": [
+      "병원 물류 로봇(新正源)"
+     ],
+     "search_en": "hospital logistics robot scan signature"
+    }
+   ],
+   "products": [
+    {
+     "name": "약제 배송 로봇 TUG·ZenaRx",
+     "maker": "Aethon",
+     "country": "US",
+     "field": "병원",
+     "url": "https://aethon.com/mobile-robots-for-hospital-pharmacy/",
+     "url_note": "",
+     "src": "EV-1399"
+    },
+    {
+     "name": "Relay",
+     "maker": "Relay Robotics",
+     "country": "US",
+     "field": "공통",
+     "url": "https://www.relayrobotics.com/relay-delivery-robots-for-hospitals",
+     "url_note": "",
+     "src": "EV-1340"
+    },
+    {
+     "name": "lifeline connected-cabinet",
+     "maker": "Lifelines",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://mobile-industrial-robots.com/products/mir-go/lifeline-connected-cabinet",
+     "url_note": "",
+     "src": "EV-1346"
+    },
+    {
+     "name": "uLog Locker",
+     "maker": "United Robotics Group",
+     "country": "DE",
+     "field": "공통",
+     "url": "https://unitedrobotics.group/en/robots/ulog-locker",
+     "url_note": "",
+     "src": "EV-0604"
+    },
+    {
+     "name": "서랍형 클로이 서브봇",
+     "maker": "LG전자",
+     "country": "KR",
+     "field": "병원",
+     "url": "https://lg.co.kr/media/release/25593",
+     "url_note": "보도자료",
+     "src": "EV-1894"
+    },
+    {
+     "name": "CarriRo Deli",
+     "maker": "ZMP",
+     "country": "JP",
+     "field": "병원 밖",
+     "url": "https://jidounten-lab.com/u_13432",
+     "url_note": "기사",
+     "src": "EV-1342"
+    },
+    {
+     "name": "병원·약국 배송 로봇",
+     "maker": "Ottonomy",
+     "country": "US",
+     "field": "병원",
+     "url": "https://ottonomy.io/healthcare/",
+     "url_note": "",
+     "src": "EV-1959"
+    },
+    {
+     "name": "병원 물류 로봇",
+     "maker": "新正源",
+     "country": "CN",
+     "field": "병원",
+     "url": "https://www.163.com/dy/article/L2S1E61J05568K64.html",
+     "url_note": "회사 계정 글",
+     "src": "EV-1355"
+    },
+    {
+     "name": "실외 배달로봇 개미",
+     "maker": "로보티즈",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://zdnet.co.kr/view/?no=20251229183115",
+     "url_note": "기사",
+     "src": "EV-0416"
+    },
+    {
+     "name": "병원 승강기 탑승형 배송 로봇",
+     "maker": "도구공간",
+     "country": "KR",
+     "field": "병원",
+     "url": "https://www.venturesquare.net/957948/",
+     "url_note": "기사",
+     "src": "EV-0086"
+    }
+   ],
+   "videos": [],
+   "search_en": "hospital delivery robot locked drawer PIN fingerprint Aethon TUG Relay",
+   "evidence": [
+    "EV-1337",
+    "EV-1339",
+    "EV-1340",
+    "EV-1341",
+    "EV-1342",
+    "EV-1343",
+    "EV-1345",
+    "EV-1346",
+    "EV-1350",
+    "EV-1354",
+    "EV-1355",
+    "EV-0603",
+    "EV-0604",
+    "EV-1399",
+    "EV-1894",
+    "EV-1959",
+    "EV-0066",
+    "EV-0070",
+    "EV-0077",
+    "EV-0081",
+    "EV-0086",
+    "EV-0096",
+    "EV-0416",
+    "EV-1180"
+   ],
+   "flags": [
+    "EV-0070 일부 다름: HOSPI 원문은 인증 태그·ID 카드 인식만, '태그 소지 직원만 해제'·'태그 정보 기록' 문장 없음",
+    "EV-0081 일부 다름: FlashBot 인증은 비밀번호·전화번호·NFC, '칸 내 제거 감지'는 LG Cloi 열 문구"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-B08",
+   "class": "B 인계·도킹",
+   "name": "인계 확인 센서",
+   "name_en": "handoff confirmation sensors",
+   "what": "물품을 실제로 넣고 꺼냈는지·카트가 붙었는지를 센서로 확인",
+   "looks": "칸 바닥 무게 센서, 상자 속 UHF 리더·차폐, 트레이 적외선 센서, 천장·벽 카메라",
+   "how": "무게 감소·RFID 판독·광센서·카메라 영상으로 적재·인출을 판단해 완료·재고 기록",
+   "flow": [
+    "식별·추적",
+    "수취·전달"
+   ],
+   "scale": "칸·상자 단위 센서 부착, 카메라형은 주차 칸이 보이는 천장·벽 설치(EV-1349, EV-1396)",
+   "size": "HF RFID 판독 거리 0~55mm·13.56MHz·-25~+70°C; SmartBox 적재 20kg(EV-1351, EV-1349)",
+   "capacity": "HOSBOT 넣기·꺼내기 100%(4종×20회), 파일럿 실시간 전달 83%(EV-1349)",
+   "price": "자료 없음",
+   "price_type": "자료 없음",
+   "hospital": "RFID SmartBox 파일럿(CA-295), 천장 카메라 카트 칸반 배차(EV-1396), 센서 대신 PDA 스캔 서명(CA-292); Swisslog AGV 카트 RFID 태그 식별(EV-0112)",
+   "other": "서빙 로봇 트레이 무게·적외선 센서(EV-1344, EV-1352), 물류 AGV 캐리어 태그 식별(EV-1351), 자판기 진열 트랙 반사형 광센서 배출 판정·약 4.5초 실패 타임아웃(EV-0752)",
+   "korea": "LG전자 칸별 무게 센서 배송 완료 특허(EV-1343), LDLIM31 수납부 카메라 꺼냄 감지(EV-0600); 의료폐기물 인계·인수는 RFID 장비로 전자 입력 의무(폐기물관리법 시행규칙 별표 6의2, EV-0978)",
+   "cases": {
+    "hospital": 3,
+    "other": 0,
+    "examples": [
+     "CA-295",
+     "CA-294",
+     "CA-296"
+    ]
+   },
+   "watch": "액체 든 유리 용기는 RFID 판독에 최대 5번 움직임 필요, 네트워크 실시간 전달 83%(EV-1349)",
+   "variants": [
+    {
+     "name": "무게 센서형",
+     "name_en": "weight sensing",
+     "what": "칸·트레이 무게 변화로 적재·인출 판단",
+     "looks": "칸 바닥·트레이 밑 무게 센서(스트레인 게이지)",
+     "examples": [
+      "적재 모듈 특허(LG전자)",
+      "서빙 로봇 특허 US11279042"
+     ],
+     "search_en": "delivery robot weight sensor compartment"
+    },
+    {
+     "name": "RFID 상자·선반형",
+     "name_en": "RFID box or shelf",
+     "what": "상자·선반 안 태그만 읽어 넣고 꺼낸 물품 기록",
+     "looks": "상자 속 UHF 리더+안테나 2개+알루미늄 차폐",
+     "examples": [
+      "SmartBox(HOSBOT)",
+      "Smart Shelf(lifeline)"
+     ],
+     "search_en": "RFID smart box robot hospital HOSBOT"
+    },
+    {
+     "name": "광센서형",
+     "name_en": "optical sensing",
+     "what": "적외선·광센서로 트레이·화물 유무 감지",
+     "looks": "트레이 적외선 센서, 롤러 앞뒤 광센서",
+     "examples": [
+      "BellaBot(Pudu)",
+      "롤러 탑 모듈(Dimalog)",
+      "배출 감지 특허 US12374180B2(Ellenby Technologies)"
+     ],
+     "search_en": "Pudu BellaBot infrared tray sensor"
+    },
+    {
+     "name": "카메라형",
+     "name_en": "camera sensing",
+     "what": "카메라 영상으로 꺼냄·카트 주차 상태 인식",
+     "looks": "수납부 카메라, 천장·벽 카메라",
+     "examples": [
+      "Carrello(Aethon)",
+      "LDLIM31(LG전자)"
+     ],
+     "search_en": "Aethon Carrello camera cart detection"
+    },
+    {
+     "name": "캐리어 태그 리더형",
+     "name_en": "carrier tag reader",
+     "what": "로봇 상판 리더가 캐리어 밑면 태그를 읽어 식별",
+     "looks": "HF 리드 헤드, 0~55mm",
+     "examples": [
+      "IQH1-F61-V1(Pepperl+Fuchs)",
+      "AGV 카트 RFID 태그(Swisslog)"
+     ],
+     "search_en": "Pepperl Fuchs IQH1 HF RFID AGV"
+    }
+   ],
+   "products": [
+    {
+     "name": "SmartBox(HOSBOT)",
+     "maker": "ODIN 연구(Robotnik 공동)",
+     "country": "ES",
+     "field": "병원",
+     "url": "https://www.iris.unicampus.it/retrieve/f0124249-43e3-4091-a844-11c1871e59d3/Design_and_Performance_Evaluation_of_a_Modular_Mobile_Robot.pdf",
+     "url_note": "논문",
+     "src": "EV-1349"
+    },
+    {
+     "name": "lifeline connected-cabinet+Smart Shelf",
+     "maker": "Lifelines",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://mobile-industrial-robots.com/products/mir-go/lifeline-connected-cabinet",
+     "url_note": "",
+     "src": "EV-1347"
+    },
+    {
+     "name": "Carrello",
+     "maker": "Aethon",
+     "country": "US",
+     "field": "병원",
+     "url": "https://aethon.com/carrello/",
+     "url_note": "",
+     "src": "EV-1396"
+    },
+    {
+     "name": "IQH1-F61-V1",
+     "maker": "Pepperl+Fuchs",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://www.pepperl-fuchs.com/nl-be/ga3184",
+     "url_note": "",
+     "src": "EV-1351"
+    },
+    {
+     "name": "BellaBot",
+     "maker": "Pudu Robotics",
+     "country": "CN",
+     "field": "병원 밖",
+     "url": "https://www.pudurobotics.com/products/bellabot",
+     "url_note": "",
+     "src": "EV-1352"
+    },
+    {
+     "name": "적재 모듈·배송 로봇 특허 US11584286B2",
+     "maker": "LG전자",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://patents.google.com/patent/US11584286B2/en",
+     "url_note": "특허",
+     "src": "EV-1343"
+    },
+    {
+     "name": "클로이 서브봇 LDLIM31(수납부 카메라)",
+     "maker": "LG전자",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://www.therobotreport.com/lg-introduces-door-type-cloi-servebot-deliveries-healthcare-settings/",
+     "url_note": "기사",
+     "src": "EV-0600"
+    },
+    {
+     "name": "Roller Conveyor Top Module(전방 광센서)",
+     "maker": "Dimalog(OMRON 판매)",
+     "country": "FI",
+     "field": "병원 밖",
+     "url": "https://files.omron.eu/downloads/latest/datasheet/en/roller_conveyor_top_module_ld-60_90-rc-lw_datasheet_en.pdf",
+     "url_note": "",
+     "src": "EV-0581"
+    },
+    {
+     "name": "배출 감지 특허 US12374180B2",
+     "maker": "Ellenby Technologies",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://patents.google.com/patent/US12374180B2/en",
+     "url_note": "특허",
+     "src": "EV-0752"
+    }
+   ],
+   "videos": [],
+   "search_en": "delivery robot compartment weight sensor RFID smart box HOSBOT",
+   "evidence": [
+    "EV-1338",
+    "EV-1343",
+    "EV-1344",
+    "EV-1345",
+    "EV-1347",
+    "EV-1349",
+    "EV-1351",
+    "EV-1352",
+    "EV-1326",
+    "EV-0581",
+    "EV-0583",
+    "EV-0600",
+    "EV-1396",
+    "EV-0081",
+    "EV-0112",
+    "EV-0752",
+    "EV-0978"
+   ],
+   "flags": [
+    "EV-1344 원문에 '배송 완료 신호' 표현 없음: 무게 감소는 테이블 이탈 조건으로 서술",
+    "EV-0081 일부 다름: '칸 내 제거 감지'는 FlashBot이 아니라 비교 표 LG Cloi 열 문구"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-B09",
+   "class": "B 인계·도킹",
+   "name": "인계 실패 유형과 복구",
+   "name_en": "handoff failure modes and recovery",
+   "what": "로봇-사람·스테이션 인계의 도킹·잡기 실패, 위치 오차, 미수령 유형과 복구",
+   "looks": "기기 아님. 오류 코드·복구 화면, 수령 확인 터치스크린, 스테이션 보정 격자",
+   "how": "오류 코드별 절차(장애물 제거·재시도·재위치 추정), 카메라 판단 후 사람·로봇에 재배정",
+   "flow": [
+    "인계·도킹",
+    "제어·연동"
+   ],
+   "scale": "설비별 복구 절차·사용자 교육 필요(EV-1382)",
+   "size": "자료 없음",
+   "capacity": "ORB 회수 실패 4건 중 3건이 물체 변형 흡착 실패(EV-1386); 약제 로봇 4칸·바구니 16개(EV-1399)",
+   "price": "자료 없음",
+   "price_type": "자료 없음",
+   "hospital": "검사실 직원이 검체를 받으러 나와야 함(CA-312), 침대 옆 위치 맞춤에 사람 개입(CA-305)",
+   "other": "라인 공급 로봇 오류 코드별 복구(EV-1382), 피킹 설비 빈 복구 특허(EV-1381)",
+   "korea": "국내 자료 없음",
+   "cases": {
+    "hospital": 2,
+    "other": 0,
+    "examples": [
+     "CA-312",
+     "CA-305"
+    ]
+   },
+   "watch": "미수령 시 대기·반송 절차 공개 자료 없음(EV-1399); 사람이 설비 구역에 들어가 빈 정리 시 중단·위험(EV-1381); 도킹 반복 정밀도 수 cm(EV-1388)",
+   "variants": [],
+   "products": [
+    {
+     "name": "SOTO",
+     "maker": "Magazino",
+     "country": "DE",
+     "field": "병원 밖",
+     "url": "https://training.magazino.eu/en/user-training/SOTO-2024-05-v1.2/Manual/04-recovery",
+     "url_note": "사용자 교육 매뉴얼",
+     "src": "EV-1382"
+    },
+    {
+     "name": "약제 배송 로봇",
+     "maker": "Aethon",
+     "country": "US",
+     "field": "병원",
+     "url": "https://aethon.com/mobile-robots-for-hospital-pharmacy/",
+     "url_note": "",
+     "src": "EV-1399"
+    },
+    {
+     "name": "TIAGo",
+     "maker": "PAL Robotics",
+     "country": "ES",
+     "field": "병원",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9445435/",
+     "url_note": "병원 시험 논문",
+     "src": "EV-1383"
+    },
+    {
+     "name": "CRX-20iA/L+OTTO 100",
+     "maker": "FANUC·Capriol",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://www.fanucamerica.com/articles/have-you-considered-mobile-cobots-for-machine-tending",
+     "url_note": "",
+     "src": "EV-1388"
+    },
+    {
+     "name": "Fetch 모바일 매니퓰레이터(ORB 실험)",
+     "maker": "Fetch Robotics",
+     "country": "US",
+     "field": "공통",
+     "url": "https://arxiv.org/html/2509.15600v1",
+     "url_note": "논문",
+     "src": "EV-1386"
+    },
+    {
+     "name": "temi",
+     "maker": "temi",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://ipsj.ixsq.nii.ac.jp/record/217682/files/IPSJ-DP630501.pdf",
+     "url_note": "병원 실증 논문",
+     "src": "EV-1378"
+    }
+   ],
+   "videos": [],
+   "search_en": "robot handoff failure recovery docking failed Magazino SOTO",
+   "evidence": [
+    "EV-1378",
+    "EV-1381",
+    "EV-1382",
+    "EV-1383",
+    "EV-1399",
+    "EV-1386",
+    "EV-1388",
+    "EV-0599",
+    "EV-1349"
+   ],
+   "flags": [
+    "유형 정리 카드(기기 아님)"
+   ],
+   "data_level": "보통"
+  },
+  {
+   "id": "TE-C01",
+   "class": "C 문·층간·설치 환경",
+   "name": "자동문(오퍼레이터)과 외부 개폐 신호",
+   "name_en": "automatic door operator and activation inputs",
+   "what": "슬라이딩·스윙·방화문 전동 오퍼레이터와 센서·버튼·출입통제 개폐 입력",
+   "looks": "문 위 오퍼레이터·제어부, 벽 버튼·키스위치·무선 터치 스위치·감지 센서",
+   "how": "무전압 접점·전압·무선 신호로 개방 입력→문 열림→설정 시간 유지 후 닫힘",
+   "flow": [
+    "건물 연동",
+    "제어·연동"
+   ],
+   "scale": "문 1짝부터, 230V 전원·외부 기기용 24V DC 1.5A(EV-0607)",
+   "size": "스윙 문짝 최대 400kg·폭 1,600mm·개방각 최대 110°, 슬라이딩 제어 최대 700kg(EV-0607, EV-0609)",
+   "capacity": "유지 개방 최대 30초(확장 180초), 다이얼식 약 7/14/21초(EV-0607, EV-0610)",
+   "price": "자료 없음",
+   "price_type": "자료 없음",
+   "hospital": "VA 지침: 동력문은 개폐 구역에 사람·물체가 있으면 열리지 않는 센서 장착(EV-0615)",
+   "other": "무인 매장 릴레이보드 자동문(EV-0625), 공장 고속자동문 PLC 연동(EV-0613), 발전소 로봇 접근 레이더 개방(CA-543)",
+   "korea": "텔렉스(원문 '텔릭스') 산업용 고속자동문 제어기, hana autodoor 컨트롤러·키 스위치(EV-0613, EV-0614), Siemens SIDOOR 한국 페이지(EV-0609)",
+   "cases": {
+    "hospital": 0,
+    "other": 2,
+    "examples": [
+     "CA-117",
+     "CA-543"
+    ]
+   },
+   "watch": "단자 명칭·입력 방식(펄스/유지, 접점/전압)이 제품마다 다름(EV-0608, EV-0611); 릴레이보드 연결·통신·접지 불량(EV-0625)",
+   "variants": [
+    {
+     "name": "스윙도어 오퍼레이터",
+     "name_en": "swing door operator",
+     "what": "여닫이 문짝을 전동으로 밀어 열고 닫음",
+     "looks": "문 위 오퍼레이터, 문짝 최대 400kg·폭 1,600mm",
+     "examples": [
+      "ED100·ED250(dormakaba)",
+      "ED100 표기 스윙 시스템(S4A)"
+     ],
+     "search_en": "dormakaba ED100 ED250 swing door operator"
+    },
+    {
+     "name": "슬라이딩 도어 제어기",
+     "name_en": "sliding door controller",
+     "what": "미닫이 문을 제어기가 구동, PLC·릴레이와 연결",
+     "looks": "문 상부 구동부+제어기, 최대 700kg",
+     "examples": [
+      "SIDOOR(Siemens)",
+      "SL500(ASSA ABLOY)",
+      "RS 오퍼레이터(Portalp)"
+     ],
+     "search_en": "Siemens SIDOOR sliding door controller"
+    },
+    {
+     "name": "산업용 고속자동문",
+     "name_en": "high-speed industrial door",
+     "what": "공장 구역 문을 빠르게 열고 닫음, PLC 연동",
+     "looks": "인버터 제어 고속 셔터형 문",
+     "examples": [
+      "고속자동문 제어기(텔렉스)"
+     ],
+     "search_en": "high speed industrial door controller PLC"
+    },
+    {
+     "name": "개폐 입력 장치",
+     "name_en": "door activation devices",
+     "what": "버튼·키스위치·무선 스위치·출입통제가 개방 신호를 줌",
+     "looks": "벽 터치 스위치·수신기, 키스위치, REX 입력",
+     "examples": [
+      "TS400 무선 터치 스위치(RITS-N)",
+      "컨트롤러·키 스위치(hana autodoor)",
+      "출입통제(Verkada)"
+     ],
+     "search_en": "wireless touch switch automatic door"
+    },
+    {
+     "name": "보행자 게이트·턴스타일 연동",
+     "name_en": "turnstile and gate interface",
+     "what": "로봇 통과를 위해 보행자 게이트를 신호로 개방",
+     "looks": "게이트·쥐막이판 배선, 로봇 제어 부품",
+     "examples": [
+      "Turnstiles/Automatic doors Control Components(Pudu)",
+      "게이트 연동 시공(深圳多奥)"
+     ],
+     "search_en": "robot turnstile gate integration"
+    },
+    {
+     "name": "방화문 연동",
+     "name_en": "fire door function",
+     "what": "화재 시 연기감지로 자동 기능 해제·자동 폐쇄",
+     "looks": "Fire protection 업그레이드 카드",
+     "examples": [
+      "ED100·ED250 Fire protection(dormakaba)"
+     ],
+     "search_en": "fire door operator smoke detector closing"
+    }
+   ],
+   "products": [
+    {
+     "name": "ED 100·ED 250",
+     "maker": "dormakaba",
+     "country": "CH",
+     "field": "공통",
+     "url": "https://dormakaba-res.cloudinary.com/image/upload/v1750976133/dormakaba-prod/1750926083-dormakaba-ed100-ed250-tech-brochure-en-view.pdf",
+     "url_note": "",
+     "src": "EV-0607"
+    },
+    {
+     "name": "SIDOOR 자동문 제어 장치",
+     "maker": "Siemens",
+     "country": "DE",
+     "field": "병원 밖",
+     "url": "https://www.siemens.com/ko-kr/products/sinamics/sidoor-automatic-door-controls/",
+     "url_note": "",
+     "src": "EV-0609"
+    },
+    {
+     "name": "ED100 표기 스윙 자동문 시스템",
+     "maker": "S4A",
+     "country": "자료 없음",
+     "field": "공통",
+     "url": "https://www.manualslib.com/manual/3029216/S4a-Ed100.html?page=15",
+     "url_note": "매뉴얼 게시 사이트",
+     "src": "EV-0610"
+    },
+    {
+     "name": "SL500 슬라이딩 오퍼레이터",
+     "maker": "ASSA ABLOY Entrance Systems",
+     "country": "SE",
+     "field": "공통",
+     "url": "https://www.assaabloyentrance.com/kr/ko/solutions/products/automatic-doors/sliding-doors/sliding-door-operators/assa-abloy-sl500-operator",
+     "url_note": "플레이어 메모: 한국어 페이지 리다이렉트 후 404",
+     "src": "P-462"
+    },
+    {
+     "name": "RS 슬라이딩 오퍼레이터",
+     "maker": "Portalp",
+     "country": "FR",
+     "field": "공통",
+     "url": "https://www.bimobject.com/ko/portalp/product/portalp-rs12-cs-g25-1f",
+     "url_note": "BIM 자료 페이지, 플레이어 메모: 검색 요약에서만 확인",
+     "src": "P-463"
+    },
+    {
+     "name": "산업용 고속자동문 제어기",
+     "maker": "텔렉스(텔릭스)",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://www.komachine.com/ko/companies/telecs",
+     "url_note": "기업 소개 페이지",
+     "src": "EV-0613"
+    },
+    {
+     "name": "자동문 컨트롤러·키 스위치",
+     "maker": "hana autodoor",
+     "country": "자료 없음",
+     "field": "공통",
+     "url": "https://www.komachine.com/ko/companies/hana-autodoor",
+     "url_note": "기업 소개 페이지",
+     "src": "EV-0614"
+    },
+    {
+     "name": "TS400 무선 터치 스위치",
+     "maker": "RITS-N",
+     "country": "자료 없음",
+     "field": "공통",
+     "url": "https://manuals.online/rits-n/switch/ts400/user-manual/se48",
+     "url_note": "원문 대조 페이지 바뀜·삭제, 입력에 다른 주소 없음",
+     "src": "EV-0611"
+    },
+    {
+     "name": "출입통제(모터 도어 연동)",
+     "maker": "Verkada",
+     "country": "US",
+     "field": "공통",
+     "url": "https://help.verkada.com/access-control/ko/configuration/configure-a-door-with-a-motor-for-accessibility",
+     "url_note": "",
+     "src": "EV-0612"
+    },
+    {
+     "name": "자동문(AMR 무선 연동 검증)",
+     "maker": "Nabtesco",
+     "country": "US/JP",
+     "field": "공통",
+     "url": "https://www.logi-today.com/1018060",
+     "url_note": "기사",
+     "src": "EV-0618"
+    }
+   ],
+   "videos": [],
+   "search_en": "automatic swing door operator dormakaba ED100 Siemens SIDOOR",
+   "evidence": [
+    "EV-0607",
+    "EV-0608",
+    "EV-0609",
+    "EV-0610",
+    "EV-0611",
+    "EV-0612",
+    "EV-0613",
+    "EV-0614",
+    "EV-0615",
+    "EV-0625",
+    "EV-1977",
+    "EV-2006",
+    "EV-1957",
+    "EV-0616",
+    "EV-0618"
+   ],
+   "flags": [
+    "EV-0608 페이지 바뀜·삭제: 8~24V 입력·단자 1.5mm²·케이블 30m는 현행 브로슈어에서 확인 안 됨",
+    "EV-0611 페이지 바뀜·삭제: RITS-N 사양은 검색 요약"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-C02",
+   "class": "C 문·층간·설치 환경",
+   "name": "로봇-자동문 연동 모듈",
+   "name_en": "robot-to-automatic-door integration",
+   "what": "로봇이 다가오면 자동문을 열고 통과까지 유지하게 하는 연동 장치·API",
+   "looks": "자동문 제어부에 붙는 접점 릴레이·무선 수신 모듈, 로봇 측 도어 제어 부품, 클라우드 API",
+   "how": "로봇이 무선·API·릴레이로 개방 요청→자동문 접점 입력으로 열고 유지→통과 후 닫힘",
+   "flow": [
+    "건물 연동",
+    "제어·연동"
+   ],
+   "scale": "문 1곳부터, 기존 자동문은 무전압 접점으로 연동 가능(EV-0618)",
+   "size": "VA 지침: AGV·AMR 경로 문에 닫힘/열림 인터록, 문 구간 60fpm 이하(EV-0615)",
+   "capacity": "자료 없음",
+   "price": "자동문 연동 비용 수치 자료 없음(부수 연동 작업·비용 필요 서술만, EV-0620)",
+   "price_type": "자료 없음",
+   "hospital": "검체 운반 서브봇이 자동문과 블루투스 무선 통신(CA-006), 약제 배송 로봇 승강기·자동문 통과(EV-1756), VA 동력문 인터록 요구(EV-0615); 한림대성심 '나르미' 병동 문 자동 개방(EV-0096), 분당서울대 AMR 약 250m 경로 자동문 개방(EV-0099)",
+   "other": "AMR-자동문 무선 연동 검증(CA-117), 무인 매장 릴레이보드(EV-0625), 상업시설 로봇·출입 게이트 통신 플랫폼(EV-1968)",
+   "korea": "LG 서브봇 자동문 무선 통신(EV-0095), 마로솔 솔링크 링커(EV-0619), 현대무벡스 출입 게이트 연동(EV-1968), 폴라리스쓰리디 스마트 출입 연동(EV-0083), 유진로봇 고카트 자동문 통과(EV-0079)",
+   "cases": {
+    "hospital": 1,
+    "other": 1,
+    "examples": [
+     "CA-006",
+     "CA-117"
+    ]
+   },
+   "watch": "자동문 통과 실패·근처 통과 시 불필요한 개폐(EV-0618); 자동문·승강기 없는 목적지는 D2D 불가(EV-0620); 릴레이보드 연결·접지 불량(EV-0625)",
+   "variants": [
+    {
+     "name": "접점(릴레이) 연동형",
+     "name_en": "dry-contact relay interface",
+     "what": "릴레이가 자동문 무전압 입력을 닫아 문을 엶",
+     "looks": "자동문 제어부 단자에 연결하는 릴레이·모듈",
+     "examples": [
+      "자동문 연결 모듈(LG전자, 별도 구매)",
+      "USB 릴레이보드(무인 매장)"
+     ],
+     "search_en": "robot automatic door relay dry contact"
+    },
+    {
+     "name": "무선 직접 연동형",
+     "name_en": "wireless door link",
+     "what": "로봇과 자동문 제어기가 무선으로 직접 통신",
+     "looks": "자동문 측 무선 수신 장치",
+     "examples": [
+      "PLiBOT Gen.2×자동문(PLiBOT·Nabtesco)",
+      "클로이 서브봇 블루투스(LG전자)"
+     ],
+     "search_en": "PLiBOT Nabtesco automatic door AMR wireless"
+    },
+    {
+     "name": "로봇 제조사 액세서리형",
+     "name_en": "robot vendor door kit",
+     "what": "로봇 제조사가 파는 자동문·게이트 제어 부품",
+     "looks": "로봇 액세서리 키트",
+     "examples": [
+      "Turnstiles/Automatic doors Control Components(Pudu)"
+     ],
+     "search_en": "Pudu automatic door control component"
+    },
+    {
+     "name": "API·미들웨어형",
+     "name_en": "API and middleware",
+     "what": "플랫폼·미들웨어가 로봇과 문·승강기를 중계",
+     "looks": "클라우드·서버 소프트웨어",
+     "examples": [
+      "Open Platform 스마트 도어(Pudu)",
+      "솔링크 링커(마로솔)",
+      "T3 도어 오프너 통신(Aethon)"
+     ],
+     "search_en": "robot door API middleware fleet"
+    },
+    {
+     "name": "레이더 감지형",
+     "name_en": "radar-triggered opener",
+     "what": "레이더가 로봇 접근을 감지해 자동문을 엶",
+     "looks": "문 위 레이더 센서+스윙 오퍼레이터",
+     "examples": [
+      "ED100·ED250+레이더(dormakaba, ANYmal 적용)"
+     ],
+     "search_en": "dormakaba radar robot door ANYmal"
+    }
+   ],
+   "products": [
+    {
+     "name": "PLiBOT Gen.2(자동문 무선 연동)",
+     "maker": "PLiBOT",
+     "country": "JP",
+     "field": "병원 밖",
+     "url": "https://www.logi-today.com/1018060",
+     "url_note": "기사",
+     "src": "EV-0618"
+    },
+    {
+     "name": "Turnstiles/Automatic doors Control Components",
+     "maker": "Pudu Robotics",
+     "country": "CN",
+     "field": "공통",
+     "url": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf",
+     "url_note": "브로슈어",
+     "src": "EV-0616"
+    },
+    {
+     "name": "Open Platform(스마트 도어 열기 API)",
+     "maker": "Pudu Robotics",
+     "country": "CN",
+     "field": "공통",
+     "url": "https://www.pudurobotics.com/about/news/64eeb7cb13fc2f004432c9cd",
+     "url_note": "",
+     "src": "EV-0617"
+    },
+    {
+     "name": "클로이 서브봇 LDLIM31 자동문 연결 모듈",
+     "maker": "LG전자",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://solutions.lg.com/us/cloi-servebot/lg-ldlim31",
+     "url_note": "",
+     "src": "EV-0601"
+    },
+    {
+     "name": "솔링크 링커",
+     "maker": "빅웨이브로보틱스(마로솔)",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://byline.network/2024/03/28-367/",
+     "url_note": "기사",
+     "src": "EV-0619"
+    },
+    {
+     "name": "TUG T3(도어 오프너 연동)",
+     "maker": "Aethon",
+     "country": "US",
+     "field": "병원",
+     "url": "https://aethon.com/t3/",
+     "url_note": "",
+     "src": "EV-0624"
+    },
+    {
+     "name": "로봇 모니터링 플랫폼(출입 게이트 연동)",
+     "maker": "현대무벡스",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://ibtomato.com/ExternalView.aspx?no=5352&type=1",
+     "url_note": "기사",
+     "src": "EV-1968"
+    },
+    {
+     "name": "스마트 출입 연동 솔루션",
+     "maker": "폴라리스쓰리디",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://www.venturesquare.net/943712/",
+     "url_note": "기사",
+     "src": "EV-0083"
+    }
+   ],
+   "videos": [
+    {
+     "title": "[마로솔 도입사례] 한림대학교 강남성심병원에 엘리베이터 타고, 자동문 통과하는 약제배송로봇 등장!",
+     "url": "https://www.youtube.com/watch?v=VwNz0_jlVQI",
+     "src": "EV-1756"
+    }
+   ],
+   "search_en": "robot automatic door integration PLiBOT Nabtesco Pudu door control",
+   "evidence": [
+    "EV-0601",
+    "EV-0604",
+    "EV-0615",
+    "EV-0616",
+    "EV-0617",
+    "EV-0618",
+    "EV-0619",
+    "EV-0620",
+    "EV-0621",
+    "EV-0622",
+    "EV-0623",
+    "EV-0624",
+    "EV-0625",
+    "EV-0083",
+    "EV-0095",
+    "EV-0107",
+    "EV-0108",
+    "EV-0109",
+    "EV-1968",
+    "EV-1957",
+    "EV-0079",
+    "EV-0096",
+    "EV-0099",
+    "EV-1756"
+   ],
+   "flags": [
+    "EV-0095 일부 다름: LG 서브봇의 무선통신 대상은 승강기 아닌 자동문(블루투스), 기관명 표기 Ewha·Iwon 혼재",
+    "EV-0108 원문에 없음: 무선 승강기 조작 불법 지적·KC 인증 언급 없음(원문은 2025-04 병원 로봇 기사)",
+    "EV-0623 일부 다름: KONE 페이지에 '클라우드 플랫폼'·'오픈 API' 표현과 전동 도어·게이트 연결 없음",
+    "EV-1756 영상 원문 열리지 않음(검색 결과 기준)",
+    "EV-0099 일부 다름: 약 250m 경로, KT 5G 특화망 문구 없음",
+    "EV-0079 일부 다름: 고카트500·FMS 연동 문구 없음"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-C03",
+   "class": "C 문·층간·설치 환경",
+   "name": "로봇-승강기 연동",
+   "name_en": "robot-elevator integration",
+   "what": "로봇이 사람 없이 승강기를 호출·목적층 등록·탑승·하차하도록 하는 연동",
+   "looks": "승강기 제조사 클라우드 API, 제어반 게이트웨이, 카 위 EV 어댑터(버튼 무전압 접점)",
+   "how": "로봇→클라우드·게이트웨이·버튼 접점으로 호출·목적층 등록→도착·문 상태 받고 탑승",
+   "flow": [
+    "건물 연동",
+    "제어·연동"
+   ],
+   "scale": "승강기 1대(뱅크)부터. 버튼 방식 반나절, 클라우드 API·제어반 방식 수개월(EV-1972)",
+   "size": "카 위~약전 샤프트 차폐 RS485 800m 이하 또는 5.8G 무선 브리지, 배선 50m 이내(EV-1976, EV-1977); 확장보드 1장당 16층(최대 64층, EV-0935)",
+   "capacity": "로봇 1대가 승강기 2대 이상 동시 연동(EV-1969); 바쁜 밤 최대 60건, 하루 40~50회 배송(EV-1970, EV-1973)",
+   "price": "국내 대당 1천만 원 연동비(업계 주장, EV-0107); 승강기 뱅크당 약 1.5만~3만 달러(제3자 가이드, 근거 미표기, EV-0068); 일본은 비용 구성만(EV-1972); 호텔 구독형 계약(EV-1970)",
+   "price_type": "혼합",
+   "hospital": "약제 운반 로봇 승강기 연동(CA-306), 고려대 구로병원 TK50M 제어반 모듈 연동 122건 분석(EV-0085), 용인세브란스 로봇 11대 미리 API 운반(EV-0832), 병원 약품 배송 높은 우선순위·소방 양보(EV-1976)",
+   "other": "호텔 배송(CA-549, CA-550), 사무실 카페 배달(CA-547), 다중 승강기 환승 실증(CA-552); 싱가포르 SS 713:2025 로봇·승강기·자동문 데이터 교환 표준(EV-0924), 일본 RFA 로봇·엘리베이터 연계 인터페이스 정의(EV-0931)",
+   "korea": "현대엘리베이터 미리 API 60개사 이상 등록·20여 곳 로봇 50대 이상(EV-0832), 오티스코리아 암호화 API(EV-1969), 2022-03 승강기 안전기준에 로봇 탑승용 무선통신장치·비접촉 조작 허용, 로봇은 KS B 7317 적합 요구(EV-0936, EV-0937, EV-1030)",
+   "cases": {
+    "hospital": 4,
+    "other": 7,
+    "examples": [
+     "CA-306",
+     "CA-549",
+     "CA-550"
+    ]
+   },
+   "watch": "버튼 방식은 반대 방향 카 탑승 가능·정전 시 미동작(EV-1974); 일본 제어반 외부 IF 없어 개조 비용(EV-1972); 건물마다 다른 회사 승강기(EV-0108 원문); 승강기 가동률 높을수록 실패·배송 시간 증가(EV-0085); 제어반 개조 고액·장납기(EV-0932)",
+   "variants": [
+    {
+     "name": "클라우드 API 방식",
+     "name_en": "cloud API",
+     "what": "로봇 클라우드와 승강기 제조사 클라우드가 호출·상태 교환",
+     "looks": "별도 장비 없이 API·클라우드",
+     "examples": [
+      "MIRI API(현대엘리베이터)",
+      "Otis Integrated Dispatch(Otis)",
+      "Service Robot API(KONE)",
+      "AXIEZ-LINKs(미쓰비시전기)"
+     ],
+     "search_en": "elevator robot API Otis Integrated Dispatch KONE"
+    },
+    {
+     "name": "제어반(게이트웨이) 방식",
+     "name_en": "control panel gateway",
+     "what": "제어반 접점·IF에 게이트웨이·통신 모듈을 붙여 연동",
+     "looks": "제어반 내 통신 모듈·인터페이스 장치",
+     "examples": [
+      "TK50M 제어반 통신 모듈(TK Elevator)",
+      "LCI(Octa Robotics)",
+      "연계 인터페이스 장치(히타치빌딩시스템)"
+     ],
+     "search_en": "elevator controller gateway robot interface"
+    },
+    {
+     "name": "조작 버튼(EV 어댑터) 방식",
+     "name_en": "button-contact EV adapter",
+     "what": "카 위 어댑터가 각층·열림 버튼을 무전압 접점으로 누름",
+     "looks": "카 위 제어 보드, 착상·문 상태 U형 센서",
+     "examples": [
+      "EV-ADP(AIM Technologies)",
+      "엘리베이터 제어 보드(深圳多奥)"
+     ],
+     "search_en": "robot elevator adapter button contact"
+    },
+    {
+     "name": "플랫폼 경유 방식",
+     "name_en": "IoT platform relay",
+     "what": "로봇→IoT 플랫폼→승강기 호출로 중계",
+     "looks": "플랫폼 서버",
+     "examples": [
+      "로봇 모니터링 플랫폼(현대무벡스)",
+      "솔링크(마로솔)",
+      "ReadyElevator(Aethon)",
+      "LCI Bridge(Octa Robotics)"
+     ],
+     "search_en": "robot elevator IoT platform integration"
+    }
+   ],
+   "products": [
+    {
+     "name": "MIRI API(클라우드 오픈 API)",
+     "maker": "현대엘리베이터",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://www.smarttoday.co.kr/ko-kr/articles/75206",
+     "url_note": "기사",
+     "src": "EV-1967"
+    },
+    {
+     "name": "Otis Integrated Dispatch",
+     "maker": "Otis",
+     "country": "US",
+     "field": "공통",
+     "url": "https://www.otis.com/en/us/innovation/elevators-and-service-robots",
+     "url_note": "",
+     "src": "EV-1970"
+    },
+    {
+     "name": "Service Robot API·Elevator Call API",
+     "maker": "KONE",
+     "country": "FI",
+     "field": "공통",
+     "url": "https://distributors.kone.com/en/new-buildings/lift-elevator/connectivity/",
+     "url_note": "",
+     "src": "EV-0623"
+    },
+    {
+     "name": "AXIEZ-LINKs 로봇 연계",
+     "maker": "미쓰비시전기",
+     "country": "JP",
+     "field": "공통",
+     "url": "https://www.mitsubishielectric.co.jp/elevator/axiezlinks/robot/index.html",
+     "url_note": "",
+     "src": "EV-1971"
+    },
+    {
+     "name": "클라우드 로봇-엘리베이터 연계",
+     "maker": "후지테크",
+     "country": "JP",
+     "field": "병원 밖",
+     "url": "https://forbesjapan.com/articles/detail/73155",
+     "url_note": "기사",
+     "src": "EV-1975"
+    },
+    {
+     "name": "EV 어댑터(EV-ADP)",
+     "maker": "AIM Technologies",
+     "country": "JP",
+     "field": "병원 밖",
+     "url": "https://jara.jp/various/koubo/img/2024/facility_04.pdf",
+     "url_note": "성과보고서",
+     "src": "EV-1972"
+    },
+    {
+     "name": "로봇 승강기 탑승 제어 보드",
+     "maker": "深圳多奥",
+     "country": "CN",
+     "field": "공통",
+     "url": "https://damodev.csdn.net/6ae09bd1e5f4ca4eff8cb516.html",
+     "url_note": "",
+     "src": "EV-1976"
+    },
+    {
+     "name": "TK50M 제어반 통신 모듈",
+     "maker": "TK Elevator",
+     "country": "DE",
+     "field": "병원",
+     "url": "https://journals.sagepub.com/doi/10.1177/20552076261437181",
+     "url_note": "논문",
+     "src": "P-132"
+    },
+    {
+     "name": "LCI 로봇·설비 연계 인터페이스",
+     "maker": "Octa Robotics",
+     "country": "JP",
+     "field": "공통",
+     "url": "https://www.pref.saitama.lg.jp/documents/248544/octarobotics.pdf",
+     "url_note": "지자체 게시 PDF",
+     "src": "P-898"
+    },
+    {
+     "name": "로봇 모니터링 플랫폼",
+     "maker": "현대무벡스",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://ibtomato.com/ExternalView.aspx?no=5352&type=1",
+     "url_note": "기사",
+     "src": "EV-1968"
+    }
+   ],
+   "videos": [
+    {
+     "title": "[마로솔 도입사례] 한림대학교 강남성심병원에 엘리베이터 타고, 자동문 통과하는 약제배송로봇 등장!",
+     "url": "https://www.youtube.com/watch?v=VwNz0_jlVQI",
+     "src": "EV-1756"
+    },
+    {
+     "title": "Meet Moxi the Robot from Diligent Robotics",
+     "url": "https://www.youtube.com/watch?v=TAS0LpNR-Gw",
+     "src": "EV-1755"
+    }
+   ],
+   "search_en": "robot elevator integration API Otis Integrated Dispatch Hyundai Elevator",
+   "evidence": [
+    "EV-1967",
+    "EV-1968",
+    "EV-1969",
+    "EV-1970",
+    "EV-1971",
+    "EV-1972",
+    "EV-1973",
+    "EV-1974",
+    "EV-1975",
+    "EV-1976",
+    "EV-1977",
+    "EV-0619",
+    "EV-0621",
+    "EV-0622",
+    "EV-0623",
+    "EV-0095",
+    "EV-0107",
+    "EV-0108",
+    "EV-0109",
+    "EV-1379",
+    "EV-0639",
+    "EV-0067",
+    "EV-0068",
+    "EV-0085",
+    "EV-0086",
+    "EV-0096",
+    "EV-0332",
+    "EV-0832",
+    "EV-0924",
+    "EV-0930",
+    "EV-0931",
+    "EV-0932",
+    "EV-0933",
+    "EV-0934",
+    "EV-0935",
+    "EV-0936",
+    "EV-0937",
+    "EV-0938",
+    "EV-0942",
+    "EV-1030",
+    "EV-2001",
+    "EV-2004",
+    "EV-1755",
+    "EV-1756"
+   ],
+   "flags": [
+    "EV-0623 일부 다름: KONE 페이지에 '클라우드 플랫폼'·'오픈 API' 표현 없음, 연결 대상은 빌딩 관리·앱·자율 로봇(Service Robot API·Elevator Call API)",
+    "EV-0095 일부 다름: 승강기 무선통신장치 통신 문구 없음(무선통신 대상은 자동문)",
+    "EV-0108 원문에 없음: 무선 조작 불법 지적 없음, 원문은 이종 승강기 혼재 어려움",
+    "EV-1755·EV-1756 영상 원문 열리지 않음",
+    "EV-0067 일부 다름: Aethon 설계 페이지는 ReadyElevator(모든 제조사 승강기 연동)만, 호출·빈 카 호출 문구는 T3 페이지",
+    "EV-0068 페이지 바뀜·삭제: 뱅크당 비용은 검색 요약(근거 미표기)",
+    "EV-0085 열리지 않음: 고려대 구로병원 연구는 검색 요약"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-C04",
+   "class": "C 문·층간·설치 환경",
+   "name": "출입 통제 연동",
+   "name_en": "robot access control integration",
+   "what": "출입통제 문을 로봇이 사람 없이 통과하게 하는 자격 증명·잠금 해제 연동",
+   "looks": "문 옆 배지 리더·출입통제 컨트롤러, 로봇 탑재 디지털 ID 페이로드·배지, 개조 서보 장치",
+   "how": "로봇이 전자 자격 증명으로 출입통제시스템에 요청→검증 후 잠금 해제·문 개방→통과 기록",
+   "flow": [
+    "건물 연동",
+    "식별·추적"
+   ],
+   "scale": "문 1곳부터. 병원 배치 약 8~12주·현장 설치 1~2주(Relay, EV-1958)",
+   "size": "자료 없음",
+   "capacity": "월 1,000건 이상 배송·성공률 99.8% 주장(Relay, EV-1958)",
+   "price": "BioStar 2 v2.0 Basic 1~20 Door 2,323,000원·Standard 1~50 Door 4,065,000원(VAT 포함 3자단가, EV-1955)",
+   "price_type": "구매",
+   "hospital": "로봇 2대 보안 배지 문·승강기 연동(CA-541), 문 2개 서보 개조(CA-542), 약제부 수령 구역 문 통과(EV-1339); 중앙공급실 출입 통제·멸균물품 보관장소 출입제한 지침(EV-0984)",
+   "other": "발전소 점검 로봇의 디지털 ID 문 통과(CA-543), 사무실·창고·학교 대상 특허(EV-1956), 호텔·아파트 배송 로봇 출입통제 연동(윈지커지, EV-1568)",
+   "korea": "삼성창원병원 로봇 스크린 도어 통과(EV-1332), 슈프리마 출입 단말기·BioStar 2(P-1630)",
+   "cases": {
+    "hospital": 3,
+    "other": 1,
+    "examples": [
+     "CA-541",
+     "CA-542",
+     "CA-543"
+    ]
+   },
+   "watch": "TUG 취약점 5개(최고 CVSS 9.8)로 승강기·자동문 제어·차단 가능(CA-544); 중앙 서버 없는 문은 물리 개조·임시 장치 전원 소진(EV-1960, EV-1383); 층간 운행이 막히는 지점은 승강기·출입통제 협동(EV-1591)",
+   "variants": [
+    {
+     "name": "전자 자격 증명 요청형",
+     "name_en": "electronic credential request",
+     "what": "로봇이 카드 대신 전자 요청을 보내 출입통제가 문을 해제",
+     "looks": "로봇 탑재 보안 ID 페이로드, 출입통제 서버",
+     "examples": [
+      "exos+LEGIC 페이로드(dormakaba·LEGIC)",
+      "ACS 연동 특허(Johnson Controls·Tyco)"
+     ],
+     "search_en": "robot access control credential LEGIC dormakaba exos"
+    },
+    {
+     "name": "배지 리더 호환형",
+     "name_en": "badge-reader compatible",
+     "what": "로봇이 RFID·HID 배지 리더 호환 자격으로 문 통과",
+     "looks": "로봇 측 배지·리더 연동",
+     "examples": [
+      "병원 배송 로봇(Ottonomy)",
+      "Relay(Relay Robotics)"
+     ],
+     "search_en": "hospital robot badge door Ottonomy Relay"
+    },
+    {
+     "name": "물리 개조형",
+     "name_en": "retrofit actuator",
+     "what": "서보 모터가 키카드를 긁거나 근접 센서를 건드려 문을 엶",
+     "looks": "라즈베리 파이+서보 장치, RMF 문 어댑터",
+     "examples": [
+      "RMF 문 어댑터(타르투대 시험)"
+     ],
+     "search_en": "Open-RMF door adapter retrofit hospital"
+    },
+    {
+     "name": "자동문 단자 입력형",
+     "name_en": "door controller access input",
+     "what": "출입통제 신호를 자동문 단자·REX 입력에 연결",
+     "looks": "컨트롤러 출입 통제 신호 단자",
+     "examples": [
+      "출입통제(Verkada)",
+      "스윙 자동문 시스템(S4A)"
+     ],
+     "search_en": "access control REX automatic door input"
+    }
+   ],
+   "products": [
+    {
+     "name": "exos·ED100/ED250(로봇 문 통과)",
+     "maker": "dormakaba",
+     "country": "CH",
+     "field": "병원 밖",
+     "url": "https://www.therobotreport.com/anybotics-opens-the-door-for-inspections-with-anymal-robots/",
+     "url_note": "기사",
+     "src": "EV-1957"
+    },
+    {
+     "name": "보안 디지털 자격 증명 페이로드",
+     "maker": "LEGIC Identsystems",
+     "country": "CH",
+     "field": "병원 밖",
+     "url": "https://www.therobotreport.com/anybotics-opens-the-door-for-inspections-with-anymal-robots/",
+     "url_note": "기사",
+     "src": "P-1634"
+    },
+    {
+     "name": "자율 장치-출입통제 연동 특허 US11861959",
+     "maker": "Johnson Controls·Tyco",
+     "country": "US",
+     "field": "공통",
+     "url": "https://patents.google.com/patent/US11861959",
+     "url_note": "특허",
+     "src": "EV-1956"
+    },
+    {
+     "name": "Relay",
+     "maker": "Relay Robotics",
+     "country": "US",
+     "field": "병원",
+     "url": "https://www.relayrobotics.com/relay-delivery-robots-for-hospitals",
+     "url_note": "",
+     "src": "EV-1340"
+    },
+    {
+     "name": "병원 배송 로봇",
+     "maker": "Ottonomy",
+     "country": "US",
+     "field": "병원",
+     "url": "https://ottonomy.io/healthcare/",
+     "url_note": "",
+     "src": "EV-1959"
+    },
+    {
+     "name": "RMF 문 어댑터",
+     "maker": "타르투대(Open-RMF)",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.frontiersin.org/articles/10.3389/frobt.2022.922835/full",
+     "url_note": "논문",
+     "src": "EV-1960"
+    },
+    {
+     "name": "출입통제(모터 도어 연동)",
+     "maker": "Verkada",
+     "country": "US",
+     "field": "공통",
+     "url": "https://help.verkada.com/access-control/ko/configuration/configure-a-door-with-a-motor-for-accessibility",
+     "url_note": "",
+     "src": "EV-0612"
+    },
+    {
+     "name": "BioStar 2·출입 단말기",
+     "maker": "슈프리마",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://supremainc.com/uploadfiles/Marketing_Materials/[KR] 260209_조달 카탈로그_view_압축.pdf",
+     "url_note": "조달 카탈로그 PDF",
+     "src": "EV-1955"
+    },
+    {
+     "name": "약제 배송 로봇(자동문 연동·2요소 인증)",
+     "maker": "Aethon",
+     "country": "US",
+     "field": "병원",
+     "url": "https://aethon.com/mobile-robots-for-hospital-pharmacy/",
+     "url_note": "",
+     "src": "EV-1399"
+    }
+   ],
+   "videos": [],
+   "search_en": "robot access control badge door integration Relay Ottonomy LEGIC",
+   "evidence": [
+    "EV-1956",
+    "EV-1957",
+    "EV-1958",
+    "EV-1959",
+    "EV-1960",
+    "EV-1961",
+    "EV-1962",
+    "EV-0610",
+    "EV-0612",
+    "EV-1339",
+    "EV-1332",
+    "EV-1399",
+    "EV-1383",
+    "EV-1955",
+    "EV-1568",
+    "EV-1591",
+    "EV-0984",
+    "EV-0077",
+    "EV-0086",
+    "EV-1340"
+   ],
+   "flags": [
+    "EV-1961 페이지 바뀜·삭제: ZenaRx '출입 통제 연동' 표현은 현행 약제 페이지에 없음(자동문 연동·2요소 인증만)"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-C05",
+   "class": "C 문·층간·설치 환경",
+   "name": "무선 통신(와이파이·사설 5G)",
+   "name_en": "wireless network for mobile robots (Wi-Fi, private 5G)",
+   "what": "로봇·AMR이 관제·건물 설비와 끊김 없이 통신하게 하는 와이파이·이음5G 무선망",
+   "looks": "천장·벽 와이파이 AP 또는 5G 소형 기지국, 로봇 쪽 무선 칩·라우터",
+   "how": "로봇이 AP 사이를 로밍하거나 5G 기지국 사이를 핸드오프하며 관제 서버와 상시 통신",
+   "flow": [
+    "제어·연동",
+    "건물 연동"
+   ],
+   "scale": "병원 기지국 26개(EV-1978), 풀필먼트센터 AP 300대→기지국 22개(EV-1980)",
+   "size": "경로 전체 -65dBm 이상(EV-0640), -67dBm 경계 셀 중첩 15~20%(EV-0641); 이음5G 실내 안테나당 60~100m(EV-1979)",
+   "capacity": "로밍 목표 지연 80ms 미만·20Mbps·손실 2% 미만(EV-1983); 802.11r 50ms 미만, 래피드 로밍 150ms 미만(EV-1984)",
+   "price": "5G 특화망 설비투자 15% 절감 회사 주장(EV-1980); 상용망 로봇 1대 월 1천만~2천만 원 가정(EV-1981); Locus RaaS는 사이트 Wi-Fi 설계를 일회성 설치비에 포함(EV-1521)",
+   "price_type": "견적형",
+   "hospital": "분당서울대병원 이음5G 기지국 26개 위 자동이송 로봇 6대(CA-553); 루이진병원 IPv6+5G 의료 전용망 운반 로봇 2대 14,060건(EV-1589); 한림대성심 AI·5G 서비스로봇 실증 7종 73대(EV-1213)",
+   "other": "CJ대한통운 이천 풀필먼트 5G 특화망(CA-554), LG전자 AMR 와이파이·5G 비교(CA-555), 농기계 공장 5G 반송(EV-1320)",
+   "korea": "KT(병원 이음5G), LG CNS(이음5G 사업자), 이음5G 100개 현장 돌파(EV-1978, EV-1979, EV-1982)",
+   "cases": {
+    "hospital": 1,
+    "other": 2,
+    "examples": [
+     "CA-553",
+     "CA-554",
+     "CA-555"
+    ]
+   },
+   "watch": "와이파이 음영·끊김 반복(EV-1980); 냉동고·금속 선반·엘리베이터 로비 음영(EV-0640); 와이파이 AMR 끊김 약 1,000회(EV-1981); 802.11r 미지원 시설 많음(EV-1984)",
+   "variants": [
+    {
+     "name": "와이파이 로밍망",
+     "name_en": "Wi-Fi roaming network",
+     "what": "로봇이 AP 사이를 로밍하며 접속을 유지",
+     "looks": "천장 AP 다수, 로봇 무선 칩·산업용 라우터",
+     "examples": [
+      "로봇용 Wi-Fi 7 칩(Synaptics)",
+      "래피드 로밍 라우터(Antaira)"
+     ],
+     "search_en": "AMR Wi-Fi roaming warehouse access point"
+    },
+    {
+     "name": "사설 5G(이음5G)",
+     "name_en": "private 5G network",
+     "what": "기업·기관이 주파수를 받아 건물 안 5G 기지국을 직접 구축",
+     "looks": "소형 기지국·안테나, 코어 장비",
+     "examples": [
+      "이음5G 병원 특화망(KT)",
+      "이음5G(LG CNS)",
+      "EP5G(에릭슨)"
+     ],
+     "search_en": "private 5G hospital robot network"
+    }
+   ],
+   "products": [
+    {
+     "name": "이음5G 병원 특화망",
+     "maker": "KT",
+     "country": "KR",
+     "field": "병원",
+     "url": "https://ceoscoredaily.com/page/view/2023070610114883629",
+     "url_note": "기사",
+     "src": "EV-1978"
+    },
+    {
+     "name": "이음5G 특화망",
+     "maker": "LG CNS",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://www.lg.co.kr/media/release/25926",
+     "url_note": "보도자료",
+     "src": "EV-1979"
+    },
+    {
+     "name": "EP5G(CJ대한통운 이천 구축)",
+     "maker": "에릭슨",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://www.ddaily.co.kr/page/view/2023120717462052170",
+     "url_note": "기사",
+     "src": "EV-1980"
+    },
+    {
+     "name": "로봇용 Wi-Fi 7 무선 칩",
+     "maker": "Synaptics",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://www.therobotreport.com/how-minimize-wi-fi-roaming-interruptions-autonomous-mobile-robots/",
+     "url_note": "기고",
+     "src": "EV-1983"
+    },
+    {
+     "name": "래피드 로밍 무선 라우터",
+     "maker": "Antaira",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://www.isa.org/intech-home/2022/june-2022/departments/implementing-rapid-roaming-technology",
+     "url_note": "기고",
+     "src": "EV-1984"
+    }
+   ],
+   "videos": [],
+   "search_en": "private 5G network AMR hospital Ericsson EP5G Wi-Fi roaming",
+   "evidence": [
+    "EV-1978",
+    "EV-1979",
+    "EV-1980",
+    "EV-1981",
+    "EV-1982",
+    "EV-1983",
+    "EV-1984",
+    "EV-2007",
+    "EV-2008",
+    "EV-0640",
+    "EV-0641",
+    "EV-1320",
+    "EV-1213",
+    "EV-1589",
+    "EV-1521"
+   ],
+   "flags": [
+    "이음5G 구축비 금액 자료 없음"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-C06",
+   "class": "C 문·층간·설치 환경",
+   "name": "바닥·문턱·경사·통로 폭 조건",
+   "name_en": "floor, threshold, slope and aisle width requirements for robots",
+   "what": "배송 로봇·AMR이 다닐 수 있는 바닥재·문턱·틈·경사·통로 폭 조건(장비 아님)",
+   "looks": "제조사 사양표의 문턱·틈·경사·최소 통로 폭 수치와 건축물 인증 평가 항목",
+   "how": "로봇 사양 수치와 건물 실측(문턱·경사·가장 좁은 통로)을 맞대어 주행 가능 경로를 정함",
+   "flow": [
+    "건물 연동",
+    "운반"
+   ],
+   "scale": "건물 전체 경로 단위",
+   "size": "문턱 Pudu 5~20mm, SwiftBot 15/20mm, T3 12.7mm; 틈 MiR250 20mm·T3 31.75mm; 경사 MiR250 ±5%·SwiftBot 5°(EV-0628~0630, EV-0626)",
+   "capacity": "최소 통로 폭 52~80cm(Pudu), 70cm(KEENON W3·uLog), 800mm(LG), MiR250 1,450/850mm(EV-0628, EV-0605, EV-0604, EV-0627, EV-0626)",
+   "price": "해당 없음(조건 항목)",
+   "price_type": "자료 없음",
+   "hospital": "VA: 장애물과 0.5m 이격·미끄럼 저항·정전기 방지 바닥(EV-0632); 좁은 지하 복도 경로 재계산·직원 대기(CA-302); 햇빛·바닥 반사광 장애물 오인(CA-305)",
+   "other": "업무용 건축물 인증은 로봇 높이 120cm·폭 60cm 가정(EV-2006), 아파트 인증 실내 표준 로봇 1,350×550×600mm(EV-2008)",
+   "korea": "로봇 친화형 건축물 인증 지표(업무용 23항목, 아파트 28항목 176점, EV-0633, EV-0634); 오래된 병원 공간 한계(EV-0090)",
+   "cases": {
+    "hospital": 2,
+    "other": 0,
+    "examples": [
+     "CA-302",
+     "CA-305"
+    ]
+   },
+   "watch": "통로가 좁으면 사용 어려움, 구축 병원 공간 한계(EV-0090); MiR250 물·기름·먼지 없는 바닥 요구(EV-0626); 두꺼운 카펫·미끄러운 바닥 주의(EV-0636)",
+   "variants": [],
+   "products": [
+    {
+     "name": "MiR250(주행 조건 사양)",
+     "maker": "Mobile Industrial Robots",
+     "country": "DK",
+     "field": "병원 밖",
+     "url": "https://mobile-industrial-robots.com/products/robots/mir250/specifications",
+     "url_note": "",
+     "src": "EV-0626"
+    },
+    {
+     "name": "TUG T3(문턱·틈 사양서)",
+     "maker": "Aethon",
+     "country": "US",
+     "field": "병원",
+     "url": "https://cdn.aethon.com/wp-content/uploads/2026/11/Aethon_SpecSheet_T3-2.pdf",
+     "url_note": "",
+     "src": "EV-0630"
+    },
+    {
+     "name": "SwiftBot",
+     "maker": "Pudu Robotics",
+     "country": "CN",
+     "field": "공통",
+     "url": "https://academy.pudutech.com/en/docs/chan-pin-jian-jie-mGSQ",
+     "url_note": "",
+     "src": "EV-0629"
+    },
+    {
+     "name": "상업용 배송·서빙 로봇(문턱·통로 사양)",
+     "maker": "Pudu Robotics",
+     "country": "CN",
+     "field": "병원 밖",
+     "url": "https://cdn.pudutech.com/Pudu_Robotics_Product_Brochure_V1_2_20250414_EN_998195fd54.pdf",
+     "url_note": "브로슈어",
+     "src": "EV-0628"
+    },
+    {
+     "name": "클로이 서브봇 LDLIM31",
+     "maker": "LG전자",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://solutions.lg.com/us/cloi-servebot/lg-ldlim31",
+     "url_note": "",
+     "src": "EV-0627"
+    },
+    {
+     "name": "BUTLERBOT W3·DINERBOT T3",
+     "maker": "KEENON Robotics",
+     "country": "CN",
+     "field": "병원 밖",
+     "url": "https://techgropse.com/common/images/uploads/contact_us/Keenon_EN_Product%20Catalog1721815113.pdf",
+     "url_note": "제3자 사이트 게시 카탈로그",
+     "src": "EV-0605"
+    },
+    {
+     "name": "uLog Locker",
+     "maker": "United Robotics Group",
+     "country": "DE",
+     "field": "공통",
+     "url": "https://unitedrobotics.group/en/robots/ulog-locker",
+     "url_note": "",
+     "src": "EV-0604"
+    },
+    {
+     "name": "Ateago S7",
+     "maker": "Ateago",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://cdn.robotshop.com/rbm/0ed0132e-0a4e-430a-8015-9793686ba878/4/4b1d1799-7713-4215-9bc8-7d4663764ddf/d74b506d_ateago-s7-delivery-robots-specs-en.pdf",
+     "url_note": "원문 대조 열리지 않음(403), 입력에 다른 주소 없음",
+     "src": "EV-0635"
+    }
+   ],
+   "videos": [],
+   "search_en": "delivery robot threshold slope aisle width MiR250 Aethon T3",
+   "evidence": [
+    "EV-0604",
+    "EV-0605",
+    "EV-0626",
+    "EV-0627",
+    "EV-0628",
+    "EV-0629",
+    "EV-0630",
+    "EV-0631",
+    "EV-0632",
+    "EV-0633",
+    "EV-0634",
+    "EV-0635",
+    "EV-0636",
+    "EV-0090",
+    "EV-2006",
+    "EV-2008",
+    "EV-1362",
+    "EV-1377"
+   ],
+   "flags": [
+    "EV-0631 페이지 바뀜·삭제: T3·T3XL 경사 1/12(5°)는 현행 사양서에서 확인 안 돼 미사용",
+    "EV-0635 열리지 않음: Ateago S7 수치는 검색 요약",
+    "인증 연구는 출입문·통로 mm 기준값 없이 BF 기준 준용·측정 방식만 제시(EV-2006, EV-2008)"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-C07",
+   "class": "C 문·층간·설치 환경",
+   "name": "설치·시운전 가이드",
+   "name_en": "robot site preparation and commissioning guides",
+   "what": "로봇 설치 전후 전원·충전·네트워크·공간·지도·위험성 평가 준비 지침",
+   "looks": "제조사 커미셔닝 가이드·빠른 시작 문서, 설계 매뉴얼, 현장 체크리스트",
+   "how": "환경 분석→위험성 평가→지도 작성·충전 위치 지정→신호·위험구역 설정→시험·인계",
+   "flow": [
+    "건물 연동",
+    "제어·연동"
+   ],
+   "scale": "현장 1곳 단위. 병원 배치 약 8~12주·현장 설치 1~2주(Relay, CA-541)",
+   "size": "MiR250 보행자 대피로 폭 0.5m·높이 2.1m(EV-0636); T3 충전기 8A 벽 콘센트(EV-0630)",
+   "capacity": "자료 없음",
+   "price": "자료 없음",
+   "price_type": "자료 없음",
+   "hospital": "VA 지침: 핫 백업·UPS·기회충전, 승강기 교통량 40% 초과 시 전용(EV-0639); 병원 배치 8~12주(CA-541)",
+   "other": "호텔 EV 어댑터 반나절 설치(CA-550, CA-551), 물류센터 와이파이→5G 교체(CA-554), Interroll 탑 모듈·IR 모듈 설치(EV-0591)",
+   "korea": "국내 제조사 설치 가이드는 입력 자료에 없음; 로봇 친화형 건축물 인증 네트워크·비상 통제 항목(EV-2007)",
+   "cases": {
+    "hospital": 1,
+    "other": 3,
+    "examples": [
+     "CA-541",
+     "CA-550",
+     "CA-554"
+    ]
+   },
+   "watch": "MiR 커미셔닝 가이드는 지원 포털 로그인 필요(EV-0637); SwiftBot 네트워크 없으면 업그레이드 불가(EV-0638); 연동 장치·승강기 보수사 다르면 설치 불가(EV-1974)",
+   "variants": [],
+   "products": [
+    {
+     "name": "MiR250 Commissioning·Network and WiFi guide",
+     "maker": "Mobile Industrial Robots",
+     "country": "DK",
+     "field": "병원 밖",
+     "url": "https://mobile-industrial-robots.com/product-documents/mir250-hw-20-sw-2-v1",
+     "url_note": "",
+     "src": "EV-0637"
+    },
+    {
+     "name": "MiR250 User Guide v1.2",
+     "maker": "Mobile Industrial Robots",
+     "country": "DK",
+     "field": "병원 밖",
+     "url": "https://jk.solemedia.de/fileadmin/daten/Bilder/Intralogistik/MiR_Transportsystem/MiR100_MiR200/mir250_user_guide_12_en.pdf",
+     "url_note": "제3자 사이트 게시 PDF",
+     "src": "EV-0636"
+    },
+    {
+     "name": "SwiftBot Quick Start·Operation Guide",
+     "maker": "Pudu Robotics",
+     "country": "CN",
+     "field": "공통",
+     "url": "https://academy.pudutech.com/en/docs/cao-zuo-zhi-nan-SLKl",
+     "url_note": "",
+     "src": "EV-0638"
+    },
+    {
+     "name": "TUG T3 사양서(충전·통신·승강기 연동)",
+     "maker": "Aethon",
+     "country": "US",
+     "field": "병원",
+     "url": "https://cdn.aethon.com/wp-content/uploads/2026/11/Aethon_SpecSheet_T3-2.pdf",
+     "url_note": "",
+     "src": "EV-0630"
+    },
+    {
+     "name": "PG 18-10 AGV·AMR System Design Manual",
+     "maker": "U.S. Department of Veterans Affairs",
+     "country": "US",
+     "field": "병원",
+     "url": "https://cfm.va.gov/cfm/til/dManual/dmAT-AGV-AMR.pdf",
+     "url_note": "설계 지침",
+     "src": "EV-0639"
+    },
+    {
+     "name": "현장 준비 5항목 체크리스트",
+     "maker": "Omnex Robotics",
+     "country": "자료 없음",
+     "field": "공통",
+     "url": "https://whop.com/omnex-robotics",
+     "url_note": "",
+     "src": "EV-0640"
+    },
+    {
+     "name": "LCP AMR Top Module Quick-Start",
+     "maker": "Interroll",
+     "country": "CH",
+     "field": "병원 밖",
+     "url": "https://www.interroll.com/fileadmin/user_upload/Downloads__PDF_/Conveyors___Sorters/AMR/1142921_DOCAMR03_LCP_AMR_Top_Quick_Start_Omron_EN.pdf",
+     "url_note": "",
+     "src": "EV-0591"
+    }
+   ],
+   "videos": [],
+   "search_en": "AMR commissioning site readiness MiR250 Pudu SwiftBot",
+   "evidence": [
+    "EV-0591",
+    "EV-0626",
+    "EV-0629",
+    "EV-0630",
+    "EV-0635",
+    "EV-0636",
+    "EV-0637",
+    "EV-0638",
+    "EV-0639",
+    "EV-0640",
+    "EV-0641",
+    "EV-1972",
+    "EV-1973",
+    "EV-1974",
+    "EV-1977",
+    "EV-1980",
+    "EV-2007",
+    "EV-1958"
+   ],
+   "flags": [
+    "EV-0635 열리지 않음: Ateago 충전기 사양은 검색 요약"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-O01",
+   "class": "O 캐리어 순환(무인 이동·교환·회수)",
+   "name": "캐리어 종류·규격",
+   "name_en": "carrier types and robot coupling standards",
+   "what": "사람 없이 옮길 토트·카트·롤테이너·선반과 로봇 결합부를 정하는 규격",
+   "looks": "바퀴 달린 병원 카트·카고대차·롤테이너, 규격 토트·트레이, 카트 밑 결합판·지그",
+   "how": "로봇이 카트 밑으로 잠입해 들거나 지그·훅으로 견인하거나 규격 토트를 집어 옮김",
+   "flow": [
+    "운반",
+    "보관",
+    "반송·회수"
+   ],
+   "scale": "기존 카트 하부 개조(TransCar)·대차에 지그 부착(Begin⁺ JIG)으로 로봇과 맞춤(EV-1313, EV-1278)",
+   "size": "T3 카트 최대 44×32인치·T3XL 56×32인치(EV-0630, EV-1322); 병원 AGVS 카트 보통 폭 36인치·적재 시 1,000lb 초과(EV-1295)",
+   "capacity": "T3 750lbs·T3XL 1,000lbs(EV-0624), TransCar 최대 500kg(EV-1313), Skypod 시간당 최대 600토트(공급사, EV-1315)",
+   "price": "자료 없음",
+   "price_type": "자료 없음",
+   "hospital": "양산부산대병원 운반 단위를 규격 트레이로 일원화(CA-283), Mercy Hospital Jefferson TUG 6대 약 5년 운영(EV-1173), 쇼난카마쿠라 MiR100 약제 카트 견인 실증(EV-1081)",
+   "other": "물류센터 카고차 잠입·견인 AGV 6대(CA-276), 농기계 공장 대차 훅 자동 연결(CA-285), 롤테이너 U형·L형·보냉·선반형(EV-1316)",
+   "korea": "양산부산대병원 Skypod 트레이 일원화(CJ올리브네트웍스 구축, EV-1315), 롤테이너 종류 정리(삼성SDS 용어집, EV-1316)",
+   "cases": {
+    "hospital": 1,
+    "other": 2,
+    "examples": [
+     "CA-283",
+     "CA-276",
+     "CA-285"
+    ]
+   },
+   "watch": "공급사마다 대차·훅 구멍 형상이 달라 연결에 숙련 필요(EV-1320); 4륜 모두 회전 캐스터면 견인 시 코너를 자르고 흔들림(EV-1277); 리프트형은 로봇마다 전용 카트 필요 서술(EV-1328)",
+   "variants": [
+    {
+     "name": "규격 토트·트레이",
+     "name_en": "standard totes and trays",
+     "what": "물품 용기를 규격 토트·트레이로 통일해 로봇이 집어 옮김",
+     "looks": "플라스틱 토트·트레이, 최대 600×400mm·30kg급",
+     "examples": [
+      "Skypod(Exotec)",
+      "HAIPICK(Hai Robotics)"
+     ],
+     "search_en": "standard tote tray robotic storage"
+    },
+    {
+     "name": "병원 운반 카트",
+     "name_en": "hospital transport carts",
+     "what": "급식·린넨·주사약·폐기물 카트를 하부 개조·리프트로 운반",
+     "looks": "바퀴 달린 밀폐·개방 카트, 하부 결합부",
+     "examples": [
+      "TUG T3(Aethon)",
+      "TransCar(OTSAW)",
+      "HOSPI Trail(Panasonic)"
+     ],
+     "search_en": "hospital cart AGV TransCar linen meal cart"
+    },
+    {
+     "name": "카고대차·롤테이너",
+     "name_en": "roll cages and cargo carts",
+     "what": "철망 대차에 지그·부착구를 달아 로봇이 연결·견인",
+     "looks": "철망 카고대차·롤테이너(폭 850mm 등)",
+     "examples": [
+      "Begin⁺ JIG for T300(소프트뱅크로보틱스·모노리스)",
+      "카고차 견인 AGV(SHARP)",
+      "견인 기능 AMR(로봇뱅크)"
+     ],
+     "search_en": "roll cage cart AMR towing jig"
+    },
+    {
+     "name": "기존 선반 자동 도킹",
+     "name_en": "existing shelf docking",
+     "what": "전용 대차 없이 기존 카고차·선반에 로봇이 자동 도킹",
+     "looks": "저상·소형 로봇이 선반 밑에 도킹",
+     "examples": [
+      "Noruno Atlas(일본AI센터HD)"
+     ],
+     "search_en": "low profile AMR docking existing shelf cart"
+    },
+    {
+     "name": "수동 견인 히치",
+     "name_en": "manual tug hitches",
+     "what": "수동 전동 견인기가 핀·자동 래칭·록토우 히치로 트롤리 연결",
+     "looks": "견인기 후부 히치, 고정 바퀴 스케이트 부속",
+     "examples": [
+      "견인기·히치(Electrodrive)"
+     ],
+     "search_en": "electric tug hitch hospital trolley"
+    }
+   ],
+   "products": [
+    {
+     "name": "TUG T3",
+     "maker": "Aethon",
+     "country": "US",
+     "field": "병원",
+     "url": "https://aethon.com/t3/",
+     "url_note": "",
+     "src": "EV-0624"
+    },
+    {
+     "name": "TransCar",
+     "maker": "OTSAW",
+     "country": "SG",
+     "field": "병원",
+     "url": "https://www.otsaw.com/transcar",
+     "url_note": "",
+     "src": "EV-1361"
+    },
+    {
+     "name": "HOSPI Trail",
+     "maker": "Panasonic",
+     "country": "JP",
+     "field": "병원",
+     "url": "https://monoist.itmedia.co.jp/mn/articles/2310/03/news008.html",
+     "url_note": "기사",
+     "src": "EV-1353"
+    },
+    {
+     "name": "Begin⁺ JIG for T300",
+     "maker": "소프트뱅크로보틱스·모노리스",
+     "country": "JP",
+     "field": "병원 밖",
+     "url": "https://www.logi-today.com/984188",
+     "url_note": "기사",
+     "src": "EV-1278"
+    },
+    {
+     "name": "AMR 견인 기능",
+     "maker": "로봇뱅크",
+     "country": "JP",
+     "field": "병원 밖",
+     "url": "https://www.lnews.jp/2025/10/r1016604.html",
+     "url_note": "기사",
+     "src": "EV-1279"
+    },
+    {
+     "name": "Noruno Atlas(시제품)",
+     "maker": "일본AI센터홀딩스",
+     "country": "JP",
+     "field": "병원 밖",
+     "url": "https://www.lnews.jp/2026/10/s1019602.html",
+     "url_note": "기사",
+     "src": "EV-1280"
+    },
+    {
+     "name": "카고차 잠입·견인 AGV",
+     "maker": "SHARP",
+     "country": "JP",
+     "field": "병원 밖",
+     "url": "https://cgi.jp.sharp/business/case/agv/pdf/agv_detail_3.pdf",
+     "url_note": "도입 사례 PDF",
+     "src": "EV-1281"
+    },
+    {
+     "name": "Skypod",
+     "maker": "Exotec",
+     "country": "FR",
+     "field": "공통",
+     "url": "https://www.exotec.com/industries/healthcare/",
+     "url_note": "",
+     "src": "EV-1456"
+    },
+    {
+     "name": "전동 견인기·히치",
+     "maker": "Electrodrive",
+     "country": "자료 없음",
+     "field": "공통",
+     "url": "https://cdn.shopify.com/s/files/1/0978/0498/files/Choosing_the_right_Tug_or_Mover.pdf",
+     "url_note": "안내서 PDF",
+     "src": "EV-1277"
+    }
+   ],
+   "videos": [],
+   "search_en": "hospital cart robot coupling roll cage tote standard AGV",
+   "evidence": [
+    "EV-1274",
+    "EV-1275",
+    "EV-1277",
+    "EV-1278",
+    "EV-1279",
+    "EV-1280",
+    "EV-1281",
+    "EV-1295",
+    "EV-1313",
+    "EV-1314",
+    "EV-1315",
+    "EV-1316",
+    "EV-1320",
+    "EV-0624",
+    "EV-0630",
+    "EV-1322",
+    "EV-1328",
+    "EV-1356",
+    "EV-1456",
+    "EV-1361",
+    "EV-1173",
+    "EV-1081",
+    "EV-0075",
+    "EV-1353"
+   ],
+   "flags": [
+    "EV-1275 페이지 바뀜·삭제: TUG 2.5·T3 1,000lb·T3XL 1,400lb 대신 현행 T3 페이지 값(T3 750lbs·T3XL 1,000lbs) 사용",
+    "EV-1274 제3자 목록 수치(T3 653kg·T3XL 635kg)는 공식 값과 달라 미사용",
+    "EV-0075 열리지 않음: TransCar 브로슈어(50개 이상 병원 700대 이상)는 검색 요약이라 미사용",
+    "EV-1314 열리지 않음: HOSPI Trail은 기사(EV-1353)로 확인"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-O02",
+   "class": "O 캐리어 순환(무인 이동·교환·회수)",
+   "name": "자동 적재·하역",
+   "name_en": "automatic loading and unloading of carriers",
+   "what": "이동체가 사람 없이 카트·선반·토트를 싣고 내리는 방식(리프트·견인·포크 등)",
+   "looks": "카트 밑 리프트 상판, 견인 후크·팔, 후방 포크, 롤러 상판, ACR 텔레스코픽 포크",
+   "how": "캐리어 식별→정렬·정밀 정지→리프트·래치·롤러·포크 동작→결합 확인→출발, 도착 후 역순",
+   "flow": [
+    "인계·도킹",
+    "운반"
+   ],
+   "scale": "로봇 1대+상부 기구, 캐리어 규격 통일 필요(EV-1328, EV-1331)",
+   "size": "T3XL 카트 56×32인치(EV-1322), Geek+ 선반 최대 880×880mm·본체 높이 275mm(EV-1330), 병원 트롤리 지상고 15~36cm(EV-1329)",
+   "capacity": "리프트 T3XL 1,000lbs·TransCar 500kg·Shelf Lift 500/1,250kg, 견인 MiR250 Hook 500kg, ACR 토트 30kg×5~8개(EV-1322, EV-1361, EV-1359, EV-1323, EV-1356)",
+   "price": "TUG 구매 $100,000·RaaS 월 $3,500(제3자, EV-0386), MiR250 Hook $42,000(제3자, EV-1357), MiR Care 플랜 $4,499(EV-1358)",
+   "price_type": "혼합",
+   "hospital": "Changi 트롤리 로봇 3종·승강기 1대 탑승 제한(CA-287), 멸균품 10개 정차 지점(CA-288), 카트형 물품장 병동 이송(CA-290), 약제 카트 견인 업무 13분 증가(EV-1082)",
+   "other": "Florisa 중량 카트 Shelf Lift(CA-301), 물류센터 카고차 잠입 견인(CA-276), ACR 선반↔작업대 토트 이송(EV-1356)",
+   "korea": "삼성창원병원 카트형 물품장(EV-1332, EV-0782), 베어로보틱스 카티 600 리프트형·카티 100 컨베이어형(EV-0587), LG유플러스 택배함→로봇 적재 특허(EV-1341)",
+   "cases": {
+    "hospital": 3,
+    "other": 2,
+    "examples": [
+     "CA-288",
+     "CA-290",
+     "CA-301"
+    ]
+   },
+   "watch": "리프트형은 로봇마다 전용 카트 필요(EV-1328) vs 기존 트롤리 그대로(EV-1361) 서술 엇갈림; 견인 저속으로 업무 13분 증가(EV-1082); 급식 로봇 소음 65dB 초과(EV-1329)",
+   "variants": [
+    {
+     "name": "상부 리프트형",
+     "name_en": "under-ride lift",
+     "what": "카트·선반 밑으로 들어가 들어 올려 운반",
+     "looks": "로봇 상판 리프트, 카트 하부 공간 필요",
+     "examples": [
+      "TUG T3·T3XL(Aethon)",
+      "TransCar(OTSAW)",
+      "P800R(Geek+)",
+      "MiR Shelf Lift(MiR)",
+      "카티 600(베어로보틱스)"
+     ],
+     "search_en": "AMR lift cart under-ride"
+    },
+    {
+     "name": "견인 결합형",
+     "name_en": "tow coupling",
+     "what": "후크·팔·결합판 래치로 카트를 잡고 끌기",
+     "looks": "로봇 후부 후크·그립 팔·결합판",
+     "examples": [
+      "MiR250 Hook(MiR)",
+      "LD Cart Transporter(OMRON)",
+      "AGV 자동 후크(SHARP)",
+      "RETAINER(四恩システム)"
+     ],
+     "search_en": "MiR250 Hook cart towing"
+    },
+    {
+     "name": "포크형",
+     "name_en": "fork loading",
+     "what": "지상고 낮은 짐을 갈퀴(포크)로 들어 올림",
+     "looks": "로봇 후방 단일 캔틸레버 포크",
+     "examples": [
+      "WaspL(SUTD 연구)",
+      "PS1 Pallet Fork(KK-tech)"
+     ],
+     "search_en": "hospital robot fork trolley WaspL"
+    },
+    {
+     "name": "컨베이어 탑형",
+     "name_en": "conveyor top",
+     "what": "로봇 상판 롤러·벨트로 고정 설비와 화물을 주고받음",
+     "looks": "롤러 상판, 높이 맞춘 고정 컨베이어",
+     "examples": [
+      "TR600·TR700 롤러(ROEQ, OMRON MD용)",
+      "카티 100 컨베이어형(베어로보틱스)"
+     ],
+     "search_en": "AMR roller conveyor top module"
+    },
+    {
+     "name": "셔틀 암(텔레스코픽 포크)형",
+     "name_en": "telescopic fork shuttle",
+     "what": "선반에서 토트를 꺼내 몸체 선반에 여러 개 싣고 감",
+     "looks": "랙 높이 로봇, 텔레스코픽 포크·몸체 선반",
+     "examples": [
+      "HAIPICK(Hai Robotics)"
+     ],
+     "search_en": "HAIPICK telescopic fork tote"
+    },
+    {
+     "name": "고정 설비 투입형",
+     "name_en": "fixed station feeding",
+     "what": "택배함이 컨베이어·간이 승강기로 로봇에 물품을 실음",
+     "looks": "택배함 내부 컨베이어·배출구",
+     "examples": [
+      "단지 내 로봇 배송 특허 KR102577423B1(LG유플러스)"
+     ],
+     "search_en": "parcel locker robot loading conveyor"
+    }
+   ],
+   "products": [
+    {
+     "name": "TUG T3XL",
+     "maker": "Aethon",
+     "country": "US",
+     "field": "병원",
+     "url": "https://cdn.aethon.com/wp-content/uploads/2026/11/Aethon_SpecSheet_T3XL-1.pdf",
+     "url_note": "사양서",
+     "src": "EV-1322"
+    },
+    {
+     "name": "TransCar",
+     "maker": "OTSAW",
+     "country": "SG",
+     "field": "병원",
+     "url": "https://www.otsaw.com/transcar",
+     "url_note": "",
+     "src": "EV-1361"
+    },
+    {
+     "name": "MiR Shelf Lift",
+     "maker": "Mobile Industrial Robots",
+     "country": "DK",
+     "field": "병원 밖",
+     "url": "https://mobile-industrial-robots.com/products/applications/mir-shelf-lift-600",
+     "url_note": "",
+     "src": "EV-1359"
+    },
+    {
+     "name": "MiR250 Hook",
+     "maker": "Mobile Industrial Robots",
+     "country": "DK",
+     "field": "공통",
+     "url": "https://mobile-industrial-robots.com/products/applications/mir250-hook",
+     "url_note": "",
+     "src": "EV-1323"
+    },
+    {
+     "name": "LD Cart Transporter",
+     "maker": "OMRON",
+     "country": "JP",
+     "field": "병원 밖",
+     "url": "https://assets.omron.com/m/65b76dca5a05032a/original/LD-Cart-Transporter-User-s-Guide.pdf",
+     "url_note": "사용자 가이드",
+     "src": "EV-1326"
+    },
+    {
+     "name": "AGV 표준 타입 자동 후크",
+     "maker": "SHARP",
+     "country": "JP",
+     "field": "병원 밖",
+     "url": "https://jp.sharp/business/agv/products/standard/",
+     "url_note": "",
+     "src": "EV-1336"
+    },
+    {
+     "name": "HAIPICK",
+     "maker": "Hai Robotics",
+     "country": "CN",
+     "field": "공통",
+     "url": "https://www.cisco-eagle.com/uploads/Savoye/HAIPICK-Brochure.pdf",
+     "url_note": "재판매사 게시 브로슈어",
+     "src": "EV-1356"
+    },
+    {
+     "name": "카티 600·카티 100",
+     "maker": "베어로보틱스",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://www.hellot.net/news/article.html?no=115034",
+     "url_note": "기사",
+     "src": "EV-0587"
+    },
+    {
+     "name": "P800R(P 시리즈)",
+     "maker": "Geek+",
+     "country": "CN",
+     "field": "병원 밖",
+     "url": "https://www.geekplus.com/technology-detail-page/p-series",
+     "url_note": "",
+     "src": "EV-1330"
+    },
+    {
+     "name": "WaspL(연구 시제품)",
+     "maker": "SUTD",
+     "country": "SG",
+     "field": "병원",
+     "url": "https://arxiv.org/pdf/2107.03002",
+     "url_note": "논문",
+     "src": "EV-1328"
+    }
+   ],
+   "videos": [],
+   "search_en": "AMR automatic cart pickup lift tow hook hospital",
+   "evidence": [
+    "EV-1322",
+    "EV-1323",
+    "EV-1324",
+    "EV-1326",
+    "EV-1328",
+    "EV-1329",
+    "EV-1330",
+    "EV-1331",
+    "EV-1332",
+    "EV-1333",
+    "EV-1334",
+    "EV-1335",
+    "EV-1336",
+    "EV-1341",
+    "EV-1353",
+    "EV-1356",
+    "EV-1357",
+    "EV-1358",
+    "EV-1359",
+    "EV-1360",
+    "EV-1361",
+    "EV-0624",
+    "EV-0630",
+    "EV-0586",
+    "EV-0587",
+    "EV-1081",
+    "EV-1082",
+    "EV-1313",
+    "EV-1396",
+    "EV-0089",
+    "EV-0386",
+    "EV-0782"
+   ],
+   "flags": [
+    "EV-1333·EV-1334 페이지 바뀜·삭제: 덴마크 병원 MiR 사례는 검색 요약",
+    "EV-0089 원문에 없음: 카트형 물품장·빈 카트 회수는 EV-0782로 확인",
+    "EV-1330 개요(1,200kg·4.5m/s)와 사양표(600kg·2m/s)가 다름, 사양표 값 사용",
+    "EV-0386 제3자 사이트 가격은 같은 사이트 다른 글($120,000~160,000)과 다름"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-O03",
+   "class": "O 캐리어 순환(무인 이동·교환·회수)",
+   "name": "빈 캐리어 회수 루프",
+   "name_en": "empty carrier return loop",
+   "what": "비운 토트·트레이·카트를 모아 채움·세척 지점으로 되돌리는 회수 순환",
+   "looks": "회수 컨베이어·빈 카트 주차 칸, 카트 세척기, 오염 전용 승강기, 회수 운반 로봇",
+   "how": "비운 캐리어를 지정 위치에 두고 요청→로봇·컨베이어가 세척·채움 지점으로 반송→재투입",
+   "flow": [
+    "반송·회수",
+    "위생·환경",
+    "운반"
+   ],
+   "scale": "Waytek AMR 3대·카트 32대(EV-1291), 아이신 AGV 31대(EV-1319), GMH 케이스 카트 AGV 순환(EV-1306)",
+   "size": "회수 경로에 카트 세척기·오염 전용 승강기 포함(EV-1306, EV-1308)",
+   "capacity": "Waytek 20분 주기, 처리량 최대 25% 증가·면적 13% 회수 주장(EV-1291); GMH 카트 세척기 3대·세척 지연 20분(EV-1306)",
+   "price": "자료 없음",
+   "price_type": "자료 없음",
+   "hospital": "GMH 수술 케이스 카트 AGV 순환(CA-281), 스위스 병동 빈 용기 회수(CA-286), 삼성창원병원 야간 카트 운반·빈 카트 회수(CA-290, EV-0782), 노르웨이 병원 빈 왜건 AGV·수동 반송(CA-303)",
+   "other": "Waytek 빈 카트 캐러셀 반송(CA-279), 아이신 빈 상자 회수 구역(CA-284), Walmart 빈 토트 균형·버퍼 특허(EV-1292)",
+   "korea": "삼성창원병원 치료재료 카트 병동 운반·빈 카트 회수(EV-0782)",
+   "cases": {
+    "hospital": 4,
+    "other": 2,
+    "examples": [
+     "CA-281",
+     "CA-290",
+     "CA-279"
+    ]
+   },
+   "watch": "AGV·카트만 늘리면 승강기 대기·추월 불가로 정체, 오염 카트가 갇혀 깨끗한 기구 부족·세척기 유휴(EV-1307); 세척기 고장 시 손 세척(EV-1309)",
+   "variants": [
+    {
+     "name": "컨베이어 회수 루프",
+     "name_en": "conveyor tote return",
+     "what": "비운 토트를 회수 컨베이어로 채움 구역에 되돌리고 센서로 균형",
+     "looks": "회수 컨베이어·버퍼, 구역별 센서",
+     "examples": [
+      "빈 토트 회수·균형 특허 US11254513B2(Walmart Apollo)"
+     ],
+     "search_en": "empty tote return conveyor buffer"
+    },
+    {
+     "name": "AMR·AGV 빈 카트 회수",
+     "name_en": "robot empty cart return",
+     "what": "로봇이 빈 카트·오염 카트를 집어 세척·보관 지점으로 반송",
+     "looks": "카트 결합 AMR·AGV, 카트 주차 칸",
+     "examples": [
+      "CartConnect100(Zebra)",
+      "케이스 카트 AGV(FMC Technologies)",
+      "Carrello(Aethon)"
+     ],
+     "search_en": "AMR empty cart return hospital case cart AGV"
+    },
+    {
+     "name": "빈 토트 공급·회수 AMR",
+     "name_en": "empty tote supply robot",
+     "what": "로봇이 빈 토트를 피킹 선반에 놓고 다 차면 회수",
+     "looks": "토트 운반 AMR, 선반 맨 아래 칸",
+     "examples": [
+      "NextShift 로봇(NextShift Robotics)"
+     ],
+     "search_en": "NextShift robotics empty tote"
+    }
+   ],
+   "products": [
+    {
+     "name": "CartConnect100·FetchCart",
+     "maker": "Zebra Technologies",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://www.robotics247.com/article/waytek_gains_throughput_space_using_zebra_mobile_robots/news",
+     "url_note": "기사",
+     "src": "EV-1291"
+    },
+    {
+     "name": "케이스 카트 AGV",
+     "maker": "FMC Technologies",
+     "country": "US",
+     "field": "병원",
+     "url": "https://arxiv.org/pdf/2006.10031",
+     "url_note": "논문",
+     "src": "EV-1306"
+    },
+    {
+     "name": "빈 토트 회수·균형 특허 US11254513B2",
+     "maker": "Walmart Apollo",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://patents.google.com/patent/US11254513B2/en",
+     "url_note": "특허",
+     "src": "EV-1292"
+    },
+    {
+     "name": "토트 운반 피킹 AMR",
+     "maker": "NextShift Robotics",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://logisticsviewpoints.com/2018/09/10/nextshift-robotics-an-autonomous-mobile-robot-that-optimizes-the-picking-process",
+     "url_note": "기사",
+     "src": "EV-1293"
+    },
+    {
+     "name": "지능 로봇+AGV 부품 공급 시스템",
+     "maker": "Mujin",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://monoist.itmedia.co.jp/mn/articles/2212/15/news076.html",
+     "url_note": "기사",
+     "src": "EV-1319"
+    },
+    {
+     "name": "의료기관 캐비닛 공급·용기 회수",
+     "maker": "Die Post",
+     "country": "CH",
+     "field": "병원",
+     "url": "https://www.post.ch/de/geschaeftsloesungen/gesundheitslogistik/schrankversorgung-im-gesundheitswesen",
+     "url_note": "",
+     "src": "EV-1312"
+    },
+    {
+     "name": "Carrello",
+     "maker": "Aethon",
+     "country": "US",
+     "field": "병원",
+     "url": "https://aethon.com/carrello/",
+     "url_note": "",
+     "src": "EV-1396"
+    },
+    {
+     "name": "Digit AMR 적재·하역",
+     "maker": "Agility Robotics",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://agilityrobotics.com/solutions/amr-load-unload",
+     "url_note": "원문 대조 페이지 바뀜·삭제, 입력에 다른 주소 없음",
+     "src": "EV-1294"
+    }
+   ],
+   "videos": [
+    {
+     "title": "토트 하나 옮기는 데 꼭 두 발이 필요할까? Agility Digit의 GXO 물류센터 투입",
+     "url": "https://www.youtube.com/watch?v=oE99NhaSk84",
+     "src": "EV-1760"
+    }
+   ],
+   "search_en": "empty cart return loop Zebra CartConnect hospital case cart AGV",
+   "evidence": [
+    "EV-1276",
+    "EV-1291",
+    "EV-1292",
+    "EV-1293",
+    "EV-1294",
+    "EV-1306",
+    "EV-1307",
+    "EV-1308",
+    "EV-1309",
+    "EV-1312",
+    "EV-1319",
+    "EV-1374",
+    "EV-1375",
+    "EV-1396",
+    "EV-0089",
+    "EV-0782",
+    "EV-1760"
+   ],
+   "flags": [
+    "EV-1276 페이지 바뀜·삭제: 현행 Healthcare 페이지는 '덤프(tipper) 시스템용 카트와 호환'만, 직원 없이 비운다는 표현 없음",
+    "EV-1294 페이지 바뀜·삭제: Agility 빈 토트 보충은 검색 요약",
+    "EV-0089 원문에 없음: 빈 카트 회수는 EV-0782로 확인",
+    "EV-1760 영상 원문 열리지 않음(검색 결과 기준)"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-O04",
+   "class": "O 캐리어 순환(무인 이동·교환·회수)",
+   "name": "만차·공차 교환",
+   "name_en": "full-for-empty carrier exchange",
+   "what": "가득 찬 캐리어를 두고 빈 캐리어를 가져가는 한 번의 교환으로 보충하는 운영",
+   "looks": "같은 카트 2벌(교환 카트), 라인 옆 스테이징 카트 자리, 앞뒤 두 칸 투빈 선반",
+   "how": "빈 상태를 화면·버튼·태그로 알림→로봇·운반원이 가득 찬 카트를 놓고 빈 카트를 회수",
+   "flow": [
+    "반송·회수",
+    "출고·불출",
+    "보관"
+   ],
+   "scale": "교환 카트는 같은 카트가 2벌 필요, 재고 수량 2배로 평가(EV-1273)",
+   "size": "OTTO 100 최대 150kg, 스테이징 카트 4종, 공간이 좁으면 앞뒤 배치(EV-1296)",
+   "capacity": "Cardinal EZ-Cart 재보충 인건비 35~40% 절감 주장(EV-1311)",
+   "price": "자료 없음",
+   "price_type": "자료 없음",
+   "hospital": "GMH 케이스 카트 채움·오염 카트 교체 순환(CA-281), 삼성창원병원 카트형 물품장·빈 카트 회수(CA-290, EV-0782), 병원 투빈 칸반 보충(EV-0139, EV-0141)",
+   "other": "우편주문 약국 이동 카트째 배송·빈 빈·카트 회수(CA-282), 공장 라인 옆 가득/빔 카트 교환(EV-1296)",
+   "korea": "삼성창원병원 카트형 물품장·빈 카트 회수(EV-0782)",
+   "cases": {
+    "hospital": 2,
+    "other": 1,
+    "examples": [
+     "CA-290",
+     "CA-282",
+     "CA-281"
+    ]
+   },
+   "watch": "교환 카트는 재고 수량을 2배로 잡아야 함(EV-1273); 투빈 칸반은 저가·고사용 소모품용(EV-0141)",
+   "variants": [
+    {
+     "name": "교환 카트",
+     "name_en": "exchange cart",
+     "what": "같은 카트 2벌을 번갈아 채워 통째로 맞바꿈",
+     "looks": "동일 보관 카트 2벌",
+     "examples": [
+      "교환 카트(Infor Supply Management)",
+      "EZ-Cart(Cardinal Health)"
+     ],
+     "search_en": "hospital exchange cart supply"
+    },
+    {
+     "name": "스테이징 카트 교환",
+     "name_en": "staging cart swap",
+     "what": "AMR이 라인 옆 빈 카트를 가득 찬 카트로 교체",
+     "looks": "평판·선반형 스테이징 카트, 라인 옆 자리",
+     "examples": [
+      "OTTO 100+스테이징 카트(OTTO Motors)"
+     ],
+     "search_en": "OTTO staging cart AMR swap"
+    },
+    {
+     "name": "투빈 칸반",
+     "name_en": "two-bin kanban",
+     "what": "앞 칸이 비면 뒤 칸을 쓰고 빈 칸 신호로 보충",
+     "looks": "선반 앞뒤 두 칸 빈, RFID·바코드 보충 보드",
+     "examples": [
+      "useIT Two-Bin Kanban(Tecsys)",
+      "2-bin Kanban(Owens & Minor)"
+     ],
+     "search_en": "two bin kanban hospital RFID"
+    }
+   ],
+   "products": [
+    {
+     "name": "OTTO 100+스테이징 카트",
+     "maker": "OTTO Motors",
+     "country": "CA",
+     "field": "병원 밖",
+     "url": "https://ottomotors.com/blog/otto-staging-cart-unlocks-automotive-productivity/",
+     "url_note": "블로그",
+     "src": "EV-1296"
+    },
+    {
+     "name": "OTTO Fleet Manager",
+     "maker": "OTTO Motors",
+     "country": "CA",
+     "field": "병원 밖",
+     "url": "https://ottomotors.com/blog/boosting-amr-productivity-with-centralized-integrations/",
+     "url_note": "블로그",
+     "src": "EV-0953"
+    },
+    {
+     "name": "교환 카트·par 위치 관리(Supply Management)",
+     "maker": "Infor",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://docs.infor.com/ifsm/2022.x/en-us/ifsmolh/ifsmrequg/cmo1450797959247.html",
+     "url_note": "원문 대조 페이지 바뀜·삭제, 입력에 다른 주소 없음",
+     "src": "EV-1273"
+    },
+    {
+     "name": "EZ-Cart",
+     "maker": "Cardinal Health",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://www.pharmaceuticalcommerce.com/view/cardinal-health-tailors-pharma-deliveries-to-high-volume-mail-order-pharmacies",
+     "url_note": "기사",
+     "src": "EV-1311"
+    },
+    {
+     "name": "Carrello",
+     "maker": "Aethon",
+     "country": "US",
+     "field": "병원",
+     "url": "https://aethon.com/carrello/",
+     "url_note": "",
+     "src": "EV-1396"
+    },
+    {
+     "name": "useIT Two-Bin Kanban",
+     "maker": "Tecsys",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://infohub.tecsys.com/hubfs/Brochures/TECSYS-useIT-Two-Bin-Kanban-Brochure.pdf",
+     "url_note": "브로셔",
+     "src": "EV-0139"
+    },
+    {
+     "name": "AMR 라인 운영(빈 팔레트 공급)",
+     "maker": "ABB Robotics",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://www.abb.com/global/en/areas/robotics/applications/amr-applications/material-handling",
+     "url_note": "원문 대조 열리지 않음, 입력에 다른 주소 없음",
+     "src": "EV-1310"
+    },
+    {
+     "name": "자동 공급 카트 특허 US6876902B2",
+     "maker": "개인 발명자(Nikolich)",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://patents.google.com/patent/US6876902B2/en",
+     "url_note": "특허",
+     "src": "EV-1321"
+    }
+   ],
+   "videos": [],
+   "search_en": "full empty cart exchange AMR staging cart hospital supply exchange cart",
+   "evidence": [
+    "EV-1273",
+    "EV-1296",
+    "EV-1310",
+    "EV-1311",
+    "EV-1321",
+    "EV-1306",
+    "EV-1396",
+    "EV-0089",
+    "EV-0139",
+    "EV-0141",
+    "EV-0953",
+    "EV-0782"
+   ],
+   "flags": [
+    "EV-1273 페이지 바뀜·삭제: 교환 카트 정의는 검색 요약",
+    "EV-1310 열리지 않음: ABB 빈 팔레트 공급은 검색 요약",
+    "EV-0139 일부 다름: smartpanel로 태그를 옮긴다는 표현 없음, 빈 빈·라벨 홀더를 보충 보드·구역에 두고 RFID·바코드로 수요 포착",
+    "EV-0141 일부 다름: par 카트 대체 표현 없음",
+    "EV-0089 원문에 없음: EV-0782로 확인",
+    "US6876902B2는 카트 통째 교환을 기술하지 않음(EV-1321)"
+   ],
+   "data_level": "보통"
+  },
+  {
+   "id": "TE-O05",
+   "class": "O 캐리어 순환(무인 이동·교환·회수)",
+   "name": "순회 운반(밀크런)",
+   "name_en": "milk-run route transport",
+   "what": "정해진 경로·시간에 여러 정거장을 돌며 가득 찬 것을 내리고 빈 것을 거두는 운반",
+   "looks": "여러 대차를 연결한 견인 트레인 또는 AMR, 정거장 표시, 운행 시간표",
+   "how": "정해진 순회 경로를 주기마다 돌며 정거장에서 내리고 빈 용기를 회수, 수시 요청도 처리",
+   "flow": [
+    "운반",
+    "반송·회수"
+   ],
+   "scale": "Sengkang MiR250 37대(CA-277), OTTO 100 3대·카트 40대·조립 라인 4개(CA-280)",
+   "size": "클로봇 로봇 최대 3톤·대차 5대 견인·경사 10°(EV-1289)",
+   "capacity": "순회 주기 대부분 20~60분, 30분 시작 권고(블로그, EV-1284); Mercy TUG 6대 연 5,500마일(EV-1173)",
+   "price": "자료 없음",
+   "price_type": "자료 없음",
+   "hospital": "Sengkang 정시 식사·투약·CSSU 왕복(CA-277), 병원 로봇 정기+수시 운반(EV-1288), Mercy 약제 TUG 1회 순회 1시간 이상·정차마다 최대 10분 대기(EV-1173)",
+   "other": "자동차·항공 공장 EZTow 밀크런(EV-1282), 배터리팩 공장 다중대차 견인(CA-278), 키팅→조립 라인 공급(CA-280)",
+   "korea": "클로봇 다중대차 견인형 자율주행 물류로봇 실증(EV-1289)",
+   "cases": {
+    "hospital": 1,
+    "other": 2,
+    "examples": [
+     "CA-277",
+     "CA-278",
+     "CA-280"
+    ]
+   },
+   "watch": "도로·교차로 혼잡·추월 공간·공급 지점당 열차 수가 성능 좌우(EV-1283); 운전자 임의 경로로 편차(EV-1285); 회전 캐스터 트롤리 견인 추종 문제(EV-1277)",
+   "variants": [
+    {
+     "name": "자율 견인 트레인",
+     "name_en": "autonomous tugger train",
+     "what": "자율 견인차가 여러 대차를 끌고 정거장을 순회",
+     "looks": "견인차+대차 여러 대, 자동 연결",
+     "examples": [
+      "EZTow(EasyMile)",
+      "다중대차 견인 로봇(클로봇)"
+     ],
+     "search_en": "autonomous tugger train milk run"
+    },
+    {
+     "name": "AMR 정시 순회",
+     "name_en": "scheduled AMR rounds",
+     "what": "AMR이 정해진 시간표로 병동·라인을 순회",
+     "looks": "카트 운반 AMR, 정차 지점",
+     "examples": [
+      "MiR250(MiR)",
+      "TUG(Aethon)",
+      "OTTO 100(OTTO Motors)"
+     ],
+     "search_en": "hospital robot scheduled delivery rounds"
+    }
+   ],
+   "products": [
+    {
+     "name": "EZTow",
+     "maker": "EasyMile",
+     "country": "자료 없음",
+     "field": "병원 밖",
+     "url": "https://easymile.com/en/use-cases/milk_run",
+     "url_note": "",
+     "src": "EV-1282"
+    },
+    {
+     "name": "다중대차 견인형 자율주행 물류로봇",
+     "maker": "클로봇",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://kidd.co.kr/news/247979",
+     "url_note": "기사",
+     "src": "EV-1289"
+    },
+    {
+     "name": "MiR250(Sengkang 배치)",
+     "maker": "Mobile Industrial Robots",
+     "country": "DK",
+     "field": "병원",
+     "url": "https://mobile-industrial-robots.com/cases/sengkang-general-hospital",
+     "url_note": "",
+     "src": "EV-1286"
+    },
+    {
+     "name": "OTTO 100",
+     "maker": "OTTO Motors",
+     "country": "CA",
+     "field": "병원 밖",
+     "url": "https://www.automate.org/robotics/news/otto-adds-vda-5050-certifications-to-support-mixed-fleet-deployments-otto-motors",
+     "url_note": "기사",
+     "src": "P-811"
+    },
+    {
+     "name": "TUG",
+     "maker": "Aethon",
+     "country": "US",
+     "field": "병원",
+     "url": "https://aethon.com/t3/",
+     "url_note": "",
+     "src": "EV-0624"
+    },
+    {
+     "name": "전동 견인기",
+     "maker": "Electrodrive",
+     "country": "자료 없음",
+     "field": "공통",
+     "url": "https://cdn.shopify.com/s/files/1/0978/0498/files/Choosing_the_right_Tug_or_Mover.pdf",
+     "url_note": "안내서 PDF",
+     "src": "EV-1277"
+    },
+    {
+     "name": "HelpMate",
+     "maker": "Danbury Hospital 사용(제조사 자료 없음)",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.reliasmedia.com/articles/39102-automatic-couriers-revolutionize-material-transport-at-u-s-hospitals",
+     "url_note": "원문 대조 열리지 않음, 입력에 다른 주소 없음",
+     "src": "EV-1287"
+    },
+    {
+     "name": "병원용 운반 로봇",
+     "maker": "Fraunhofer IPA",
+     "country": "DE",
+     "field": "병원",
+     "url": "https://ipa.fraunhofer.de/en/press-media/press_releases/a-new-robot-for-the-healthcare.html",
+     "url_note": "보도자료",
+     "src": "EV-1288"
+    }
+   ],
+   "videos": [
+    {
+     "title": "Aethon TUG robots deliver medications in hospitals",
+     "url": "https://www.youtube.com/watch?v=v7dE9AGiKQo",
+     "src": "EV-1753"
+    },
+    {
+     "title": "Aethon's TUG System Robot Prescription Delivery",
+     "url": "https://www.youtube.com/watch?v=AFe6A18YTgw",
+     "src": "EV-1754"
+    }
+   ],
+   "search_en": "milk run tugger train hospital robot scheduled rounds",
+   "evidence": [
+    "EV-1282",
+    "EV-1283",
+    "EV-1284",
+    "EV-1285",
+    "EV-1286",
+    "EV-1287",
+    "EV-1288",
+    "EV-1289",
+    "EV-1290",
+    "EV-1277",
+    "EV-1173",
+    "EV-0624",
+    "EV-1753",
+    "EV-1754"
+   ],
+   "flags": [
+    "EV-1283·EV-1287·EV-1290 열리지 않음: 검색 요약",
+    "EV-1753·EV-1754 영상 원문 열리지 않음(검색 결과 기준)",
+    "병원에서 'milk run' 용어로 기술한 자료는 입력에 없음"
+   ],
+   "data_level": "보통"
+  },
+  {
+   "id": "TE-O06",
+   "class": "O 캐리어 순환(무인 이동·교환·회수)",
+   "name": "스테이징·대기열",
+   "name_en": "carrier staging and queuing areas",
+   "what": "출발·도착 지점에서 캐리어·로봇이 기다리는 구역과 대기열 관리",
+   "looks": "레일 달린 적재 플랫폼(detent), 스테이징 레인, 라인 옆 카트 자리, 보관·충전 홈룸",
+   "how": "캐리어를 대기 자리에 두고 요청→빈 자리·순서(FIFO)에 맞춰 로봇이 집고 놓음",
+   "flow": [
+    "인계·도킹",
+    "보관",
+    "운반"
+   ],
+   "scale": "출발·도착 지점마다 대기 자리, 용량이 차면 다음 단계가 멈춤(EV-1307)",
+   "size": "HCAI: 카트 폭 보통 36인치, 출구 문 개구 폭 절반 초과 점유 금지(EV-1295); VA: 장애물과 0.5m 이격(EV-0632)",
+   "capacity": "OTTO Fleet Manager FIFO 버퍼로 카트 교환 자동 지시(EV-1296)",
+   "price": "자료 없음",
+   "price_type": "자료 없음",
+   "hospital": "GMH 2층 detent가 차면 AGV가 승강기를 못 탐(CA-281, EV-1307), 칸반으로 하루 AGV 수 제한(CA-304); HCAI 출구 복도 주차·대기 금지, 홈룸 연기감지(EV-1295)",
+   "other": "공장 라인 옆 스테이징 카트(EV-1296), 출하 팔레트 스테이징 레인(EV-1298)",
+   "korea": "국내 자료 없음",
+   "cases": {
+    "hospital": 2,
+    "other": 0,
+    "examples": [
+     "CA-281",
+     "CA-304"
+    ]
+   },
+   "watch": "대기 구역 용량 부족이 승강기 대기·정체로 번짐(EV-1307); 레인이 모두 차도 로봇 위치 인식 확인 필요(EV-1298); 재시도 잦은 스테이션을 비켜 갈 수 없는 구간에 두지 말 것(EV-1297)",
+   "variants": [],
+   "products": [
+    {
+     "name": "OTTO 스테이징 카트·Fleet Manager",
+     "maker": "OTTO Motors",
+     "country": "CA",
+     "field": "병원 밖",
+     "url": "https://ottomotors.com/blog/otto-staging-cart-unlocks-automotive-productivity/",
+     "url_note": "블로그",
+     "src": "EV-1296"
+    },
+    {
+     "name": "케이스 카트 AGV(detent 적재 플랫폼)",
+     "maker": "FMC Technologies",
+     "country": "US",
+     "field": "병원",
+     "url": "https://arxiv.org/pdf/2006.10031",
+     "url_note": "논문",
+     "src": "EV-1306"
+    },
+    {
+     "name": "PIN 69 Automated Guided Vehicle Systems",
+     "maker": "California HCAI(옛 OSHPD)",
+     "country": "US",
+     "field": "병원",
+     "url": "https://hcai.ca.gov/document/pin-69_automated-guided-vehicle-systems-agvs-090320-a",
+     "url_note": "정책 고지",
+     "src": "EV-1295"
+    },
+    {
+     "name": "PG 18-10 AGV·AMR System Design Manual",
+     "maker": "U.S. Department of Veterans Affairs",
+     "country": "US",
+     "field": "병원",
+     "url": "https://cfm.va.gov/cfm/til/dManual/dmAT-AGV-AMR.pdf",
+     "url_note": "설계 지침",
+     "src": "EV-0632"
+    },
+    {
+     "name": "모바일 로봇 레이아웃 설계 규칙",
+     "maker": "CRB Group",
+     "country": "자료 없음",
+     "field": "공통",
+     "url": "https://www.crbgroup.com/?p=29185",
+     "url_note": "원문 대조 열리지 않음, 입력에 다른 주소 없음",
+     "src": "EV-1297"
+    }
+   ],
+   "videos": [],
+   "search_en": "AGV staging area detent queue OTTO staging cart",
+   "evidence": [
+    "EV-1295",
+    "EV-1296",
+    "EV-1297",
+    "EV-1298",
+    "EV-1307",
+    "EV-1306",
+    "EV-0615",
+    "EV-0632",
+    "EV-1376"
+   ],
+   "flags": [
+    "EV-1297·EV-1298 열리지 않음: 검색 요약(의견)",
+    "바닥 테이프·대기열 번호 표준 자료는 입력에 없음"
+   ],
+   "data_level": "보통"
+  },
+  {
+   "id": "TE-O07",
+   "class": "O 캐리어 순환(무인 이동·교환·회수)",
+   "name": "토트 핸들링 로봇(ACR)",
+   "name_en": "autonomous case-handling robot (ACR) for totes",
+   "what": "랙의 토트·케이스를 로봇이 여러 개 꺼내 작업대·로봇팔로 가져오고 되넣는 GTP",
+   "looks": "랙 높이 기둥형 로봇에 텔레스코픽 포크·몸체 선반, 또는 랙을 타고 오르는 로봇과 작업대",
+   "how": "로봇이 랙에서 토트를 꺼내 몸체에 싣고 작업대로 이동→피킹 후 토트를 보관 위치에 되넣음",
+   "flow": [
+    "보관",
+    "키팅·피킹",
+    "출고·불출"
+   ],
+   "scale": "파일럿 로봇 1~2대·랙·토트·작업대 1개(EV-1404); Skypod 200개 이상 고객 사이트(EV-0307)",
+   "size": "우한아동병원 183㎡·352위치, Zuellig 3,800㎡·선반 7,350mm, HAIPORT 2310×1420×3575mm(EV-1400, EV-1402, EV-1406)",
+   "capacity": "St. Luke's 최대 653토트/시간, 현대모비스 133토트/시간, Dr. Max 하루 20,000개 피킹, RS Hyper 작업대당 최대 800토트/시간(EV-1401, EV-1403, EV-1441, EV-1439)",
+   "price": "HAI 파일럿 총액 25만 달러 미만(EV-1404), A42T 대당 'From $60K'(출처 미표기, EV-1405), Brightpick 로봇당 월 $2,190·선불 대당 $1,000(최소 $70,000)·최소 3년(EV-0306, EV-1443)",
+   "price_type": "혼합",
+   "hospital": "우한아동병원 약제 창고 A42C 2대로 조제 로봇팔에 토트 공급(CA-315), St. Luke's 통합 서비스 센터 ACR 28대(CA-316), 양산부산대병원 Skypod(CA-283)",
+   "other": "Zuellig Pharma Korea 임상시험 물류(CA-317), 현대모비스 부품 창고(CA-318), Dr. Max 약국·병원 보충 물류 Autopicker(CA-319, CA-320)",
+   "korea": "Zuellig Pharma Korea CTS 센터 HaiPick A42T 4대(EV-1402), 현대모비스 부품 창고(EV-1403), 엑소텍 코리아 국내 소개(EV-1438), 양산부산대병원 Skypod(EV-1315)",
+   "cases": {
+    "hospital": 3,
+    "other": 4,
+    "examples": [
+     "CA-315",
+     "CA-316",
+     "CA-317"
+    ]
+   },
+   "watch": "Dr. Max 로봇 대수가 자료마다 다름(EV-1441, EV-1442); 병원 사례 다수가 병원 밖 통합 서비스 센터·유통 창고; 일본 창고 방화 셔터가 ACR 동선을 막음(EV-1406)",
+   "variants": [
+    {
+     "name": "텔레스코픽 포크 다중 토트형",
+     "name_en": "multi-tote telescopic ACR",
+     "what": "텔레스코픽 포크로 토트를 꺼내 몸체에 5~8개 싣고 이동",
+     "looks": "기둥형 차체, 몸체 선반 여러 단, 포크",
+     "examples": [
+      "HaiPick A42C·A42T(Hai Robotics)"
+     ],
+     "search_en": "HAIPICK A42T ACR tote"
+    },
+    {
+     "name": "랙 등반형",
+     "name_en": "rack-climbing robot",
+     "what": "로봇이 랙을 타고 올라가 토트를 꺼내 내려옴",
+     "looks": "랙 기둥을 오르는 로봇",
+     "examples": [
+      "Skypod(Exotec)",
+      "HaiPick Climb(Hai Robotics)"
+     ],
+     "search_en": "Exotec Skypod rack climbing robot"
+    },
+    {
+     "name": "팔 탑재 피킹형",
+     "name_en": "onboard picking arm",
+     "what": "로봇이 토트를 꺼내 몸체의 팔로 낱개 피킹까지 함",
+     "looks": "이동 로봇+로봇팔+토트 칸",
+     "examples": [
+      "Autopicker(Brightpick)"
+     ],
+     "search_en": "Brightpick Autopicker"
+    },
+    {
+     "name": "토트 셔틀형",
+     "name_en": "tote-to-person shuttle",
+     "what": "토트 전용 셔틀 로봇이 고층 랙과 작업대 사이를 왕복",
+     "looks": "토트 셔틀 로봇, 고층 랙",
+     "examples": [
+      "RS Hyper(Geek+)",
+      "QuickBin(Quicktron)",
+      "MIX Pro(Mushiny)",
+      "CTU(Hikrobot)"
+     ],
+     "search_en": "tote to person robot shuttle CTU"
+    }
+   ],
+   "products": [
+    {
+     "name": "HaiPick A42C·A42T",
+     "maker": "Hai Robotics",
+     "country": "CN",
+     "field": "공통",
+     "url": "https://www.hairobotics.com/cases/st-lukes-consolidated-services-center",
+     "url_note": "사례 페이지",
+     "src": "EV-1401"
+    },
+    {
+     "name": "Skypod",
+     "maker": "Exotec",
+     "country": "FR",
+     "field": "공통",
+     "url": "https://www.exotec.com/industries/healthcare/",
+     "url_note": "",
+     "src": "EV-1456"
+    },
+    {
+     "name": "Autopicker",
+     "maker": "Brightpick",
+     "country": "US",
+     "field": "공통",
+     "url": "https://brightpick.ai/medical",
+     "url_note": "",
+     "src": "EV-1443"
+    },
+    {
+     "name": "RS Hyper(Tote-to-Person)",
+     "maker": "Geek+",
+     "country": "CN",
+     "field": "공통",
+     "url": "https://www.geekplus.com/industry/pharmaceutical?hsLang=en",
+     "url_note": "",
+     "src": "EV-1439"
+    },
+    {
+     "name": "QuickBin",
+     "maker": "Quicktron",
+     "country": "CN",
+     "field": "병원 밖",
+     "url": "https://www.quicktron.com",
+     "url_note": "",
+     "src": "EV-1452"
+    },
+    {
+     "name": "MIX Pro",
+     "maker": "Mushiny",
+     "country": "CN",
+     "field": "병원 밖",
+     "url": "https://www.mushiny.com",
+     "url_note": "",
+     "src": "EV-1453"
+    },
+    {
+     "name": "CTU",
+     "maker": "Hikrobot",
+     "country": "CN",
+     "field": "병원 밖",
+     "url": "https://www.hikrobotics.com/en/mobilerobot",
+     "url_note": "",
+     "src": "EV-1454"
+    },
+    {
+     "name": "Tote AV(Hai Robotics ACR 포함)",
+     "maker": "Vanderlande",
+     "country": "NL",
+     "field": "병원 밖",
+     "url": "https://www.roboticstomorrow.com/news/2024/10/08/vanderlande-expands-flexible-automation-offering-through-collaboration-with-hai-robotics/23303",
+     "url_note": "기사, 플레이어 메모: 검색 요약으로만 확인",
+     "src": "P-1259"
+    }
+   ],
+   "videos": [
+    {
+     "title": "HaiPick Climb Evolved: More Storage, Faster Fulfillment, Same Simplicity",
+     "url": "https://www.youtube.com/watch?v=gmQEMB5O94w",
+     "src": "EV-1758"
+    }
+   ],
+   "search_en": "autonomous case handling robot ACR tote HAIPICK Skypod hospital pharmacy",
+   "evidence": [
+    "EV-1400",
+    "EV-1401",
+    "EV-1402",
+    "EV-1403",
+    "EV-1404",
+    "EV-1405",
+    "EV-1406",
+    "EV-1438",
+    "EV-1439",
+    "EV-1441",
+    "EV-1442",
+    "EV-1443",
+    "EV-1452",
+    "EV-1453",
+    "EV-1454",
+    "EV-1456",
+    "EV-1315",
+    "EV-0305",
+    "EV-0306",
+    "EV-0307",
+    "EV-0308",
+    "EV-1758"
+   ],
+   "flags": [
+    "EV-0306 일부 다름: 월 $1,900~2,200 범위 없음, 원문은 $2,190·선불 $1,000/대(최소 $70,000)·최소 3년",
+    "EV-0305 열리지 않음: Autopicker 2.0 월 $1,900(3년)은 검색 요약이라 미사용",
+    "EV-0307 일부 다름: 로봇은 '1만 대 이상'이 아니라 10,000대 생산·배치",
+    "EV-0308 열리지 않음: Next Gen Skypod 수주액은 검색 요약이라 미사용",
+    "EV-1758 영상 원문 열리지 않음(검색 결과 기준)"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-O08",
+   "class": "O 캐리어 순환(무인 이동·교환·회수)",
+   "name": "랙 이송형 GTP 로봇",
+   "name_en": "shelf-lifting goods-to-person robot",
+   "what": "선반·랙 밑으로 들어가 통째로 들어 피킹 스테이션으로 옮기고 되돌리는 GTP",
+   "looks": "높이 낮은 납작한 로봇(본체 높이 275mm 등)이 선반 밑에 들어가 들어 올림, 피킹 스테이션",
+   "how": "주문에 맞는 선반 밑으로 진입→들어 올려 스테이션 이동→작업자 피킹→선반 원위치 복귀",
+   "flow": [
+    "보관",
+    "키팅·피킹",
+    "출고·불출"
+   ],
+   "scale": "MedicAir P800 15대·스테이션 3개(CA-321), CJ대한통운 군포 128대(CA-324), MonotaRO 400대 이상(CA-325)",
+   "size": "Geek+ 선반 최대 880×880mm·본체 950×702×275mm(EV-1330); Sinopharm 1,500㎡, CJ 군포 8,300㎡(EV-1408, EV-1435)",
+   "capacity": "P800 최대 약 1,000kg(EV-1436), MedicAir 최대 130라인/시간(피크 200)(EV-1407), Sinopharm 1인 80~120라인/시간(EV-1408), 군포 하루 3만 건(EV-1435)",
+   "price": "AMR 기반 GTP 중규모 시설 100만~300만 달러(업계 블로그, EV-0218); 개별 단가 자료 없음",
+   "price_type": "견적형",
+   "hospital": "병원 사례로 명시된 것 없음(Geek+ 사례 목록, EV-1409); 의료기관 소모품 공급사 코니시의료기 Racrew 피킹(CA-326)",
+   "other": "MedicAir 재택의료 물류(CA-321), Sinopharm 의약품 유통(CA-322), Dr.Max 약국 이커머스(CA-323), MonotaRO(CA-325), 2층 GTP 공장 창고(CA-327)",
+   "korea": "CJ대한통운 군포 Geek+ 128대(EV-1435), 국내 AMR 프로젝트 12개 모두 GTP 피킹 로봇 기반(EV-1436), 플로틱 입출고 자동화 로봇(EV-1437)",
+   "cases": {
+    "hospital": 0,
+    "other": 7,
+    "examples": [
+     "CA-326",
+     "CA-321",
+     "CA-324"
+    ]
+   },
+   "watch": "같은 제조사 페이지 안에서 적재·속도 수치가 다름(EV-1330); 효과가 정성 서술뿐인 사례(EV-1410, EV-1411)",
+   "variants": [
+    {
+     "name": "선반 리프트 AMR",
+     "name_en": "shelf-lifting AMR",
+     "what": "로봇이 선반 밑에 들어가 들어 올려 스테이션으로 운반",
+     "looks": "납작한 리프트 로봇, 이동 선반",
+     "examples": [
+      "P800·P500(Geek+)",
+      "Racrew(Hitachi)",
+      "Shelf-to-Person(Quicktron)",
+      "Shelf AMR(Mushiny)",
+      "LMR(Hikrobot)"
+     ],
+     "search_en": "shelf to person AMR Geek+ P800"
+    },
+    {
+     "name": "그리드형+수직 반송기",
+     "name_en": "grid AGV with vertical lift",
+     "what": "그리드형 AGV가 선반을 옮기고 수직 반송기로 2층 창고 연결",
+     "looks": "그리드형 반송 로봇, 수직 반송기",
+     "examples": [
+      "그리드형 반송 로봇(SHARP)"
+     ],
+     "search_en": "Sharp grid AGV vertical conveyor goods to person"
+    }
+   ],
+   "products": [
+    {
+     "name": "P800(P 시리즈)",
+     "maker": "Geek+",
+     "country": "CN",
+     "field": "공통",
+     "url": "https://www.geekplus.com/technology-detail-page/p-series",
+     "url_note": "",
+     "src": "EV-1330"
+    },
+    {
+     "name": "Racrew",
+     "maker": "Hitachi",
+     "country": "JP",
+     "field": "공통",
+     "url": "https://www.hitachi.co.jp/products/infrastructure/product_site/logistics_center/case/case-1.html",
+     "url_note": "사례 페이지",
+     "src": "EV-1411"
+    },
+    {
+     "name": "그리드형 반송 로봇(AGV)",
+     "maker": "SHARP",
+     "country": "JP",
+     "field": "병원 밖",
+     "url": "https://jp.sharp/business/case/agv/agv_detail_10.html",
+     "url_note": "사례 페이지",
+     "src": "EV-1410"
+    },
+    {
+     "name": "Shelf-to-Person",
+     "maker": "Quicktron",
+     "country": "CN",
+     "field": "병원 밖",
+     "url": "https://www.quicktron.com",
+     "url_note": "",
+     "src": "EV-1452"
+    },
+    {
+     "name": "Shelf AMR",
+     "maker": "Mushiny",
+     "country": "CN",
+     "field": "병원 밖",
+     "url": "https://www.mushiny.com",
+     "url_note": "",
+     "src": "EV-1453"
+    },
+    {
+     "name": "LMR",
+     "maker": "Hikrobot",
+     "country": "CN",
+     "field": "병원 밖",
+     "url": "https://www.hikrobotics.com/en/mobilerobot",
+     "url_note": "",
+     "src": "EV-1454"
+    },
+    {
+     "name": "입출고 자동화 로봇",
+     "maker": "플로틱",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://www.unicornfactory.co.kr/article/2024031816184449107",
+     "url_note": "기사",
+     "src": "EV-1437"
+    },
+    {
+     "name": "Butler",
+     "maker": "GreyOrange",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://newswitch.jp/p/20800",
+     "url_note": "기사",
+     "src": "P-1366"
+    }
+   ],
+   "videos": [],
+   "search_en": "goods to person shelf lifting robot Geek+ P800 Hitachi Racrew",
+   "evidence": [
+    "EV-1407",
+    "EV-1408",
+    "EV-1409",
+    "EV-1410",
+    "EV-1411",
+    "EV-1435",
+    "EV-1436",
+    "EV-1437",
+    "EV-1439",
+    "EV-1440",
+    "EV-1444",
+    "EV-1452",
+    "EV-1453",
+    "EV-1454",
+    "EV-1457",
+    "EV-1330",
+    "EV-0218"
+   ],
+   "flags": [
+    "EV-0218 일부 다름: '중규모 시설' 조건은 PTL이 아니라 AMR GTP($1M~$3M)에 붙음",
+    "플로틱 로봇 형태는 기사에 미기재"
+   ],
+   "data_level": "두터움"
+  },
+  {
+   "id": "TE-O09",
+   "class": "O 캐리어 순환(무인 이동·교환·회수)",
+   "name": "캐리어 추적·자산 관리",
+   "name_en": "carrier tracking and returnable asset management",
+   "what": "트레이·카트·대차·통용기의 위치·상태·순환 시간·분실을 기록·관리",
+   "looks": "캐리어에 붙인 RFID 태그, 병목 지점 천장 안테나·게이트·휴대 단말, RTLS 센서",
+   "how": "태그를 게이트·리더·센서가 읽어 위치·상태를 서버에 기록→순환·체류 시간과 분실 관리",
+   "flow": [
+    "식별·추적",
+    "반송·회수"
+   ],
+   "scale": "Johns Hopkins 자산 태그 14,000개 이상·센서 5,100개(EV-1371), Advocate 리더 112개·브리지 7개(EV-1369), 통용기 약 3,000개(EV-1373)",
+   "size": "능동 RFID 태그 1.5인치 미만·135°C 오토클레이브 견딤, 위치 정확도 1~3m(EV-1369)",
+   "capacity": "EVS 카트 보충 8시간당 30대→60대 이상 주장(EV-1371); 대차 분실 연 1할→1%(EV-1372)",
+   "price": "자료 없음",
+   "price_type": "자료 없음",
+   "hospital": "Johns Hopkins RTLS 서비스 카트 추적(CA-307), 수술기구 트레이 멸균 순환 추적(CA-308), Erasmus MC 기구 세트 순환(CA-309), 왜건 RFID로 AGV 목적지 결정(CA-303)",
+   "other": "카고 대차 RFID 지그(CA-310), 제조사 통용기 RFID 순환 관리(CA-311), 쇼핑카트 집결지 회수 확인 체계 없음(EV-1367)",
+   "korea": "의료폐기물 인계·인수는 RFID 장비로 전자 입력 의무(폐기물관리법 시행규칙, EV-0978)",
+   "cases": {
+    "hospital": 4,
+    "other": 2,
+    "examples": [
+     "CA-307",
+     "CA-308",
+     "CA-310"
+    ]
+   },
+   "watch": "카트를 찾는 데 교대 시간 전체를 쓰던 사례(EV-1371); 통용기 분실·반납 지연·고객처 체류(EV-1373); 카트 집결지가 직원 시야 밖(EV-1367)",
+   "variants": [
+    {
+     "name": "수동 RFID 게이트·안테나형",
+     "name_en": "passive RFID gates",
+     "what": "캐리어 태그를 병목 지점 안테나·게이트·휴대 단말로 읽음",
+     "looks": "천장 안테나·게이트, 대차 파이프 속 태그 지그",
+     "examples": [
+      "X-Tracking(Lyngsoe Systems)",
+      "輸きち(紀文産業)",
+      "통용기 관리 시스템(NTT데이터)"
+     ],
+     "search_en": "RFID case cart tracking hospital Lyngsoe"
+    },
+    {
+     "name": "능동 RFID·RTLS형",
+     "name_en": "active RFID RTLS",
+     "what": "능동 태그·적외선·RF 센서로 실내 위치를 실시간 추정",
+     "looks": "캐리어 태그+천장 센서망",
+     "examples": [
+      "CareFlow RTLS(Midmark)",
+      "능동 RFID(Awarepoint)+ORTracker(PCTS)"
+     ],
+     "search_en": "RTLS hospital cart tracking Midmark"
+    },
+    {
+     "name": "차량 탑재 리더형",
+     "name_en": "vehicle-mounted reader",
+     "what": "운반 차량 리더가 캐리어 태그를 읽어 목적지 결정",
+     "looks": "AGV에 RFID 리더, 왜건에 태그",
+     "examples": [
+      "노르웨이 병원 레이저 유도 AGV"
+     ],
+     "search_en": "AGV RFID reader wagon hospital"
+    },
+    {
+     "name": "카메라 칸반형",
+     "name_en": "camera kanban",
+     "what": "천장·벽 카메라가 카트·빈칸을 보고 로봇을 배차",
+     "looks": "주차 칸이 보이는 천장·벽 카메라",
+     "examples": [
+      "Carrello(Aethon)"
+     ],
+     "search_en": "Aethon Carrello camera cart"
+    }
+   ],
+   "products": [
+    {
+     "name": "X-Tracking",
+     "maker": "Lyngsoe Systems",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://lyngsoesystems.com/logistics/hospitals/sterile-goods-tracking",
+     "url_note": "",
+     "src": "EV-1370"
+    },
+    {
+     "name": "CareFlow RTLS",
+     "maker": "Midmark",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.midmark.com/docs/default-source/documents/midmark_rtls_the_johns_hopkins_hospital_case_study.pdf",
+     "url_note": "사례집 PDF",
+     "src": "EV-1371"
+    },
+    {
+     "name": "능동 RFID 태그",
+     "maker": "Awarepoint",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.rfidjournal.com/news/advocate-good-samaritan-hospital-tracks-trays-packed-with-surgical-instruments/81883/",
+     "url_note": "기사",
+     "src": "EV-1369"
+    },
+    {
+     "name": "Amelior ORTracker",
+     "maker": "PCTS",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.rfidjournal.com/news/advocate-good-samaritan-hospital-tracks-trays-packed-with-surgical-instruments/81883/",
+     "url_note": "기사",
+     "src": "EV-1369"
+    },
+    {
+     "name": "Carrello",
+     "maker": "Aethon",
+     "country": "US",
+     "field": "병원",
+     "url": "https://aethon.com/carrello/",
+     "url_note": "",
+     "src": "EV-1396"
+    },
+    {
+     "name": "輸きち(대차 RFID 장착 지그)",
+     "maker": "紀文産業",
+     "country": "JP",
+     "field": "병원 밖",
+     "url": "https://www.lnews.jp/2013/08/f080901.html",
+     "url_note": "기사",
+     "src": "EV-1372"
+    },
+    {
+     "name": "통용기 RFID 관리 시스템",
+     "maker": "NTT데이터",
+     "country": "JP",
+     "field": "병원 밖",
+     "url": "https://atmarkit.itmedia.co.jp/frfid/rensai/rfid/rfid03/rfid02.html",
+     "url_note": "연재 기사",
+     "src": "EV-1373"
+    }
+   ],
+   "videos": [],
+   "search_en": "RFID returnable container tracking hospital surgical tray cart RTLS",
+   "evidence": [
+    "EV-1366",
+    "EV-1367",
+    "EV-1368",
+    "EV-1369",
+    "EV-1370",
+    "EV-1371",
+    "EV-1372",
+    "EV-1373",
+    "EV-1374",
+    "EV-1375",
+    "EV-1396",
+    "EV-0978"
+   ],
+   "flags": [
+    "EV-1368 열리지 않음: RTI 연 9~10% 손실은 검색 요약이라 미사용",
+    "대차 연 1할 분실은 업계 통설로 소개된 값(EV-1372)"
+   ],
+   "data_level": "보통"
+  },
+  {
+   "id": "TE-O10",
+   "class": "O 캐리어 순환(무인 이동·교환·회수)",
+   "name": "순환 운영의 예외",
+   "name_en": "exceptions in autonomous carrier circulation",
+   "what": "캐리어 순환 운영의 대기·적체·정지·위치 오인·사람 개입과 그 대처",
+   "looks": "장비가 아닌 운영 상황: 승강기 앞 AGV 대기열, 좁은 복도 정체, 관제 인력",
+   "how": "칸반 투입 제한·운행 시간대 제한·지오펜스·유휴 인력 확인 후 출발 등으로 예외를 줄임",
+   "flow": [
+    "제어·연동",
+    "통합 시스템",
+    "운반"
+   ],
+   "scale": "GMH AGV 11대·케이스 카트 110대(EV-1376), 노르웨이 AGV 21대(EV-1374), 한림대성심 78대(EV-1379)",
+   "size": "승강기 용량(청결 2·오염 3)과 추월 불가 경로가 병목(EV-1376)",
+   "capacity": "칸반 제한 시범 주간 평균 이동 시간 화 17.13→9.53분(EV-1376); 요청 33,079건 시뮬레이션에서 지원 예측 배차로 지연 0.163분 감소(EV-1363)",
+   "price": "자료 없음",
+   "price_type": "자료 없음",
+   "hospital": "승강기 대기·연쇄 정지(CA-304), 계획 7단계→실제 28단계(CA-302), temi 반사광 오인(CA-305), 시간 외 수동 운반(CA-303), 통합관제사 교육(CA-306)",
+   "other": "창고 자동화 KPI MMBI·MMBO(EV-1364), AGV 가용도·MTBF·MTTR 지표(EV-1365), 빈 토트 구역별 불균형(EV-1380)",
+   "korea": "한림대성심병원 로봇 통합관제사 교육·승강기 하차 안내 방송(EV-1379)",
+   "cases": {
+    "hospital": 5,
+    "other": 0,
+    "examples": [
+     "CA-304",
+     "CA-302",
+     "CA-305"
+    ]
+   },
+   "watch": "승강기 대기·추월 불가 연쇄 정지(EV-1376); 좁은 복도에서 직원 대기·포터 불만(EV-1362); 햇빛·반사광 장애물 오인(EV-1377); 싣기·받기·세척에 사람 필요(EV-1363)",
+   "variants": [],
+   "products": [
+    {
+     "name": "케이스 카트 AGV",
+     "maker": "FMC Technologies",
+     "country": "US",
+     "field": "병원",
+     "url": "https://ar5iv.labs.arxiv.org/html/2006.10031",
+     "url_note": "논문",
+     "src": "EV-1376"
+    },
+    {
+     "name": "temi",
+     "maker": "temi",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://ipsj.ixsq.nii.ac.jp/record/217682/files/IPSJ-DP630501.pdf",
+     "url_note": "논문",
+     "src": "EV-1377"
+    },
+    {
+     "name": "Skypod(MMBI·MMBO 지표)",
+     "maker": "Exotec",
+     "country": "FR",
+     "field": "병원 밖",
+     "url": "https://www.exotec.com/?p=58262",
+     "url_note": "블로그",
+     "src": "EV-1364"
+    },
+    {
+     "name": "빈 토트 회수·균형 특허 US11254513B2",
+     "maker": "Walmart Apollo",
+     "country": "US",
+     "field": "병원 밖",
+     "url": "https://patents.google.com/patent/US11254513B2/en",
+     "url_note": "특허",
+     "src": "EV-1380"
+    },
+    {
+     "name": "TUG",
+     "maker": "Aethon",
+     "country": "US",
+     "field": "병원",
+     "url": "https://aethon.com/t3/",
+     "url_note": "",
+     "src": "EV-0624"
+    }
+   ],
+   "videos": [],
+   "search_en": "hospital AGV congestion elevator queue FMC case cart temi",
+   "evidence": [
+    "EV-1362",
+    "EV-1363",
+    "EV-1364",
+    "EV-1365",
+    "EV-1374",
+    "EV-1376",
+    "EV-1377",
+    "EV-1379",
+    "EV-1380",
+    "EV-0624"
+   ],
+   "flags": [
+    "MTBF·개입 빈도 실측 공개 자료는 입력에 없음"
+   ],
+   "data_level": "보통"
+  }
+ ],
+ "extra_types": [
+  {
+   "id": "NEW-G2-01",
+   "why_new": "충전 도크·무선 충전·배터리 교체가 여러 근거·플레이어에 나오나 맞는 카드가 없음(C07은 설치 지침만 다룸)",
+   "class": "C 문·층간·설치 환경",
+   "name": "로봇 충전 인프라",
+   "name_en": "robot charging infrastructure (docks, wireless, battery swap)",
+   "what": "배송 로봇·AMR의 충전 도크·무선 충전·배터리 교체 설비와 충전 자리",
+   "looks": "벽·바닥 충전 도크(충전 파일), 바닥 무선 충전 패드, 배터리 교체 스테이션, 보관·충전 홈룸",
+   "how": "작업 사이·배터리 부족 시 지정 위치로 가서 접점·무선으로 충전하거나 배터리를 교체",
+   "flow": [
+    "부품·요소기술",
+    "건물 연동"
+   ],
+   "scale": "로봇마다 충전 위치 지정, 충전 파일 별매(SwiftBot, EV-0638); 로봇 종류마다 전용 충전기 필요(EV-1329)",
+   "size": "T3 충전기 8A 벽 콘센트(EV-0630), SwiftBot 충전 입력 AC 100~240V(EV-0629)",
+   "capacity": "T3XL 연속 9.0시간·충전 3.2시간(EV-1322), HOSPI Trail 연속 약 5시간·충전 약 2.5시간(EV-1353), HAIPICK 완전 충전 1.5시간 미만(EV-1356), LDLIM31 자동 충전 6시간(EV-0627)",
+   "price": "자료 없음",
+   "price_type": "자료 없음",
+   "hospital": "VA 지침 기회충전·UPS(EV-0639), HCAI 보관·충전 홈룸 연기감지·비상전원 자동문(EV-1295), 루이진병원 전력 부족 시 스스로 충전·보관(EV-1589)",
+   "other": "OTTO 런타임 약 2시간마다 충전된 AMR로 교체(EV-1388), HOSBOT 도킹 스테이션 SmartBox 충전(EV-1348)",
+   "korea": "에타일렉트로닉스 로봇 무선충전 ELYX(KC 전자파 적합성, P-1808), 앤로보틱스 배터리 자동 교체(병원 대상 제시, P-1393), 딜리드라이브 배터리 교체 방식(P-478)",
+   "cases": {
+    "hospital": 0,
+    "other": 0,
+    "examples": []
+   },
+   "watch": "로봇 종류마다 전용 충전기가 공간 차지(EV-1329); 출구 복도를 충전·대기 용도로 쓸 수 없음(EV-1295); 충전 장소를 내원자 통로 한쪽에 둔 사례(EV-1082)",
+   "variants": [
+    {
+     "name": "접촉식 자동 충전 도크",
+     "name_en": "contact charging dock",
+     "what": "로봇이 도크에 스스로 붙어 접점으로 충전",
+     "looks": "벽·바닥 충전 파일, 로봇 하부·후면 접점",
+     "examples": [
+      "SwiftBot 충전 파일(Pudu)",
+      "T3XL 자동 충전 도킹(Aethon)",
+      "LuckiBot Pro 자동 충전 도크(OrionStar)"
+     ],
+     "search_en": "robot auto charging dock"
+    },
+    {
+     "name": "무선 충전",
+     "name_en": "wireless charging",
+     "what": "접점 없이 바닥 패드 위에서 무선으로 충전",
+     "looks": "바닥 무선 충전 패드·수신부",
+     "examples": [
+      "ELYX·ELYX Link(에타일렉트로닉스)"
+     ],
+     "search_en": "mobile robot wireless charging pad"
+    },
+    {
+     "name": "배터리·로봇 교체",
+     "name_en": "battery or robot swap",
+     "what": "방전된 배터리·로봇을 충전된 것으로 바꿔 운행 유지",
+     "looks": "배터리 교체 스테이션, 예비 로봇",
+     "examples": [
+      "배터리 자동 교체 시스템(앤로보틱스)",
+      "딜리드라이브(우아한형제들)",
+      "OTTO 100 교체 운용(OTTO Motors)"
+     ],
+     "search_en": "AMR battery swap station"
+    }
+   ],
+   "products": [
+    {
+     "name": "SwiftBot 충전 파일",
+     "maker": "Pudu Robotics",
+     "country": "CN",
+     "field": "공통",
+     "url": "https://academy.pudutech.com/en/docs/cao-zuo-zhi-nan-SLKl",
+     "url_note": "",
+     "src": "EV-0638"
+    },
+    {
+     "name": "TUG T3XL 자동 충전 도킹",
+     "maker": "Aethon",
+     "country": "US",
+     "field": "병원",
+     "url": "https://cdn.aethon.com/wp-content/uploads/2026/11/Aethon_SpecSheet_T3XL-1.pdf",
+     "url_note": "사양서",
+     "src": "EV-1322"
+    },
+    {
+     "name": "LuckiBot Pro Autodoor(자동 충전 도크)",
+     "maker": "OrionStar",
+     "country": "CN",
+     "field": "병원 밖",
+     "url": "https://en.orionstar.com/autodoor.html",
+     "url_note": "",
+     "src": "P-456"
+    },
+    {
+     "name": "ELYX·ELYX Link",
+     "maker": "에타일렉트로닉스",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://www.mt.co.kr/future/2025/04/08/2025040810491910327",
+     "url_note": "기사",
+     "src": "P-1808"
+    },
+    {
+     "name": "배터리 자동 교체 시스템",
+     "maker": "앤로보틱스",
+     "country": "KR",
+     "field": "병원",
+     "url": "https://www.mt.co.kr/article/2026050713195422016",
+     "url_note": "기사",
+     "src": "P-1393"
+    },
+    {
+     "name": "클로이 서브봇 LDLIM31(자동 충전)",
+     "maker": "LG전자",
+     "country": "KR",
+     "field": "공통",
+     "url": "https://solutions.lg.com/us/cloi-servebot/lg-ldlim31",
+     "url_note": "",
+     "src": "EV-0627"
+    }
+   ],
+   "videos": [],
+   "search_en": "robot charging station dock wireless charging AMR battery swap",
+   "evidence": [
+    "EV-0638",
+    "EV-0639",
+    "EV-0630",
+    "EV-0629",
+    "EV-0627",
+    "EV-1295",
+    "EV-1348",
+    "EV-1353",
+    "EV-1356",
+    "EV-1388",
+    "EV-1322",
+    "EV-1589",
+    "EV-1082",
+    "EV-1329"
+   ],
+   "flags": [
+    "병원 충전 인프라 설치 비용 자료 없음"
+   ],
+   "data_level": "보통"
+  },
+  {
+   "id": "NEW-G2-02",
+   "why_new": "카트 세척기·쓰레기 덤퍼를 운반 로봇이 자동 작동시키는 연동이 근거에 나오나 맞는 카드가 없음(O03은 회수 순환, B06은 CSSD 적재 스테이션)",
+   "class": "O 캐리어 순환(무인 이동·교환·회수)",
+   "name": "카트 세척기·자동 비움 연동",
+   "name_en": "cart washer and tipper integration for transport robots",
+   "what": "운반 로봇이 가져온 카트를 자동 세척하거나 쓰레기 카트를 자동으로 비우는 연동",
+   "looks": "카트가 통째로 들어가는 카트 세척기, 카트를 들어 뒤집는 덤퍼(tipper)",
+   "how": "AGV가 오염 카트를 세척기·덤퍼에 넣음→세척·비움→끝나면 AGV 요청이 자동으로 나가 반송",
+   "flow": [
+    "위생·환경",
+    "반송·회수",
+    "건물 연동"
+   ],
+   "scale": "GMH 중앙멸균실 카트 세척기 3대(EV-1306)",
+   "size": "자료 없음",
+   "capacity": "세척 지연 20분(GMH 모형, EV-1306)",
+   "price": "자료 없음",
+   "price_type": "자료 없음",
+   "hospital": "AGVS가 카트 세척기·쓰레기 덤퍼를 자동 작동(HCAI PIN 69, EV-1295), 케이스 사이마다 자동 카트 세척(EV-1309), 세척 후 자동 AGV 요청(CA-281)",
+   "other": "자료 없음",
+   "korea": "질병관리청 지침: 중앙공급실 오염·청결 구역 구분, 세척·소독물품 부적절한 운반을 위험요인으로 듦(EV-0984)",
+   "cases": {
+    "hospital": 2,
+    "other": 0,
+    "examples": [
+     "CA-281",
+     "CA-304"
+    ]
+   },
+   "watch": "혼잡으로 오염 카트가 늦어 세척기가 놀기도 함(EV-1307, EV-1376); 세척기 고장 시 손 세척(EV-1309)",
+   "variants": [
+    {
+     "name": "자동 카트 세척기 연동",
+     "name_en": "cart washer link",
+     "what": "AGV·로봇이 오염 카트를 세척기에 넣고 세척 후 반송",
+     "looks": "카트 세척기+AGV 요청 신호",
+     "examples": [
+      "케이스 카트 AGV+카트 세척기(FMC Technologies)",
+      "Automatiq Envoy SR-WC(Getinge)"
+     ],
+     "search_en": "automated cart washer AGV hospital"
+    },
+    {
+     "name": "덤퍼(tipper) 호환 카트",
+     "name_en": "tipper-compatible cart",
+     "what": "로봇이 옮긴 쓰레기 카트를 덤퍼가 들어 비움",
+     "looks": "덤퍼 호환 쓰레기·폐기물 카트",
+     "examples": [
+      "TUG(Aethon)"
+     ],
+     "search_en": "hospital waste cart tipper robot"
+    }
+   ],
+   "products": [
+    {
+     "name": "Automatiq Envoy SR-WC",
+     "maker": "Getinge",
+     "country": "자료 없음",
+     "field": "병원",
+     "url": "https://www.getinge.com/tr/urunler-ve-cozumler/steril-yeniden-ileme/automated-solutions/",
+     "url_note": "",
+     "src": "EV-1864"
+    },
+    {
+     "name": "TUG(덤퍼 호환 카트)",
+     "maker": "Aethon",
+     "country": "US",
+     "field": "병원",
+     "url": "https://aethon.com/healthcare-eu/",
+     "url_note": "원문 대조 페이지 바뀜·삭제, 입력에 다른 주소 없음",
+     "src": "EV-1276"
+    },
+    {
+     "name": "케이스 카트 AGV",
+     "maker": "FMC Technologies",
+     "country": "US",
+     "field": "병원",
+     "url": "https://arxiv.org/pdf/2006.10031",
+     "url_note": "논문",
+     "src": "EV-1306"
+    }
+   ],
+   "videos": [],
+   "search_en": "hospital cart washer AGV integration waste cart tipper robot",
+   "evidence": [
+    "EV-1295",
+    "EV-1306",
+    "EV-1307",
+    "EV-1309",
+    "EV-1276",
+    "EV-1376",
+    "EV-1864",
+    "EV-0984"
+   ],
+   "flags": [
+    "EV-1276 페이지 바뀜·삭제: 현행 페이지는 '덤프(tipper) 시스템용 카트와 호환'만"
+   ],
+   "data_level": "보통"
+  },
+  {
+   "id": "NEW-G2-03",
+   "why_new": "층 사이 물품을 올리고 내리는 수직 반송기가 GTP 창고·택배함 근거에 나오나 G2 카드에 맞는 유형이 없음(다른 묶음의 수직 반송 유형과 겹칠 수 있음)",
+   "class": "C 문·층간·설치 환경",
+   "name": "수직 반송기",
+   "name_en": "vertical conveyor / lift linking robot floors",
+   "what": "층 사이로 물품·선반을 올리고 내려 로봇·컨베이어와 이어 주는 수직 반송 설비",
+   "looks": "층을 관통하는 리프트형 반송 설비, 택배함 안 간이 승강기",
+   "how": "로봇·컨베이어가 반송기에 물품을 넣음→다른 층으로 올리고 내림→다른 로봇이 받음",
+   "flow": [
+    "운반",
+    "건물 연동"
+   ],
+   "scale": "그리드형 AGV 3대+수직 반송기 1대로 2층 창고 구성(EV-1410)",
+   "size": "자료 없음",
+   "capacity": "자료 없음",
+   "price": "자료 없음",
+   "price_type": "자료 없음",
+   "hospital": "자료 없음",
+   "other": "2층 GTP 공장 창고(CA-327), 아파트 택배함 간이 승강기→로봇 적재(EV-1341)",
+   "korea": "LG유플러스 단지 내 로봇 배송 특허의 택배함 간이 승강기(EV-1341)",
+   "cases": {
+    "hospital": 0,
+    "other": 1,
+    "examples": [
+     "CA-327"
+    ]
+   },
+   "watch": "자료 없음",
+   "variants": [],
+   "products": [
+    {
+     "name": "그리드형 AGV+수직 반송기",
+     "maker": "SHARP",
+     "country": "JP",
+     "field": "병원 밖",
+     "url": "https://jp.sharp/business/case/agv/agv_detail_10.html",
+     "url_note": "사례 페이지",
+     "src": "P-1254"
+    },
+    {
+     "name": "단지 내 로봇 배송 특허 KR102577423B1(간이 승강기)",
+     "maker": "LG유플러스",
+     "country": "KR",
+     "field": "병원 밖",
+     "url": "https://patents.google.com/patent/KR102577423B1/ko",
+     "url_note": "특허",
+     "src": "EV-1341"
+    },
+    {
+     "name": "Vertical Lifts",
+     "maker": "Addverb",
+     "country": "IN",
+     "field": "병원 밖",
+     "url": "https://addverb.com/",
+     "url_note": "",
+     "src": "P-1258"
+    }
+   ],
+   "videos": [],
+   "search_en": "vertical conveyor lift AGV multi floor warehouse",
+   "evidence": [
+    "EV-1410",
+    "EV-1341"
+   ],
+   "flags": [
+    "근거 2건뿐이라 수치·병원 사례 없음"
+   ],
+   "data_level": "얇음"
+  }
+ ]
+}
