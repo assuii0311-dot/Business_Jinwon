@@ -1,0 +1,2018 @@
+{
+ "batch": "F4",
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "TE-H03",
+   "summary": "미국 특허 US5392951A 'Drawer operating system'(최초 양수인 Lionville Systems, 현 양수인 CareFusion 303; 출원 1993-05-20, 등록 1995-02-28, 존속기간 만료로 표시): 서보모터가 벨트로 케이블 드럼을 돌리고, 열 단위 케이블이 서랍의 도르래에 걸려 있어 래치가 풀린 서랍을 드럼이 케이블을 풀어 준 길이만큼만 스프링이 당겨 열고, 다시 감으면 닫히며 래치가 걸린다. CPU가 서랍별 내용물을 기록해 다음 비어 있지 않은 칸까지만 연다. (분야: 병원)",
+   "figure": "최대 72",
+   "unit": "서랍(일반 병원 캐비닛 예)",
+   "evidence_type": "사실",
+   "source_name": "Google Patents US5392951A",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/US5392951",
+   "location": "Description(드럼·케이블·래치 선택 기구), Abstract",
+   "source_date": "1995-02",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "서랍 20개 바늘 중 2개만 꺼낼 때 앞 두 칸까지만 여는 예시. 법적 상태는 Google 추정 표기"
+  },
+  {
+   "ref": "e2",
+   "item": "TE-H03",
+   "summary": "미국 특허 US8700211B2 'Slide bar locking drawer for medications cabinet'(S&S X Ray Products, 출원 2011-11-08, 등록 2014-04-15, 존속 표시·만료 예정 2032-07-25): 서랍 뒷벽의 기어모터가 칸 뚜껑 사이 슬롯 슬라이드바를 움직여 한 번에 한 칸의 뚜껑만 열리게 하고, 서랍이 열려 있으면 모터가 움직이지 않는다. 사용자 식별(ID 코드, 바코드, RFID 카드, 생체)로 칸별 열림 시각을 감사 기록으로 남긴다. (분야: 병원)",
+   "figure": "기어모터 2개, 20칸, 바당 11개 위치",
+   "unit": "구성 예",
+   "evidence_type": "사실",
+   "source_name": "Google Patents US8700211B2",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/US8700211",
+   "location": "Abstract, Summary, Claim 10",
+   "source_date": "2014-04",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "법적 상태는 Google 추정 표기. 유지료 8년차(2021)·12년차(2025) 납부 기록"
+  },
+  {
+   "ref": "e3",
+   "item": "TE-H03",
+   "summary": "미국 특허 US7668620B2 'Wall mounted medications cabinet'(S&S X-Ray Products, 출원 2006-04-12, 등록 2010-02-23, 만료 표시): 병실 벽에 거는 1~4단 잠금 서랍 캐비닛으로, 서보모터가 래치 레버를 들어 서랍을 풀고, 서랍마다 근접 센서가 닫힘을 확인해야 잠금 해제를 허용한다. 터치스크린 인증 코드·카드·RFID·바코드·지문으로 열고, 누가 언제 열었는지 기록하며, 정전·네트워크 장애 시 열쇠로 래치를 푼다. (분야: 병원, 의원 독립형 언급)",
+   "figure": "1~4",
+   "unit": "서랍 단수",
+   "evidence_type": "사실",
+   "source_name": "Google Patents US7668620B2",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/US7668620",
+   "location": "Description, Claim 1, Claim 11",
+   "source_date": "2010-02",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "환자별 약품 빈을 서랍에 넣는 구조"
+  },
+  {
+   "ref": "e4",
+   "item": "TE-H03",
+   "summary": "Blum SERVO-DRIVE 제품 페이지: 손잡이 없는 서랍 앞판을 누르거나 손잡이를 살짝 당기면 서랍이 전동으로 열리고, 상부장 리프트(AVENTOS)는 버튼으로 다시 닫힌다. 열림 힘을 앞판 무게에 맞춰 자동 조정하고, 저항을 감지하면 열림을 멈추며, 정전 시 손으로 열 수 있다. 페이지는 주방 가구만 다룬다. (분야: 가구·주방)",
+   "figure": "305",
+   "unit": "mm(최소 캐비닛 내폭)",
+   "evidence_type": "주장",
+   "source_name": "Blum USA",
+   "source_type": "기업 자료",
+   "url": "https://www.blum.com/us/en/products/motion-technologies/servo-drive/",
+   "location": "SERVO-DRIVE 제품 페이지",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "전압·소비전력 표기 없음. 의료·실험실 적용 언급 없음"
+  },
+  {
+   "ref": "e5",
+   "item": "TE-H03",
+   "summary": "Spacesaver 'High-Density Mobile Systems' 페이지: 이동식 선반을 수동, 기계식 보조(손잡이), 전동(Eclipse Powered Systems)으로 나누며, 전동형은 버튼·LCD 터치스크린·제스처·앱(TUSC)으로 통로를 열고 PIN·배지로 감사 기록을 남기며 'soft-start, soft-stop'으로 깨지기 쉬운 물품에 대응한다고 설명. 안전장치로 Safety Sweep, Photo Sweep(적외선), Aisle Entry Sensor, Zero Force Sensor를 든다. 대상 산업에 Healthcare, Manufacturing, 창고·냉장 보관 포함. (분야: 공통)",
+   "figure": "4,000~10,000(기계식 보조), 3,000~30,000(ActivRAC)",
+   "unit": "lbs(캐리지 하중)",
+   "evidence_type": "주장",
+   "source_name": "Spacesaver Corporation",
+   "source_type": "기업 자료",
+   "url": "https://www.spacesaver.com/products/high-density-mobile-systems",
+   "location": "Control types, Safety features 섹션",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "전동형의 하중 수치는 페이지에 없음"
+  },
+  {
+   "ref": "e6",
+   "item": "TE-H03",
+   "summary": "Spacesaver 사례 'Storing Surgical Supplies': 미국 메릴랜드 Salisbury의 Peninsula Regional Medical Center 수술실 코어에서 와이어 카트·랙 70개 이상을 Spacesaver 이동식 시스템 7대로 바꿨고(사진 설명상 전동형), 서랍에는 소프트 물품·주사기·카테터, 경사 선반에는 봉합사를 두었다. 정형외과 물품만 100만 달러 이상. 같은 병원 입원약국·중앙멸균공급에서도 사용. (분야: 병원)",
+   "figure": "70개 이상→7대",
+   "unit": "카트·랙→이동식 시스템",
+   "evidence_type": "주장",
+   "source_name": "Spacesaver 사례 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.spacesaver.com/case-study/storing-surgical-supplies-compact-sterile-storage",
+   "location": "사례 본문, 사진 설명",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "게시일 없음(저작권 표기 2026). 본문은 수동·전동 구분을 명시하지 않음"
+  },
+  {
+   "ref": "e7",
+   "item": "TE-H04",
+   "summary": "메디게이트뉴스(2023-03-21) KIMES 2023 병원설비 기사: 명세CMK의 '드리고 SL'은 표준화된 'Smart Box'를 쓰는 물류 카트로 중앙공급실·물류창고에서 약제실·수술실 등으로 수액·약품·수술도구·린넨을 정해진 시간과 경로로 배송하며 야간·새벽 반복 운행을 내세웠다. 기사는 과거 병동별 보관에서 중앙 보관 후 필요 시 이송으로 바뀌어 이송 인력 필요가 커졌다고 적는다. (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "메디게이트뉴스",
+   "source_type": "언론",
+   "url": "https://medigatenews.com/news/129026417",
+   "location": "중앙공급실·물류 카트 단락",
+   "source_date": "2023-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "린넨·약제·수액 운반카트 변형 모델 개발 예정이라고 함. 카트째 교체 여부는 기사에 명시 없음"
+  },
+  {
+   "ref": "e8",
+   "item": "TE-H04",
+   "summary": "TUI 블로그(2019-12-06 게시, 2024-09-03 갱신): 하노버 공항에서 Gate Gourmet(gategroup)가 항공사 기준대로 트롤리·유닛을 채워 항공편별로 트럭에 싣고 정해진 계획에 따라 기체로 가져가며, 트롤리마다 편명·기체·등록부호·구간·날짜·출발시각·갤리·적재 위치 스티커를 붙인다. 회항 기체에서는 트롤리를 맞바꾸고, 바꾼 빈 트롤리는 트럭 뒤쪽에 고정해 케이터링 기지로 돌려보내 하역한다. 트롤리는 예냉되고 드라이아이스 칸이 있다. (분야: 항공 기내식)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "TUI.com Reiseblog",
+   "source_type": "기업 자료",
+   "url": "https://www.tui.com/blog/wie-kommen-eigentlich-bordverpflegung-und-bordshop-artikel-ins-flugzeug/",
+   "location": "본문(3편 턴어라운드 동행 서술)",
+   "source_date": "2019-12",
+   "lang": "de",
+   "source_check": "원문 확인",
+   "note": "항공사 블로그의 현장 동행 기록. 트롤리 수·무게 수치 없음"
+  },
+  {
+   "ref": "e9",
+   "item": "TE-H04",
+   "summary": "Aviation Pros(2023-12-19, 'How to Provide Quality Airline Catering'): Unifi Aviation 관계자는 기사가 기체로 가서 '이전 물품을 새 물품으로 맞바꾸고', 회수한 카트는 창고로 가져와 비우고 다음 항공편용으로 다시 채운다고 말한다. 트럭 하역은 갤리·기체 크기에 따라 10~30분, 한 갤리는 보통 같은 2명이 처리한다. (분야: 항공 기내식)",
+   "figure": "10~30",
+   "unit": "분(트럭 하역)",
+   "evidence_type": "주장",
+   "source_name": "Aviation Pros",
+   "source_type": "언론",
+   "url": "https://aviationpros.com/53079497",
+   "location": "본문 인용 단락",
+   "source_date": "2023-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "갤리당 2명"
+  },
+  {
+   "ref": "e10",
+   "item": "TE-H04",
+   "summary": "코메디닷컴(2024-06-27): 삼성창원병원이 스마트 로봇물류 업체 2곳과 한국로봇산업진흥원 '2024 서비스 로봇 실증사업'에 선정돼 2024-06~12월(약 7개월) 로봇이 주사기·반창고·거즈 등 치료 물품을 담은 카트를 병동에 가져다 놓고 사용이 끝난 카트를 회수해 물류창고로 옮기는 실증을 한다. 물류 이송 로봇, 카트형 물품장, 스마트 통합관제센터를 구축하며, 분당서울대병원 등 대형병원에서 쓰기 시작한 카트 이송 로봇을 1,000병상 이하 중형 병원으로 확산하기 위한 보완점 시험이 목표라고 적는다. (분야: 병원)",
+   "figure": "약 7",
+   "unit": "개월(실증 기간)",
+   "evidence_type": "사실",
+   "source_name": "코메디닷컴",
+   "source_type": "언론",
+   "url": "https://kormedi.com/1700553/",
+   "location": "본문",
+   "source_date": "2024-06",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "로봇 24시간 운행 서술. 업체명은 기사에 '2곳'으로만 표기"
+  },
+  {
+   "ref": "e11",
+   "item": "TE-H05",
+   "summary": "Spacesaver 사례 'Prescriptive Security for Prescription Delivery': 캐나다 몬트리올 Maisonneuve-Rosemont 병원이 벽체 일체형 양면 패스스루 락커에 맞춤 ControLoc 디지털 잠금을 달아, 약사가 잠긴 한쪽에서 환자별 약(고가 마약류 포함)을 넣고 지정 직원이 반대쪽에서 꺼낸다. 직원은 기존 RFID 카드로 로그인하면 배정된 문이 가장 낮은 번호부터 차례로 열리고, 모든 접근이 감사 로그로 남는다. 병원 관리자는 교대당 필요 인원이 줄었다고 말한다. (분야: 병원)",
+   "figure": "약 1년 반",
+   "unit": "평가 기간",
+   "evidence_type": "주장",
+   "source_name": "Spacesaver 사례 페이지",
+   "source_type": "기업 자료",
+   "url": "https://spacesaver.com/case-study/prescriptive-security-for-prescription-delivery",
+   "location": "사례 본문",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "칸 수·도입 연도 없음. 본문에 RFID 로그인과 고유 코드 입력이 함께 서술됨. TE-H02(벽체 매립 양면 수납)와도 관련"
+  },
+  {
+   "ref": "e12",
+   "item": "TE-H05",
+   "summary": "Guy's and St Thomas' NHS 뉴스(2026-09-15): Guy's Hospital Tower Wing 1층 승강기 로비 근처에 외래 약국용 스마트 락커 114칸을 설치해 24시간 운영하며, 의사·약국 직원이 대상 환자를 정하고 환자는 문자로 받은 고유 링크를 휴대폰에서 열어 약을 꺼낸다. 모든 약이 대상은 아니며 외래 약국은 Boots가 운영한다. (분야: 병원)",
+   "figure": "114",
+   "unit": "칸",
+   "evidence_type": "사실",
+   "source_name": "Guy's and St Thomas' NHS Foundation Trust",
+   "source_type": "공공·법령",
+   "url": "https://www.guysandstthomas.nhs.uk/news/guys-pharmacy-launches-medicine-collection-lockers",
+   "location": "뉴스 본문",
+   "source_date": "2026-09",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "락커 공급사 표기 없음"
+  },
+  {
+   "ref": "e13",
+   "item": "TE-H05",
+   "summary": "NHS Grampian 혁신 허브 'Pod Lockers'(2026-02-04 게시): 입원 환자가 스스로 약을 관리하도록 병상용 약품 락커를 영국 Kinetic-ID와 공동 개발 중이며, 의료진과 환자(ID 팔찌)만 열 수 있고 디지털 표시와 정보 로그로 간호사가 투약을 추적한다. Royal Aberdeen Children's Hospital에서 2024-06부터 의견 수렴, 선정 병동에서 평가 예정. (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "NHS Grampian",
+   "source_type": "공공·법령",
+   "url": "https://www.nhsgrampian.org/about-us/innovation-hub/our-projects/pod-lockers/",
+   "location": "프로젝트 페이지",
+   "source_date": "2026-02",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "'world-first' 표현은 기관 주장. 대수·병동 수 없음"
+  },
+  {
+   "ref": "e14",
+   "item": "TE-H05",
+   "summary": "Pitney Bowes 블로그 'Smart Lockers for Business'(2021-07-16 게시, 2026-10-07 수정): 사내 우편실 직원이 소포 바코드를 스캔해 추적 시스템에 등록하고 락커에 넣으면 수령인에게 알림이 가고, 수령인이 알림의 접근 바코드(또는 PIN)를 락커에서 스캔하면 칸이 열린다. 투입부터 수령·반납까지 누가 언제 꺼냈는지 기록하며, 사내 IT 장비 수리 맡기기 같은 캠퍼스 용도도 든다. (분야: 사무실 사내 배송)",
+   "figure": "61% 이상",
+   "unit": "스마트 락커 투자 계획 기업 비율(기업 주장 인용)",
+   "evidence_type": "주장",
+   "source_name": "Pitney Bowes",
+   "source_type": "기업 자료",
+   "url": "https://www.pitneybowes.com/us/blog/lockers-for-enterprise-business.html",
+   "location": "본문",
+   "source_date": "2021-07",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "2020년 소포 물량 약 17% 증가 등 통계는 출처 표기 불명확"
+  },
+  {
+   "ref": "e15",
+   "item": "TE-H05",
+   "summary": "보안뉴스(2020-04-21): 서울교통공사가 2018년 하반기부터 운영한 지하철 1~9호선 279개 역 무인 물품보관함(346개소, 5,557함)을 앱 'T-Locker 또타라커'로 예약·결제하게 했고, 2019년 이용은 약 117만 건(월평균 약 9.7만 건), 2020년 하반기 택배 반품·접수 기능 추가 계획을 밝혔다. (분야: 공공 보관함·택배)",
+   "figure": "5,557",
+   "unit": "함(279개 역)",
+   "evidence_type": "사실",
+   "source_name": "보안뉴스",
+   "source_type": "언론",
+   "url": "http://www.boannews.com/news/articleView.html?idxno=87703",
+   "location": "본문",
+   "source_date": "2020-04",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "기사 도입부 '5,500여개', 본문 '346개소, 5,557함'"
+  },
+  {
+   "ref": "e16",
+   "item": "TE-H05",
+   "summary": "김근식·김종훈, 융합정보논문지 8권 6호(2018-12, pp.193-199) '보안을 강화한 저비용 스마트 택배시스템의 융복합 기술개발': 칸마다 터치스크린 키오스크가 달린 공동형 무인 택배함은 10칸 기준 2018년 소비자가 약 3백만원대라 대형 아파트가 설치를 꺼린다고 쓰고, 스마트폰(블루투스 4.0)으로 최대 64칸을 제어하는 PLC 모듈 방식을 제안해 기존 대비 약 1/3 가격(1백만원)으로 공급된다고 적는다. 2018 국토교통부 범죄예방 건축고시 제10조 4항이 신규 아파트에 무인 택배 시설 설치를 권장한다고 인용. (분야: 공동주택 택배)",
+   "figure": "약 3백만원대(10칸 키오스크형) / 약 1백만원(제안형)",
+   "unit": "원",
+   "evidence_type": "사실",
+   "source_name": "융합정보논문지(koreascience)",
+   "source_type": "학술",
+   "url": "https://www.koreascience.or.kr/article/JAKO201809258120268.pdf",
+   "location": "1장 서론(p.194), 2.5절(p.197)",
+   "source_date": "2018-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "가격은 저자 서술(출처 표기 없음)"
+  },
+  {
+   "ref": "e17",
+   "item": "TE-H06",
+   "summary": "Pharmacy Times(2021-12-08) ASHP 2021 Midyear 발표 사례(Zafar·Deyhim·Bhakta, 'Implementation of an integrated mobile barcode-enabled medication dispense tracking system'): 이름이 밝혀지지 않은 미국 health system이 모바일 기기 바코드 투약 반출 추적을 1단계 약제부 배송원(수시 배송), 2단계 약제 기사의 일일 카트 교환(정기 약) 순으로 도입했고, 간호사에게는 투약기록(MAR)에 보이는 추적 기록 읽는 법을 교육했다. 누락 약 요청 1,000건당 재반출이 218건에서 163건으로 약 25% 줄었다. (분야: 병원)",
+   "figure": "218→163",
+   "unit": "재반출/누락 약 요청 1,000건",
+   "evidence_type": "주장",
+   "source_name": "Pharmacy Times",
+   "source_type": "언론",
+   "url": "https://www.pharmacytimes.com/view/case-study-barcode-enabled-medication-dispense-tracking-system-reduces-re-dispenses-at-health-system",
+   "location": "본문",
+   "source_date": "2021-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "제품·공급사 미표기. 수령 시점 스캔 단계는 기사에 상세하지 않음. 일일 카트 교환이 TE-H04와 연결"
+  },
+  {
+   "ref": "e18",
+   "item": "TE-H06",
+   "summary": "Peek·Campbell·Kelm, Hospital Pharmacy 2016;51(8):646-653 'Impact of Medication Dose Tracking Technology on Nursing Practice': Duke University Hospital(957병상) 심흉부 중환자실에서 바코드 추적 PharmTrac.PD로 약사·기사가 정맥 조제물·경구 주사기를 수거부터 배송까지 여러 지점에서 스캔하고 간호사가 포털로 위치를 조회하게 했다. 반출당 약 요청이 0.0579→0.0513(11.4%↓, 약 527건 회피), 포털 조회 295건(68명), 요청 1건당 기사 시간 중앙값 7분($2.01), 병원 전체 연 $46,485 절감 추정. 비무작위 단일 병동, 간호사 교체·포털 위치 문제로 사용이 기대보다 적었다. 서명 수집은 언급 없음. (분야: 병원)",
+   "figure": "11.4",
+   "unit": "%(반출당 약 요청 감소)",
+   "evidence_type": "사실",
+   "source_name": "Hospital Pharmacy (PMC5030876)",
+   "source_type": "학술",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5030876",
+   "location": "Methods, Results, Limitations",
+   "source_date": "2016-09",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "절감액은 저자 추정(약값·간호사 시간 제외)"
+  },
+  {
+   "ref": "e19",
+   "item": "TE-H06",
+   "summary": "TUI 블로그(2019-12-06, 2024-09-03 갱신) 기내식 트롤리 교체 동행기: 트롤리 적재 후 승무원이 납품서(Lieferschein)와 물품을 대조하고 수령을 확인(quittieren)하며 서류에 서명한다. 트롤리 라벨 번호가 갤리 적재 위치 번호와 맞춰져 있다. (분야: 항공 기내식)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "TUI.com Reiseblog",
+   "source_type": "기업 자료",
+   "url": "https://www.tui.com/blog/wie-kommen-eigentlich-bordverpflegung-und-bordshop-artikel-ins-flugzeug/",
+   "location": "인계(Übergabe) 단락",
+   "source_date": "2019-12",
+   "lang": "de",
+   "source_check": "원문 확인",
+   "note": "같은 URL을 TE-H04(e8)에서도 사용, 내용은 다름"
+  },
+  {
+   "ref": "e20",
+   "item": "TE-H06",
+   "summary": "한성쇼케이스 블로그(2025-12-29) 스마트도어 쇼케이스: 카드 삽입·앱 인증 전에는 솔레노이드 락으로 문이 잠기고, 선반 아래 로드셀이 무게 변화를 0.1g 단위로 감지하며 비전 AI가 상품을 인식해 꺼낸 상품을 실시간으로 계산한다고 설명. 온도가 설정 범위를 벗어나면 알림. (분야: 무인 매장)",
+   "figure": "0.1",
+   "unit": "g(무게 감지 단위, 판매사 주장)",
+   "evidence_type": "주장",
+   "source_name": "한성쇼케이스 블로그",
+   "source_type": "기업 자료",
+   "url": "https://blog.hansungshowcase.kr/스마트도어쇼케이스-매출-증대-효과-인건비는-줄이고-보안-기술은-높이는-마케팅-전략-89708",
+   "location": "작동 방식 단락",
+   "source_date": "2025-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "약국·병원 적용 언급 없음"
+  },
+  {
+   "ref": "e21",
+   "item": "TE-H06",
+   "summary": "검색 결과 요약: 국내 학술 논문 '무인 매장을 위한 실시간 상품 인식 및 데이터 검증 기반 스마트 쇼핑 카트 구현'은 비전 객체 인식에 무게 센서 상호 검증을 더해 오류를 줄였다고 보고하며 객체 인식 정확도를 81%로 적는다. (분야: 무인 매장·연구)",
+   "figure": "81",
+   "unit": "%(객체 인식 정확도)",
+   "evidence_type": "사실",
+   "source_name": "교보문고 스콜라",
+   "source_type": "학술",
+   "url": "https://scholar.kyobobook.co.kr/article/detail/4010071788059",
+   "location": "초록(검색 요약)",
+   "source_date": "",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "원문 미열람. 저자·연도 미확인"
+  },
+  {
+   "ref": "e22",
+   "item": "TE-H02",
+   "summary": "Pitney Bowes 블로그(2024-05-08 게시) 후면 적재 스마트 락커: 우편센터 벽 안에 매립해 직원은 뒤쪽에서 칸 문을 연 채로 소포를 넣고(핸드헬드로 소포 바코드→칸 바코드 스캔), 수령인은 이메일로 받은 고유 바코드를 앞면에서 스캔해 꺼낸다. 앞면 키오스크 로그인·로그아웃 없이 수령과 적재를 동시에 하고, 도착부터 수령까지 chain of custody를 기록한다고 주장. 병원 언급 없음. (분야: 사무실·우편센터)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Pitney Bowes",
+   "source_type": "기업 자료",
+   "url": "https://www.pitneybowes.com/us/blog/rearloadingsmartlockers.html",
+   "location": "본문",
+   "source_date": "2024-05",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "수치 없음. TE-H05(사내 락커)와도 관련"
+  },
+  {
+   "ref": "e23",
+   "item": "TE-H02",
+   "summary": "Parcel Pending 블로그(2023-10-16 게시, 2026-03-18 갱신) 'Rear Loading Lockers' 캠퍼스 사례 설명: 소포는 락커 뒤의 보안 우편실로 들어오고, 뒷문을 열어 둔 채 직원이 적재하는 동안 학생은 앞면에서 수령한다. 적재부가 뒤쪽에 있어 도심 캠퍼스처럼 좁은 공간에 맞춰 구성한다고 주장. 대학명 없음. (분야: 대학 캠퍼스 우편실)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Parcel Pending(Quadient)",
+   "source_type": "기업 자료",
+   "url": "https://www.parcelpending.com/en-us/?p=31835",
+   "location": "본문",
+   "source_date": "2023-10",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "소비 통계(Statista·NRF 인용) 외 운영 수치 없음"
+  },
+  {
+   "ref": "e24",
+   "item": "TE-H02",
+   "summary": "미국 우정청 USPS-STD-4C 'rear loader' 절: 벽면 매립형 우편 수취함 유형 1V-3~1V-8의 높이 기준으로 소포 락커 칸 바닥 15인치 이상(1V-3은 15~17인치), 고객 칸 바닥 28인치 이하, 고객 잠금장치 67인치 이하를 정한다. 설치 주석의 Arrow 잠금 높이(36~48인치)는 유형 목록(48인치 이상)과 어긋난다. (분야: 공동주택·우편)",
+   "figure": "15 / 28 / 67",
+   "unit": "inch(바닥 기준 높이)",
+   "evidence_type": "사실",
+   "source_name": "USPS Engineering Standards USPS-STD-4C",
+   "source_type": "공공·법령",
+   "url": "https://about.usps.com/publications/engineering-standards-specifications/spusps-std-4c001/rear_loader.html",
+   "location": "rear loader 절, 설치 주석",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "후면 적재 정의·벽 매립 방법은 이 절에 없음"
+  },
+  {
+   "ref": "e25",
+   "item": "TE-B04",
+   "summary": "LG전자 보도자료(2022-11-22): 서랍형 클로이 서브봇에 지정맥 생체 인증을 처음 적용하고 병원정보시스템(HIS)·로봇관제시스템을 연동해 지정된 인원만 서랍을 열 수 있게 했으며, 시스템→로봇 정보 전달에 통신 암호화를 적용. 용인세브란스병원에 서브봇 4대·가이드봇 3대를 공급해 혈액 검체·의약품을 입원실·약제실·주사실에 순차 배송(한국로봇산업진흥원 서비스 로봇 실증사업). (분야: 병원)",
+   "figure": "4",
+   "unit": "대(서브봇)",
+   "evidence_type": "주장",
+   "source_name": "LG전자",
+   "source_type": "기업 자료",
+   "url": "https://lg.co.kr/media/release/25593",
+   "location": "보도자료 본문",
+   "source_date": "2022-11",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "B3:e13(메디게이트뉴스)과 같은 사실의 원 보도자료. 서랍의 전동 개폐 여부는 명시 없음"
+  },
+  {
+   "ref": "e26",
+   "item": "TE-B04",
+   "summary": "비즈한국(2025-04-10): 현대차·기아가 한림대의료원과 로봇 친화 병원 협약을 맺고 병원 특화 배송 로봇, 관제, 안면 인식 인증, 특수 물품 배송 추적 시스템을 개발하기로 했다. 한림대성심병원은 11종 77대 로봇을 쓰며 약제팀 효용이 가장 크다고 하나, 의료진은 직접 효용이 적다고 보고, 검체는 컨베이어나 사람이 더 빠를 수 있다는 교수 발언, 대당 평균 수억 원 비용과 경사·수동문·제조사가 다른 승강기 혼재 같은 건물 문제를 장애로 든다. (분야: 병원)",
+   "figure": "77",
+   "unit": "대(11종, 한림대성심병원)",
+   "evidence_type": "사실",
+   "source_name": "비즈한국",
+   "source_type": "언론",
+   "url": "https://bizhankook.com/articles/29394.html",
+   "location": "본문",
+   "source_date": "2025-04",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "지정맥 인증 후 입구 개방 구상은 검색 요약에만 나오고 원문 요약에서는 '안면 인식 인증'으로 확인됨"
+  },
+  {
+   "ref": "e27",
+   "item": "TE-D01",
+   "summary": "검색 결과 요약: 중국 Tongde Medical Technology(Ganzhou)의 MedicalExpo 게시 'ISO Modular Trays and Baskets'는 60×40cm·30×40cm, 높이 5·10·20cm, ABS 또는 폴리카보네이트, 중성 세제·소독제 기계 세척 가능, 최대 하중 80kg으로 표기하고, 병원·요양시설이 중앙 약국·보관실에서 병동·환자 침상까지 약품·의료기기를 보관·취급·운반하는 용도라고 설명한다. (분야: 병원·요양시설)",
+   "figure": "80",
+   "unit": "kg(최대 하중)",
+   "evidence_type": "주장",
+   "source_name": "MedicalExpo(Tongde Medical Technology)",
+   "source_type": "기업 자료",
+   "url": "https://www.medicalexpo.com/prod/tongde-medical-technology-ganzhou-co-ltd/product-4580602-1130751.html",
+   "location": "제품 페이지(검색 요약)",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "페이지 직접 열기는 403. 국내 납품·국내 제조사는 이번 한국어 검색에서도 확인 안 됨"
+  },
+  {
+   "ref": "e28",
+   "item": "TE-D01",
+   "summary": "LISTA 온라인 카탈로그: ISO 모듈 바스켓 600×400×200mm(품번 78.002.000), 옆면 개방·바닥 막힘, 폴리카보네이트, 하중 35kg, 자중 0.9kg, 캐비닛 서랍 스토퍼 일체형, 같은 크기끼리 적층 가능. 적용 분야·가격 표기 없음. (분야: 공통)",
+   "figure": "35",
+   "unit": "kg(바스켓 하중)",
+   "evidence_type": "주장",
+   "source_name": "LISTA",
+   "source_type": "기업 자료",
+   "url": "https://app.lista.com/en/ISO-modular-basket-WxDxH-600x400x200mm-open-at-the-sides-closed-at-the-bottom-35kg-polycarbonate-3377065.html",
+   "location": "제품 페이지",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "LISTA는 산업용 공구·부품 보관 가구 제조사로 1차 B4에서 의료기기 캐비닛도 확인됨"
+  },
+  {
+   "ref": "e29",
+   "item": "TE-D01",
+   "summary": "위키백과 'Euro container': 독일 자동차산업협회 VDA 4500(KLT 체계)으로 정의된 적층형 산업용 용기로 바닥 600×400mm·400×300mm(두 개가 1,200×800mm 유로팔레트를 채움), 높이 증분 132.5mm(일반)·265mm(높은형), 회색 폴리프로필렌 사출이 일반적이며 자동차 제조·포장·유통에서 쓴다. ISO 3394·DIN EN 13199 언급은 없다. (분야: 제조·유통)",
+   "figure": "600×400 / 400×300",
+   "unit": "mm(바닥 치수)",
+   "evidence_type": "사실",
+   "source_name": "Wikipedia",
+   "source_type": "커뮤니티",
+   "url": "https://en.wikipedia.org/wiki/Euro_container",
+   "location": "Dimensions 섹션",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "병원 ISO 600×400 모듈과 같은 바닥 치수의 제조·물류 용기 계열"
+  },
+  {
+   "ref": "e30",
+   "item": "TE-D04",
+   "summary": "Smartsheet 기사(2016-09-01 게시, 2025-06-12 갱신): 투빈 칸반을 조립 라인 나사 예로 설명(첫 빈이 비면 카드를 'To Order' 보드에 걸고 둘째 빈을 쓰는 동안 빈 빈을 채워 돌려보냄)하고, 제조 현장 컨설턴트가 한 공장에서 첫 달에 카드의 약 30%를 잃어 카드를 크게 만들고 구역별 색으로 나눴다고 말한다. 반려견 하네스 제조사 2 Hounds Design은 카드 1장=하네스 5개 생산 단위로 쓴다. (분야: 제조)",
+   "figure": "약 30",
+   "unit": "%(첫 달 칸반 카드 분실)",
+   "evidence_type": "의견",
+   "source_name": "Smartsheet",
+   "source_type": "기업 자료",
+   "url": "https://smartsheet.com/understanding-kanban-inventory-management-and-its-uses-across-multiple-industries",
+   "location": "Two-bin 설명, 전문가 인용 단락",
+   "source_date": "2025-06",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "카드 분실 수치는 개인 발언"
+  },
+  {
+   "ref": "e31",
+   "item": "TE-D04",
+   "summary": "같은 Smartsheet 기사: 미국 미용·체중 관리 클리닉 8곳 네트워크 Injectco는 의료 소모품·주사제·검사 재료·교육 키트마다 라벨 빈과 QR 코드를 두고 마지막 단위를 쓰면 직원이 QR을 스캔해 재주문 요청을 내는 물리 빈+디지털 혼합 칸반을 쓰며, 제품 폐기 40% 감소, 시술자 1인당 주 2시간 절약을 주장한다. (분야: 의원·미용 클리닉)",
+   "figure": "40 / 2",
+   "unit": "%(폐기 감소) / 시간/주·시술자",
+   "evidence_type": "주장",
+   "source_name": "Smartsheet",
+   "source_type": "기업 자료",
+   "url": "https://smartsheet.com/understanding-kanban-inventory-management-and-its-uses-across-multiple-industries",
+   "location": "Injectco 인용 단락",
+   "source_date": "2025-06",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "순수 투빈이 아닌 혼합 칸반. 클리닉 창업자 발언으로 단일 출처"
+  },
+  {
+   "ref": "e32",
+   "item": "TE-D04",
+   "summary": "TPSynergy 고객 사례(casestudies.com): 수동 투빈 칸반에서 배송 중 신호(카드)가 가끔 사라져 재고 부족이 생기던 제조사가 시스템에서 출력한 바코드 칸반 카드로 빈이 비면 공급사에 즉시 알리는 e-칸반으로 바꾸고 EDI(주문·출하 통지)와 QuickBooks(청구)를 연동했다. 결과는 '훨씬 빠른 재보급'으로만 적고 수치는 없다. (분야: 제조)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "TPSynergy(casestudies.com)",
+   "source_type": "기업 자료",
+   "url": "https://www.casestudies.com/company/tpsynergy/case-study/electronic-kanban-manufacturing-company-customer-case-study",
+   "location": "사례 본문",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "회사명·업종·시점 없음"
+  },
+  {
+   "ref": "e33",
+   "item": "TE-D04",
+   "summary": "검색 결과 요약: 2011-07 SlideShare 자료 'Case Study: Benefits of transitioning from manual Kanban to eKanban - major medical device mfg'는 대형 의료기기 제조사가 수동 칸반에서 결품이 일상적으로 생기다가, 빈 빈을 스캔하면 공급사로 전자 보충 신호가 자동 전송되는 eKanban으로 바꿨다고 적는다. 수치 결과는 검색 요약에 없음. (분야: 의료기기 제조)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "SlideShare",
+   "source_type": "기업 자료",
+   "url": "https://de.slideshare.net/fkapper/case-study-benefits-of-transitioning-from-manual-kanban-to-e-kanbanmajor-medical-device-mfgjul11",
+   "location": "슬라이드(검색 요약)",
+   "source_date": "2011-07",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "페이지 로드 실패로 원문 미확인"
+  },
+  {
+   "ref": "e34",
+   "item": "TE-D08",
+   "summary": "데일리팜(2021-02-01): 의약품 도매 뉴신팜의 경기 김포 물류센터(대지 11,770㎡, 지상 5층, 보관면적 8,000여 평, 12,000 파레트, 2013 준공·2017 증축)는 2~10℃ 냉장시설 4개실 250평에 보조팬·알람 시스템·자가발전·분기별 맵핑을 갖추고, 냉장 배송차량과 온도 트래킹 시스템을 두며 옆 50여 평에 초저온 보관 기초공사를 마쳤다. (분야: 의약품 유통)",
+   "figure": "4개실 250",
+   "unit": "평(냉장시설)",
+   "evidence_type": "사실",
+   "source_name": "데일리팜",
+   "source_type": "언론",
+   "url": "https://www.dailypharm.com/user/news/54746",
+   "location": "본문",
+   "source_date": "2021-02",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "투자액 표기 없음"
+  },
+  {
+   "ref": "e35",
+   "item": "TE-D08",
+   "summary": "데일리팜(2021-03-25): 식약처 '의약품 등의 안전에 관한 규칙' 개정안 입법예고(의견 2021-05-24까지)는 냉장·냉동 보관 의약품 운송 시 자동온도기록장치 등을 반드시 갖추게 하고, 온도를 조작할 수 있는 장치 설치를 금지하며 온도기록 조작 시 행정처분 기준을 둔다. 도매상 종사자 교육 대상도 전 종사자로 넓힌다. (분야: 의약품 유통)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "데일리팜",
+   "source_type": "언론",
+   "url": "https://m.dailypharm.com/user/news/53193",
+   "location": "본문",
+   "source_date": "2021-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "법령 원문(law.go.kr) 조문 번호는 미확인"
+  },
+  {
+   "ref": "e36",
+   "item": "TE-D08",
+   "summary": "데일리팜(2022-01-20): 냉장·냉동 의약품 운송 시 자동온도기록 장치를 갖추고 운송기록에 온도를 적는 의무가 품목허가자·수입자·도매상에 대해 생물학적제제는 2022-01-20부터(6개월 계도), 냉장·냉동 의약품은 2022-07-21부터 시행된다. 근거는 '의약품 등의 안전에 관한 규칙', '약사법 시행규칙'(도매상 처분 기준), '생물학적 제제 등의 제조·판매관리 규칙'. 제조·수입업자 위반 시 1차 판매업무정지 3개월, 2차 6개월, 3차 허가 취소. 약국·의료기관 의무는 기사에 없음. (분야: 의약품 유통)",
+   "figure": "3 / 6",
+   "unit": "개월(1차·2차 판매업무정지)",
+   "evidence_type": "사실",
+   "source_name": "데일리팜",
+   "source_type": "언론",
+   "url": "https://dailypharm.com/user/news/43514",
+   "location": "본문",
+   "source_date": "2022-01",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "기사 안에서 계도기간 6개월과 '7월 17일부터 처분' 날짜가 맞지 않음"
+  },
+  {
+   "ref": "e37",
+   "item": "TE-D08",
+   "summary": "한성쇼케이스 블로그(2026-03-18) '스마트도어쇼케이스 구매 전 필수 체크': 카드 삽입이나 앱 QR 인증으로 문이 열리고 문을 닫으면 AI 카메라·무게 센서가 인식해 자동 결제하는 무인 냉장 쇼케이스의 1도어 소형(약 400L급) 가격을 A사(수입 OEM) 130만 원대, B사(국내 중소) 190만 원대, 자사 280만 원대~로 비교한다. 냉기 습기가 도어락 센서에 맺혀 생기는 오작동이 현장 A/S 사유 중 가장 흔하다며 장마·한여름 매장 에어컨을 24도 정도로 유지하라고 권한다. (분야: 무인 매장·식음료)",
+   "figure": "130만 / 190만 / 280만~",
+   "unit": "원(1도어 약 400L급, 판매사 비교)",
+   "evidence_type": "주장",
+   "source_name": "한성쇼케이스 블로그",
+   "source_type": "기업 자료",
+   "url": "https://blog.hansungshowcase.kr/post-01b01936",
+   "location": "가격 비교·운영 주의 단락",
+   "source_date": "2026-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "판매사 자료. 검색 요약에는 대당 300만~500만 원 서술도 있었으나 원문 대응 미확인"
+  },
+  {
+   "ref": "e38",
+   "item": "TE-D09",
+   "summary": "UC San Diego 연구실 규제약물 보관 기준: Schedule I은 견고한 잠금 캐비닛·금고·강철 캐비닛, Schedule II~V는 위·아래에서 접근할 수 없는 금고·잠금함·잠금 서랍, carfentanil 등은 미 정부 Class V 보안 용기 상당. 금고는 바닥·벽·벤치에 고정하거나 도난을 막을 만큼 무거워야 한다. DEA 불시 점검에 대비해 열쇠 대신 재설정 가능한 다이얼 자물쇠를 권하고, 퇴직자 발생 시 조합 변경·열쇠 회수를 CS 로그북에 기록한다. 전자 잠금은 다루지 않는다. (분야: 실험실·연구)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "UC San Diego Blink",
+   "source_type": "공공·법령",
+   "url": "https://blink.ucsd.edu/safety/research-lab/controlled-substances/storage.html",
+   "location": "Storage requirements 섹션",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "대학 내부 규정"
+  },
+  {
+   "ref": "e39",
+   "item": "TE-D09",
+   "summary": "UCLA EHS 'Storage of Controlled Substances and Accessibility': Schedule I·II는 이중 잠금 금고 또는 강철 캐비닛(잠긴 책상 서랍 안 강철 잠금함 등), III~V는 위·아래에서 접근 불가한 잠금 서랍·캐비닛, 휴대용 금고는 불충분. 750파운드 미만 보관함은 영구 구조물에 고정하거나 750파운드를 넘어야 한다. 직원 변동 시 조합 변경, 열쇠는 승인 인원이 직접 보관하거나 잠금함에 두고, 접근을 1~2명으로 제한할 것을 권고. 사용 기록은 라벨 없이 별도 장소에 보관. 전자 잠금·보관함 접근 기록은 언급 없음. (분야: 실험실·연구)",
+   "figure": "750",
+   "unit": "lb(고정 면제 무게 기준)",
+   "evidence_type": "사실",
+   "source_name": "UCLA EHS",
+   "source_type": "공공·법령",
+   "url": "https://ehs.ucla.edu/storage-controlled-substances-and-accessibility",
+   "location": "Storage requirements, Access 섹션",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "대학 내부 규정. 다른 대학(Tulane·Kennesaw 등)도 2중 장벽·접근 명단을 요구한다는 검색 요약"
+  },
+  {
+   "ref": "e40",
+   "item": "TE-H05",
+   "summary": "전자신문(2026-09-14): CJ올리브영이 온라인 주문 '오늘드림' 픽업용 무인 스마트 보관함 '픽업락커'를 신용산점·역삼중앙점 매장 안에 시범 설치했고, 앱 주문·포장 완료 시 생성되는 바코드를 보관함에 인식시켜 수령한다. 두 매장에서 오늘드림 픽업 주문의 86%가 픽업락커로 전달됐고 이용 만족도 99점(100점 만점), 지난해 픽업 주문 건수는 전년 대비 57% 늘었다. 다음 달 용산구 플러스점은 매장 밖에 설치하고, 내년 전국 주요·신규 매장 확산과 정식 전환을 검토. (분야: 매장 픽업·리테일)",
+   "figure": "86",
+   "unit": "%(시범 매장 픽업 주문 중 락커 전달 비율)",
+   "evidence_type": "주장",
+   "source_name": "전자신문",
+   "source_type": "언론",
+   "url": "https://www.etnews.com/20260914000266",
+   "location": "본문",
+   "source_date": "2026-09",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "칸 수·공급사·운영 시간 없음"
+  },
+  {
+   "ref": "e41",
+   "item": "TE-H05",
+   "summary": "USPS Postal Bulletin(2023-10-05): 미국 우정청이 일부 우체국 로비에 스마트 락커를 설치하고(다수 24시간 접근), 수령인은 이메일로 받은 QR 코드를 스캔해 소포를 꺼내며, 발송인은 락커 배달 시각과 수령 시각을 볼 수 있다. 설치 수·보관 기한은 없음. (분야: 우편·라스트마일)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "USPS Postal Bulletin 22634",
+   "source_type": "공공·법령",
+   "url": "https://about.usps.com/postal-bulletin/2023/pb22634/html/info_005.htm",
+   "location": "Info 005",
+   "source_date": "2023-10",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "TE-H06(QR 스캔 수취 확인)과도 관련"
+  },
+  {
+   "ref": "e42",
+   "item": "TE-H01",
+   "summary": "イプロス 제품 페이지: 日本エアーテック '自動扉付シャワーパスボックス' AASB06-20.27.20는 외형 W2500×D2656×H3250mm, 강판 소부도장, AC200V 3상 약 4,200VA(컨베이어 제외), HEPA×4로 0.3μm 99.99% 이상, 에어제트 시 약 56m3/min, 순환 시 약 15m3/min 처리 풍량. 가격·납기는 문의. (분야: 공장·클린룸 공통)",
+   "figure": "W2500×D2656×H3250",
+   "unit": "mm(외형)",
+   "evidence_type": "주장",
+   "source_name": "イプロス(日本エアーテック)",
+   "source_type": "기업 자료",
+   "url": "https://www.ipros.com/product/detail/2000862039",
+   "location": "사양표",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "자동문·컨베이어를 붙인 대형 물품 반입용. 인터록·적용 업종은 페이지에 없음"
+  },
+  {
+   "ref": "e43",
+   "item": "TE-H01",
+   "summary": "イプロス(ものづくり) 제품 페이지: ニットー冷熱製作所 'クリーン機器 パスボックスシリーズ'는 클린룸 물품 수수 시 사람 출입을 줄여 먼지 발생을 억제하는 용도로 표준형 NPB-555·NPB-666, 4개 제트 노즐 에어샤워 부착 NPB-868J, 순환 에어 부착 NPB-868R을 낸다. 가격은 문의. (분야: 공장·클린룸 공통)",
+   "figure": "4",
+   "unit": "개(제트 노즐, NPB-868J)",
+   "evidence_type": "주장",
+   "source_name": "イプロス(ニットー冷熱製作所)",
+   "source_type": "기업 자료",
+   "url": "https://mono.ipros.com/product/detail/2000148223",
+   "location": "제품 페이지",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "이번 일본어 검색에서 식품공장·연구소 패스박스 도입 사례 자체는 찾지 못함"
+  },
+  {
+   "ref": "e44",
+   "item": "TE-H01",
+   "summary": "グローバルインフォメーション 판매 360iResearch 보고서 '클린룸용 패스박스 시장 2025~2030'(2025-08-28, 192쪽): 세계 시장 2024년 9억 88만 달러, 2025년 9억 5,620만 달러, 2030년 12억 9,416만 달러, CAGR 6.22%. 최종 사용자 구분은 전자, 식품·음료, 의료, 의약품이고, 용도는 문서·물질·샘플·공구 전달, 설치는 바닥형·벽걸이, 조작은 자동·수동. 주요 기업 17곳(Terra Universal, ESCO Micro, Nicomac 등). (분야: 공통)",
+   "figure": "9억 5,620만(2025) / 12억 9,416만(2030)",
+   "unit": "미국 달러",
+   "evidence_type": "추정",
+   "source_name": "グローバルインフォメーション(360iResearch)",
+   "source_type": "업계 보고서",
+   "url": "https://www.gii.co.jp/report/ires1677087-cleanroom-pass-box-market-by-type-material-type.html",
+   "location": "보고서 개요 페이지",
+   "source_date": "2025-08",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "보고서 가격 3,939달러부터. 본문 미열람"
+  },
+  {
+   "ref": "e45",
+   "item": "TE-H06",
+   "summary": "Onfleet 약국 배송 소프트웨어 페이지: 환자 정보를 암호화한 바코드를 기사가 스캔해 적재·배송을 확인하고, 전자 서명·타임스탬프 사진·신분증 확인·연령 확인을 배송 유형별 수령 증빙(POD)으로 설정하며, 인계마다 GPS 시각을 기록해 내보낼 수 있는 작업 이력으로 감사에 대응한다고 설명. 규제약물 배송은 별도 증빙 흐름을 설정할 수 있다고 하나 단계는 적지 않는다. (분야: 약국 배송·라스트마일)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Onfleet",
+   "source_type": "기업 자료",
+   "url": "https://onfleet.com/pharmacy",
+   "location": "Proof of delivery 섹션",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "가격은 별도 페이지. 검색 요약에는 제3자 배송 파트너도 같은 POD 절차를 따라야 한다는 서술"
+  },
+  {
+   "ref": "e46",
+   "item": "TE-H03",
+   "summary": "Advantech AMiS-870 Automated Dispensing Cabinet 페이지: 수술실·간호 스테이션용 자동 분배 캐비닛으로 RFID 빈 96개, 실시간 재고 알림, 시스템 연동용 개방 API를 든다. 서랍 구동(전동 개폐) 방식·치수는 페이지에 없다. (분야: 병원)",
+   "figure": "96",
+   "unit": "RFID 빈",
+   "evidence_type": "주장",
+   "source_name": "Advantech",
+   "source_type": "기업 자료",
+   "url": "https://alitek.advantech.com/products/Automated-Dispensing-Cabinet/mod/2E599D00-8FE0-4489-BDC8-67714CDB4439",
+   "location": "제품 페이지",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "전동 서랍 여부 미확인. 중국어 검색 결과로 만남"
+  },
+  {
+   "ref": "e47",
+   "item": "TE-H03",
+   "summary": "검색 결과 요약: 중국 실용신안 CN205457296U '特殊药品管理柜的抽屉弹出机构'(특수 의약품 관리 캐비닛의 서랍 팝업 기구)는 전기 제어 잠금·스프링·걸쇠로 운영 센터 지시에 따라 해당 서랍을 튀어나오게 해 찾는 시간을 줄인다고 기술한다. (분야: 병원·약품 관리)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Espacenet 서지(BVB 도서관 목록 경유)",
+   "source_type": "특허",
+   "url": "https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_epo_espacenet_CN205457296UU",
+   "location": "초록(검색 요약)",
+   "source_date": "",
+   "lang": "zh",
+   "source_check": "검색 요약",
+   "note": "원문 열기 실패(도서관 호스트 접속 불가, Google Patents 503). 출원인·연도 미확인"
+  },
+  {
+   "ref": "e48",
+   "item": "TE-H05",
+   "summary": "검색 결과 요약: Becker's Hospital Review 'Georgia hospital installs pharmacy smart lockers for employees'는 미국 조지아의 Phoebe Putney Memorial이 원내 약국 옆, 배지 출입이 필요한 보안 구역에 직원용 약국 스마트 락커를 두고, 처방이 준비되면 직원에게 코드가 담긴 전자 메시지를 보내며, 락커에 약사 복약 상담용 통신 기능이 있다고 전한다. (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Becker's Hospital Review",
+   "source_type": "언론",
+   "url": "https://www.beckershospitalreview.com/pharmacy/georgia-hospital-installs-pharmacy-smart-lockers-for-employees/",
+   "location": "기사(검색 요약)",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "원문 열기 403. 게시일·칸 수·공급사 미확인"
+  },
+  {
+   "ref": "e49",
+   "item": "TE-H05",
+   "summary": "검색 결과 요약: 싱가포르 SingHealth HealthXchange 기사 'Queue no more for your medicine'은 Singapore General Hospital이 24시간 약 수령 락커를 캠퍼스 전 직원에게 열었고, 약제부는 찾아가지 않은 약이 3분의 1 줄어 재포장 빈도가 줄었다고 보고하며, 기술에 익숙지 않은 직원에게 단계별 안내서가 도움이 됐고 경영진 지지가 도입을 앞당겼다고 적는다. (분야: 병원)",
+   "figure": "3분의 1",
+   "unit": "미수령 약 감소",
+   "evidence_type": "주장",
+   "source_name": "SingHealth HealthXchange",
+   "source_type": "기업 자료",
+   "url": "https://www.healthxchange.sg/news/queue-no-more-for-your-medicine",
+   "location": "기사(검색 요약)",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "원문 열기 404. 시점·칸 수 미확인"
+  }
+ ],
+ "not_found": [
+  {
+   "item": "TE-H03",
+   "queries": [
+    "전동 모빌랙 병원 납품 설치 사례 전동식 이동 선반",
+    "电动抽屉 自动弹出 智能柜 医院 耗材柜 实验室 电动升降 储物 产品"
+   ],
+   "note": "병원 쪽 국내 미발견(국내 전동 모빌랙·전동 서랍의 병원 납품 기록 없음). 실험실 전동 서랍·승강 제품 사양·가격 미발견. 중국 실용신안 CN205457296U는 원문 열기 실패"
+  },
+  {
+   "item": "TE-H04",
+   "queries": [
+    "케이스카트 수술실 중앙공급실 카트 교환 방식 물품 공급"
+   ],
+   "note": "병원 쪽 국내 미발견: 국내 수술실·시술실 카트째 교체 운영 자료 없음(2004 국내 논문 PDF는 글꼴 문제로 본문 추출 실패). 호텔 객실 카트 교체 운영 자료는 예산 소진으로 미실행(기존 C7:e9 연결)"
+  },
+  {
+   "item": "TE-H05",
+   "queries": [
+    "병원 스마트 보관함 무인 락커 약 수령 검체 물품 전달 도입",
+    "사내 스마트 락커 무인 택배 보관함 사무실 우편물 수령 도입 사례"
+   ],
+   "note": "병원 쪽 국내 미발견(국내 병원 약·물품 수취 락커 사례 없음, 배송로봇 기사만 나옴). 국내 기업 사내 락커 도입 사례 미발견"
+  },
+  {
+   "item": "TE-H06",
+   "queries": [
+    "hospital pharmacy delivery tracking barcode scan proof of delivery nurse unit receipt signature chain of custody software",
+    "무게 센서 무인 냉장고 스마트 자판기 문 열고 꺼내면 자동 결제 무인 매장"
+   ],
+   "note": "버튼 방식 수취 확인을 직접 다룬 자료 미발견(병원·병원 밖 모두). 국내 병원 수취 스캔 운영 사례 미발견"
+  },
+  {
+   "item": "TE-H01",
+   "queries": [
+    "패스박스 병원 설치 수술실 조달 구매 단가 스텐 패스박스 인터록",
+    "パスボックス 導入事例 食品工場 研究所 クリーンルーム 受け渡し"
+   ],
+   "note": "병원 쪽 국내 미발견(국내 병원 설치·나라장터 단가 없음). 병원 밖 쪽 구체 도입 사례(식품공장·연구소) 미발견, 제품·시장 자료만 확인"
+  },
+  {
+   "item": "TE-D01",
+   "queries": [
+    "ISO 모듈 바스켓 600x400 병원 수납장 물품 보관 시스템 국내 납품"
+   ],
+   "note": "병원 쪽 국내 미발견. 병원 밖 쪽은 ISO 600×400 모듈 수납 가구의 직접 사례 대신 같은 치수의 유로 컨테이너(제조·유통) 자료만 확인"
+  },
+  {
+   "item": "TE-D04",
+   "queries": [
+    "two-bin kanban system manufacturing line side replenishment case study e-kanban results"
+   ],
+   "note": "제조 투빈 e-칸반의 수치 성과(결품률·재고 감축) 자료 미발견"
+  },
+  {
+   "item": "TE-D08",
+   "queries": [
+    "의약품 도매 냉장 창고 온도 모니터링 KGSP 콜드체인 약국 냉장고 온도 기록 자동"
+   ],
+   "note": "약국 냉장고 온도 기록 의무 세부 미확인. 실험실 냉장 보관 사례는 예산 소진으로 미실행"
+  },
+  {
+   "item": "TE-D09",
+   "queries": [
+    "research laboratory controlled substances storage electronic lock safe access log audit requirements university EHS"
+   ],
+   "note": "연구실 규제약물 보관에 전자 잠금 접근 기록을 요구하는 규정 미발견(열쇠·다이얼·종이 로그 중심)"
+  },
+  {
+   "item": "TE-B04",
+   "queries": [
+    "병원 배송로봇 잠금 서랍 인증 후 자동 열림 약 배송 병동 도입 운영"
+   ],
+   "note": "병원 쪽에서 칸이 전동으로 열리고 닫히는 것을 명시한 도입 사례 미발견(인증 잠금 해제까지만 확인)"
+  }
+ ],
+ "tech_cards": [
+  {
+   "item": "TE-H03",
+   "기능": "서랍·칸·선반(이동식 랙)을 모터로 열고 닫거나 잠금을 풀어, 지정된 칸만 꺼내게 하거나 선반 사이 통로를 여는 보관 설비",
+   "작동 원리": "① 케이블 드럼형: 서보모터가 케이블 드럼을 돌려 래치가 풀린 서랍을 필요한 칸까지만 열고, 다시 감으면 닫히며 래치가 걸림(e1). ② 모터 슬라이드바형: 기어모터가 슬롯 슬라이드바를 움직여 한 칸 뚜껑만 열리게 하고 서랍이 열려 있으면 모터가 서지 않음(e2). ③ 서보 래치형: 서보모터가 래치를 들어 서랍을 풀고 근접 센서로 닫힘을 확인(e3). ④ 전기 잠금+스프링 팝업: 운영 센터 지시로 해당 서랍을 튀어나오게 함(e47, 검색 요약). ⑤ 가구용 전동 열림: 앞판을 누르면 전동으로 열리고 저항을 감지하면 멈춤(e4). ⑥ 전동 이동식 선반: 버튼·LCD 터치스크린·제스처·앱으로 캐리지를 움직여 통로를 열고, 사람·물체 감지 센서로 멈춤(e5)",
+   "대표 제품·공급사": "[병원] CareFusion 303(BD, 최초 Lionville Systems) 특허 US5392951(e1), S&S X-Ray Products 특허 US8700211·US7668620(e2, e3), Advantech AMiS-870(서랍 구동 방식 미기재, e46), 중국 실용신안 CN205457296U(e47) / [공통] Spacesaver Eclipse Powered Systems·ActivRAC(e5) / [가구·주방] Blum SERVO-DRIVE(e4). 관련 기존 카드: VLM·캐러셀(E4 TE-D05·TE-D06), Hänel Lockomat(E5:e14)",
+   "용량·처리량": "특허 예시: 일반 병원 캐비닛 최대 72서랍(e1), 기어모터 2개로 20칸 제어·바당 11위치(e2), 1~4단 서랍(e3). AMiS-870 RFID 빈 96개(e46). 이동식 선반 캐리지 하중 4,000~10,000lbs(기계식 보조), 3,000~30,000lbs(ActivRAC), 전동형 하중 수치 미기재(e5)",
+   "크기·설치 조건": "Blum SERVO-DRIVE 최소 캐비닛 내폭 305mm(e4). 병실 벽걸이 또는 의원 독립형 약품 캐비닛(e3). 전동 이동식 선반은 바닥 레일 위 캐리지(e5)",
+   "다룰 수 있는 품목": "알약·주사기·바늘·병 등 약품·소모품(e1), 환자별 약품 빈(e3), 칸별 단회 용량(e2), 수술 소모품·주사기·카테터·봉합사(e6), 주방 수납물(e4)",
+   "적용 사례": "[병원] 미국 Peninsula Regional Medical Center 수술실 코어 와이어 카트·랙 70개 이상을 Spacesaver 이동식 시스템 7대로 교체(사진 설명상 전동형, 시점 불명), 같은 병원 입원약국·중앙멸균공급에도 사용(e6). 특허상 병원 투약 캐비닛·병실 벽걸이 약품 캐비닛(e1, e2, e3) / [가구·주방] Blum SERVO-DRIVE 주방 서랍·상부장(e4) / [공통] 전동 이동식 선반의 대상 산업에 의료·제조·창고·냉장 보관 포함(e5). 국내(한국어) 전동 모빌랙·전동 서랍의 병원·실험실 납품 사례는 찾지 못함",
+   "연동 방식": "CPU가 서랍별 내용물을 기록해 다음 칸까지만 개방(e1), 사용자 식별(ID 코드·바코드·RFID·생체)과 칸별 열림 감사 기록(e2, e3), PIN·배지 감사 기록과 TUSC 앱(e5), 개방 API(e46)",
+   "안전·인증": "서랍이 닫혀 있을 때만 잠금 해제(e3), 서랍 열림 중 모터 정지(e2), 저항 감지 시 정지·정전 시 손으로 개방·스위치 콘센트로 비활성(e4), Safety Sweep·Photo Sweep(적외선)·Aisle Entry Sensor·Zero Force Sensor(e5), 정전·네트워크 장애 시 열쇠로 래치 해제(e3)",
+   "위생": "",
+   "유지보수": "",
+   "가격": "",
+   "리드타임": "",
+   "알려진 문제": "특허 자료는 구조만 보여 주고 상용 제품 성능·가격은 확인 못함(e1~e3, e47). 전동 이동식 선반의 전동형 하중, Blum 전압·소비전력 등 사양 공백(e4, e5). Spacesaver 사례에 시점·면적 수치가 없음(e6)",
+   "evidence_refs": [
+    "e1",
+    "e2",
+    "e3",
+    "e4",
+    "e5",
+    "e6",
+    "e46",
+    "e47",
+    "E5:e14"
+   ]
+  },
+  {
+   "item": "TE-H04",
+   "기능": "시술실·병동·기내 갤리처럼 쓰는 곳에 미리 채운 카트(트롤리)를 통째로 가져다 두고, 쓰던 카트를 회수해 중앙에서 다시 채우는 운영 방식과 그 카트. 관련 기존 카드: E8 TE-D03(카트 교환 보충), E1 TE-O03·TE-O04(케이스 카트·캐리어 교환)",
+   "작동 원리": "같은 카트를 2대 이상 순환하며 한 번의 맞교환으로 보충(교환 카트 정의 E1:e4, 응급카트 교환 E8:e9·E8:e10). 수술 케이스 카트: 선호 카드 기반 피킹→중앙공급 구성→수술실→사용 후 오염 카트 회수·세척(B6:e48, E1:e39, E1:e40). 병원 로봇 실증: 로봇이 치료 물품 카트를 병동에 두고 사용 끝난 카트를 물류창고로 회수(e10). 표준 'Smart Box'를 실은 물류 카트가 정해진 시간·경로로 중앙공급실에서 수술실·약제실로 배송(e7). 항공 기내식: 케이터링 업체가 편별 트롤리를 채워 편명·갤리·적재 위치 라벨을 붙이고 트럭으로 기체에 가져가 이전 트롤리와 맞바꾼 뒤, 회수 트롤리를 기지·창고에서 비우고 다시 채움(e8, e9). 제조: AGV 터거가 가득 찬 키팅 카트를 두고 빈 카트를 회수(E8:e14)",
+   "대표 제품·공급사": "[병원] 명세CMK 드리고 SL(e7), 삼성창원병원 실증 스마트 로봇물류 업체 2곳(업체명 미표기, e10), Southwest Solutions Group 교환 카트(E8:e11), Nexel 교환 트럭·Omnicell(E8 TE-D03) / [항공 기내식] Gate Gourmet(gategroup, e8), Unifi Aviation(e9) / [제조] Creform 키팅 카트+AGV(E8:e14), Zebra(Fetch)·OTTO 카트 AMR(E1:e22, E1 TE-O04)",
+   "용량·처리량": "기내식 트럭 하역 10~30분, 갤리당 보통 2명(e9). 삼성창원병원 실증 약 7개월, 로봇 24시간 운행 서술(e10). Greenville Memorial AGV 11대가 하루 케이스 카트 110대 이송(E3:e15)",
+   "크기·설치 조건": "기내 트롤리는 갤리 적재 위치에 밀어 넣고 풋브레이크·회전 래치로 고정(e8)",
+   "다룰 수 있는 품목": "주사기·반창고·거즈 등 치료 물품(e10), 수액·약품·수술도구·린넨(e7), 기내식·음료·면세품(예냉 트롤리, 드라이아이스 칸, e8)",
+   "적용 사례": "[병원] 삼성창원병원 카트형 물품장 배송·빈 카트 회수 로봇 실증(2024-06~12, e10; B3:e25·C7:e27과 같은 사례), 명세CMK 드리고 SL 중앙공급실→수술실·약제실 배송 카트(KIMES 2023 전시, e7), 미주리대 응급카트·약물 트레이 교환(E8:e9), 일본 定数カート交換方式(E8:e12), 미국 수술 케이스 카트 순환(E1:e37, E1:e39), 미국 health system 일일 카트 교환 시 바코드 추적(e17) / [항공 기내식] 하노버 공항 Gate Gourmet 트롤리 교체(2019 동행기, e8), Unifi Aviation 카트 교체·창고 재보충(2023, e9) / [호텔] 웨스틴 조선 서울 객실 정비 카트를 대체하는 카트형 로봇 개발 발표(C7:e9) / [제조·유통] 항공우주 공급사 AGV 키팅 카트 교환(E8:e14), Waytek 주문 카트 AMR 교환(E1:e22), Cardinal Health EZ-Cart(E1:e42). 외래 시술실(피부 시술 등) 단위로 카트째 교체하는 운영 사례는 이번 수집에서 찾지 못함",
+   "연동 방식": "트롤리 라벨 번호와 갤리 적재 위치 번호를 맞춤(e8). 일일 카트 교환 때 약제 기사가 모바일 바코드로 반출을 추적하고 간호사는 투약기록(MAR)에서 확인(e17)",
+   "안전·인증": "기내 트롤리 풋브레이크·회전 래치 고정(e8)",
+   "위생": "케이스 카트는 케이스마다 자동 카트 세척기로 오염 제거(E1:e40)",
+   "유지보수": "",
+   "가격": "",
+   "리드타임": "",
+   "알려진 문제": "항공 쪽 출처가 블로그·업계지로 운영 매뉴얼 수준 자료는 확인 못함(e8, e9). 드리고 SL 기사는 카트째 교체 여부를 명시하지 않음(e7). 케이스 카트 AGV 증차 시 승강기 대기·혼잡(E1:e38)",
+   "evidence_refs": [
+    "e7",
+    "e8",
+    "e9",
+    "e10",
+    "e17",
+    "E1:e4",
+    "E1:e22",
+    "E1:e37",
+    "E1:e38",
+    "E1:e39",
+    "E1:e40",
+    "E1:e42",
+    "E3:e15",
+    "E8:e9",
+    "E8:e10",
+    "E8:e11",
+    "E8:e12",
+    "E8:e14",
+    "B3:e25",
+    "B6:e48",
+    "C7:e9",
+    "C7:e27"
+   ]
+  },
+  {
+   "item": "TE-H05",
+   "기능": "칸마다 전자 잠금이 있는 락커에 담당자가 물품을 넣고, 수령인이 코드·QR·바코드·카드·ID 팔찌로 자기 칸만 열어 꺼내게 하는 수취함(병원 약 수령 락커, 사내 우편 락커, 매장 픽업 락커)",
+   "작동 원리": "적재: 소포·칸 바코드 스캔 후 적재(e14, e22), 약사가 잠긴 뒷면에서 환자별 약 적재(e11). 알림: 적재 후 수령인 알림(e14), 문자 고유 링크(e12), 이메일 QR(e41), 처방 준비 시 코드 메시지(e48), 앱 주문 완료 바코드(e40). 개방: 바코드·PIN 스캔(e14), 휴대폰 링크(e12), QR(e41), 기존 RFID 직원증 로그인 시 배정 문이 낮은 번호부터 차례로 열림(e11), 환자 ID 팔찌(e13). 구성: 칸마다 터치스크린을 둔 키오스크형과 스마트폰 블루투스로 최대 64칸을 제어하는 저가형(e16)",
+   "대표 제품·공급사": "[병원] Spacesaver 양면 패스스루 락커+ControLoc(e11), Kinetic-ID Pod Lockers(NHS Grampian 공동 개발, e13), Guy's Hospital 114칸(공급사 미표기, e12) / [사무실·캠퍼스] Pitney Bowes(e14, e22), Parcel Pending(e23) / [공공·리테일·우편] 서울교통공사 T-Locker 또타라커(e15), CJ올리브영 픽업락커(공급사 미표기, e40), USPS Smart Lockers(e41). 관련 기존: Apex·SupplyPro·AutoCrib·Fuji Electric 락커형 자판기(B5 TE-E06), uLog Locker(C4:e24)",
+   "용량·처리량": "Guy's Hospital 114칸(e12). 서울 지하철 279개 역 346개소 5,557함, 2019년 약 117만 건·월평균 약 9.7만 건(e15). 블루투스 제어 최대 64칸(e16). 올리브영 시범 2개 매장 픽업 주문의 86% 락커 전달(e40)",
+   "크기·설치 조건": "Guy's Tower Wing 1층 승강기 로비 근처(e12), 원내 약국 옆 배지 출입 보안 구역(e48), 올리브영 매장 안(2곳)·매장 밖(1곳 예정)(e40), 우체국 로비 24시간 접근(e41), 벽체 매립 양면형(e11)",
+   "다룰 수 있는 품목": "외래 처방약(e12), 직원 처방약(e48, e49), 환자별 약·고가 마약류(e11), 입원 환자 자가 투약약(e13), 소포·IT 수리 장비(e14), 화장품 온라인 주문 상품(e40)",
+   "적용 사례": "[병원] Guy's Hospital 외래 약국 락커 114칸(2026-09~, e12), Maisonneuve-Rosemont 병원 약제부 양면 약 락커(시점 불명, e11), NHS Grampian·Royal Aberdeen Children's Hospital 병상 약 락커 평가(2024-06~, e13), Phoebe Putney Memorial 직원 약국 락커(검색 요약, e48), Singapore General Hospital 직원 24시간 약 락커(검색 요약, e49). 국내 병원의 시술실·병동 앞 개인 수취함 사례는 한국어 검색에서 찾지 못함 / [사무실·캠퍼스] 사내 우편실 스마트 락커(e14), 캠퍼스 후면 적재 락커(e23) / [매장 픽업] 올리브영 신용산점·역삼중앙점 픽업락커(2026-09 시범, e40), Apex 클릭앤콜렉트 락커(2016, B5:e16) / [공공·우편] 서울 지하철 무인 물품보관함(2018 하반기~, 앱 2020-04, e15), USPS 우체국 로비 락커(2023-10~, e41) / [공동주택] 무인 택배함 비용·보안 연구(2018, e16)",
+   "연동 방식": "추적 소프트웨어·대시보드·알림(e14), 수령인 바코드·QR(e22, e41), 앱 주문 시스템 바코드(e40), RFID 직원증·감사 로그(e11), 무인 택배함 서버-로봇 관제 연동 특허(E2:e24)",
+   "안전·인증": "2018 국토교통부 범죄예방 건축고시 제10조 4항이 신규 아파트 무인 택배 시설 설치를 권장한다는 논문 인용(e16, 고시 원문 미확인)",
+   "위생": "",
+   "유지보수": "",
+   "가격": "키오스크형 공동 택배함 10칸 약 3백만원대, 스마트폰 제어형 약 1백만원(2018, 논문 서술, e16). 중국 스마트 셀프 락커 FOB US$900~1,800(B5:e25)",
+   "리드타임": "",
+   "알려진 문제": "모든 약이 락커 대상은 아님(e12). 키오스크형은 설치·관리 비용 때문에 대형 아파트가 꺼리고, 저가 개인형은 비밀번호를 기사와 수령인이 공유해야 하는 보안 문제(e16). 기술에 익숙지 않은 직원용 단계별 안내 필요(e49). 락커 저울은 아주 가벼운 품목을 못 잡을 수 있음(B5:e21)",
+   "evidence_refs": [
+    "e11",
+    "e12",
+    "e13",
+    "e14",
+    "e15",
+    "e16",
+    "e22",
+    "e23",
+    "e40",
+    "e41",
+    "e48",
+    "e49",
+    "B5:e16",
+    "B5:e21",
+    "B5:e25",
+    "C4:e24",
+    "E2:e24"
+   ]
+  },
+  {
+   "item": "TE-H06",
+   "기능": "물품이 정해진 사람·위치에 넘겨졌는지를 스캔, 인증 후 개방, 서명·버튼, 무게·카메라 감지로 확인하고 시각·사람을 기록하는 방식",
+   "작동 원리": "① 스캔: 조제·수거·배송 여러 지점에서 바코드 스캔(PharmTrac.PD, e18), 모바일 바코드 반출 추적(e17), 소포·칸 바코드→수령인 바코드 스캔(e14, e22), 이메일 QR 스캔(e41), 환자 정보를 암호화한 바코드 스캔(e45). ② 서명·대조: 승무원이 납품서와 물품을 대조하고 서명(e19), 전자 서명·타임스탬프 사진·신분증·GPS 시각(e45). ③ 인증 후 개방: 지정맥·병원정보시스템 연동 서랍(e25), RFID 직원증 로그인(e11). ④ 무게·카메라: 로드셀 0.1g 단위 감지+비전 AI(무인 쇼케이스, e20), 비전 인식에 무게 상호 검증(e21). 기존 수집: 로봇 칸 무게 감소로 배송 완료 처리(E2:e26, E2:e27), 꺼낸 뒤 정해진 시간 안에 스캔하지 않으면 경보(E2:e20), 수납부 카메라 꺼냄 감지(C4:e20), 락커 칸 저울(B5:e20). 버튼식 수취 확인을 직접 다룬 자료는 이번 수집에서 찾지 못함",
+   "대표 제품·공급사": "[병원] PharmTrac.PD(e18), 미공개 모바일 바코드 추적 시스템(e17), LG전자 서랍형 클로이 서브봇 지정맥(e25), Aethon 특허(E2:e19), Relay Robotics(E2:e22) / [약국 배송] Onfleet(e45) / [사무실·우편] Pitney Bowes(e14, e22), USPS(e41) / [무인 매장] 한성쇼케이스 스마트도어(e20)",
+   "용량·처리량": "Duke CTICU 사전 기간 요청 3,529건(하루 38.4건), 포털 조회 295건·간호사 68명(e18)",
+   "크기·설치 조건": "",
+   "다룰 수 있는 품목": "정맥 조제물·경구 주사기(e18), 처방약·규제약물 배송(e45), 기내식 트롤리(e19), 소포(e14), 진열 상품(e20)",
+   "적용 사례": "[병원] Duke University Hospital CTICU 바코드 추적(반출당 약 요청 11.4%↓, e18), 미국 health system 모바일 바코드 추적(재반출 218→163/누락 요청 1,000건, e17), 용인세브란스병원 지정맥 서랍 로봇(e25), 루이진병원 PDA 스캔 서명(E2:e28) / [항공 기내식] 트롤리 인계 시 납품서 대조·서명(e19) / [약국 배송] 바코드·서명·사진·GPS 수령 증빙(e45) / [사무실·우편] 사내 락커 바코드 수령(e14), USPS QR 수령(e41) / [무인 매장] 로드셀+비전 자동 결제(e20), 스마트 쇼핑 카트 연구(e21)",
+   "연동 방식": "투약기록(MAR)에 추적 기록 표시(e17), 간호사 포털 위치 조회(e18), 내보내기 가능한 작업 이력(e45), 발송인이 락커 배달·수령 시각 확인(e41), 병원정보시스템 연동(e25)",
+   "안전·인증": "규제약물 배송 유형별 별도 증빙 흐름 설정(e45). 통신 암호화(e25)",
+   "위생": "",
+   "유지보수": "",
+   "가격": "요청 1건당 기사 시간 중앙값 7분($2.01), 병원 전체 연 $46,485 절감 추정(e18)",
+   "리드타임": "",
+   "알려진 문제": "포털 링크가 EHR에서 찾기 어렵고 간호사 교체가 잦아 사용이 기대보다 적음, 비무작위 단일 병동 연구(e18). 비전 객체 인식 정확도 81%로 무게 보완 필요(e21). 가벼운 품목은 저울이 감지 못할 수 있음(B5:e21). 냉장 쇼케이스 습기로 도어락 센서 오작동(e37)",
+   "evidence_refs": [
+    "e11",
+    "e14",
+    "e17",
+    "e18",
+    "e19",
+    "e20",
+    "e21",
+    "e22",
+    "e25",
+    "e37",
+    "e41",
+    "e45",
+    "E2:e19",
+    "E2:e20",
+    "E2:e22",
+    "E2:e26",
+    "E2:e27",
+    "E2:e28",
+    "C4:e20",
+    "B5:e20",
+    "B5:e21"
+   ]
+  },
+  {
+   "item": "TE-H01",
+   "기능": "청정실·수술실·검사실과 바깥 사이 벽에 매립해 두 문을 동시에 열지 않고 물품을 넘기는 이중문 전달함. 의료용 소형 검체 패스스루(환자 구역에서 검사실로 검체 전달)도 같은 계열(C6:e5, C6:e6) / 대형 물품용으로 자동문·컨베이어를 붙인 에어샤워 패스박스도 있음(e42)",
+   "작동 원리": "문-문 인터록: 한쪽 문이 열리면 반대쪽 문이 잠김. 전자석 잠금은 표시등·부저로 알리고 정전 시와 비상 해제 스위치로 풀림, 방폭 구역용은 기계식(C6:e1). 검체용 소형은 스프링 장력식 인터록·내부 래치(C6:e5, C6:e6). 옵션: 살균등(UV, 문이 열리면 꺼지도록 인터록에 배선, C6:e8), HEPA 정화 동적형(약 1m3/min, 0.3μm 99.99% 이상, C6:e1) / 에어샤워형은 제트 노즐로 물품 표면 먼지를 불어냄(NPB-868J 노즐 4개, e43), 대형형은 HEPA 4개로 에어제트·순환(e42)",
+   "대표 제품·공급사": "Airtech PB06(HPB/APB/EPB/BHPB, JP, C6:e1), 三建設備工業(JP, 검색 결과만), Suzhou Pharma Machinery PH-01~03(CN, C6:e2), Clean Air Products CAP18W(US, C6:e3), CleanPro(US, C6:e4), Terra Universal(US, 가격 미확인), ASI 10-8154·Bobrick B-50517(US, 검체용, C6:e5, C6:e6), 웅비티에스 WBPB-300/600·양문형 WBPS(KR, C6:e9, C6:e10) / 日本エアーテック 自動扉付シャワーパスボックス AASB06-20.27.20(JP, e42), ニットー冷熱製作所 NPB-555·666·868J·868R(JP, e43). 시장 보고서 주요 기업 17곳(Terra Universal, ESCO Micro, Nicomac, Pharmaclean 등, e44)",
+   "용량·처리량": "내부 500x500x500~700x700x700mm(C6:e2, C6:e12), 610x610x610mm(24 in, C6:e3), 검체용 약 337x152x324mm(13-1/4 x 6 x 12-3/4 in, C6:e5), 343x279x343mm(13.5 x 11 x 13.5 in, C6:e6) / 대형형 처리 풍량 에어제트 시 약 56m3/min, 순환 시 약 15m3/min(e42)",
+   "크기·설치 조건": "벽 개구에 매립하고 장착 플랜지(옵션)로 마감(C6:e1). 검체용: 개구 11-1/2 x 11 in, 벽 두께 1-3/4~5-1/2 in(C6:e5) / 개구 12 3/8 in 정사각, 벽 3~10 in(C6:e6). 'Embedded or Floor' 설치(C6:e2). 전자석형 AC100V 약 30VA, HEPA형 약 60VA(C6:e1). 외형은 내부보다 폭 약 120~160mm 큼(C6:e2, C6:e3) / 대형형 외형 W2500×D2656×H3250mm, AC200V 3상 약 4,200VA(컨베이어 제외, e42). 설치 방식은 바닥형·벽걸이, 조작은 자동·수동으로 구분(e44)",
+   "다룰 수 있는 품목": "내부 치수 이내의 의료 물품·검체·자재 / 문서·물질·샘플·공구(시장 보고서 용도 구분, e44)",
+   "적용 사례": "[병원] 병원 클린룸 패스박스 시공(베트남 시공사 서술, C6:e7), 의원·검사실 검체 패스스루(C6:e5, C6:e6). 국내 병원 설치 사례·조달 단가는 1차·5차 한국어 검색에서도 찾지 못함 / [공장·클린룸 공통] 일본 제조사의 클린룸 물품 수수용 표준형·에어샤워형·자동문 대형형(e42, e43), 제약 GMP 표기 중국 제품(C6:e2) / [시장] 최종 사용자 구분 전자·식품음료·의료·의약품, 세계 시장 2025년 9억 5,620만 달러→2030년 12억 9,416만 달러 추정(e44)",
+   "연동 방식": "",
+   "안전·인증": "CE·ISO·GMP 표기(C6:e2). 정전 시 전자석 해제와 비상 해제 스위치(C6:e1). UV는 문 개방 시 자동 소등(C6:e8)",
+   "위생": "병원용은 스테인리스·UV 소켓을 요구한다는 시공사 서술(C6:e7). 바닥판 SUS304 헤어라인, 본체 강판 소부도장, 바이오용 전 SUS 사양(C6:e1). 304 스테인리스 #4 마감·이중벽(C6:e3). 분리 세척 드립 트레이(C6:e5) / 대형형 HEPA×4, 0.3μm 99.99% 이상(e42)",
+   "유지보수": "작업 후 내부 청소와 UV 약 30분, 컨트롤러·UV·인터록 점검, 동적형 필터 교체일 기록과 차압 점검(C6:e7). UV 램프 연 1회 또는 8,000~10,000시간 교체 서술(C6:e8, 출처 대응 불확실)",
+   "가격": "검체용 ASI $359.95(C6:e5), Bobrick $905.28(C6:e6). 클린룸형 CleanPro 약 $2,900(12 in)~$5,400(30 in)(C6:e4), Clean Air Products 24 in $3,604(C6:e3), Suzhou US$800(1~4개)·700(5개 이상)(C6:e2), 인도 ₹48,000(C6:e11). 국내 웅비티에스는 가격협의(C6:e9). 나라장터 단가 미확인 / 일본 제조사 제품 가격은 문의(e42, e43)",
+   "리드타임": "日本エアーテック 대형형 납기 문의(e42)",
+   "알려진 문제": "판매 페이지 사양 불일치: 웅비티에스 제품명은 스테인리스인데 소재란은 알루미늄(C6:e10), Clean Air Products 가격 블록 옆 SKU와 개스킷 재질 표기 불일치(C6:e3), ASI 모델 번호 표기 불일치(C6:e5) / 식품공장·연구소의 패스박스 도입 사례는 일본어 검색에서도 찾지 못함(제품 페이지만 확인)",
+   "evidence_refs": [
+    "C6:e1",
+    "C6:e2",
+    "C6:e3",
+    "C6:e4",
+    "C6:e5",
+    "C6:e6",
+    "C6:e7",
+    "C6:e8",
+    "C6:e9",
+    "C6:e10",
+    "C6:e11",
+    "C6:e12",
+    "e42",
+    "e43",
+    "e44"
+   ]
+  },
+  {
+   "item": "TE-H02",
+   "기능": "병실·처치실 벽에 매립해 복도 쪽에서 보충하고 실내 쪽에서 꺼내 쓰는 양방향 수납장(nurse server, patient server, pass-thru cabinet) / 병원 밖에서는 우편센터·캠퍼스 우편실 벽에 매립해 뒤에서 넣고 앞에서 꺼내는 후면 적재 소포 락커가 같은 구조(e22, e23). 병원 약제부의 양면 약 락커도 같은 계열(e11)",
+   "작동 원리": "벽 공동에 캐비닛을 넣고 복도 측과 실내 측에 각각 문을 둔다. 물류·약제·린넨 담당이 복도에서 채우고 간호사가 병실 안에서 꺼낸다(C6:e13, C6:e15). 양방향 인출·틸트다운 바스켓으로 양쪽에서 같은 칸에 접근(C6:e14) / 후면 적재 락커: 직원이 핸드헬드로 소포·칸 바코드를 스캔해 뒤쪽에서 넣고, 수령인은 이메일 바코드를 앞면에서 스캔(e22). 뒷문을 연 채 적재하면서 앞에서는 수령(e23). 양면 약 락커: 약사가 잠긴 쪽에서 넣고 직원이 RFID 카드로 로그인하면 배정 문이 순서대로 열림(e11)",
+   "대표 제품·공급사": "Southwest Solutions Group nurse server(US, 모듈형, 특허 출원 중 주장, C6:e14, C6:e16). 일반적으로는 병원 가구(millwork) 업체가 제작(C6:e14). くろがね工作所 병실용 수납설비 유닛 실용신안(JP, 1982 출원, 구조 미확인, C6:e19). 소형 검체 패스스루 ASI·Bobrick(C6:e5, C6:e6) / Spacesaver 양면 패스스루 락커+ControLoc 디지털 잠금(US, e11), Pitney Bowes 후면 적재 스마트 락커(US, e22), Parcel Pending(Quadient) 후면 적재 락커(e23)",
+   "용량·처리량": "Advocate Lutheran General: 의약품·린넨·의료 소모품, par level로 품목·수량 결정(C6:e13)",
+   "크기·설치 조건": "병실 문 옆 벽체 매립이 일반적(검색 요약). 복도 측 UL 인증 연기 개스킷(C6:e14). 모듈형 리세스 토킥(C6:e14). 치수는 확인 못함 / 미국 USPS-STD-4C 벽 매립 수취함 높이: 소포 칸 바닥 15인치 이상, 고객 칸 바닥 28인치 이하, 고객 잠금 67인치 이하(e24)",
+   "다룰 수 있는 품목": "의약품, 린넨, 의료 소모품(C6:e13). 오염물 2방향 인출함 옵션(C6:e14) / 환자별 약·고가 마약류(e11), 소포·우편(e22, e23)",
+   "적용 사례": "[병원] Advocate Lutheran General Hospital 192실 병동(2009-07~, C6:e13), Penn Medicine Pavilion(2021, C6:e15), London Health Sciences Centre 중환자실 병상 server(C6:e17), 캐나다 Maisonneuve-Rosemont 병원 약제부 양면 패스스루 약 락커(시점 불명, e11) / [사무실·우편센터] 우편센터 벽 매립 후면 적재 스마트 락커(e22) / [대학 캠퍼스] 캠퍼스 우편실 후면 적재 락커(e23) / [공동주택·우편] USPS 벽 매립 수취함 높이 표준(e24)",
+   "연동 방식": "문·서랍별 keyless 또는 RFID 잠금으로 접근 통제(C6:e14) / 소포·칸·수령인 바코드 스캔과 chain of custody 기록(e22), RFID 직원증 로그인·감사 로그(e11)",
+   "안전·인증": "복도 측 UL listed smoke gasket(연기·외풍 차단, C6:e14) / USPS-STD-4C 높이 기준(e24)",
+   "위생": "항균 분체도장 강재와 HPL·Thermafoil 외장(C6:e14). 보충 인력의 병실 출입을 줄여 감염 노출을 줄인다는 공급사 주장(C6:e16). 내성균 환자 퇴원 시 server 안 미사용 물품 폐기(C6:e17)",
+   "유지보수": "",
+   "가격": "",
+   "리드타임": "",
+   "알려진 문제": "감염 관리 폐기에 따른 미사용 물품 낭비로 server 내용물·보충 지침을 재정비한 사례(C6:e17). 개원 후 6주 사용 경험으로 품목 조정(C6:e13). 일반 가구업체 제작품은 보충·접근·보안 설계가 부족하다는 공급사 비판(C6:e14). 분산형 병동에서 간호사 간 접촉 감소 보고(C6:e18) / USPS 표준 절 안에서 Arrow 잠금 높이 기준이 서로 어긋남(e24). 후면 적재 락커 효율 주장은 공급사 자료뿐(e22, e23)",
+   "evidence_refs": [
+    "C6:e13",
+    "C6:e14",
+    "C6:e15",
+    "C6:e16",
+    "C6:e17",
+    "C6:e18",
+    "C6:e19",
+    "C6:e5",
+    "C6:e6",
+    "e11",
+    "e22",
+    "e23",
+    "e24"
+   ]
+  },
+  {
+   "item": "TE-B04",
+   "기능": "배송 로봇 수납 칸의 문·서랍을 전동으로 열고 닫거나 인증 후 잠금 해제해, 지정된 수령인만 꺼내게 함(C4:e20, C4:e23, C4:e24)",
+   "작동 원리": "전동 도어: LG 특허는 모터→풀리→평벨트→도어링크로 도어패널을 옆으로 밀어 열고, 닫힘·열림 센서와 잠금 모터 레버로 잠금(C4:e22). 팰컨 윙 접이식 자동문(OrionStar, C4:e23), 전동 갈매기날개 문(Pudu, C4:e26). 개폐 트리거: 도착 시 자동 개방·꺼내면 닫힘(LG, C4:e21), 비밀번호 입력 후 개방(OrionStar, C4:e23), NFC 카드·QR 인증 후 개방(uLog, C4:e24), 출발지 자동 개방·목적지에서 바닥 투사 표시 밟기(KEENON T3, C4:e25). 1차: Pudu FlashBot 칸 내 물품 제거 감지(B3:e17), HOSPI ID 태그 해제(B3:e6), LG 서랍 지정맥 인증(B3:e13)",
+   "대표 제품·공급사": "LG전자 클로이 서브봇 문형 LDLIM31(단종 표시, C4:e20, C4:e21)·배송로봇 특허(C4:e22), OrionStar LuckiBot Pro Autodoor(C4:e23), United Robotics Group uLog Locker(C4:e24), KEENON DINERBOT T3·BUTLERBOT W3(C4:e25), Pudu 대형 수납 모델(전동 갈매기날개 문, C4:e26). 1차: Keenon W3 독립 잠금 칸(B3:e16), Pudu FlashBot 잠금 칸(B3:e17), LG 클로이 서브봇 서랍 3칸(B3:e12), HOSPI ID 태그 잠금 수납부(B3:e6) / 현대차·기아 병원 특화 배송 로봇(한림대의료원 협약, 개발 단계, e26)",
+   "용량·처리량": "LDLIM31 총 30kg·칸당 7.5kg, 1~4칸(C4:e21; 기사는 칸당 30kg, C4:e20), OrionStar 트레이당 69L·20kg(C4:e23), uLog Locker 2칸 110L·50kg(C4:e24), KEENON W3 2~4칸·총 20kg, T3 180L·40kg(C4:e25), Pudu 120L·60kg(C4:e26)",
+   "크기·설치 조건": "LDLIM31 551×1,225×560mm·73kg(C4:e21), OrionStar 558×525×1375mm(C4:e23), uLog Locker 모듈 600×438×875mm(C4:e24), KEENON W3 45.9×54.9×108.1cm(C4:e25)",
+   "다룰 수 있는 품목": "식음료·룸서비스(C4:e23, C4:e25), 호텔·의료 실내 배송(C4:e20), 병원·검사실 물품(C4:e24)",
+   "적용 사례": "[병원] 용인세브란스병원 서랍형 클로이 서브봇(지정맥·HIS 연동, 2022-11 공급, e25, B3:e13), 한림대성심병원 11종 77대 로봇 운용과 현대차·기아 병원 특화 배송 로봇 협약(2025-04, e26). 병원 쪽 자료에서 전동 개폐 칸을 명시한 도입 사례는 찾지 못함 / [호텔·식음료] LG LDLIM31 HITEC 2024 공개 후 미국 페이지 단종 표시(C4:e20, C4:e21), OrionStar·KEENON·Pudu 자동문 칸(C4:e23, C4:e25, C4:e26) / [공동주택] 무인 택배함-로봇 연동 특허(E2:e24)",
+   "연동 방식": "칸 문 동작이 배송 완료 처리와 연결(카메라 감지, C4:e20). 인증 수단: 비밀번호(C4:e21, C4:e23), NFC·QR(C4:e24) / 병원정보시스템(HIS)·로봇관제시스템 연동, 시스템→로봇 통신 암호화(e25). 안면 인식 인증·특수 물품 배송 추적 시스템 개발 계획(e26)",
+   "안전·인증": "LG 특허: 문이 막히면 평벨트가 미끄러져 모터 보호(C4:e22). LDLIM31 배터리 UL2271(C4:e43)",
+   "위생": "OrionStar 밀폐 배송 표방(C4:e23), KEENON T3 밀폐형(C4:e25)",
+   "유지보수": "",
+   "가격": "uLog: 개별 산정, 구매 또는 월 요금 RaaS(C4:e24). 그 외 공개 가격 없음 / 병원 로봇 대당 평균 수억 원(기사 서술, e26)",
+   "리드타임": "",
+   "알려진 문제": "같은 제품의 적재 수치가 매체와 제조사 페이지에서 다름(C4:e20, C4:e21) / 의료진은 직접 효용이 적다고 보고, 검체는 컨베이어·사람이 더 빠를 수 있다는 교수 발언, 경사·수동문·제조사가 다른 승강기 혼재 같은 건물 문제(e26). 병원 사례 자료에는 칸이 전동으로 열리는지 명시가 없음(e25)",
+   "evidence_refs": [
+    "C4:e20",
+    "C4:e21",
+    "C4:e22",
+    "C4:e23",
+    "C4:e24",
+    "C4:e25",
+    "C4:e26",
+    "B3:e6",
+    "B3:e12",
+    "B3:e13",
+    "B3:e16",
+    "B3:e17",
+    "e25",
+    "e26",
+    "E2:e24"
+   ]
+  },
+  {
+   "item": "TE-D01",
+   "기능": "600×400mm(ISO 3394 기본 모듈) 바스켓·트레이·서랍을 캐비닛, 개방 랙, 벽 레일, 이동 카트에 같은 규격으로 끼워 보관·운반·보충하는 병원 수납 체계.",
+   "작동 원리": "같은 모듈 바스켓을 캐비닛 레일·랙·카트 사이에서 옮겨 끼우는 방식. 바스켓을 분할해 투빈 칸반 보충 단위로 쓰는 구성이 공급사 자료에 나온다(ScanModul).",
+   "대표 제품·공급사": "ScanModul(ScanMo 랙), ZARGES(ISO 모듈·모듈 가구), Hupfer(Medidul 캐비닛), LISTA(의료기기 캐비닛), Pegasus Medical Concepts(ISO 6040), Conf Industries(Space ISO-2B), Belintra(ISO 트롤리), Villard Medical(Eolis 600×400), Viviam Med(APOLLO), Raytarget(중국). 비ISO 계열 모듈 수납: InterMetro Starsys, Herman Miller Co/Struc, Capsa FLX/MAX. Variomed·Lamed·Medilogistic은 검색에서 확인 안 됨. / Tongde Medical Technology(Ganzhou) ISO Modular Trays and Baskets ABS·PC(e27), LISTA ISO 모듈 바스켓 78.002.000(e28). 제조·물류 쪽 동일 바닥 치수 용기: VDA 4500 KLT(유로 컨테이너, e29)",
+   "용량·처리량": "LISTA 캐비닛: 바스켓당 5kg. Pegasus: 수납량 최대 50% 증가 주장. Capsa FLX(유통사 게시): 500lb. / Tongde 최대 하중 80kg(검색 요약, e27), LISTA 600×400×200mm 바스켓 하중 35kg·자중 0.9kg(e28)",
+   "크기·설치 조건": "Hupfer ISO 고형 캐비닛 약 600×650×2000mm. LISTA 대형 캐비닛 552×735×1770mm(캐스터). Capsa FLX 높이 84인치. LISTA 캐비닛은 폭 396~399mm ISO 바스켓 수용. / 바스켓 60×40·30×40cm, 높이 5·10·20cm(Tongde, e27). 유로 컨테이너 600×400·400×300mm, 높이 증분 132.5·265mm, 2개가 1,200×800 팔레트를 채움(e29)",
+   "다룰 수 있는 품목": "의료 소모품, 멸균물품, 약품, 카테터(Capsa 카테터형) 등.",
+   "적용 사례": "[병원] 1차 공급사 자료의 병원 캐비닛·랙·카트(B4). 중국 Tongde는 병원·요양시설의 중앙 약국→병동→침상 보관·운반 용도로 설명(e27). 국내 ISO 모듈 수납 가구 제조사·병원 적용 사례는 1차·5차 한국어 검색에서 확인 안 됨 / [제조·유통] 같은 600×400mm 바닥 치수의 VDA 4500 KLT(유로 컨테이너)가 자동차 제조·포장·유통에서 쓰임(e29) / [공통] 산업용 보관 가구 업체 LISTA가 ISO 모듈 바스켓을 판매(e28)",
+   "연동 방식": "",
+   "안전·인증": "ZARGES는 ISO 3394 준수를 표기. Raytarget은 ISO 9001·ISO 13485 표기. LISTA·Conf는 키 잠금.",
+   "위생": "LISTA 캐비닛 항균 사양 표기. Hupfer 스테인리스 본체. InterMetro Starsys는 폴리머로 녹·부식이 없다고 주장. / 중성 세제·소독제 기계 세척(Tongde, e27)",
+   "유지보수": "Herman Miller Co/Struc 12년 보증. InterMetro 서랍은 공구 없이 교체.",
+   "가격": "",
+   "리드타임": "",
+   "알려진 문제": "국내 공급·인증 정보는 이번 한국어 검색에서도 나오지 않음(e27 검색 요약)",
+   "evidence_refs": [
+    "B4:e1",
+    "B4:e2",
+    "B4:e3",
+    "B4:e4",
+    "B4:e5",
+    "B4:e6",
+    "B4:e7",
+    "B4:e8",
+    "B4:e9",
+    "B4:e10",
+    "B4:e11",
+    "B4:e12",
+    "B4:e13",
+    "B4:e14",
+    "B4:e33",
+    "B4:e34",
+    "e27",
+    "e28",
+    "e29"
+   ]
+  },
+  {
+   "item": "TE-D04",
+   "기능": "품목마다 빈 2개를 두고 첫 빈이 비면 그 빈(또는 카드·태그)을 보충 신호로 써서 자재부가 채우는 방식. 일본에서는 SPD 정수(定数) 카드 운영과 연결된다.",
+   "작동 원리": "수동형: 빈 빈을 윗선반에 올리거나 태그를 보드에 걸면 자재 담당자가 순회 스캔(VUMC 고정식 보드). 바코드형: 빈 바코드 스캔으로 MMIS 보충 자동 시작. RFID형: 탈착식 RFID 태그를 리더가 달린 보드(Tecsys smartpanel, UChicago 카드 홀더)에 옮기면 보충 요청 생성(특허 US 8113424·8461962). / QR형: 빈마다 QR 코드를 두고 마지막 단위를 쓸 때 스캔해 재주문 요청(e31). 제조 카드형: 빈 빈의 카드를 'To Order' 보드에 걸기(e30), 시스템 출력 바코드 카드로 빈이 비면 공급사에 즉시 통지(e32), 빈 빈 스캔 시 공급사로 전자 신호(e33)",
+   "대표 제품·공급사": "Tecsys useIT Two-Bin Kanban, Owens & Minor 칸반, Oracle Cloud SCM Two Bin Replenishment, ScanModul(분할 빈). / TPSynergy E-Kanban(e32). 범용 업무 도구 Smartsheet·Kanbanize·Trello 언급(e30)",
+   "용량·처리량": "UChicago Medical Center 35,000개 품목 RFID 투빈 전환. / 미용·체중 관리 클리닉 8곳 네트워크(e31). 카드 1장=하네스 5개(e30)",
+   "크기·설치 조건": "",
+   "다룰 수 있는 품목": "저가·고사용 소모품 중심(Owens & Minor 설명, 일본어 검색 요약). / 의료 소모품·주사제·검사 재료·교육 키트(의원, e31), 나사 등 조립 부품(제조, e30)",
+   "적용 사례": "[병원] Seattle Children's(탐색 이동 시간 50%↓), OSU Wexner(위치당 평균 4만 달러 과잉 재고 회수), UChicago(RFID 35,000품목), VUMC(Tecsys, 2022 가을 예정), 간호 병동 e-kanban 연구(2010), 게이오대 병원 SPD, 경희대 동서신의학병원(바코드·PDA, 2008) (모두 B4) / [의원·미용 클리닉] 미국 미용·체중 관리 클리닉 8곳 QR 혼합 칸반, 폐기 40%↓·시술자당 주 2시간 절약 주장(e31) / [제조] 조립 라인 투빈 예와 한 공장의 첫 달 카드 약 30% 분실(e30), 반려견 용품 제조사 카드 운영(e30), 제조사 바코드 e-칸반 전환(e32), 대형 의료기기 제조사 eKanban 전환(2011, e33)",
+   "연동 방식": "MMIS·공급 애플리케이션으로 보충 요청 전송, 피킹 목록·청구서 생성(Tecsys). 소비율·보충 시간 통계 수집(특허). / EDI(주문·출하 통지)·QuickBooks(청구) 연동(e32)",
+   "안전·인증": "",
+   "위생": "",
+   "유지보수": "",
+   "가격": "",
+   "리드타임": "",
+   "알려진 문제": "공개 성과 수치 대부분이 기관 자체 보고 또는 공급사 자료이며 대조군 연구는 검색에서 확인 안 됨. University of Cincinnati 연구는 RFID로 재보급 인건비 최대 18% 절감 추정. / 수동 카드가 배송 중 사라져 재고 부족(e32), 한 공장에서 첫 달 카드 약 30% 분실 후 카드를 크게 만들고 구역별 색 구분(e30). 의원 성과 수치는 클리닉 측 단일 주장(e31)",
+   "evidence_refs": [
+    "B4:e2",
+    "B4:e21",
+    "B4:e22",
+    "B4:e23",
+    "B4:e24",
+    "B4:e25",
+    "B4:e26",
+    "B4:e27",
+    "B4:e28",
+    "B4:e29",
+    "B4:e30",
+    "B4:e31",
+    "B4:e32",
+    "B4:e36",
+    "e30",
+    "e31",
+    "e32",
+    "e33"
+   ]
+  },
+  {
+   "item": "TE-D08",
+   "기능": "의약품·백신을 2~8℃(평균 5℃)로 냉장 보관하면서 온도를 자동 기록(데이터로거)하고, 고온·저온·문 열림·정전·센서 고장 시 알람을 내며, 원격 알람 접점·문자·앱으로 담당자에게 알린다. 도어 잠금(열쇠, 배터리식 키패드, 전자잠금 옵션)과 설정값 잠금(비밀번호·컨트롤러 Lock)을 둔다. / 의약품 유통 창고는 냉장실 알람·자가발전·온도 트래킹 차량을 두고(e34), 무인 매장 냉장 쇼케이스는 결제 인증 뒤에만 문이 열림(e37)",
+   "작동 원리": "팬 강제 순환(간냉식)과 자동 제상으로 내부 온도를 균일하게 유지한다. 냉장고와 별도 전원의 자동온도기록장치(DDL)가 일정 간격(10초~10분)으로 온도·최고/최저·이탈 시간을 기록하고 이탈 시 알람을 낸다. 무전압 원격 알람 접점, 4-20mA 트랜스미터, Wi-Fi 모니터링으로 외부 시스템·스마트폰에 알림을 보낸다.",
+   "대표 제품·공급사": "국내: LK Labkorea 의약품 냉장고 MRG/MRS 1000·2000(의료기기 신고 제신 21-385호), 한성쇼케이스(약국·백신 냉장고 판매). 해외: Summit Appliance/Accucold Pharma-Vac(ARS1PVDL2B, ARG12PV456, NSF/ANSI 456 모델), Thermo Fisher TSX 약국용 냉장고. 유통: CME Corp. 냉장 약 추적 장치: Omnicell MedChill, Terso RFID 냉장고(Cardinal Health 특수의약품 위탁).",
+   "용량·처리량": "28L(1 cu ft) 소형부터 12 cu ft, 560L·1040L(LK), 1447L(Thermo TSX5005PV)까지. 데이터로거 DL2B는 내부 32,000건+USB 4GB 저장. 업체 체크리스트는 저장 간격 10분 이하, 저장 용량 1년 이상을 제시. / 뉴신팜 김포 센터 2~10℃ 냉장 4개실 250평, 센터 전체 12,000 파레트(e34). 무인 스마트도어 쇼케이스 1도어 약 400L급(e37)",
+   "크기·설치 조건": "Summit ARS1PVDL2B 55×44×50cm(29kg), LK MRG1000 외형 740×803×1910mm(220V 60Hz, 292W/h), Thermo TSX5005PV 96×143.5×199.4cm. 질병관리청 가이드라인 권장 설치: 환기 되는 방, 창가 피함, 벽과 10cm 이상, 바닥 2.5~5cm, 실내 20~25℃.",
+   "다룰 수 있는 품목": "백신, 생물학적 제제, 냉장 보관 의약품. 생백신(수두, MMR, 로타)은 유리문 제품에서 직사광선 노출 주의. 1차 군산 가이드라인: 다른 물품 동시 보관 금지 권장.",
+   "적용 사례": "[병원·보건소] 국내 보건소·위탁의료기관 백신 보관(질병관리청 가이드라인 적용 대상, C5:e1, C5:e2), Cardinal Health 특수의약품 위탁 프로그램의 Terso RFID 냉장고(미국 대형 소아병원, Factor VII·VIII 연 $1,400만 절감 주장, C5:e44) / [약국] 국내 판매사의 약국·소형 의원용 냉장고 가격 안내(C5:e4, C5:e5) / [의약품 유통] 뉴신팜 김포 물류센터 2~10℃ 냉장 4개실·알람·자가발전·분기별 맵핑·온도 트래킹 차량(2021, e34), 도매상·수입자·품목허가자 운송 자동온도기록 의무(2022 시행, e35, e36) / [무인 매장·식음료] 인증 후 문이 열리는 스마트도어 냉장 쇼케이스(e37). 실험실 냉장 보관 사례는 이번 수집에서 검색하지 못함(예산)",
+   "연동 방식": "원격 알람 접점(volt-free), 4-20mA, Wi-Fi 앱 알림(LK 옵션), USB 다운로드, 페이퍼 레코더 옵션, Thermo DeviceLink Connect·Smart-Vue Pro 무선 모니터링, Terso 클라우드 연속 온도 감시. / 냉장 배송차량 온도 트래킹(e34). 무인 쇼케이스는 카드·QR 인증과 문 잠금 연동, 무게 센서·AI 카메라로 꺼낸 상품 인식(e37)",
+   "안전·인증": "국내: 질병관리청 「백신 보관 및 관리 가이드라인」 2025.10(법적 구속력 없음 명시)이 전용 냉장고에 디지털 온도제어·자동 기록·알람·문 잠금 경보를 요구, 온도 기록 최소 5년 보관. 2026-09 강화방안에서 자동온도기록장치 활용 확대·온도이탈 시 격리·보건소 보고 절차 예고. 판매사 블로그는 KGSP(의약품 유통관리기준)를 기준으로 제시. LK 제품은 의료기기 신고 표기. 국내 의약품 냉장고 일반의 의료기기·KC 해당 여부는 미확인. 해외: NSF/ANSI 456 백신 보관 인증('456' 모델만), UL·cUL·CE, 데이터로거 ISO/IEC 17025 NIST 교정. / '의약품 등의 안전에 관한 규칙' 개정으로 냉장·냉동 의약품 운송 시 자동온도기록장치 의무, 온도 조작 장치 설치 금지·기록 조작 처분(입법예고 2021-03, e35). 생물학적제제 2022-01-20(6개월 계도), 냉장·냉동 의약품 2022-07-21 시행, 대상은 품목허가자·수입자·도매상, 제조·수입업자 위반 시 판매업무정지 3·6개월·허가 취소(e36)",
+   "위생": "스테인리스 내장(LK MRS·Thermo), 자동 제상, 문·외관 결로 방지 히터(LK).",
+   "유지보수": "장비 유지관리 기록부(모델명·구입일·정기 유지관리·수리 일자·업체 연락처) 보관, 데이터로거 정확성 연 1회 이상 점검·배터리 교체(가이드라인 부록), DL2B 교정 인증 2년, 밸리데이션(IQ/OQ) 1대 30만~80만원(판매사 블로그).",
+   "가격": "국내 판매사 블로그(2026-03, VAT 별도): 백신냉장고 소형 50~150L 150만~300만원, 중형 200~500L 300만~700만원, 대형 800만원 이상; 약국냉장고 국산 150만원대~수입 400만원 이상. LK Labkorea 게시가(2023): 560L 7,007,700~7,205,200원, 1040L 10,032,100~10,341,300원. 미국: NSF 456 소형·언더카운터 약 $1,069~2,695(리테일 할인가, 검색 요약), 12 cu ft ARG12PV456 $3,723.55(CME, 2026-12). Thermo TSX는 견적. / 무인 스마트도어 냉장 쇼케이스 1도어 약 400L급 130만 원대(수입 OEM)·190만 원대(국내 중소)·280만 원대~(판매사, 2026-03, e37)",
+   "리드타임": "미국 리테일 일부 2~4영업일 출고, 일부 백오더(검색 요약). 국내 미확인.",
+   "알려진 문제": "문 하나인 냉장·냉동 일체형(기숙사형) 냉장고는 동결 우려로 백신 보관 불가. 유리문 직사광선. 냉장고 자체 인증과 실제 운영 규정 충족은 별개라는 판매사 설명. 온도 기록 보관 기간이 자료마다 다름(가이드라인 5년, 판매사 블로그 2년). Thermo 본문 2~8℃와 스펙 3~7℃ 표기 차이. Terso 관계자는 온도 검증 실패로 $3,000만 상각한 약국 사례를 언급. / 무인 냉장 쇼케이스는 냉기 습기가 도어락 센서에 맺혀 생기는 오작동이 가장 흔한 A/S 사유라 매장 에어컨을 24도 정도로 유지하라는 판매사 권고(e37). 데일리팜 기사 안에서 계도기간과 처분 시작일이 맞지 않음(e36). 약국·의료기관의 냉장 보관 자동기록 의무는 이번 유통 쪽 기사에 나오지 않음",
+   "evidence_refs": [
+    "C5:e1",
+    "C5:e2",
+    "C5:e3",
+    "C5:e4",
+    "C5:e5",
+    "C5:e6",
+    "C5:e7",
+    "C5:e8",
+    "C5:e9",
+    "C5:e10",
+    "C5:e44",
+    "C5:e53",
+    "B1:e27",
+    "e34",
+    "e35",
+    "e36",
+    "e37"
+   ]
+  },
+  {
+   "item": "TE-D09",
+   "기능": "의약품·마약류를 잠금 보관하고 누가 언제 열었는지 기록한다. 마약은 이중 잠금 철제금고, 향정·임시마약류는 잠금장치 장소(국내 법령). 전자식은 키패드·배지·생체 인증과 감사 기록을 더한다.",
+   "작동 원리": "① 기계식: 키 잠금 캐비닛(1차 LISTA·Conf Industries·Harloff·Capsa), 2개 문 각 잠금 또는 1개 문에 디지털+수동 잠금을 둔 이중 금고. ② 전자 잠금+감사: 키패드·HID 근접카드로 열고 별매 감사 소프트웨어로 출입 기록(Omnimed), 최근 15,000회 접근 기록(CompX 기반, 검색 요약). ③ 배지 RFID 잠금이 사용자·시각을 Wi-Fi로 전송, 원격 권한 부여·회수(Carstens WALLAroo), 카트 서랍을 배지·근접·SSO·EMR·환자 팔찌로 열고 Active Directory로 관리(Capsa N-Sight), 무선 전자잠금(Metro). ④ 스마트 마약보관함: ID/PW·사원증 바코드·지정맥·가상키패드 인증, 약품별 개별 잠금 셀, 처방 연계 불출, 사용자·환자·약품별 이력, 영상 추적(JVM D-Station, 출시 전). / 미국 대학 연구실 규정은 열쇠·다이얼 자물쇠와 종이 사용 기록·CS 로그북 중심이고, 보관함 자체의 전자 접근 기록은 규정에 언급이 없음(e38, e39). 병원 약 락커는 RFID 직원증 로그인과 감사 로그(e11)",
+   "대표 제품·공급사": "국내: BS-TD750 마약 병원약국금고(부일 추정, 11번가), 제이브이엠 D-Station(2027 상반기 출시 예정), 한미IT 스마트 캐비닛(검색 요약). 해외: Omnimed 181487·Citadel Nex Gen·레귤레이터 캐비닛, Harloff NC16C12-SE1-AVD(기본 전자잠금·경보), CompX 기반 마약 박스, Carstens WALLAroo RFID Lock, Capsa N-Sight, Metro, DSI Modu-Cell, MedServe 디지털 마약 캐비닛. 1차 기계식: LISTA, Conf Industries Space ISO-2B, Harloff MSSM83-00GK, Capsa 잠금 캐비닛. / Spacesaver ControLoc 디지털 잠금 락커(e11)",
+   "용량·처리량": "Omnimed 181487 내부 15.5×7.5×22.5in·선반 4단. CompX 기반 기록 15,000회(검색 요약). JVM D-Station 최대 3대 연동 예정.",
+   "크기·설치 조건": "Omnimed 181487 16×8×24in 벽걸이. 국내 법령: 저장시설은 업소·사무소 안, 일반인이 쉽게 발견할 수 없는 장소에 이동할 수 없도록 설치. JVM은 높이를 낮추고 하프사이즈 모델 개발 중. / 미국 대학 규정: 750lb 미만 보관함은 영구 구조물에 고정하거나 750lb 초과(UCLA, e39), 금고·강철 캐비닛을 바닥·벽·벤치에 고정(UCSD, e38)",
+   "다룰 수 있는 품목": "마약(이중 잠금 철제금고), 향정신성의약품·예고임시마약류·임시마약류(잠금장치 장소, 업무시간 조제대 비치분 예외), 고위험·고가 의약품, 의료 소모품. / 연구용 규제약물 Schedule I~V, carfentanil·etorphine 등(Class V 보안 용기, e38, e39)",
+   "적용 사례": "[병원] 보라매병원 ADC 도입 후 철제금고 2대→1대(2024 보도, C5:e28), 식약처 병의원 기획점검 저장시설·점검부 점검(B1:e20~B1:e23), 대구동산병원 호스피스 병동 마약류 보관함 도입(2024, C1:e55), 몬트리올 Maisonneuve-Rosemont 병원 약 락커 감사 로그(e11) / [실험실·연구] 미국 대학 연구실 규제약물 보관 규정(UCLA e39, UCSD e38) / [제조·공구] 락커형 자판기 체크아웃·체크인 사용자 기록(B5:e15, B5:e17)",
+   "연동 방식": "Omnimed 감사 소프트웨어(181490, 별매), Carstens Wi-Fi 원격 권한 관리, Capsa Active Directory·EMR, JVM 처방 연계·최대 3대 연동. 국내 마약류는 NIMS 보고 체계(1차 B1)와 별개. / RFID 직원증 로그인·접근 감사 로그(e11)",
+   "안전·인증": "마약류 관리에 관한 법률 시행규칙 제26조(저장 기준), 제21조 제3항·별지 제24호서식(의료용 마약류 저장시설 점검부; 1차 B1: 주 1회 이상 점검, 2년 보존). 식약처가 1개 문에 디지털+수동 잠금 각각 적용도 기준 부합 의견(2026-12 보도). 미국 DEA 이중 잠금 요구(판매사 가이드 주장). / 미국 대학 EHS 규정: Schedule I·II 이중 잠금 금고, III~V 위·아래 접근 불가 잠금 서랍, 휴대용 금고 불충분, 직원 변동 시 조합 변경, 접근 1~2명 권고(UCLA, e39). DEA 불시 점검 대비 재설정 다이얼 자물쇠 권장, 퇴직 시 조합 변경·열쇠 회수를 로그북에 기록(UCSD, e38)",
+   "위생": "스테인리스 본체(Omnimed 181487).",
+   "유지보수": "전자 잠금 배터리 교체(Omnimed AA 6개). 보관 장비 수명 보통 15~20년(업계 발언).",
+   "가격": "국내 마약 병원약국금고 780,000원(11번가, 검색 요약). Omnimed 181487 $1,239 + 감사 소프트웨어 $899(2027-01-01 6% 인상 예고), Omnimed 감사 모델 약 $1,136~1,271, Citadel $2,298.99, 레귤레이터 전자잠금 $605, Harloff 경보·전자잠금 $1,259.99(검색 요약). 판매사 가이드: 키 잠금 $100~3,500, 전자 키관리 $1,000~4,500, 디지털 마약 캐비닛 $4,000~7,000, ADC 5년 기준 $30,000~100,000/대. Carstens 워크스테이션 $1,000 미만.",
+   "리드타임": "JVM D-Station 출시 목표 2026 하반기→2027 상반기 조정(2026-12 보도). 딜사이트는 '지난 6월 출시'로 적어 어긋남.",
+   "알려진 문제": "디지털 잠금만으로는 해킹 등 취약점이 있어 물리 잠금을 더했다는 JVM 설명. 일부 전자 키관리 시스템은 사용자 수 제한·기록 약 1개월 후 삭제(판매사 가이드). Harloff 기본 전자잠금 모델은 감사 기록 없음(검색 요약). 감사 기능은 별매 소프트웨어 설치 후에야 완전해짐. 2002년 향정 금고 의무화 전망 보도가 있었으나 현행 제26조 3호는 향정을 잠금장치 장소에 저장하도록 규정. / 열쇠 보관자 부재 시 불시 점검에 접근 못 하는 문제를 피하려 다이얼 자물쇠를 권함(e38). 대학 규정은 사용 기록을 보관함과 다른 장소에 라벨 없이 두게 함(e39)",
+   "evidence_refs": [
+    "C5:e11",
+    "C5:e12",
+    "C5:e13",
+    "C5:e14",
+    "C5:e15",
+    "C5:e16",
+    "C5:e17",
+    "C5:e18",
+    "C5:e19",
+    "C5:e20",
+    "C5:e21",
+    "C5:e22",
+    "C5:e28",
+    "B4:e5",
+    "B4:e10",
+    "B4:e40",
+    "B1:e20",
+    "B1:e21",
+    "B1:e22",
+    "B1:e23",
+    "e11",
+    "e38",
+    "e39",
+    "C1:e55",
+    "B5:e15",
+    "B5:e17"
+   ]
+  }
+ ],
+ "players": [
+  {
+   "name": "CareFusion 303(BD, 최초 양수인 Lionville Systems)",
+   "country": "US",
+   "category": "PC05",
+   "product": "전동 케이블 드럼식 서랍 개폐 특허 US5392951",
+   "url": "https://patents.google.com/patent/US5392951",
+   "medical_reference": "특허상 병원 투약 캐비닛 용도",
+   "api": "",
+   "note": "특허 만료 표시",
+   "evidence_refs": [
+    "e1"
+   ]
+  },
+  {
+   "name": "S&S X-Ray Products",
+   "country": "US",
+   "category": "PC05",
+   "product": "모터 슬라이드바 칸 잠금 서랍(US8700211), 병실 벽걸이 서보 래치 약품 캐비닛(US7668620)",
+   "url": "https://patents.google.com/patent/US8700211",
+   "medical_reference": "특허상 병실 벽걸이·의원 독립형",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e2",
+    "e3"
+   ]
+  },
+  {
+   "name": "Julius Blum(Blum)",
+   "country": "AT",
+   "category": "PC15",
+   "product": "SERVO-DRIVE 전동 서랍·상부장 열림 보조",
+   "url": "https://www.blum.com/us/en/products/motion-technologies/servo-drive/",
+   "medical_reference": "",
+   "api": "",
+   "note": "페이지는 주방 가구만 다룸",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "name": "Spacesaver Corporation",
+   "country": "US",
+   "category": "PC15",
+   "product": "Eclipse Powered Systems·ActivRAC 이동식 선반, 양면 패스스루 락커+ControLoc 디지털 잠금",
+   "url": "https://www.spacesaver.com/products/high-density-mobile-systems",
+   "medical_reference": "Peninsula Regional Medical Center 수술실 코어·입원약국·중앙멸균공급(시점·현재 여부 불명), Maisonneuve-Rosemont 병원 약 락커(시점 불명)",
+   "api": "TUSC 앱, PIN·배지 감사 기록",
+   "note": "",
+   "evidence_refs": [
+    "e5",
+    "e6",
+    "e11"
+   ]
+  },
+  {
+   "name": "Advantech",
+   "country": "TW",
+   "category": "PC05",
+   "product": "AMiS-870 Automated Dispensing Cabinet(RFID 빈 96개)",
+   "url": "https://alitek.advantech.com/products/Automated-Dispensing-Cabinet/mod/2E599D00-8FE0-4489-BDC8-67714CDB4439",
+   "medical_reference": "수술실·간호 스테이션용(제품 설명)",
+   "api": "개방 API",
+   "note": "서랍 구동 방식 미기재",
+   "evidence_refs": [
+    "e46"
+   ]
+  },
+  {
+   "name": "명세CMK",
+   "country": "KR",
+   "category": "PC02",
+   "product": "드리고 SL(Smart Box 물류 카트), 드리고 AM(자율주행 온냉배선카)",
+   "url": "https://medigatenews.com/news/129026417",
+   "medical_reference": "KIMES 2023 전시. 병원 운영 사례는 기사에 없음",
+   "api": "",
+   "note": "린넨·약제·수액 운반카트 변형 개발 예정",
+   "evidence_refs": [
+    "e7"
+   ]
+  },
+  {
+   "name": "Gate Gourmet(gategroup)",
+   "country": "CH",
+   "category": "PC26",
+   "product": "기내식 트롤리 적재·교체 케이터링",
+   "url": "https://www.tui.com/blog/wie-kommen-eigentlich-bordverpflegung-und-bordshop-artikel-ins-flugzeug/",
+   "medical_reference": "",
+   "api": "",
+   "note": "하노버(Langenhagen) 기지",
+   "evidence_refs": [
+    "e8",
+    "e19"
+   ]
+  },
+  {
+   "name": "TUI",
+   "country": "DE",
+   "category": "PC26",
+   "product": "항공사(기내식 트롤리 교체 동행기 게시)",
+   "url": "https://www.tui.com/blog/wie-kommen-eigentlich-bordverpflegung-und-bordshop-artikel-ins-flugzeug/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e8",
+    "e19"
+   ]
+  },
+  {
+   "name": "Unifi Aviation",
+   "country": "US",
+   "category": "PC26",
+   "product": "항공 지상조업·기내 카트 교체",
+   "url": "https://aviationpros.com/53079497",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "name": "한국로봇산업진흥원",
+   "country": "KR",
+   "category": "PC24",
+   "product": "서비스 로봇 실증사업",
+   "url": "https://kormedi.com/1700553/",
+   "medical_reference": "삼성창원병원 2024 실증, 용인세브란스병원 2022 실증",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e10",
+    "e25"
+   ]
+  },
+  {
+   "name": "Kinetic-ID",
+   "country": "GB",
+   "category": "PC05",
+   "product": "Pod Lockers(병상 약품 락커, NHS Grampian 공동 개발)",
+   "url": "https://www.nhsgrampian.org/about-us/innovation-hub/our-projects/pod-lockers/",
+   "medical_reference": "Royal Aberdeen Children's Hospital 의견 수렴(2024-06~), 평가 예정",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "NHS Grampian",
+   "country": "GB",
+   "category": "PC24",
+   "product": "혁신 허브(Pod Lockers 공동 개발)",
+   "url": "https://www.nhsgrampian.org/about-us/innovation-hub/our-projects/pod-lockers/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "Boots",
+   "country": "GB",
+   "category": "PC26",
+   "product": "Guy's Hospital 외래 약국 운영",
+   "url": "https://www.guysandstthomas.nhs.uk/news/guys-pharmacy-launches-medicine-collection-lockers",
+   "medical_reference": "Guy's Hospital 외래 약국 락커 114칸(2026-09~)",
+   "api": "",
+   "note": "락커 공급사는 미표기",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "Pitney Bowes",
+   "country": "US",
+   "category": "PC05",
+   "product": "사내 스마트 락커, 후면 적재 스마트 락커",
+   "url": "https://www.pitneybowes.com/us/blog/rearloadingsmartlockers.html",
+   "medical_reference": "",
+   "api": "추적 소프트웨어·대시보드",
+   "note": "",
+   "evidence_refs": [
+    "e14",
+    "e22"
+   ]
+  },
+  {
+   "name": "Parcel Pending(Quadient)",
+   "country": "US",
+   "category": "PC05",
+   "product": "후면 적재 락커(캠퍼스 우편실)",
+   "url": "https://www.parcelpending.com/en-us/?p=31835",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "name": "서울교통공사",
+   "country": "KR",
+   "category": "PC24",
+   "product": "지하철 무인 물품보관함·T-Locker 또타라커 앱",
+   "url": "http://www.boannews.com/news/articleView.html?idxno=87703",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "name": "아주자동차대학·경동대학교(김근식·김종훈)",
+   "country": "KR",
+   "category": "PC22",
+   "product": "저비용 스마트 택배함 시스템 연구",
+   "url": "https://www.koreascience.or.kr/article/JAKO201809258120268.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "PharmTrac.PD 공급사(미확인)",
+   "country": "US",
+   "category": "PC13",
+   "product": "PharmTrac.PD 바코드 투약 추적",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5030876",
+   "medical_reference": "Duke University Hospital CTICU(2014~2015 연구 시점, 현재 여부 불명)",
+   "api": "",
+   "note": "공급사명은 논문 요약에서 확인 못함",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "name": "한성쇼케이스",
+   "country": "KR",
+   "category": "PC08",
+   "product": "스마트도어 무인 결제 냉장 쇼케이스",
+   "url": "https://blog.hansungshowcase.kr/post-01b01936",
+   "medical_reference": "",
+   "api": "카드·QR 결제 인증",
+   "note": "",
+   "evidence_refs": [
+    "e20",
+    "e37"
+   ]
+  },
+  {
+   "name": "LG전자",
+   "country": "KR",
+   "category": "PC01",
+   "product": "서랍형 클로이 서브봇(지정맥 인증)",
+   "url": "https://lg.co.kr/media/release/25593",
+   "medical_reference": "용인세브란스병원 서브봇 4대·가이드봇 3대(2022-11 공급)",
+   "api": "HIS·로봇관제 연동",
+   "note": "",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "name": "현대자동차·기아",
+   "country": "KR",
+   "category": "PC01",
+   "product": "병원 특화 배송 로봇·관제·안면 인식 인증 개발(협약)",
+   "url": "https://bizhankook.com/articles/29394.html",
+   "medical_reference": "한림대의료원 협약(2025-04, 개발 단계)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "name": "Tongde Medical Technology(Ganzhou)",
+   "country": "CN",
+   "category": "PC15",
+   "product": "ISO Modular Trays and Baskets(ABS·PC)",
+   "url": "https://www.medicalexpo.com/prod/tongde-medical-technology-ganzhou-co-ltd/product-4580602-1130751.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "1차 B4의 Topmodul과 같은 회사",
+   "evidence_refs": [
+    "e27"
+   ]
+  },
+  {
+   "name": "LISTA",
+   "country": "CH",
+   "category": "PC15",
+   "product": "ISO 모듈 바스켓 600×400×200mm",
+   "url": "https://app.lista.com/en/ISO-modular-basket-WxDxH-600x400x200mm-open-at-the-sides-closed-at-the-bottom-35kg-polycarbonate-3377065.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "name": "VDA(독일자동차산업협회)",
+   "country": "DE",
+   "category": "PC24",
+   "product": "VDA 4500 KLT 용기 표준",
+   "url": "https://en.wikipedia.org/wiki/Euro_container",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e29"
+   ]
+  },
+  {
+   "name": "Smartsheet",
+   "country": "US",
+   "category": "PC16",
+   "product": "업무·칸반 관리 SaaS(칸반 기사 게시)",
+   "url": "https://smartsheet.com/understanding-kanban-inventory-management-and-its-uses-across-multiple-industries",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e30",
+    "e31"
+   ]
+  },
+  {
+   "name": "Injectco",
+   "country": "US",
+   "category": "PC26",
+   "product": "미용·체중 관리 클리닉 8곳(QR 혼합 칸반 운영)",
+   "url": "https://smartsheet.com/understanding-kanban-inventory-management-and-its-uses-across-multiple-industries",
+   "medical_reference": "자체 클리닉 8곳 운영 중(2025 기사 기준)",
+   "api": "",
+   "note": "단일 출처",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "name": "2 Hounds Design",
+   "country": "US",
+   "category": "PC26",
+   "product": "반려견 하네스 제조(칸반 카드 운영)",
+   "url": "https://smartsheet.com/understanding-kanban-inventory-management-and-its-uses-across-multiple-industries",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "name": "TPSynergy",
+   "country": "US",
+   "category": "PC16",
+   "product": "E-Kanban(EDI·QuickBooks 연동)",
+   "url": "https://www.casestudies.com/company/tpsynergy/case-study/electronic-kanban-manufacturing-company-customer-case-study",
+   "medical_reference": "",
+   "api": "EDI, QuickBooks",
+   "note": "",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "뉴신팜",
+   "country": "KR",
+   "category": "PC19",
+   "product": "의약품 도매·김포 물류센터(냉장 4개실)",
+   "url": "https://www.dailypharm.com/user/news/54746",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e34"
+   ]
+  },
+  {
+   "name": "식품의약품안전처",
+   "country": "KR",
+   "category": "PC24",
+   "product": "의약품 등의 안전에 관한 규칙 개정(운송 자동온도기록)",
+   "url": "https://dailypharm.com/user/news/43514",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e35",
+    "e36"
+   ]
+  },
+  {
+   "name": "UC San Diego(EHS)",
+   "country": "US",
+   "category": "PC22",
+   "product": "연구실 규제약물 보관 규정",
+   "url": "https://blink.ucsd.edu/safety/research-lab/controlled-substances/storage.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e38"
+   ]
+  },
+  {
+   "name": "UCLA EHS",
+   "country": "US",
+   "category": "PC22",
+   "product": "연구실 규제약물 보관·접근 규정",
+   "url": "https://ehs.ucla.edu/storage-controlled-substances-and-accessibility",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "name": "CJ올리브영",
+   "country": "KR",
+   "category": "PC26",
+   "product": "매장 픽업락커(오늘드림 픽업)",
+   "url": "https://www.etnews.com/20260914000266",
+   "medical_reference": "",
+   "api": "앱 주문 바코드",
+   "note": "락커 공급사 미표기",
+   "evidence_refs": [
+    "e40"
+   ]
+  },
+  {
+   "name": "USPS(미국 우정청)",
+   "country": "US",
+   "category": "PC24",
+   "product": "Smart Lockers, USPS-STD-4C 수취함 표준",
+   "url": "https://about.usps.com/postal-bulletin/2023/pb22634/html/info_005.htm",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e24",
+    "e41"
+   ]
+  },
+  {
+   "name": "日本エアーテック(Airtech Japan)",
+   "country": "JP",
+   "category": "PC15",
+   "product": "自動扉付シャワーパスボックス AASB06-20.27.20",
+   "url": "https://www.ipros.com/product/detail/2000862039",
+   "medical_reference": "",
+   "api": "",
+   "note": "C6에서 PB06 패스박스로 이미 기록",
+   "evidence_refs": [
+    "e42"
+   ]
+  },
+  {
+   "name": "ニットー冷熱製作所",
+   "country": "JP",
+   "category": "PC15",
+   "product": "クリーン機器 パスボックスシリーズ NPB-555·666·868J·868R",
+   "url": "https://mono.ipros.com/product/detail/2000148223",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e43"
+   ]
+  },
+  {
+   "name": "360iResearch(판매: グローバルインフォメーション)",
+   "country": "US",
+   "category": "PC20",
+   "product": "클린룸 패스박스 시장 보고서 2025~2030",
+   "url": "https://www.gii.co.jp/report/ires1677087-cleanroom-pass-box-market-by-type-material-type.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "보고서 주요 기업: Aircare Projects, Airomax Airborne, Bionics Scientific Technologies, Cronax Industries, Easypharma, ESCO Micro, Gerbig Engineering, Guangzhou KLC Cleantech, Kleanlabs, MRC Systems, Nicomac, Pharmaclean, PureAir Filtration Systems, Stericox India, Teknomek, Terra Universal, Neptune Pharma Equipments",
+   "evidence_refs": [
+    "e44"
+   ]
+  },
+  {
+   "name": "Onfleet",
+   "country": "US",
+   "category": "PC16",
+   "product": "약국 배송 소프트웨어(수령 증빙 POD)",
+   "url": "https://onfleet.com/pharmacy",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e45"
+   ]
+  },
+  {
+   "name": "Phoebe Putney Memorial Hospital",
+   "country": "US",
+   "category": "PC26",
+   "product": "직원용 약국 스마트 락커 운영",
+   "url": "https://www.beckershospitalreview.com/pharmacy/georgia-hospital-installs-pharmacy-smart-lockers-for-employees/",
+   "medical_reference": "직원 약국 락커(검색 요약, 시점 미확인)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e48"
+   ]
+  },
+  {
+   "name": "Singapore General Hospital(SingHealth)",
+   "country": "SG",
+   "category": "PC26",
+   "product": "직원용 24시간 약 수령 락커 운영",
+   "url": "https://www.healthxchange.sg/news/queue-no-more-for-your-medicine",
+   "medical_reference": "캠퍼스 전 직원 대상(검색 요약, 시점 미확인)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e49"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "TE-H03",
+   "where": "Peninsula Regional Medical Center 수술실 코어(미국 메릴랜드 Salisbury) [병원]",
+   "what": "Spacesaver 이동식 시스템 7대(사진 설명상 전동형)로 수술 소모품·기구·정형외과 부품 보관",
+   "period": "불명",
+   "status": "불명",
+   "detail": "와이어 카트·랙 70개 이상을 7대로 교체. 메인 코어 2, 정형외과 수술실 사이 2, 신경외과 2, 심장 코어 1 배치. 정형외과 물품만 100만 달러 이상. 같은 병원 입원약국·중앙멸균공급에서도 Spacesaver 사용(공급사 사례, 게시일 없음)",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "item": "TE-H04",
+   "where": "삼성창원병원(한국 창원) [병원]",
+   "what": "로봇이 치료 물품 카트를 병동에 두고 사용 끝난 카트를 물류창고로 회수, 카트형 물품장·통합관제센터",
+   "period": "2024-06~2024-12(실증)",
+   "status": "불명",
+   "detail": "한국로봇산업진흥원 2024 서비스 로봇 실증사업, 스마트 로봇물류 업체 2곳 참여, 1,000병상 이하 중형 병원 확산 모델 시험. B3:e25·C7:e27과 같은 사례",
+   "evidence_refs": [
+    "e10",
+    "B3:e25",
+    "C7:e27"
+   ]
+  },
+  {
+   "item": "TE-H04",
+   "where": "하노버 공항 Gate Gourmet(gategroup)·TUI 항공편(독일) [항공 기내식]",
+   "what": "편별로 채운 기내식 트롤리를 트럭으로 가져가 이전 트롤리와 교체, 회수 트롤리는 기지에서 하역",
+   "period": "2019-12 동행 기록(2024-09 갱신)",
+   "status": "불명",
+   "detail": "트롤리 라벨에 편명·기체·등록부호·구간·날짜·출발시각·갤리·적재 위치. 승무원이 납품서와 대조 후 서명. 3편 턴어라운드 중 2편은 트롤리 교체, 1편은 빈 갤리 전량 적재",
+   "evidence_refs": [
+    "e8",
+    "e19"
+   ]
+  },
+  {
+   "item": "TE-H04",
+   "where": "Unifi Aviation(미국) [항공 기내식]",
+   "what": "기체에서 이전 카트를 새 카트로 맞바꾸고 회수 카트를 창고에서 비우고 재보충",
+   "period": "2023-12 기사",
+   "status": "불명",
+   "detail": "트럭 하역 10~30분, 갤리당 보통 같은 2명",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "item": "TE-H05",
+   "where": "Maisonneuve-Rosemont 병원(캐나다 몬트리올) [병원]",
+   "what": "벽체 일체형 양면 패스스루 약 락커+ControLoc 디지털 잠금",
+   "period": "불명",
+   "status": "불명",
+   "detail": "약사가 잠긴 쪽에서 환자별 약(고가 마약류 포함)을 넣고 지정 직원이 RFID 직원증으로 로그인해 배정 문을 차례로 열어 꺼냄. 접근 감사 로그. 약 1년 반 평가 후 수주, 교대당 필요 인원 감소 주장(공급사 사례)",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "item": "TE-H05",
+   "where": "Guy's Hospital(영국 런던) 외래 약국 [병원]",
+   "what": "외래 처방약 수령 스마트 락커 114칸",
+   "period": "2026-09~",
+   "status": "운영 중",
+   "detail": "Tower Wing 1층, 24시간, 문자 고유 링크로 개방, 의사·약국 직원이 대상 환자 지정, 외래 약국은 Boots 운영",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "item": "TE-H05",
+   "where": "NHS Grampian·Royal Aberdeen Children's Hospital(영국) [병원]",
+   "what": "입원 환자 자가 투약용 병상 약 락커(Pod Lockers, Kinetic-ID 공동 개발)",
+   "period": "2024-06~(의견 수렴·평가)",
+   "status": "불명",
+   "detail": "의료진과 환자 ID 팔찌로만 개방, 디지털 표시·정보 로그로 간호사 추적. 대수·병동 수 미공개",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "item": "TE-H05",
+   "where": "Phoebe Putney Memorial Hospital(미국 조지아) [병원]",
+   "what": "직원용 약국 스마트 락커",
+   "period": "불명",
+   "status": "불명",
+   "detail": "원내 약국 옆 배지 출입 구역, 처방 준비 시 코드 메시지, 약사 상담 통신 기능(검색 요약)",
+   "evidence_refs": [
+    "e48"
+   ]
+  },
+  {
+   "item": "TE-H05",
+   "where": "Singapore General Hospital(싱가포르) [병원]",
+   "what": "직원용 24시간 약 수령 락커",
+   "period": "불명",
+   "status": "불명",
+   "detail": "캠퍼스 전 직원으로 확대, 미수령 약 3분의 1 감소 주장(검색 요약)",
+   "evidence_refs": [
+    "e49"
+   ]
+  },
+  {
+   "item": "TE-H05",
+   "where": "서울교통공사 지하철 1~9호선(한국) [공공 보관함]",
+   "what": "무인 물품보관함 346개소 5,557함, 앱 예약·결제",
+   "period": "2018 하반기~(앱 2020-04)",
+   "status": "불명",
+   "detail": "2019년 이용 약 117만 건. 2020 하반기 택배 반품·접수 기능 추가 계획",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "item": "TE-H05",
+   "where": "CJ올리브영 신용산점·역삼중앙점(한국) [매장 픽업]",
+   "what": "오늘드림 온라인 주문 픽업락커",
+   "period": "2026-09~(시범)",
+   "status": "운영 중",
+   "detail": "앱 주문 바코드로 수령, 두 매장 픽업 주문의 86% 락커 전달, 만족도 99점. 용산구 플러스점 매장 밖 설치 예정, 내년 확산 검토",
+   "evidence_refs": [
+    "e40"
+   ]
+  },
+  {
+   "item": "TE-H05",
+   "where": "USPS 일부 우체국 로비(미국) [우편]",
+   "what": "Smart Lockers(이메일 QR 수령)",
+   "period": "2023-10~",
+   "status": "불명",
+   "detail": "다수 24시간 접근, 발송인이 락커 배달·수령 시각 확인",
+   "evidence_refs": [
+    "e41"
+   ]
+  },
+  {
+   "item": "TE-H06",
+   "where": "Duke University Hospital 심흉부 중환자실(미국) [병원]",
+   "what": "PharmTrac.PD 바코드 투약 추적·간호사 포털",
+   "period": "2014~2015(연구 시점)",
+   "status": "불명",
+   "detail": "반출당 약 요청 11.4% 감소(약 527건 회피), 포털 조회 295건(68명), 병원 전체 연 $46,485 절감 추정. 포털 사용 저조, 단일 병동 비무작위",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "item": "TE-H06",
+   "where": "미국 health system(기관명 미공개) [병원]",
+   "what": "모바일 바코드 투약 반출 추적(배송원→일일 카트 교환 기사 순 도입)",
+   "period": "2021 발표",
+   "status": "불명",
+   "detail": "누락 약 요청 1,000건당 재반출 218→163건",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "item": "TE-B04",
+   "where": "한림대성심병원(한국) [병원]",
+   "what": "의료서비스 로봇 11종 77대, 현대차·기아 병원 특화 배송 로봇 협약",
+   "period": "2022-08~(로봇 운용), 2025-04 협약",
+   "status": "운영 중",
+   "detail": "약제팀 효용이 가장 크다는 평가와 의료진 효용이 적다는 평가가 함께 보도됨(2025-04 기준)",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "item": "TE-D04",
+   "where": "Injectco 클리닉 8곳(미국) [의원·미용 클리닉]",
+   "what": "라벨 빈+QR 코드 혼합 칸반(의료 소모품·주사제·검사 재료)",
+   "period": "불명(2025 기사)",
+   "status": "불명",
+   "detail": "제품 폐기 40% 감소, 시술자당 주 2시간 절약 주장(클리닉 측 발언, 단일 출처)",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "item": "TE-D04",
+   "where": "미국 제조 공장(이름 미공개) [제조]",
+   "what": "칸반 카드 운영",
+   "period": "불명",
+   "status": "불명",
+   "detail": "첫 달 카드 약 30% 분실 후 카드 확대·구역별 색 구분(컨설턴트 발언)",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "item": "TE-D08",
+   "where": "뉴신팜 김포 물류센터(한국) [의약품 유통]",
+   "what": "2~10℃ 냉장 4개실 250평, 알람·자가발전·분기별 맵핑, 냉장 배송차량 온도 트래킹",
+   "period": "2013 준공·2017 증축~",
+   "status": "불명",
+   "detail": "보관면적 8,000여 평, 12,000 파레트, 초저온 보관 기초공사 완료(2021-02 기사 기준)",
+   "evidence_refs": [
+    "e34"
+   ]
+  }
+ ],
+ "collection_notes": [
+  "검색 19회 사용(한국어 10, 영어 7, 일본어 1, 중국어 1). WebFetch는 예산 밖으로 원문 확인에 사용.",
+  "bvbvf1.bib-bvb.de(Espacenet 서지를 보여 주는 도서관 목록) 호스트가 이 세션 네트워크에서 열리지 않음. 이 호스트를 쓰려면 세션 네트워크 설정에서 허용이 필요. Google Patents의 CN205457296U 페이지는 503.",
+  "열리지 않은 페이지: MedicalExpo 제품(403), DirectIndustry Changsha Kenwei(403), Becker's(403), HealthXchange(404), MISUMI(403), 메디칼타임즈 1123952(503), 이마트24 스마트 편의점 분석 글(yozm, 405), Spacesaver 일부 제품 URL(404). 일부는 검색 요약으로만 기록.",
+  "koreascience JAKO200444271867989 PDF는 Adobe-Korea1 CMap 부재로 본문 추출 실패. 검색 요약상 '한일병원 QI 자료: 중앙공급실 교환·청구 물품 1차 입력 06:00~07:30, 2차 14:00~15:00'이 나왔으나 원문 대응을 확인하지 못해 근거로 기록하지 않음.",
+  "삼성창원병원 카트 이송 실증(e10)은 B3:e25, C7:e27과 같은 사례이며 URL만 다름. 용인세브란스 서랍형 서브봇(e25)은 B3:e13과 같은 사실의 원 보도자료.",
+  "Spacesaver 사례 페이지 2건(Peninsula Regional, Maisonneuve-Rosemont)은 게시일·도입 연도가 없음. Peninsula 사례는 본문에서 전동 여부를 명시하지 않고 사진 설명에만 'powered'가 있음.",
+  "Injectco(미용·체중 관리 클리닉 8곳)의 QR 혼합 칸반은 의원급 피부·미용 시술 기관의 보충 운영 사례로 이번 묶음에서 유일하며 단일 출처(Smartsheet 기사 내 발언).",
+  "서울교통공사 보관함 수가 같은 기사 안에서 '5,500여개'와 '346개소, 5,557함'으로 다르게 표기됨. USPS-STD-4C rear loader 절 안에서 Arrow 잠금 높이 기준이 서로 어긋남.",
+  "한성쇼케이스 스마트도어 쇼케이스 가격은 검색 요약(대당 300만~500만 원)과 원문(1도어 약 400L 130만·190만·280만 원대~)이 다름. 원문 수치만 근거로 기록.",
+  "2018 국토교통부 범죄예방 건축고시 제10조 4항(무인 택배 시설 권장)은 논문 인용으로만 확인, law.go.kr 원문 미확인. 다음에 확인할 만한 항목.",
+  "더 훑을 만한 출처: 국내 무인 택배함·스마트 락커 제조사 납품 실적 페이지, 국내 모빌랙 제조사 실적 페이지, 나라장터 '패스박스'·'모빌랙' 계약 내역, 일본 SPD 업체의 定数カート 교환 자료, 항공 케이터링 업체(gategroup·LSG) 운영 자료, 호텔 하우스키핑 카트 par 운영 자료.",
+  "새 조사 질문 후보: 외래 시술실 단위의 카트째 교체 운영이 기록된 의원·외래수술센터 사례가 있는가, 의원급 약·소모품 수취 락커 제품의 최소 칸 수와 가격대, 버튼식 수취 확인(물리 버튼·안돈) 제품의 의료 적용 기록."
+ ]
+}

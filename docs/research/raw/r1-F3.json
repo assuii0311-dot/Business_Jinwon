@@ -1,0 +1,2013 @@
+{
+ "batch": "F3",
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "TE-G01",
+   "summary": "싱가포르종합병원(SGH) 외래약국은 조제된 약을 모두 RFID 태그 바스켓에 담아 길이 110m 컨베이어에 올리고, 같은 처방의 바스켓을 묶어 수령 창구로 보낸다고 소개됨. 처방 충전(백엔드) 과정은 끝에서 끝까지 자동화되었다고 함. (분야: 병원)",
+   "figure": "110",
+   "unit": "m(컨베이어 길이)",
+   "evidence_type": "주장",
+   "source_name": "HealthXchange(싱가포르 SingHealth 건강정보 사이트) 뉴스",
+   "source_type": "언론",
+   "url": "https://www.healthxchange.sg/news/sgh-pharmacy-uses-rfid-technology-and-automated-system-to-enhance-medication-safety-and-improve-operational-efficiency",
+   "location": "본문(검색 결과 요약)",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "WebFetch 시 404. 날짜 미확인. 병동 배송이 아닌 외래약국 컨베이어"
+  },
+  {
+   "ref": "e2",
+   "item": "TE-G01",
+   "summary": "MISUMI 일본 사이트의 2풀리식 소형 벨트 컨베이어(ジャブコン JMF) 제품 페이지는 반송 길이를 1cm 단위로 지정하고, 인버터 변속 타입은 납기가 길다고 안내한다고 검색됨. 같은 검색의 MISUMI 카탈로그 결과 묶음에는 미니어처 컨베이어 폭 30mm~·길이 175mm~, 박형 CVLPA(풀리 지름 15mm) 벨트 폭 60~200mm·풀리 간 길이 500~2000mm·기체 중량 7.6~20kg(25W), 벨트 속도 5m/min에서 약 56kg/대·60m/min에서 약 4.7kg/대(50Hz 참고값)가 나왔다. (분야: 제조·공통)",
+   "figure": "폭 30~300; 길이 175~2000; 5~60",
+   "unit": "mm; mm; m/min",
+   "evidence_type": "사실",
+   "source_name": "MISUMI(일본) 제품 페이지·카탈로그",
+   "source_type": "기업 자료",
+   "url": "https://jp.misumi-ec.com/vona2/detail/221000074118/",
+   "location": "제품 페이지(검색 결과 요약)",
+   "source_date": "",
+   "lang": "ja",
+   "source_check": "검색 요약",
+   "note": "MISUMI 페이지·PDF는 WebFetch 403. 카탈로그 수치는 2009·2011·2018년판 PDF 중 어느 것에서 나왔는지 특정 못함. 세금 포함 가격은 검색 결과에서 확인 안 됨"
+  },
+  {
+   "ref": "e3",
+   "item": "TE-G01",
+   "summary": "미국 월마트 온라인 목록의 소형 PVC 벨트 컨베이어는 216×13인치 규격, 속도 4~18m/min, 가격 2,099달러로 검색됨(마켓플레이스 판매자 상품). (분야: 공통)",
+   "figure": "2,099; 4~18",
+   "unit": "USD; m/min",
+   "evidence_type": "사실",
+   "source_name": "Walmart.com 상품 목록",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.walmart.com/c/kp/small-conveyor",
+   "location": "목록(검색 결과 요약)",
+   "source_date": "2026-12(검색 시점)",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "페이지는 봇 확인 화면으로 열리지 않음. 같은 검색의 해외 마켓플레이스 목록 가격대는 US$150(1m 주문)~US$4,100(1세트)"
+  },
+  {
+   "ref": "e4",
+   "item": "TE-G01",
+   "summary": "알리바바의 미니 벨트 컨베이어 상품 소개는 속도 범위를 0.5~1.5m/min, 0.5~3m/min 등 저속으로 제시한다고 검색됨. (분야: 제조·공통)",
+   "figure": "0.5~3",
+   "unit": "m/min",
+   "evidence_type": "주장",
+   "source_name": "Alibaba.com 상품 소개(Mini belt conveyor)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.alibaba.com/product-introduction/Mini-belt-conveyor_60496321621.html",
+   "location": "상품 소개(검색 결과 요약)",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "중국 판매자 다수 상품 묶음 페이지. 국내 소형 벨트 컨베이어의 폭·속도·가격을 함께 게시한 국내 자료는 이번 한국어 검색에서 찾지 못함"
+  },
+  {
+   "ref": "e5",
+   "item": "TE-G01",
+   "summary": "데일리메디(2026-01-23): 고려대 안산병원이 검사실 전자동화(TLA) 시스템을 들여, 채취한 검체를 자동 운반 시스템으로 분리한 뒤 '운반 벨트를 따라 각 검사장비로 이송'해 분석·결과 검증·전송·보관까지 연속 처리하고, 검사실 면적을 기존 대비 45% 이상 넓혔다. 제조사·처리량·트랙 길이는 기사에 없음. (분야: 병원 검사실)",
+   "figure": "45",
+   "unit": "%(검사실 면적 확대)",
+   "evidence_type": "사실",
+   "source_name": "데일리메디",
+   "source_type": "언론",
+   "url": "https://dailymedi.com/news/news_view.php?wr_id=933274",
+   "location": "본문",
+   "source_date": "2026-01",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e6",
+   "item": "TE-G01",
+   "summary": "CEO스코어데일리(2025-07-03): GC녹십자의료재단 용인 진단검사센터가 7월 1일 검체 자동화 '래비노 트랙'을 가동. 브리지로 층 간 장비를 이은 2층 수직 통합 구조로 7개 회사 기술(Inpeco·Roche·Abbott 언급)을 통합했고, 지하 1층 대용량 검체 저장고(HVS)는 최대 61만 개를 보관한다. 트랙 길이·시간당 처리량 수치는 없고 '전 세계 상위 10대 트랙'이라는 회사 측 표현만 있음. (분야: 수탁 검사센터)",
+   "figure": "610,000; 2; 7",
+   "unit": "개(검체 저장); 층; 개사",
+   "evidence_type": "주장",
+   "source_name": "CEO스코어데일리",
+   "source_type": "언론",
+   "url": "https://ceoscoredaily.com/page/view/2025070315524889959",
+   "location": "본문",
+   "source_date": "2025-07",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "병원이 아닌 수탁 검사기관"
+  },
+  {
+   "ref": "e7",
+   "item": "TE-G02",
+   "summary": "Machine Design(2025-02-28)은 Bosch Rexroth가 VarioFlow 컨베이어 계열에 벨트형(VarioFlow Belt)을 더했다고 보도: 표준 모듈 폭 406·608mm(같은 기사 Q&A에는 420·622mm로 달리 적힘), 최고 속도 40m/min, 구동 1개로 최대 30m, 하중 8.8lb/in(폭 기준), 다리는 알루미늄 또는 스테인리스 MGE 프로파일. 'VarioFlow Plus'는 표준 60m/min·특수 120m/min. 소규모 시스템은 '몇 시간 안에' 조립할 수 있다는 회사 측 말, 의료기기 포장·제약·FMCG 용도, 광학 의료기기 라인에서 10년 넘게 원래 프레임으로 운영 중이라는 사례를 실었다. (분야: 의료기기·제약 제조)",
+   "figure": "406/608; 40; 30",
+   "unit": "mm; m/min; m",
+   "evidence_type": "주장",
+   "source_name": "Machine Design",
+   "source_type": "언론",
+   "url": "https://www.machinedesign.com/medical-design/article/55271344/bosch-rexroth-expands-varioflow-conveyor-system-with-belt-variant",
+   "location": "본문·Q&A",
+   "source_date": "2025-02",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "폭 수치가 본문(406/608)과 Q&A(420/622)에서 다름. 가격·리드타임 없음, 설계 소프트웨어 MTpro 무료"
+  },
+  {
+   "ref": "e8",
+   "item": "TE-G02",
+   "summary": "Dorner(미국, CMCO 계열)의 제약 산업 페이지는 FlexMove 플랫폼과 2200 시리즈 컨베이어를 조합해 약품 분류·포장용 '제약 토트 컨베이어 시스템'을 만들었다고 소개하고, 2200(SmartFlex) 알루미늄 일체형 프레임 하중 최대 600파운드, 1100 시리즈는 소형 부품용 미니 프레임, 위생용으로 스테인리스 AquaPruf·AquaGard 계열과 FDA 승인 벨트를 든다고 검색됨. 약국용 페이지는 컨베이어 토트 시스템이 약국 공정을 자동화한다고 서술. (분야: 제약·약국)",
+   "figure": "600",
+   "unit": "lb(2200 시리즈 하중)",
+   "evidence_type": "주장",
+   "source_name": "Dorner Conveyors 산업별 페이지(제약)",
+   "source_type": "기업 자료",
+   "url": "https://avrex.dornerconveyors.com/industries/pharmaceutical",
+   "location": "Pharmaceutical 페이지(검색 결과 요약)",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "Dorner 사이트는 WebFetch 403. 대리점(avrex) 하위 도메인 페이지. 병원 원내 설치 사례는 검색 결과에 없음"
+  },
+  {
+   "ref": "e9",
+   "item": "TE-G02",
+   "summary": "한국 B2B 플랫폼 코머신에 서울물류시스템이 알루미늄 벨트 컨베이어 제품을 등록해 두었다고 검색됨(연락처 공개). (분야: 공통)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "코머신(komachine) 제품 등록 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.komachine.com/ko/companies/seoul-system/products/15259-aluminium-belt-conveyor",
+   "location": "제품 페이지(검색 결과 요약)",
+   "source_date": "",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "WebFetch 시 본문이 비어 사양 확인 못함"
+  },
+  {
+   "ref": "e10",
+   "item": "TE-G02",
+   "summary": "국내 공장 정보 목록(ifactoryhub)에 구미에프에이(주)가 '컨베이어장치 제조업'으로 등록되어 있고 원자재로 알루미늄 프로파일을 쓴다고 검색됨. (분야: 제조)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "ifactoryhub 공장 목록",
+   "source_type": "기업 자료",
+   "url": "https://ifactoryhub.com/?p=15616",
+   "location": "목록(검색 결과 요약)",
+   "source_date": "",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "공장 등록 정보 성격의 목록"
+  },
+  {
+   "ref": "e11",
+   "item": "TE-G02",
+   "summary": "Made-in-China 한국어 페이지에서 Shanghai SK Automation Technology가 알루미늄 프로파일·모듈식 컨베이어를 주력으로 내세우고 ISO 9001·ISO 14001 보유를 기재했고, 같은 검색에서 Chongqing Langle Aluminum은 압출부터 알루미늄 컨베이어·조립 라인까지 자체 생산한다고 소개됨. (분야: 제조)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Made-in-China.com 업체 소개",
+   "source_type": "기업 자료",
+   "url": "https://kr.made-in-china.com/co_sktechnology",
+   "location": "업체 소개(검색 결과 요약)",
+   "source_date": "",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "B2B 디렉터리 자기소개. Langle 소개 URL: https://cqlangle.en.alibaba.com/ko_KR/company_profile.html"
+  },
+  {
+   "ref": "e12",
+   "item": "TE-G04",
+   "summary": "Belimed WA 290 자동화 시스템 브로셔: 셔틀 1대가 공급 라인 1~2개의 랙을 세척소독기 최대 8대에 넣고, 두 번째 셔틀로 8대를 더 붙인다. 표준 시스템은 셔틀 2대로 적재 측 랙 위치를 최대 18개까지 늘릴 수 있고, 직접 도킹(DD)형은 단일·병렬 적재 구간 최대 7랙, 게이트가 있는 자동 반송(return) 시스템에 최대 6랙을 둔다. RT-SYS 반송 시스템은 청정 측 최대 3랙, 오염 측 6랙(Sluice) 또는 7랙(Gate-S)을 보관하고, 폐쇄 루프(CL)형은 랙을 루프 안에 계속 두게 한다. 셔틀은 버튼으로 멈춰 수동 적재·정비를 할 수 있고 재시작은 주 패널에서 한다. (분야: 병원 CSSD)",
+   "figure": "8; 18; 7; 6; 3/6/7",
+   "unit": "대(세척기/셔틀); 랙 위치; 랙; 랙; 랙",
+   "evidence_type": "주장",
+   "source_name": "Belimed 'WA 290 automation systems' 브로셔",
+   "source_type": "기업 자료",
+   "url": "https://api.belimed.com/assets/22113",
+   "location": "3·7·9·11·13쪽",
+   "source_date": "2023-07",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "PDF 메타데이터 수정일 2023-07-31로 보임(언어 태그 de-DE, 본문 영어). 내려받은 파일 dl/F3/belimed_22113.pdf"
+  },
+  {
+   "ref": "e13",
+   "item": "TE-G04",
+   "summary": "Getinge Automatiq 페이지(튀르키예 사이트): Automatiq Depot를 세척 카트·선반 랙·바스켓·컨테이너의 '중간 보관용 버퍼 스테이션'으로 소개하고, Depot BC(멸균 바스켓·컨테이너 픽업·드롭 지점), Depot SR-WC(선반 랙·세척 카트), Loader BC·SR(적재·하역), 독립형 적재 컨베이어 FSLC·하역 컨베이어 FSUC를 든다. 용량 수치는 없음. (분야: 병원 CSSD)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Getinge Automatiq 제품 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.getinge.com/tr/urunler-ve-cozumler/steril-yeniden-ileme/automated-solutions/",
+   "location": "Automatiq 제품군 목록",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "용량·치수·처리량 수치 없음"
+  },
+  {
+   "ref": "e14",
+   "item": "TE-G04",
+   "summary": "같은 검색에서 Getinge 글은 독립형 적재 컨베이어가 다음 세척 카트를 먼저 비는 세척기로 보내고 셔틀이 적재 컨베이어에서 다음 카트를 자동으로 집는다고 하고, Belimed 전용 입력 대기 컨베이어는 랙 1개를 두었다가 세척기가 비면 자동 적재하며 하역 컨베이어 용량은 랙 1개, Belimed 축적 라인(accumulation line)은 배치 카트를 임시 보관해 적재·하역 용량을 늘린다고 검색됨. Ecolab(호주) 페이지의 MMM UPL C-Shuttle은 Concept 15.30 세척기용으로 랙을 임시 보관하며 여러 세척기를 고르게 쓴다고 소개됨. (분야: 병원 CSSD)",
+   "figure": "1",
+   "unit": "랙(전용 입력·하역 컨베이어)",
+   "evidence_type": "주장",
+   "source_name": "Getinge·Belimed·Ecolab(MMM) 제품·기사 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.getinge.com/dk/insights/articles/sterile-reprocessing/automated-solutions-in-the-cssd/",
+   "location": "본문(검색 결과 요약)",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "관련 URL: https://belimed.com/en-us/washer-automation, https://healthcare-au.ecolab.com/programs-and-solutions/cssd-automation-digitalisation-mmm-group/ (Belimed 페이지는 WebFetch 본문 비어 있음)"
+  },
+  {
+   "ref": "e15",
+   "item": "TE-G04",
+   "summary": "Cisco-Eagle 블로그(Scott Stone, 2023-10-03)는 컨베이어 버퍼를 축적(accumulation) 버퍼(제품끼리 부딪치지 않게 컨베이어 위에 붙잡아 둠, 공간을 위해 수직 스파이럴 사용), 병합(merge) 버퍼, 분류(sortation) 버퍼로 나누고, 버퍼가 수요 급증·설비 정지·인력 공백을 흡수하지만 공간과 비용을 쓰고 정의상 효율을 낮춘다고 서술. 용량 수치는 없음. (분야: 물류센터)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "의견",
+   "source_name": "Cisco-Eagle 블로그",
+   "source_type": "기업 자료",
+   "url": "https://www.cisco-eagle.com/blog/2023/10/03/automated-conveyor-buffers",
+   "location": "본문 전체",
+   "source_date": "2023-10",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "무압(zero pressure) 축적은 별도 글로 연결만 함"
+  },
+  {
+   "ref": "e16",
+   "item": "TE-G04",
+   "summary": "중국 청두의 산업용 로봇 제조사 EVST(구 EVS Robotics) 한국어 블로그(2026-07-07)는 미니로드 버퍼 공급을 입구·대기열·픽업·예외 4구역으로 나누고, 버퍼 위치 수는 상류 변동·사이클 타임·허용 대기 시간으로 계산하며, 단순 존재 감지 센서만으로는 부족하고 스토퍼·가이드·지지대가 로봇 접근 전 높이를 유지해야 한다고 서술. 누락·비뚤어짐·이중 공급·센서 차단·픽업 실패 5가지 예외별 대응 표를 둔다. (분야: 제조)",
+   "figure": "4; 5",
+   "unit": "구역; 예외 유형",
+   "evidence_type": "의견",
+   "source_name": "EVST(EVS Robotics) 블로그 한국어판",
+   "source_type": "기업 자료",
+   "url": "https://www.evsint.com/ko/miniload-buffer-feed-robot-picking-window/",
+   "location": "본문·예외 표",
+   "source_date": "2026-07",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "버퍼 위치 수·센서 사양 등 정량값 없음"
+  },
+  {
+   "ref": "e17",
+   "item": "TE-G07",
+   "summary": "미국 특허 US6575286B1 'Pop-up mail tray stop for conveyor'(Lockheed Martin, 우선일 2000-05-12, 등록 2003-06-10, 2011년 유지료 미납 소멸): 작은 공압 실린더가 레버를 움직여 정지 롤러를 인접 롤러 축을 중심으로 최대 90도 호로 올려 축적 컨베이어의 우편 트레이를 정확하고 반복 가능하게 세우고, 센서가 정지 롤러 상·하 위치를 감지한다. 기존 컨베이어에 후장착(retrofit)할 수 있게 롤러 부품을 쓰며, 종래 블레이드형 팝업 스토퍼는 간섭·여유·비용 문제, 기존 방식은 면적·비용·기구 복잡성이 크다고 서술. (분야: 우편 물류)",
+   "figure": "90",
+   "unit": "도(정지 롤러 회전)",
+   "evidence_type": "사실",
+   "source_name": "Google Patents US6575286B1",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/US6575286",
+   "location": "요약·청구항 8~12·배경",
+   "source_date": "2003-06",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e18",
+   "item": "TE-G07",
+   "summary": "같은 검색의 특허들: 컨베이어 양쪽의 푸셔가 각각 평행 가이드를 따라 움직이는 스토퍼 2개 이상으로 반송물을 중심선으로 모으는 센터링 장치(US6446786), 공압 실린더로 작동하는 위치 결정 스톱, 센서 출력으로 게이트를 닫아 흐름을 멈추는 스토퍼 게이트(US6235998), 식품 슬라이스 라인에서 분당 100~130피트로 오는 스택을 포토아이 신호로 바닥 팝업 스톱 그리드가 세우는 구조(US6854582)가 검색됨. (분야: 제조·식품)",
+   "figure": "100~130",
+   "unit": "ft/min(식품 라인 반송 속도)",
+   "evidence_type": "사실",
+   "source_name": "USPTO·Google Patents(US6446786 등)",
+   "source_type": "특허",
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6446786",
+   "location": "검색 결과 요약",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "USPTO PDF는 WebFetch 403. 관련 URL: https://patents.google.com/patent/US6854582, https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6235998"
+  },
+  {
+   "ref": "e19",
+   "item": "TE-G07",
+   "summary": "Festo 한국어 데이터시트 검색 결과: STAF 시리즈는 단동·당김 동작의 공압 롤러형 스토퍼로 작동 압력 약 1.5~10bar, 근접 센서로 위치를 감지하며 STAF-32-20 모델은 '단종 예정 제품. 2022년까지 사용 가능'으로 표시됨. DFSP 시리즈는 복동형으로 행정 5~30mm, 피스톤 지름 50mm, 작동 압력 1~10bar. (분야: 제조·공통)",
+   "figure": "1.5~10; 5~30; 50",
+   "unit": "bar; mm(행정); mm(피스톤 지름)",
+   "evidence_type": "사실",
+   "source_name": "Festo 데이터시트(한국어)",
+   "source_type": "기업 자료",
+   "url": "https://ftp.festo.com/public/pneumatic/SOFTWARE_SERVICE/DataSheet/KO_KR/164881.pdf",
+   "location": "데이터시트(검색 결과 요약)",
+   "source_date": "",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "Festo FTP는 WebFetch 503. DFSP 데이터시트 URL: https://ftp.festo.com/public/PNEUMATIC/SOFTWARE_SERVICE/DataSheet/KO_KR/575170.pdf"
+  },
+  {
+   "ref": "e20",
+   "item": "TE-G07",
+   "summary": "MISUMI 한국 사이트 inCAD 라이브러리 No.000038 '팔레트 반송 위치 결정과 스토퍼 기구'는 스토퍼+리프터 위치결정 기구, 플라스틱 체인 컨베이어, 가이드 붙은 실린더를 함께 소개한다고 검색됨. (분야: 제조)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "MISUMI inCAD 라이브러리(한국어)",
+   "source_type": "기업 자료",
+   "url": "https://kr.misumi-ec.com/asia/incadlibrary/detail/000038.html",
+   "location": "No.000038(검색 결과 요약)",
+   "source_date": "",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "WebFetch 403으로 세부 설계·정밀도 수치 미확인"
+  },
+  {
+   "ref": "e21",
+   "item": "TE-J06",
+   "summary": "서울시 미디어허브(2021-10-08): 서울시가 요기요(딜리버리히어로 코리아)·한국프랜차이즈산업협회·잇그린과 협약해 강남구 일대 음식점 약 100곳에서 배달 다회용기 시범사업을 시작. 전문업체가 대여·수거·세척·재공급을 맡고, 소비자는 소액 이용료를 내며 식사 후 빈 용기를 가방에 담아 문 앞에 두고 가방의 QR코드로 회수를 신청, 9단계 세척 시스템을 거친다. 서울의 1회용 배달용기는 월평균 5,400만 개, 음식점은 용기 회수·세척이 어려워 다회용기를 쓰기 힘들다고 서술. (분야: 식품·배달)",
+   "figure": "100; 9; 5,400만",
+   "unit": "곳(음식점); 단계(세척); 개/월(1회용 배달용기)",
+   "evidence_type": "사실",
+   "source_name": "서울시 미디어허브",
+   "source_type": "공공·법령",
+   "url": "https://mediahub.seoul.go.kr/archives/2002889",
+   "location": "본문",
+   "source_date": "2021-10",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "같은 내용 보도자료: https://news.seoul.go.kr/env/?p=514923 (시범 기간 3개월 명시)"
+  },
+  {
+   "ref": "e22",
+   "item": "TE-J06",
+   "summary": "서울시 환경 누리집 보도(수정 2025-06-13): 배달 다회용기는 2024년 15개 자치구에서 쓰여 플라스틱 사용 128,149건을 줄였고 2025년 현재 20개 자치구에서 시행. 세척은 애벌 세척~불림~고온 세척~헹굼~건조~살균소독~전수검사 7단계, 유기물 오염도(ATP) 20RLU 이하로 관리. 한강공원(여의도 3곳·뚝섬 2곳)에 전용 반납함을 두고 QR로 반납 신청, 주문 1회당 탄소중립포인트 1천 원. (분야: 식품·배달)",
+   "figure": "15; 128,149; 20; 7; 20",
+   "unit": "자치구(2024); 건(2024 감축); 자치구(2025); 단계; RLU 이하",
+   "evidence_type": "사실",
+   "source_name": "서울특별시 환경분야 누리집",
+   "source_type": "공공·법령",
+   "url": "https://news.seoul.go.kr/env/?p=562678",
+   "location": "본문",
+   "source_date": "2025",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "회수율·운영 업체명은 없음. 2021년 9단계, 2025년 7단계로 세척 단계 표기가 다름"
+  },
+  {
+   "ref": "e23",
+   "item": "TE-J06",
+   "summary": "서울시 환경 누리집 '제로식당' 안내(수정 2026-06-11): 2026년 배달 다회용기가 기존 20개에서 25개 전 자치구로 확대되었고, 땡겨요·요기요·배달의민족·쿠팡이츠에서 다회용기 옵션으로 주문, 식사 후 QR로 반납 신청하고 남은 음식과 함께 뚜껑을 닫아 문 앞에 내놓으면 수거·세척·살균 후 재사용. 탄소중립포인트 주문 1건당 500원. 회수율·문제점은 적혀 있지 않음. (분야: 식품·배달)",
+   "figure": "25; 500",
+   "unit": "자치구; 원/건(포인트)",
+   "evidence_type": "사실",
+   "source_name": "서울특별시 환경분야 누리집",
+   "source_type": "공공·법령",
+   "url": "https://news.seoul.go.kr/env/?p=569670",
+   "location": "본문",
+   "source_date": "2026-06",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "포인트 금액이 2025년 자료(1천 원)와 다름"
+  },
+  {
+   "ref": "e24",
+   "item": "TE-J06",
+   "summary": "대한민국 정책브리핑 기자단 기사(2022-10-07): 환경부 다회용 택배 상자 시범사업에 유통 5개사·물류 3개사가 참여, 배송 기사가 문 앞에 내놓은 상자를 유통사 배송망으로 회수하고 물류기업이 세척해 재공급. 일회용 대비 5개 유통사 평균 배송 원가 169원(3.9%) 높음, 온실가스 1회당 평균 74.49% 낮음, 폐기물 99.3% 감소(1회당 610g→4.3g). 반납하지 않으면 사용료 부과. 회수율은 기사에 없음. (분야: 이커머스·택배)",
+   "figure": "169; 3.9; 74.49; 99.3",
+   "unit": "원(원가 증가); %; %(온실가스 감소); %(폐기물 감소)",
+   "evidence_type": "사실",
+   "source_name": "대한민국 정책브리핑(korea.kr) 국민기자단",
+   "source_type": "공공·법령",
+   "url": "https://www.korea.kr/news/reporterView.do?newsId=148906621",
+   "location": "본문",
+   "source_date": "2022-10",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "기간 표기가 '지난해 10월~올해 8월'과 '7개월간'으로 기사 안에서 다름. 기자단 기사(정부 공식 보도자료 아님)"
+  },
+  {
+   "ref": "e25",
+   "item": "TE-J06",
+   "summary": "한국포장학회지 26(2):99~103(2020) 논문(KCL·CJ ENM·로지스올): 접이식 재사용 순환택배포장(안치수 415×280×160mm, T11·T12 공용 모듈 치수, 폴리에틸렌 시트·발포폼, 1회용 시건장치) 300개로 서울 지역 시범 운영. 3회차 투입 332개 중 161개 회수(회수율 48%, 회차별 52·46·47%), 3회차 모두 투입된(3회전) 포장은 12개. 회수율 50%와 회수비 2,000원·세척비 600원을 적용한 1회 사용 단가 개당 8,919원, 회수율 90% 가정 시 4,510원. 10만 개 공급·골판지 상자 개당 264원 기준 손익분기 재사용 횟수는 33회(소프트웨어 개발비 포함)·22회(미포함). 유통사는 수작업으로 생산성 저하를 겪었고 회수 낮음·개별 방문 회수 비용을 문제로 들며 거점 반납·우체국망 공공 회수를 제안. (분야: 이커머스·택배)",
+   "figure": "300; 48; 8,919; 4,510; 33/22",
+   "unit": "개; %; 원/회(회수율 50%); 원/회(회수율 90%); 회(손익분기)",
+   "evidence_type": "사실",
+   "source_name": "한국포장학회지(오재영 외, 2020)",
+   "source_type": "학술",
+   "url": "https://koreascience.kr/article/JAKO202025551105395.pdf",
+   "location": "초록, Table 1, 결과 1·2절",
+   "source_date": "2020",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "내려받은 파일 dl/F3/koreascience_reuse_pack.pdf. 초록은 회수율 약 50%, 본문 Table 1은 48%"
+  },
+  {
+   "ref": "e26",
+   "item": "TE-J06",
+   "summary": "이투데이(2025-06-29): 쿠팡은 신선식품 주문의 약 70%를 다회용 보냉백 '프레시백'으로 배송하며 배송기사에게 회수비를 더 주고, 전용 세척기·전담 인력으로 살균·세척해 100회 재사용 후 일괄 폐기한다. 업계가 보는 미회수율(훼손·방치)은 약 10%, 다회용백 재활용률은 업계 추정 10%(폴리에스터·알루미늄 코팅 복합 소재). 맨체스터대는 최소 16회 이상 써야 환경 이득이 있다고 평가했다고 인용. 컬리도 새벽배송에 다회용백을 쓴다. (분야: 식품·이커머스 배송)",
+   "figure": "70; 10; 100; 16",
+   "unit": "%(신선식품 주문 중 프레시백); %(미회수율 추정); 회(재사용 후 폐기); 회(최소 사용)",
+   "evidence_type": "주장",
+   "source_name": "이투데이",
+   "source_type": "언론",
+   "url": "https://www.etoday.co.kr/news/view/2471168",
+   "location": "본문",
+   "source_date": "2025-06",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "미회수율·재활용률은 업계 추정치"
+  },
+  {
+   "ref": "e27",
+   "item": "TE-J06",
+   "summary": "UCLA Health 지속가능성 페이지: 제품 배송 대부분을 재사용 플라스틱 토트에 담아 받는다. 유통 파트너와 자재관리팀이 골판지 상자에서 제품을 꺼내 토트에 옮겨 담고 적시(JIT) 배송하며, 토트는 유통사로 돌아가 반복 사용된다. 골판지는 병원 폐기물 흐름이 아니라 유통사가 재활용. 같은 페이지는 재사용 주사침 용기(멸균·재조립 후 재사용)로 매년 약 40톤 폐기물을 줄이고, 재사용 격리 가운 1천만 벌 이상 지급으로 2,500톤 넘게 매립을 피하고 350만 달러를 아꼈다고 주장. 토트 수량·회수율은 없음. (분야: 병원)",
+   "figure": "40; 2,500; 3.5",
+   "unit": "톤/년(주사침 용기); 톤(가운); 백만 USD",
+   "evidence_type": "주장",
+   "source_name": "UCLA Health Sustainability - Waste Reduction",
+   "source_type": "기업 자료",
+   "url": "https://uclahealth.org/sustainability/our-progress/waste-reduction",
+   "location": "Waste Reduction 페이지 본문",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "토트 운영 수치 없음"
+  },
+  {
+   "ref": "e28",
+   "item": "TE-J06",
+   "summary": "같은 검색의 오래된 사례 문서는 Kaiser Permanente가 유통용 일회용 골판지 대신 재사용 토트를 쓰기 시작했고(1993년 자료 인용), 골판지·테이프·포장재 약 4만 달러 대비 토트 11,000개×14.50달러=약 15만9,500달러, 분실·마모 대체로 해마다 토트 500~700개(전체의 5~7%)를 더 샀으며 다른 중앙공급 창고로 확대했다고 함. 재사용 토트의 비용 효과는 병원마다 다르고 조직 구조에 크게 달려 있으며, 중앙 물류센터가 위성 시설로 배송하는 경우처럼 골판지 수요가 일정할 때 가장 크다고 서술. (분야: 병원)",
+   "figure": "11,000; 14.50; 5~7",
+   "unit": "개(토트); USD/개; %/년(대체 구매)",
+   "evidence_type": "사실",
+   "source_name": "재사용 용기 사례 문서(P2 InfoHouse 등)",
+   "source_type": "공공·법령",
+   "url": "https://p2infohouse.org/ref/37/36101.pdf",
+   "location": "검색 결과 요약",
+   "source_date": "1990년대",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "원문 503으로 미확인. 검색 결과 중 어느 문서(p2infohouse 36101.pdf 또는 govdocs 001509.pdf)의 문장인지 특정 못함"
+  },
+  {
+   "ref": "e29",
+   "item": "TE-J06",
+   "summary": "미국 헤네핀 카운티 폐기물 예방 사례 문서: Fairview Health Services(미니애폴리스) 수술부 간호사가 당일 수술 환자 소지품용 일회용 비닐봉지를 하루 약 100장 쓰는 것을 보고 카운티 보조금으로 재사용 용기를 사서 대체. 용기는 환자 사이마다 소독하고, 일회용 봉지 공급을 없애 재사용 통만 쓰게 했으며 시작한 간호사가 사용을 점검. 비용 항목으로 용기 구입·소독·보관 공간을 든다. (분야: 병원)",
+   "figure": "100",
+   "unit": "장/일(대체한 일회용 봉지)",
+   "evidence_type": "사실",
+   "source_name": "Hennepin County 'Reusable storage containers to replace disposables'",
+   "source_type": "공공·법령",
+   "url": "https://www.hennepincounty.gov/-/media/hennepinus/business/recycling-hazardous-waste/documents/Reusable-Containers.pdf",
+   "location": "1쪽",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "내려받은 파일 dl/F3/hennepin_reusable.pdf. 날짜 미기재"
+  },
+  {
+   "ref": "e30",
+   "item": "TE-J06",
+   "summary": "같은 검색 결과 요약: GPO Novation이 미국 병원 대상 재사용 포장 이니셔티브를 시작했고, StopWaste의 Use Reusables 캠페인은 전환에 병원과 유통사·공급사의 협업이 필요하다고 함. 오하이오주립대 웩스너 의료센터의 Stericycle 재사용 주사침 용기 프로그램(2021년 시작)은 해마다 플라스틱 70톤 넘게 매립을 피한다고 자체 보고, 샌프란시스코 CPMC는 재사용 멸균 컨테이너에 투자, 피츠버그 지역 병원은 블루랩 대비 5년 8만4천 달러 절감을 예상. (분야: 병원)",
+   "figure": "70; 84,000",
+   "unit": "톤/년; USD/5년",
+   "evidence_type": "주장",
+   "source_name": "MassDevice·Ohio State 팀 블로그·SF Environment 사례(검색 결과 묶음)",
+   "source_type": "언론",
+   "url": "https://www.massdevice.com/news/novation-goes-green-with-reusable-packaging-healthcare",
+   "location": "검색 결과 요약",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "관련 URL: https://u.osu.edu/mcgreenteam/?p=348, https://www.sfenvironment.org/files/2025-03/CS%235%20-%20Managing%20Challenging%20Materials_Final.pdf. 수치는 각 기관 자체 보고"
+  },
+  {
+   "ref": "e31",
+   "item": "TE-G03",
+   "summary": "미국 특허 US10947067B1 'Tote stacker machine'(Amazon Technologies, 출원 2019-12-06, 등록 2021-03-16): 갠트리의 진공 흡착 엔드이펙터가 컨베이어에서 토트를 들어 수직 엘리베이터에 넣어 쌓고, 레이저 센서로 방향을 감지해 필요하면 돌린다. 적층 수가 제어반에서 바꿀 수 있는 임계값에 이르면 스택을 내려 출구 컨베이어로 내보내고, 트랙 2세트가 번갈아 새 스택을 만든다. 기존 기계는 너무 크고 느리며, 토트가 바르게 놓이지 않으면 기계가 멈춰 사람 개입이 필요하다고 서술. (분야: 이커머스 물류센터)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Google Patents US10947067B1",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/US10947067",
+   "location": "요약·배경·상세 설명",
+   "source_date": "2021-03",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e32",
+   "item": "TE-G03",
+   "summary": "같은 검색 요약: McKesson 약국 자동화(우편 주문·센트럴필)에 토트 취급 작업대가 있고, 사각 토트 설계로 컨베이어 분기와 작업자 취급을 쉽게 한다고 소개됨. 빈 토트 공급 전용 장치(디스태커) 언급은 없음. 병원·검사실의 빈 토트 디스태커 사례는 검색 결과에 없었음. (분야: 약국 센트럴필)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "McKesson 약국 자동화 페이지",
+   "source_type": "기업 자료",
+   "url": "https://mckesson.com/pharmacy-management/automation/turnkey-automation-systems",
+   "location": "검색 결과 요약",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "WebFetch 시 404"
+  },
+  {
+   "ref": "e33",
+   "item": "TE-J01",
+   "summary": "LISTA 구성기 페이지: ISO 모듈 바스켓 600×400×100mm(측면 개방·바닥 막힘), 품번 78.001.000, 폴리카보네이트, 하중 35kg, 자중 0.9kg, 사용 온도 -40~+120°C로 '저온·고온 세척에 적합', 국제 모듈 치수 호환, 캐비닛 서랍 스토퍼 일체형. 가격·용도 표기는 없음. (분야: 공통)",
+   "figure": "35; 0.9; -40~120",
+   "unit": "kg; kg; °C",
+   "evidence_type": "사실",
+   "source_name": "LISTA 구성기(configurator.lista.com)",
+   "source_type": "기업 자료",
+   "url": "https://configurator.lista.com/en/ISO-modular-basket-WxDxH-600x400x100mm-open-at-the-sides-closed-at-the-bottom-35kg-polycarbonate-3377060.html",
+   "location": "제품 상세",
+   "source_date": "2026-12(열람)",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "B4:e17(같은 회사 600×400×50 바스켓, 71.35 CHF)과 같은 계열"
+  },
+  {
+   "ref": "e34",
+   "item": "TE-J01",
+   "summary": "MedicalExpo의 Tongde Medical(중국 간저우, Topmodul) ISO 모듈 트레이·바스켓 페이지들에 대한 검색 요약: ISO 600×400 크기, 사용 온도 -20~95°C, 600×400×100mm 청색 ABS 바스켓 하중 25kg, PC형 60×40cm 높이 5·10·20cm가 있고, 한 자료는 이 시스템으로 병원·요양원이 모든 약품과 의료기기를 보관·취급·운반(중앙 약국에서 병동·침상까지)한다고 설명. 한국어 검색으로 국내 판매처는 찾지 못함. (분야: 병원·요양)",
+   "figure": "-20~95; 25",
+   "unit": "°C; kg",
+   "evidence_type": "주장",
+   "source_name": "MedicalExpo(Tongde Medical Technology) 제품 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.medicalexpo.com/prod/tongde-medical-technology-ganzhou-co-ltd/product-4580602-1130751.html",
+   "location": "제품 페이지(검색 결과 요약)",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "MedicalExpo는 WebFetch 403. 수치가 Tongde의 여러 제품 페이지(1130751, 1136204, 1135115 등) 중 어느 쪽인지 특정 못함. 같은 계열 카탈로그는 B4:e16"
+  },
+  {
+   "ref": "e35",
+   "item": "TE-J03",
+   "summary": "한성쇼케이스 블로그(2026-02-10) 급식그릇 재질 비교: 스테인리스는 학교·군대·병원에서 '거의 90% 이상' 쓰며 반영구 사용, 단점은 무게·열(세척 직후 뜨거움)·운반 시 손목 부담. 멜라민은 고온에 약해 건조 온도가 높으면 표면이 갈라질 수 있고 자외선 소독기에서 변색. PC·PP는 가볍지만 교체 주기 6개월~1년, 기름기 세척이 가장 어렵고 긁히면 세균 번식 우려. 학교·병원은 스테인리스 304, 구내식당은 멜라민·강화유리, 어린이집은 PP·바이오 소재를 든다. (분야: 급식·식품)",
+   "figure": "90; 6~12",
+   "unit": "%(학교·군대·병원 스테인리스 사용, 업체 표현); 개월(PC·PP 교체 주기)",
+   "evidence_type": "의견",
+   "source_name": "한성쇼케이스 블로그",
+   "source_type": "커뮤니티",
+   "url": "https://blog.hansungshowcase.kr/geuksikgeureup-jaejilbyeol-bigyo-2026-seuten-vs-melramin-vs-pc-mwol-sseoya-halkk",
+   "location": "본문·체크리스트",
+   "source_date": "2026-02",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "판매업체 블로그. 같은 업체의 병원 트레이 비교 글은 C6:e30. 내열 온도 수치 없음"
+  },
+  {
+   "ref": "e36",
+   "item": "TE-J03",
+   "summary": "같은 검색에서 유럽 업소용 식기 판매처(LUSINI)의 PBT 제품 페이지는 식기세척기·전자레인지 사용 가능, 내열 -50~225°C로 적었으나 같은 페이지 사양란에는 최대 200°C로 나와 수치가 다르고, 한국산 스테인리스 식기 제품 페이지는 POSCO 304 본체·PP 뚜껑으로 식기세척기 사용은 뚜껑만 제외한다고 검색됨. (분야: 급식·식품)",
+   "figure": "-50~225; 200",
+   "unit": "°C",
+   "evidence_type": "주장",
+   "source_name": "LUSINI 제품 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.lusini.com/en/pdp/127630",
+   "location": "제품 페이지(검색 결과 요약)",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "LUSINI 페이지 WebFetch 403. 한 페이지 안에서 내열 수치 불일치"
+  },
+  {
+   "ref": "e37",
+   "item": "TE-B01",
+   "summary": "Getinge Automatiq 제품군에 'Automatiq Envoy BC'(멸균 바스켓·컨테이너를 운반하고 적재·하역하는 이동 로봇)와 'Automatiq Envoy SR-WC'(선반 랙·세척 카트를 운반·적재·하역하는 이동 로봇)가 있고, 고정 측에는 Loader BC·SR(적재·하역기), Depot BC·SR-WC(픽업·드롭 지점 겸 버퍼 스테이션)가 짝을 이룬다. 하중·이송 방식(롤러·리프트) 수치는 페이지에 없음. (분야: 병원 CSSD)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Getinge Automatiq 제품 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.getinge.com/tr/urunler-ve-cozumler/steril-yeniden-ileme/automated-solutions/",
+   "location": "Automatiq Envoy·Loader·Depot 항목",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "같은 페이지를 TE-G04 근거로도 씀. 이송 기구 사양 미기재"
+  },
+  {
+   "ref": "e38",
+   "item": "TE-B06",
+   "summary": "국내 병원 운반 로봇 기사 검색 요약: 분당서울대병원은 자율주행 이송 로봇을 야간에 운용해 병실·수술실로 물품을 배송하나 '상하차 과정에서 안전사고 가능성도 늘 상존한다'고 지적되었고, 업계는 국내 병원 물류가 아직 인력에 의존한다고 말한 것으로 검색됨. 국내 병원에서 컨베이어식 자동 상하차 스테이션을 다룬 자료는 찾지 못함. (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "의견",
+   "source_name": "메디칼타임즈",
+   "source_type": "언론",
+   "url": "https://www.medicaltimes.com/Main/view.html?ID=1116781",
+   "location": "검색 결과 요약",
+   "source_date": "",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "메디칼타임즈 WebFetch 503. 문장이 ID=1116781과 https://medicaltimes.com/Main/News/NewsView.html?ID=1160738 중 어느 기사인지 특정 못함"
+  },
+  {
+   "ref": "e39",
+   "item": "TE-B02",
+   "summary": "MiR 병원 산업 페이지(2026): 병원 작업으로 멸균 기구 배송, 약품 운반, 린넨·식사 이동, 임상 폐기물 처리를 들고 항암제·검체·멸균 키트 운반을 예로 들며, 사진 설명에 'MiR250이 화면 달린 선반을 싣고 감'을 둔다. 물류가 병원 운영비의 최대 30%, 직원이 시간의 최대 20%를 운반에 쓴다는 '연구'를 인용. 병원명·대수는 본문에 없음(이미지 파일명에 malmohospital, sygehus_sonderjylland). (분야: 병원)",
+   "figure": "30; 20",
+   "unit": "%(운영비 중 물류, 인용); %(직원 시간 중 운반, 인용)",
+   "evidence_type": "주장",
+   "source_name": "Mobile Industrial Robots 'Hospital and Healthcare' 페이지",
+   "source_type": "기업 자료",
+   "url": "https://mobile-industrial-robots.com/industries/hospitals",
+   "location": "본문·사진 설명",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "선반 운반이 Shelf Carrier(E2:e13)인지 명시 없음"
+  },
+  {
+   "ref": "e40",
+   "item": "TE-B02",
+   "summary": "유진로봇 GoCart 블로그 검색 요약: AMR 위에 카트를 올려 식사·린넨·IV 펌프 등을 나를 수 있고, 공압 튜브·레일 시스템은 경로 변경에 유연하지 않으나 AMR은 구조 변화에 적응한다고 하며, 비용이 주요 장벽이고 엘리베이터가 AMR 서버 제어 요건을 갖추지 못하면 제조사와 협력해 서버를 업그레이드한다고 서술. (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "유진로봇 블로그",
+   "source_type": "기업 자료",
+   "url": "https://yujinrobot.com/blog/hospital-and-healthcare-use-for-gocart",
+   "location": "검색 결과 요약",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "유진로봇 페이지 WebFetch 404. 카트 결합 방식(리프트·고정) 상세는 미확인. 고카트 사양은 B3:e15"
+  },
+  {
+   "ref": "e41",
+   "item": "TE-J02",
+   "summary": "영국 Mid Cheshire 병원 NHS 재단(Leighton Hospital) 약제부는 GPI가 수주한 길이 12m RIEDL Phasys 보관 로봇(듀얼 피킹 헤드, 자동 입고 AIS)을 2021년 1월부터 설치했고, 조제 출구 7개, 야간용 보안 출구 1개와 함께 '병동 보충 박스(ward top up boxes)' 출구 4개를 둔다. 하루 약 1,500품목 조제, 병동 보충 박스 약 10개(약 800품목), 입고 약 25건. 이전 로봇은 2008년경 설치. 박스 규격은 적혀 있지 않음. (분야: 병원)",
+   "figure": "12; 4; 10; 800",
+   "unit": "m; 출구; 박스/일; 품목/일",
+   "evidence_type": "주장",
+   "source_name": "GPI Group 사례 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.gpigroup.com/en-uk/?p=148456",
+   "location": "본문",
+   "source_date": "2021",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "병동 보충 박스의 규격(KLT·유로박스 여부)은 미기재"
+  },
+  {
+   "ref": "e42",
+   "item": "TE-J02",
+   "summary": "센다이 시립병원 SPD 위탁 사양 별지1 '搬送部署一覧'(2017-10): 진료재료·사무용품·일용품·의료기재(청결품)·의료기재(불결품)·주사약·병동 검체·검체 용기를 부서별로 하루 1회(주사약 등 일부 2회, 카테터실은 월·화·목 2회) 반송하는 표로, 청결품과 불결품을 따로 나눠 운반 대상으로 둔다. 운반 용기(통함·オリコン)의 규격은 적혀 있지 않음. (분야: 병원)",
+   "figure": "1; 2",
+   "unit": "회/일(반송 빈도)",
+   "evidence_type": "사실",
+   "source_name": "仙台市立病院 SPD 관련 사양서 별지1",
+   "source_type": "공공·법령",
+   "url": "https://hospital.city.sendai.jp/pdf/SPD-24.pdf",
+   "location": "별지1 표",
+   "source_date": "2017-10",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "내려받은 파일 dl/F3/sendai_SPD24.pdf. 같은 병원 위탁 사양서 본문은 D8:e44"
+  }
+ ],
+ "not_found": [
+  {
+   "item": "TE-G01",
+   "queries": [
+    "소형 벨트컨베이어 가격 벨트폭 속도 m/min 제품",
+    "小型ベルトコンベヤ 価格 税込 ベルト幅 速度 m/min 機長"
+   ],
+   "note": "국내 제조사의 소형 컨베이어 폭·속도·가격을 함께 게시한 자료와 세금 포함 가격은 미발견. MISUMI(403)·Walmart(봇 확인) 원문 열람 실패"
+  },
+  {
+   "item": "TE-G02",
+   "queries": [
+    "modular aluminum conveyor platform Dorner OR FlexLink OR VarioFlow pharmaceutical OR laboratory OR hospital tote handling",
+    "알루미늄 프로파일 조립형 모듈 컨베이어 경량 플랫폼 제조사"
+   ],
+   "note": "병원 쪽 미발견: 병원 원내에 조립형 경량 컨베이어를 설치한 사례 없음(제약·의료기기 제조만). FlexLink 결과 없음. 공개 가격 미발견"
+  },
+  {
+   "item": "TE-G03",
+   "queries": [
+    "tote destacker stacker central fill pharmacy OR hospital pharmacy OR laboratory empty tote supply automation"
+   ],
+   "note": "병원 쪽 미발견: 병원·검사실의 빈 토트·트레이 디스태커 사례 없음. 국내 제조사·가격도 미발견(B6 not_found와 같음)"
+  },
+  {
+   "item": "TE-G04",
+   "queries": [
+    "트레이 버퍼 컨베이어 대기 버퍼 장치 적재 용량 자동화"
+   ],
+   "note": "국내 제조사의 트레이 버퍼 제품 용량 자료는 미발견(중국 EVST 한국어 블로그만)"
+  },
+  {
+   "item": "TE-G07",
+   "queries": [
+    "conveyor pneumatic stopper tote positioning pop-up stop centering device photo eye workpiece pallet stop gate",
+    "스토퍼 실린더 컨베이어 팔레트 정지 위치결정 공압 RSQ 트레이",
+    "병원 진단검사의학과 검체 자동화 트랙 컨베이어 TLA 도입 길이 처리량"
+   ],
+   "note": "병원 쪽 미발견: 병원 컨베이어(검체 트랙 포함)의 스토퍼·정렬 장치 자료 없음. Festo FTP(503)·MISUMI inCAD(403)·USPTO PDF(403) 원문 열람 실패로 수치는 검색 요약"
+  },
+  {
+   "item": "TE-J01",
+   "queries": [
+    "ISO 모듈 바스켓 600x400 병원 카트 수납 트레이 시스템 국내 판매"
+   ],
+   "note": "병원 밖 쪽 미발견(ISO 모듈 바스켓 자체의 병원 밖 사례), 국내 판매처 미발견. MedicalExpo 페이지 WebFetch 403"
+  },
+  {
+   "item": "TE-J02",
+   "queries": [
+    "病院 SPD 通い箱 オリコン 回収 定数配置 搬送",
+    "hospital pharmacy tote conveyor system installation wards automated"
+   ],
+   "note": "병원 쪽 미발견(규격): 병원에서 VDA KLT·유로박스·オリコン 규격을 명시해 쓰는 자료 없음. 일본 SPD 자료는 반송 빈도·부서만 있고 통함 규격·회수·세척 절차는 없음(医誠会 PDF는 글꼴 문제로 텍스트 추출 실패)"
+  },
+  {
+   "item": "TE-J06",
+   "queries": [
+    "배달 다회용기 세척 회수 서비스 운영 중단 사례 회수율",
+    "다회용 택배 상자 리턴어블 박스 회수 운영 프레시백 회수율 물류",
+    "hospital supply chain reusable totes replace cardboard returnable container program results health system"
+   ],
+   "note": "배달 다회용기 공식 회수율·중단 사례, 프레시백 공식 회수율, 병원 재사용 토트 프로그램의 최근 감사 실적(분실률·절감액)은 미발견. Kaiser 원문(p2infohouse 503) 미확인"
+  },
+  {
+   "item": "TE-J03",
+   "queries": [
+    "다회용 식판 트레이 재질 비교 스테인리스 PP PBT 내열 온도 식기세척기 반복 세척 수명"
+   ],
+   "note": "병원 밖 쪽 재질별 내열 온도·반복 세척 횟수 비교 시험 자료는 미발견(판매업체 블로그·제품 페이지 수준). Avantor/VWR 실험실 PP 트레이 페이지는 본문 비어 있음"
+  },
+  {
+   "item": "TE-B01",
+   "queries": [
+    "병원 자율주행 로봇 컨베이어 자동 상하차 스테이션 약제부 검체 물품 이송 도입"
+   ],
+   "note": "병원 쪽(국내) 미발견: 국내 병원 컨베이어 탑 AMR·자동 상하차 사례 없음. 해외 병원 쪽은 Getinge Envoy 제품 소개만(설치 병원명·사양 없음)"
+  },
+  {
+   "item": "TE-B06",
+   "queries": [
+    "병원 자율주행 로봇 컨베이어 자동 상하차 스테이션 약제부 검체 물품 이송 도입"
+   ],
+   "note": "병원 쪽 미발견: 병원 고정 전달 스테이션의 SI 사례 원문 없음(CSSD 제품 소개만). 메디칼타임즈 원문 503"
+  },
+  {
+   "item": "TE-B02",
+   "queries": [
+    "병원 카트 운반 로봇 리프트형 AMR 린넨 카트 견인 도입 병원"
+   ],
+   "note": "국내 병원 리프트형 AMR의 카트 결합·하중 사양 미발견. 유진로봇 페이지 404(검색 요약만). 삼성창원병원 기사(kormedi 2024-06-27)는 B3:e25·C7:e27과 같은 내용이라 기록 안 함"
+  }
+ ],
+ "tech_cards": [
+  {
+   "item": "TE-G01",
+   "기능": "토트·트레이·바스켓·소형 물품을 짧은 구간에서 일정 속도로 옮기는 소형 벨트·롤러 컨베이어. 병원에서는 약제부 약 바스켓 이송과 검사실 검체 운반 벨트(트랙)로 쓰인다(e1, e5, E9:e10)",
+   "작동 원리": "기어드모터(인버터 변속 선택)가 벨트·롤러를 구동하고 감속비로 벨트 속도가 정해지며, 속도가 높을수록 1대당 반송 가능 질량이 줄어든다(MISUMI 참고값, e2). 병원 약국은 RFID 태그 바스켓을 컨베이어에 올려 같은 처방끼리 묶어 창구로 보냄(e1)",
+   "대표 제품·공급사": "MISUMI(일본) 2풀리식 JMF·박형 CVLPA·CVGA 계열(e2), 마켓플레이스 소형 PVC 벨트 컨베이어(Walmart·Alibaba 판매자, e3, e4), Bosch Rexroth VarioFlow Belt·Dorner 1100(TE-G02, e7, e8), 병원 약국 자동화 ABB(E9:e10)·BD Rowa(E9:e23), 검체 자동화 트랙 Inpeco·Roche·Abbott(e6). 국내 소형 컨베이어 제조사의 폭·속도·가격 게시 자료는 미발견",
+   "용량·처리량": "MISUMI 벨트 속도 5m/min에서 약 56kg/대, 60m/min에서 약 4.7kg/대(50Hz 참고값, e2). Walmart 목록 4~18m/min(e3), Alibaba 미니 벨트 0.5~3m/min(e4), VarioFlow Belt 최고 40m/min(e7). AMR 탑 롤러 0.11~0.30m/s(C4:e2). SGH 외래약국 컨베이어 길이 110m(e1)",
+   "크기·설치 조건": "MISUMI 폭 30~300mm, 길이 175(190)~2000mm, 박형(풀리 지름 15mm) 벨트 폭 60~200mm·풀리 간 500~2000mm·기체 7.6~20kg(25W), 반송 길이 1cm 단위 지정(e2). Walmart 목록 216×13인치(e3)",
+   "다룰 수 있는 품목": "소형 부품·포장품(e2, e4), 약 바스켓(e1, E9:e10), 검체 튜브(e5, e6), 토트(e8)",
+   "적용 사례": "[병원] 싱가포르종합병원 외래약국 RFID 바스켓 110m 컨베이어(e1), 상하이 제7인민병원 ABB 조제 시스템의 바스켓 컨베이어(E9:e10), 고려대 안산병원 TLA 운반 벨트(e5) / [약국] 브라질 상파울루 약국 BD Rowa Vmax 160 컨베이어(E9:e23) / [수탁 검사센터] GC녹십자의료재단 래비노 트랙 2층 수직 통합(e6) / [의료기기·제약 제조] VarioFlow 광학 의료기기 라인(e7) / [물류] Waytek 200피트 루프 분류 컨베이어 토트 100개(E5:e10), IU Health 통합 서비스센터 950피트 컨베이어(E5:e12)",
+   "연동 방식": "RFID 바스켓 식별로 처방별 묶음·라우팅(e1). 검체 트랙은 분석 장비·저장고와 연결(e5, e6)",
+   "안전·인증": "국내: 컨베이어는 산업안전보건법상 자율안전확인 대상(이송거리 3m 이하 제외, D4:e24)이자 안전검사 대상(설치 후 3년 이내 최초, 이후 2년마다, D4:e18, D4:e19), 안전보건규칙 제191~195조(이탈·역주행 방지, 비상정지, 덮개, 건널다리, D4:e22), KOSHA GUIDE B-M-33-2026(D4:e61)",
+   "위생": "Dorner 위생형 스테인리스 AquaPruf·AquaGard, FDA 승인 벨트(e8)",
+   "유지보수": "",
+   "가격": "Walmart 목록 소형 PVC 벨트 컨베이어 2,099달러, 해외 마켓플레이스 목록 US$150(1m)~US$4,100(1세트)(e3). MISUMI 세금 포함 가격은 검색 결과에서 확인 못함(e2). 국내 판매가 미발견",
+   "리드타임": "MISUMI 인버터 변속형은 납기가 길다고 안내(e2). 전통 방식 컨베이어 프로젝트 18~40주(C7:e31)",
+   "알려진 문제": "국내 소형 컨베이어의 폭·속도·가격을 함께 게시한 자료를 찾지 못함. MISUMI·Walmart 원문은 열리지 않아 검색 요약에 의존",
+   "evidence_refs": [
+    "e1",
+    "e2",
+    "e3",
+    "e4",
+    "e5",
+    "e6",
+    "E9:e10",
+    "E9:e23",
+    "E5:e10",
+    "E5:e12",
+    "C4:e2",
+    "C7:e31",
+    "D4:e18",
+    "D4:e19",
+    "D4:e22",
+    "D4:e24",
+    "D4:e61"
+   ]
+  },
+  {
+   "item": "TE-G02",
+   "기능": "알루미늄(또는 스테인리스) 프로파일 프레임과 구동·리턴·다리 모듈을 조립해 길이와 배치를 바꿀 수 있는 경량 컨베이어 플랫폼",
+   "작동 원리": "표준 폭 모듈과 구동·리턴 키트, 다리 세트(MGE 프로파일)를 볼트로 조립, 구동 1개로 최대 30m(VarioFlow Belt, e7). 플렉시블 체인(FlexMove)과 벨트(2200)를 조합해 토트 라인 구성(Dorner, e8)",
+   "대표 제품·공급사": "Bosch Rexroth VarioFlow Belt·VarioFlow Plus(독일, e7), Dorner 1100·2200(SmartFlex)·FlexMove·AquaPruf(미국 CMCO 계열, e8), 서울물류시스템 알루미늄 벨트 컨베이어(e9), 구미에프에이(e10), Shanghai SK Automation·Chongqing Langle Aluminum(중국, e11), Vention(C7:e31)",
+   "용량·처리량": "VarioFlow Belt 최고 40m/min, 하중 8.8lb/in(폭 기준), VarioFlow Plus 표준 60m/min·특수 120m/min(e7). Dorner 2200 하중 최대 600lb(e8)",
+   "크기·설치 조건": "VarioFlow Belt 표준 폭 406·608mm(같은 기사 Q&A는 420·622mm), 맞춤 폭 가능, 구동 1개 최대 30m, 다리는 알루미늄·스테인리스(e7). Dorner 1100은 소형 부품용 미니 프레임(e8)",
+   "다룰 수 있는 품목": "의료기기 포장품·제약품·FMCG(e7), 제약 토트(e8), 소형 부품(e8)",
+   "적용 사례": "[의료기기 제조] 광학 의료기기 라인에서 원래 프레임으로 10년 넘게 운영(회사 측, e7) / [제약·약국] Dorner FlexMove+2200 제약 토트 컨베이어 시스템, 약국 공정 자동화 소개(e8) / [병원] 병원 원내 설치 사례는 이번 검색에서 미발견",
+   "연동 방식": "설계 소프트웨어 MTpro 무료 제공(e7)",
+   "안전·인증": "국내 설치 시 컨베이어 안전 규정은 TE-G01 참조(D4:e22, D4:e24)",
+   "위생": "VarioFlow 스테인리스 구성 선택(e7). Dorner AquaPruf·AquaGard 스테인리스 위생형(e8)",
+   "유지보수": "",
+   "가격": "공개 가격 미발견",
+   "리드타임": "소규모 VarioFlow Belt는 '몇 시간 안에' 처음부터 완성까지 조립할 수 있다는 회사 측 말(e7). 모듈형(Vention) 1·4·6주 대 전통 방식 18·30·40주 비교(C7:e31)",
+   "알려진 문제": "같은 기사 안에서 표준 폭 수치가 다름(e7). 국내·중국 업체 정보는 B2B 디렉터리 자기소개 수준(e9~e11)",
+   "evidence_refs": [
+    "e7",
+    "e8",
+    "e9",
+    "e10",
+    "e11",
+    "C7:e31",
+    "D4:e22",
+    "D4:e24"
+   ]
+  },
+  {
+   "item": "TE-G04",
+   "기능": "다음 공정·장비·로봇이 받을 수 있을 때까지 트레이·토트·랙·카트를 줄 세워 기다리게 하는 구간(대기열)과 임시 보관 스테이션",
+   "작동 원리": "축적(accumulation) 버퍼는 제품끼리 부딪치지 않게 컨베이어 위에 붙잡아 두고, 공간을 줄이려 수직 스파이럴을 쓰며, 병합·분류 버퍼가 따로 있다(e15). 병원 CSSD: 적재 대기열(loading queue)에 랙을 올려 두면 셔틀이 다음 빈 세척기에 넣고, 세척 후 하역 컨베이어·반송 시스템이 랙을 모은다(e12, e14). 버퍼 스테이션(Depot)이 바스켓·컨테이너·랙·카트의 중간 보관·픽업·드롭 지점 역할(e13). 로봇 피킹 앞 버퍼는 입구·대기열·픽업·예외 4구역으로 나누고 위치 수를 상류 변동·사이클 타임·허용 대기 시간으로 계산(e16). 빈 토트를 돌려보내 균형을 맞추고 쌓아 두는 컨베이어 논리 특허(E1:e23)",
+   "대표 제품·공급사": "Belimed WA 290(e12), Getinge Automatiq Depot·FSLC·FSUC(e13, e14), MMM UPL C-Shuttle(Ecolab 호주 소개, e14), Cisco-Eagle(SI, e15), EVST(e16)",
+   "용량·처리량": "Belimed: 셔틀 1대가 세척기 최대 8대(2대면 16대), 적재 측 최대 18랙 위치(셔틀 2대), 단일·병렬 적재 구간 최대 7랙, 반송 시스템 최대 6랙, RT-SYS 청정 측 3랙·오염 측 6~7랙(e12). 전용 입력 대기 컨베이어·하역 컨베이어 각 1랙(e14). 물류 루프 컨베이어 토트 100개(E5:e10). 검사센터 검체 저장고 최대 61만 개(e6)",
+   "크기·설치 조건": "Belimed는 공간에 따라 폐쇄 루프(CL)·직접 도킹(DD)·직선 하역(SO)·직선 적재(SI) 배치를 고르며, SI형이 가장 적은 공간을 쓴다고 함(e12)",
+   "다룰 수 있는 품목": "세척 랙·세척 카트·멸균 바스켓·컨테이너·선반 랙(e12~e14), 토트(e15, E1:e23), 부품(e16)",
+   "적용 사례": "[병원 CSSD] Belimed WA 290·Getinge Automatiq·MMM C-Shuttle 세척기 적재 대기열과 버퍼 스테이션(e12~e14) / [병원] Greenville Memorial Hospital AGV 케이스 카트 적재 플랫폼(detent) 용량이 차면 AGV가 승강기에 타지 못해 정체(E1:e37, E1:e38) / [물류센터] 축적·병합·분류 버퍼(e15), Walmart 빈 토트 버퍼 특허(E1:e23), Waytek 루프 컨베이어(E5:e10) / [제조] 미니로드 로봇 피킹 앞 버퍼(e16) / [수탁 검사센터] GC녹십자의료재단 검체 저장고(e6)",
+   "연동 방식": "랙 코딩으로 세척기(WD 290 IQ)가 프로그램을 자동 선택하고 시스템이 다음 빈 세척기를 고름(e12). 버퍼 출구에는 존재 감지 이상의 픽업 준비 신호가 필요하다는 서술(e16)",
+   "안전·인증": "셔틀은 버튼으로 멈춰 수동 적재·정비를 할 수 있고 재시작은 주 패널에서만(e12)",
+   "위생": "CSSD 버퍼는 오염 측과 청정 측을 게이트(Gate-S) 또는 이중 게이트(Sluice)로 나눔(e12)",
+   "유지보수": "고른 세척기 사용으로 정비 일정 계획을 쉽게 한다는 회사 측 말(e12)",
+   "가격": "",
+   "리드타임": "",
+   "알려진 문제": "버퍼는 공간·비용을 쓰고 정의상 효율을 낮춘다(e15). 버퍼에는 누락·비뚤어짐·이중 공급·센서 차단·픽업 실패에 대한 예외 처리 경로가 필요(e16). 병원 AGV 적재 플랫폼 용량이 차면 정체·세척기 유휴 발생(E1:e38)",
+   "evidence_refs": [
+    "e12",
+    "e13",
+    "e14",
+    "e15",
+    "e16",
+    "e6",
+    "E1:e23",
+    "E1:e37",
+    "E1:e38",
+    "E5:e10"
+   ]
+  },
+  {
+   "item": "TE-G07",
+   "기능": "컨베이어 위 트레이·토트·팔레트를 정해진 자리에 세우고(스토퍼), 중심과 방향을 맞추고(정렬 가이드·센터링), 도착·정위치·스토퍼 상태를 감지(위치 센서)",
+   "작동 원리": "공압 실린더가 레버로 정지 롤러를 인접 롤러 축 중심으로 최대 90도 들어 올려 트레이를 세우고 센서가 상·하 위치를 감지(e17). 양쪽 푸셔의 스토퍼가 평행 가이드를 따라 중심선으로 모이는 센터링, 포토아이 신호로 올라오는 팝업 스톱 그리드, 센서 출력으로 닫히는 게이트형 스토퍼(e18). 단동·당김형 공압 롤러 스토퍼와 근접 센서, 복동형 스토퍼(e19). 스토퍼+리프터로 팔레트를 들어 위치를 정함(e20). 로봇 픽업 전 스토퍼·가이드·지지대가 높이를 유지(e16). AMR 도킹 쪽은 V-마커·바닥 코드·센터링 부품(C4:e3, C4:e14, E2:e31)",
+   "대표 제품·공급사": "Festo STAF·DFSP(e19), MISUMI inCAD 위치결정 기구 예(e20), Lockheed Martin 팝업 트레이 스톱 특허(e17), Pepperl+Fuchs safePGV(C4:e14)",
+   "용량·처리량": "식품 슬라이스 라인 분당 100~130피트로 오는 스택을 팝업 그리드로 정지(e18)",
+   "크기·설치 조건": "Festo 작동 압력 1~10bar(STAF 약 1.5~10bar), DFSP 행정 5~30mm·피스톤 지름 50mm(e19). 팝업 롤러 스톱은 기존 컨베이어에 후장착하도록 롤러 부품을 씀(e17)",
+   "다룰 수 있는 품목": "우편 트레이(e17), 식품 스택·제품(e18), 팔레트·워크 팔레트(e20)",
+   "적용 사례": "[우편 물류] 축적 컨베이어의 우편 트레이 정지·분기(e17) / [제조·식품] 팔레타이저 열 형성, 식품 라인 정지(e18), 팔레트 반송 위치결정(e20), 미니로드 버퍼 픽업 위치(e16) / [병원] 병원 컨베이어(검체 트랙 포함) 스토퍼 자료는 미발견. 병원 AMR-카트 정렬 예: HOSBOT 반사 띠 2개+3D 프린팅 센터링 부품(E2:e31), CSSD 세척기 도킹 모듈(e12)",
+   "연동 방식": "스토퍼 상·하 위치 센서(e17), 센서 출력으로 게이트 제어(e18), 근접 센서(e19). AMR-고정 스테이션 핸드셰이크는 TE-B06 참조(C4:e3)",
+   "안전·인증": "",
+   "위생": "",
+   "유지보수": "Festo STAF-32-20은 '단종 예정 제품, 2022년까지 사용 가능' 표시(e19)",
+   "가격": "",
+   "리드타임": "",
+   "알려진 문제": "블레이드형 팝업 스톱은 간섭·여유·비용 문제, 기존 스톱은 면적·비용·기구 복잡성이 크다는 특허 배경 서술(e17). 회전 정렬 어긋남이 화물 걸림 원인(C4:e13). 단순 존재 감지만으로는 픽업 준비 확인이 부족하다는 서술(e16)",
+   "evidence_refs": [
+    "e16",
+    "e17",
+    "e18",
+    "e19",
+    "e20",
+    "e12",
+    "C4:e3",
+    "C4:e13",
+    "C4:e14",
+    "E2:e31"
+   ]
+  },
+  {
+   "item": "TE-J06",
+   "기능": "운반·포장 용기(토트·상자·보냉백·배달 용기·환자 소지품 통 등)를 한 번 쓰고 버리는 방식과, 회수·세척해 다시 쓰는 방식의 운영",
+   "작동 원리": "다회용: 배송 → 사용자가 문 앞·반납함·거점에 내놓고 QR로 반납 신청 → 수거(배송망·배달대행·택배) → 세척(7~9단계)·검수 → 재공급(e21~e24). 병원: 유통사·자재관리팀이 골판지에서 재사용 토트로 옮겨 JIT 배송 → 토트를 유통사로 반환(e27). 반납하지 않으면 사용료 부과(e24). 쿠팡은 배송기사에게 회수비를 더 줌(e26)",
+   "대표 제품·공급사": "잇그린(배달 다회용기, e21), 쿠팡 프레시백·컬리 다회용백(e26), 로지스올(순환택배포장 공급·회수·세척, e25), Stericycle 재사용 주사침 용기(e30), GPO Novation 재사용 포장 이니셔티브(e30), 국내 재사용 가운 스테리케어(D3:e37)",
+   "용량·처리량": "서울 배달 다회용기 2024년 15개 자치구 128,149건 감축(e22), 2026년 25개 전 자치구(e23). 쿠팡 신선식품 주문의 약 70%가 프레시백(e26). 순환택배포장 300개로 3회차 332개 투입(e25). Kaiser 토트 11,000개(e28). Fairview 일회용 봉지 하루 약 100장 대체(e29)",
+   "크기·설치 조건": "순환택배포장 안치수 415×280×160mm(T11·T12 공용 모듈 치수), 접이식, 폴리에틸렌 시트·발포폼(e25)",
+   "다룰 수 있는 품목": "배달 음식(e21~e23), 택배 상품(e24, e25), 신선식품(e26), 병원 소모품(e27, e28), 환자 소지품(e29), 주사침 용기(e27, e30), 멸균 컨테이너(e30), 수술 가운(D3:e37)",
+   "적용 사례": "[병원] UCLA Health 재사용 플라스틱 토트 JIT 배송(e27), Kaiser Permanente 재사용 토트(e28), Fairview Health Services 환자 소지품 재사용 통(e29), Ohio State Wexner 재사용 주사침 용기·SF CPMC 재사용 멸균 컨테이너(e30), 국내 재사용 가운 매일 배송·수거(D3:e37), Erasmus MC 수술기구 연간 손실 5% 미만(E3:e5) / [식품·배달] 서울시 배달 다회용기 2021 강남구 시범→2026 25개 자치구(e21~e23) / [이커머스·택배] 환경부 다회용 택배 상자 시범(e24), CJ ENM·로지스올 순환택배포장 실험(e25), 쿠팡 프레시백(e26) / [제조 물류] 通い箱 RFID 관리(E3:e12), VDA KLT 풀링(E1:e2)",
+   "연동 방식": "QR 반납 신청(e21~e23), RFID로 사용 횟수 관리(D3:e37), 通い箱 RFID 위치·체류 관리(E3:e12)",
+   "안전·인증": "국내 의료법상 일회용 의료기기 재사용 금지(C2:e49, C2:e50), 의료폐기물 전용용기 재사용 금지(D3:e2). 한의의료기관 감염관리 매뉴얼은 침·자락관법 부항컵 일회용 권고, 재사용 트레이를 비위험 기구로 분류(D3:e21)",
+   "위생": "서울 배달 다회용기 7단계 세척·ATP 20RLU 이하(e22), 2021년 9단계 세척(e21). 프레시백 전용 세척기·전담 인력 살균(e26). Fairview 용기는 환자 사이 소독(e29)",
+   "유지보수": "프레시백 100회 재사용 후 일괄 폐기(e26). Kaiser 분실·마모 대체로 해마다 토트 5~7% 추가 구입(e28)",
+   "가격": "다회용 택배 상자 평균 배송 원가 일회용 대비 +169원(3.9%)(e24). 순환택배포장 1회 사용 단가 8,919원(회수율 50%)·4,510원(90% 가정), 골판지 상자 264원 기준 손익분기 22~33회(e25). Kaiser 토트 개당 14.50달러(e28). 피츠버그 지역 병원 재사용 멸균 컨테이너 5년 8만4천 달러 절감 예상(e30)",
+   "리드타임": "",
+   "알려진 문제": "회수율: 순환택배포장 실험 48%(소비자 인지 부족, e25), 프레시백 미회수 약 10%(업계 추정, e26). 수작업으로 인한 생산성 저하, 개별 방문 회수 비용(e25). 복합 소재 다회용백 재활용률 10%, 16회 미만 사용 시 환경 이득 없음(e26). 재사용 토트 비용 효과는 조직 구조에 따라 다름(e28). 通い箱 분실·반납 지연·체류(E3:e12)",
+   "evidence_refs": [
+    "e21",
+    "e22",
+    "e23",
+    "e24",
+    "e25",
+    "e26",
+    "e27",
+    "e28",
+    "e29",
+    "e30",
+    "D3:e37",
+    "D3:e2",
+    "D3:e21",
+    "C2:e49",
+    "C2:e50",
+    "E3:e5",
+    "E3:e12",
+    "E1:e2"
+   ]
+  },
+  {
+   "item": "TE-G03",
+   "기능": "디스태커는 쌓인 빈 트레이·토트를 한 장씩 분리해 컨베이어나 공정에 공급하고, 스태커는 반대로 트레이·토트를 쌓아 모음",
+   "작동 원리": "특허 예: 스택을 경사 지지대로 기울이고 분리 장치가 맨 위 트레이를 당기며 유지 장치가 나머지를 붙잡아 한 장씩 분리. 상용 장치는 공압 또는 전동, 서보 랙앤피니언(Pack Air), 로봇형(Apator FAGUS), 얇은 식품 트레이는 디네스터(QUPAQ). Amazon 특허: 갠트리 진공 흡착 엔드이펙터가 컨베이어의 토트를 수직 엘리베이터에 넣어 쌓고 레이저 센서로 방향을 감지해 돌리며, 적층 수 임계값(제어반에서 조정)에 이르면 스택을 출구 컨베이어로 내보내고 트랙 2세트가 번갈아 작동(e31)",
+   "대표 제품·공급사": "Huron Hi-Speed Tote Stacker & De-Stacker, Pack Air, Körber VarioStack, L.A.C., TGW DeStacker, Liad Engineering TS09, QUPAQ INTRAY/ANYTRAY, Apator FAGUS, Hirata Standard PLUS, 다이키산업(NKE 플렉스택), JUKI 트레이 서버(SMT). Amazon Technologies 토트 스태커 특허(e31). 약국 센트럴필 토트 작업대 McKesson(e32)",
+   "용량·처리량": "Huron 20토트/분, Pack Air 22토트/분, Körber 8토트/분(신뢰도 95% 이상 주장), L.A.C. 15·25토트/분, TGW 800토트/시간, Liad TS09 1,800개/시간, QUPAQ INTRAY 200개/분(식품 트레이), 일본 트레이 공급 장치 120개/분",
+   "크기·설치 조건": "Liad TS09 트레이 최대 500x600mm. 일본 트레이 공급 장치 AC200V, 50kg. Huron·Körber는 작은 설치 면적을 주장(치수 미제시)",
+   "다룰 수 있는 품목": "플라스틱 토트, 식품 트레이, 산업 부품 트레이·토트, SMT 부품 트레이",
+   "적용 사례": "[제조·식품·물류] 기존 1차 자료의 공급사 제품(B6:e57~e69) / [이커머스 물류센터] Amazon 토트 스태커 특허(e31) / [약국 센트럴필] McKesson 사각 토트로 컨베이어 분기·취급을 쉽게 하는 작업대(빈 토트 디스태커 언급 없음, e32) / [병원] 병원·검사실의 빈 토트·트레이 디스태커 사례는 이번에도 미확인. 가장 가까운 병원 쪽 예는 CSSD 바스켓·컨테이너 적재·하역기 Getinge Automatiq Loader BC(e13)",
+   "연동 방식": "",
+   "안전·인증": "",
+   "위생": "",
+   "유지보수": "",
+   "가격": "공개 가격 미확인(일본 페이지들은 견적·문의형)",
+   "리드타임": "",
+   "알려진 문제": "토트 방향이 바르지 않으면 스태커가 멈춰 사람 개입이 필요하고, 기존 기계는 크고 느리다는 특허 배경 서술(e31)",
+   "evidence_refs": [
+    "B6:e57",
+    "B6:e58",
+    "B6:e59",
+    "B6:e60",
+    "B6:e61",
+    "B6:e62",
+    "B6:e63",
+    "B6:e64",
+    "B6:e65",
+    "B6:e66",
+    "B6:e67",
+    "B6:e68",
+    "B6:e69",
+    "e31",
+    "e32",
+    "e13"
+   ]
+  },
+  {
+   "item": "TE-J01",
+   "기능": "ISO 600×400 모듈 캐비닛·카트·랙에 넣는 바스켓·트레이·서랍 용기.",
+   "작동 원리": "ISO 3394:2012의 600×400mm 기본 모듈과 그 분할 치수(300×400, 200×400, 150×400 등)를 따라 용기 크기를 맞추고, 높이(50·100·200mm 등)로 변형한다.",
+   "대표 제품·공급사": "Topmodul/Tongde Medical(PC·ABS 트레이·바스켓, 와이어 바스켓), LISTA(PC 바스켓), ZARGES(ABS 바스켓 46005), Fangge Medical(CSSD 바스켓 E16B), Mdose(ABS 56209), Hammerlit(PC ISO 빈), Belintra(약품 바스켓), Reda, Hidemar.",
+   "용량·처리량": "LISTA PC 바스켓 하중 35kg(600×400×100mm 자중 0.9kg, e33). Topmodul ABS 트레이 시스템 최대 60kg. Tongde 600×400×100mm 청색 ABS 바스켓 하중 25kg(e34). ZARGES ABS 600×400×100 약 1.2kg(자중).",
+   "크기·설치 조건": "600×400mm, 높이 50/100/200mm가 흔함. ISO 3394:2012는 600×500, 550×366mm 모듈도 둔다. Tongde PC형 60×40cm 높이 5·10·20cm(e34)",
+   "다룰 수 있는 품목": "약품(약품 바스켓), CSSD 기구(CSSD 바스켓), 일반 소모품.",
+   "적용 사례": "[병원·요양] Tongde/Topmodul 시스템으로 병원·요양원이 약품·의료기기를 보관·취급하고 중앙 약국에서 병동·침상까지 운반한다는 회사 설명(e34), Belintra 약품 바스켓(B4:e35), Fangge CSSD 바스켓(B4:e19) / [병원 밖] 같은 600×400 치수 계열의 유로박스·KLT는 제조·물류 표준 용기로 쓰임(TE-J02, E1:e1, E1:e30). ISO 모듈 바스켓 자체의 병원 밖 사용 사례와 국내 판매처는 이번 한국어 검색에서 미발견",
+   "연동 방식": "탈착식 칸막이(Fangge). 투빈 칸반용 분할(ScanModul). LISTA 바스켓은 캐비닛 서랍 스토퍼 일체형(e33)",
+   "안전·인증": "ISO 3394는 포장 치수 표준으로 의료용 용기 전용 표준은 아님.",
+   "위생": "재질: 폴리카보네이트(PC), ABS, 스테인리스 와이어. LISTA PC 바스켓 사용 온도 -40~+120°C로 저온·고온 세척에 적합하다고 표기(e33). Tongde 제품 -20~95°C(e34)",
+   "유지보수": "",
+   "가격": "LISTA 600×400×50mm 측면 막힘 PC 바스켓 71.35 CHF(VAT 포함, 스위스 온라인숍). Hammerlit 맞춤 ISO 빈은 가격 문의. LISTA 600×400×100mm 구성기 페이지에는 가격 미표시(e33)",
+   "리드타임": "",
+   "알려진 문제": "LISTA 캐비닛은 폭 396~399mm 바스켓을 수용한다고 게시(제조사별 실제 외곽 치수 차이 존재 가능성). 제조사마다 사용 온도 범위가 다르게 표기됨(-40~120°C, -20~95°C, e33, e34)",
+   "evidence_refs": [
+    "B4:e15",
+    "B4:e16",
+    "B4:e17",
+    "B4:e18",
+    "B4:e19",
+    "B4:e20",
+    "B4:e35",
+    "e33",
+    "e34",
+    "E1:e1",
+    "E1:e30"
+   ]
+  },
+  {
+   "item": "TE-J03",
+   "기능": "시술·처치·기구 세트를 담아 세척·소독·멸균하고 운반하는 트레이와 멸균 컨테이너(병원 밖에서는 급식·식품 트레이, 실험실 트레이가 같은 세척·내열 문제를 가짐)",
+   "작동 원리": "소재별 반복 세척·멸균 내성 차이. 증기멸균 횟수: PP·PA·PC 100회 미만, PSU 500회 미만, PPSU·PEEK·PAEK 1,000회 이상(사전진공 135.5°C 18분 시험, C6:e21). PP·PPSU 트레이 소재가 pH 세정제와 증기멸균을 견딘다는 주장(C6:e20). 양극산화 알루미늄은 고pH 세정제로 퇴색(C6:e20, C6:e23). 오스테나이트계 스테인리스는 121°C 오토클레이브 가능(C6:e28). 급식 쪽: 스테인리스는 고온 소독에 쓰이고 멜라민은 고온 건조에서 표면이 갈라질 수 있음(e35)",
+   "대표 제품·공급사": "Ensinger TECAPRO MT(PP)·TECASON P MT(PPSU)(C6:e20), Solvay·Syensqo Radel PPSU(C6:e21, C6:e22), Röchling Sustason PPSU MG(C6:e22), Legacy Medical Solutions(C6:e23), WPI 스테인리스 트레이(C6:e24), SBH 멸균 컨테이너(C6:e25), TARSONS·AS ONE PP 트레이(C6:e26, C6:e27), UNFPA·UNICEF 조달 스테인리스 트레이(C6:e28, C6:e29), Brentwood Industries(일회용 시술 트레이 성형, B6:e79). 급식·식품: 한성쇼케이스(판매, e35), LUSINI PBT 식기(e36)",
+   "용량·처리량": "",
+   "크기·설치 조건": "멸균 컨테이너 1/1 외경 580x280mm(높이 100~260mm, 내경 550x262x84mm 등), 3/4 465x280mm, 1/2 285x280mm(C6:e25). 스테인리스 드레싱 트레이 300x200x30mm(C6:e28), 480x330x20mm, 뚜껑 있는 기구 트레이 225x125x50mm·310x195x60mm(C6:e29). PP 트레이 320x260x70mm~540x435x130mm(C6:e26, C6:e27). 국내 블로그 기준 소형 20~25cm, 중형 30~35cm, 대형 40cm 이상, 처치용 깊이 2cm 이상(C6:e30)",
+   "다룰 수 있는 품목": "수술·처치 기구, 드레싱 재료, 일회용 시술 키트(포장 트레이). 병원 밖: 급식 식판·식기(e35, e36)",
+   "적용 사례": "[병원] UNFPA·UNICEF 조달 품목(C6:e28, C6:e29), Legacy Medical Solutions PPSU 수술기구 트레이(C6:e23), 일회용 시술 트레이 성형(B6:e79), 학교·군대·병원 급식에서 스테인리스 304 식판이 대부분이라는 판매업체 서술(e35) / [급식·식품] 구내식당 멜라민·강화유리, 어린이집 PP·바이오 소재(e35), 업소용 PBT 식기의 식기세척기·전자레인지 사용(e36) / [실험실·공통] PP 트레이 오토클레이브 가능 표기(C6:e26, C6:e27)",
+   "연동 방식": "PP(TECAPRO MT)에 레이저 각인 시 흰색 대비로 식별 표시 가능(C6:e20). 멸균 컨테이너에 알루미늄 식별 라벨(C6:e25)",
+   "안전·인증": "UNFPA 트레이 ISO 7153-1 재질 기준, EU MDR 2017/745·ISO 13485:2016 언급(C6:e28). Ensinger는 생체적합을 주장하나 시험 표준 미기재(C6:e20). 급식 식기 교체 시 식약처 시험 성적서 확인을 권하는 판매업체 서술(e35)",
+   "위생": "PP 트레이 최고사용온도 135°C, 오토클레이브 가능 표기(C6:e26, C6:e27). 스테인리스 121°C 오토클레이브(C6:e28). PPSU는 EtO 100회·VHP 25회 시험에서도 성질 유지(C6:e21). 국내 블로그는 PP·ABS 열소독 제한, SUS201 부식을 서술(C6:e30). 급식 PC·PP는 기름기 세척이 가장 어렵고 긁히면 세균 번식 우려, 멜라민은 자외선 소독기에서 변색(e35). PBT 식기 내열 -50~225°C 표기(같은 페이지 사양란 최대 200°C, e36)",
+   "유지보수": "판매사 예시로 스테인리스 기대수명 10년, 폴리머 4개월(C6:e24). 급식 PC·PP 교체 주기 6개월~1년, 스테인리스 반영구(판매업체 서술, e35)",
+   "가격": "스테인리스 드레싱 트레이 $9.14~11.75(UNFPA, C6:e28), $5.73~9.47(UNICEF, C6:e29), WPI 스테인리스 $152·폴리머 $60(C6:e24), PP 트레이 320x260x70mm ¥2,090(C6:e26)",
+   "리드타임": "",
+   "알려진 문제": "양극산화 알루미늄의 고pH 세정 퇴색(C6:e20, C6:e23). PP·PC 등은 반복 증기멸균 횟수 제한(C6:e21). 저가 SUS201 부식(C6:e30). 폴리머 내열이 약 74°C라는 판매사 서술(C6:e24)은 PP 135°C 표기(C6:e26, C6:e27)·PPSU 1,000회(C6:e21)와 어긋남. 스테인리스 식판은 무겁고 세척 직후 뜨거워 운반 부담(e35). PBT 내열 수치가 한 페이지 안에서 다름(e36)",
+   "evidence_refs": [
+    "C6:e20",
+    "C6:e21",
+    "C6:e22",
+    "C6:e23",
+    "C6:e24",
+    "C6:e25",
+    "C6:e26",
+    "C6:e27",
+    "C6:e28",
+    "C6:e29",
+    "C6:e30",
+    "B6:e79",
+    "e35",
+    "e36"
+   ]
+  },
+  {
+   "item": "TE-B01",
+   "기능": "AMR 상부에 얹은 롤러·벨트 컨베이어로 고정 컨베이어·작업대·다른 AMR과 화물(토트·박스·팔레트)을 자동으로 주고받음(C4:e1, C4:e2, C4:e4, C4:e7). 병원 CSSD에서는 이동 로봇이 멸균 바스켓·컨테이너·랙·카트를 운반하고 적재·하역(e37)",
+   "작동 원리": "AMR이 스테이션 앞에 정렬·정지한 뒤 상부 롤러/벨트를 구동해 화물을 밀어내거나 받아들임. 전·후방 화물 센서와 후방 스토퍼가 화물 위치를 감지·정지시키고(C4:e1, C4:e4), 위치 센서가 정위치를 확인한 뒤 이송(C4:e5, C4:e6). 일부는 전동 승강으로 스테이션 높이를 맞춤(ROEQ TR1000 Auto 스트로크 240mm, C4:e5; Dimalog 전동 높이 조절 옵션, C4:e1)",
+   "대표 제품·공급사": "ROEQ(덴마크) TR125·TR500·TR1000 Auto·TR600/TR700(MiR·OMRON MD용, C4:e4, C4:e5, C4:e7), Dimalog LD-60/90·LD-250용 롤러·벨트 탑(OMRON 판매, C4:e1), Interroll LCP AMR Top Module(OMRON LD60/90/250·MiR250, C4:e2), Black Controls Conveyor Top Module(MiR600/1350, C4:e6), SEER AMB-300 기반 롤러 AMR(중국, C4:e10), MSI AMR-AI-Roller(대만, C4:e11), 베어로보틱스 카티 100 컨베이어형(C4:e8), 로봇뱅크 컨베이어 로봇(일본, C4:e9). 병원 CSSD용 Getinge Automatiq Envoy BC·SR-WC(e37). KUKA 제품과 국내 제조사의 컨베이어 탑 사양은 확인 못함",
+   "용량·처리량": "소형: Interroll 롤러형 최대 25kg·벨트형 50kg(C4:e2), Dimalog LD-60/90 최대 70kg(C4:e1), 카티 100 적재부당 15kg(C4:e8), 로봇뱅크 100kg(C4:e9), TR125 125kg(C4:e4). 대형: SEER 300kg(C4:e10), OMRON MD+TR600/700 675kg(C4:e7), Black Controls 1100kg(C4:e6), TR1000 Auto 250~1000kg(같은 페이지 안에서 수치 상이, C4:e5). 컨베이어 속도 Interroll 0.11~0.30m/s(C4:e2). Getinge Envoy 하중 수치 미기재(e37)",
+   "크기·설치 조건": "컨베이어 면 높이: Dimalog 450~1000mm(C4:e1), TR125 600~750mm(C4:e4), TR1000 Auto 545~785mm(C4:e5), SEER 680±2mm(C4:e10), Interroll 고정 측 다리 640~800mm(C4:e2). Interroll 운전 +5~+40°C·IP22, 경사 0°(C4:e2)",
+   "다룰 수 있는 품목": "Interroll: VDA 박스·비닐백, 최소 80×80×20mm~최대 600×400×600mm(S)/800×600×600mm(M)(C4:e2). SEER 대상물 900×(650±5)mm(C4:e10). Dimalog는 롤러 피치를 운반물에 맞춤(C4:e1). Getinge Envoy: 멸균 바스켓·컨테이너, 선반 랙·세척 카트(e37)",
+   "적용 사례": "[제조·물류] 기존 2차 자료의 공급사 제품(C4:e1~e12) / [서비스] 베어로보틱스 카티 100 컨베이어형(C4:e8) / [병원 CSSD] Getinge Automatiq Envoy가 Loader·Depot와 짝을 이뤄 바스켓·컨테이너·랙·카트를 운반·적재·하역(회사 제품 소개, 설치 병원명 없음, e37) / [병원] 국내 병원 컨베이어 탑 AMR 사례는 미발견. 국내 병원 운반 로봇은 사람이 싣고 내리며 상하차 안전 문제가 지적됨(e38)",
+   "연동 방식": "Interroll: 고정 LCP 측 IR 모듈이 무선 핸드셰이크, IR 모듈 디지털 I/O 4입력·4출력으로 LCP 컨트롤러와 연결(C4:e3, C4:e2). ROEQ: GuardCom(와이파이 비의존 무선·센서 기반 통신, C4:e5, C4:e7). Black Controls: AMR GPIO+WISE I/O 네트워크 I/O(C4:e6). Dimalog: LD user IO, 옵션 PLC/remote IO(C4:e1). MSI: Modbus 옵션(C4:e11). SEER: MES/WMS 연동 인터페이스(C4:e10). IKI 토퍼: EtherNet/IP·EtherCAT·TCP/IP, 기본 이송 확인은 discrete I/O 핸드셰이크(C4:e12)",
+   "안전·인증": "Dimalog CE 마킹(C4:e1), Interroll 유럽 표준 충족 설계·롤러형 ESD 인증 없음(C4:e2), ROEQ 손가락 보호 가드·위치 센서(C4:e5), Black Controls 정렬 불량 시 정지 안전 센서·브레이크 롤러(C4:e6)",
+   "위생": "",
+   "유지보수": "Dimalog 보증 12개월(C4:e1)",
+   "가격": "공개 가격 없음. ROEQ TR125는 딜러 문의(C4:e4)",
+   "리드타임": "",
+   "알려진 문제": "롤러 탑 AMR이 컨베이어 도킹 중 느려지고 떨리는 현상(보호 감지 개입, 위치 추정 흔들림, 정렬 불량 등, C4:e19). 제조사·리셀러 페이지 수치가 서로 또는 같은 페이지 안에서 어긋남(C4:e5, C4:e11). 국내 병원 운반 로봇 상하차 과정의 안전사고 가능성 지적(e38)",
+   "evidence_refs": [
+    "C4:e1",
+    "C4:e2",
+    "C4:e3",
+    "C4:e4",
+    "C4:e5",
+    "C4:e6",
+    "C4:e7",
+    "C4:e8",
+    "C4:e9",
+    "C4:e10",
+    "C4:e11",
+    "C4:e12",
+    "C4:e19",
+    "e37",
+    "e38"
+   ]
+  },
+  {
+   "item": "TE-B06",
+   "기능": "AMR과 고정 설비(컨베이어·작업대·세척기 적재 모듈) 사이에서 화물을 넘겨주는 고정 측 스테이션: 받침 컨베이어, 정렬 기준물, 통신 장치, 높이 맞춤(C4:e3, C4:e12). 병원 CSSD에서는 픽업·드롭 지점 겸 버퍼 스테이션(e13)",
+   "작동 원리": "AMR이 스테이션의 기준물(V-마커, 바닥 코드, 형상)을 인식해 정밀 정지(C4:e3, C4:e13, C4:e14) → 양측이 핸드셰이크로 준비·도킹 상태를 확인(C4:e3, C4:e12) → 컨베이어 동시 구동으로 이송 → 이송 완료 확인 후 언도킹(C4:e6). 넘겨주는 쪽을 약 5mm 높게 두는 '워터폴' 배치(C4:e3). CSSD: 적재 대기열 앞 도킹 모듈에서 랙을 넘겨받고 셔틀이 세척기로 옮김(직접 도킹 DD, e12)",
+   "대표 제품·공급사": "Interroll LCP 고정 컨베이어+IR 모듈+V-마커(C4:e3), IKI 고정 인터페이스 컨베이어(C4:e12), ROEQ 정밀 도킹 스테이션(C4:e16), Pepperl+Fuchs safePGV 바닥 코드 위치결정(C4:e14), OMRON CAPS(C4:e13). 병원 CSSD: Getinge Automatiq Depot BC·SR-WC·Loader BC·SR(e13, e37), Belimed WA 290 도킹 모듈(e12)",
+   "용량·처리량": "Belimed 직접 도킹형 적재 구간 최대 7랙, 반송 최대 6랙(e12)",
+   "크기·설치 조건": "Interroll 고정 LCP 폭 320/420/620mm, 길이 1000~3000mm, 다리 H=640~800mm, V-마커 플레이트 높이 90~110mm(최대 150mm)(C4:e2, C4:e3). IKI 고정 컨베이어 바닥 고정·높이 조절(C4:e12)",
+   "다룰 수 있는 품목": "토트·박스(C4:e2), 팔레트(C4:e12), 멸균 바스켓·컨테이너·선반 랙·세척 카트(e13), 세척 랙(e12)",
+   "적용 사례": "[제조·물류] Interroll·IKI·ROEQ 고정 스테이션(C4:e2, C4:e3, C4:e12, C4:e16) / [병원 CSSD] Getinge Automatiq Depot·Loader가 Envoy 로봇의 픽업·드롭·적재 지점(설치 병원명 없음, e13, e37), Belimed WA 290 직접 도킹 적재 모듈(e12) / [병원] 고정 스테이션 의료 SI 사례 원문은 이번에도 미확인. 1차 간접 사례: HOSPI Trail 카트 분리(B3:e8), 삼성창원병원 카트형 물품장(B3:e25), Swisslog 카트 자동 결합(B3:e48). 국내 병원 운반 로봇 상하차 안전 지적(e38)",
+   "연동 방식": "IR 무선 핸드셰이크+디지털 I/O 4입·4출(Interroll, C4:e3), discrete I/O 핸드셰이크·안전회로 연동(IKI, C4:e12), 위치 데이터로 게이트·통신·이송 트리거(C4:e14), AMR GPIO 4입·4출(MiR250, C4:e15)",
+   "안전·인증": "IKI: 안전회로·비상정지를 AMR 안전 시스템과 연동(C4:e12). Belimed 셔틀 정지 버튼·주 패널 재시작(e12)",
+   "위생": "CSSD 도킹은 오염 측(적재)과 청정 측(하역)으로 나뉘고 게이트·이중 게이트로 분리(e12)",
+   "유지보수": "",
+   "가격": "",
+   "리드타임": "",
+   "알려진 문제": "도킹 정밀도 수치가 방식마다 크게 다름: 일반 AMR 도착 ±10~25mm(C4:e13), MiR250 일반 위치 ±60/±85mm·마커 도킹 ±3mm·±0.5°(C4:e15), 자기 테이프 ±10mm·±0.5°(C4:e13), 카티 600 ±5mm(C4:e8), SEER ±2mm(C4:e10), ROEQ 스테이션 ±1mm(C4:e16), 바닥 코드 0.2mm(C4:e14), 이송에 필요한 정밀도 ±0.5mm라는 특허 서술(C4:e17), 단계별 목표 ±1~3mm(C4:e18). 회전 정렬 어긋남이 화물 걸림 원인(C4:e13). 도킹 중 떨림·허가 신호 반복 전환(C4:e19). 국내 병원은 상하차를 사람이 하며 안전사고 가능성이 지적됨(e38)",
+   "evidence_refs": [
+    "C4:e2",
+    "C4:e3",
+    "C4:e6",
+    "C4:e8",
+    "C4:e10",
+    "C4:e12",
+    "C4:e13",
+    "C4:e14",
+    "C4:e15",
+    "C4:e16",
+    "C4:e17",
+    "C4:e18",
+    "C4:e19",
+    "B3:e8",
+    "B3:e25",
+    "B3:e48",
+    "e12",
+    "e13",
+    "e37",
+    "e38"
+   ]
+  },
+  {
+   "item": "TE-B02",
+   "기능": "AMR 상부에 얹는 리프트·핀 모듈로 선반·카트를 스스로 집어 싣고 내림(self-loading)(E2:e13, E2:e42, E2:e43)",
+   "작동 원리": "MiR250 Shelf Carrier: 선반 다리 4개를 레이저 스캐너 마커로 삼아 도킹하고 캐리어 핀을 36.4mm로 올려 선반 핀 구멍에 끼운 뒤 선반 자체 바퀴로 굴려 운반(들어 올리지 않음), 내릴 때 핀을 6.5mm로 내림(E2:e13). MiR Shelf Lift(MiR600·1350)는 카트를 들어 올림(E2:e42). NONEAD CB3는 전동 푸시로드로 측면 연결 기구를 내밀어 카트에 잠그고 캐스터·받침발형 랙 모두 듦(E2:e43). HOSBOT은 AMR 승강부를 올려 자석 커넥터로 SmartRack에 결합(E2:e31). OMRON+ROEQ TML 리프터(C4:e7). 유진로봇 GoCart는 AMR 위에 카트를 올려 운반한다고 설명(e40)",
+   "대표 제품·공급사": "[병원 밖] MiR250 Shelf Carrier(E2:e13), MiR Shelf Lift(E2:e42), NONEAD Lift Top CB3(E2:e43), ROEQ TML 계열(C4:e7, C8:e33) / [병원 쪽] Aethon T3 리프트(C4:e47 원문), TransCar 리프트(E2:e44), HOSBOT 승강부+SmartRack(E2:e31), lifeline connected-cabinet(MiR250 상부 캐비닛, 상시 장착형, E2:e29), 유진로봇 GoCart(B3:e15, e40), MiR 병원용 선반 운반(e39)",
+   "용량·처리량": "Shelf Carrier 선반 무게 포함 300kg(E2:e13), Shelf Lift 500/1250kg(E2:e42), NONEAD 최대 250kg(E2:e43), lifeline 220kg(E2:e29), 고카트180·250·500(B3:e15)",
+   "크기·설치 조건": "MiR Shelf Carrier 선반 규격(MiR는 표준 선반 미제공): 길이 ≤790mm, 폭 ≤800mm, 다리 높이 383mm(+3/-0), 다리 간격 ≥680mm, 지름 20mm 비대칭 다리 4개(측면 550mm·반대편 765mm), 핀 구멍 지름 30.9mm·지면 ≥425mm·중심 간 450mm, 다리 안쪽 무광 밝은 회색, 스캐너 영역(175~216mm)에 다리 외 물체 금지(E2:e13). 검색 요약: Shelf Lift 스트로크 60mm, Shelf Carrier 27mm(E2:e42 note)",
+   "다룰 수 있는 품목": "규격 선반·카트(E2:e13), 캐스터형·받침발형 랙(E2:e43), HOSBOT SmartRack(서랍형 SmartBox 탑재, E2:e31). 병원: 멸균 기구·약품·린넨·식사·임상 폐기물(e39), 식사·린넨·IV 펌프 카트(e40)",
+   "적용 사례": "[병원] HOSBOT 3개 병원 파일럿(E2:e33), lifeline 다수 병원 배치 주장(E2:e29), MiR 병원 페이지의 MiR250 선반 운반과 멸균 기구·약품·린넨·식사·폐기물 작업 소개(병원명 없음, e39), 덴마크 셸란 대학병원 MiR100 멸균 일회용품 10개 정차 지점(E2:e16), 유진로봇 GoCart 카트 탑재 운반(e40), 삼성창원병원 카트형 물품장(B3:e25, E2:e14), 분당서울대병원 AMR 6대 야간 물품 배송(B3:e35), Greenville Memorial AGV 케이스 카트(E1:e37) / [물류] Florisa Shelf Lift(E2:e42) / [제조] ROEQ TMC300 TE Esztergom 공장(C8:e33)",
+   "연동 방식": "Shelf Carrier 핀 제어·위치 신호는 안전 PLC I/O 입력 2·출력 2(E2:e13). NONEAD 상부 플랫폼 전원·신호 퀵 커넥트(E2:e43). HOSBOT 10극 접점으로 카트 쪽 안전장치 전원 공급(E2:e31). GoCart는 엘리베이터가 서버 제어 요건을 못 갖추면 제조사와 서버 업그레이드(e40)",
+   "안전·인증": "선반 규격을 벗어나면 MiR 비지원·충돌 책임 지지 않음(E2:e13). NONEAD 전·후면 비상정지 2개(E2:e43). 유진로봇 ISO 13482 인증 보도(B3:e15)",
+   "위생": "",
+   "유지보수": "MiR Care Hook/Shelf 플랜(E2:e41)",
+   "가격": "MiR Care Hook/Shelf $4,499/플랜(E2:e41). 모듈 단가 미발견. 유진로봇 자료는 비용을 주요 도입 장벽으로 서술(e40)",
+   "리드타임": "",
+   "알려진 문제": "선반 다리 위치·재질이 규격에서 벗어나면 주행할 때마다 보호 정지(E2:e13). 국내 병원 리프트형 AMR의 카트 결합 사양은 이번에도 미확인",
+   "evidence_refs": [
+    "E2:e13",
+    "E2:e29",
+    "E2:e31",
+    "E2:e33",
+    "E2:e41",
+    "E2:e42",
+    "E2:e43",
+    "E2:e44",
+    "C4:e7",
+    "C4:e47",
+    "C8:e33",
+    "e39",
+    "e40",
+    "E2:e14",
+    "E2:e16",
+    "B3:e15",
+    "B3:e25",
+    "B3:e35",
+    "E1:e37"
+   ]
+  },
+  {
+   "item": "TE-J02",
+   "기능": "VDA 4500 소형 적재 용기(KLT)와 유로박스(600×400 계열) 표준 토트.",
+   "작동 원리": "1,200×800 유로팔레트를 나누는 치수(600×400, 400×300, 300×200)로 만들고, 위 상자의 발이 아래 테두리에 15mm 겹쳐 적층. R-KLT(복합 바닥)·RL-KLT(매끈한 바닥+배수 구멍)·ESD형·접이식 F-KLT.",
+   "대표 제품·공급사": "DE-PACK, Georg Utz, kaiserkraft(유통), RS Components Korea(유통: RS PRO, EUROSTAT, Schoeller Allibert), BITO, IPL Schoeller·Schneider·Dräxlmaier(검색 결과 목록).",
+   "용량·처리량": "Utz RL-KLT 6147 25.2L, 사용 높이 129mm. kaiserkraft 600×400×145 26L, 최대 하중 20kg.",
+   "크기·설치 조건": "외곽 600×400×147.5(내 544×359×129.5) 등. 높이 147.5/213/280mm. 팔레트당 RL-KLT 3147 256개, 4147 128개, 6147 64개, 6280 32개(DE-PACK). 내부 높이는 공급사마다 다르게 표기(129.5 vs 144mm).",
+   "다룰 수 있는 품목": "자동차·제조 부품, 전자 부품(ESD형). 병원 쪽: 병동 보충 박스(e41), 병원 소모품 JIT 배송 토트(e27)",
+   "적용 사례": "[제조] 자동차 산업 공급망 표준 용기(풀링 가능)(E1:e2). [병원] 병원에서 VDA KLT·유로박스 규격을 명시해 쓰는 사례는 이번에도 확인 안 됨. 병원의 표준 토트·박스 사용 예: UCLA Health 재사용 플라스틱 토트 JIT 배송과 유통사 반환(e27), Kaiser Permanente 재사용 토트 11,000개(e28), 영국 Leighton Hospital 약제부 로봇의 '병동 보충 박스' 출구 4개·하루 약 10박스(e41), 센다이 시립병원 SPD의 부서별 반송표(청결품·불결품 구분, 하루 1~2회, e42), 병원용 스택·네스트 토트(E1:e48, E1:e49), 병원 ISO 600×400 모듈 용기(TE-J01, B4)",
+   "연동 방식": "라벨 홀더(DE-PACK), 1,200×800 덮개판.",
+   "안전·인증": "VDA 4500 준거 표기.",
+   "위생": "RL-KLT 매끈한 내벽으로 세척 용이(DE-PACK 주장), 배수 구멍.",
+   "유지보수": "Kaiser는 분실·마모로 해마다 토트 5~7%를 대체 구입(e28)",
+   "가격": "Utz RL-KLT 600×400×147 17.45 CHF/개(VAT 별도, 최소 1,000개). kaiserkraft 유로박스 600×400×145 18.48 EUR/개(VAT 별도, 4개 1팩, 최소 순액 500 EUR). RS Korea 65L 부착 덮개 용기 49,725원, ESD 상자 55,516.50원(검색 요약). Kaiser 토트 14.50달러/개(1990년대 자료, e28)",
+   "리드타임": "kaiserkraft 5~6주. Utz '추후 안내'.",
+   "알려진 문제": "공칭 치수와 실치수(예: 600×400 → 594×396) 차이, 공급사별 내치수 차이. 국내 KLT 전문 공급사 단가 미확인. 병원 쪽 자료는 박스 규격을 적지 않음(e41, e42)",
+   "evidence_refs": [
+    "E1:e1",
+    "E1:e2",
+    "E1:e3",
+    "E1:e30",
+    "E1:e31",
+    "B4:e15",
+    "B4:e17",
+    "e41",
+    "e42",
+    "e27",
+    "e28",
+    "E1:e48",
+    "E1:e49"
+   ]
+  }
+ ],
+ "players": [
+  {
+   "name": "MISUMI",
+   "country": "JP",
+   "category": "PC14",
+   "product": "소형 벨트 컨베이어 JMF·CVLPA·CVGA 계열, inCAD 위치결정 기구 예",
+   "url": "https://jp.misumi-ec.com/vona2/detail/221000074118/",
+   "medical_reference": "",
+   "api": "",
+   "note": "한국 사이트 kr.misumi-ec.com 운영. 페이지 WebFetch 403",
+   "evidence_refs": [
+    "e2",
+    "e20"
+   ]
+  },
+  {
+   "name": "Walmart(마켓플레이스)",
+   "country": "US",
+   "category": "PC26",
+   "product": "소형 PVC 벨트 컨베이어 판매 목록",
+   "url": "https://www.walmart.com/c/kp/small-conveyor",
+   "medical_reference": "",
+   "api": "",
+   "note": "온라인 마켓 판매자 상품",
+   "evidence_refs": [
+    "e3"
+   ]
+  },
+  {
+   "name": "Alibaba.com(마켓플레이스)",
+   "country": "CN",
+   "category": "PC26",
+   "product": "미니 벨트 컨베이어 판매 목록",
+   "url": "https://www.alibaba.com/product-introduction/Mini-belt-conveyor_60496321621.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "name": "Singapore General Hospital",
+   "country": "SG",
+   "category": "PC26",
+   "product": "외래약국 RFID 바스켓 110m 컨베이어",
+   "url": "https://www.healthxchange.sg/news/sgh-pharmacy-uses-rfid-technology-and-automated-system-to-enhance-medication-safety-and-improve-operational-efficiency",
+   "medical_reference": "외래약국 자동화(현재 상태 불명)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e1"
+   ]
+  },
+  {
+   "name": "고려대학교 안산병원",
+   "country": "KR",
+   "category": "PC26",
+   "product": "검사실 전자동화(TLA) 운반 벨트",
+   "url": "https://dailymedi.com/news/news_view.php?wr_id=933274",
+   "medical_reference": "2026-01 TLA 이전식(운영 중 보도)",
+   "api": "",
+   "note": "제조사 미기재",
+   "evidence_refs": [
+    "e5"
+   ]
+  },
+  {
+   "name": "GC녹십자의료재단",
+   "country": "KR",
+   "category": "PC26",
+   "product": "용인 진단검사센터 래비노 트랙, 검체 저장고 61만 개",
+   "url": "https://ceoscoredaily.com/page/view/2025070315524889959",
+   "medical_reference": "수탁 검사기관(2025-07 가동)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "name": "Inpeco",
+   "country": "CH",
+   "category": "PC14",
+   "product": "검사실 자동화 FlexLab X, 검체 운반 ProTube Transport",
+   "url": "https://www.inpeco.com/our-automation-solutions/lab-automation-system/flexlab-x/",
+   "medical_reference": "GC녹십자의료재단 래비노 트랙 참여 기업으로 언급(e6)",
+   "api": "",
+   "note": "FlexLab X 페이지는 분석기 50대 이상 연결(개발 중 포함)이라고 적음(원문 확인, 근거로는 따로 기록 안 함)",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "name": "Roche Diagnostics",
+   "country": "CH",
+   "category": "PC14",
+   "product": "검사실 자동화 솔루션",
+   "url": "",
+   "medical_reference": "GC녹십자의료재단 래비노 트랙 참여 기업으로 언급(e6)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "name": "Abbott",
+   "country": "US",
+   "category": "PC26",
+   "product": "진단 장비",
+   "url": "",
+   "medical_reference": "GC녹십자의료재단 래비노 트랙 참여 기업으로 언급(e6)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "name": "Bosch Rexroth",
+   "country": "DE",
+   "category": "PC14",
+   "product": "VarioFlow Belt·VarioFlow Plus 모듈 컨베이어",
+   "url": "https://www.machinedesign.com/medical-design/article/55271344/bosch-rexroth-expands-varioflow-conveyor-system-with-belt-variant",
+   "medical_reference": "광학 의료기기 제조 라인(회사명 미기재)",
+   "api": "설계 소프트웨어 MTpro",
+   "note": "",
+   "evidence_refs": [
+    "e7"
+   ]
+  },
+  {
+   "name": "Dorner Conveyors(CMCO)",
+   "country": "US",
+   "category": "PC14",
+   "product": "1100·2200(SmartFlex)·FlexMove·AquaPruf 컨베이어, 제약 토트 컨베이어",
+   "url": "https://avrex.dornerconveyors.com/industries/pharmaceutical",
+   "medical_reference": "제약·약국 공정(병원 원내 사례 미확인)",
+   "api": "",
+   "note": "Dorner 사이트 WebFetch 403",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "name": "서울물류시스템",
+   "country": "KR",
+   "category": "PC14",
+   "product": "알루미늄 벨트 컨베이어",
+   "url": "https://www.komachine.com/ko/companies/seoul-system/products/15259-aluminium-belt-conveyor",
+   "medical_reference": "",
+   "api": "",
+   "note": "코머신 등록 정보",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "name": "구미에프에이(주)",
+   "country": "KR",
+   "category": "PC14",
+   "product": "컨베이어장치 제조(알루미늄 프로파일 원자재)",
+   "url": "https://ifactoryhub.com/?p=15616",
+   "medical_reference": "",
+   "api": "",
+   "note": "공장 등록 목록 정보",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "name": "Shanghai SK Automation Technology",
+   "country": "CN",
+   "category": "PC14",
+   "product": "알루미늄 프로파일, 모듈식 컨베이어",
+   "url": "https://kr.made-in-china.com/co_sktechnology",
+   "medical_reference": "",
+   "api": "",
+   "note": "ISO 9001·14001 기재(자기소개)",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "name": "Chongqing Langle Aluminum",
+   "country": "CN",
+   "category": "PC14",
+   "product": "알루미늄 압출 프로파일, 알루미늄 컨베이어·조립 라인",
+   "url": "https://cqlangle.en.alibaba.com/ko_KR/company_profile.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "name": "Belimed",
+   "country": "CH",
+   "category": "PC14",
+   "product": "CSSD 세척소독기 자동화 WA 290(셔틀·적재 대기열·반송 시스템)",
+   "url": "https://api.belimed.com/assets/22113",
+   "medical_reference": "병원 CSSD용(설치 병원명은 브로셔에 없음)",
+   "api": "랙 코딩으로 세척기 WD 290 IQ 프로그램 자동 선택",
+   "note": "",
+   "evidence_refs": [
+    "e12",
+    "e14"
+   ]
+  },
+  {
+   "name": "Getinge",
+   "country": "SE",
+   "category": "PC14",
+   "product": "Automatiq Depot(버퍼 스테이션)·Loader·Envoy(이동 로봇)·FSLC/FSUC 컨베이어",
+   "url": "https://www.getinge.com/tr/urunler-ve-cozumler/steril-yeniden-ileme/automated-solutions/",
+   "medical_reference": "병원 CSSD용(설치 병원명은 페이지에 없음)",
+   "api": "",
+   "note": "Envoy BC·SR-WC는 CSSD 바스켓·컨테이너·랙·카트 운반·적재·하역 이동 로봇",
+   "evidence_refs": [
+    "e13",
+    "e14",
+    "e37"
+   ]
+  },
+  {
+   "name": "MMM Group(Ecolab 호주 소개)",
+   "country": "DE",
+   "category": "PC14",
+   "product": "UPL C-Shuttle 세척기 자동 적재·임시 랙 보관",
+   "url": "https://healthcare-au.ecolab.com/programs-and-solutions/cssd-automation-digitalisation-mmm-group/",
+   "medical_reference": "병원 CSSD용",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "Ecolab Healthcare(호주)",
+   "country": "AU",
+   "category": "PC20",
+   "product": "MMM CSSD 자동화 소개·판매",
+   "url": "https://healthcare-au.ecolab.com/programs-and-solutions/cssd-automation-digitalisation-mmm-group/",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "Cisco-Eagle",
+   "country": "US",
+   "category": "PC20",
+   "product": "컨베이어·버퍼 설계 SI",
+   "url": "https://www.cisco-eagle.com/blog/2023/10/03/automated-conveyor-buffers",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "name": "EVST(EVS Robotics)",
+   "country": "CN",
+   "category": "PC10",
+   "product": "산업용 로봇, 미니로드 버퍼 공급·트레이 처리 자동화",
+   "url": "https://www.evsint.com/ko/miniload-buffer-feed-robot-picking-window/",
+   "medical_reference": "",
+   "api": "",
+   "note": "청두 본사, 2018년 설립·600개 이상 프로젝트 자기소개",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "Lockheed Martin",
+   "country": "US",
+   "category": "PC26",
+   "product": "팝업 우편 트레이 스톱 특허 US6575286B1",
+   "url": "https://patents.google.com/patent/US6575286",
+   "medical_reference": "",
+   "api": "",
+   "note": "우편 자동화 특허 출원인(2011 소멸)",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "name": "Festo",
+   "country": "DE",
+   "category": "PC14",
+   "product": "공압 스토퍼 실린더 STAF·DFSP",
+   "url": "https://ftp.festo.com/public/pneumatic/SOFTWARE_SERVICE/DataSheet/KO_KR/164881.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "한국어 데이터시트 제공. FTP WebFetch 503",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "서울특별시",
+   "country": "KR",
+   "category": "PC24",
+   "product": "배달 다회용기 사업(2021 시범~2026 25개 자치구)",
+   "url": "https://news.seoul.go.kr/env/?p=569670",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e21",
+    "e22",
+    "e23"
+   ]
+  },
+  {
+   "name": "잇그린",
+   "country": "KR",
+   "category": "PC26",
+   "product": "배달 다회용기 대여·수거·세척",
+   "url": "https://mediahub.seoul.go.kr/archives/2002889",
+   "medical_reference": "",
+   "api": "",
+   "note": "2021 서울시 협약 기관",
+   "evidence_refs": [
+    "e21"
+   ]
+  },
+  {
+   "name": "딜리버리히어로 코리아(요기요)",
+   "country": "KR",
+   "category": "PC26",
+   "product": "배달 앱 다회용기 옵션",
+   "url": "https://mediahub.seoul.go.kr/archives/2002889",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e21"
+   ]
+  },
+  {
+   "name": "한국프랜차이즈산업협회",
+   "country": "KR",
+   "category": "PC24",
+   "product": "배달 다회용기 협약 참여",
+   "url": "https://mediahub.seoul.go.kr/archives/2002889",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e21"
+   ]
+  },
+  {
+   "name": "환경부",
+   "country": "KR",
+   "category": "PC24",
+   "product": "다회용 택배 상자 시범사업(유통 5·물류 3개사)",
+   "url": "https://www.korea.kr/news/reporterView.do?newsId=148906621",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e24"
+   ]
+  },
+  {
+   "name": "한국건설생활환경시험연구원(KCL)",
+   "country": "KR",
+   "category": "PC24",
+   "product": "재사용 순환택배포장 적용성 연구",
+   "url": "https://koreascience.kr/article/JAKO202025551105395.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "name": "CJ ENM",
+   "country": "KR",
+   "category": "PC26",
+   "product": "순환택배포장 실험 유통사",
+   "url": "https://koreascience.kr/article/JAKO202025551105395.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "name": "로지스올",
+   "country": "KR",
+   "category": "PC27",
+   "product": "순환택배포장 공급·회수·세척(실험), 물류 용기 풀링",
+   "url": "https://koreascience.kr/article/JAKO202025551105395.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "name": "쿠팡",
+   "country": "KR",
+   "category": "PC27",
+   "product": "다회용 보냉백 프레시백(신선식품 주문 약 70%)",
+   "url": "https://www.etoday.co.kr/news/view/2471168",
+   "medical_reference": "",
+   "api": "",
+   "note": "전용 세척기·100회 후 폐기",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "name": "컬리",
+   "country": "KR",
+   "category": "PC27",
+   "product": "새벽배송 다회용백",
+   "url": "https://www.etoday.co.kr/news/view/2471168",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "name": "UCLA Health",
+   "country": "US",
+   "category": "PC26",
+   "product": "재사용 플라스틱 토트 JIT 배송, 재사용 주사침 용기",
+   "url": "https://uclahealth.org/sustainability/our-progress/waste-reduction",
+   "medical_reference": "운영 중(현재형 서술)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e27"
+   ]
+  },
+  {
+   "name": "Kaiser Permanente",
+   "country": "US",
+   "category": "PC26",
+   "product": "재사용 토트(골판지 대체)",
+   "url": "https://p2infohouse.org/ref/37/36101.pdf",
+   "medical_reference": "1990년대 자료(현재 상태 불명)",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "name": "Fairview Health Services",
+   "country": "US",
+   "category": "PC26",
+   "product": "수술부 환자 소지품 재사용 통",
+   "url": "https://www.hennepincounty.gov/-/media/hennepinus/business/recycling-hazardous-waste/documents/Reusable-Containers.pdf",
+   "medical_reference": "시점·현재 상태 불명",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e29"
+   ]
+  },
+  {
+   "name": "Hennepin County",
+   "country": "US",
+   "category": "PC24",
+   "product": "기업 폐기물 예방 보조금",
+   "url": "https://www.hennepincounty.gov/-/media/hennepinus/business/recycling-hazardous-waste/documents/Reusable-Containers.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e29"
+   ]
+  },
+  {
+   "name": "Novation",
+   "country": "US",
+   "category": "PC19",
+   "product": "병원 대상 재사용 포장 이니셔티브(GPO)",
+   "url": "https://www.massdevice.com/news/novation-goes-green-with-reusable-packaging-healthcare",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "name": "Stericycle",
+   "country": "US",
+   "category": "PC26",
+   "product": "재사용 주사침 용기 프로그램",
+   "url": "https://u.osu.edu/mcgreenteam/?p=348",
+   "medical_reference": "Ohio State Wexner Medical Center(2021~, 자체 보고)",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "name": "Ohio State University Wexner Medical Center",
+   "country": "US",
+   "category": "PC26",
+   "product": "재사용 주사침 용기 사용",
+   "url": "https://u.osu.edu/mcgreenteam/?p=348",
+   "medical_reference": "2021~ 운영(자체 보고)",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "name": "Amazon Technologies",
+   "country": "US",
+   "category": "PC27",
+   "product": "토트 스태커 특허 US10947067B1",
+   "url": "https://patents.google.com/patent/US10947067",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "name": "McKesson",
+   "country": "US",
+   "category": "PC06",
+   "product": "우편 주문·센트럴필 약국 자동화(토트 작업대)",
+   "url": "https://mckesson.com/pharmacy-management/automation/turnkey-automation-systems",
+   "medical_reference": "",
+   "api": "",
+   "note": "페이지 404(검색 요약)",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "LISTA",
+   "country": "CH",
+   "category": "PC15",
+   "product": "ISO 모듈 바스켓 PC 600×400×100(78.001.000)",
+   "url": "https://configurator.lista.com/en/ISO-modular-basket-WxDxH-600x400x100mm-open-at-the-sides-closed-at-the-bottom-35kg-polycarbonate-3377060.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "Tongde Medical Technology(Topmodul)",
+   "country": "CN",
+   "category": "PC15",
+   "product": "ISO 모듈 트레이·바스켓(PC·ABS)",
+   "url": "https://www.medicalexpo.com/prod/tongde-medical-technology-ganzhou-co-ltd/product-4580602-1130751.html",
+   "medical_reference": "병원·요양원 약품·의료기기 보관·운반용이라고 회사 설명(기관명 없음)",
+   "api": "",
+   "note": "MedicalExpo WebFetch 403",
+   "evidence_refs": [
+    "e34"
+   ]
+  },
+  {
+   "name": "한성쇼케이스",
+   "country": "KR",
+   "category": "PC15",
+   "product": "급식그릇·트레이·쇼케이스 판매",
+   "url": "https://blog.hansungshowcase.kr/geuksikgeureup-jaejilbyeol-bigyo-2026-seuten-vs-melramin-vs-pc-mwol-sseoya-halkk",
+   "medical_reference": "",
+   "api": "",
+   "note": "판매업체 블로그(C6:e30 같은 업체)",
+   "evidence_refs": [
+    "e35"
+   ]
+  },
+  {
+   "name": "LUSINI",
+   "country": "DE",
+   "category": "PC15",
+   "product": "업소용 PBT 식기",
+   "url": "https://www.lusini.com/en/pdp/127630",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e36"
+   ]
+  },
+  {
+   "name": "Mobile Industrial Robots(MiR)",
+   "country": "DK",
+   "category": "PC02",
+   "product": "MiR250 선반 운반 등 병원 물류 AMR",
+   "url": "https://mobile-industrial-robots.com/industries/hospitals",
+   "medical_reference": "병원 페이지에 병원명 없음(이미지 파일명 malmohospital, sygehus_sonderjylland)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "name": "유진로봇",
+   "country": "KR",
+   "category": "PC01",
+   "product": "GoCart(카트 탑재 운반)",
+   "url": "https://yujinrobot.com/blog/hospital-and-healthcare-use-for-gocart",
+   "medical_reference": "을지대병원 2018 도입(B3:e39)",
+   "api": "엘리베이터 서버 연동",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e40",
+    "B3:e15",
+    "B3:e39"
+   ]
+  },
+  {
+   "name": "GPI Group(GPI Britannia)",
+   "country": "GB",
+   "category": "PC06",
+   "product": "병원 약제부 보관 로봇 RIEDL Phasys 공급·설치",
+   "url": "https://www.gpigroup.com/en-uk/?p=148456",
+   "medical_reference": "Mid Cheshire Hospitals NHS FT(Leighton Hospital) 2021-01 설치 시작",
+   "api": "Phasys WMS",
+   "note": "",
+   "evidence_refs": [
+    "e41"
+   ]
+  },
+  {
+   "name": "RIEDL(Phasys)",
+   "country": "",
+   "category": "PC06",
+   "product": "약제 보관 로봇 Phasys, 자동 입고 AIS",
+   "url": "https://www.gpigroup.com/en-uk/?p=148456",
+   "medical_reference": "Leighton Hospital(영국)",
+   "api": "",
+   "note": "국적 미확인",
+   "evidence_refs": [
+    "e41"
+   ]
+  },
+  {
+   "name": "Mid Cheshire Hospitals NHS Foundation Trust(Leighton Hospital)",
+   "country": "GB",
+   "category": "PC26",
+   "product": "약제부 12m 보관 로봇, 병동 보충 박스 출구 4개",
+   "url": "https://www.gpigroup.com/en-uk/?p=148456",
+   "medical_reference": "2021-01 설치 시작(현재 상태 불명)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e41"
+   ]
+  },
+  {
+   "name": "仙台市立病院",
+   "country": "JP",
+   "category": "PC26",
+   "product": "SPD 위탁 반송 부서표(청결품·불결품·약·검체)",
+   "url": "https://hospital.city.sendai.jp/pdf/SPD-24.pdf",
+   "medical_reference": "SPD 위탁(D8:e44)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e42"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "TE-G01",
+   "where": "[병원] Singapore General Hospital 외래약국(싱가포르)",
+   "what": "RFID 태그 바스켓 110m 컨베이어로 처방별 묶음·창구 이송",
+   "period": "불명",
+   "status": "불명",
+   "detail": "조제된 약을 모두 RFID 바스켓에 담아 컨베이어에 올리고 같은 처방 바스켓을 묶어 창구로 보냄. 백엔드 처방 충전 전 과정 자동화라고 소개(검색 요약)",
+   "evidence_refs": [
+    "e1"
+   ]
+  },
+  {
+   "item": "TE-G01",
+   "where": "[병원 검사실] 고려대학교 안산병원(한국)",
+   "what": "검사실 전자동화(TLA) 운반 벨트",
+   "period": "2026-01~",
+   "status": "운영 중",
+   "detail": "검체를 자동 운반 시스템으로 분리해 운반 벨트로 각 검사장비에 보내 분석·결과 검증·전송·보관까지 연속 처리. 검사실 면적 45% 이상 확대. 제조사·처리량 미기재",
+   "evidence_refs": [
+    "e5"
+   ]
+  },
+  {
+   "item": "TE-G01",
+   "where": "[수탁 검사센터] GC녹십자의료재단 용인 진단검사센터(한국)",
+   "what": "검체 자동화 래비노 트랙(2층 수직 통합)과 검체 저장고",
+   "period": "2025-07-01~",
+   "status": "운영 중",
+   "detail": "브리지로 층 간 장비 연결, 7개 회사 기술 통합(Inpeco·Roche·Abbott 언급), 지하 1층 저장고 최대 61만 개. 트랙 길이·처리량 수치 없음",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "item": "TE-G02",
+   "where": "[의료기기 제조] 광학 의료기기 제품 라인(회사명 미기재)",
+   "what": "Bosch Rexroth VarioFlow 컨베이어",
+   "period": "10년 이상 전~",
+   "status": "운영 중",
+   "detail": "원래 컨베이어 프레임으로 10년 넘게 운영 중이라는 회사 측 사례(기사 인용)",
+   "evidence_refs": [
+    "e7"
+   ]
+  },
+  {
+   "item": "TE-J02",
+   "where": "[병원] Mid Cheshire Hospitals NHS FT Leighton Hospital(영국)",
+   "what": "약제부 12m RIEDL Phasys 보관 로봇(병동 보충 박스 출구 4개)",
+   "period": "2021-01 설치 시작~",
+   "status": "불명",
+   "detail": "하루 약 1,500품목 환자별 조제, 병동 보충 박스 약 10개(약 800품목), 입고 약 25건. 이전 로봇은 2008년경 설치. 박스 규격 미기재",
+   "evidence_refs": [
+    "e41"
+   ]
+  },
+  {
+   "item": "TE-J06",
+   "where": "[식품·배달] 서울특별시 자치구(한국)",
+   "what": "배달 다회용기 대여·수거·세척(배달 앱 옵션, QR 반납)",
+   "period": "2021-10 강남구 시범~",
+   "status": "운영 중",
+   "detail": "2021 강남구 약 100곳 시범(9단계 세척), 2024 15개 자치구 128,149건 감축, 2025 20개 자치구(7단계 세척, ATP 20RLU 이하, 한강공원 반납함 5곳), 2026 25개 전 자치구. 회수율 미공개",
+   "evidence_refs": [
+    "e21",
+    "e22",
+    "e23"
+   ]
+  },
+  {
+   "item": "TE-J06",
+   "where": "[이커머스·택배] 환경부 다회용 택배 상자 시범사업(한국, 유통 5·물류 3개사)",
+   "what": "다회용 택배 상자 배송망 회수·세척 재공급",
+   "period": "2021-10~2022-08(기사 표기)",
+   "status": "불명",
+   "detail": "평균 배송 원가 일회용 대비 169원(3.9%) 높음, 온실가스 74.49% 감소, 폐기물 99.3% 감소. 시범 이후 운영 상태는 이 자료로 확인 안 됨",
+   "evidence_refs": [
+    "e24"
+   ]
+  },
+  {
+   "item": "TE-J06",
+   "where": "[이커머스·택배] CJ ENM·로지스올·KCL 순환택배포장 실험(서울)",
+   "what": "접이식 재사용 택배포장 300개 3회차 시범",
+   "period": "2020 논문 시점",
+   "status": "불명",
+   "detail": "332개 투입 중 161개 회수(48%), 3회차 모두 투입된(3회전) 포장 12개, 1회 사용 단가 8,919원(회수율 50%), 유통사 수작업 생산성 저하·개별 방문 회수 비용 문제",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "item": "TE-J06",
+   "where": "[식품 이커머스] 쿠팡(한국)",
+   "what": "다회용 보냉백 프레시백",
+   "period": "불명~",
+   "status": "운영 중",
+   "detail": "신선식품 주문 약 70%를 프레시백으로 배송, 배송기사 회수비 추가 지급, 전용 세척기·전담 인력, 100회 후 폐기, 미회수 약 10%(업계 추정)",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "item": "TE-J06",
+   "where": "[병원] UCLA Health(미국)",
+   "what": "재사용 플라스틱 토트로 소모품 JIT 배송·유통사 반환",
+   "period": "불명~",
+   "status": "운영 중",
+   "detail": "유통 파트너·자재관리팀이 골판지에서 토트로 옮겨 배송, 골판지는 유통사가 재활용. 같은 페이지에 재사용 주사침 용기 연 약 40톤 감량. 토트 수량 미기재",
+   "evidence_refs": [
+    "e27"
+   ]
+  },
+  {
+   "item": "TE-J06",
+   "where": "[병원] Kaiser Permanente(미국)",
+   "what": "유통용 재사용 토트(골판지 대체)",
+   "period": "1990년대(자료 시점)~",
+   "status": "불명",
+   "detail": "토트 11,000개×14.50달러, 분실·마모로 해마다 5~7% 대체, 다른 중앙공급 창고로 확대(검색 요약)",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "item": "TE-J06",
+   "where": "[병원] Fairview Health Services 수술부(미국 미니애폴리스)",
+   "what": "환자 소지품 일회용 봉지를 재사용 통으로 대체",
+   "period": "불명",
+   "status": "불명",
+   "detail": "하루 약 100장 쓰던 봉지를 카운티 보조금으로 산 재사용 통으로 바꾸고 일회용 봉지 공급을 없앰. 통은 환자 사이 소독",
+   "evidence_refs": [
+    "e29"
+   ]
+  },
+  {
+   "item": "TE-J06",
+   "where": "[병원] Ohio State Wexner Medical Center(미국)",
+   "what": "Stericycle 재사용 주사침 용기",
+   "period": "2021~",
+   "status": "운영 중",
+   "detail": "전면 시행 후 해마다 플라스틱 70톤 넘게 매립 회피(자체 보고, 검색 요약)",
+   "evidence_refs": [
+    "e30"
+   ]
+  }
+ ],
+ "collection_notes": [
+  "WebSearch 19회 사용(예산 19회): 한국어 11회, 영어 6회, 일본어 2회. WebFetch와 공개 PDF 내려받기는 예산 밖. 내려받은 파일은 /tmp/claude-0/s/375383048799/scratchpad/r1/dl/F3/ 아래(belimed_22113.pdf, hennepin_reusable.pdf, sendai_SPD24.pdf, iseikai_transport.pdf(글꼴 문제로 텍스트 추출 실패), koreascience_reuse_pack.pdf).",
+  "열리지 않은 사이트: MISUMI(jp·in·kr, 403), Dorner(403), MedicalExpo(403), Festo FTP(503), 메디칼타임즈(503), Walmart(봇 확인 화면), p2infohouse(503), USPTO ppubs PDF(403), LUSINI(403), healthxchange.sg(404), 유진로봇 블로그(404), McKesson(404), corpora.tika.apache.org(세션 네트워크 허용 목록 밖으로 이름 해석 실패). 이 출처들의 수치는 '검색 요약'으로 적었다.",
+  "자료끼리 어긋나는 곳: VarioFlow Belt 표준 폭 406·608mm(본문) 대 420·622mm(같은 기사 Q&A)(e7). 서울시 배달 다회용기 세척 단계 9단계(2021) 대 7단계(2025), 탄소중립포인트 1천 원(2025) 대 500원(2026)(e21~e23). 순환택배포장 회수율 초록 약 50% 대 Table 1 48%(e25). LUSINI PBT 내열 225°C 대 200°C(e36). 환경부 다회용 택배 시범 기간 '10월~8월' 대 '7개월간'(e24). ISO 모듈 바스켓 사용 온도 -40~120°C(LISTA) 대 -20~95°C(Tongde)(e33, e34).",
+  "원자료 연결: 상하이 제7인민병원 ABB 조제 컨베이어는 E9:e10(ABB 뉴스 원문 503, 새로 기록 안 함). 빈 토트 버퍼 Walmart 특허 E1:e23, Greenville Memorial AGV 적재 플랫폼(detent) E1:e37·E1:e38, 컨베이어 국내 안전 법령 D4:e18·e19·e22·e24·e61, 모듈형 컨베이어 리드타임 C7:e31, 通い箱 RFID E3:e12. 충남대병원 '뉴비' 메디포뉴스 기사는 B3:e36과 같은 내용이라 기록 안 함.",
+  "Getinge Automatiq 페이지 한 URL을 TE-G04(e13, 버퍼 스테이션)와 TE-B01(e37, Envoy 이동 로봇) 두 근거로 나눠 적었다.",
+  "기존 카드 보완 시 원래 카드의 ref(e1 등)는 묶음 접두어(B6:, B4:, C6:, C4:, E2:, E1:)를 붙여 다시 적었다.",
+  "더 훑을 만한 출처: Getinge Automatiq Envoy·Belimed WA 290의 설치 병원 사례와 이송 사양, 국내 TLA 공급사(Roche, Inpeco, Siemens Healthineers, Beckman Coulter) 트랙의 캐리어 정지·정렬 구조, 국내 배달 다회용기 세척업체의 세척 설비·하루 처리량, 일본 병원 SPD에서 쓰는 オリコン 규격·회수 절차, Kaiser 재사용 토트 사례 원문."
+ ]
+}

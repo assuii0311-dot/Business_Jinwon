@@ -1,0 +1,2237 @@
+{
+ "batch": "F6",
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "TE-C03",
+   "summary": "스마트투데이(2025-03-14): 현대엘리베이터는 2022년 3월 공개한 클라우드 기반 '오픈 API'로 로봇 플랫폼과 승강기를 연결하며 추가 장비 없이 이틀이면 로봇 배달 서비스를 쓸 수 있다고 밝힘. 60여 개 로봇 제조사가 플랫폼 계정 등록, 병원·호텔·은행 등에서 배송로봇 40여 대가 자사 승강기를 이용 중이고, 충주 본사 1층 카페에서 층별 사무실로 배달하는 서비스를 2025-03-14 정식 시작. 일부 아파트 분양 현장이 기술제휴로 커뮤니티센터→세대 로봇배송을 내세운다고 적음(실제 설치 여부는 기사에 없음) (분야: 공통-병원·호텔·은행·사무실·아파트)",
+   "figure": "40여 / 60여 / 2",
+   "unit": "대(로봇) / 개사(로봇 제조사) / 일(연동 소요)",
+   "evidence_type": "주장",
+   "source_name": "스마트투데이",
+   "source_type": "언론",
+   "url": "https://www.smarttoday.co.kr/ko-kr/articles/75206",
+   "location": "본문",
+   "source_date": "2025-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "2026-04 기사(C8:e34)는 20여 곳·50대 이상으로 갱신. 비용 언급 없음"
+  },
+  {
+   "ref": "e2",
+   "item": "TE-C03",
+   "summary": "뉴스토마토(2021-09-02): 이용자가 로봇에 목적지를 입력하면 로봇이 IoT 플랫폼에 알리고 플랫폼이 승강기에 호출 명령을 내리는 구조. 현대무벡스가 로봇·엘리베이터·출입 게이트가 상호 통신하는 '로봇 모니터링 플랫폼'을 구축 중이며 서울 광진구 H애비뉴, 건국대 서울캠퍼스, 광교 앨리웨이 아이파크 3곳에서 엘리베이터-로봇 연동 테스트·서비스를 진행. 아파트·사무 빌딩·병원은 활용 가능처로만 언급 (분야: 상업시설·대학·주거복합)",
+   "figure": "3",
+   "unit": "곳(테스트·서비스 현장)",
+   "evidence_type": "주장",
+   "source_name": "뉴스토마토(이토마토) 'LG전자, 로봇 파트너로 현대엘리베이터 고른 이유는'",
+   "source_type": "언론",
+   "url": "https://ibtomato.com/ExternalView.aspx?no=5352&type=1",
+   "location": "본문",
+   "source_date": "2021-09",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "기사 내 럭스리서치 2030년 배송로봇 시장 약 50조원 전망 인용(시장 추정)"
+  },
+  {
+   "ref": "e3",
+   "item": "TE-C03",
+   "summary": "뉴데일리(2022-11-22): 오티스엘리베이터코리아의 로봇-엘리베이터 연동은 자율주행 로봇과 엘리베이터가 암호화된 API로 실시간 통신하며, 로봇 1대가 엘리베이터 2대 이상과 동시에 연동할 수 있어 기존 유선 통신 방식과 다르다고 소개. 사무실·주거시설·병원 등에 적용, 국내 상업·의료 시설에서 확대 중이라고 적음 (분야: 공통-사무실·주거·병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "뉴데일리 경제",
+   "source_type": "언론",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2022/11/22/2022112200160.amp.html",
+   "location": "본문",
+   "source_date": "2022-11",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "설치처 이름·비용 없음"
+  },
+  {
+   "ref": "e4",
+   "item": "TE-C03",
+   "summary": "Otis 'Elevators and service robots' 페이지: Otis Integrated Dispatch(OID)는 API를 쓸 수 있는 어떤 로봇과도 연동되는 API로 승강기 그룹(뱅크) 단위로 작동하고, 1990년대 이후 제작된 대부분의 Otis 상업용 승강기와 호환되며 일본 RRI의 '로봇·엘리베이터 연계 인터페이스 정의'와 호환된다고 설명. 오사카 Hotel Keihan Universal Tower에서 일본오티스가 AIM Technologies와 클라우드로 연동, 2022-12 로봇 구독형 계약, 바쁜 밤 최대 60건 배달 요청. 오티스코리아는 국내 상업·의료 시설로 확대 중이라고 적음 (분야: 호텔, 공통)",
+   "figure": "60 / 1990",
+   "unit": "건/밤(최대 배달 요청) / 년대 이후 승강기 호환",
+   "evidence_type": "주장",
+   "source_name": "Otis Worldwide 'Elevators and service robots'",
+   "source_type": "기업 자료",
+   "url": "https://www.otis.com/en/us/innovation/elevators-and-service-robots",
+   "location": "본문(Hotel Keihan 사례, OID 설명)",
+   "source_date": "2023",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "기사 작성 시점은 본문 맥락상 2023년 무렵으로 추정. 비용 미공개. OID 일반 설명은 C4:e44(The Robot Report)와 연결"
+  },
+  {
+   "ref": "e5",
+   "item": "TE-C03",
+   "summary": "미쓰비시전기 'AXIEZ-LINKs' 로봇 연계 페이지: 스마트시티·빌딩 IoT 플랫폼 'Ville-feuille'와 접속해 엘리베이터와 로봇을 연계하며 경비·청소·반송 용도, 오피스빌딩·병원·호텔·역·공항을 대상 시설로 제시. 연동 방식 세부·사례·비용은 페이지에 없음(문의 안내) (분야: 공통-오피스·병원·호텔·교통시설)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "三菱電機 エレベーター AXIEZ-LINKs ロボット連携",
+   "source_type": "기업 자료",
+   "url": "https://www.mitsubishielectric.co.jp/elevator/axiezlinks/robot/index.html",
+   "location": "페이지 본문",
+   "source_date": "",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "검색 요약에는 '로봇 요청에 따라 엘리베이터 호출 등록·배차, 타사 엘리베이터와도 연계'라는 문구가 있었으나 열어 본 페이지에서는 확인 못함"
+  },
+  {
+   "ref": "e6",
+   "item": "TE-C03",
+   "summary": "일본로봇공업회 令和6년도 성과보고서(2025-03, 에임테크놀로지즈·컴시스정보시스템): 로봇의 승강기 자율 승하차 방식을 ①클라우드 API 방식(RFA 규격·API, 주로 승강기 제조사 클라우드) ②제어반 방식(게이트웨이를 제어반 접점에 연결) ③조작 버튼 방식(카 위 EV 어댑터가 각층·열림 버튼을 제어)으로 분류. 공기: ①수개월(신설 시 API 대응이면 불필요) ②수개월 ③반나절. 비용 항목: ①제어반 옵션 추가+설치비·이용료 ②제어반 개조비+설치비·이용료 ③설치비·이용료. 일본 제조사 제어반(99.99%)에는 외부 IF가 없어 개조에 시간·비용이 크고, 해외 제조사는 제어반에 IF(RS422·LAN)가 있어 개조가 필요 없는 경우가 있다고 적음 (분야: 공통-호텔·시설관리)",
+   "figure": "반나절 / 수개월",
+   "unit": "공기(조작 버튼 방식 / 클라우드 API·제어반 방식)",
+   "evidence_type": "주장",
+   "source_name": "日本ロボット工業会 令和6年度成果報告書 ロボットフレンドリーな環境構築支援事業(施設管理分野)",
+   "source_type": "업계 보고서",
+   "url": "https://jara.jp/various/koubo/img/2024/facility_04.pdf",
+   "location": "2-1 엘리베이터 연계 방식 분류, 2-3 비교표",
+   "source_date": "2025-03",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "금액은 없음. 보조사업 수행사(조작 버튼 방식 제공사)가 작성한 자료. RFA 규격 일반은 D2:e21~e25와 연결"
+  },
+  {
+   "ref": "e7",
+   "item": "TE-C03",
+   "summary": "같은 보고서 사례: 호텔 '더 사우전드 교토'는 2022-10 배송 로봇과 조작 버튼 방식 엘리베이터 연계를 도입해 어메니티 배송에 쓰며, 2년간 연계 문제 없이 동작하고 3개월 정기점검·연 1회 법정검사 합격, 직원 3명이 하던 어메니티 배송을 거의 로봇이 맡고 로봇이 하루 40~50회 배송. 료칸 '스이메이칸'은 청소 로봇과 조작 버튼 방식 연계를 반나절에 설치했고 자체 시뮬레이션에서 3년 투자회수 결과 (분야: 호텔·숙박)",
+   "figure": "40~50 / 3 / 3",
+   "unit": "회/일(배송) / 명(대체 직원) / 년(투자회수 시뮬레이션)",
+   "evidence_type": "주장",
+   "source_name": "日本ロボット工業会 令和6年度成果報告書(施設管理分野)",
+   "source_type": "업계 보고서",
+   "url": "https://jara.jp/various/koubo/img/2024/facility_04.pdf",
+   "location": "3-1 사례 검증(1)(2)",
+   "source_date": "2025-03",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "같은 URL, 다른 위치(e6, e8과 같은 문서)"
+  },
+  {
+   "ref": "e8",
+   "item": "TE-C03",
+   "summary": "같은 보고서의 과제: EV 어댑터는 카 호출 방식이라 로봇이 반대 방향 카에 탈 수 있음(고객 동의로 운영). 정전 시 EV 어댑터 미동작. EV 어댑터 보수사와 승강기 본체 보수사가 다르면 설치할 수 없는 경우가 있어 책임 분계점·역할 분담·보수 운용을 포함한 비즈니스 모델 정비가 과제라고 적음 (분야: 공통)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "日本ロボット工業会 令和6年度成果報告書(施設管理分野)",
+   "source_type": "업계 보고서",
+   "url": "https://jara.jp/various/koubo/img/2024/facility_04.pdf",
+   "location": "3-3 안전성, 4-1 비즈니스 모델, 4-2 책임 분계점",
+   "source_date": "2025-03",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "같은 URL, 다른 위치"
+  },
+  {
+   "ref": "e9",
+   "item": "TE-C03",
+   "summary": "Forbes JAPAN(2024-08-25): 후지테크는 클라우드를 통해 로봇 지령을 엘리베이터에 보내 로봇이 스스로 호출·승하차하고 사람과 합승도 가능하게 함. 2023-01 JR메구로MARC빌딩(임대 오피스) 첫 실증, 2023-10 시가현 본사·효고현 거점 도입, 2024-02 센다이트러스트타워에서 청소·배송 로봇이 여러 엘리베이터를 갈아타는 실증, 2024-07 개장한 상업시설 '유메가오카 소라토스'에서 직원용 엘리베이터 1대를 로봇과 연계해 음식 테넌트 상품을 관내 이용자에게 배송 (분야: 사무실·상업시설)",
+   "figure": "1",
+   "unit": "대(상업시설 연계 엘리베이터)",
+   "evidence_type": "주장",
+   "source_name": "Forbes JAPAN",
+   "source_type": "언론",
+   "url": "https://forbesjapan.com/articles/detail/73155",
+   "location": "본문",
+   "source_date": "2024-08",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "비용 언급 없음"
+  },
+  {
+   "ref": "e10",
+   "item": "TE-C03",
+   "summary": "선전 둬아오(多奥) 로봇 승강기 탑승 방안(CSDN DAMO 개발자 매트릭스, 2026-10-27): 카 위 엘리베이터 제어 메인보드가 무전압 접점을 버튼에 병렬 연결해 호출하고 PLC·안전회로에는 접속하지 않으며, SDK는 MQTT·HTTP·Modbus·TCP, 로컬·클라우드 SDK 제공. 장면표: 공장 AGV 운송(외부 호출 필수·전체 센서·야간 전용 승강기), 병원 AMR 약품 배송(외부 호출 필수·전체+청결 보호·높은 우선순위·소방 양보), 호텔 서비스 로봇(외부 호출 선택·착상+문 상태·낮엔 혼용, 한산할 때 전용). 착상은 U형·대향 센서에 의존, 카 위~약전 샤프트는 차폐 RS485(800m 이하) 또는 5.8G 무선 브리지, 소방 접점 닫히면 정지 (분야: 공통-병원·호텔·공장)",
+   "figure": "800",
+   "unit": "m(RS485 최대)",
+   "evidence_type": "주장",
+   "source_name": "深圳多奥 '机器人(AGV/AMR/机器狗/具身智能)乘梯' (CSDN DAMO开发者矩阵)",
+   "source_type": "기업 자료",
+   "url": "https://damodev.csdn.net/6ae09bd1e5f4ca4eff8cb516.html",
+   "location": "장면별 배치표, 제약 설명",
+   "source_date": "2026-10",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "같은 회사의 다른 글은 D2:e26. 가격·공기 없음"
+  },
+  {
+   "ref": "e11",
+   "item": "TE-C03",
+   "summary": "같은 회사 현장 기술지원 견적 항목 글(2026-07-23): 항목은 카 내 COP 처리+카 위 엘리베이터 제어, 로봇 승강기·문·게이트 배선(내부 호출·외부 호출·문 제어·쥐막이판·게이트), 승강장 DOP 출입통제, 출입통제+자동문 개폐기, 엘리베이터용 무선 브리지, 산업용·집선 스위치, 랜선·전원선·제어선, 부자재, 인건비(2인 시공) 등. 단가·합계는 없음. 제외: 네트워크 백본·IP 할당, 트레이·배관·타공 등 토목, 인허가·검수. 발주처가 관리사무소·승강기 유지보수사 협조, 로컬 서버 1대, IT 네트워크 연결을 맡고 배선은 해당 층 약전 샤프트까지 50m 이내 (분야: 공통-건물)",
+   "figure": "50",
+   "unit": "m(배선 범위 한도)",
+   "evidence_type": "주장",
+   "source_name": "深圳多奥 'AGV机器人/AMR/机器狗自动乘梯、开门、过闸现场技术支持方案' (CSDN)",
+   "source_type": "기업 자료",
+   "url": "https://damodev.csdn.net/6a620bdc662f9a54cb9399d7.html",
+   "location": "견적 항목표, 비포함 항목, 발주처 협조 사항",
+   "source_date": "2026-07",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "금액 미기재"
+  },
+  {
+   "ref": "e12",
+   "item": "TE-C05",
+   "summary": "CEO스코어데일리(2023-07-06): KT·분당서울대병원 컨소시엄이 과기정통부 5G 융합서비스 '공공의료' 분야로 병원 내 기지국 26개 기반 5G 특화망(이음5G)을 구축하고 '이음5G 기반 병원 의료 서비스'로 자동이송 로봇, 원격 3D 의료교육, 자동주행 휠체어를 적용. 자동이송 로봇(AMR)은 워킹갤러리에서 6대로 수술·진료용 의료재료·약품·린넨을 무인 이송. 자동회수 기능은 휠체어에 기술 안정화 후 적용 예정 (분야: 병원)",
+   "figure": "26 / 6",
+   "unit": "개(기지국) / 대(AMR)",
+   "evidence_type": "주장",
+   "source_name": "CEO스코어데일리",
+   "source_type": "언론",
+   "url": "https://ceoscoredaily.com/page/view/2023070610114883629",
+   "location": "본문",
+   "source_date": "2023-07",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "AMR 6대 도입 자체는 B3:e35(CS-01). 주파수·예산 미기재"
+  },
+  {
+   "ref": "e13",
+   "item": "TE-C05",
+   "summary": "LG 보도자료(2023-02-16): LG CNS는 2022-03 이음5G 기간통신사업자로 선정, 국내 두 번째로 이음5G 주파수를 할당받음. 이음5G를 '공장, 건물 등 특정 범위에 한해 5G 통신망을 구현할 수 있는 기업 맞춤형 네트워크'로 설명, 부품기업 A사에서 AI 비전검사·무인운송로봇 운영 PoC 진행, 경희대 옥외 반경 약 400m로 확대해 AGV·AMR·UAV 원격 제어·모니터링 계획. 커버리지는 실내 단말·안테나당 60~100m, 실외 250~300m(장비별 차이) (분야: 제조·캠퍼스)",
+   "figure": "60~100 / 250~300 / 9",
+   "unit": "m(실내 커버리지) / m(실외) / 곳(이음5G 기간통신사업자 수, 2023-02)",
+   "evidence_type": "주장",
+   "source_name": "LG 보도자료(LG CNS 이음5G)",
+   "source_type": "기업 자료",
+   "url": "https://www.lg.co.kr/media/release/25926",
+   "location": "본문",
+   "source_date": "2023-02",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e14",
+   "item": "TE-C05",
+   "summary": "디지털데일리(2023-12-07): CJ대한통운은 2023-05 이천 2풀필먼트센터 전체에 5G 특화망(이음5G)을 구축하며 기존 와이파이 AP 300대를 소형 기지국 22개로 교체. 물류창고 곳곳의 음영지역과 연결 끊김이 반복돼 도입을 결정했고, 설비투자 15% 절감(에릭슨 EP5G 초기 투자비는 유선 방식보다 약 15% 낮다는 분석), 생산성 20% 향상, 단일 망에서 AGV·AMR이 동시에 작동한다고 회사가 밝힘 (분야: 이커머스 풀필먼트)",
+   "figure": "300 / 22 / 15 / 20",
+   "unit": "대(교체한 와이파이 AP) / 개(소형 기지국) / %(설비투자 절감) / %(생산성 향상)",
+   "evidence_type": "주장",
+   "source_name": "디지털데일리",
+   "source_type": "언론",
+   "url": "https://www.ddaily.co.kr/page/view/2023120717462052170",
+   "location": "본문",
+   "source_date": "2023-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "cjnews.cj.net 관련 기사 2건은 기존 원자료에 있음"
+  },
+  {
+   "ref": "e15",
+   "item": "TE-C05",
+   "summary": "헬로티 '헬로즈업'(2026-09-05): LG전자 AMR 테스트(8주) 비교로 와이파이(AMR 4대)는 통신 끊김 약 1,000회·위치 상실 6,356초·병목 29건, 5G 특화망(AMR 7대)은 끊김 1회·위치 상실 1초·병목 0건이라고 소개. 로봇 1대가 월 약 2TB를 쓰면 통신비가 월 1,000만~2,000만 원까지 갈 수 있다는 가정 사례, 건설 현장에서 와이파이 AP 약 100대(면적 약 78% 커버) 대비 5G 장비 약 20대(99% 커버), TCO 기준 43% 투자 효과 주장 (분야: 제조·건설)",
+   "figure": "1,000 vs 1 / 6,356 vs 1 / 29 vs 0",
+   "unit": "회(통신 끊김) / 초(위치 상실) / 건(병목), 와이파이 vs 5G 특화망, 8주",
+   "evidence_type": "주장",
+   "source_name": "헬로티",
+   "source_type": "언론",
+   "url": "https://www.hellot.net/news/article.html?no=114791",
+   "location": "본문 비교 수치",
+   "source_date": "2026-09",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "현장명 미기재, 두 조건의 AMR 대수가 다름(4대/7대). 통신비는 실측이 아닌 가정"
+  },
+  {
+   "ref": "e16",
+   "item": "TE-C05",
+   "summary": "디지털데일리(2025-12-09): 한국방송통신전파진흥원(KCA)은 LG전자가 100번째 도입 기업이 되면서 이음5G 구축이 100개 산업 현장을 넘었고 2021년 제도 시행 이후 연평균 60% 이상 성장했다고 밝힘. 분야로 스마트공장·AI 물류센터·스마트 항만·의료·건설·교육을 나열(업종별 수치 없음) (분야: 공통)",
+   "figure": "100 / 60",
+   "unit": "개(현장) / %(연평균 성장)",
+   "evidence_type": "사실",
+   "source_name": "디지털데일리(KCA 발표 인용)",
+   "source_type": "언론",
+   "url": "https://www.ddaily.co.kr/page/view/2025120917404348460",
+   "location": "본문",
+   "source_date": "2025-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "병원 현장 수 미기재"
+  },
+  {
+   "ref": "e17",
+   "item": "TE-C05",
+   "summary": "The Robot Report 기고(Synaptics, 2026-11-09): 창고 로봇은 한 교대에 수십~수백 번 와이파이 로밍을 하며 로밍마다 지연·패킷 손실이 생긴다고 설명. 목표치로 로밍 지연 80ms 미만, 지속 처리량 20Mbps, 로밍 중 패킷 손실 2% 미만을 제시하고 로봇 쪽 무선 칩의 별도 스캔 코어(Wi-Fi 7)로 스캔 시간을 최대 65% 줄였다고 주장 (분야: 물류창고)",
+   "figure": "80 / 20 / 2",
+   "unit": "ms(로밍 지연 목표) / Mbps / %(패킷 손실)",
+   "evidence_type": "주장",
+   "source_name": "The Robot Report (Synaptics 기고)",
+   "source_type": "기업 자료",
+   "url": "https://www.therobotreport.com/how-minimize-wi-fi-roaming-interruptions-autonomous-mobile-robots/",
+   "location": "본문",
+   "source_date": "2026-11",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "칩 제조사 기고. 802.11r/k/v·RSSI 기준은 언급 없음"
+  },
+  {
+   "ref": "e18",
+   "item": "TE-C05",
+   "summary": "ISA InTech(2022-06, Antaira 기고): 기존 끊고 다시 붙는 로밍은 통신이 '1분 이상' 끊길 수 있고, 802.11r은 전환 50ms 미만이지만 보통 AP 외에 무선랜 컨트롤러가 필요해 상당한 추가 투자가 든다고 설명. 대안으로 로봇마다 무선 라우터를 달아 150ms 미만으로 전환하는 '래피드 로밍'을 소개(창고 로봇 예시) (분야: 물류창고)",
+   "figure": "50 / 150",
+   "unit": "ms(802.11r 전환 / 래피드 로밍 전환)",
+   "evidence_type": "주장",
+   "source_name": "ISA InTech 'Implementing rapid roaming technology'",
+   "source_type": "업계 보고서",
+   "url": "https://www.isa.org/intech-home/2022/june-2022/departments/implementing-rapid-roaming-technology",
+   "location": "본문",
+   "source_date": "2022-06",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "무선 장비 업체 기고"
+  },
+  {
+   "ref": "e19",
+   "item": "TE-A12",
+   "summary": "G마켓 상품 검색 요약: '서랍형 카트 2004B(905x530x870)/병원카트/의료용카트 병원운반카트' 할인가 199,730원(카드 할인 적용 194,730원) 표시 (분야: 병원)",
+   "figure": "199,730",
+   "unit": "원(온라인 판매가)",
+   "evidence_type": "사실",
+   "source_name": "G마켓 상품 페이지",
+   "source_type": "조달·가격 데이터",
+   "url": "https://item.gmarket.co.kr/Item?goodscode=776859199",
+   "location": "상품명·가격(검색 결과)",
+   "source_date": "2026-12",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "페이지 직접 열기는 403. 크기는 상품명 표기"
+  },
+  {
+   "ref": "e20",
+   "item": "TE-A12",
+   "summary": "다나와 검색 요약: 대경전자 PVC 다용도 드레싱카 2004G 최저가 282,270원. 같은 검색에서 11번가의 '열린 드레싱카' Y300A 79,200원·Y401C 99,000원·Y801C 189,000원, 병원 카트 291,700원부터가 함께 나왔으나 상품별 URL 대응은 확인 못함. 나라장터 조달 단가·국내 병원용 전동 운반카트 가격은 검색되지 않음 (분야: 병원)",
+   "figure": "282,270",
+   "unit": "원(최저가)",
+   "evidence_type": "사실",
+   "source_name": "다나와 가격비교",
+   "source_type": "조달·가격 데이터",
+   "url": "https://prod.danawa.com/info/?pcode=2528585",
+   "location": "최저가(검색 결과)",
+   "source_date": "2026-12",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "페이지 직접 열기는 403"
+  },
+  {
+   "ref": "e21",
+   "item": "TE-A12",
+   "summary": "11번가 상품 페이지: 삼성금형 '운반 카트 대차 접이식 롤테이너 모음집' 판매가 일반 소형 249,000원·대형 269,000원, 2문형 소형 315,000원·대형 351,000원, 4문형 소형 337,000원·대형 372,000원, 추가 선반 109,000~118,000원(판매자 홈시스88). 크기·재질·하중은 페이지에 없음 (분야: 물류·유통)",
+   "figure": "249,000~372,000",
+   "unit": "원(롤테이너 1대 판매가)",
+   "evidence_type": "사실",
+   "source_name": "11번가 상품 페이지",
+   "source_type": "조달·가격 데이터",
+   "url": "https://m.11st.co.kr/products/7969841430",
+   "location": "옵션별 판매가",
+   "source_date": "2026-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "같은 검색에서 G마켓 무소음 플라스틱 롤테이너 310,000원, 호텔 청소카트 139,600원~(11번가)이 검색 요약으로 나왔으나 페이지에서 가격 확인 못함(호텔 청소카트 상품은 '현재 판매중인 상품이 아닙니다')"
+  },
+  {
+   "ref": "e22",
+   "item": "TE-A12",
+   "summary": "PartsSource(의료기관용 부품·장비 조달 사이트): Mobile Industries TUG15 'Self-Propelled Electric Powered Tugger Puller' 신품 1,500lb, 여러 카트를 한 번에 끄는 동력 견인 장치, 가격 1대 10,931.10달러('Your price'). 대상 업종으로 healthcare·food service·hospitality·material handling, 무거운 카트를 반복해 밀고 끄는 데서 생기는 부상을 줄이도록 설계했다고 적음 (분야: 병원·호텔·급식)",
+   "figure": "10,931.10 / 1,500",
+   "unit": "달러(1대) / lb(견인 용량)",
+   "evidence_type": "사실",
+   "source_name": "PartsSource",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.partssource.com/parts/mobile-industries-inc/TUG15",
+   "location": "상품 페이지",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "검색 요약에는 10,716.60달러로 나왔으나 열어 본 페이지는 10,931.10달러"
+  },
+  {
+   "ref": "e23",
+   "item": "TE-A12",
+   "summary": "WebstaurantStore(외식·호텔 기자재 쇼핑몰) 'Motorized Tugs and Carts' 목록: Magliner 1,000lb 전동 핸드트럭 4,849~5,699달러, Magliner 1,100lb 전동 듀어 카트 9,579달러, Vestil E-TUG-20 2,000lb 24V 전동 견인기 3,639달러, E-TUG-10 1,000lb 3,269달러, Lakeside 8162 PlusPower 전동 터그 정가 6,035.50달러, Lakeside 전동 3단 유틸리티 카트 정가 5,225달러, 히치 212.50~500달러 (분야: 외식·호텔·물류)",
+   "figure": "3,269~9,579",
+   "unit": "달러(전동 터그·카트 1대)",
+   "evidence_type": "사실",
+   "source_name": "WebstaurantStore",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.webstaurantstore.com/54641/motorized-tugs-and-carts.html",
+   "location": "상품 목록(15종)",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "Lakeside 제품은 '로그인 시 가격' 표시, 괄호 안은 정가(retail)"
+  },
+  {
+   "ref": "e24",
+   "item": "TE-A12",
+   "summary": "MasterMover 사례: 영국 Robert Jones and Agnes Hunt Orthopaedic Hospital(Shropshire)은 병원 후원회(League of Friends) 기금으로 전동 터그 SM100+ 2대를 들여 의료장비·식사·폐기물·린넨 운반에 사용. 터그는 최대 1,200kg, 직원이 최대 500kg 트롤리를 끌 때가 있고 무거운 트롤리에 보통 2명이 필요하던 것을 1명으로 줄였다고 물류 관리자가 말함 (분야: 병원)",
+   "figure": "2 / 1,200 / 500",
+   "unit": "대 / kg(터그 최대) / kg(트롤리 하중)",
+   "evidence_type": "주장",
+   "source_name": "MasterMover 'Healthcare Manual Handling Equipment' 사례",
+   "source_type": "기업 자료",
+   "url": "https://www.mastermover.com/news/electric-tug-hospital-case-study",
+   "location": "본문",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "게시 날짜 미기재, 가격 없음"
+  },
+  {
+   "ref": "e25",
+   "item": "TE-A12",
+   "summary": "검색 요약: 호주 MedicalSearch는 전동 터그(electric tug)가 대체로 5,000~20,000달러, 평균 12,500달러에 팔린다고 적음(호주달러 기준으로 보임) (분야: 병원)",
+   "figure": "5,000~20,000 / 12,500",
+   "unit": "AUD(전동 터그 가격 범위 / 평균)",
+   "evidence_type": "추정",
+   "source_name": "MedicalSearch(호주) 'Electric tug'",
+   "source_type": "조달·가격 데이터",
+   "url": "https://medicalsearch.com.au/electric-tug",
+   "location": "가격 안내(검색 결과)",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "원문 미열람, 통화 단위는 검색 요약 기준"
+  },
+  {
+   "ref": "e26",
+   "item": "TE-Z04",
+   "summary": "Meticulous Research 병원 물류 로봇 시장(2026-10): 2025년 8.2억 달러, 2026년 9.8억 달러, 2036년 59억 달러, CAGR 19.7%(2026~2036). 범위는 의료시설 안에서 약품·멸균 기구 세트·린넨·폐기물·식사·검체·물품을 옮기는 자율·유도 로봇과 플릿 SW·서비스이며, 수술·재활·진단·소독 로봇, 고정형 약국 자동화, 기송관, 의료시설 밖 AGV는 제외. 2026년 최대 세그먼트는 터그·트랙터 로봇(제품), 50~200kg(적재), 라이다 SLAM, 의료 물품·장비 운반(용도), 병원(최종 사용자), 북미(지역). 기업 18곳: Aethon, Swisslog Healthcare, Panasonic, Diligent, Relay, Pudu, Keenon, OMRON, MiR, Zebra, ABB, LG전자, Murata, TMiRob, Techmetics, Oppent, Milvus, Blue Ocean Robotics (분야: 병원)",
+   "figure": "820 / 980 / 5,900 / 19.7",
+   "unit": "백만 달러(2025 / 2026 / 2036) / %(CAGR)",
+   "evidence_type": "추정",
+   "source_name": "Meticulous Research 'Hospital Logistics Robots Market (2026-2036)'",
+   "source_type": "업계 보고서",
+   "url": "https://www.meticulousresearch.com/product/hospital-logistics-robots-market-7079",
+   "location": "보고서 요약 페이지(범위, 세그먼트, 기업)",
+   "source_date": "2026-10",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "세그먼트 점유율 수치는 페이지에 없음. 다른 기관 추정과 크게 다름(e28, e30, e31)"
+  },
+  {
+   "ref": "e27",
+   "item": "TE-Z04",
+   "summary": "P Market Research '병원 물류 자동 전송 시스템' 시장(2026-06 갱신): 2025년 32.15억 달러, 2032년 59.23억 달러, CAGR 9.12%. 유형 점유율(2025) 기송관 44.56%, AMR 30.27%, 전동 궤도 차량 16.14%, 기타 9.03%. 용도는 검체·약품 운송이 50.27%(16.16억 달러). 기업: Swisslog Healthcare(TransLogic), Aerocom USA, Pevco, Telelift, Sumetzberger, Air-Log, Eagle Pneumatic, Adanac Air Tube Systems, JBT (분야: 병원)",
+   "figure": "3,215.45 / 5,923.41 / 44.56 / 30.27 / 16.14",
+   "unit": "백만 달러(2025 / 2032) / %(기송관 / AMR / 궤도 차량 점유율)",
+   "evidence_type": "추정",
+   "source_name": "P Market Research 'Worldwide Hospital Logistics Automated Transmission System Market'",
+   "source_type": "업계 보고서",
+   "url": "https://pmarketresearch.com/worldwide-hospital-logistics-automated-transmission-system-market-research/",
+   "location": "Market Scope 표, 유형·용도 점유율",
+   "source_date": "2026-06",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "박스형 컨베이어는 별도 세그먼트 없음"
+  },
+  {
+   "ref": "e28",
+   "item": "TE-Z04",
+   "summary": "Intel Market Research 의료용 기송관 시장(2026-04-18, 140쪽): 2025년 10.5억 달러, 2026년 11.2억 달러, 2034년 17.8억 달러, CAGR 5.8%. 신규 설치의 약 52%가 포인트 투 포인트 방식, 상위 5개사가 2025년 매출의 45% 이상, 500병상 초과 대형병원 약 68%가 설치, 설치 시설에서 응급 검체의 80% 이상을 기송관으로 운반한다고 적음. 기업: Aerocom, Swisslog, Pevco, Telecom, Air-log, Adanac, Kelly Systems, HÖRTIG Rohrpost, KURO, Quirepace, Sumetzberger, PTS tec, Lamson Concepts, Pilotsmith, Beijing Sunway Hero, Sitratec, Xiamen Saimo, ESSENIOT (분야: 병원)",
+   "figure": "1.05 / 1.78 / 5.8 / 45 / 68",
+   "unit": "십억 달러(2025 / 2034) / %(CAGR) / %(상위 5사) / %(대형병원 설치율)",
+   "evidence_type": "추정",
+   "source_name": "Intel Market Research 'Pneumatic Tube System for Healthcare Market'",
+   "source_type": "업계 보고서",
+   "url": "https://www.intelmarketresearch.com/pneumatic-tube-system-for-healthcare-market-38079",
+   "location": "Market Insights, 세그먼트, 기업 목록",
+   "source_date": "2026-04",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "제시 수치끼리 복리 계산이 맞지 않음(1.05×1.058^9≈1.73). 검색 요약에 다른 기관은 2025년 49억 달러로 제시(sphericalinsights 등, 미열람)"
+  },
+  {
+   "ref": "e29",
+   "item": "TE-Z04",
+   "summary": "GII 게재 Lucintel '병원 물류 자동 전송 시스템 시장 보고서'(2025-03-21, 150쪽): 2025~2031년 CAGR 19.7% 예상(기준 금액 미기재). 유형은 AGV·모바일 로봇·기타, 용도는 약국·검사실·멸균물품 배송, 식사 배송, 세탁물 배송, 폐기물 운송. 기업: MiR, Relay Robotics, Aethon, ABB, Panasonic, Teradyne, Omron. 중국은 의료 인프라 투자로 병원 물류가 빨라졌다고 서술 (분야: 병원)",
+   "figure": "19.7",
+   "unit": "%(CAGR 2025~2031)",
+   "evidence_type": "추정",
+   "source_name": "GII(Global Information) / Lucintel",
+   "source_type": "업계 보고서",
+   "url": "https://www.gii.tw/report/luci1688363-hospital-logistic-automated-transmission-system.html",
+   "location": "보고서 개요",
+   "source_date": "2025-03",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "페이지 본문은 중국어·영어 혼재"
+  },
+  {
+   "ref": "e30",
+   "item": "TE-Z04",
+   "summary": "Global Growth Insights 병원 물류 로봇 시장(중국어판, 2026-07-17 갱신): 2025년 25.6억 달러, 2026년 29.1억 달러, 2035년 92.8억 달러, CAGR 13.77%(2026~2035). 같은 페이지 Key Findings는 2024년 16억·2025년 18.5억·2034년 71.6억 달러·CAGR 16.22%로 서로 다름. 지역 북미 36%, 아태 34%, 유럽 20%, 기타 10%. 기업: MiR, Vecna, Aethon, ABB, OMRON, Fanuc, Savioke, ST Engineering, Midea, Whatech(점유율 상위 MiR·Vecna) (분야: 병원)",
+   "figure": "2.56 / 9.28 / 36 / 34",
+   "unit": "십억 달러(2025 / 2035) / %(북미 / 아태)",
+   "evidence_type": "추정",
+   "source_name": "Global Growth Insights '医院物流机器人市场'",
+   "source_type": "업계 보고서",
+   "url": "https://www.globalgrowthinsights.com/zh/market-reports/hospital-logistics-robots-market-105456",
+   "location": "시장 규모, Key Findings, 지역, 기업",
+   "source_date": "2026-07",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "한 페이지 안에서 두 조의 수치가 불일치"
+  },
+  {
+   "ref": "e31",
+   "item": "TE-Z04",
+   "summary": "GMI(Global Market Insights) 헬스케어 모바일 로봇 시장(한국어판, 2026-11): 2025년 17.5억 달러, 2026년 21억 달러, 2035년 74.6억 달러, CAGR 15.6%. 그중 병원 물류·배송 로봇은 2025년 7억 달러→2035년 29.2억 달러. 아태가 2025년 점유율 48.00%로 최대. 2025년 점유율 1위는 Swisslog Healthcare(KUKA) 6.66%, 상위 5개사(Swisslog, Medtronic, Keenon, Xenex, CYBERDYNE) 합산 19.23% (분야: 병원)",
+   "figure": "0.70 / 2.92 / 6.66 / 19.23",
+   "unit": "십억 달러(물류·배송 로봇 2025 / 2035) / %(Swisslog 점유율) / %(상위 5사)",
+   "evidence_type": "추정",
+   "source_name": "Global Market Insights '헬스케어 모바일 로봇 시장'",
+   "source_type": "업계 보고서",
+   "url": "https://www.gminsights.com/ko/industry-analysis/healthcare-mobile-robots-market",
+   "location": "제품 유형·지역·기업 점유율",
+   "source_date": "2026-11",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "소독·재활·수술 보조 로봇까지 포함한 범위"
+  },
+  {
+   "ref": "e32",
+   "item": "TE-Z04",
+   "summary": "브런치 '한국 약국 AI 로보틱스 산업 분석'(2026-10-12): 국내 약제 자동화 기업으로 제이브이엠(한미사이언스 계열, 로봇팔 조제 '메니스' 분당 최대 120포, 비전 검수 '비젠 이엑스' 분당 400포), 크레템(유팜 오토팩, 20여 개국 7,000대 이상 공급 주장), 메디노드(알약 분류 '필봇', 순천향대 천안병원 첫 납품), 메딜리티(필아이), 파마로보틱스(주사제 조제), 엑시온랩스, BD Rowa 국내 대리점 트리콤솔루션을 들고, 병원 사례로 부산대병원 주사약 자동분배시스템(조제 시간 12→9.5시간, 인력 16→5명), 고려대 안산병원 주사약 자동 불출 2대(월 196시간 절감)를 적음. 시장 규모 수치는 없음 (분야: 병원·약국)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "의견",
+   "source_name": "브런치(개인 분석 글)",
+   "source_type": "커뮤니티",
+   "url": "https://brunch.co.kr/@kid008/1642",
+   "location": "본문",
+   "source_date": "2026-10",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "2차 정리 글이라 각 수치의 원출처 확인 필요. 검색 요약은 제이브이엠 항목에 크레템 내용이 섞여 있다고 지적"
+  },
+  {
+   "ref": "e33",
+   "item": "TE-Z04",
+   "summary": "Mordor Intelligence 창고 자동화 시장(2026-10-23 갱신): 2026년 341.7억 달러, 2032년 762.2억 달러, CAGR 14.37%(2027~2032). 시설 규모별로 중형(5만~20만 sq ft)이 2026년 36.79%로 최대, 소형(5만 sq ft 미만)이 CAGR 15.5%로 가장 빠름. 하드웨어 54.9%, 모바일 로봇 41.66%, 소매·이커머스 28.29%, 의약·헬스케어 CAGR 15.1%로 최고. 주요 기업 Dematic, Daifuku, Swisslog, Jungheinrich, Intelligrated (분야: 물류창고 공통·소규모 창고)",
+   "figure": "34.17 / 76.22 / 36.79 / 15.5",
+   "unit": "십억 달러(2026 / 2032) / %(중형 시설 점유율) / %(소형 시설 CAGR)",
+   "evidence_type": "추정",
+   "source_name": "Mordor Intelligence 'Warehouse Automation Market'",
+   "source_type": "업계 보고서",
+   "url": "https://www.mordorintelligence.com/industry-reports/warehouse-automation-market",
+   "location": "세그먼트 분석",
+   "source_date": "2026-10",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "검색 요약에는 2025년 299.8억 달러·중형 36.78%(2025)·소형 CAGR 15.19%(2031까지)로 이전판 수치가 나옴"
+  },
+  {
+   "ref": "e34",
+   "item": "TE-Z04",
+   "summary": "MH&L(2026-06-30) 'Warehouse automation driving RaaS market': RaaS 시장 금액은 없고 Business Research Insights를 인용해 2025년 세계 산업용 로봇 430만 대 이상 가동, 대형 물류센터 78% 이상이 로봇 자동화 사용, 상위 10% 공급사가 상업 배치의 약 61%를 차지한다고 적음. 소형·중소 창고 비중 수치는 없음 (분야: 물류창고)",
+   "figure": "78 / 61",
+   "unit": "%(대형 DC 로봇 사용) / %(상위 10% 공급사의 배치 점유)",
+   "evidence_type": "추정",
+   "source_name": "Material Handling & Logistics(MH&L)",
+   "source_type": "언론",
+   "url": "https://www.mhlnews.com/warehousing/news/55387670/warehouse-automation-driving-raas-market",
+   "location": "본문",
+   "source_date": "2026-06",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "검색 요약의 Supply Chain Dive 기사(조사 응답 기업 64%가 RaaS·SaaS 사용, 2년 전 46%)는 미열람"
+  },
+  {
+   "ref": "e35",
+   "item": "TE-A01",
+   "summary": "LG 보도자료(2022-03-22): 코트야드 바이 메리어트 수원에 2단 서랍형 LG 클로이 서브봇(기존 3단 서랍형에 이어 개발, 최대 17kg, 와인을 세워 보관)을 공급, 로봇이 호텔 승강기를 타고 층간 이동해 룸서비스·프런트 주문 물품(와인, 음식, 타월 등)을 객실까지 비대면 배송, 한국승강기안전공단 승강기 안전성 인증을 받았다고 밝힘 (분야: 호텔)",
+   "figure": "17 / 2",
+   "unit": "kg(최대 적재) / 단(서랍)",
+   "evidence_type": "주장",
+   "source_name": "LG 보도자료",
+   "source_type": "기업 자료",
+   "url": "https://www.lg.co.kr/media/release/24580",
+   "location": "본문",
+   "source_date": "2022-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "현재 운영 여부 미확인"
+  },
+  {
+   "ref": "e36",
+   "item": "TE-A01",
+   "summary": "아시아경제(2026-03-16): 카카오모빌리티는 2024년 로보티즈와 업무협약 후 로봇 서비스 '브링(BRING)'을 신라스테이 서초, 반얀트리 클럽 앤 스파 서울 등 호텔에 상용 적용해 왔고, 일평균 로봇 가동률이 도입 초기 대비 약 8배 늘고 배송 성공률 100%, 한 호텔은 QR 주문과 결합해 룸서비스 매출이 약 3배 늘었다고 밝힘. 대수·승강기 연동 언급 없음 (분야: 호텔)",
+   "figure": "8 / 100 / 3",
+   "unit": "배(가동률) / %(배송 성공률) / 배(룸서비스 매출)",
+   "evidence_type": "주장",
+   "source_name": "아시아경제",
+   "source_type": "언론",
+   "url": "https://view.asiae.co.kr/article/2026031610244491183",
+   "location": "본문",
+   "source_date": "2026-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e37",
+   "item": "TE-A01",
+   "summary": "지디넷코리아(2026-05-06): KEENON이 강원 평창 복합 리조트 '호텔 어라운드'에 로봇 10대(청소 로봇 C40 3대, 레스토랑 로봇 T10 2대, 배송 로봇 W3 포함)를 도입했다고 보도. 검색 요약에는 렌털 운영으로 연간 약 1억 2,600만 원 절감 가능성이 제시됐다는 문구가 있었으나 열어 본 본문에서 해당 수치는 확인 못함 (분야: 호텔)",
+   "figure": "10",
+   "unit": "대(전체 로봇)",
+   "evidence_type": "주장",
+   "source_name": "지디넷코리아",
+   "source_type": "언론",
+   "url": "https://zdnet.co.kr/view/?no=20260506171024",
+   "location": "본문",
+   "source_date": "2026-05",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "W3 대수 미기재(나머지 5대로 추정 가능하나 본문 미기재). 절감액은 검색 요약만"
+  },
+  {
+   "ref": "e38",
+   "item": "TE-A01",
+   "summary": "한경비즈니스(2025-03-17): LG유플러스가 숙박시설 위탁운영사 HS오퍼레이션과 협력해 아늑호텔 인천구월점을 시작으로 연내 전 지점(전국 120여 개 호텔)에 실내 배송로봇을 공급할 계획이며, 로봇은 이동통신으로 연결돼 엘리베이터와 연동하고 객실 어메니티·룸서비스를 제공 (분야: 호텔)",
+   "figure": "120여",
+   "unit": "개(HS오퍼레이션 운영 호텔)",
+   "evidence_type": "주장",
+   "source_name": "한경비즈니스",
+   "source_type": "언론",
+   "url": "https://magazine.hankyung.com/business/article/202503179122b",
+   "location": "본문",
+   "source_date": "2025-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "같은 내용의 한국경제 기사(hankyung.com/article/202503179494g)는 기존 원자료에 있음. 도입 대수 미기재"
+  },
+  {
+   "ref": "e39",
+   "item": "TE-A01",
+   "summary": "디지털데일리(2026-08-29): 롯데호텔앤리조트는 롯데호텔 부산 등 일부 지점에서 딜리버리 로봇을 운영하며 리넨 정리·식기 운반 등 후방 업무 대체를 목표로 하고, 한화호텔앤드리조트는 LG전자와 협약해 전국 9개 사업장에서 배송·안내·퇴식 로봇을 운영. 포시즌스 호텔 서울은 배달 로봇을 도입하지 않았고 계획도 없으며, 조선호텔앤리조트는 가까운 시일 내 로봇·AI로 인력을 대체할 계획이 없다고 밝힘 (분야: 호텔)",
+   "figure": "9",
+   "unit": "개(한화호텔 운영 사업장)",
+   "evidence_type": "주장",
+   "source_name": "디지털데일리",
+   "source_type": "언론",
+   "url": "https://www.ddaily.co.kr/page/view/2026082811163136258",
+   "location": "본문",
+   "source_date": "2026-08",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "대수 미기재"
+  },
+  {
+   "ref": "e40",
+   "item": "TE-C06",
+   "summary": "이관용 외(2022, 「지적과 국토정보」 52(2)) 로봇 친화형 건축물 인증 지표 논문 본문: 이동형 로봇 규격을 국내 다수 제품에 맞춰 높이 120cm·폭 60cm 이내로 가정. 통로 기울기는 휠체어 이용자 기준으로 평가, 로봇이 능동 통과할 수 있는 출입문은 센서·출입문 단차·유효폭·전후면 유효거리를 무장벽(BF) 인증 기준에 준해 평가, 교차통행 통로 유효폭은 건물 전체 통로 중 가장 좁은 부분을 측정, 바닥 마감·위험지역 안내도 평가 항목. 업무용 건축물 대상 23개 항목 (분야: 업무용 건축물)",
+   "figure": "120 / 60 / 23",
+   "unit": "cm(가정 로봇 높이) / cm(폭) / 개(평가 항목)",
+   "evidence_type": "사실",
+   "source_name": "지적과 국토정보 52(2) '로봇 친화형 건축물 인증 지표 개발'",
+   "source_type": "학술",
+   "url": "https://koreascience.or.kr/article/JAKO202205443245152.pdf",
+   "location": "3.1.4 평가 기준 관련 가정, 4.3.1 2) 로봇 통행 지원시설, 4) 확장성을 위한 설비",
+   "source_date": "2022-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "같은 논문의 초록 페이지는 C4:e54. 수치 기준(mm)은 BF 기준을 준용한다고만 적고 별도 수치 없음"
+  },
+  {
+   "ref": "e41",
+   "item": "TE-C07",
+   "summary": "같은 논문(2022)의 건축·로봇 운영 시스템 및 네트워크 항목: 로봇 통행 공간 대비 무선통신 적용 공간 범위로 연결 지속성을 평가하며 5G·Wi-Fi 6·무선 AP 적용 여부가 기준, 시설물 관리용 로봇-환경 폐쇄망, e고속 정보통신 건물 인증 예비인증 수준의 고속 통신망, 로봇과 상호작용 가능한 엘리베이터 시스템, 사각지대 탐지 센서, 출입 보안·비상시 로봇 통제(대기 장소·매뉴얼)를 평가 (분야: 업무용 건축물)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "지적과 국토정보 52(2) '로봇 친화형 건축물 인증 지표 개발'",
+   "source_type": "학술",
+   "url": "https://koreascience.or.kr/article/JAKO202205443245152.pdf",
+   "location": "4.3.2 건축·로봇 운영 시스템 및 네트워크의 적절성",
+   "source_date": "2022-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "같은 URL, 다른 위치(e40)"
+  },
+  {
+   "ref": "e42",
+   "item": "TE-C06",
+   "summary": "정민승 외(2023, 「지적과 국토정보」 53(1)) 아파트 단지 로봇 친화형 환경 인증 모델: 40여 개 기업 자료를 조사해 실내 공용공간 표준 로봇 규격을 높이 1,350mm·폭 550mm·너비 600mm, 실외는 높이 1,550mm·폭 900mm·너비 1,500mm로 설정. 28개 항목(공통 17, 아파트 11) 총 176점, 배점 상위는 무선연결 지원범위 18점, 실내 유효폭 17점, 건물 진출입로 16점, 개별 세대 택배배송 지원 시설도 평가. 등급은 필수 15개 항목 충족 전제 (분야: 아파트)",
+   "figure": "1,350×550×600 / 1,550×900×1,500 / 176",
+   "unit": "mm(실내 표준 로봇 규격) / mm(실외) / 점(총점)",
+   "evidence_type": "사실",
+   "source_name": "지적과 국토정보 53(1) '아파트 단지의 로봇 친화형 환경 인증 모델 개발'",
+   "source_type": "학술",
+   "url": "https://koreascience.kr/article/JAKO202321351785716.pdf",
+   "location": "2.3 표준 서비스·로봇 규격, 4.3 인증 모델 배점",
+   "source_date": "2023-06",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "초록 페이지는 C4:e55. 통로 폭 mm 기준값 자체는 본문 확인 범위에서 미기재"
+  },
+  {
+   "ref": "e43",
+   "item": "TE-M02",
+   "summary": "LOGISTICS TODAY(2026-02-17): 병원 대상 물류 일원관리(SPD) 사업자 에프에스유니매니지먼트(FSM)가 미쓰이부동산 로지스틱스파크 후나바시III 5층 'SHIP 그랜베이스 도쿄'에 RENATUS ROBOTICS의 통합형 자동창고 'RENATUS'를 도입해 2026-02 본가동. 셔틀 46대, 승강기 7기, 피킹 스테이션 12곳, 입고 스테이션 2곳, 설치 면적 700평, 유효 보 아래 높이 5.5m, 최대 1만5,633 버킷(63L 컨테이너), 최대 6만 SKU. 1스테이션 1인이 4주문을 동시에 합포장하는 방식이며 병원 안에 분산돼 있던 피킹 작업을 집약한다고 설명 (분야: 병원 SPD·의료재료 물류센터)",
+   "figure": "46 / 12 / 700 / 15,633 / 60,000",
+   "unit": "대(셔틀) / 곳(피킹 스테이션) / 평 / 버킷 / SKU",
+   "evidence_type": "주장",
+   "source_name": "LOGISTICS TODAY",
+   "source_type": "언론",
+   "url": "https://www.logi-today.com/913093",
+   "location": "본문",
+   "source_date": "2026-02",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "병원 건물 안이 아니라 병원 외부 SPD 거점"
+  },
+  {
+   "ref": "e44",
+   "item": "TE-M02",
+   "summary": "ASCII(2026-02-17): 같은 FSM 'SHIP 그랜베이스 도쿄' RENATUS 도입 기사에서 방화셔터를 걸쳐 유효 보 아래 5.5m까지 보관, 비상시 선반 안으로 들어가 점검·복구할 수 있는 상설 중2층, 피킹 로봇을 활용한 24시간 피킹 스테이션 설치·실증 계획을 적음. 대상 병원 수는 미기재 (분야: 병원 SPD·의료재료 물류센터)",
+   "figure": "5.5 / 24",
+   "unit": "m(보관 높이) / 시간(피킹 로봇 스테이션 운영 목표)",
+   "evidence_type": "주장",
+   "source_name": "ASCII.jp",
+   "source_type": "언론",
+   "url": "https://ascii.jp/elem/000/004/374/4374267/",
+   "location": "본문",
+   "source_date": "2026-02",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "같은 사안의 다른 기사(e43)"
+  },
+  {
+   "ref": "e45",
+   "item": "TE-M02",
+   "summary": "쓰촨대학 화시병원(华西医院) 설비물자부 帅红·班超, 「中国医疗设备」 2024년 39(5):121-126 '智能无人化仓储系统在医院临床二级库房的应用': AI·비전·중량 센서·생체 인식을 쓴 2차 창고(병동·임상 부서 창고) 저가 소모품 무인 보관 시스템을 적용해 재고조사 시간 단축, 재고 정확도·직원 만족도 향상(P<0.05)을 보고. 초록에 구체 수치 없음 (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "中国医疗设备 2024-05 (NAPSTIC 수록)",
+   "source_type": "학술",
+   "url": "https://search.napstic.cn/literature/periodical/010ylsbxx202405020",
+   "location": "초록",
+   "source_date": "2024-05",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "랙 이송 GTP·큐브형이 아닌 무인 스마트 보관(캐비닛·센서형)"
+  },
+  {
+   "ref": "e46",
+   "item": "TE-M02",
+   "summary": "장쑤성종양병원 의학장비부 周丽 외, 「现代医院管理」 2025-02 23(1):105-108 '医疗机构医用耗材智慧二级库管理项目创新与应用': 제3자 SPD 개념을 빌려 병동에 일반 소모품 스마트 캐비닛을 두고 HIS 등과 연동. 한 병동 재고량 3,870.25±526.59개→1,980.13±591.34개, 점유 자금 38,919.59±4,676.29위안→15,174.57±4,261.20위안(2022 vs 2023년 1~8월). 비용표: 하드웨어 156,000→910,000위안, 소프트웨어 0→90,000, 유지보수 12,000→80,000, 인건비 2,340,000→588,000, 합계 2,508,000→1,668,000위안. 문제로 연휴 기간 장기 비축 불가(1~3회 추가 보충), 외과·전문 병동은 품목이 많고 부피가 커 칸이 부족해 하루 2~3회 보충 필요를 적음 (분야: 병원)",
+   "figure": "3,870→1,980 / 2,508,000→1,668,000",
+   "unit": "개(병동 재고량) / 위안(도입 전후 비용 합계)",
+   "evidence_type": "사실",
+   "source_name": "现代医院管理 2025-02 (高等教育出版社 cjournal)",
+   "source_type": "학술",
+   "url": "https://cjournal.hep.com.cn/1672-4232/CN/PDF/1160128759056752692",
+   "location": "표2, 표3, 4.1~4.2",
+   "source_date": "2025-02",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "랙 이송 GTP가 아닌 스마트 캐비닛형 2차 창고"
+  }
+ ],
+ "not_found": [
+  {
+   "item": "TE-C03",
+   "queries": [
+    "로봇 엘리베이터 연동 현대엘리베이터 배송로봇 아파트 설치 비용",
+    "エレベーター ロボット連携 サービス 三菱電機 OR 日立 OR フジテック 導入 費用 マンション オフィス",
+    "机器人乘梯 梯控模块 改造费用 酒店 医院 电梯物联网 方案 价格"
+   ],
+   "note": "승강기 연동 비용 금액(국내 아파트·호텔·병원, 일본, 중국) 미발견. 일본 보고서는 비용 구성만, 중국 견적은 항목만 공개. 미쓰비시전기 페이지는 사례·방식 세부 없음, 히타치 자료는 검색에 나오지 않음"
+  },
+  {
+   "item": "TE-C05",
+   "queries": [
+    "Wi-Fi design guide autonomous mobile robots roaming 802.11r AMR AGV warehouse hospital robot network requirements",
+    "이음5G 병원 특화망 로봇 자율주행 물류 도입 사례"
+   ],
+   "note": "병원 쪽 일부 미발견: 병원 와이파이의 로봇용 설계(로밍·음영·AP 기준) 자료 미발견(병원 쪽은 이음5G 사례만). 병원 밖 쪽 와이파이 설계는 업체 기고만 확인(독립 기관 자료 미발견)"
+  },
+  {
+   "item": "TE-A12",
+   "queries": [
+    "병원 물품운반카트 전동운반카트 가격 조달 나라장터 의료용 카트",
+    "롤테이너 가격 물류 운반대차 전동대차 호텔 하우스키핑 카트 가격"
+   ],
+   "note": "나라장터 조달 단가, 국내 병원·호텔용 전동 운반카트 가격 미발견. 호텔 하우스키핑 카트 가격은 검색 요약에만 나오고 상품 페이지에서 확인 못함(판매 종료). G마켓·다나와 상품 페이지 403"
+  },
+  {
+   "item": "TE-Z04",
+   "queries": [
+    "병원 물류 자동화 시장 국내 기업 에어슈터 기송관 약제 자동화 제이브이엠 병원 물류로봇 시장 규모",
+    "医院物流 自动化 市场规模 气动物流 轨道物流 箱式 AGV 主要企业 竞争格局 2025",
+    "small and medium-sized warehouses automation market size SMB warehouse robotics RaaS adoption share report"
+   ],
+   "note": "국내 병원 물류 자동화 시장 규모와 국내 기송관 공급사 미발견. 중국 궤도·박스형 물류 세그먼트별 규모와 중국 업체 점유율 미발견. 소규모(SMB) 창고 전용 시장 규모 보고서 미발견(시설 규모 세그먼트만 확인)"
+  },
+  {
+   "item": "TE-A01",
+   "queries": [
+    "호텔 객실 배송로봇 도입 사례 오피스 사내 배송로봇 공장 부품 배송 서랍형 로봇 운영 중단"
+   ],
+   "note": "병원 밖 쪽 일부 미발견: 공장 내부 배송(서랍형·칸형 배송 로봇) 사례와 사내 오피스 배송 로봇의 운영 중단 사례 미발견. 호텔 쪽은 확인. KT 호텔 배송로봇 서비스 정리 건은 검색 요약에만 나오고 원문 URL 미확인"
+  },
+  {
+   "item": "TE-C01",
+   "queries": [
+    "로봇친화형 건축물 인증 평가 기준 문턱 높이 복도 폭 자동문 연동 출입게이트 아파트 오피스 배송로봇"
+   ],
+   "note": "병원 밖 쪽 일부 미발견: 오피스·아파트 공동현관 자동문의 로봇 연동 구체 사례(대수·비용)는 미발견. 예산상 별도 검색 1회만 실행"
+  },
+  {
+   "item": "TE-C02",
+   "queries": [
+    "로봇친화형 건축물 인증 평가 기준 문턱 높이 복도 폭 자동문 연동 출입게이트 아파트 오피스 배송로봇",
+    "机器人乘梯 梯控模块 改造费用 酒店 医院 电梯物联网 方案 价格"
+   ],
+   "note": "병원 밖 쪽 자동문·게이트 연동 비용 금액 미발견(중국 견적은 항목만)"
+  },
+  {
+   "item": "TE-C06",
+   "queries": [
+    "로봇친화형 건축물 인증 평가 기준 문턱 높이 복도 폭 자동문 연동 출입게이트 아파트 오피스 배송로봇"
+   ],
+   "note": "국내 로봇친화형 건축물 인증의 문턱·통로 폭 mm 기준값은 논문 본문에서도 미발견(BF 기준 준용, 측정 방식만). 인증 지표 원문(스마트도시협회)은 미열람"
+  },
+  {
+   "item": "TE-C07",
+   "queries": [
+    "로봇친화형 건축물 인증 평가 기준 문턱 높이 복도 폭 자동문 연동 출입게이트 아파트 오피스 배송로봇"
+   ],
+   "note": "국내 로봇 제조사의 설치 가이드(병원·병원 밖 모두) 미발견. 예산상 별도 검색 미실행분 있음(예산 소진으로 미실행: 국내 배송로봇 설치 가이드 전용 검색)"
+  },
+  {
+   "item": "TE-M01",
+   "queries": [
+    "병원 자동화창고 도입 약제부 중앙공급실 로봇 피킹 큐브형 자동창고 오토스토어 병원 물류센터",
+    "病院 院内 自動倉庫 ロボットストレージ 棚搬送ロボット SPDセンター 院内倉庫 導入事例 診療材料",
+    "医院 院内 耗材中心库 智能仓储 货到人 料箱机器人 自动化立体库 落地案例 医院物流"
+   ],
+   "note": "병원 쪽 미발견: 병원 건물 안 랙 이송 GTP·큐브형 자동창고 사례는 한국어·일본어·중국어 모두 미발견. 일본은 병원 외부 SPD 거점(RENATUS), 중국은 병동 2차 창고 스마트 캐비닛형만 확인. 국내는 의약품 유통(지오영, 기존 자료)만"
+  },
+  {
+   "item": "TE-M02",
+   "queries": [
+    "병원 자동화창고 도입 약제부 중앙공급실 로봇 피킹 큐브형 자동창고 오토스토어 병원 물류센터",
+    "病院 院内 自動倉庫 ロボットストレージ 棚搬送ロボット SPDセンター 院内倉庫 導入事例 診療材料",
+    "医院 院内 耗材中心库 智能仓储 货到人 料箱机器人 自动化立体库 落地案例 医院物流"
+   ],
+   "note": "TE-M01과 같음. 병원 건물 안 GTP·큐브형 사례 미발견"
+  }
+ ],
+ "tech_cards": [
+  {
+   "item": "TE-C03",
+   "기능": "배송·청소·안내 로봇이 사람 없이 승강기를 호출하고 목적층을 등록해 탑승·하차하도록 승강기와 정보를 주고받는 연동",
+   "작동 원리": "세 갈래로 분류(e6): ①클라우드 API 방식(로봇 클라우드↔승강기 제조사 클라우드, RFA 규격·API; 현대엘리베이터 오픈 API e1, Otis Integrated Dispatch e4·C4:e44, KONE API C4:e45·e46, 후지테크 클라우드 e9, 미쓰비시전기 Ville-feuille e5) ②제어반 방식(게이트웨이를 제어반 접점·IF에 연결, 일본 제조사 제어반은 외부 IF가 없어 개조 필요, 해외 제조사는 RS422·LAN IF가 있는 경우, e6) ③조작 버튼 방식(카 위 EV 어댑터가 각층·열림 버튼에 무전압 접점으로 연결해 사람과 같은 조작, AIM EV-ADP e6; 중국 多奥 엘리베이터 제어 보드도 버튼 병렬 무전압 접점, PLC·안전회로 비접속, U형 센서로 착상·문 상태 감지 e10). 플랫폼 경유: 로봇→IoT 플랫폼→승강기 호출(현대무벡스, e2). 국내 무선통신장치 방식(LG, D2:e33)과 관련 고시(D2:e27~e29)",
+   "대표 제품·공급사": "승강기 측: 현대엘리베이터(e1, C8:e34), 오티스(e3, e4, C4:e44), KONE(C4:e45, C4:e46), TK엘리베이터(B3:e21), 미쓰비시전기(e5), 후지테크(e9), 히타치빌딩시스템(D2:e24). 제3자 연동: AIM Technologies(e6~e8), Octa Robotics LCI(D2:e25), 深圳多奥(e10, e11, D2:e26), 현대무벡스(e2), 빅웨이브로보틱스 솔링크(C4:e39)",
+   "용량·처리량": "현대엘리베이터 연동 로봇 40여 대(2025-03, e1)→50대 이상·20여 곳(2026-04, C8:e34), 60여 개 로봇 제조사 계정(e1). Hotel Keihan 바쁜 밤 최대 60건(e4). 더 사우전드 교토 하루 40~50회(e7). Otis OID는 1990년대 이후 대부분 상업용 승강기와 호환, 로봇 1대가 승강기 2대 이상 동시 연동(e3, e4)",
+   "크기·설치 조건": "현대엘리베이터: 설치된 현장이면 추가 장비 없이 이틀(e1). 조작 버튼 방식: 반나절, 클라우드 API·제어반 방식: 수개월(e6). 多奥: 카 위~약전 샤프트 차폐 RS485(800m 이하) 또는 5.8G 무선 브리지, 다중 승강기는 PoE 스위치·4G/유선 백업(e10), 배선은 해당 층 약전 샤프트까지 50m 이내, 발주처가 로컬 서버 1대·IT 네트워크·관리사무소·유지보수사 협조 제공(e11)",
+   "다룰 수 있는 품목": "",
+   "적용 사례": "[병원] 용인세브란스병원 로봇 11대 현대엘리베이터 연동(C8:e34), 고대구로병원 TKE 통신 모듈(B3:e21), 이원의료재단 LG(B3:e31), 한림대성심 나르미(B3:e32), 미쓰비시전기 대상 시설에 병원 포함(e5), 중국 다오 장면표의 병원 AMR 약품 배송(높은 우선순위·소방 양보, e10) / [호텔·숙박] Hotel Keihan Universal Tower(오사카, Otis+AIM, 2022-12 계약, e4), 더 사우전드 교토(2022-10~, 조작 버튼 방식, e7), 료칸 스이메이칸(청소 로봇, e7), Sudima Hotels(KONE, C4:e45), 코트야드 바이 메리어트 수원(LG, e35) / [사무실·상업] 현대엘리베이터 충주 본사 카페 배달(2025-03~, e1), 후지테크 JR메구로MARC빌딩 실증·본사 도입·센다이트러스트타워 다중 승강기 환승 실증·상업시설 유메가오카 소라토스(e9), 서울 H애비뉴·건국대 서울캠퍼스(현대무벡스, e2) / [주거] 광교 앨리웨이 아이파크(e2), 아파트 분양 현장 기술제휴(e1) / [공장] 다오 장면표의 공장 AGV(야간 전용 승강기, e10)",
+   "연동 방식": "클라우드 오픈 API(현대 e1), 암호화 API·그룹 단위(Otis e3, e4), RFA 'B 0001 로봇·엘리베이터 연계' 규격(D2:e21~e23)과 Otis OID 호환(e4), 버튼 무전압 접점(e6, e10), SDK MQTT·HTTP·Modbus·TCP·로컬/클라우드(e10), 이동통신 연결(LG유플러스 호텔 로봇, e38)",
+   "안전·인증": "국내: 행정안전부 고시 별표 22 14.11 로봇 탑승용 엘리베이터 무선통신장치, 로봇은 KS B 7317 적합·공인기관 안전성 평가(D2:e27~e29), KS B 7317 2025-05 개정(D4:e7), LG 승강기 검사특례(D2:e33), 한국승강기안전공단 안전성 인증(호텔 서브봇, e35). 해외: 싱가포르 SS 713:2025(D2:e15), 일본 RRI·RFA 규격(D2:e21~e23). 조작 버튼 방식 호텔은 3개월 정기점검·연 1회 법정검사 합격(e7). 소방 접점이 닫히면 연동 정지(e10), Otis API는 비상·화재 운전 상태 전달(C4:e44)",
+   "위생": "중국 다오 장면표는 병원 AMR 약품 배송에 '청결 보호'를 별도 요구로 표기(e10)",
+   "유지보수": "EV 어댑터 보수사와 승강기 본체 보수사가 다를 때 책임 분계점·역할 분담이 미정리(e8). Hotel Keihan은 구독형 계약(e4)",
+   "가격": "국내 승강기 대당 연동비 1천만 원(업계 주장, B3:e43), 해외 승강기 뱅크당 15,000~30,000달러(제3자 추정, B3:e4). 일본 보고서는 금액 없이 비용 구성만 제시: 클라우드 API=제어반 옵션 추가+설치비·이용료, 제어반=개조비+설치비·이용료, 조작 버튼=설치비·이용료(e6), 스이메이칸 3년 투자회수 시뮬레이션(e7). 중국 다오 견적은 항목만 공개(카 내 COP·카 위 제어, 승강장 DOP, 무선 브리지, 스위치, 배선, 2인 인건비; 토목·네트워크 백본·인허가 제외, e11). 현대·오티스·후지테크·미쓰비시 기사·페이지에는 비용 없음(e1, e3, e5, e9)",
+   "리드타임": "이틀(현대, e1), 반나절(조작 버튼 방식)~수개월(클라우드 API·제어반 방식)(e6)",
+   "알려진 문제": "일본 제조사 제어반 외부 IF 부재로 개조 시간·비용 증가(e6). 조작 버튼 방식은 카 호출이라 반대 방향 카에 탈 수 있음, 정전 시 미동작(e8). 승강기 혼잡 시 실패(B3:e21). 버튼이 터치식이면 별도 전환 방안 필요, 승강기 버전별 전원 전압 확인 필요, 착상 상실 이상 콜백(e10). 비용 공개 자료가 드묾",
+   "evidence_refs": [
+    "e1",
+    "e2",
+    "e3",
+    "e4",
+    "e5",
+    "e6",
+    "e7",
+    "e8",
+    "e9",
+    "e10",
+    "e11",
+    "e35",
+    "e38",
+    "C8:e34",
+    "C4:e39",
+    "C4:e44",
+    "C4:e45",
+    "C4:e46",
+    "B3:e4",
+    "B3:e21",
+    "B3:e31",
+    "B3:e32",
+    "B3:e43",
+    "D2:e15",
+    "D2:e21",
+    "D2:e22",
+    "D2:e23",
+    "D2:e24",
+    "D2:e25",
+    "D2:e26",
+    "D2:e27",
+    "D2:e28",
+    "D2:e29",
+    "D2:e33",
+    "D4:e7"
+   ]
+  },
+  {
+   "item": "TE-C05",
+   "기능": "로봇·AMR·장비가 플릿 서버·관제·건물 설비(승강기·자동문)와 끊김 없이 통신하도록 하는 무선망(와이파이, 사설 5G)",
+   "작동 원리": "와이파이: 로봇이 AP 사이를 이동하며 로밍. 기존 끊고 다시 붙는 방식은 1분 이상 끊길 수 있고, 802.11r 빠른 로밍은 50ms 미만이지만 무선랜 컨트롤러가 필요(e18), 로봇 쪽 무선 칩이 별도 스캔 코어로 주변 AP를 감시해 로밍 시간을 줄이는 방식(e17), 로봇마다 산업용 라우터를 다는 래피드 로밍(150ms 미만, e18). 사설 5G(이음5G): 이동통신사가 아닌 기업·기관이 직접 주파수를 할당받아 건물·공장에 기지국을 구축(e13, e16), 기지국 간 핸드오프",
+   "대표 제품·공급사": "이음5G 구축: KT(병원, e12), LG CNS(e13), CJ올리브네트웍스·에릭슨 EP5G(e14), LG전자(100번째 도입 기업, e16). 무선 장비: Synaptics(로봇용 Wi-Fi 7 칩, e17), Antaira(래피드 로밍 라우터, e18)",
+   "용량·처리량": "이음5G 커버리지 실내 안테나당 60~100m, 실외 250~300m(e13). CJ대한통운: 와이파이 AP 300대→소형 기지국 22개(e14). 건설 현장 비교: 와이파이 AP 약 100대(78% 커버) vs 5G 장비 약 20대(99%)(e15). 로밍 목표: 지연 80ms 미만·20Mbps·패킷 손실 2% 미만(e17). 창고 로봇은 한 교대에 수십~수백 번 로밍(e17)",
+   "크기·설치 조건": "신호 기준: 주행 경로 전체 -65dBm 이상(C4:e61), -67dBm 경계·셀 중첩 15~20%(C4:e62). 로봇친화 건축물 인증은 로봇 통행 공간 대비 무선통신(5G·Wi-Fi 6·AP) 적용 공간 범위를 평가(e41), 아파트 인증에서 무선연결 지원범위가 최고 배점 18점(e42). 병원 내 기지국 26개(분당서울대, e12)",
+   "다룰 수 있는 품목": "",
+   "적용 사례": "[병원] 분당서울대병원 이음5G(기지국 26개) 위 자동이송 로봇 6대·자동주행 휠체어(2023, e12), 한림대성심 'AI·5G 기반 서비스로봇 융합모델 실증'(D7:e48), 상하이 루이진병원 IPv6+5G 의료 전용망 운반 로봇(E7:e35) / [이커머스 풀필먼트] CJ대한통운 이천 2풀필먼트센터 5G 특화망(2023-05, AGV·AMR, e14) / [제조] LG전자 AMR 와이파이 vs 5G 8주 테스트(e15), LG CNS 부품기업 무인운송로봇 PoC(e13), 얀마아그리 5G 반송(E1:e51) / [물류창고] 와이파이 로밍 설계 기고(e17, e18) / [공통] 이음5G 100개 현장 돌파(2025-12, e16)",
+   "연동 방식": "",
+   "안전·인증": "이음5G는 기간통신사업자 등록·주파수 할당 필요(LG CNS 2022-03 선정, e13; 2023-02 기준 9곳)",
+   "위생": "",
+   "유지보수": "",
+   "가격": "5G 특화망 도입으로 설비투자 15% 절감·에릭슨 EP5G 초기 투자비가 유선 방식보다 약 15% 낮다는 분석(회사 주장, e14). 상용망 사용 시 로봇 1대 월 약 2TB, 통신비 월 1천만~2천만 원 가정(e15, 가정). 802.11r용 무선랜 컨트롤러는 상당한 추가 투자(e18). Locus RaaS는 사이트 Wi-Fi 설계를 서비스에 포함(E6:e12). 이음5G 구축비 금액은 확인 못함(e16은 지원 사실만)",
+   "리드타임": "",
+   "알려진 문제": "와이파이 음영·끊김 반복(물류창고, e14), 냉동고·금속 선반·엘리베이터 로비 음영(C4:e61), 와이파이 AMR 끊김 약 1,000회·위치 상실 6,356초 vs 5G 1회·1초(8주, 대수 상이, e15), 기존 시설은 802.11r 미지원이 많음(e18). 병원 와이파이의 로봇용 설계 자료는 이번에 미발견",
+   "evidence_refs": [
+    "e12",
+    "e13",
+    "e14",
+    "e15",
+    "e16",
+    "e17",
+    "e18",
+    "e41",
+    "e42",
+    "C4:e61",
+    "C4:e62",
+    "D7:e48",
+    "E7:e35",
+    "E1:e51",
+    "E6:e12"
+   ]
+  },
+  {
+   "item": "TE-A12",
+   "기능": "사람이 밀거나 전동 보조(견인기·터그)로 물품·카트를 옮기는 수동 운반 장비: 병원 드레싱카·서랍형 카트, 롤테이너, 전동 핸드트럭, 전동 터그",
+   "작동 원리": "수동 카트는 캐스터 바퀴로 사람이 밀어 이동. 전동 터그는 배터리 구동 견인 장치에 기존 카트를 히치(클램프형·핀형)로 연결해 끌거나 밀며, TUG15처럼 여러 카트를 한 번에 끄는 형태도 있음(e22, e23, e24)",
+   "대표 제품·공급사": "국내 수동: 대경전자 PVC 다용도 드레싱카 2004G(e20), 서랍형 카트 2004B(e19), 삼성금형 접이식 롤테이너(e21). 해외 전동: Mobile Industries TUG15(e22), Vestil E-TUG-10/20, Magliner 전동 핸드트럭·듀어 카트, Lakeside PlusPower 전동 터그·전동 3단 카트(e23), MasterMover SM100+(e24)",
+   "용량·처리량": "TUG15 1,500lb(e22), Vestil E-TUG-20 2,000lb·E-TUG-10 1,000lb, Magliner 1,000~1,100lb(e23), MasterMover 최대 1,200kg(e24). 병원 트롤리 하중·지상고 예: 급식 트롤리 최대 200kg, 만재 린넨 트롤리 최대 300kg(창이종합병원 조사, E2:e11)",
+   "크기·설치 조건": "서랍형 카트 2004B 905×530×870mm(e19). 롤테이너는 일반·2문형·4문형 소형/대형(e21)",
+   "다룰 수 있는 품목": "의료장비·식사·폐기물·린넨(e24), 드레싱·처치 물품(e19, e20), 박스·토트(롤테이너, e21)",
+   "적용 사례": "[병원] 영국 RJAH 정형외과병원 MasterMover 2대(e24), 병원용 드레싱카·서랍 카트 온라인 판매(e19, e20) / [호텔·외식] 외식·호텔 기자재몰의 전동 터그·카트 목록(e23), TUG15 대상 업종에 hospitality·food service 포함(e22) / [물류·유통] 롤테이너(e21)",
+   "연동 방식": "",
+   "안전·인증": "TUG15는 무거운 카트를 반복해 밀고 끄는 데서 생기는 부상을 줄이도록 설계했다고 표기(e22). RJAH는 2인 작업을 1인으로(e24)",
+   "위생": "",
+   "유지보수": "Vestil 3,000lb 견인기 1년 제한 보증(검색 요약, 원문 403)",
+   "가격": "국내 수동 병원 카트: 서랍형 2004B 199,730원(e19), 드레싱카 2004G 최저가 282,270원(e20), 같은 검색 요약의 드레싱카 79,200~189,000원·병원 카트 291,700원~(e20 메모). 롤테이너 249,000~372,000원(e21). 해외 전동: Vestil E-TUG 3,269~3,639달러, Magliner 4,849~9,579달러, Lakeside 정가 5,225~6,035.50달러, 히치 212.50~500달러(e23), TUG15 10,931.10달러(e22), 호주 전동 터그 5,000~20,000(평균 12,500)AUD(검색 요약, e25)",
+   "리드타임": "",
+   "알려진 문제": "국내 병원용 전동 운반카트 가격·나라장터 조달 단가는 이번 검색에서 미확인. 국내 쇼핑몰 상품 페이지 다수가 자동 접근 차단(403)",
+   "evidence_refs": [
+    "e19",
+    "e20",
+    "e21",
+    "e22",
+    "e23",
+    "e24",
+    "e25",
+    "E2:e11"
+   ]
+  },
+  {
+   "item": "TE-Z04",
+   "기능": "병원 물류 자동화(운반·보관·약품 관리) 시장과 소규모 창고 자동화 시장의 구성(세그먼트, 규모 추정, 주요 기업)을 서술",
+   "작동 원리": "보고서별 범위 정의가 다름: 병원 물류 로봇만(고정형 약국 자동화·기송관 제외, e26), 병원 물류 자동 전송 시스템(기송관+AMR+전동 궤도 차량+기타, e27), 기송관 단독(e28), AGV·모바일 로봇(e29, e30), 헬스케어 모바일 로봇 전체(소독·재활·수술 보조 포함, e31)",
+   "대표 제품·공급사": "병원 로봇: Aethon, Swisslog Healthcare, Panasonic, Diligent, Relay, Pudu, Keenon, OMRON, MiR, Zebra, ABB, LG전자, Murata, TMiRob, Techmetics, Oppent, Milvus, Blue Ocean(e26), Vecna·Fanuc·Savioke·ST Engineering·Midea·Whatech(e30), Teradyne(e29). 기송관·궤도: Swisslog(TransLogic), Aerocom, Pevco, Telelift, Sumetzberger, Air-Log, Eagle Pneumatic, Adanac, JBT(e27), HÖRTIG, KURO, PTS tec, Lamson Concepts, Kelly Systems, Quirepace, Pilotsmith, Beijing Sunway Hero, Sitratec, Xiamen Saimo, ESSENIOT(e28). 국내 약제 자동화: 제이브이엠, 크레템, 메디노드, 메딜리티, 파마로보틱스, 엑시온랩스, BD Rowa 대리점 트리콤솔루션(e32). 창고 자동화: Dematic, Daifuku, Swisslog, Jungheinrich, Intelligrated(e33)",
+   "용량·처리량": "규모 추정(기관별): 병원 물류 로봇 2025년 8.2억 달러→2036년 59억(CAGR 19.7%, e26), 2025년 25.6억→2035년 92.8억(CAGR 13.77%, 같은 페이지 다른 조 18.5억, e30), 병원 물류·배송 로봇 2025년 7억→2035년 29.2억(e31). 전송 시스템 2025년 32.15억→2032년 59.23억(CAGR 9.12%), 기송관 44.56%·AMR 30.27%·궤도 16.14%·기타 9.03%, 검체·약품 운송 50.27%(e27). 기송관 2025년 10.5억→2034년 17.8억(CAGR 5.8%), 상위 5개사 45% 이상(e28). Swisslog 헬스케어 모바일 로봇 점유율 6.66%, 상위 5개사 19.23%(e31). 지역: 북미 36%·아태 34%(e30), 아태 48%(e31). 소규모 창고: 창고 자동화 2026년 341.7억 달러, 중형(5만~20만 sq ft) 36.79%, 소형(5만 sq ft 미만) CAGR 15.5%, 의약·헬스케어 최종 사용자 CAGR 15.1%(e33). 상위 10% 공급사가 상업 배치의 약 61%(e34)",
+   "크기·설치 조건": "",
+   "다룰 수 있는 품목": "약품, 검체, 멸균 기구, 린넨, 폐기물, 식사, 물품(e26, e29)",
+   "적용 사례": "[병원] 500병상 초과 대형병원 약 68%가 기송관 설치·응급 검체 80% 이상 기송관 운반(보고서 주장, e28), 국내 부산대병원 주사약 자동분배·고려대 안산병원 주사약 자동 불출 2대(e32) / [소규모 창고·풀필먼트] 소형 시설 세그먼트가 가장 빠른 성장(e33), 대형 DC 78% 이상 로봇 자동화(e34)",
+   "연동 방식": "",
+   "안전·인증": "",
+   "위생": "",
+   "유지보수": "",
+   "가격": "",
+   "리드타임": "",
+   "알려진 문제": "같은 '병원 물류 로봇' 시장도 기관별로 2025년 7억~25.6억 달러로 3배 이상 차이(e26, e30, e31), 한 페이지 안 수치 불일치(e30), 복리 계산 불일치(e28). 국내 병원 물류 자동화 시장 규모와 국내 기송관 공급사는 이번 검색에서 미확인. 소규모 창고(SMB) 전용 시장 규모 보고서 미발견",
+   "evidence_refs": [
+    "e26",
+    "e27",
+    "e28",
+    "e29",
+    "e30",
+    "e31",
+    "e32",
+    "e33",
+    "e34"
+   ]
+  },
+  {
+   "item": "TE-A01",
+   "기능": "병원 내 약품·검체·물품·서류를 잠금 칸(서랍·캐비닛)에 싣고 자율주행으로 지정 장소에 배송, 승강기를 이용해 층간 이동 / 호텔에서는 같은 서랍형·칸형 배송 로봇이 객실 어메니티·룸서비스(와인, 음식, 타월)를 승강기로 층간 배송(e35, e38), 사무실에서는 카페→층별 사무실 배달(e1)",
+   "작동 원리": "자율주행(라이다 등 센서 기반 지도·장애물 회피), 다중 목적지 순차 배송, 승강기 호출·탑승 연동, 칸 잠금 후 수령자 인증 시 해제",
+   "대표 제품·공급사": "해외: Aethon TUG T3/T3XL·ZenaRX(B3:e1,B3:e2), Panasonic HOSPI·HOSPI Trail(B3:e5~B3:e8), Diligent Robotics Moxi(B3:e10), Swisslog TransCar AGV(B3:e11), Keenon W3(B3:e16), Pudu FlashBot/FlashBot Max(B3:e17). 국내: LG전자 클로이 서브봇 서랍형(B3:e12,B3:e13), LG유플러스 U+약제배송로봇(B3:e14), 유진로봇 고카트(B3:e15), 트위니 나르고(B3:e18), 도구공간 이로이(B3:e22,B3:e23), 빅웨이브로보틱스 나르미(B3:e32) / 병원 밖(호텔): LG 클로이 서브봇 2단 서랍형(e35), 로보티즈·카카오모빌리티 브링(e36), KEENON W3(e37), LG유플러스 실내 배송로봇(e38), AIM Technologies(e4, e7)",
+   "용량·처리량": "TUG T3 1,000 lb, T3XL 1,400 lb(B3:e1). HOSPI 20kg(2015 모델, B3:e5) / 60kg(2019, B3:e6). LG 서브봇 서랍당 5kg·3칸 15kg(B3:e12). Keenon W3 20kg(층당 10kg)·90L(B3:e16). FlashBot 층당 10kg, Max 20kg(B3:e17). 고카트 180/250/500kg(B3:e15). 나르고 60/100kg(B3:e18). 도구공간 20kg(B3:e22) / 호텔: LG 2단 서랍형 최대 17kg(e35), 더 사우전드 교토 하루 40~50회(e7), Hotel Keihan 바쁜 밤 최대 60건(e4), 카카오모빌리티 가동률 초기 대비 약 8배·성공률 100%(e36)",
+   "크기·설치 조건": "HOSPI AP-3020A003 630×725×1386mm(B3:e5). Pudu FlashBot 538×534×1052mm(B3:e17). 승강기 연동 장치 필요(B3:e3,B3:e21)",
+   "다룰 수 있는 품목": "약품·처방약·수액·혈액 검체·진단시약·소모품·서류(B3:e5,B3:e29). 항암제·마약성 진통제를 운반한 사례(B3:e14)와 마약류·고가약을 제외한 사례(B3:e32)가 공존. 대형 AGV는 린넨·식사·폐기물 카트(B3:e11)",
+   "적용 사례": "[병원] 창이종합병원 HOSPI(B3:e5), 마쓰시타기념병원 HOSPI 5대(B3:e9), 고베시립의료센터 중앙시민병원(B3:e8), 미국 25개 이상 병원 Moxi(B3:e10), 국내 cases 참조 / [호텔] 코트야드 바이 메리어트 수원(2022, e35), 신라스테이 서초·반얀트리 클럽 앤 스파 서울(e36), 평창 호텔 어라운드 KEENON 10대(e37), 아늑호텔 인천구월점·HS오퍼레이션 120여 호텔 확대 계획(e38), 한화호텔앤드리조트 9개 사업장·롯데호텔 부산(e39), 더 사우전드 교토(e7), Hotel Keihan(e4) / [사무실·상업] 현대엘리베이터 충주 본사(e1), 후지테크 오피스·상업시설(e9) / [공장 내부 배송] 이번 검색에서 미발견",
+   "연동 방식": "Aethon 승강기 호출 하드웨어·소프트웨어(B3:e3), FlashBot Max KONE·OTIS 연동(B3:e17), LG 서브봇 병원정보시스템 연동 지정맥 인증(B3:e13), 유진 FMS 엘리베이터·자동문 연동(B3:e15) / 호텔 로봇: 이동통신 연결 엘리베이터 연동(LG유플러스, e38), 한국승강기안전공단 승강기 안전성 인증(LG 서브봇, e35)",
+   "안전·인증": "보안: ID 카드·태그(HOSPI, B3:e5,B3:e6), 암호(U+, B3:e14), 지정맥(LG, B3:e13), 비밀번호+얼굴인식(도구공간, B3:e22), 비밀번호·휴대폰·NFC(Pudu, B3:e17). 고카트 ISO 13482(B3:e15). KC 전파 적합성평가 대상 여부는 품목별 확인 필요(B3:e20)",
+   "위생": "",
+   "유지보수": "",
+   "가격": "Pudu FlashBot 리셀러 정가 28,000달러(B3:e17). 승강기 뱅크당 연동비 15,000~30,000달러(제3자 추정, B3:e4). 국내 승강기 연동 대당 1천만 원(B3:e43). RaaS 사용량 기반 요금제(B3:e34) / 호텔: KEENON 렌털 운영 연간 약 1억 2,600만 원 절감 가능성(검색 요약, e37), Hotel Keihan 구독형 계약(e4)",
+   "리드타임": "",
+   "알려진 문제": "승강기 혼잡 시 실패·지연 증가(B3:e21,B3:e46). 기사별 하중 수치 불일치(B3:e1,B3:e5,B3:e6). 고장 시 현장 불편(B3:e33) / 호텔 중 포시즌스 서울·조선호텔은 로봇 도입 계획 없음(e39)",
+   "evidence_refs": [
+    "B3:e1",
+    "B3:e2",
+    "B3:e3",
+    "B3:e4",
+    "B3:e5",
+    "B3:e6",
+    "B3:e7",
+    "B3:e8",
+    "B3:e9",
+    "B3:e10",
+    "B3:e11",
+    "B3:e12",
+    "B3:e13",
+    "B3:e14",
+    "B3:e15",
+    "B3:e16",
+    "B3:e17",
+    "B3:e18",
+    "B3:e20",
+    "B3:e21",
+    "B3:e22",
+    "B3:e32",
+    "B3:e33",
+    "B3:e34",
+    "B3:e43",
+    "B3:e46",
+    "B3:e47",
+    "e1",
+    "e4",
+    "e7",
+    "e9",
+    "e35",
+    "e36",
+    "e37",
+    "e38",
+    "e39"
+   ]
+  },
+  {
+   "item": "TE-C01",
+   "기능": "슬라이딩·스윙·방화문을 전동으로 열고 닫는 오퍼레이터와, 센서·버튼·키스위치·출입통제·외부 장치 신호로 개폐를 지시하는 입력 체계(C4:e27, C4:e28, C4:e29)",
+   "작동 원리": "오퍼레이터 제어부가 개방 입력(임펄스)을 받으면 문을 열고 설정 시간 뒤 닫음(유지 개방 최대 30초, 확장 180초, C4:e27; 다이얼식 약 7/14/21초, C4:e30). 저에너지·풀에너지 모드, 밀어서 열기(C4:e27). 방화문은 연기감지 제어로 자동 기능 해제·자동 폐쇄(C4:e27)",
+   "대표 제품·공급사": "dormakaba ED100/ED250 스윙(C4:e27, C4:e28), Siemens SIDOOR 슬라이딩 제어기(C4:e29), S4A 스윙 시스템(C4:e30), RITS-N 무선 터치 스위치(C4:e31), Verkada 출입통제(C4:e32), 국내 텔렉스(산업용 고속자동문 제어기, C4:e33), hana autodoor(컨트롤러·키 스위치, C4:e34). 국내 일반 출입문용 자동문 엔진 사양서는 확인 못함",
+   "용량·처리량": "dormakaba 문짝 최대 400kg·폭 1,600mm(C4:e27), SIDOOR 최대 700kg(C4:e29)",
+   "크기·설치 조건": "dormakaba 230V 전원, 외부 기기용 24V DC 1.5A, 오퍼레이터 735×70×130mm·12kg, 개방각 최대 110°(C4:e27) / 로봇 통과 출입문은 BF 인증 기준 준용(단차·유효폭·전후면 유효거리, e40)",
+   "다룰 수 있는 품목": "",
+   "적용 사례": "[병원] VA 설계 지침의 동력문 센서 요구(C4:e35), 병동 문 자동 개방 사례는 TE-C02 카드(B3:e32, B3:e35) / [무인 매장] 릴레이보드 자동문(C4:e48) / [공장] 산업용 고속자동문 PLC 연동(텔렉스, C4:e33) / [업무용 건축물] 로봇친화형 건축물 인증에서 출입문 센서·단차·유효폭·전후면 유효거리를 무장벽(BF) 인증 기준에 준해 평가(e40) / [건물 일반] 중국 多奥 견적 항목에 출입통제기+자동 개문기, 보행자 통로 게이트·쥐막이판 연동 포함(e11)",
+   "연동 방식": "무전압(potential-free) NO 접점 입력·유전압 8~24V DC/AC 입력·키스위치 NO/NC(dormakaba, C4:e28), 디지털 버스 DCW(C4:e27), 블루투스 앱 설정(C4:e27), 릴레이 또는 PROFINET/PROFIBUS(SIDOOR, C4:e29), 센서 전원 12V·출입통제 신호 단자·무선 리모컨 학습(C4:e30), 433MHz 무선 스위치·DC12V 수신기 릴레이 출력(C4:e31), 출입통제기에서 12V 신호 또는 접점, 외부 릴레이 병렬(C4:e32), PLC 연동(C4:e33) / 多奥: 출입통제기와 자동 개문기를 RVVP4×0.75 제어선으로 연결, 엘리베이터·문·게이트를 같은 현장 견적으로 묶음(e11)",
+   "안전·인증": "dormakaba: EN 1154 폐쇄력, 방화·연기문 DIN EN 1158에 따라 양문 코디네이터 필요, Fire protection 업그레이드 카드, EVAC(C4:e27). VA 설계 지침: 동력문은 개폐 구역에 사람·물체가 있으면 열리지 않는 센서(C4:e35)",
+   "위생": "",
+   "유지보수": "",
+   "가격": "",
+   "리드타임": "",
+   "알려진 문제": "단자 명칭·입력 방식(펄스/유지, 접점/전압)이 제품마다 달라 엔진 매뉴얼 확인이 필요하다는 서술이 반복됨(C4:e28, C4:e31). 무인 매장 자동문의 릴레이보드 연결 불량·통신 불안정·접지 불량(C4:e48)",
+   "evidence_refs": [
+    "C4:e27",
+    "C4:e28",
+    "C4:e29",
+    "C4:e30",
+    "C4:e31",
+    "C4:e32",
+    "C4:e33",
+    "C4:e34",
+    "C4:e35",
+    "C4:e48",
+    "e11",
+    "e40"
+   ]
+  },
+  {
+   "item": "TE-C02",
+   "기능": "로봇이 승강기·자동문을 호출·개방하도록 하는 통신 연동(1차). 자동문 측: 로봇 접근 시 문을 열고 통과할 때까지 유지하며 상태를 보고(C4:e38, C4:e35)",
+   "작동 원리": "1차(승강기): 승강기 제어반에 전용 통신 모듈 부착(TK Elevator TK50M, B3:e21), 인터넷망 직접 통신(도구공간, B3:e22), 승강기 무선통신장치와 통신(LG, B3:e31), 무선 연결 '스마트 출입 연동 솔루션'(폴라리스쓰리디, B3:e19), 플릿 관리 소프트웨어 경유(유진 FMS, B3:e15). 2차 추가: 자동문 접점(무전압 입력)으로 기존 자동문 연동, 무선 통신 연동(PLiBOT×나브테스코, C4:e38), 로봇 제조사 액세서리 '자동문 제어 부품'(Pudu, C4:e36)·자동문 연결 모듈 별도 구매(LG LDLIM31, C4:e21), 오픈 플랫폼 API로 스마트 도어 열기(Pudu, C4:e37), 클라우드 API(Otis Integrated Dispatch, C4:e44; KONE API·AWS 클라우드, C4:e45, C4:e46), 미들웨어(마로솔 솔링크 링커, C4:e39), 로봇이 도어 오프너·빌딩 시스템과 통신(Aethon, C4:e47), 무인 매장 USB 릴레이보드(C4:e48)",
+   "대표 제품·공급사": "로봇 제조사: Aethon(B3:e3, C4:e47), LG전자(B3:e31, C4:e21), 유진로봇(B3:e15), 도구공간(B3:e22), 폴라리스쓰리디(B3:e19), Pudu(B3:e17, C4:e36, C4:e37), United Robotics Group(C4:e24). 승강기 측: TK Elevator(B3:e21), Otis(C4:e44), KONE(C4:e45, C4:e46). 자동문 측: 나브테스코(C4:e38). 제3자: PLiBOT(C4:e38), 빅웨이브로보틱스 마로솔(C4:e39), 크림봇(SI, 1차 B7:e40 기사에 자동문 연동 언급) / 병원 밖: 현대무벡스(e2), 深圳多奥(e10, e11), AIM Technologies(e6)",
+   "용량·처리량": "",
+   "크기·설치 조건": "VA 지침: AGV/AMR 경로로 열리는 문에 문 닫힘/열림 인터록, 사람·차량 문 분리 선호, 문 구간 60fpm 이하(C4:e35)",
+   "다룰 수 있는 품목": "",
+   "적용 사례": "[병원] 1차: 고대구로병원 약제부→응급실(B3:e21), 고대구로병원 도구공간 실증(B3:e22), 이원의료재단 LG 서브봇(B3:e31), 한림대성심 나르미 엘리베이터·병동 문 자동 개방(B3:e32), 분당서울대병원 AMR 엘리베이터·자동문(B3:e35). / [호텔] Sudima Hotels(뉴질랜드) Flashbot-KONE 클라우드 연동(C4:e45), 아늑호텔 LG유플러스 로봇 엘리베이터 연동(e38) / [자동문 기술 검증] PLiBOT×나브테스코 무선 연동 검증·2026-11 공개(C4:e38) / [상업·대학·주거] 현대무벡스 로봇·엘리베이터·출입 게이트 상호 통신 플랫폼, H애비뉴·건국대·광교 앨리웨이 아이파크(e2) / [사무실] 후지테크 오피스 실증(e9) / [건물 일반] 多奥 승강기·자동문·게이트 통합 시공 항목(e11) / [공공청사] 서울시청 로보관 전용 승강기 지정(B3:e45)",
+   "연동 방식": "제조사마다 통신 방식이 달라 업계가 API 표준화를 건의(B3:e43). 배선 1:1 방식에서 클라우드 API·그룹 디스패치로 이동(C4:e44). 상호운용 표준으로 싱가포르 SS 713 언급(C4:e44)",
+   "안전·인증": "2021년 기준 승강기 정상운전 제어 방식 규정으로 무선 조작이 불법이라는 지적(B3:e44), LG는 행정안전부 승강기 안전검사 검사특례(B3:e31). VA 지침: 화재 경보 시 방화문 최대 10초 개방 허용, 방화문 양쪽 8ft 밖 대기(C4:e35). Otis API는 비상·화재 운전 상태를 로봇에 전달(C4:e44)",
+   "위생": "",
+   "유지보수": "EV 어댑터 등 제3자 연동 장치와 승강기 본체 보수사가 다를 때 책임 분계 문제(e8)",
+   "가격": "국내 승강기 대당 1천만 원 연동비(업계 주장, B3:e43). 해외 승강기 뱅크당 15,000~30,000달러(제3자 추정, B3:e4). 자동문 연동 비용 수치는 확인 못함(부수 연동 작업·비용 필요라는 서술만, C4:e40)",
+   "리드타임": "과거 연동은 오래 걸리고 비용이 컸다는 서술(C4:e39, C4:e40)",
+   "알려진 문제": "승강기 혼잡·승객/화물 방해로 실패 증가(B3:e21). 로봇이 자동문을 통과하지 못하거나 근처를 지나며 불필요하게 문을 여는 문제(C4:e38). 자동문·승강기가 없는 목적지는 D2D 배달 불가(C4:e40). 릴레이보드 연결·통신·접지 불량(C4:e48)",
+   "evidence_refs": [
+    "C4:e21",
+    "C4:e24",
+    "C4:e35",
+    "C4:e36",
+    "C4:e37",
+    "C4:e38",
+    "C4:e39",
+    "C4:e40",
+    "C4:e44",
+    "C4:e45",
+    "C4:e46",
+    "C4:e47",
+    "C4:e48",
+    "B3:e3",
+    "B3:e4",
+    "B3:e15",
+    "B3:e17",
+    "B3:e19",
+    "B3:e21",
+    "B3:e22",
+    "B3:e31",
+    "B3:e32",
+    "B3:e35",
+    "B3:e43",
+    "B3:e44",
+    "B3:e45",
+    "B7:e40",
+    "e2",
+    "e6",
+    "e8",
+    "e9",
+    "e10",
+    "e11",
+    "e38"
+   ]
+  },
+  {
+   "item": "TE-C06",
+   "기능": "실내 배송 로봇·AMR이 다닐 수 있는 바닥·문턱·경사·통로 폭 조건",
+   "작동 원리": "",
+   "대표 제품·공급사": "제조사 사양 수치: MiR250(C4:e42), LG LDLIM31(C4:e43), Pudu 상업용 배송 로봇·SwiftBot(C4:e49, C4:e50), Aethon T3(C4:e51, C4:e52), KEENON W3·T3(C4:e25), uLog(C4:e24), Ateago S7(C4:e56)",
+   "용량·처리량": "",
+   "크기·설치 조건": "문턱(넘을 수 있는 높이): Pudu 5~20mm(C4:e49), SwiftBot 만재 15mm·공차 20mm(C4:e50), Aethon T3 12.70mm(C4:e51). 틈: MiR250 20mm(C4:e42), Aethon T3 31.75mm(C4:e51). 경사: MiR250 ±5%(0.5m/s, C4:e42), SwiftBot 5°(C4:e50), Aethon T3·T3XL 1/12(5°, 검색 요약, C4:e52). 최소 통로 폭: Pudu 52~80cm(C4:e49), SwiftBot 80cm(C4:e50), KEENON W3 70cm·T3 75cm(C4:e25), uLog 70cm(C4:e24), LG LDLIM31 800mm(C4:e43), Ateago 70cm(C4:e56), MiR250 1,450mm(기본)/850mm(축소)·교행 3,000/1,700mm·문 1,500/800mm(C4:e42), Aethon T3 회전 영역 125.56cm(C4:e51). VA 지침: 장애물과 차량 사이 최소 0.5m, 좁은 구간은 위험구역·60fpm 이하(C4:e53). 정성 언급: 통로가 좁으면 사용 어려움, 구축 병원 공간 한계(B3:e26) / 로봇친화형 건축물 인증 연구: 업무용은 이동형 로봇을 높이 120cm·폭 60cm 이내로 가정, 기울기는 휠체어 이용자 기준, 출입문은 BF 기준 준용, 통로 유효폭은 가장 좁은 부분 측정(e40). 아파트 단지 모델은 40여 개 기업 자료로 실내 표준 로봇 1,350(H)×550(W)×600mm, 실외 1,550×900×1,500mm를 설정, 배점 상위 무선연결 18점·실내 유효폭 17점·진출입로 16점(총 176점)(e42)",
+   "다룰 수 있는 품목": "",
+   "적용 사례": "[병원] VA PG 18-10 설계 지침(C4:e53), 병원 배송 로봇 Aethon T3 사양(C4:e51), 구축 병원 공간 한계(B3:e26) / [호텔·상업] Pudu·KEENON 서비스 로봇 사양(C4:e49, C4:e50, C4:e25) / [물류·제조] MiR250 주행 조건(C4:e42) / [업무용 건축물] 로봇친화형 건축물 인증 지표(e40, C4:e54) / [아파트] 아파트 단지 인증 모델(e42, C4:e55)",
+   "연동 방식": "",
+   "안전·인증": "VA 지침: 바닥재 미끄럼 저항·정전기 방지(C4:e53). MiR250 IP21, SwiftBot IP22(C4:e42, C4:e50)",
+   "위생": "",
+   "유지보수": "",
+   "가격": "",
+   "리드타임": "",
+   "알려진 문제": "바닥재: MiR250은 물·기름·먼지 없는 바닥(C4:e42), 두꺼운 카펫·미끄러운 바닥 주의(C4:e57), SwiftBot은 평탄·매끄러운 실내 바닥(C4:e50), LDLIM31은 카펫·시멘트·대리석·타일·고르지 않은 타일 주행 가능 표기(C4:e43). 한국 로봇 친화형 건축물 인증(2022 업무용 23항목, 2023 아파트 28항목·176점)은 초록 수준에서 수치 기준 미확인(C4:e54, C4:e55) / 인증 연구 본문도 출입문·통로 수치는 BF 기준 준용 또는 측정 방식만 적고 별도 mm 기준값은 제시하지 않음(e40, e42)",
+   "evidence_refs": [
+    "C4:e24",
+    "C4:e25",
+    "C4:e42",
+    "C4:e43",
+    "C4:e49",
+    "C4:e50",
+    "C4:e51",
+    "C4:e52",
+    "C4:e53",
+    "C4:e54",
+    "C4:e55",
+    "C4:e56",
+    "C4:e57",
+    "B3:e26",
+    "e40",
+    "e42"
+   ]
+  },
+  {
+   "item": "TE-C07",
+   "기능": "로봇·장비 설치 전후 현장 준비와 시운전(커미셔닝) 요구사항: 전원·충전, 네트워크, 공간, 환경, 지도 작성, 위험성 평가",
+   "작동 원리": "MiR250: 커미셔너가 작업 환경 분석→전체 설치 위험성 평가→사이트·지도 생성(CAD png 불러오기 또는 로봇 매핑)→신호·위험구역 설정→브레이크 시험→사용자·소프트웨어 설정(C4:e57). Pudu SwiftBot: 매핑 때 충전 파일 위치 지정, 매핑은 기술 엔지니어 문의(C4:e59). Interroll: 통합사가 탑 모듈을 AMR에 달고 고정 컨베이어에 IR 모듈·V-마커 설치(C4:e3) / 조작 버튼 방식 엘리베이터 연계는 EV 어댑터를 카 위에 설치해 반나절에 끝나고, 설치 후 3개월 정기점검·연 1회 법정검사를 받음(호텔, e6, e7). 중국 多奥 현장 시공은 카 내 COP·카 위 제어·승강장 DOP·무선 브리지·스위치·배선을 2인이 시공, 토목·네트워크 백본·인허가는 발주처 몫(e11)",
+   "대표 제품·공급사": "MiR(C4:e57, C4:e58), Pudu(C4:e59), Aethon(C4:e51), Interroll(C4:e3), VA 설계 지침(C4:e60)",
+   "용량·처리량": "",
+   "크기·설치 조건": "전원: Aethon T3 충전기 8A 벽 콘센트(C4:e51), SwiftBot 충전 입력 AC 100~240V(C4:e50), Ateago 충전기 100~240VAC(C4:e56), VA 제어 시스템 UPS·핫 백업·기회충전(C4:e60). 네트워크: MiR250 2.4/5GHz, 별도 Network and WiFi guide(C4:e42, C4:e58), Aethon WiFi(C4:e51), SwiftBot 네트워크 없으면 업그레이드 불가·4G SIM(C4:e59), VA 차량-제어기 상시 통신(C4:e60), 제3자 기준 -65dBm(C4:e61)·-67dBm 경계 셀 중첩 15~20%(C4:e62). 공간: MiR250 대피로 폭 0.5m·높이 2.1m(C4:e57). 환경: MiR250 5~40°C·습도 20~95%·IP21(C4:e42), SwiftBot 0~40°C·RH 85% 이하(C4:e50), 직사광선·반사·투명 물체 영향(C4:e57) / 건물 인증 관점의 네트워크 준비: 로봇 통행 공간 대비 무선통신(5G·Wi-Fi 6·AP) 적용 범위, 로봇-환경 폐쇄망, e고속 정보통신 건물 인증 수준 통신망(e41). 5G 특화망으로 와이파이 AP 300대를 기지국 22개로 교체한 물류센터 사례(e14)",
+   "다룰 수 있는 품목": "",
+   "적용 사례": "[병원] VA 설계 지침(C4:e60), Aethon T3 사양(C4:e51) / [호텔·숙박] 더 사우전드 교토·스이메이칸 엘리베이터 연계 반나절 설치(e7) / [건물 일반] 多奥 현장 시공 범위·발주처 협조 사항(e11) / [업무용 건축물] 로봇친화형 건축물 인증 네트워크·엘리베이터·비상 통제 항목(e41) / [풀필먼트] CJ대한통운 이천 5G 특화망(e14), Omnex 와이파이 체크리스트(C4:e61) / [제조·물류] MiR250 커미셔닝(C4:e57), Interroll 상부 모듈 설치(C4:e3)",
+   "연동 방식": "승강기: VA 지침은 승강기 교통량 40% 초과 시 전용, 공용은 키·ID로 수동 해제(C4:e60) / 엘리베이터 연계 3방식(클라우드 API·제어반·조작 버튼)과 공기 차이(e6)",
+   "안전·인증": "MiR250 커미셔닝에 위험성 평가·브레이크 시험 포함, IT 보안 위험성 평가 권고(C4:e57)",
+   "위생": "",
+   "유지보수": "SwiftBot 업그레이드 전 배터리 30% 이상(C4:e59) / 제3자 연동 장치 보수사와 승강기 보수사가 다를 때 설치 불가 사례(e8)",
+   "가격": "",
+   "리드타임": "",
+   "알려진 문제": "MiR 커미셔닝 가이드는 지원 포털 로그인 필요(C4:e58). 와이파이 음영은 냉동고·금속 선반·엘리베이터 로비에서 자주 발생(C4:e61). 국내 제조사 설치 가이드는 이번 수집에서 확인 못함 / 중국 견적은 배선을 약전 샤프트까지 50m 이내로 한정하고 로컬 서버·IT 협조를 발주처에 요구(e11)",
+   "evidence_refs": [
+    "C4:e3",
+    "C4:e42",
+    "C4:e50",
+    "C4:e51",
+    "C4:e56",
+    "C4:e57",
+    "C4:e58",
+    "C4:e59",
+    "C4:e60",
+    "C4:e61",
+    "C4:e62",
+    "e6",
+    "e7",
+    "e8",
+    "e11",
+    "e14",
+    "e41"
+   ]
+  },
+  {
+   "item": "TE-M01",
+   "기능": "매장 뒤편·도심 소형 창고 등 좁은 공간에 고밀도 저장과 로봇 피킹(또는 작업자 앞 상품 제시)을 결합해 온라인 주문을 근거리에서 처리하는 패키지(MFC).",
+   "작동 원리": "(1) 큐브 그리드형: 그리드 위 로봇이 쌓인 빈을 꺼내 포트로 보냄(AutoStore, Pio). (2) 3D 랙 등반 로봇형: 로봇이 랙을 오르내리며 토트를 꺼내 스테이션으로 운반(Exotec Skypod, Alert Innovation Alphabot, Attabotics). (3) AMR+로봇팔형: 이동 로봇 위 로봇팔이 랙 사이에서 토트 간 낱개 피킹(Brightpick Autopicker). (4) 소프트웨어+자동화 MFC 운영형(Takeoff, Fabric).",
+   "대표 제품·공급사": "AutoStore(Kardex 등 유통사 경유), Pio(AutoStore의 중소기업용), Exotec Skypod/Next Gen Skypod, Brightpick Autopicker 2.0, Symbotic(Alert Innovation 인수, SymMicro), Fabric, Takeoff(파산), Attabotics(파산 후 LaFayette Systems가 자산 인수), Ocado(대형 CFC) / 병원 SPD 쪽: RENATUS ROBOTICS 통합형 자동창고(셔틀·승강기·피킹 스테이션, e43, e44)",
+   "용량·처리량": "Exotec 10년간 로봇 1만 대 이상, 200개 이상 고객 사이트(회사 주장). 서울시 주유소 MFC 구상 3,600상자/일. 개별 MFC 처리량 수치는 수집하지 못함. / RENATUS(SPD 거점): 셔틀 46대·승강기 7기·피킹 스테이션 12곳·입고 2곳, 최대 1만5,633 버킷(63L)·6만 SKU, 1스테이션 1인 4주문 동시(e43)",
+   "크기·설치 조건": "AutoStore는 시스템마다 최소 포트 2개. 소형 시스템 예로 소매점 뒤편 설치. Pio는 그리드·서비스 타워·빈·벽을 구매 설치. / RENATUS: 700평, 유효 보 아래 5.5m, 방화셔터를 걸친 배치, 상설 중2층(e43, e44)",
+   "다룰 수 있는 품목": "빈·토트에 들어가는 소형 상품(식료품, 화장품, 의류, 전자상거래 상품). Next Gen Skypod는 낱개와 케이스 피킹을 함께 처리한다고 주장.",
+   "적용 사례": "[풀필먼트·리테일] Walmart(Alert Innovation, Fabric, Dematic으로 LFC 추진), Kroger-Ocado CFC(8곳 건설 후 3곳 폐쇄 발표), 올리브영 MFC 12곳(2024), Woolworths 등 Takeoff 고객사. / [병원 SPD·의료재료 물류센터] 일본 FSM SHIP 그랜베이스 도쿄 RENATUS(2026-02 본가동, e43, e44), 병원 그룹 물류센터·의료재료 유통사 사례는 4차 E4 자료 / [병원 건물 안] 약제부 토트 ACR(우한아동병원 HAIPICK 2대, 4차 E4 자료) 외에 랙 이송 GTP·큐브형 사례는 이번 한국어·일본어·중국어 검색에서도 미발견",
+   "연동 방식": "",
+   "안전·인증": "",
+   "위생": "",
+   "유지보수": "Brightpick RaaS 월 요금에 원격 지원·현장 서비스·예방정비 포함. Pio 구독에 로봇·소프트웨어·업데이트·지원 포함.",
+   "가격": "AutoStore 소형 약 100만 달러, 평균 300만~600만 달러, 대형 5,000만 달러 이상(Kardex). Pio 초기 85,999달러부터(2024) + 월 4,996달러부터, 3년 계약. Brightpick 로봇당 월 1,900달러(2025 출시)~2,190달러(현 게시), 선불 로봇당 1,000달러·최소 7만 달러, 최소 3년.",
+   "리드타임": "",
+   "알려진 문제": "Fabric 2022년 40% 감원 및 서비스형 모델 포기. Takeoff 2024년 Chapter 11. Attabotics 2025년 지급불능 후 자산 매각. Walmart는 Alert Innovation 사업을 Symbotic에 매각(2025). Kroger는 Ocado CFC 3곳 폐쇄와 26억 달러 비용 반영(2025-11), Ocado에 3.5억 달러 보상.",
+   "evidence_refs": [
+    "B7:e1",
+    "B7:e2",
+    "B7:e3",
+    "B7:e4",
+    "B7:e5",
+    "B7:e6",
+    "B7:e7",
+    "B7:e8",
+    "B7:e9",
+    "B7:e10",
+    "B7:e11",
+    "B7:e12",
+    "B7:e13",
+    "B7:e14",
+    "B7:e15",
+    "B7:e16",
+    "B7:e17",
+    "B7:e18",
+    "B7:e19",
+    "B7:e20",
+    "e43",
+    "e44"
+   ]
+  },
+  {
+   "item": "TE-M02",
+   "기능": "병원 안에서 약품·검체·혈액·서류·소모품·린넨·급식을 운반하고, 약품·소모품을 보관·불출·조제하는 설비를 한 공급사나 SI가 묶어 공급하는 통합 솔루션.",
+   "작동 원리": "기송관(공기압 튜브 캐리어), 궤도 소차(레일 주행 용기), 중형 박스식 컨베이어, AGV/AMR(엘리베이터·자동문 연동), 중앙약국 로봇(피킹·포장), 병동 자동 불출 캐비닛(ADC)·소모품 캐비닛을 재고 소프트웨어로 연결. / 병원 밖 SPD 거점의 자동창고가 병원 안 분산 피킹을 대신 집약(e43). 병동 2차 창고는 AI 비전·중량 센서·생체 인식 무인 보관(e45) 또는 스마트 캐비닛+HIS 연동·온습도 기록·효기 관리(e46)",
+   "대표 제품·공급사": "Swisslog Healthcare(TransLogic 기송관, 운송 로봇, BoxPicker·PillPick·AutoCarousel, Pharmacy Manager), Omnicell(XR2, 캐러셀, Central Pharmacy Manager, XT 캐비닛), BD(Pyxis, Rowa, Parata, Cato), ST Engineering Aethon(TUG, T3, ZenaRx), Panasonic(HOSPI, HOSPI Trail), 일본슈터, 중국 瑞华康源·沃伦韦尔·深圳辉熙智能·德列孚·新正源·格灵 MRobot, 국내 지엠에스(TUG, Alice-K)·도구공간·케이로보컴퍼니·크림봇·뉴빌리티 / 일본 SPD: FSM+RENATUS ROBOTICS(e43, e44). 중국 병원 2차 창고: 화시병원 무인 스마트 보관(e45), 장쑤성종양병원 스마트 캐비닛 2차 창고(e46)",
+   "용량·처리량": "TransLogic 한 설치처 1만 건/일 이상, 캐리어 최대 25ft/s·15lbs(2008 자료). 중국 궤도 소차 10~30kg(일부 50kg). 기송은 원내 물자 수요의 약 20% 담당(중국 기사 추정). 한림대성심병원 로봇 77대 누적 5만 건. / 장쑤성종양병원 한 병동 재고량 3,870→1,980개, 점유 자금 38,920→15,175위안(2022 vs 2023년 1~8월, e46)",
+   "크기·설치 조건": "기송관은 기존 건물에도 비교적 적은 개조로 설치. 궤도·박스식은 건물 공간 요구가 크고 개보수가 어려움(중국 기사). HOSPI는 대규모 개보수 불필요(회사 주장). 도구공간은 별도 하드웨어 없이 인터넷망으로 엘리베이터와 통신.",
+   "다룰 수 있는 품목": "약품, 검체, 혈액, 수술기구, 서류, 린넨, 급식, 소모품",
+   "적용 사례": "Swisslog 3,000개 이상 병원(주장), TUG 75~200개 병원(자료별 상이), 한림대성심병원, 고려대구로병원(실증), 충남대병원(2026-10 실내외 실증), 양산부산대·용인세브란스·삼성서울병원, 교토대병원(급식 반송 실증), 아이치의과대병원(원내 종합물류+기송관), 후지타의과대(FORRO), 중국 同济·浙一병원(MiR) / [병원 SPD 물류센터-일본] FSM SHIP 그랜베이스 도쿄 RENATUS(2026-02~, e43, e44) / [병원 2차 창고-중국] 화시병원(2024, e45), 장쑤성종양병원(2023~, e46) / [병원 건물 안 랙 이송 GTP·큐브형] 이번 한·일·중 검색에서도 미발견",
+   "연동 방식": "엘리베이터·자동문 연동(HOSPI, Alice-K, 도구공간), Aethon-Oracle 재고 운송·관리 통합(2025-09), Swisslog 기송관+Diligent Moxi 로봇 제휴, Pharmacy Manager로 중앙약국~병동 재고 추적",
+   "안전·인증": "",
+   "위생": "",
+   "유지보수": "크림봇은 시운전·유지보수 포함 멀티 벤더 통합을 제공한다고 소개",
+   "가격": "장쑤성종양병원 도입 전후 비용: 하드웨어 156,000→910,000위안, 소프트웨어 0→90,000, 유지보수 12,000→80,000, 인건비 2,340,000→588,000, 합계 2,508,000→1,668,000위안(e46)",
+   "리드타임": "",
+   "알려진 문제": "중국 기사: 단일 방식으로 병원 전체 물자를 처리하지 못해 복합 구성이 일반적, 로봇은 복잡한 원내 환경에서 효율 향상 효과가 제한적이라는 평가, 궤도 소차는 조달·유지 비용이 높음. 국내 기사: 병원 규모별 적정 로봇 대수 기준 없음(2023). / 스마트 캐비닛 2차 창고는 연휴 장기 비축 불가(1~3회 추가 보충), 외과·전문 병동은 칸 부족으로 하루 2~3회 보충 필요(e46)",
+   "evidence_refs": [
+    "B7:e21",
+    "B7:e22",
+    "B7:e23",
+    "B7:e24",
+    "B7:e25",
+    "B7:e26",
+    "B7:e27",
+    "B7:e28",
+    "B7:e29",
+    "B7:e30",
+    "B7:e31",
+    "B7:e32",
+    "B7:e33",
+    "B7:e34",
+    "B7:e35",
+    "B7:e36",
+    "B7:e37",
+    "B7:e38",
+    "B7:e39",
+    "B7:e40",
+    "B7:e41",
+    "B7:e42",
+    "B7:e43",
+    "B7:e44",
+    "B7:e45",
+    "B7:e46",
+    "e43",
+    "e44",
+    "e45",
+    "e46"
+   ]
+  }
+ ],
+ "players": [
+  {
+   "name": "현대엘리베이터",
+   "country": "KR",
+   "category": "PC04",
+   "product": "승강기, 로봇 연동 클라우드 오픈 API('미리 API')",
+   "url": "https://www.smarttoday.co.kr/ko-kr/articles/75206",
+   "medical_reference": "용인세브란스병원 로봇 11대 승강기 연동(C8:e34), 병원에서 로봇 운용 중(기사)",
+   "api": "클라우드 오픈 API(2022-03 공개), 60여 개 로봇 제조사 계정 등록",
+   "note": "",
+   "evidence_refs": [
+    "e1",
+    "e2"
+   ]
+  },
+  {
+   "name": "현대무벡스",
+   "country": "KR",
+   "category": "PC17",
+   "product": "로봇·엘리베이터·출입 게이트 상호 통신 로봇 모니터링 플랫폼(2021 구축 중)",
+   "url": "https://ibtomato.com/ExternalView.aspx?no=5352&type=1",
+   "medical_reference": "",
+   "api": "IoT 플랫폼 경유 승강기 호출",
+   "note": "",
+   "evidence_refs": [
+    "e2"
+   ]
+  },
+  {
+   "name": "오티스엘리베이터코리아 / Otis Worldwide",
+   "country": "US",
+   "category": "PC04",
+   "product": "Otis Integrated Dispatch(로봇 연동 API)",
+   "url": "https://www.otis.com/en/us/innovation/elevators-and-service-robots",
+   "medical_reference": "국내 의료 시설 확대 중(시설명 미공개)",
+   "api": "그룹 단위 API, RRI 인터페이스 정의 호환",
+   "note": "",
+   "evidence_refs": [
+    "e3",
+    "e4"
+   ]
+  },
+  {
+   "name": "AIM Technologies(エイムテクノロジーズ)",
+   "country": "JP",
+   "category": "PC04",
+   "product": "조작 버튼 방식 EV 어댑터(AIM EV-ADP), 호텔 로봇 구독",
+   "url": "https://jara.jp/various/koubo/img/2024/facility_04.pdf",
+   "medical_reference": "",
+   "api": "엘리베이터 조작반 버튼 접점 연결(무전압)",
+   "note": "Otis와 Hotel Keihan 사례 협력",
+   "evidence_refs": [
+    "e4",
+    "e6",
+    "e7",
+    "e8"
+   ]
+  },
+  {
+   "name": "コムシス情報システム",
+   "country": "JP",
+   "category": "PC20",
+   "product": "JARA 로봇 프렌들리 환경 구축 지원사업 공동 수행",
+   "url": "https://jara.jp/various/koubo/img/2024/facility_04.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "name": "三菱電機(미쓰비시전기)",
+   "country": "JP",
+   "category": "PC04",
+   "product": "AXIEZ-LINKs 로봇 연계, Ville-feuille 빌딩 IoT 플랫폼",
+   "url": "https://www.mitsubishielectric.co.jp/elevator/axiezlinks/robot/index.html",
+   "medical_reference": "대상 시설에 병원 포함(사례명 없음)",
+   "api": "Ville-feuille 접속",
+   "note": "",
+   "evidence_refs": [
+    "e5"
+   ]
+  },
+  {
+   "name": "フジテック(후지테크)",
+   "country": "JP",
+   "category": "PC04",
+   "product": "클라우드 경유 로봇-엘리베이터 연계",
+   "url": "https://forbesjapan.com/articles/detail/73155",
+   "medical_reference": "",
+   "api": "클라우드",
+   "note": "",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "name": "深圳多奥智能一卡通(Duoao)",
+   "country": "CN",
+   "category": "PC04",
+   "product": "로봇 승강기 탑승 엘리베이터 제어 보드(DAIC-TK-K 등), 문·게이트 연동",
+   "url": "https://damodev.csdn.net/6ae09bd1e5f4ca4eff8cb516.html",
+   "medical_reference": "",
+   "api": "MQTT·HTTP·Modbus·TCP SDK, 로컬·클라우드",
+   "note": "D2:e26과 같은 회사",
+   "evidence_refs": [
+    "e10",
+    "e11"
+   ]
+  },
+  {
+   "name": "KT",
+   "country": "KR",
+   "category": "PC20",
+   "product": "이음5G(5G 특화망) 구축, 병원 DX",
+   "url": "https://ceoscoredaily.com/page/view/2023070610114883629",
+   "medical_reference": "분당서울대병원 이음5G(기지국 26개, 2023-07 구축 보도)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "LG CNS",
+   "country": "KR",
+   "category": "PC20",
+   "product": "이음5G 기간통신사업자, 제조·물류 특화망",
+   "url": "https://www.lg.co.kr/media/release/25926",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "CJ대한통운",
+   "country": "KR",
+   "category": "PC27",
+   "product": "이천 2풀필먼트센터 5G 특화망",
+   "url": "https://www.ddaily.co.kr/page/view/2023120717462052170",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "CJ올리브네트웍스",
+   "country": "KR",
+   "category": "PC20",
+   "product": "물류센터 이음5G 구축(검색 요약)",
+   "url": "https://www.ddaily.co.kr/page/view/2023120717462052170",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약에서 협업사로 나옴, 원문 기사에서 역할 세부 미확인",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "Ericsson",
+   "country": "SE",
+   "category": "PC20",
+   "product": "EP5G(사설 5G)",
+   "url": "https://www.ddaily.co.kr/page/view/2023120717462052170",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "한국방송통신전파진흥원(KCA)",
+   "country": "KR",
+   "category": "PC24",
+   "product": "이음5G 주파수 이용·구축 지원",
+   "url": "https://www.ddaily.co.kr/page/view/2025120917404348460",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "Synaptics",
+   "country": "US",
+   "category": "PC13",
+   "product": "로봇용 Wi-Fi 7 무선 칩(스캔 코어)",
+   "url": "https://www.therobotreport.com/how-minimize-wi-fi-roaming-interruptions-autonomous-mobile-robots/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "name": "Antaira Technologies",
+   "country": "US",
+   "category": "PC13",
+   "product": "산업용 무선 라우터(래피드 로밍)",
+   "url": "https://www.isa.org/intech-home/2022/june-2022/departments/implementing-rapid-roaming-technology",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "name": "대경전자",
+   "country": "KR",
+   "category": "PC15",
+   "product": "PVC 다용도 드레싱카 2004G 등 병원 카트",
+   "url": "https://prod.danawa.com/info/?pcode=2528585",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "name": "삼성금형",
+   "country": "KR",
+   "category": "PC15",
+   "product": "접이식 롤테이너(운반대차)",
+   "url": "https://m.11st.co.kr/products/7969841430",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e21"
+   ]
+  },
+  {
+   "name": "Mobile Industries Inc.",
+   "country": "US",
+   "category": "PC15",
+   "product": "TUG15 전동 견인 장치(다중 카트)",
+   "url": "https://www.partssource.com/parts/mobile-industries-inc/TUG15",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "name": "PartsSource",
+   "country": "US",
+   "category": "PC19",
+   "product": "의료기관 부품·장비 조달 사이트",
+   "url": "https://www.partssource.com/parts/mobile-industries-inc/TUG15",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "name": "Magliner",
+   "country": "US",
+   "category": "PC15",
+   "product": "전동 핸드트럭·듀어 카트",
+   "url": "https://www.webstaurantstore.com/54641/motorized-tugs-and-carts.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "name": "Vestil Manufacturing",
+   "country": "US",
+   "category": "PC15",
+   "product": "E-TUG 전동 견인기",
+   "url": "https://www.webstaurantstore.com/54641/motorized-tugs-and-carts.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "name": "Lakeside Manufacturing",
+   "country": "US",
+   "category": "PC15",
+   "product": "PlusPower 전동 터그, 전동 유틸리티 카트(의료용 제품군 운영)",
+   "url": "https://www.webstaurantstore.com/54641/motorized-tugs-and-carts.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "elakeside.com/medical 제품 페이지는 404",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "name": "MasterMover",
+   "country": "GB",
+   "category": "PC15",
+   "product": "SM100+ 등 전동 터그",
+   "url": "https://www.mastermover.com/news/electric-tug-hospital-case-study",
+   "medical_reference": "영국 RJAH 정형외과병원 2대(가동 여부 미상)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e24"
+   ]
+  },
+  {
+   "name": "Aerocom",
+   "country": "DE",
+   "category": "PC14",
+   "product": "병원 기송관",
+   "url": "https://pmarketresearch.com/worldwide-hospital-logistics-automated-transmission-system-market-research/",
+   "medical_reference": "",
+   "api": "",
+   "note": "시장 보고서 기업 목록",
+   "evidence_refs": [
+    "e27",
+    "e28"
+   ]
+  },
+  {
+   "name": "Pevco",
+   "country": "US",
+   "category": "PC14",
+   "product": "병원 기송관",
+   "url": "https://pmarketresearch.com/worldwide-hospital-logistics-automated-transmission-system-market-research/",
+   "medical_reference": "",
+   "api": "",
+   "note": "시장 보고서 기업 목록",
+   "evidence_refs": [
+    "e27",
+    "e28"
+   ]
+  },
+  {
+   "name": "Telelift",
+   "country": "DE",
+   "category": "PC14",
+   "product": "병원 궤도 운반 시스템",
+   "url": "https://pmarketresearch.com/worldwide-hospital-logistics-automated-transmission-system-market-research/",
+   "medical_reference": "",
+   "api": "",
+   "note": "시장 보고서 기업 목록",
+   "evidence_refs": [
+    "e27"
+   ]
+  },
+  {
+   "name": "Sumetzberger",
+   "country": "AT",
+   "category": "PC14",
+   "product": "기송관",
+   "url": "https://pmarketresearch.com/worldwide-hospital-logistics-automated-transmission-system-market-research/",
+   "medical_reference": "",
+   "api": "",
+   "note": "시장 보고서 기업 목록",
+   "evidence_refs": [
+    "e27",
+    "e28"
+   ]
+  },
+  {
+   "name": "Air-Log International",
+   "country": "DE",
+   "category": "PC14",
+   "product": "기송관",
+   "url": "https://pmarketresearch.com/worldwide-hospital-logistics-automated-transmission-system-market-research/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e27",
+    "e28"
+   ]
+  },
+  {
+   "name": "Eagle Pneumatic",
+   "country": "US",
+   "category": "PC14",
+   "product": "기송관",
+   "url": "https://pmarketresearch.com/worldwide-hospital-logistics-automated-transmission-system-market-research/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e27"
+   ]
+  },
+  {
+   "name": "Adanac Air Tube Systems",
+   "country": "CA",
+   "category": "PC14",
+   "product": "기송관",
+   "url": "https://pmarketresearch.com/worldwide-hospital-logistics-automated-transmission-system-market-research/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e27",
+    "e28"
+   ]
+  },
+  {
+   "name": "HÖRTIG Rohrpost / KURO Kunststoffe / PTS tec / Lamson Concepts / Kelly Systems / Quirepace / Pilotsmith / Sitratec",
+   "country": "DE",
+   "category": "PC14",
+   "product": "기송관(보고서 기업 목록 묶음)",
+   "url": "https://www.intelmarketresearch.com/pneumatic-tube-system-for-healthcare-market-38079",
+   "medical_reference": "",
+   "api": "",
+   "note": "국가는 대표값(DE), 업체별 국가는 미확인",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "name": "Beijing Sunway Hero Science & Technology / Xiamen Saimo / ESSENIOT",
+   "country": "CN",
+   "category": "PC14",
+   "product": "기송관(보고서 기업 목록)",
+   "url": "https://www.intelmarketresearch.com/pneumatic-tube-system-for-healthcare-market-38079",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "name": "Meticulous Research / P Market Research / Intel Market Research / Lucintel / Global Growth Insights / Global Market Insights / Mordor Intelligence",
+   "country": "US",
+   "category": "PC24",
+   "product": "시장 조사 보고서",
+   "url": "https://www.meticulousresearch.com/product/hospital-logistics-robots-market-7079",
+   "medical_reference": "",
+   "api": "",
+   "note": "출처 기관 묶음(국가 대표값)",
+   "evidence_refs": [
+    "e26",
+    "e27",
+    "e28",
+    "e29",
+    "e30",
+    "e31",
+    "e33"
+   ]
+  },
+  {
+   "name": "Vecna Robotics",
+   "country": "US",
+   "category": "PC02",
+   "product": "AMR(병원 물류 로봇 보고서 상위 기업으로 기재)",
+   "url": "https://www.globalgrowthinsights.com/zh/market-reports/hospital-logistics-robots-market-105456",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "name": "TMiRob(钛米机器人) / Techmetics Robotics / Oppent / Milvus Robotics / Blue Ocean Robotics / Relay Robotics",
+   "country": "CN",
+   "category": "PC01",
+   "product": "병원 배송·물류 로봇(보고서 기업 목록)",
+   "url": "https://www.meticulousresearch.com/product/hospital-logistics-robots-market-7079",
+   "medical_reference": "",
+   "api": "",
+   "note": "국가 대표값(CN), 업체별 국가 상이",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "name": "제이브이엠(JVM)",
+   "country": "KR",
+   "category": "PC06",
+   "product": "자동 조제 '메니스', 비전 검수 '비젠 이엑스'",
+   "url": "https://brunch.co.kr/@kid008/1642",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "크레템(Cretem)",
+   "country": "KR",
+   "category": "PC06",
+   "product": "자동 조제기 유팜 오토팩",
+   "url": "https://brunch.co.kr/@kid008/1642",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "메디노드(Medinode)",
+   "country": "KR",
+   "category": "PC06",
+   "product": "AI 알약 분류 로봇 필봇",
+   "url": "https://brunch.co.kr/@kid008/1642",
+   "medical_reference": "순천향대 천안병원 첫 납품(가동 여부 미상)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "메딜리티 / 파마로보틱스 / 엑시온랩스",
+   "country": "KR",
+   "category": "PC06",
+   "product": "알약 계수, 주사제 조제 로봇, AI 조제 로봇",
+   "url": "https://brunch.co.kr/@kid008/1642",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "트리콤솔루션",
+   "country": "KR",
+   "category": "PC06",
+   "product": "BD Rowa 국내 대리점",
+   "url": "https://brunch.co.kr/@kid008/1642",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "카카오모빌리티",
+   "country": "KR",
+   "category": "PC01",
+   "product": "로봇 배송 서비스 '브링(BRING)'",
+   "url": "https://view.asiae.co.kr/article/2026031610244491183",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e36"
+   ]
+  },
+  {
+   "name": "로보티즈",
+   "country": "KR",
+   "category": "PC01",
+   "product": "자율주행 배송 로봇",
+   "url": "https://view.asiae.co.kr/article/2026031610244491183",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e36"
+   ]
+  },
+  {
+   "name": "KEENON Robotics",
+   "country": "CN",
+   "category": "PC01",
+   "product": "배송 로봇 W3, 청소 로봇 C40, 레스토랑 로봇 T10",
+   "url": "https://zdnet.co.kr/view/?no=20260506171024",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "name": "LG유플러스",
+   "country": "KR",
+   "category": "PC01",
+   "product": "실내 배송로봇(호텔 공급, 이동통신 연결)",
+   "url": "https://magazine.hankyung.com/business/article/202503179122b",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e38"
+   ]
+  },
+  {
+   "name": "HS오퍼레이션",
+   "country": "KR",
+   "category": "PC26",
+   "product": "아늑호텔 등 숙박시설 위탁운영(전국 120여 개)",
+   "url": "https://magazine.hankyung.com/business/article/202503179122b",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e38"
+   ]
+  },
+  {
+   "name": "한화호텔앤드리조트",
+   "country": "KR",
+   "category": "PC26",
+   "product": "9개 사업장 배송·안내·퇴식 로봇 운영(LG전자 협약)",
+   "url": "https://www.ddaily.co.kr/page/view/2026082811163136258",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "name": "롯데호텔앤리조트",
+   "country": "KR",
+   "category": "PC26",
+   "product": "딜리버리 로봇 운영(일부 지점)",
+   "url": "https://www.ddaily.co.kr/page/view/2026082811163136258",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "name": "스마트도시협회(로봇친화형 건축물 인증)",
+   "country": "KR",
+   "category": "PC24",
+   "product": "로봇친화형 건축물 사설 인증",
+   "url": "https://koreascience.or.kr/article/JAKO202205443245152.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "인증 지표는 연세대 연구진 논문(e40, e42)",
+   "evidence_refs": [
+    "e40",
+    "e42"
+   ]
+  },
+  {
+   "name": "연세대학교 도시공학과 연구진",
+   "country": "KR",
+   "category": "PC22",
+   "product": "로봇 친화형 건축물·아파트 인증 지표 연구",
+   "url": "https://koreascience.kr/article/JAKO202321351785716.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e40",
+    "e41",
+    "e42"
+   ]
+  },
+  {
+   "name": "RENATUS ROBOTICS",
+   "country": "JP",
+   "category": "PC11",
+   "product": "통합형 자동창고 'RENATUS'(셔틀·승강기·피킹 스테이션)",
+   "url": "https://www.logi-today.com/913093",
+   "medical_reference": "병원 SPD 사업자 FSM 물류 거점(2026-02 본가동)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e43",
+    "e44"
+   ]
+  },
+  {
+   "name": "エフエスユニマネジメント(FSM)",
+   "country": "JP",
+   "category": "PC19",
+   "product": "병원 대상 물류 일원관리(SPD)",
+   "url": "https://www.logi-today.com/913093",
+   "medical_reference": "병원 SPD(병원 수 미기재)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e43",
+    "e44"
+   ]
+  },
+  {
+   "name": "四川大学华西医院 设备物资部",
+   "country": "CN",
+   "category": "PC22",
+   "product": "2차 창고 무인 스마트 보관 적용 연구",
+   "url": "https://search.napstic.cn/literature/periodical/010ylsbxx202405020",
+   "medical_reference": "화시병원 2차 창고",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e45"
+   ]
+  },
+  {
+   "name": "江苏省肿瘤医院 医学装备部",
+   "country": "CN",
+   "category": "PC22",
+   "product": "스마트 2차 창고(스마트 캐비닛) 적용 연구",
+   "url": "https://cjournal.hep.com.cn/1672-4232/CN/PDF/1160128759056752692",
+   "medical_reference": "장쑤성종양병원 병동",
+   "api": "HIS 연동",
+   "note": "",
+   "evidence_refs": [
+    "e46"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "TE-C03",
+   "where": "현대엘리베이터 충주 본사(KR, 분야: 사무실)",
+   "what": "1층 카페→층별 사무실 로봇 배달, 클라우드 오픈 API 승강기 연동",
+   "period": "2025-03-14~",
+   "status": "불명",
+   "detail": "자사 승강기 이용 로봇은 병원·호텔·은행 등 40여 대(2025-03)",
+   "evidence_refs": [
+    "e1"
+   ]
+  },
+  {
+   "item": "TE-C03",
+   "where": "서울 광진구 H애비뉴·건국대 서울캠퍼스·광교 앨리웨이 아이파크(KR, 분야: 상업시설·대학·주거복합)",
+   "what": "현대무벡스 로봇-엘리베이터 연동 테스트·서비스",
+   "period": "2021 이전~",
+   "status": "불명",
+   "detail": "2021-09 기사 기준 3곳에서 진행",
+   "evidence_refs": [
+    "e2"
+   ]
+  },
+  {
+   "item": "TE-C03",
+   "where": "Hotel Keihan Universal Tower, 오사카(JP, 분야: 호텔)",
+   "what": "일본오티스-AIM Technologies 클라우드 연동 배송 로봇",
+   "period": "2022-12 계약~",
+   "status": "불명",
+   "detail": "구독형 계약, 바쁜 밤 최대 60건 배달 요청",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "item": "TE-C03",
+   "where": "더 사우전드 교토(JP, 분야: 호텔)",
+   "what": "배송 로봇+조작 버튼 방식(EV 어댑터) 엘리베이터 연계, 어메니티 배송",
+   "period": "2022-10~",
+   "status": "운영 중",
+   "detail": "2년간 연계 문제 없음, 하루 40~50회 배송, 직원 3명 업무를 거의 대체(2025-03 보고서 기준)",
+   "evidence_refs": [
+    "e7"
+   ]
+  },
+  {
+   "item": "TE-C03",
+   "where": "료칸 스이메이칸(JP, 분야: 숙박)",
+   "what": "청소 로봇+조작 버튼 방식 엘리베이터 연계",
+   "period": "2024년도~",
+   "status": "불명",
+   "detail": "반나절 설치, 3년 투자회수 시뮬레이션",
+   "evidence_refs": [
+    "e7"
+   ]
+  },
+  {
+   "item": "TE-C03",
+   "where": "JR메구로MARC빌딩·후지테크 본사·센다이트러스트타워·유메가오카 소라토스(JP, 분야: 오피스·상업시설)",
+   "what": "후지테크 클라우드 로봇-엘리베이터 연계",
+   "period": "2023-01 실증~2024-07",
+   "status": "불명",
+   "detail": "오피스 실증(2023-01), 본사·거점 도입(2023-10), 다중 엘리베이터 환승 실증(2024-02), 상업시설 직원용 엘리베이터 1대 배송 연계(2024-07)",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "item": "TE-C05",
+   "where": "분당서울대병원(KR, 분야: 병원)",
+   "what": "이음5G 병원 특화망(기지국 26개) 위 자동이송 로봇 6대 등",
+   "period": "2023-07 구축 보도~",
+   "status": "불명",
+   "detail": "과기정통부 5G 융합서비스 공공의료 분야, KT 컨소시엄. 의료재료·약품·린넨 이송",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "item": "TE-C05",
+   "where": "CJ대한통운 이천 2풀필먼트센터(KR, 분야: 이커머스 풀필먼트)",
+   "what": "와이파이 AP 300대를 5G 특화망 소형 기지국 22개로 교체, AGV·AMR 운용",
+   "period": "2023-05~",
+   "status": "불명",
+   "detail": "와이파이 음영·끊김 반복이 도입 이유, 설비투자 15% 절감·생산성 20% 향상(회사 주장)",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "item": "TE-C05",
+   "where": "LG전자(현장명 미기재, KR, 분야: 제조)",
+   "what": "AMR 와이파이 vs 5G 특화망 8주 비교 테스트",
+   "period": "2026 이전",
+   "status": "불명",
+   "detail": "끊김 약 1,000회 vs 1회(대수 4 vs 7)",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "item": "TE-A12",
+   "where": "Robert Jones and Agnes Hunt Orthopaedic Hospital(GB, 분야: 병원)",
+   "what": "MasterMover SM100+ 전동 터그 2대로 의료장비·식사·폐기물·린넨 트롤리 운반",
+   "period": "불명",
+   "status": "불명",
+   "detail": "최대 500kg 트롤리, 2인 작업을 1인으로",
+   "evidence_refs": [
+    "e24"
+   ]
+  },
+  {
+   "item": "TE-Z04",
+   "where": "부산대학교병원(KR, 분야: 병원 약제부)",
+   "what": "주사약 자동분배시스템(ADS)",
+   "period": "불명",
+   "status": "불명",
+   "detail": "일일 조제 시간 12→9.5시간, 조제 인력 16→5명, 1년 조제 오류 0건(2차 정리 글 기재)",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "item": "TE-Z04",
+   "where": "고려대학교 안산병원(KR, 분야: 병원 약제부)",
+   "what": "주사약 자동 불출 시스템 2대",
+   "period": "불명",
+   "status": "불명",
+   "detail": "월 조제 시간 196시간 절감, 월간 조제·투약 오류 25→4건(2차 정리 글 기재)",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "item": "TE-A01",
+   "where": "코트야드 바이 메리어트 수원(KR, 분야: 호텔)",
+   "what": "LG 클로이 서브봇 2단 서랍형, 승강기 연동 객실 배송",
+   "period": "2022-03~",
+   "status": "불명",
+   "detail": "와인·음식·타월 배송, 최대 17kg",
+   "evidence_refs": [
+    "e35"
+   ]
+  },
+  {
+   "item": "TE-A01",
+   "where": "신라스테이 서초·반얀트리 클럽 앤 스파 서울 등(KR, 분야: 호텔)",
+   "what": "카카오모빌리티 브링+로보티즈 배송 로봇",
+   "period": "2024~",
+   "status": "운영 중",
+   "detail": "가동률 약 8배, 성공률 100%(2026-03 발표)",
+   "evidence_refs": [
+    "e36"
+   ]
+  },
+  {
+   "item": "TE-A01",
+   "where": "호텔 어라운드, 평창(KR, 분야: 호텔·리조트)",
+   "what": "KEENON 로봇 10대(배송 W3, 청소 C40 3대, 레스토랑 T10 2대)",
+   "period": "2026-05 보도~",
+   "status": "불명",
+   "detail": "렌털 기반(검색 요약)",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "item": "TE-A01",
+   "where": "아늑호텔 인천구월점 및 HS오퍼레이션 운영 호텔(KR, 분야: 호텔)",
+   "what": "LG유플러스 실내 배송로봇, 엘리베이터 연동 어메니티·룸서비스",
+   "period": "2025-03~",
+   "status": "불명",
+   "detail": "연내 전 지점(120여 개) 확대 계획",
+   "evidence_refs": [
+    "e38"
+   ]
+  },
+  {
+   "item": "TE-A01",
+   "where": "한화호텔앤드리조트 9개 사업장·롯데호텔 부산 등(KR, 분야: 호텔)",
+   "what": "배송·안내·퇴식 로봇(LG전자 협약), 딜리버리 로봇",
+   "period": "불명~2026-08",
+   "status": "운영 중",
+   "detail": "포시즌스 서울·조선호텔은 도입 계획 없음",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "item": "TE-M02",
+   "where": "SHIP 그랜베이스 도쿄, MFLP 후나바시III(JP, 분야: 병원 SPD 물류센터)",
+   "what": "RENATUS 통합형 자동창고(셔틀 46대, 피킹 스테이션 12곳)로 병원용 의료재료 출하",
+   "period": "2026-02~",
+   "status": "운영 중",
+   "detail": "700평, 최대 1만5,633 버킷·6만 SKU, 병원 내 분산 피킹을 집약, 24시간 피킹 로봇 스테이션 실증 계획",
+   "evidence_refs": [
+    "e43",
+    "e44"
+   ]
+  },
+  {
+   "item": "TE-M02",
+   "where": "쓰촨대학 화시병원(CN, 분야: 병원 2차 창고)",
+   "what": "AI·비전·중량·생체인식 무인 보관 시스템(저가 소모품)",
+   "period": "2024 보고",
+   "status": "불명",
+   "detail": "재고조사 시간 단축·정확도 향상(P<0.05)",
+   "evidence_refs": [
+    "e45"
+   ]
+  },
+  {
+   "item": "TE-M02",
+   "where": "장쑤성종양병원 병동(CN, 분야: 병원 2차 창고)",
+   "what": "일반 소모품 스마트 캐비닛+SPD식 관리",
+   "period": "2023-01~",
+   "status": "불명",
+   "detail": "병동 재고량 약 49% 감소, 도입 전후 비용 합계 250.8만→166.8만 위안, 연휴·대형 병동 보충 문제",
+   "evidence_refs": [
+    "e46"
+   ]
+  }
+ ],
+ "collection_notes": [
+  "검색 사용: WebSearch 19회(한국어 10, 일본어 2, 중국어 3, 영어 4). 예산 소진 후 WebFetch만 사용.",
+  "승강기 연동 비용은 공개 자료가 드묾. 일본로봇공업회 보고서(e6)는 세 방식의 공기·비용 구성만 비교하고 금액은 없음. 기존 B3:e43(국내 대당 1천만 원), B3:e4(해외 뱅크당 15,000~30,000달러)가 여전히 유일한 금액 자료.",
+  "현대엘리베이터 승강기 연동 로봇 수: 2025-03 기사 40여 대(e1) → 2026-04 기사 50대 이상·20여 곳(C8:e34). 연동 소요는 '이틀'(e1)과 '단기간'(C8:e34)으로 표현이 다름.",
+  "KT 호텔 실내 배송로봇 사업 정리·노보텔 앰배서더 서울 동대문 서비스 종료는 검색 요약에만 나왔고, 열어 본 후보 기사 3건(지디넷, 전국매일, 한경비즈니스)에는 없었음. 원문 URL 확인이 필요한 중단 사례.",
+  "와이파이 대 5G 특화망 비교 수치(e14, e15)는 회사·업체 발표이고, e15는 비교 조건의 AMR 대수가 다름(4대 vs 7대). 독립 측정 자료는 미발견.",
+  "병원 물류 자동화 시장 보고서는 범위 정의가 서로 달라(로봇만/기송관 포함/소독·수술 보조 포함) 같은 이름의 시장도 2025년 7억~25.6억 달러로 3배 넘게 차이. 기송관 시장도 10.5억(e28) 대 검색 요약 49억 달러(sphericalinsights, 미열람).",
+  "병원 건물 안 랙 이송 GTP·큐브형 사례는 5차에서도 찾지 못함. 일본은 병원 외부 SPD 거점 자동창고(RENATUS, e43), 중국은 병동 2차 창고의 스마트 캐비닛·무인 보관(e45, e46)이 나옴.",
+  "열지 못한 자료: 경제산업성 'ロボットフレンドリー施設' 자료(meti.go.jp 2503_facilitybook.pdf, 403), 파나소닉 HOSPI FAQ(403), 나고야시립대 반송 로봇 사양서(06shiyousyo_hansou2025-.pdf, 404), 쿠키뉴스(403), emergenresearch(403), G마켓·다나와(403).",
+  "더 훑을 만한 출처: KCA '이음5G 이용자 타입별 주파수 이용안내' PDF, itworld LG유플러스·예스24·큐비콤 이음5G 물류센터 기사(3546974), Supply Chain Dive RaaS 설문(64% 사용) 기사, LG CNS·CJ올리브네트웍스 이음5G 사례, 일본 RFA 인증 엘리베이터 목록, 현대엘리베이터 '미리 API' 개발자 문서.",
+  "새 조사 질문 후보: 병원 IT 부서가 로봇 도입 시 요구받는 와이파이 사양서(제조사별 최소 RSSI·대역·로밍 방식), 국내 로봇 탑승용 엘리베이터 무선통신장치 인증 건수·비용, 호텔·병원 배송로봇의 렌털·구독 월 요금."
+ ]
+}

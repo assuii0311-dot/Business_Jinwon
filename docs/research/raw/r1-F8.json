@@ -1,0 +1,1687 @@
+{
+ "batch": "F8",
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "TE-N03",
+   "summary": "Schmalz 핑거 그리퍼 mGrip Basic(한국어 페이지): 공압 연결로 압축공기 또는 진공을 공급해 핑거를 닫고 연다. 원형(C)·병렬(P) 배치, 핑거 모듈 주름 2~6개, 스타터 세트 원형 최대 4개·병렬 최대 6개 모듈, 그립 거리 100~350mm, 작업물 직경 최대 125mm 또는 100×300mm. 대상으로 제빵 상품, 야채·과일, 불규칙한 패키징, 너트·피팅, 필름·그물망 포장 식품을 들고, 주입백(infusion bag) 픽앤플레이스 영상이 있다. FDA 준수 재질 핑거 모듈 변형이 있다. 가격은 표시되지 않음 (분야: 식품·포장 제조, 의료 소모품 일부)",
+   "figure": "100~350 / 125",
+   "unit": "mm(그립 거리) / mm(작업물 직경)",
+   "evidence_type": "주장",
+   "source_name": "Schmalz 한국어 제품 페이지 mGrip Basic",
+   "source_type": "기업 자료",
+   "url": "https://www.schmalz.com/ko-kr/products/automation-743270/other-gripping-technologies-746237/finger-grippers-312388/finger-grippers-mgrip-basic-742483",
+   "location": "제품 설명·사양·FAQ",
+   "source_date": "2026-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "최대 10kg는 상위 제품 mGrip 사양으로 Basic에 해당하지 않음"
+  },
+  {
+   "ref": "e2",
+   "item": "TE-N03",
+   "summary": "Made-in-China 한국어 판매 페이지에서 중국 장쑤성 무역회사가 소프트 로봇 그리퍼와 공압 그리퍼를 FOB US$35.00~90.00/개로 게시(검색 결과 요약). 소형 파우치 피킹 적합 여부는 표시 없음 (분야: 공통)",
+   "figure": "35.00~90.00",
+   "unit": "US$/개(FOB)",
+   "evidence_type": "사실",
+   "source_name": "Made-in-China.com 한국어 업체 페이지(Jiangsu)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://kr.made-in-china.com/co_egroeco",
+   "location": "업체 상품 목록",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "게시가, 수량·사양 조건 미확인"
+  },
+  {
+   "ref": "e3",
+   "item": "TE-N03",
+   "summary": "Made-in-China 한국어 페이지의 상하이 진공 그리퍼 제조사는 ISO9001:2015 인증을 표기하고 목록 가격을 FOB US$54.8~103.8/개로 게시(검색 결과 요약) (분야: 공통)",
+   "figure": "54.8~103.8",
+   "unit": "US$/개(FOB)",
+   "evidence_type": "사실",
+   "source_name": "Made-in-China.com 한국어 업체 페이지(Shanghai)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://kr.made-in-china.com/co_zeyourobot/",
+   "location": "업체 상품 목록",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "국내 제조사 소프트·진공 그리퍼 가격은 이 검색에서 나오지 않음"
+  },
+  {
+   "ref": "e4",
+   "item": "TE-N03",
+   "summary": "Festo 한국어 페이지는 협동로봇용 로봇 그리퍼 키트를 소개하며, 그중 진공 키트는 초소형 진공 발생기와 진공 흡착컵을 쓴 구성이라고 안내(검색 결과 요약). 가격 미표시 (분야: 제조 공통)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Festo Korea 로봇 그리퍼 키트",
+   "source_type": "기업 자료",
+   "url": "https://www.festo.com/kr/ko/e/solutions/automation-technologies/end-of-arm-tooling/robot-gripper-kits-id_326973",
+   "location": "솔루션 페이지",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": ""
+  },
+  {
+   "ref": "e5",
+   "item": "TE-N03",
+   "summary": "미국 특허 US12083669 'End effector device and system for suction-based grasping of bagged objects'는 흡착으로 봉지 포장 물품을 집을 때 헐거운 봉지 막이 미끄러지거나 말리고, 물품 무게가 봉지를 컵 면에서 벗겨 내며 밀봉이 깨지는 문제와, 얇고 유연한 흡착 플랜지가 빨리 마모되는 문제를 적는다(검색 결과 요약) (분야: 이커머스 풀필먼트)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "USPTO 특허 US12083669",
+   "source_type": "특허",
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12083669",
+   "location": "배경 기술",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "출원인·연도 미확인"
+  },
+  {
+   "ref": "e6",
+   "item": "TE-N03",
+   "summary": "SupplyChain247 기사 'Robotic Grasping Challenges in Warehouse Automation'(Locus Robotics 자료) 검색 요약: 포장이 단단하고 재고가 매우 일정한 통제된 환경에서는 흡착이 효과적·안정적으로 작동할 수 있다고 하고, 품목 특성 변화에 더 잘 맞춰지도록 설계한 멤브레인 기반 엔드이펙터를 소개. 흡착 대 소프트 그리퍼의 실패율 비교 수치는 없음 (분야: 이커머스 풀필먼트)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "SupplyChain247(Locus Robotics 기고)",
+   "source_type": "언론",
+   "url": "https://www.supplychain247.com/article/robotic-grasping-challenges-in-warehouse-automation",
+   "location": "본문",
+   "source_date": "2025",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "원문 403. Locus 블로그 원 URL은 다른 글(KSP 사례)로 연결됨. 시점은 추정"
+  },
+  {
+   "ref": "e7",
+   "item": "TE-N03",
+   "summary": "미국 특허 US12151836 'System and method for grabbing and filling pills into blister packs'는 끝이 열린 프롱(prong)으로 정제를 진공으로 붙잡았다가 블리스터 포켓 위에서 흡인을 줄여 놓는 흡착식 정제 조작기를 청구한다(검색 결과 요약) (분야: 약국·의약품 포장)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "USPTO 특허 US12151836",
+   "source_type": "특허",
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12151836",
+   "location": "청구항·상세 설명",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": ""
+  },
+  {
+   "ref": "e8",
+   "item": "TE-N03",
+   "summary": "미국 특허 US6948608 'Method and a device for transferring blister packs and the like to the feeding line of a packaging machine'는 3축 로봇에 흡착컵 열을 달아 블리스터 팩을 포장기 공급 라인으로 옮기는 구성을 다룬다(검색 결과 요약) (분야: 제약 포장 제조)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "USPTO 특허 US6948608",
+   "source_type": "특허",
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6948608",
+   "location": "상세 설명",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": ""
+  },
+  {
+   "ref": "e9",
+   "item": "TE-N03",
+   "summary": "미국 특허 US8386070·US7930066 'Automated pharmacy admixture system(APAS)'은 바이알·주사기·수액백을 2지·다지 핑거로 잡는다. 이 중 한 특허는 라벨 접착제가 놓을 때 핑거에 달라붙는 문제를 적고, 핑거를 일부만 열고 팔을 살짝 움직여 떼어 내는 방식으로 처리한다고 적는다(검색 결과 요약) (분야: 병원 약제부 조제)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "USPTO 특허 US8386070, US7930066",
+   "source_type": "특허",
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8386070",
+   "location": "상세 설명",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "같은 계열 특허 US7930066 URL: https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7930066. 앰플을 따로 다룬 내용은 검색 결과에 없음"
+  },
+  {
+   "ref": "e10",
+   "item": "RS-04",
+   "summary": "Li 외 'Learning to Optimize Package Picking for Large-Scale, Real-World Robot Induction'(arXiv 2506.09765, 2025-06-11, ISER 2025): Amazon Robotics의 Robot Induction(Robin) 플릿을 참고한 다중 흡착 엔드이펙터 패키지 피킹에서 픽 위치 조정과 흡착컵 선택을 ML로 최적화. 테스트 워크셀에서 200만 회 이상 픽을 평가해 휴리스틱 픽 샘플링 대비 픽 실패율을 약 20% 줄였다고 보고 (분야: 이커머스 물류)",
+   "figure": "2,000,000 / 20",
+   "unit": "회(평가 픽 수) / %(픽 실패율 감소)",
+   "evidence_type": "주장",
+   "source_name": "arXiv 2506.09765",
+   "source_type": "학술",
+   "url": "https://arxiv.org/abs/2506.09765",
+   "location": "초록",
+   "source_date": "2025-06",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "흡착컵 수, 품목 종류는 초록에 없음"
+  },
+  {
+   "ref": "e11",
+   "item": "RS-04",
+   "summary": "산업기술종합연구소(AIST) 2006년 성과 소개: 어지럽게 놓인 광택 있는 의약품 앰플을 카메라 3대 3차원 시각으로 인식해 정리하는 로봇 시스템을 개발. 의료사고 회피와 약사 노동환경 개선이 목적이며, 광택면 인식이 종래 어려웠다고 적음(검색 결과 요약) (분야: 병원 약제부)",
+   "figure": "3",
+   "unit": "대(카메라)",
+   "evidence_type": "주장",
+   "source_name": "AIST Today vol.06-03 p16-17",
+   "source_type": "학술",
+   "url": "https://www.aist.go.jp/Portals/0/resource_images/aist_j/aistinfo/aist_today/vol06_03/vol06_03_p16_17.pdf",
+   "location": "p16-17",
+   "source_date": "2006",
+   "lang": "ja",
+   "source_check": "검색 요약",
+   "note": ""
+  },
+  {
+   "ref": "e12",
+   "item": "TE-N01",
+   "summary": "PHC(PHCbi) 조제실 기술자료 페이지 검색 요약: 앰플·바이알 주사약 払出 시스템이 약품 파손율 '5만 개에 1개 이하'라는 실적값을 내세우고, 잘못 장전된 약제를 감지하는 기능을 둔다고 소개 (분야: 병원 약제부)",
+   "figure": "1/50,000 이하",
+   "unit": "파손율(실적값)",
+   "evidence_type": "주장",
+   "source_name": "PHC Holdings 일본 바이오메디컬 기술자료(조제실)",
+   "source_type": "기업 자료",
+   "url": "https://www.phchd.com/jp/biomedical/applications/technical-documents/dispensary",
+   "location": "기술자료 목록",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "검색 요약",
+   "note": "처리속도 700施用/시간 이상, 대응 크기는 이미 C6:e41·C6:e42에 있음"
+  },
+  {
+   "ref": "e13",
+   "item": "TE-N01",
+   "summary": "파나소닉 기술저널 Vol.56 No.3 논문 'Development of Mechanism to Prevent Injection Drug Breakage with Slimmed Injection-Drug-Dispensing Robot'(파나소닉 헬스케어, 西村 저): 병원 약제부의 수작업 払出을 돕는 2세대 주사약 払出 로봇으로, 파손 손실 없이 정확하게 내보내고 더 좁은 설치 공간에 놓일 수 있다고 영문 초록에 적는다. 본문 절 제목에 트레이 선회(tray swivel) 기구, 포켓 슬라이딩 기구, 파손 방지 기구가 있고 그림 주변에 1000mm, 750mm, 1/50000 수치가 보인다 (분야: 병원 약제부)",
+   "figure": "1/50000",
+   "unit": "(그림 주변 표기, 맥락 미확인)",
+   "evidence_type": "주장",
+   "source_name": "Panasonic Technical Journal Vol.56 No.3 p.108",
+   "source_type": "기업 자료",
+   "url": "https://tech.panasonic.com/jp/phd/pdf/technology-journal/v5603/p0108.pdf",
+   "location": "영문 초록, 절 제목",
+   "source_date": "2010",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "일본어 본문은 글꼴 문제로 추출 불가, 영문 초록과 그림 제목만 읽음. 시점(Vol.56 No.3)은 연도 추정"
+  },
+  {
+   "ref": "e14",
+   "item": "RS-04",
+   "summary": "CiNii 등록 문헌 '薬剤業務における全自動調剤ロボット(PTPシート・散剤・水剤・アンプルピッカーなど)の導入と留意点'이 검색됨. PTP 시트, 산제, 수제, 앰플 피커 등 전자동 조제 로봇 도입과 유의점을 다룬 일본 문헌으로, 본문 내용은 확인하지 못함(검색 결과 요약) (분야: 병원·약국)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "CiNii Research",
+   "source_type": "학술",
+   "url": "https://cir.nii.ac.jp/crid/1520299061024260608?lang=en",
+   "location": "서지 정보",
+   "source_date": "",
+   "lang": "ja",
+   "source_check": "검색 요약",
+   "note": "서지 존재만 확인, 연도·저자 미확인"
+  },
+  {
+   "ref": "e15",
+   "item": "TE-N04",
+   "summary": "한국미스미 공지 검색 요약: FA용 알루미늄 프레임 가격을 개정했고 HFS6-3030, HFS5-2020 등 47개 타입이 대상(2020-03 공지). 카탈로그는 길이별 품번(예: HFS5-2020 800mm, KHFS5-2020 4000mm)을 두고 45도 커트 가공을 주문 옵션으로 제공하며(한쪽 또는 양쪽, 다른 각도는 문의), 2000mm 이상 프레임은 운송 제한으로 배송이 늦어질 수 있다고 안내 (분야: 제조 공통)",
+   "figure": "47",
+   "unit": "개 타입(가격 개정 대상)",
+   "evidence_type": "사실",
+   "source_name": "한국미스미 공지·카탈로그",
+   "source_type": "기업 자료",
+   "url": "https://kr.misumi-ec.com/news/info/2020/03/-fa-6.html",
+   "location": "2020-03 공지",
+   "source_date": "2020-03",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "원문 403. 개정 금액과 원화 단가는 검색 결과에 없음. 같은 사이트 카탈로그 PDF: https://kr.misumi-ec.com/pdf/fa/2013/p1935.pdf"
+  },
+  {
+   "ref": "e16",
+   "item": "TE-N04",
+   "summary": "11번가 해외 판매자 상품 검색 요약: 감속기 일체형 리니어 모터 액추에이터가 판매가 440,000원(할인 30%, 308,000원~), 다른 리니어 전동기·감속기 왕복 액추에이터 서보 모터가 판매가 17,300원(할인가 12,110원)으로 게시. 국내 제조사 가격은 이 검색에서 나오지 않음 (분야: 공통)",
+   "figure": "440,000 / 308,000 / 17,300 / 12,110",
+   "unit": "원(판매가·할인가)",
+   "evidence_type": "사실",
+   "source_name": "11번가 상품 페이지(해외 판매)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.11st.co.kr/products/9401544578",
+   "location": "상품 정보",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "원문 열람 시 상품 내용 미표시. 저가 상품 URL: https://www.11st.co.kr/products/9364332534"
+  },
+  {
+   "ref": "e17",
+   "item": "TE-N04",
+   "summary": "RCDrone 한국어 판매 페이지 검색 요약: 서보 전동 실린더 TDN-065 모델을 5kN(500kg), 최대 1000mm/s, 스트로크 1000mm로 소개. 가격은 검색 결과에 없음 (분야: 공통)",
+   "figure": "5 / 1000 / 1000",
+   "unit": "kN / mm/s / mm(스트로크)",
+   "evidence_type": "주장",
+   "source_name": "RCDrone 한국어 판매 페이지",
+   "source_type": "기업 자료",
+   "url": "https://rcdrone.top/ko/collections/linear-motors",
+   "location": "제품 목록",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": ""
+  },
+  {
+   "ref": "e18",
+   "item": "TE-N04",
+   "summary": "Tavoron(옛 JH Foster, 80/20 구조물 제작 언급) 블로그 '의료 산업용 알루미늄 프레임': 의료시설용 인기 구조물로 이동식 들것, 병원 침대, 작업대, 보관 캐비닛을 들고, 감염병 유행 때 침대 같은 구조물을 빨리 조립하고 필요가 끝나면 분해·보관·재사용할 수 있다고 함. 의료 제조 공장에는 작업 스테이션, 기계 가드, 보관 용기, 스탠드, 테이블. 부식에 강하고 매끄러운 표면은 세척·소독이 쉽다고 하고(시험 근거 없음), 강철과 비슷한 강도, 용접·도장 불필요로 강철의 약 절반 시간에 설치, 강철보다 저렴하다고 주장 (분야: 병원·의료기기 제조)",
+   "figure": "1/2",
+   "unit": "설치 시간(강철 대비)",
+   "evidence_type": "주장",
+   "source_name": "Tavoron 블로그",
+   "source_type": "기업 자료",
+   "url": "https://tavoron.com/resources/blog/aluminum-framing-solutions-for-the-medical-industry/",
+   "location": "본문",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "jhfoster.com 주소에서 301 리디렉트. 게시일 없음(저작권 2026)"
+  },
+  {
+   "ref": "e19",
+   "item": "TE-N04",
+   "summary": "80/20 헬스케어 페이지 검색 요약: 알루미늄 압출 프레임에 모니터 거치대·작업면을 단 모듈식 의료용 컴퓨터 카트와 워크스테이션을 소개하고, 실험실 페이지에서는 랙·카트·선반을 예로 든다. 프로파일 강도가 강철과 비슷하고 무게는 약 1/3이라고 주장 (분야: 병원·실험실)",
+   "figure": "1/3",
+   "unit": "무게(강철 대비)",
+   "evidence_type": "주장",
+   "source_name": "80/20 Inc. 헬스케어 페이지",
+   "source_type": "기업 자료",
+   "url": "https://8020.net/healthcare",
+   "location": "헬스케어 솔루션",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "원문 403. 실험실 페이지: https://8020.net/laboratories"
+  },
+  {
+   "ref": "e20",
+   "item": "TE-N04",
+   "summary": "Machine Design 기사 검색 요약: T-슬롯 알루미늄 압출을 한 면 이상에 T자 홈이 있는 알루미늄 프로파일로 된 모듈식 프레임 시스템으로 설명하고, 자동화부터 의료 실험실까지 쓰인다고 적음 (분야: 공통)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "의견",
+   "source_name": "Machine Design",
+   "source_type": "언론",
+   "url": "https://www.machinedesign.com/mechanical-motion-systems/article/55234126/motion-automation-intelligence-t-slot-aluminum-extrusion-versatile-solutions-for-modern-applications",
+   "location": "본문",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": ""
+  },
+  {
+   "ref": "e21",
+   "item": "TE-N06",
+   "summary": "크몽 가격 가이드 '3D프린팅'(2025-09-17 게시): 크몽 실거래 데이터 기준 단가 최저 5천 원·평균 3만 원·최고 5만 원, 결론부에서는 비용이 5만 원부터 수백만 원까지 다양하다고 함. 기간은 간단한 출력 1~2일, 정밀하거나 큰 출력 7일 이상. 가격 요인으로 출력 방식(FDM 저렴, SLA 정밀·외관, SLS 내구성·고가), 크기, 소재(PLA·ABS·레진·나일론), 후가공(연마·도색·조립), 도면 유무를 듦 (분야: 공통)",
+   "figure": "5,000 / 30,000 / 50,000",
+   "unit": "원(최저/평균/최고 단가)",
+   "evidence_type": "사실",
+   "source_name": "크몽 가격 가이드",
+   "source_type": "조달·가격 데이터",
+   "url": "https://kmong.com/prices/3d%ED%94%84%EB%A6%B0%ED%8C%85",
+   "location": "가격 그래프, 기간·요인 절",
+   "source_date": "2025-09",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "검색 요약은 5만~50만 원(모델링 5~20만, 출력 포함 10~50만), 기간 3~10일이라고 다르게 적음(카테고리 페이지 https://kmong.com/category/146 기준). 단일 플랫폼"
+  },
+  {
+   "ref": "e22",
+   "item": "TE-N06",
+   "summary": "숨고 지역별 3D 프린팅 고수 페이지 검색 요약: 3D 시제품이 개당 평균 3만 원 정도에 거래된다고 표시 (분야: 공통)",
+   "figure": "30,000",
+   "unit": "원/개(평균)",
+   "evidence_type": "사실",
+   "source_name": "숨고 3D 프린팅(인천 계양구 등)",
+   "source_type": "커뮤니티",
+   "url": "https://soomgo.com/a.%EC%9D%B8%EC%B2%9C-%EA%B3%84%EC%96%91%EA%B5%AC/3D-%ED%94%84%EB%A6%B0%ED%8C%85",
+   "location": "평균 비용 항목",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": ""
+  },
+  {
+   "ref": "e23",
+   "item": "TE-N06",
+   "summary": "JLC3DP 한국어 블로그(3D 프린팅 vs CNC 가공): CNC는 ±0.05~0.1mm 수준 공차, 후처리 선택지가 넓고, 3D프린팅 후처리는 서포트 제거·사포질·도색 중심이며, 소량·맞춤 생산과 빠른 프로토타이핑에는 3D프린팅이 유리하다고 설명(검색 결과 요약) (분야: 공통)",
+   "figure": "±0.05~0.1",
+   "unit": "mm(CNC 공차)",
+   "evidence_type": "주장",
+   "source_name": "JLC3DP 한국어 블로그",
+   "source_type": "기업 자료",
+   "url": "https://jlc3dp.com/kr/blog/3d-printing-vs-cnc-machining",
+   "location": "본문",
+   "source_date": "",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "중국 출력 서비스 업체 자료"
+  },
+  {
+   "ref": "e24",
+   "item": "TE-N06",
+   "summary": "Radiology Business 기사 검색 요약: 영상의학 주도 검토에서 병원 내부 3D 프린팅이 외주 대비 모델당 평균 약 70% 비용 절감과 소요 시간 50% 단축을 낼 수 있다고 추정. 다른 기사는 University of Cincinnati Medical Center 내부 출력이 모델당 약 2,200달러(외주 시 약 2,500달러), 출력 시설 1년 운영비 213,450달러라고 전함 (분야: 병원)",
+   "figure": "70 / 50 / 2,200 / 2,500 / 213,450",
+   "unit": "%(비용 절감) / %(시간 단축) / US$/모델 / US$/모델 / US$/년",
+   "evidence_type": "추정",
+   "source_name": "Radiology Business",
+   "source_type": "언론",
+   "url": "https://radiologybusiness.com/topics/healthcare-management/healthcare-economics/house-radiology-3d-printing-could-slash-costs-70-model",
+   "location": "본문",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "Cincinnati 수치 기사: https://radiologybusiness.com/topics/patient-care/house-3d-print-shops-may-save-time-cut-costs-earn-end-users-applause (403). 해부 모델 기준이며 지그·기구 시제품 단가는 아님"
+  },
+  {
+   "ref": "e25",
+   "item": "TE-N06",
+   "summary": "Materialise 사례(North Manchester General Hospital, 영국 NHS 트러스트 4개 병원 중 최대): 외주 3D 프린팅에 연간 £120K를 쓰다가 사내 랩을 세움. 재무 계획에 소재비(g당·소재별·모델별), 프린터 유지보수, 라이선스, 인력, 예상 케이스 수를 넣었고 프린터는 환자 기부금으로 충당. 장비 PolyJet 프린터와 Mimics·ProPlan CMF, 상근 3명이 구강악안면외과 컨설턴트 9명과 협업, 예상 연간 암 20건·외상 8~10건, 첫 케이스 후 4주간 4건. 라이선스는 연중 고정가라 케이스가 많을수록 건당 비용이 낮아진다고 적음 (분야: 병원)",
+   "figure": "120,000 / 3 / 4",
+   "unit": "£/년(외주 지출) / 명(상근) / 건(첫 4주)",
+   "evidence_type": "주장",
+   "source_name": "Materialise 'The Business Case that Started a 3D Lab'",
+   "source_type": "기업 자료",
+   "url": "https://www.materialise.com/en/inspiration/articles/medical-3d-printing-lab",
+   "location": "본문",
+   "source_date": "2017",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "연도는 본문 맥락 추정"
+  },
+  {
+   "ref": "e26",
+   "item": "TE-N06",
+   "summary": "검색 요약: IU Health가 미국 최초급 병원 기반 FDA 허가 3D 프린팅 프로그램(print studio)을 열어 환자 맞춤 해부 모델을 외부 업체 대신 원내에서 만들고 모델 소요 시간을 24시간으로 줄였다고 보도 (분야: 병원)",
+   "figure": "24",
+   "unit": "시간(모델 소요)",
+   "evidence_type": "주장",
+   "source_name": "3DPrinting.com 뉴스",
+   "source_type": "언론",
+   "url": "https://3dprinting.com/news/iu-health-opens-fda-cleared-3d-print-studio-cutting-model-turnaround-to-24-hours/",
+   "location": "본문",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": ""
+  },
+  {
+   "ref": "e27",
+   "item": "TE-N06",
+   "summary": "Formlabs 블로그 검색 요약: 병원 3D 프린팅 랩은 흔히 SLA 프린터 Form 4B 1대와 전문가 1명으로 시작할 수 있다고 함. 별도 검토 글은 병원 내 규정 준수 랩에는 자본 투자, 다직종 인력, ISO 13485·EU MDR에 맞춘 품질경영체계, 지속 유지비가 필요하다고 적음 (분야: 병원)",
+   "figure": "1",
+   "unit": "대(시작 구성 프린터)",
+   "evidence_type": "주장",
+   "source_name": "Formlabs 블로그 'Building A Hospital Medical Lab'",
+   "source_type": "기업 자료",
+   "url": "https://formlabs.com/blog/creating-3d-printing-hospital-lab/",
+   "location": "본문",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "ISO 13485·EU MDR 문장은 3D ADEPT 글(https://3dadept.com/in-house-vs-outsourced-3d-printing-in-healthcare-applications/)일 수 있음, 출처 구분 불확실"
+  },
+  {
+   "ref": "e29",
+   "item": "TE-N07",
+   "summary": "조정환·노희정 「고속 EFEM의 성능평가시스템 개발」(조명·전기설비학회논문지 24권 2호, 2010-02): 반도체 다관절 로봇 EFEM의 성능평가 표준을 제안하고 시험. MCBF(Mean Cycle Between Failure) 시험조건은 연속운전 프로그램 동작속도 100%, 가속 하중 2배, 사이클 수 100,000회, 소음 측정 거리 2m. 판정기준은 초기·50,000·100,000 사이클에서 토크가 기준값 이상, 소음 55dB 이하, 감속기·LM가이드·볼스크류·벨트·풀리·케이블 파손 없음. 결과 소음 51.4→53.6→54.7dB로 적합. 그 밖에 파티클 시험(0.3㎛ 이하 10^6개/m³ 이하), 반복정밀도 0.1mm 이하(결과 R-T 0.0430mm), 부하상태 처짐 ±1mm 이하, 표준 대기조건 15~35℃·25~75%RH·86~106kPa (분야: 반도체 제조)",
+   "figure": "100,000 / 2 / 55",
+   "unit": "사이클 / 배(가속 하중) / dB(소음 기준)",
+   "evidence_type": "사실",
+   "source_name": "조명·전기설비학회논문지 24(2):27-32",
+   "source_type": "학술",
+   "url": "https://koreascience.kr/article/JAKO201015233334324.pdf",
+   "location": "3.2절 표 4~7, 3.3절 표 8",
+   "source_date": "2010-02",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "원문 표 7 제목은 '1000,000사이클'로 오기, 본문 조건은 100,000회"
+  },
+  {
+   "ref": "e30",
+   "item": "TE-N07",
+   "summary": "Oxmaint(CMMS 업체) 블로그(2026-02-19) '병원 배송 로봇 유지보수': MTBF·MTTR·가동률 정의나 목표치는 없고, 부품별 주기로 LiFePO4·VRLA 배터리 18~24개월마다 교체, 다중 LiDAR 500 가동시간마다 청소·정렬·재보정, 구동 모터 2주, 안전 시스템 월 1회, 충전 도크 분기 1회 점검을 제시. 계획 외 정비 중단을 30~50% 줄일 수 있다는 보고를 인용하고, TUG 1대 하루 50회 이상 배송(200병상), TUG 약 14만 달러, Moxi 구독 연 2만 달러 이상, Zena RX 런타임 10시간·완충 약 3.2시간을 적음 (분야: 병원)",
+   "figure": "18~24 / 500 / 30~50",
+   "unit": "개월(배터리 교체) / 가동시간(LiDAR 재보정) / %(계획 외 중단 감소)",
+   "evidence_type": "주장",
+   "source_name": "Oxmaint 블로그",
+   "source_type": "기업 자료",
+   "url": "https://oxmaint.com/industries/healthcare/hospital-delivery-robot-maintenance-scheduling",
+   "location": "본문",
+   "source_date": "2026-02",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "수치 출처 표시 없음, 실측 고장률 없음"
+  },
+  {
+   "ref": "e31",
+   "item": "TE-N07",
+   "summary": "엘레멘트코리아 블로그(2026-04-03) '신뢰성 시험 성적서': 신뢰성 시험을 환경(온습도, 진동·충격, 먼지, 염수, 부식), 기구, 전기, 불량 분석 시험으로 나누고 수명 시험으로 HALT·가속 수명 시험을 든다. 규격은 IEC, MIL-STD, KS, ISO를 언급. 기간은 일반 진동·온습도 시험이 '수일 이내', 가속 수명·장시간 내구 시험은 '수주 이상'. KOLAS 인정 기관 성적서가 국내외 공인 효력을 가질 수 있다고 함. 비용은 언급 없음 (분야: 공통)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "엘레멘트코리아 블로그",
+   "source_type": "기업 자료",
+   "url": "https://elementkorea.kr/%EC%8B%A0%EB%A2%B0%EC%84%B1-%EC%8B%9C%ED%97%98-%EC%84%B1%EC%A0%81%EC%84%9C-%EC%99%9C-%EB%B0%9B%EC%95%84%EC%95%BC-%ED%95%A0%EA%B9%8C/",
+   "location": "본문",
+   "source_date": "2026-04",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e32",
+   "item": "TE-N07",
+   "summary": "헬로티(2026-02-28) 에스비비테크(SBBTECH) 기사: 하모닉 감속기(SSHG, SSCG 등)와 모터·감속기 일체형 M 액추에이터 시리즈를 만들고 현대차그룹 모베드(MobED)에 조향·편심 구동기를 공급. 품질 관리로 전수 검사, 공정별 Cp/Cpk 관리, 내구 시제품 장기 시험, 핵심 공정 내재화를 든다. 시험 시간·사이클·MTBF 수치와 가격은 없음 (분야: 로봇 부품 제조)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "헬로티",
+   "source_type": "언론",
+   "url": "https://hellot.net/mobile/article.html?no=110762",
+   "location": "본문",
+   "source_date": "2026-02",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "TE-N04(국내 액추에이터 공급사)와도 관련"
+  },
+  {
+   "ref": "e33",
+   "item": "TE-N07",
+   "summary": "한국전자기술연구원(KETI) 신뢰성 평가·고장분석 시험의뢰서 양식(2024-11-15판, 2026-01-21판 docx)이 공개되어 있다(검색 결과). 수수료·기간 정보는 검색 결과에 없음 (분야: 공통)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "KETI 신뢰성 시험의뢰서 양식",
+   "source_type": "공공·법령",
+   "url": "https://www.keti.re.kr/reliability/file_down/[양식]시험의뢰서(F)_241115.pdf",
+   "location": "양식",
+   "source_date": "2024-11",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "2026-01판: https://www.keti.re.kr/reliability/sub/[양식]시험의뢰서(F)_260121.docx"
+  },
+  {
+   "ref": "e34",
+   "item": "TE-N07",
+   "summary": "Nemko 한국어 서비스 페이지에 제품 신뢰성 시험(reliability testing) 항목이 있다(검색 결과). 넴코코리아는 KTC 협약 KC 안전확인 시험기관으로 이미 기록됨(C1:e60) (분야: 공통)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Nemko 한국어 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.nemko.com/ko/services/product-testing/reliability",
+   "location": "서비스 페이지",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "내용 미확인"
+  },
+  {
+   "ref": "e35",
+   "item": "RS-04",
+   "summary": "IEEE Spectrum 보도(2017-07 대회): 일본 나고야 RoboCup과 함께 열린 Amazon Robotics Challenge 2017에 16개 팀이 참가. 과제는 선반에서 목표 물품을 집어 상자에 넣는 피킹, 토트에서 꺼내 보관대에 넣는 스토잉, 두 과제를 한 번에 하는 최종 과제이며, 성공·정리된 포장·속도에 점수를 주고 물품 '심각한 손상'은 감점. 우승팀 ACRV(호주 QUT)의 Cartman은 대회 유일의 직교좌표(갠트리) 로봇으로 클로와 흡착 그리퍼를 모두 갖췄고 상금 US$80,000. 대부분 팀은 흡착을 주로 쓰고 필요할 때 기계식 파지를 쓰는 하이브리드였고, 첫 파지 실패를 감지·대응해야 했다. 편집자는 영상상 사람 수준 신뢰성과는 거리가 있다고 평가 (분야: 이커머스 물류)",
+   "figure": "16 / 80,000",
+   "unit": "팀 / US$(우승 상금)",
+   "evidence_type": "사실",
+   "source_name": "IEEE Spectrum",
+   "source_type": "언론",
+   "url": "https://spectrum.ieee.org/aussies-win-amazon-robotics-challenge",
+   "location": "본문",
+   "source_date": "2017-07",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "마지막 평가는 의견"
+  },
+  {
+   "ref": "e36",
+   "item": "RS-04",
+   "summary": "Amazon 보도자료 검색 요약: 2017 ARC 종합 우승 ACRV(QUT), 2위 NimbRo(본대학), 3위 난양공대(NTU). 피킹 과제 1위 NTU, 스토잉 과제 1위 MIT-Princeton. ACRV는 개별 과제 상위 3위 밖이었으나 결합 최종 라운드에서 1위. 결선 솔루션은 물체 인식, 파지 계획, 컴플라이언트 조작, 동작 계획, 오류 복구를 결합 (분야: 이커머스 물류)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Amazon 보도자료(press.aboutamazon.com)",
+   "source_type": "기업 자료",
+   "url": "https://press.aboutamazon.com/2017/8/australian-centre-for-robotic-vision-from-australia-wins-grand-championship-at-2017-amazon-robotics-challenge",
+   "location": "보도자료",
+   "source_date": "2017-08",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "같은 내용 MMH·Robotics247·Business Wire·Robohub 게재"
+  },
+  {
+   "ref": "e37",
+   "item": "RS-04",
+   "summary": "Correll 외 10인 'Analysis and Observations from the First Amazon Picking Challenge'(arXiv 1601.05484, v1 2016-01-21, v3 2017-09-22): 첫 Amazon Picking Challenge 참가 26개 팀에 28문항 설문(팀 배경, 기구 설계, 인지 장치, 계획·제어)을 하고 경향을 대회 성적과 연결해 관찰·교훈을 정리 (분야: 이커머스 물류)",
+   "figure": "26 / 28",
+   "unit": "팀 / 설문 문항",
+   "evidence_type": "사실",
+   "source_name": "arXiv 1601.05484",
+   "source_type": "학술",
+   "url": "https://arxiv.org/abs/1601.05484",
+   "location": "초록",
+   "source_date": "2016-01",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "흡착·핑거 분포 등 본문 수치는 PDF 용량 초과로 미확인"
+  },
+  {
+   "ref": "e38",
+   "item": "RS-04",
+   "summary": "미국 특허 US12702624 'Connected medication dispenser' 검색 요약: 흡착식 피킹에서 한 번에 두 개 이상 집히거나 정해진 시간 안에 진공이 오르지 않으면 실패로 판정하고, 단위 약의 크기·모양·무게에 맞게 진공을 조정할 수 있다고 적음 (분야: 투약·약국)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "USPTO 특허 US12702624",
+   "source_type": "특허",
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12702624",
+   "location": "상세 설명",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": ""
+  },
+  {
+   "ref": "e39",
+   "item": "RS-04",
+   "summary": "미국 특허 US12697718(구분되지 않은 의료 소모품을 메타데이터로 정해진 보관 칸에 분류하는 시스템) 검색 요약: 흡착 그리퍼는 진공이 문턱값에 못 미치면 다시 시도하고, 기계식 그리퍼는 힘이 고르지 않음을 감지하면 위치를 바꾼다고 적음 (분야: 병원 소모품)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "USPTO 특허 US12697718",
+   "source_type": "특허",
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12697718",
+   "location": "상세 설명",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": ""
+  },
+  {
+   "ref": "e40",
+   "item": "TE-N03",
+   "summary": "미국 특허 US12286314·US11964829 'Gripper for a picking device' 검색 요약: 소형 의약품 포장(상자)용 피킹 장치 그리퍼로, 흡착 조(jaw)에 포장 표면과의 마찰을 높이는 점착 요소를 단 구성 (분야: 약국 피킹 로봇)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "USPTO 특허 US12286314",
+   "source_type": "특허",
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12286314",
+   "location": "청구항",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "출원인 미확인. 관련 특허 https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11964829"
+  },
+  {
+   "ref": "e41",
+   "item": "TE-N01",
+   "summary": "Cintas 사례 자료: 미국 뉴욕주 Riverhead의 Peconic Bay Medical Center(182병상, 의료진 200명, 연 약 3,700건 수술)가 열린 선반에 두던 스크럽이 사재기·분실·외부 세탁 혼선으로 모자라자 Cintas 스크럽 렌탈 프로그램을 도입. Cintas가 상의·하의·긴소매 재킷을 사서 배출기(dispensing machine)에 채우고, 직원은 기존 사원증을 긁어 꺼내며 상·하의 사이즈를 따로 고를 수 있다. 기계는 400세트를 담고, 사용한 스크럽은 기계의 반납 도어에 넣으며, 반납 전 가져갈 수 있는 수량을 제한하고 누가 언제 반납했는지 보고서를 낸다. Cintas가 매주 수거·세탁·개별 비닐 포장 후 재보충하며, 접어서 배출. 결과는 정성 서술(EVS·린넨 인력 부담 감소, 재고 비용 감소) (분야: 병원)",
+   "figure": "400 / 182 / 3,700",
+   "unit": "세트(기계 용량) / 병상 / 건/년(수술)",
+   "evidence_type": "주장",
+   "source_name": "Cintas 사례 PDF 'Peconic Bay Medical Center'",
+   "source_type": "기업 자료",
+   "url": "https://www.cintas.com/pdf/peconic-bay.pdf",
+   "location": "Opportunity·Solution·Results",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "작성 연도 표시 없음(AORN 2010 권고 인용으로 2010년 이후). 배출 기구 방식은 미기재"
+  },
+  {
+   "ref": "e42",
+   "item": "TE-N01",
+   "summary": "Coinadrink(영국) 병원용 PPE·스크럽 자판기 페이지: 상업용 스낵 자판기 플랫폼을 개조해 접은 스크럽·튜닉·바지·일회용 가운을 보관·배출하고, 요청 시 장갑·마스크·보안경을 함께 구성. 사원증(fob)·카드 인증, 기기 번호·일시·직원 식별자·품목 자동 기록, 1인·교대별 수량 제한 설정. 병원이 직접 채우는 셀프필 방식이며 재고 부족 알림 가능. NHS 신탁·민간 병원·독립 진료소에 공급한다고 하나 병원명·대수·가격은 없음. 운영·렌탈 기기 무료 배송·설치·교육 (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Coinadrink 'PPE Vending for Healthcare'",
+   "source_type": "기업 자료",
+   "url": "https://coin-a-drink.co.uk/solutions/ppe-vending-for-healthcare/",
+   "location": "본문",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "배출 기구(나선 등)는 명시되지 않음"
+  },
+  {
+   "ref": "e43",
+   "item": "TE-N01",
+   "summary": "미국 특허 US9305418 'Vending machine for scrubs with time expiring badges and related methods' 등 스크럽 배출 특허 배경 검색 요약: 병원이 탈의실에 깨끗한 스크럽을 쌓아 두면 하루 중 사라지는 경향이 있었고, 24시간 상주 배부 창구는 운영비가 컸다고 적음. 관련 특허로 'Scrub dispensing cabinet'(US6223934), 'Scrub returns cabinet'(US6439500), 'Garment dispensing and receiving apparatus having a removable cartridge body'(US6502718)가 검색됨 (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "USPTO 특허 US9305418 외",
+   "source_type": "특허",
+   "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9305418",
+   "location": "배경 기술",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": ""
+  },
+  {
+   "ref": "e44",
+   "item": "TE-N01",
+   "summary": "메디칼타임즈 기사 검색 요약(2019): 대일테크가 Omnicell 의약품 자동배출 캐비닛(ADC)을 소개하며 처방에 따른 정확한 불출과 병동 재고 관리, 병원 전산 연계로 진료비 청구·마약·향정신성 의약품 관리에 도움이 된다고 설명 (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "메디칼타임즈",
+   "source_type": "언론",
+   "url": "https://www.medicaltimes.com/Main/view.html?ID=1127697",
+   "location": "본문",
+   "source_date": "2019",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "원문 503. 국내 병동 의료소모품 무인 불출기(자판기형) 도입 사례는 이 검색에서 나오지 않음"
+  },
+  {
+   "ref": "e45",
+   "item": "TE-N08",
+   "summary": "크몽 'KC인증 대행 서비스 시험소 출신 전문가 직접 진행': 전기용품(안전인증·안전확인), 생활용품, 어린이제품, 전자파인증 대상. 패키지 STANDARD 5,000원·1일(상담), DELUXE 200,000원·15일(컨설팅+취득 대행), PREMIUM 500,000원·45일(부적합 가능성 사전 검토 추가). 비용은 '시험소가 책정한 시험비(실비) + 컨설팅비'로 산정하며, 부적합으로 인증 불가 시 시험비 일부 환불 가능·컨설팅비 환불 불가, 결제 수수료 4.5% 추가 (분야: 공통)",
+   "figure": "200,000 / 15 / 500,000 / 45",
+   "unit": "원 / 일 / 원 / 일",
+   "evidence_type": "사실",
+   "source_name": "크몽 서비스 페이지",
+   "source_type": "조달·가격 데이터",
+   "url": "https://kmong.com/gig/490435",
+   "location": "패키지 표, 서비스 설명",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "시험비 별도. 다른 대행 상품 검색 요약: 안전인증+전자파 단일 건 12일 소요 패키지(kmong.com/gig/751046 또는 749785, 어느 쪽인지 미확인)"
+  },
+  {
+   "ref": "e46",
+   "item": "TE-N08",
+   "summary": "엘레멘트코리아 블로그(2026-02-26) '피지컬 AI 로봇 필수 인증 3가지': 전기안전(IEC 60204-1; 절연 내력·접지 연속성·누설전류·온도 상승·단락 보호; 국내 KC, 유럽 CE LVD, 북미 UL), EMC(KC·CE·FCC, 무선 탑재 시 RED), 배터리(운송 UN 38.3 8개 항목, 제품 IEC 62133, 국내 유통 KC 62133). 전기안전·EMC·배터리 시험은 최소 3~6개월 이상 준비가 필요하고 수출 계획 시 양산 6~9개월 전부터 준비하라고 함. 적용 예로 물류창고 자율주행 로봇, 병원·호텔에서 사람을 돕는 로봇을 듦. 비용 언급 없음 (분야: 병원·물류·호텔 공통)",
+   "figure": "3~6 / 6~9",
+   "unit": "개월(준비 기간) / 개월(양산 전 준비 시작)",
+   "evidence_type": "주장",
+   "source_name": "엘레멘트코리아 블로그",
+   "source_type": "기업 자료",
+   "url": "https://elementkorea.kr/?p=8096",
+   "location": "본문",
+   "source_date": "2026-02",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "기능안전 내용 없음"
+  },
+  {
+   "ref": "e47",
+   "item": "TE-N08",
+   "summary": "MTN(2026-04-20): 국가기술표준원이 반려로봇을 KS 인증 대상 품목으로 지정. 한국로봇산업진흥원이 인증기관 평가를 거쳐 절차를 진행할 전망. 심사 항목은 음성·얼굴 인식 등 상호작용 성능, 위급 상황 대응, 배터리 과열·고온 내열·화재 시 내화성 등 안전성, 공장 품질경영 체계(공정·자재·AS), 사후관리(3년 단위, 1년 정기심사, 시판품 조사, 표시·판매 정지 가능). 비용·기간 수치 없음. 개인서비스용 로봇 출하액 4,330억 원(2024년 기준 실태조사) (분야: 개인 서비스·돌봄 로봇)",
+   "figure": "4,330억",
+   "unit": "원(개인서비스용 로봇 출하액, 2024)",
+   "evidence_type": "사실",
+   "source_name": "MTN 머니투데이방송",
+   "source_type": "언론",
+   "url": "https://news.mtn.co.kr/news-detail/2026042014042480949",
+   "location": "본문",
+   "source_date": "2026-04",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "KS 표준 번호 미기재. TE-N07(신뢰성·내구 심사)과도 관련"
+  },
+  {
+   "ref": "e48",
+   "item": "TE-N04",
+   "summary": "영국 소매점 123-3D가 3030 알루미늄 프로파일 1m를 £20.75(VAT 20% 포함)로 게시(검색 결과 요약). 국내 쇼핑몰의 3030·2020 1m 원화 가격은 두 차례 한국어 검색에서 나오지 않음 (분야: 공통·3D프린터 DIY)",
+   "figure": "20.75",
+   "unit": "£/1m(VAT 포함)",
+   "evidence_type": "사실",
+   "source_name": "123-3D",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.123-3d.co.uk/123-3D-Aluminium-profile-3030-extrusion-1m-length-123-3D-brand-i2331.html",
+   "location": "상품 페이지",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": ""
+  },
+  {
+   "ref": "e49",
+   "item": "TE-N04",
+   "summary": "Accio(중국 도매 플랫폼) 한국어 페이지 검색 요약: 3030 프로파일이 최소 주문 500kg 조건 도매가로 게시되고 46,000개 이상 제품·12,000개 이상 공급업체 목록 형태 (분야: 공통)",
+   "figure": "500",
+   "unit": "kg(최소 주문)",
+   "evidence_type": "사실",
+   "source_name": "Accio 한국어 페이지",
+   "source_type": "조달·가격 데이터",
+   "url": "https://ko.accio.com/plp/프로파일3030",
+   "location": "목록",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "소매 1m 가격과 기준이 다름"
+  },
+  {
+   "ref": "e50",
+   "item": "TE-N04",
+   "summary": "삼익THK(대구광역시 달서구 성서동로 163) 홈페이지: 산업 로봇, 비전 시스템, 협동 로봇, 자율 이동 로봇, 직교좌표 로봇, LM가이드, 볼나사를 주요 제품으로 걸고, 메뉴에 리니어모터 로봇, 정밀 스테이지, 공정장비, 면진장치가 있다. LM가이드·볼나사는 외부 사이트(e-lmsystem.co.kr)로 연결. 가격 표시 없음 (분야: 제조 공통)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "삼익THK 홈페이지",
+   "source_type": "기업 자료",
+   "url": "http://www.samickthk.co.kr/kr/index",
+   "location": "메인 페이지",
+   "source_date": "2026-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "e-lmsystem.co.kr은 열었으나 본문이 비어 있음"
+  }
+ ],
+ "not_found": [
+  {
+   "item": "TE-N03",
+   "queries": [
+    "소프트 그리퍼 진공 그리퍼 국내 제조사 가격 소형 포장 파우치 피킹"
+   ],
+   "note": "국내 제조사 소프트·진공 그리퍼 제품·가격 미발견(중국 공급사·독일 업체만 나옴). 국내 진공 부품사 홈페이지(vtec.co.kr) 열람 시 503"
+  },
+  {
+   "item": "TE-N03",
+   "queries": [
+    "suction cup vs soft gripper polybag blister small box e-commerce piece picking grasp failure rate"
+   ],
+   "note": "병원 밖 쪽: 흡착 대 소프트 그리퍼 실패율 비교 수치 미발견"
+  },
+  {
+   "item": "TE-N03",
+   "queries": [
+    "robot gripper ampoule vial blister pack hospital pharmacy suction gripper picking",
+    "アンプル バイアル 把持 ロボットハンド 吸着 病院 薬剤部 注射薬 自動",
+    "robotic picking medication boxes blister packs pharmacy grasping research paper success rate suction gripper deformable packaging"
+   ],
+   "note": "병원 쪽: 특허·연구·장비 사양은 나왔으나 상용 그리퍼의 앰플·블리스터 실측 파지 성공률은 미발견"
+  },
+  {
+   "item": "TE-N04",
+   "queries": [
+    "알루미늄 프로파일 가격 1m 2020 3030 국내 판매 미스미 코리아 커팅 주문",
+    "알루미늄 프로파일 3030 2020 1m 가격 원 판매 절단 무료 국내 프로파일 쇼핑몰"
+   ],
+   "note": "국내 쇼핑몰 2020·3030 프로파일 1m 원화 가격 미발견. 한국미스미 사이트 403, 나비엠알오 무응답, 디바이스마트 검색 결과 미표시"
+  },
+  {
+   "item": "TE-N04",
+   "queries": [
+    "리니어 액추에이터 전동 실린더 스테핑모터 가격 국내 제조사 쇼핑몰 원"
+   ],
+   "note": "국내 제조사 리니어 액추에이터·모터 가격 미발견(해외 판매 11번가 상품만)"
+  },
+  {
+   "item": "TE-N04",
+   "queries": [
+    "aluminum extrusion T-slot framing hospital medical equipment cart pharmacy automation case study 80/20 item"
+   ],
+   "note": "병원 쪽: 의료용 카트·침대·작업대 활용 서술은 있으나 병원 약국·물류 자동화 장비를 프로파일로 만든 구체 사례는 미발견"
+  },
+  {
+   "item": "TE-N06",
+   "queries": [
+    "시제품 제작 비용 기간 3D프린팅 판금 CNC 견적 비교 하드웨어 스타트업 후기"
+   ],
+   "note": "병원 밖 쪽: 국내 판금·CNC 단가 비교와 하드웨어 스타트업 후기 미발견(3D프린팅 가격만)"
+  },
+  {
+   "item": "TE-N06",
+   "queries": [
+    "hospital in-house 3D printing lab cost per part turnaround point-of-care device prototypes jigs fixtures"
+   ],
+   "note": "병원 쪽: 해부 모델 비용만 나오고 병원 원내 지그·기구·장비 시제품 단가는 미발견"
+  },
+  {
+   "item": "TE-N07",
+   "queries": [
+    "hospital robot reliability field data mean time between failures downtime pneumatic tube or delivery robot uptime study"
+   ],
+   "note": "병원 쪽: 병원 배송 로봇·기송관의 실측 MTBF·가동률 미발견(점검 주기·사람 개입 등 대리 지표만)"
+  },
+  {
+   "item": "TE-N07",
+   "queries": [
+    "로봇 신뢰성 시험 MTBF 연속 동작 시험 시험기관 수수료 기간 KTL 한국로봇산업진흥원 신뢰성 인증",
+    "신뢰성 인증 RS 인증 수수료 기간 시험기관 로봇 부품 감속기 액추에이터 수명시험"
+   ],
+   "note": "국내 시험기관의 로봇 신뢰성·연속 동작 시험 수수료표와 처리기간 미발견. 한국로봇산업진흥원 로봇 신뢰성 인증 자료 미발견"
+  },
+  {
+   "item": "TE-N01",
+   "queries": [
+    "병원 의료소모품 자동불출기 스마트 자판기 도입 병동 소모품 무인 불출 사례"
+   ],
+   "note": "병원 쪽(국내): 병동 의료소모품 자판기형 무인 불출기 도입 사례 미발견. 나온 국내 자료는 이미 수집된 양산부산대병원 자동창고, 동서신의학병원 바코드 물류, 2019 ADC 소개"
+  },
+  {
+   "item": "TE-N01",
+   "queries": [
+    "hospital supply vending machine PPE scrubs dispensing helix locker nurses case study units installed"
+   ],
+   "note": "병원 쪽(해외): 나선·락커 등 배출 기구 방식과 설치 대수를 밝힌 병원 사례 미발견"
+  },
+  {
+   "item": "TE-N08",
+   "queries": [
+    "배송로봇 서빙로봇 병원 물류로봇 KC 인증 전자파 적합성 취득 기간 비용 사례"
+   ],
+   "note": "병원 쪽·병원 밖 쪽 모두: 배송·서빙·병원 물류로봇의 실제 KC 취득 기간·비용 사례 미발견"
+  },
+  {
+   "item": "RS-04",
+   "queries": [
+    "Amazon Robotics Challenge 2017 results winning team gripper suction Cartman stow pick lessons learned",
+    "robotic picking medication boxes blister packs pharmacy grasping research paper success rate suction gripper deformable packaging"
+   ],
+   "note": "ARC 공식 교훈 보고서와 약국 블리스터·의약품 상자 파지 성공률 학술 수치 미발견. 2015 APC 분석 논문 PDF는 10MB 초과로 본문 미확인. 한국어(국내 논문)·중국어 연구 검색은 예산 소진으로 미실행"
+  }
+ ],
+ "tech_cards": [
+  {
+   "item": "TE-N03",
+   "기능": "로봇팔·갠트리 끝에서 소형 포장 물품(블리스터, 앰플·바이알, 파우치·폴리백, 소형 상자)을 집고 놓는 엔드이펙터. 진공 흡착, 소프트(공압 주름 핑거·멤브레인), 핑거(2지·다지·클로), 흡착+핑거 혼합형이 있음",
+   "작동 원리": "진공 흡착: 진공 발생기(이젝터)와 흡착컵으로 음압을 만들어 붙잡음(e4), 진공이 정해진 시간 안에 오르지 않거나 두 개 이상 집히면 실패로 판정하고 품목 크기·모양·무게에 맞게 진공을 조정(e38), 문턱값 미달 시 재시도(e39), 정제는 끝이 열린 프롱으로 흡착 후 흡인을 줄여 놓음(e7), 블리스터 팩은 3축 로봇의 흡착컵 열로 이송(e8). 소프트: 공압 연결로 압축공기 또는 진공을 넣어 주름 핑거를 닫고 엶(e1), 멤브레인 엔드이펙터는 품목 형태에 맞춰 변형(e6). 핑거: 2지·다지 조로 바이알·주사기·수액백을 잡음(e9), 기계식 그리퍼는 힘이 고르지 않으면 위치를 바꿈(e39). 혼합: 흡착 조에 점착 요소를 달아 상자 표면 마찰을 높임(e40), 흡착 위주에 필요할 때 기계식 파지(ARC 2017 다수 팀, 우승 Cartman은 흡착+클로, e35)",
+   "대표 제품·공급사": "Schmalz mGrip·mGrip Basic(e1), Festo 협동로봇 그리퍼 키트(e4), 중국 소프트·진공 그리퍼 공급사(Made-in-China 게시, e2, e3), Robotiq Adaptive Gripper(E3:e23), CZ EVS01 흡착 그리퍼(E3:e25), ABB Item Picker 흡착(E9:e21), Locus Robotics 멤브레인 엔드이펙터(e6)·Nexera NeuraGrasp(E9:e43), Amazon Robin 다중 흡착(e10). 국내 제조사 소프트·진공 그리퍼는 이번 검색에서 확인되지 않음",
+   "용량·처리량": "Amazon Robin 다중 흡착 엔드이펙터: 테스트 셀에서 200만 회 이상 픽 평가, ML 최적화로 픽 실패율 약 20% 감소(e10). ABB Item Picker 시간당 최대 1,400개 주장(E9:e21)",
+   "크기·설치 조건": "mGrip Basic 그립 거리 100~350mm, 원형 최대 4개·병렬 최대 6개 핑거 모듈, 작업물 직경 최대 125mm 또는 100×300mm(e1)",
+   "다룰 수 있는 품목": "[병원·약국] 정제→블리스터 충전(흡착 프롱, e7), 소형 의약품 상자(흡착 조+점착, e40), 바이알·주사기·수액백(핑거, e9), 광택 있는 앰플(3차원 시각 인식, e11), 주입백 픽앤플레이스(mGrip 영상, e1). [식품·제조] 제빵·과채·불규칙 포장·필름·그물망 포장 식품·너트·피팅(e1). [풀필먼트] 포장이 단단하고 재고가 일정하면 흡착 안정(e6), 폴리백·봉지 포장은 흡착 시 미끄러짐·벗겨짐(e5), 택배 패키지(e10)",
+   "적용 사례": "[병원] 약제부 무균 조제 APAS 핑거 그리퍼 특허(e9), AIST 앰플 인식·정리 로봇 연구(2006, e11), 수술실 Fetch+CZ EVS01 흡착 그리퍼 ORB 연구(E3:e25), Moxi의 Robotiq 그리퍼(E3:e23) / [약국·의약품 포장] 블리스터 정제 충전 흡착 특허(e7), 소형 의약품 상자 피킹 장치 그리퍼 특허(e40), 상하이 약국 Galbot 파지(E9:e20) / [제약 제조] 블리스터 팩 포장기 공급 흡착컵 이송(e8) / [풀필먼트] Amazon Robin(e10), ARC 2017(e35), 폴리백 흡착 특허(e5) / [식품·제조] Schmalz mGrip(e1)",
+   "연동 방식": "공압(압축공기·진공) 공급, Schmalz 제어 모듈 SRCU Mini·SRCU Basic(공급 압력 3.0~6.9bar)과 함께 작동(e1)",
+   "안전·인증": "",
+   "위생": "mGrip은 FDA 준수 재질 핑거 모듈 변형이 있고 중간 수준 위생 요구 식품에 쓴다고 안내(e1)",
+   "유지보수": "얇고 유연한 흡착 플랜지는 빨리 마모(e5)",
+   "가격": "중국 소프트·공압 그리퍼 FOB US$35.00~90.00/개, 중국 진공 그리퍼 FOB US$54.8~103.8/개(e2, e3). Schmalz·Festo는 공개 가격 없음(e1, e4)",
+   "리드타임": "",
+   "알려진 문제": "폴리백은 흡착 시 막이 미끄러지거나 말리고 무게로 벗겨져 밀봉이 깨짐(e5). 라벨 접착제가 핑거에 붙어 놓을 때 떨어지지 않음(e9). 광택 앰플은 인식이 어려움(e11). 첫 파지 실패를 감지·대응해야 하고 대회 우승 시스템도 사람 수준 신뢰성과 거리가 있다는 평가(e35). 흡착 대 소프트 그리퍼 실패율 비교 수치는 공개 자료에서 나오지 않음(e6). 피킹 성공률 98% 아래면 그리퍼·카메라 로그 점검 권고(E9:e14)",
+   "evidence_refs": [
+    "e1",
+    "e2",
+    "e3",
+    "e4",
+    "e5",
+    "e6",
+    "e7",
+    "e8",
+    "e9",
+    "e10",
+    "e11",
+    "e35",
+    "e38",
+    "e39",
+    "e40",
+    "E3:e23",
+    "E3:e25",
+    "E9:e14",
+    "E9:e20",
+    "E9:e21",
+    "E9:e43"
+   ]
+  },
+  {
+   "item": "TE-N04",
+   "기능": "장비 골격·이동축·구동을 카탈로그 표준 부품(알루미늄 T-슬롯 프로파일, LM가이드·볼나사, 리니어 액추에이터·전동 실린더, 모터·감속기, 갠트리)으로 구성",
+   "작동 원리": "T-슬롯 프로파일: 한 면 이상에 T자 홈이 있는 알루미늄 압출재를 브래킷·볼트로 조립하는 모듈식 프레임(e20), 용접·도장·프라이머 없이 조립(e18). 전동 실린더: 서보 모터+스크루로 직선 추력(e17). 감속기 일체형 액추에이터: 모터와 하모닉 감속기 일체(e32). 갠트리: drylin XYZ 직교 구성(B5:e31)",
+   "대표 제품·공급사": "[국내] 한국미스미(HFS5-2020, HFS6-3030 등 FA 프레임, 커트 가공, e15), 삼익THK(대구, LM가이드·볼나사·직교좌표·리니어모터 로봇, e50), 에스비비테크(하모닉 감속기 SSHG·SSCG, M 액추에이터, e32). [해외] 80/20 Inc.(e19), Tavoron(80/20 구조물, e18), igus drylin 갠트리(B5:e31, B5:e45), MISUMI 일본(E8:e36), 중국 공급사(Made-in-China·Accio, e49), RCDrone 서보 전동 실린더(e17)",
+   "용량·처리량": "서보 전동 실린더 TDN-065: 5kN(500kg), 최대 1000mm/s, 스트로크 1000mm(e17)",
+   "크기·설치 조건": "미스미 길이별 품번(HFS5-2020 800mm, KHFS5-2020 4000mm 등), 2000mm 이상 프레임은 운송 제한으로 배송 지연 가능, 45도 커트 가공 옵션(e15)",
+   "다룰 수 있는 품목": "",
+   "적용 사례": "[병원] 알루미늄 프레임 들것·병원 침대·작업대·보관 캐비닛, 감염병 유행 시 빠른 조립·분해 재사용(e18), 의료용 컴퓨터 카트·워크스테이션(e19), 소형 약국 의약품 배출 장치 drylin 갠트리(B5:e45), 약국 조제 시제품 3축 갠트리(B5:e44), HOSBOT SmartRack 리니어 액추에이터 잠금(E2:e33) / [실험실] 랙·카트·선반(e19) / [제조] 의료기기 공장 작업 스테이션·기계 가드·스탠드·테이블(e18), 모빌리티 로봇 구동기(e32), 공장 경사 선반(E8:e36)",
+   "연동 방식": "",
+   "안전·인증": "",
+   "위생": "부식에 강하고 매끄러운 표면은 세척·소독이 쉽다는 주장(시험 근거 제시 없음), 양극산화·분체도장·헤어라인 등 표면 마감 선택(e18). 80/20은 세척 약품을 견딘다고 주장(e19)",
+   "유지보수": "",
+   "가격": "국내 쇼핑몰 2020·3030 프로파일 1m 원화 가격은 두 차례 검색에서 나오지 않음(미스미 사이트는 열람 차단). 영국 소매 3030 1m £20.75(VAT 포함, e48), 중국 도매 최소 500kg(e49). 리니어 액추에이터 11번가 해외판매 440,000원(할인 308,000원), 17,300원(할인 12,110원)(e16). 한국미스미 FA 프레임 47개 타입 가격 개정(2020-03, e15). MISUMI 일본 경사 선반 58,308~132,276엔(E8:e36). 알루미늄 프레임이 강철보다 싸다는 주장(e18)",
+   "리드타임": "2000mm 이상 프레임 배송 지연 가능(e15). 알루미늄 프레임 설치가 강철의 약 절반 시간이라는 주장(e18)",
+   "알려진 문제": "",
+   "evidence_refs": [
+    "e15",
+    "e16",
+    "e17",
+    "e18",
+    "e19",
+    "e20",
+    "e32",
+    "e48",
+    "e49",
+    "e50",
+    "B5:e31",
+    "B5:e44",
+    "B5:e45",
+    "E2:e33",
+    "E8:e36"
+   ]
+  },
+  {
+   "item": "TE-N06",
+   "기능": "장비·부품 시제품을 3D 프린팅, CNC 절삭, 판금, 프로파일 조립, 사출 등으로 만드는 방식과 외주·매칭 경로",
+   "작동 원리": "3D 프린팅: FDM(저렴, 단순 구조), SLA(정밀·외관), SLS(내구성, 고가)(e21). CNC: 공차 ±0.05~0.1mm, 후처리 선택 폭이 넓음(e23). 판금·사출: 온라인 제조 플랫폼이 견적·생산 연결(C8:e16, C8:e18, C8:e19). 프로파일 조립은 TE-N04 참조",
+   "대표 제품·공급사": "[국내 외주·매칭] 크몽(3D프린팅·제품기구 설계, e21, C8:e20), 숨고(e22), 캐파(CNC·3D프린팅·판금·사출, C8:e16), 마포 3D-FAB(C8:e22), 한국생산기술연구원(C8:e23), 메이커 스페이스 제조전문형(C8:e26), 디자인-온라인제조플랫폼 사업(C8:e27). [해외] Protolabs(C8:e18), Hubs(C8:e19), JLC3DP(e23). [병원 원내] Formlabs Form 4B(e27), Materialise Mimics·ProPlan CMF·PolyJet(e25)",
+   "용량·처리량": "North Manchester 원내 랩 예상 연 암 20건·외상 8~10건, 첫 4주 4건(e25)",
+   "크기·설치 조건": "병원 3D 프린팅 랩은 흔히 SLA 프린터 1대와 전문가 1명으로 시작(e27). North Manchester 상근 3명(e25)",
+   "다룰 수 있는 품목": "",
+   "적용 사례": "[병원] 영국 North Manchester General Hospital 사내 랩(외주 연 £120K 대체, e25), 미국 University of Cincinnati Medical Center 원내 출력(모델당 약 2,200달러, e24), IU Health FDA 허가 print studio(24시간, e26) — 해부 모델·수술 계획 중심, 병원 원내 지그·기구 시제품 단가 자료는 나오지 않음 / [공통·하드웨어 개발] 크몽·숨고 3D 출력 외주(e21, e22), 캐파·Protolabs·Hubs 온라인 제조(C8:e16, C8:e18, C8:e19), 정부 지원 시제품 제작(C8:e22, C8:e23, C8:e26, C8:e27)",
+   "연동 방식": "",
+   "안전·인증": "병원 내 규정 준수 랩에는 ISO 13485·EU MDR 품질경영체계 필요(e27), IU Health는 FDA 허가 프로그램(e26), Protolabs ISO 9001·ISO 13485·AS9100D(C8:e18)",
+   "위생": "",
+   "유지보수": "병원 랩 비용 항목: 소재(g당), 프린터 유지보수, 라이선스(연 고정), 인력(e25)",
+   "가격": "크몽 3D프린팅 단가 최저 5천·평균 3만·최고 5만 원, 전체 비용 5만 원~수백만 원(2025-09, e21). 숨고 3D 시제품 개당 평균 약 3만 원(e22). 제품·기구 설계 외주 3만~92만 원(평균 30만 원, C8:e20). [병원] 원내 모델당 약 2,200달러 대 외주 약 2,500달러, 출력 시설 연 운영비 213,450달러, 모델당 약 70% 절감 추정(e24), North Manchester 외주 지출 연 £120K(e25)",
+   "리드타임": "3D 출력 간단한 것 1~2일, 정밀·대형 7일 이상(e21), 외주 3~10일(크몽 카테고리 검색 요약). Hubs 3D프린팅 1영업일·CNC 5영업일부터(C8:e19), Protolabs CNC 최단 1일·판금 수일(C8:e18). [병원] IU Health 모델 24시간(e26), 원내 출력으로 소요 시간 50% 단축 추정(e24)",
+   "알려진 문제": "크몽 같은 페이지 안에서도 가격 범위 표현이 서로 다름(e21). 국내 판금·CNC 단가 비교 자료와 하드웨어 스타트업 후기는 이번 검색에서 나오지 않음",
+   "evidence_refs": [
+    "e21",
+    "e22",
+    "e23",
+    "e24",
+    "e25",
+    "e26",
+    "e27",
+    "C8:e16",
+    "C8:e18",
+    "C8:e19",
+    "C8:e20",
+    "C8:e22",
+    "C8:e23",
+    "C8:e26",
+    "C8:e27"
+   ]
+  },
+  {
+   "item": "TE-N07",
+   "기능": "장비가 정해진 조건에서 정해진 시간·횟수 동안 기능을 유지하는지 확인하는 시험(연속 동작·내구, 수명·가속 수명, 환경 시험)과 고장 간격 지표(MTBF·MCBF·MTTR·가용도) 산정",
+   "작동 원리": "MCBF 시험 예(반도체 다관절 로봇 EFEM): 연속운전 프로그램 동작속도 100%, 가속 하중 2배, 100,000사이클을 돌리며 초기·50,000·100,000 사이클에서 축별 토크 기준값, 소음 55dB 이하(2m), 감속기·LM가이드·볼스크류·벨트·풀리·케이블 파손 여부를 판정. 같은 표준에 파티클, 반복정밀도(0.1mm 이하), 부하상태 처짐(±1mm 이하) 시험 포함(e29). 신뢰성 시험 분류: 환경(온습도·진동·충격·먼지·염수·부식), 기구, 전기, 불량 분석, HALT·가속 수명(e31). 운영 지표: 가용도, MTBF, MTTR, 서비스 이벤트 수(E3:e4), 피킹 성공률(E9:e14), 속도·범위·신뢰성 3R(E9:e17)",
+   "대표 제품·공급사": "[국내 시험기관] KTL 로봇시험인증센터(협동로봇 원스톱 시험인증, 시험설비 11종, D4:e11), KETI 신뢰성 평가·고장분석(e33), 엘레멘트코리아(KOLAS, e31), 넴코코리아(e34), 한국로봇산업진흥원(반려로봇 KS 인증 진행 전망, e47)",
+   "용량·처리량": "",
+   "크기·설치 조건": "표준 대기조건 15~35℃, 25~75%RH, 86~106kPa, 후처리 1~2시간 대기(e29)",
+   "다룰 수 있는 품목": "",
+   "적용 사례": "[병원] 배송 로봇 부품별 점검 주기(배터리 18~24개월 교체, LiDAR 500 가동시간 재보정, 구동 모터 2주, 안전 시스템 월 1회, e30), 고려대 구로병원 배송 로봇 실패 원인 분석(B3:e21), 병원 로봇 사람 지원 요청 기록 분석(E3:e2) — 병원 로봇 실측 MTBF·가동률 공개 수치는 나오지 않음 / [제조] 반도체 EFEM MCBF 100,000사이클 시험(e29), 하모닉 감속기·액추에이터 내구 시제품 장기 시험(e32), AGV 신뢰성 지표(E3:e4) / [풀필먼트] 피킹 성공률 98% 미만 시 점검(E9:e14) / [개인 서비스] 반려로봇 KS 인증 심사·사후관리(e47)",
+   "연동 방식": "",
+   "안전·인증": "협동로봇 ISO 10218-1(D4:e11), 반려로봇 KS 인증(e47), KOLAS 인정 성적서의 국내외 공인 효력(e31), 시험 규격 IEC·MIL-STD·KS·ISO(e31)",
+   "위생": "",
+   "유지보수": "병원 배송 로봇 일·주·월·분기·연 점검 항목(e30)",
+   "가격": "신뢰성 시험 공개 수수료표는 나오지 않음. KTL 원스톱 서비스로 인증 비용 약 1억 원 절감 주장(D4:e11)",
+   "리드타임": "진동·온습도 시험 '수일 이내', 가속 수명·장시간 내구 시험 '수주 이상'(e31). KTL 원스톱으로 인증 기간 1년 6개월 이상 단축 주장(D4:e11)",
+   "알려진 문제": "병원 로봇의 실측 MTBF·가동률은 공개 자료에서 찾기 어려움(e30은 정의·목표치 없이 점검 주기만 제시). 논문 표 제목에 '1000,000사이클' 오기(e29)",
+   "evidence_refs": [
+    "D4:e11",
+    "e29",
+    "e30",
+    "e31",
+    "e32",
+    "e33",
+    "e34",
+    "e47",
+    "B3:e21",
+    "E3:e2",
+    "E3:e4",
+    "E9:e14",
+    "E9:e17"
+   ]
+  },
+  {
+   "item": "TE-N01",
+   "기능": "보관부에서 품목을 하나씩(또는 정해진 수량) 분리해 내보내는 기계 메커니즘 / 병원에서는 주사약 앰플·바이알을 환자별 트레이에 내보내는 払出 로봇, 사원증 인증으로 스크럽·PPE를 내주는 의류 배출기, 의약품 자동배출 캐비닛(ADC)에 같은 범주의 배출 기구가 쓰임(e13, e41, e42, e44)",
+   "작동 원리": "나선(코일): 피치 사이에 품목을 끼우고 회전으로 전진·낙하(B5:e1, B5:e2, B5:e3, B5:e39). 푸셔·벨트: 트레이 바닥 평벨트나 밀대로 앞으로 밀어 냄(B5:e28). 버킷 내부 구동 벨트로 취출구 쪽 이송(B5:e37). 중력: 수납부와 취출구 높이 차로 자연 낙하·활강(B5:e37). 걸이형: 구멍 뚫린 포장을 고리에 걸어 배출(B5:e39). 회전 캐러셀: 칸이 달린 원형 드럼을 돌려 해당 칸만 문으로 노출(RoboCrib, B5:e40, CribMaster X3 결합형 B5:e41). 엘리베이터·X-Y 운반: 운반 장치가 상품 위치로 가서 받아 내려 줌(B5:e26, B5:e29). 흡착·로봇 픽업: x-y 갠트리+z축 진공 피커(B5:e32), 델타 기구·갠트리(B5:e42) / 주사약 払出 로봇: 트레이 선회 기구와 포켓 슬라이딩 기구로 약을 내보내고 별도 파손 방지 기구를 둠(파나소닉 헬스케어 2세대, e13). 스크럽 배출기: 상업용 스낵 자판기 플랫폼을 개조해 접은 의류를 보관·배출(e42), 반납 도어로 사용품 회수(e41)",
+   "대표 제품·공급사": "CribMaster(오거 나선·Auger Vending Kit, B5:e1, B5:e41), AutoCrib RoboCrib(캐러셀, B5:e40), Crane(나선·X-Y, B5:e3, B5:e29), igus(갠트리·델타 부품, B5:e42), SNBC(XY 로봇팔, B5:e33) / [병원] PHC(PHCbi) 주사약 払出 시스템(e12, C6:e41), 파나소닉 헬스케어 슬림형 주사약 払出 로봇(e13), Cintas 스크럽 배출기(e41), Coinadrink PPE·스크럽 자판기(e42), Omnicell ADC(국내 대일테크, e44)",
+   "용량·처리량": "RoboCrib VX1000 1,048 SKU, TX750 최대 900종·987빈(B5:e40) / Cintas 스크럽 배출기 400세트(e41). PHC 주사약 払出 700施用/시간 이상(C6:e41)",
+   "크기·설치 조건": "RoboCrib TX750 바닥 10ft² 미만, 적재 1,200lb(B5:e40) / 파나소닉 2세대 주사약 払出 로봇은 약제부의 더 좁은 설치 공간에 놓이도록 슬림화(그림 주변 1000mm·750mm 표기, e13). PHCbi 앰플·바이알 유닛 1,000×1,000×1,800mm(C6:e42)",
+   "다룰 수 있는 품목": "나선: 코일 간격(11.2~116.3mm)보다 0.1in 이상 얇은 포장(B5:e3), 오거 나선은 인서트 같은 소형 단품(B5:e1). 캐러셀: 상자·포장형 품목(B5:e40). 엘리베이터: 깨지기 쉬운 병·큰 포장(B5:e26) / [병원] 앰플·바이알(동경 10~36mm, 전장 30~120mm, C6:e42), 접은 스크럽 상·하의·재킷·튜닉·일회용 가운, 장갑·마스크·보안경(e41, e42)",
+   "적용 사례": "[제조] 산업용 공구 자판기: CribMaster 오거 나선·X3(나선+캐러셀), AutoCrib RoboCrib 캐러셀, Crane 나선·X-Y(B5:e1, B5:e3, B5:e40, B5:e41) / [약국] igus drylin XYZ 갠트리를 쓴 소형 약국 의약품 배출 장치(B5:e31, B5:e45) / [병원] 약제부 주사약 払出: 파나소닉 헬스케어 2세대 슬림형 로봇(e13), PHC 시스템 파손율 1/50,000 이하 주장(e12), 柏厚生総合病院 PHCbi 컴팩트 시리즈(C6:e43); 수술복·PPE 배출: 미국 Peconic Bay Medical Center(182병상) Cintas 400세트 배출기(e41), 영국 Coinadrink 병원용 PPE·스크럽 자판기(NHS 신탁 등 공급 주장, e42), 스크럽 배출 캐비닛 특허군(e43); ADC: 대일테크가 국내에 소개한 Omnicell(2019, e44). 국내 병동 의료소모품 무인 불출기(자판기형) 사례는 이번 검색에서 나오지 않음",
+   "연동 방식": "[병원] 사원증·fob 인증, 사용자별 인출·반납 기록과 보고서(e41, e42), ADC는 병원 전산 연계로 진료비 청구·마약류 관리(e44)",
+   "안전·인증": "",
+   "위생": "Cintas: 의료 기준 세탁 후 상·하의 개별 비닐 포장, 접어서 배출(e41)",
+   "유지보수": "Cintas가 매주 수거·세탁·재보충(e41). Coinadrink는 병원이 직접 채우는 셀프필 방식, 재고 부족 알림(e42)",
+   "가격": "Coinadrink 운영·렌탈 기기 무료 배송·설치·교육, 가격 미기재(e42)",
+   "리드타임": "",
+   "알려진 문제": "나선: 앞 끝 걸림, 옆 미끄러짐(B5:e10), 상품별 나선 교체·공간 손실(B5:e28) / [병원] 열린 선반 스크럽은 사재기·분실(e41, e43), 앰플 파손 손실을 줄이는 기구가 별도 개발 과제(e12, e13)",
+   "evidence_refs": [
+    "B5:e1",
+    "B5:e2",
+    "B5:e3",
+    "B5:e10",
+    "B5:e26",
+    "B5:e28",
+    "B5:e29",
+    "B5:e32",
+    "B5:e33",
+    "B5:e37",
+    "B5:e39",
+    "B5:e40",
+    "B5:e41",
+    "B5:e42",
+    "e12",
+    "e13",
+    "e41",
+    "e42",
+    "e43",
+    "e44",
+    "C6:e41",
+    "C6:e42",
+    "C6:e43"
+   ]
+  },
+  {
+   "item": "TE-N08",
+   "기능": "자체 제작 장비를 국내 판매·설치하기 전 받는 KC 전기안전(전기용품안전관리법: 안전인증·안전확인·공급자적합성확인)과 전자파적합성(전파법: 적합인증·적합등록·자기적합확인) 시험·인증 / 배터리 탑재 로봇은 배터리 안전(UN 38.3, IEC 62133, KC 62133)까지 묶여 시험 범위가 늘어남(e46). 개인 서비스 로봇 일부(반려로봇)는 KS 인증 대상 품목으로 지정(e47)",
+   "작동 원리": "전기안전: 품목이 시행규칙 별표 3·4·5에 있으면 해당 제도로 시험기관 제품시험(안전확인은 시험 후 신고, 안전인증은 시험+공장심사). 전자파: 고시 별표 1 대상이면 지정시험기관 EMC 시험성적서로 적합등록(즉시처리) 또는 적합인증(5일). 모터·센서·제어기 조립 장치는 별표 4의 자동판매기·서비스기기, 고시 별표 1의 자판기·이동형/고정형 로봇기기 등으로 분류될 수 있음",
+   "대표 제품·공급사": "시험·인증기관: KTL, KTC, KTR(안전인증·공장심사 3곳), KCL; EMC 지정시험기관: KTL, KTC, KTR, RAPA, TTA, ETRI, UL코리아, 엘레멘트코리아, 넴코코리아(KTC 협약 안전확인 시험기관) 등 / KTL 로봇시험인증센터(협동로봇 원스톱 시험인증, D4:e11), 엘레멘트코리아(e46), 크몽 KC인증 대행(e45), 국가기술표준원·한국로봇산업진흥원(KS 반려로봇, e47)",
+   "용량·처리량": "",
+   "크기·설치 조건": "EMC 수수료는 무게로 구분: 소형 20kg 이하, 중형 20~50kg, 대형 50kg 이상, 150kg 이상은 대형3상 요율(KTL 2025-06)",
+   "다룰 수 있는 품목": "",
+   "적용 사례": "[병원] 파나소닉 병원 반송 로봇 HOSPi가 2016-04 JET에서 ISO 13482·JIS B 8445·JIS B 8446-1 인증(D4:e57); KIRIA 서비스로봇 실증사업은 GMP·KC(전기안전·전자파)·실외이동로봇 운행안전인증·KS B 7317 확인서 등 필수 인증을 실증 전 획득하도록 요구(D4:e15); 엘레멘트코리아는 병원에서 사람을 보조하는 로봇을 필수 인증 대상 예로 듦(e46) / [물류·호텔] 물류창고 자율주행 로봇, 호텔 보조 로봇(e46); 자판기와 이동형·고정형 로봇기기는 KTL EMC 수수료표상 디지털기기류 적합성평가 대상(C1:e26, C1:e32) / [제조] 협동로봇 ISO 10218-1 원스톱 인증(KTL, D4:e11) / [개인 서비스] 반려로봇 KS 인증 지정(2026-04, e47). 배송·서빙·병원 물류로봇의 실제 KC 취득 기간·비용 사례는 이번 검색에서 나오지 않음",
+   "연동 방식": "",
+   "안전·인증": "전기용품 1,000V 이하 대상. 정격입력 10kW 초과, 기계·기구에 부착되는 특수구조, 방폭형은 다수 분류에서 제외. EMC는 경공업·농업·산업 환경 사용 기기, 의료기기법상 의료기기, 특수구조 등을 생활가전기기류에서 제외(KTL 표). 고시 제2023-24호(2023-12-29 공포, 6개월 후 시행)로 산업안전보건법상 기계 등 산업환경 기기가 EMC 대상에서 빠졌다는 제조사 안내(야마하, 1차 r1-B3 e20, B3:e20). 산업용 로봇·컨베이어는 산업안전보건법 자율안전확인 대상 / 전기안전 IEC 60204-1(절연 내력·접지 연속성·누설전류·온도 상승·단락 보호), EMC 무선 탑재 시 RED, 배터리 UN 38.3·IEC 62133·KC 62133(e46). 반려로봇 KS: 상호작용 성능, 위급 대응, 배터리 과열·내열·내화, 공장 품질경영(e47). 협동로봇 ISO 10218-1(D4:e11)",
+   "위생": "",
+   "유지보수": "적합등록·자기적합확인 서류는 제조·판매 중단 후 5년 보관(전파법 시행령 제77조의3). 변경 시 변경신고(적합등록 55,000원 또는 2,000원) / 반려로봇 KS 인증 사후관리 3년 단위·1년 정기심사·시판품 조사, 품질 문제 시 표시·판매 정지 가능(e47)",
+   "가격": "법정: 안전인증서·안전확인신고증명서 발급 각 50,000원, 공장심사 200,000원/공장, 공급자적합성확인신고 10,000원/모델; 적합인증 신청 165,000원, 적합등록 55,000원. 시험비: KTC 안전확인 전기기기(전동력) 1,083,706원, 복합기기 1,149,264원, 제어소자 1,111,400원. EMC: KTL 디지털기기류 일반환경 소형 1,958천원~대형3상 5,347천원(모드 추가 0.5배), 가정용 전동기기류 1,288~3,883천원; UL코리아 KS C 9814-1 600,000원·9814-2 800,000원, KS C 9610-6-x 600,000~800,000원, 무선 특정소출력 1,300,000~1,800,000원. 컨설팅 안내: 수십만~수백만 원 / 크몽 KC인증 대행: 시험비 실비+컨설팅비, DELUXE 200,000원(15일), PREMIUM 500,000원(45일), 부적합 시 컨설팅비 환불 불가(e45). KTL 원스톱 서비스로 인증 비용 약 1억 원 절감 주장(D4:e11)",
+   "리드타임": "법정 처리기간: 안전인증 45일 이내(시험 30일 초과 시 연장), 안전확인시험 준용; 적합등록 즉시, 적합인증 5일. 실제 시험 시간: UL코리아 EMC 2~5일(1모드, 셋팅 완료 후, 성적서 발행 미포함); KTL 항목별 1~4시간. 컨설팅 안내 1~3개월, 대행 상품 14·28일 / 전기안전·EMC·배터리 시험 준비 최소 3~6개월 이상, 수출 계획 시 양산 6~9개월 전부터(e46). KTL 원스톱으로 인증 기간 1년 6개월 이상 단축 주장(D4:e11). 대행 패키지 15·45일(e45)",
+   "알려진 문제": "시험기관 수수료는 모드 수·무게·전원(3상)·부적합 재시험에 따라 늘어남. 1대만 제작해 판매·설치하는 경우를 위한 면제 조항은 전기안전(연구개발·전시 등만)과 전파(시험용 10대, 연구개발 1,500대, 개인 반입 1대 등) 모두 목록에 없음. 일회성 100개 이하 안전인증 대상은 공장심사만 면제 / 배터리·무선 모듈이 있으면 전기안전·EMC 외 시험이 더해져 비용·기간이 늘어남(e46)",
+   "evidence_refs": [
+    "C1:e28",
+    "C1:e29",
+    "C1:e30",
+    "C1:e31",
+    "C1:e32",
+    "C1:e33",
+    "C1:e34",
+    "C1:e35",
+    "C1:e36",
+    "C1:e37",
+    "C1:e26",
+    "C1:e21",
+    "C1:e23",
+    "C1:e25",
+    "D4:e11",
+    "e45",
+    "e46",
+    "e47",
+    "D4:e15",
+    "D4:e57",
+    "C1:e26"
+   ]
+  }
+ ],
+ "players": [
+  {
+   "name": "Schmalz",
+   "country": "DE",
+   "category": "PC10",
+   "product": "진공·소프트 그리퍼(mGrip, mGrip Basic 핑거 그리퍼), 진공 부품",
+   "url": "https://www.schmalz.com/ko-kr/products/automation-743270/other-gripping-technologies-746237/finger-grippers-312388/finger-grippers-mgrip-basic-742483",
+   "medical_reference": "",
+   "api": "",
+   "note": "한국어 사이트 운영, 가격은 사용자별 채널에서만",
+   "evidence_refs": [
+    "e1"
+   ]
+  },
+  {
+   "name": "Festo",
+   "country": "DE",
+   "category": "PC10",
+   "product": "협동로봇용 로봇 그리퍼 키트(진공 키트 등)",
+   "url": "https://www.festo.com/kr/ko/e/solutions/automation-technologies/end-of-arm-tooling/robot-gripper-kits-id_326973",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "name": "Made-in-China 등록 장쑤성 무역회사(co_egroeco)",
+   "country": "CN",
+   "category": "PC10",
+   "product": "소프트 로봇 그리퍼, 공압 그리퍼",
+   "url": "https://kr.made-in-china.com/co_egroeco",
+   "medical_reference": "",
+   "api": "",
+   "note": "회사명 미확인, FOB US$35~90",
+   "evidence_refs": [
+    "e2"
+   ]
+  },
+  {
+   "name": "Made-in-China 등록 상하이 진공 그리퍼 제조사(co_zeyourobot)",
+   "country": "CN",
+   "category": "PC10",
+   "product": "진공 그리퍼",
+   "url": "https://kr.made-in-china.com/co_zeyourobot/",
+   "medical_reference": "",
+   "api": "",
+   "note": "회사명 미확인, ISO9001:2015 표기, FOB US$54.8~103.8",
+   "evidence_refs": [
+    "e3"
+   ]
+  },
+  {
+   "name": "Locus Robotics",
+   "country": "US",
+   "category": "PC28",
+   "product": "AMR 피킹, 멤브레인 기반 엔드이펙터 소개",
+   "url": "https://www.supplychain247.com/article/robotic-grasping-challenges-in-warehouse-automation",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "name": "Amazon Robotics",
+   "country": "US",
+   "category": "PC09",
+   "product": "Robot Induction(Robin) 다중 흡착 패키지 피킹 플릿, Amazon Robotics Challenge 주최",
+   "url": "https://arxiv.org/abs/2506.09765",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e10",
+    "e35",
+    "e36"
+   ]
+  },
+  {
+   "name": "산업기술종합연구소(AIST)",
+   "country": "JP",
+   "category": "PC22",
+   "product": "의약품 앰플 인식·정리 로봇 연구(2006)",
+   "url": "https://www.aist.go.jp/Portals/0/resource_images/aist_j/aistinfo/aist_today/vol06_03/vol06_03_p16_17.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "name": "PHC 주식회사(PHCbi)",
+   "country": "JP",
+   "category": "PC06",
+   "product": "주사약 払出 시스템(앰플·바이알), 파손율 1/50,000 이하 주장",
+   "url": "https://www.phchd.com/jp/biomedical/applications/technical-documents/dispensary",
+   "medical_reference": "柏厚生総合病院(C6:e43)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "파나소닉 헬스케어(Panasonic Healthcare, 현 PHC)",
+   "country": "JP",
+   "category": "PC06",
+   "product": "2세대 슬림형 주사약 払出 로봇(트레이 선회·포켓 슬라이딩·파손 방지 기구)",
+   "url": "https://tech.panasonic.com/jp/phd/pdf/technology-journal/v5603/p0108.pdf",
+   "medical_reference": "병원 약제부용(기관명 미기재)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "한국미스미",
+   "country": "KR",
+   "category": "PC21",
+   "product": "FA용 알루미늄 프레임(HFS5-2020, HFS6-3030 등), 커트 가공 옵션",
+   "url": "https://kr.misumi-ec.com/news/info/2020/03/-fa-6.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "사이트 WebFetch 403",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "name": "RCDrone",
+   "country": "",
+   "category": "PC21",
+   "product": "서보 전동 실린더(TDN-065 등) 한국어 판매",
+   "url": "https://rcdrone.top/ko/collections/linear-motors",
+   "medical_reference": "",
+   "api": "",
+   "note": "국가 미확인",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "name": "Tavoron(옛 JH Foster)",
+   "country": "US",
+   "category": "PC20",
+   "product": "80/20 알루미늄 프레임 구조물 제작, 자동화 통합",
+   "url": "https://tavoron.com/resources/blog/aluminum-framing-solutions-for-the-medical-industry/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "name": "80/20 Inc.",
+   "country": "US",
+   "category": "PC21",
+   "product": "T-슬롯 알루미늄 압출 프레임, 의료용 컴퓨터 카트·워크스테이션",
+   "url": "https://8020.net/healthcare",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "크몽",
+   "country": "KR",
+   "category": "PC21",
+   "product": "프리랜서 마켓(3D프린팅 외주, KC인증 대행 등) 가격 가이드",
+   "url": "https://kmong.com/prices/3d%ED%94%84%EB%A6%B0%ED%8C%85",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e21",
+    "e45"
+   ]
+  },
+  {
+   "name": "숨고",
+   "country": "KR",
+   "category": "PC21",
+   "product": "지역별 3D 프린팅 고수 매칭",
+   "url": "https://soomgo.com/a.%EC%9D%B8%EC%B2%9C-%EA%B3%84%EC%96%91%EA%B5%AC/3D-%ED%94%84%EB%A6%B0%ED%8C%85",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "name": "JLC3DP",
+   "country": "CN",
+   "category": "PC21",
+   "product": "3D 프린팅·CNC 출력 서비스(한국어 블로그)",
+   "url": "https://jlc3dp.com/kr/blog/3d-printing-vs-cnc-machining",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "name": "Materialise",
+   "country": "BE",
+   "category": "PC21",
+   "product": "의료 3D 프린팅 소프트웨어(Mimics, ProPlan CMF)·병원 랩 지원",
+   "url": "https://www.materialise.com/en/inspiration/articles/medical-3d-printing-lab",
+   "medical_reference": "North Manchester General Hospital(영국) 사내 랩",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "name": "Formlabs",
+   "country": "US",
+   "category": "PC21",
+   "product": "SLA 3D 프린터 Form 4B, 병원 랩 가이드",
+   "url": "https://formlabs.com/blog/creating-3d-printing-hospital-lab/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e27"
+   ]
+  },
+  {
+   "name": "한국산업기술시험원(KTL) 로봇시험인증센터",
+   "country": "KR",
+   "category": "PC24",
+   "product": "협동로봇 원스톱 시험인증(ISO 10218-1), 시험설비 11종, 위험성 실증 테스트베드",
+   "url": "https://www.segye.com/newsView/20251107508337",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "D4:e11"
+   ]
+  },
+  {
+   "name": "김포대학 IT학부",
+   "country": "KR",
+   "category": "PC22",
+   "product": "고속 EFEM 성능평가 시스템(MCBF 시험) 연구",
+   "url": "https://koreascience.kr/article/JAKO201015233334324.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e29"
+   ]
+  },
+  {
+   "name": "Oxmaint",
+   "country": "",
+   "category": "PC17",
+   "product": "설비보전 관리(CMMS) 소프트웨어, 병원 배송 로봇 유지보수 가이드",
+   "url": "https://oxmaint.com/industries/healthcare/hospital-delivery-robot-maintenance-scheduling",
+   "medical_reference": "",
+   "api": "",
+   "note": "CMMS로 해당 코드 없음, 국가 미확인",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "name": "엘레멘트코리아(Element Materials Technology)",
+   "country": "KR",
+   "category": "PC24",
+   "product": "KOLAS 인정 신뢰성 시험, KC·EMC·배터리 시험 지원",
+   "url": "https://elementkorea.kr/?p=8096",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e31",
+    "e46"
+   ]
+  },
+  {
+   "name": "에스비비테크(SBBTECH)",
+   "country": "KR",
+   "category": "PC21",
+   "product": "하모닉 감속기(SSHG, SSCG), M 액추에이터 시리즈, 모베드 조향·편심 구동기",
+   "url": "https://hellot.net/mobile/article.html?no=110762",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "한국전자기술연구원(KETI) 신뢰성",
+   "country": "KR",
+   "category": "PC24",
+   "product": "신뢰성 평가·고장분석 시험",
+   "url": "https://www.keti.re.kr/reliability/file_down/[양식]시험의뢰서(F)_241115.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "넴코코리아(Nemko)",
+   "country": "KR",
+   "category": "PC24",
+   "product": "제품 신뢰성 시험, KC 안전확인 시험",
+   "url": "https://www.nemko.com/ko/services/product-testing/reliability",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e34"
+   ]
+  },
+  {
+   "name": "Australian Centre for Robotic Vision(QUT)",
+   "country": "AU",
+   "category": "PC22",
+   "product": "Cartman 직교좌표 피킹 로봇(흡착+클로), ARC 2017 종합 우승",
+   "url": "https://spectrum.ieee.org/aussies-win-amazon-robotics-challenge",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e35",
+    "e36"
+   ]
+  },
+  {
+   "name": "NimbRo(University of Bonn)",
+   "country": "DE",
+   "category": "PC22",
+   "product": "ARC 2017 종합 2위",
+   "url": "https://press.aboutamazon.com/2017/8/australian-centre-for-robotic-vision-from-australia-wins-grand-championship-at-2017-amazon-robotics-challenge",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e36"
+   ]
+  },
+  {
+   "name": "Nanyang Technological University",
+   "country": "SG",
+   "category": "PC22",
+   "product": "ARC 2017 피킹 1위·종합 3위",
+   "url": "https://press.aboutamazon.com/2017/8/australian-centre-for-robotic-vision-from-australia-wins-grand-championship-at-2017-amazon-robotics-challenge",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e35",
+    "e36"
+   ]
+  },
+  {
+   "name": "MIT-Princeton 팀",
+   "country": "US",
+   "category": "PC22",
+   "product": "ARC 2017 스토잉 1위",
+   "url": "https://press.aboutamazon.com/2017/8/australian-centre-for-robotic-vision-from-australia-wins-grand-championship-at-2017-amazon-robotics-challenge",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e36"
+   ]
+  },
+  {
+   "name": "Cintas",
+   "country": "US",
+   "category": "PC23",
+   "product": "병원 스크럽 렌탈 프로그램, 스크럽 배출기(400세트)",
+   "url": "https://www.cintas.com/pdf/peconic-bay.pdf",
+   "medical_reference": "Peconic Bay Medical Center(미국 뉴욕주, 182병상), 현재 운영 여부 불명",
+   "api": "사원증 인증, 사용자별 반납 보고서",
+   "note": "",
+   "evidence_refs": [
+    "e41"
+   ]
+  },
+  {
+   "name": "Coinadrink",
+   "country": "GB",
+   "category": "PC08",
+   "product": "병원용 PPE·스크럽 자판기(스낵 자판기 플랫폼 개조)",
+   "url": "https://coin-a-drink.co.uk/solutions/ppe-vending-for-healthcare/",
+   "medical_reference": "NHS 신탁·민간 병원·독립 진료소 공급 주장(기관명 미기재)",
+   "api": "사원증·fob 인증, 감사 로그",
+   "note": "",
+   "evidence_refs": [
+    "e42"
+   ]
+  },
+  {
+   "name": "대일테크",
+   "country": "KR",
+   "category": "PC05",
+   "product": "Omnicell 의약품 자동배출 캐비닛(ADC) 국내 공급",
+   "url": "https://www.medicaltimes.com/Main/view.html?ID=1127697",
+   "medical_reference": "",
+   "api": "병원 전산 연계",
+   "note": "2019 기사 검색 요약",
+   "evidence_refs": [
+    "e44"
+   ]
+  },
+  {
+   "name": "국가기술표준원",
+   "country": "KR",
+   "category": "PC24",
+   "product": "반려로봇 KS 인증 대상 품목 지정(2026-04)",
+   "url": "https://news.mtn.co.kr/news-detail/2026042014042480949",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e47"
+   ]
+  },
+  {
+   "name": "한국로봇산업진흥원",
+   "country": "KR",
+   "category": "PC24",
+   "product": "반려로봇 KS 인증 절차 진행 전망, 로봇산업 실태조사",
+   "url": "https://news.mtn.co.kr/news-detail/2026042014042480949",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e47"
+   ]
+  },
+  {
+   "name": "삼익THK",
+   "country": "KR",
+   "category": "PC21",
+   "product": "LM가이드, 볼나사, 직교좌표·리니어모터 로봇, 협동·자율 이동 로봇",
+   "url": "http://www.samickthk.co.kr/kr/index",
+   "medical_reference": "",
+   "api": "",
+   "note": "대구 본사",
+   "evidence_refs": [
+    "e50"
+   ]
+  },
+  {
+   "name": "123-3D",
+   "country": "GB",
+   "category": "PC21",
+   "product": "3030 알루미늄 프로파일 소매(1m £20.75)",
+   "url": "https://www.123-3d.co.uk/123-3D-Aluminium-profile-3030-extrusion-1m-length-123-3D-brand-i2331.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e48"
+   ]
+  },
+  {
+   "name": "Accio",
+   "country": "CN",
+   "category": "PC21",
+   "product": "중국 도매 플랫폼(프로파일 3030 목록)",
+   "url": "https://ko.accio.com/plp/프로파일3030",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e49"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "TE-N01",
+   "where": "Peconic Bay Medical Center(미국 뉴욕주 Riverhead, 182병상, 분야: 병원)",
+   "what": "Cintas 스크럽 렌탈 프로그램과 사원증 인증 스크럽 배출기(400세트, 반납 도어)",
+   "period": "불명(AORN 2010 권고 이후)~",
+   "status": "불명",
+   "detail": "열린 선반 보관 시 사재기·외부 세탁 분실·혼선으로 스크럽 부족이 반복되어 도입. Cintas가 매주 수거·세탁·개별 포장 후 재보충, 반납 전 인출 수량 제한, 사용자별 반납 보고서. 결과는 인력 부담·재고 비용 감소의 정성 서술(분야: 병원)",
+   "evidence_refs": [
+    "e41"
+   ]
+  },
+  {
+   "item": "TE-N06",
+   "where": "North Manchester General Hospital(영국 NHS, 분야: 병원)",
+   "what": "사내 3D 프린팅 랩(PolyJet, Mimics·ProPlan CMF) — 구강악안면외과 수술 계획 모델",
+   "period": "2017년 추정~",
+   "status": "불명",
+   "detail": "외주 3D 프린팅에 연 £120K를 쓰다 랩 설립, 프린터는 환자 기부금, 상근 3명, 예상 연 암 20건·외상 8~10건, 첫 4주 4건(분야: 병원)",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "item": "TE-N06",
+   "where": "University of Cincinnati Medical Center(미국, 분야: 병원)",
+   "what": "원내 3D 출력 시설(해부 모델)",
+   "period": "불명",
+   "status": "불명",
+   "detail": "모델당 약 2,200달러(외주 시 약 2,500달러), 1년 운영비 213,450달러(검색 요약, 분야: 병원)",
+   "evidence_refs": [
+    "e24"
+   ]
+  },
+  {
+   "item": "TE-N06",
+   "where": "IU Health(미국, 분야: 병원)",
+   "what": "병원 기반 FDA 허가 3D print studio(환자 맞춤 해부 모델)",
+   "period": "불명",
+   "status": "불명",
+   "detail": "외부 업체 대신 원내 제작, 모델 소요 24시간(검색 요약, 분야: 병원)",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "item": "RS-04",
+   "where": "Amazon 물류 시설(미국, 분야: 이커머스 물류)",
+   "what": "Robot Induction(Robin) 다중 흡착 엔드이펙터 패키지 피킹 플릿, ML 픽 최적화",
+   "period": "불명(논문 2025-06)",
+   "status": "불명",
+   "detail": "테스트 워크셀에서 200만 회 이상 픽 평가, 휴리스틱 대비 픽 실패율 약 20% 감소(분야: 이커머스 물류)",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "item": "TE-N07",
+   "where": "현대자동차그룹 로보틱스랩(한국, 분야: 모빌리티 로봇)",
+   "what": "에스비비테크 조향 구동기·편심 구동기 공급(모베드)",
+   "period": "불명",
+   "status": "불명",
+   "detail": "공급사는 전수 검사, Cp/Cpk 관리, 내구 시제품 장기 시험을 품질 관리로 든다(분야: 로봇 부품 제조)",
+   "evidence_refs": [
+    "e32"
+   ]
+  }
+ ],
+ "collection_notes": [
+  "한국미스미, 80/20, TME, 해외 MISUMI 사이트는 WebFetch가 403으로 막혀 원화·외화 프로파일 단가를 원문에서 확인하지 못했다. 국내 대체 판매처(나비엠알오 무응답, 디바이스마트 검색 미표시, 컴퓨존은 다른 품목)도 막혔다.",
+  "크몽 3D프린팅 가격 페이지 안에서 단가(5천~5만 원)와 결론부 총비용(5만 원~수백만 원)이 다르고, 검색 요약(5만~50만 원, 3~10일)은 카테고리 페이지 기준이라 또 다르다(e21).",
+  "파나소닉 기술저널 PDF(e13)는 일본어 본문이 글꼴 문제로 추출되지 않아 영문 초록과 그림 제목만 읽었다. 발행 연도도 권호에서 추정했다.",
+  "병원 스크럽·PPE 배출기 자료(e41, e42)는 기계 내부 배출 기구(나선, 락커, 엘리베이터)를 밝히지 않는다.",
+  "병원 로봇 신뢰성은 실측 MTBF 대신 점검 주기, 사람 개입 횟수, 실패 원인 같은 대리 지표로만 나왔다. 검색 요약에 '7주 관찰 연구, 배송 89건·사람 개입 107회'가 있었으나 출처 URL을 특정하지 못해 기록하지 않았다.",
+  "그리퍼 관련 병원·약국 자료는 대부분 미국 특허이고 출원인을 확인하지 못했다(e7, e9, e38~e40). 'Gripper for a picking device'(e40)의 출원인 확인이 남았다.",
+  "KTL의 비용 약 1억 원·기간 1년 6개월 이상 절감(D4:e11)은 KTL 자체 발표 수치다.",
+  "더 훑을 만한 출처: KTL·KETI 신뢰성 시험 수수료 안내, 한국로봇산업진흥원 로봇 KS 인증 품목 목록, 국내 진공 부품사·공압 부품사 카탈로그, 국내 알루미늄 프로파일 전문 몰, ARC 2017 팀별 논문(ACRV Cartman 논문 등), 中国 药房 机器人 抓取 연구.",
+  "새로 추가할 만한 조사 질문: 국내 병원에 스크럽·PPE 배출기가 들어간 적이 있는가; 국내 판금·CNC 시제품 견적 단가(1품 기준); 반려로봇 KS 외에 서비스 로봇 KS 인증 품목이 있는가.",
+  "KTL 원스톱 시험인증 기사(세계일보)는 이미 3차 D4:e11로 수집되어 있어 새 근거로 넣지 않고 카드에서 D4:e11로 연결했다."
+ ]
+}

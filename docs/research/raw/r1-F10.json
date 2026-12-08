@@ -1,0 +1,1932 @@
+{
+ "batch": "F10",
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "RS-02",
+   "summary": "Metsämuuronen 외(BMC Nursing 2020)는 핀란드 쿠오피오대학병원 수술·마취과(OR)와 중환자실에 ADC를 들이기 전(2014)과 후(2016) 각 5일 관찰과 간호사 설문(346명 중 81명 응답, 23%)을 했다. OR의 약품 불출·준비 시간은 8시간 근무당 55분에서 23분으로 32분 줄었고 ICU는 거의 변화가 없었다. 반면 OR 간호사 94%·ICU 48%가 '다른 사람이 로그인한 상태에서 약을 꺼내는 일'이 매일 있다고 답했고, OR 간호사 48%는 10건 중 0~2건만 바코드를 찍는다고 답했으며, 로그인·본인 확인이 시간이 걸린다는 응답은 OR 37%·ICU 21%였다(분야: 병원)",
+   "figure": "55→23; 94; 48; 37/21",
+   "unit": "분/8시간 근무; %; %; %",
+   "evidence_type": "사실",
+   "source_name": "BMC Nursing(Metsämuuronen·Kokki·Naaranlahti·Kurttila·Heikkilä)",
+   "source_type": "학술",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7168878/",
+   "location": "Results(Observation study, Nurses' use of time; Online survey), Table 2~4",
+   "source_date": "2020",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "기록 없이 꺼내는 사례가 환자 안전 위험이라는 데 59%(48/81) 동의. 대기열(다른 사용자 때문에 기다림)에는 OR 69%·ICU 55%가 '아니다'라고 답함. D8:e37~e39(ADC 경제성)와 다른 논문"
+  },
+  {
+   "ref": "e2",
+   "item": "RS-02",
+   "summary": "Craswell 외(International Journal of Nursing Studies 2020;111:103773)는 새로 지은 450병상 호주 지역 3차병원에서 간호사 174명·약제 보조인력 12명 설문과 관찰을 했다. 대부분 만족했지만 대기열 때문에 투약이 늦어지고 캐비닛까지 걷는 거리가 시간을 늘린다고 했으며, 다른 직원의 방해와 접근 지연이 주요 우려였다. 보충(재고 채우기)은 임상 업무에 밀려 약제 보조인력이 기회를 기다려야 하는 운영 문제를 낳았고, 마약류 투약 과정은 빨라졌다고 보고했다(분야: 병원)",
+   "figure": "450; 174; 12",
+   "unit": "병상; 명; 명",
+   "evidence_type": "사실",
+   "source_name": "Macquarie University 연구 포털(Craswell 외, IJNS 2020)",
+   "source_type": "학술",
+   "url": "https://researchers.mq.edu.au/en/publications/the-impact-of-automated-medicine-dispensing-units-on-nursing-work/",
+   "location": "초록",
+   "source_date": "2020",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "초록만 확인. 일반 병동 간호사가 특수 부서 간호사보다 만족도가 높았다고 함"
+  },
+  {
+   "ref": "e3",
+   "item": "RS-02",
+   "summary": "Wang·Tsan·Chen(JMIR Formative Research 2021;5(9):e24542)은 대만 국립대만대병원 3개 병동(종양·외과·ICU)에서 ADC 도입 전 1주와 도입 9개월 뒤를 관찰했다. 투약 준비 시간은 세 병동 모두 늘었고(한 병동은 0.39분→2.11분) 환자 1명당 평균 2분이 필요했다. 바코드 스캔이 없어 꺼낸 뒤 '3확인 5정확'을 다시 해야 했고, 가장 낮게 평가된 설문 문항은 '환자 약을 받으려 줄을 서야 한다'(평균 3.32/5)였다(분야: 병원)",
+   "figure": "0.39→2.11; 2; 3.32",
+   "unit": "분; 분/환자; 5점 척도",
+   "evidence_type": "사실",
+   "source_name": "JMIR Formative Research(Wang·Tsan·Chen)",
+   "source_type": "학술",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8486989",
+   "location": "Results Table 1, Table 3; Discussion",
+   "source_date": "2021",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "ADC에 들어 있는 처방약 비율 약 80~88%. 이상약물사건은 도입 전 12건→후 8건(유의하지 않음). 간호사 76명 전체 만족 3.90/5. 약사 검증 속도 개선 요구 17.6%, 느린 시스템 연결 11.7%"
+  },
+  {
+   "ref": "e4",
+   "item": "RS-02",
+   "summary": "Jung·Walsh·Patel·Lai의 ADC 범위 문헌고찰(Exploratory Research in Clinical and Social Pharmacy 2025;18:100599)은 54편을 묶어 과제로 오버라이드(한 연구에서 오버라이드 약의 약 27%가 불필요), 대기열로 인한 우회 증가, 기록 부정확으로 인한 결품, 약제 인력의 보충·재고 업무가 하루 0시간에서 1시간·3시간으로 늘어난 사례, 로봇과 연동되지 않을 때 다운타임 시간 증가, 기술 과의존, ADC만으로는 마약류 유용을 막지 못한다는 점을 정리했다(분야: 병원)",
+   "figure": "54; 27; 0→1, 0→3",
+   "unit": "편; %; 시간/일",
+   "evidence_type": "사실",
+   "source_name": "Exploratory Research in Clinical and Social Pharmacy(Jung 외)",
+   "source_type": "학술",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12005321/",
+   "location": "3.6.1~3.6.4, Table 4, 4. Discussion",
+   "source_date": "2025-04",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "본문 앞 100,000자만 읽음. 하루 1시간·3시간 수치는 de-Carvalho 외(D8:e38) 인용"
+  },
+  {
+   "ref": "e5",
+   "item": "RS-02",
+   "summary": "Alzahrani 외(Cureus 2023;15(7):e42210)는 사우디 리야드 국가방위군 보건부 2개 병원 약제 기사 30명을 질적 조사(2021-03~12)했다. ADC 실제 수량과 자동 보고 불일치가 27회로 가장 많이 언급됐고, 구역·약품창고 재고 0 또는 부족 21회, 보충 중 간호사 방해 13회, 매일 보충에도 전화·쪽지 요청이 계속되는 문제 8회가 나왔다. 캐비닛 1대 보충에 약 15분이 걸린다고 했다(분야: 병원)",
+   "figure": "27; 21; 13; 15",
+   "unit": "회 언급; 회; 회; 분/캐비닛",
+   "evidence_type": "사실",
+   "source_name": "Cureus(Alzahrani·Aledresee·Alzahrani)",
+   "source_type": "학술",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10439815/",
+   "location": "Results(주제별 표)",
+   "source_date": "2023-07",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "고속 소진 품목 당일 결품 3회, 바코드 스캔 불가 6회, 보충 중 고장 5회, 서랍이 작아 안 들어가는 약 2회 언급"
+  },
+  {
+   "ref": "e6",
+   "item": "RS-02",
+   "summary": "데일리팜(2024-06-02)에 따르면 부산대병원 약제부는 2022년 주사제 자동분배기(ADS) 2대를 들여 주사제 업무 소요시간이 12시간에서 9.5시간으로, 정규 조제가 하루 2회에서 1회로, 조제 인력이 16명에서 5명으로 줄었다고 발표했다. 주사제 자동화 비율은 63%였고 1년간 조제 오류 보고는 ADS 탑재 약 0건, 그 외 약 11건이었다. 간호사 업무 만족도는 3.95/5, 장비의 지속적 관리·모니터링 필요성이 지적됐다(분야: 병원)",
+   "figure": "12→9.5; 16→5; 63; 3.95",
+   "unit": "시간; 명; %; 5점",
+   "evidence_type": "주장",
+   "source_name": "데일리팜",
+   "source_type": "언론",
+   "url": "https://m.dailypharm.com/user/news/16513",
+   "location": "기사 본문",
+   "source_date": "2024-06",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "병원약사회 중간관리자 교육 발표 내용 보도. 국내 ADC 보급 현황은 C1:e45~e48, C5:e27~e28, D7:e1에 있음"
+  },
+  {
+   "ref": "e7",
+   "item": "RS-03",
+   "summary": "손정숙·최경숙·김현주(한국산학기술학회논문지 17권 6호 449~458쪽, 2016)는 서울 700병상 이상 종합병원 3개 수술실 간호사 181명에게 물품관리 업무역량과 만족도를 설문했다. 물품관리능력 4.2점, 인식 3.4점, 지식 3.5점, 업무만족도 3.4점(5점 척도)이었고 연령만 역량에 유의한 요인이었다. 서론은 병원 재고자산 중 진료재료비가 약 47%, 그 절반가량(45~55%)이 수술재료라고 인용한다(분야: 병원)",
+   "figure": "181; 4.2/3.4/3.5/3.4; 47; 45~55",
+   "unit": "명; 점; %; %",
+   "evidence_type": "사실",
+   "source_name": "한국산학기술학회논문지(손정숙 외)",
+   "source_type": "학술",
+   "url": "https://koreascience.kr/article/JAKO201623562837870.pdf",
+   "location": "요약, 서론(449~450쪽)",
+   "source_date": "2016",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "물품관리 시간 자체는 측정하지 않음. 47%·45~55%는 선행 문헌 인용 수치"
+  },
+  {
+   "ref": "e8",
+   "item": "RS-03",
+   "summary": "McKinsey와 미국간호사협회(ANA Enterprise) 조사 글 'Reimagining the nursing workload'는 간호사들이 12시간 근무의 약 6%를 물품·장비 찾기와 모으기(hunting and gathering)에 쓴다고 응답했다고 전한다(약 40~45분). 관찰이 아닌 자기 보고다(분야: 병원)",
+   "figure": "6; 40~45",
+   "unit": "%/12시간 근무; 분",
+   "evidence_type": "추정",
+   "source_name": "McKinsey & Company",
+   "source_type": "업계 보고서",
+   "url": "https://www.mckinsey.com/industries/healthcare/our-insights/reimagining-the-nursing-workload-finding-time-to-close-the-workforce-gap",
+   "location": "검색 결과 요약",
+   "source_date": "2023",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "페이지 열기 503. B2:e32(Canon 블로그)가 같은 2023년 McKinsey 연구를 인용함. 시점은 B2:e32 기준"
+  },
+  {
+   "ref": "e9",
+   "item": "RS-03",
+   "summary": "Richardson 외(2014, 미국 의료디자인센터 게재)의 응급실 사전·사후 관찰(관찰 565회, 간호사 74명)은 사용 지점 물품 보관을 들인 뒤 간호사가 물품을 찾으러 병실을 나가는 횟수가 12시간 근무당 약 10회에서 1회로, 병상을 떠난 시간이 8시간 근무당 16분에서 2분으로 줄었다고 보고했다. 주간 근무 간호사·단일 병원만 관찰했다(분야: 병원)",
+   "figure": "565; 74; 10→1; 16→2",
+   "unit": "회; 명; 회/12시간; 분/8시간",
+   "evidence_type": "사실",
+   "source_name": "The Center for Health Design(Richardson 외 2014)",
+   "source_type": "학술",
+   "url": "https://healthdesign.org/system/files/Richardson_Rupp_Long_Urquhart_Ricart_Newcomb_Myers_Kane-2014-CHD-KPS.pdf",
+   "location": "검색 결과 요약",
+   "source_date": "2014",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "PDF 열기 403. 같은 연구 등록 자료가 B2:e24(clinicaltrials.gov NCT01586832)"
+  },
+  {
+   "ref": "e10",
+   "item": "RS-08",
+   "summary": "국내 특허 KR102644150B1(공개 KR20230064039A, 출원 10-2021-0148821, 출원 2021-11-02, 등록 2024-03-08, 개인 출원) '약품 배출과 회수, 그리고 재분배 작업이 가능한 약품 배출 장치'는 처방 정보에 따라 약을 자동 배출하고, 일정 시간 수거되지 않은 약을 회수 용기로 옮긴 뒤 카메라·식별 코드로 판별해 원래 약통에 다시 나눠 넣는다. 두 개의 폐루프 이송 레일과 압력 센서를 쓴다. 명세서는 병원·약국 설치를 명시하지 않고 개인 복약 환경을 상정한다(분야: 약품 배출·개인 복약)",
+   "figure": "2021-11-02; 2024-03-08",
+   "unit": "출원일; 등록일",
+   "evidence_type": "사실",
+   "source_name": "Google Patents",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/KR20230064039A/ko",
+   "location": "서지사항, 요약, 청구항 1",
+   "source_date": "2024-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "PCT/KR2022/016781 국제출원. 법적 상태는 Google Patents 추정 '활성'"
+  },
+  {
+   "ref": "e11",
+   "item": "RS-08",
+   "summary": "국내 특허출원 KR20260132807A(출원 10-2025-0025680, 출원 2025-02-27, 공개 2026-09-03, 국립한국해양대학교산학협력단) '인수인계 및 자원조달로봇을 통한 배달시스템'은 간호사 업무 부담을 줄이려 로봇이 약·물품을 병실·간호사실로 운반하고, 관리서버가 최단 경로와 위치를 추적하며, 전동실린더로 여닫는 보관함을 RFID 카드로 사용자 확인 뒤 연다. 환자별 처치 내역 조회로 인수인계를 줄이는 것을 목표로 한다(분야: 병원)",
+   "figure": "2025-02-27; 2026-09-03",
+   "unit": "출원일; 공개일",
+   "evidence_type": "사실",
+   "source_name": "Google Patents",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/KR20260132807A/ko",
+   "location": "서지사항, 요약, 청구항 1~4",
+   "source_date": "2026-09",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "심사 중(Google Patents 추정)"
+  },
+  {
+   "ref": "e12",
+   "item": "RS-08",
+   "summary": "국내 특허 KR101872282B1 '카트 로봇'(한국과학기술연구원, 출원 2017-05-24, 등록 2018-06-29)은 손잡이 아래 6축 힘-토크 센서로 미는 힘을 감지해 구동 로봇이 카트를 옮기며, 카트는 구동 로봇에서 분리·교체할 수 있고 RFID로 카트와 사용자를 인식한다. 병원 간호 카트를 끄는 간호사 피로를 줄이는 목적이다. 등록료 미납으로 2024-06-23 효력이 상실됐다(분야: 병원)",
+   "figure": "2017-05-24; 2018-06-29; 2024-06-23",
+   "unit": "출원일; 등록일; 소멸일",
+   "evidence_type": "사실",
+   "source_name": "Google Patents",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/KR101872282B1/ko",
+   "location": "서지사항, 요약, 법적 상태",
+   "source_date": "2018-06",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e13",
+   "item": "RS-08",
+   "summary": "국내 특허 KR102614706B1 '요양병원 간호 로봇 서비스 시스템'(의료법인 건강한의료재단·(주)에이티솔루션, 출원 2022-12-07, 등록 2023-12-14)은 간호용품을 실은 간호 카트가 병실 마커 위치로 자율 이동해 영상·열화상으로 환자 상태를 확인하고, 배터리가 부족하면 원점으로 돌아가며, 운행규격 점수 80점 이하이면 운행을 멈추고 점검을 요청한다. 약품 운반 내용은 없다(분야: 병원·요양병원)",
+   "figure": "2022-12-07; 2023-12-14; 80",
+   "unit": "출원일; 등록일; 점",
+   "evidence_type": "사실",
+   "source_name": "Google Patents",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/KR102614706B1/ko",
+   "location": "서지사항, 요약, 청구항",
+   "source_date": "2023-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e14",
+   "item": "RS-08",
+   "summary": "국내 특허 KR102786446B1(공개 KR20230137657A, 씨제이대한통운, 출원 2022-03-22, 등록 2025-03-26) '물류 관리 시스템 및 물류 관리 방법'은 GTP 방식에서 피킹 전용 토트 박스를 쓰고 패킹 때 오더 박스로 옮겨 담는 문제를 들고, 주문별로 적정 규격 오더 박스를 제함해 피킹·패킹에 공용으로 공급해 토트 박스 회수·교체 작업을 없애는 구조를 청구한다(분야: 이커머스 풀필먼트)",
+   "figure": "2022-03-22; 2025-03-26",
+   "unit": "출원일; 등록일",
+   "evidence_type": "사실",
+   "source_name": "Google Patents",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/KR20230137657A/ko",
+   "location": "서지사항, 배경, 청구항 1",
+   "source_date": "2025-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e15",
+   "item": "RS-08",
+   "summary": "국내 특허 KR102939780B1(노블로지스 주식회사, 출원 2025-06-05, 등록 2026-03-16) '저상형 케이지 견인 주행 로봇의 접지력 제어 주행 방법'은 캐스터 달린 케이지 밑으로 들어가 체결한 로봇이 출발 때 본체를 케이지 하부로 밀어 올려 수직 하중으로 접지력을 확보하고, 출발 뒤에는 힘을 풀어 케이지 바퀴로 하중을 넘기고 견인 주행한다. 적용 현장으로 물류 창고·생산 공장·병원을 든다. 같은 출원인의 '견인 주행 로봇의 방향 전환 방법'(KR102853730B1, 2025-09-02 등록)도 검색됐다(분야: 공통—창고·공장·병원)",
+   "figure": "2025-06-05; 2026-03-16",
+   "unit": "출원일; 등록일",
+   "evidence_type": "사실",
+   "source_name": "Google Patents",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/KR102939780B1/ko",
+   "location": "서지사항, 요약, 청구항 1",
+   "source_date": "2026-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "KR102853730B1은 검색 결과 목록에서만 확인"
+  },
+  {
+   "ref": "e16",
+   "item": "RS-08",
+   "summary": "Google Patents 한국 특허 검색('수술 키트·시술 키트·약품 배출'+'자동·로봇'+'병원·의원·약국', 39건)에는 의약품 유통 판매용 재고 관리·주문 처리 시스템(원격 배출·도난 경보, KR102613761B1, 주식회사 케이에이치팜, 2023-12-14 등록), 일반의약품 자동판매기(KR20240122051A, 티에스엠텍 주식회사, 2024-08-12 공개), 약품 진열대(개별 배출 유닛, KR102310447B1, 2021-10-07 등록), 처방 데이터 기반 약품 불출 장치(KR20200123731A·KR102274422B1, 유야마 세이사쿠쇼), 블리스터 정제포장 약품 분리장치(KR20190051102A, 주식회사 유림텍), 방사성의약품 자동분배(KR101733784B1, (주)듀켐바이오)가 나왔다. 시술 키트 자동 공급을 직접 다룬 국내 특허는 이 검색 결과에 없었다(분야: 약국·의약품 유통)",
+   "figure": "39",
+   "unit": "건(검색 결과 수)",
+   "evidence_type": "사실",
+   "source_name": "Google Patents 검색 결과",
+   "source_type": "특허",
+   "url": "https://patents.google.com/xhr/query?url=q%3D(%22%EC%88%98%EC%88%A0%20%ED%82%A4%ED%8A%B8%22%20OR%20%22%EC%8B%9C%EC%88%A0%20%ED%82%A4%ED%8A%B8%22%20OR%20%22%EC%9D%98%EB%A3%8C%20%ED%82%A4%ED%8A%B8%22%20OR%20%22%EC%9D%98%EC%95%BD%ED%92%88%20%EB%B0%B0%EC%B6%9C%22%20OR%20%22%EC%95%BD%ED%92%88%20%EB%B0%B0%EC%B6%9C%22)%20(%EC%9E%90%EB%8F%99%20OR%20%EB%A1%9C%EB%B4%87)%20(%EB%B3%91%EC%9B%90%20OR%20%EC%9D%98%EC%9B%90%20OR%20%EC%95%BD%EA%B5%AD)%26country%3DKR%26num%3D25%26sort%3Dnew&exp=",
+   "location": "검색 결과 1~25번",
+   "source_date": "2026-12",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "개별 특허 페이지는 열지 않음. 같은 검색에서 Omnicell의 '자동 분배 및 포장 장치'(KR102637051B1, 2024-02-14)도 다른 질의 결과로 확인"
+  },
+  {
+   "ref": "e17",
+   "item": "RS-09",
+   "summary": "중국 실용신안 CN209719780U(江苏振邦医用智能装备有限公司, 출원 2019-04-22, 공고 2019-12-03) '의료 물류 운반 박스 회전(周转) 시스템'은 관제 센터가 무선으로 운반 로봇을 지휘해 의료 물자를 담은 박스를 옮기고, '운반 위치'(거치대)가 중계 스테이션으로 박스를 보관하며 로봇이 거기서 들어 올리고 내려놓는다. 박스 바닥과 로봇·거치대에 서로 맞물리는 위치결정부를 두고 로봇은 잭업 장치를 쓴다. 연차료 미납으로 종료(2026-04-17)로 표시된다(분야: 병원)",
+   "figure": "2019-04-22; 2019-12-03",
+   "unit": "출원일; 공고일",
+   "evidence_type": "사실",
+   "source_name": "Google Patents",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/CN209719780U/en",
+   "location": "서지사항, 초록, 청구항 1",
+   "source_date": "2019-12",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "영문 기계번역 페이지로 확인"
+  },
+  {
+   "ref": "e18",
+   "item": "RS-09",
+   "summary": "중국 특허 CN113911607B(广州赛特智能科技有限公司, 우선일 2020-07-08, 등록 2023-08-04) '자동 물자 배송 시스템과 방법'은 다층 배송 박스를 견인하는 배송 로봇, 박스 층 높이에 맞춰 컨베이어 플랫폼을 올리내리는 자동 도킹 스테이션, 송신 장치와 가이드 레일로 구성되며 로봇은 직접 싣고 내리지 않고 박스의 컨베이어·도킹 스테이션이 물품을 옮긴다. 격리병동 청결·오염 구역 연결, 약제부 배송, 간호사실 인계와 승강기·출입통제 연동을 예로 든다(분야: 병원)",
+   "figure": "2020-07-08; 2023-08-04",
+   "unit": "우선일; 등록일",
+   "evidence_type": "사실",
+   "source_name": "Google Patents",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/CN113911607B/en",
+   "location": "서지사항, 초록, 청구항 1(일부)",
+   "source_date": "2023-08",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "본문 앞 100,000자만 읽음"
+  },
+  {
+   "ref": "e19",
+   "item": "RS-09",
+   "summary": "미국 특허 US7261511B2 'Robotic pick up and delivery system'(University of Virginia Patent Foundation, 우선일 2000-02-10, 등록 2007-08-28)은 이동 로봇 선반의 고정 장치와 스테이션의 팔레트 고정면 사이 고정력 차이(수거 쪽 약, 배달 쪽 강, 로봇은 중간)로 로봇이 멈추기만 하면 팔레트가 정해진 방향으로 넘어가게 한다. 의료 검체 운반, 검사장비, 사무실 우편을 용도로 든다. 연차료 미납 소멸로 표시된다(분야: 병원 검사실·사무실)",
+   "figure": "2000-02-10; 2007-08-28",
+   "unit": "우선일; 등록일",
+   "evidence_type": "사실",
+   "source_name": "Google Patents",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/US7261511B2/en",
+   "location": "서지사항, 초록, Summary of Invention",
+   "source_date": "2007-08",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "US6543983의 분할출원"
+  },
+  {
+   "ref": "e20",
+   "item": "RS-09",
+   "summary": "유럽 특허 EP4288255B1 'Home dialysis supplies delivery robot, network, and method'(Fresenius Medical Care Holdings, 우선일 2021-03-24, 등록 2026-05-06)은 실외·실내 주행부를 따로 둔 배송 로봇이 집 안으로 투석 물품을 들이고, 운반 차량이 적재 로봇을 내려놓고 다른 곳으로 갔다가 빈 로봇을 회수해 창고에서 다시 적재·충전하는 방법을 담는다(분야: 재택 의료 물류)",
+   "figure": "2021-03-24; 2026-05-06",
+   "unit": "우선일; 등록일",
+   "evidence_type": "사실",
+   "source_name": "Google Patents",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/EP4288255B1/en",
+   "location": "서지사항, Summary of invention",
+   "source_date": "2026-05",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "빈 로봇 회수·재적재 순환을 서술"
+  },
+  {
+   "ref": "e21",
+   "item": "RS-09",
+   "summary": "유럽 특허 EP3638144B1 'Instrument tray for surgical instruments'(KUKA Deutschland GmbH, 출원 2018-05-30, 등록 2025-01-01)는 기구마다 실루엣 표시로 자리를 고정한 트레이를 영상 인식 로봇팔이 채우고 꺼내며, 트레이를 멸균기에 넣고 빼서 수술 케이스 카트에 넣고, 카트는 견인봉으로 연결된 무인 운반차가 창고에서 수술실로 옮기는 구성을 담는다(분야: 병원 수술실·멸균)",
+   "figure": "2018-05-30; 2025-01-01",
+   "unit": "출원일; 등록일",
+   "evidence_type": "사실",
+   "source_name": "Google Patents",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/EP3638144B1/en",
+   "location": "서지사항, Description",
+   "source_date": "2025-01",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e22",
+   "item": "RS-09",
+   "summary": "미국 특허출원 US20240029145A1(Walmart Apollo, 출원 2023-07-12, 공개 2024-01-25) 'Micro fulfillment center with G2P storage with fresh order-line batch pick'은 매장에 쇼핑객이 직접 고르는 진열 구역과 이동 로봇이 보관 물품을 피킹 워크스테이션으로 가져오는 G2P 자동 구역을 함께 두고, 신선 품목은 매장에서 묶음 피킹한 뒤 G2P 구역에 넣어 온라인 주문을 처리하는 방식을 다룬다(분야: 매장 후방·이커머스 풀필먼트)",
+   "figure": "2023-07-12; 2024-01-25",
+   "unit": "출원일; 공개일",
+   "evidence_type": "사실",
+   "source_name": "Google Patents",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/US20240029145A1/en",
+   "location": "서지사항, Abstract",
+   "source_date": "2024-01",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "현재 권리자로 Symbotic 등이 표시되나 Google은 부정확할 수 있다고 표시"
+  },
+  {
+   "ref": "e23",
+   "item": "RS-09",
+   "summary": "Google Patents 검색('empty tote'+반송·순환+이동 로봇+마이크로 풀필먼트·피킹 스테이션, 35건) 상위 20건의 출원인은 Symbotic(빈 토트·봉투 카트리지 토트를 수취 구역으로 옮기는 봉투 디스펜서 WO2025165541A1, 중첩 토트 주문 처리 WO2025165526A1 등), Walmart Apollo(빈 토트 선택 유도 US20260225812A1, 매장 내 MFC US20240029145A1 등), Ocado(다기능 재고 처리 스테이션 WO2026068861A1), 浙江国自机器人(박스 분기 라인으로 피킹 스테이션에 보냈다 되돌리는 물류 시스템 CN119660198A), Dematic(재구성형 워크스테이션 CN120957929A)였다(분야: 이커머스 풀필먼트·매장)",
+   "figure": "35",
+   "unit": "건(검색 결과 수)",
+   "evidence_type": "사실",
+   "source_name": "Google Patents 검색 결과",
+   "source_type": "특허",
+   "url": "https://patents.google.com/xhr/query?url=q%3D(%22empty%20tote%22%20OR%20%22empty%20totes%22)%20(return%20OR%20recirculat*)%20(%22mobile%20robot%22%20OR%20AMR)%20(%22micro-fulfillment%22%20OR%20%22pick%20station%22%20OR%20%22workstation%22)%26num%3D20%26sort%3Dnew%26type%3DPATENT&exp=",
+   "location": "검색 결과 1~20번",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "개별 특허 페이지는 열지 않음"
+  },
+  {
+   "ref": "e24",
+   "item": "RS-09",
+   "summary": "Google Patents 검색(병원+이동·배송 로봇+토트·트레이·빈+도킹·수취·환승 스테이션+자동 이송·하역, 18건)에는 上海木木机器人(병원·슈퍼·서점·택배의 묶음 화물 자동 운송 CN110422529A, 2019), 河南工学院(ROS2 기반 병동 폐기물 상태 감시·AGV 이송 CN116110554A, 2023), Vecna Technologies(이동 로봇 작업 중 물품 위치 재고 파악 US9466046B1, 2016), UBTech(서랍·접이식 팔·리프트를 단 로봇 도우미 WO2021227900A1), 개인 발명자의 로봇·드론 소포 보관·반송 장치(US20260228678A1) 등이 나왔다(분야: 병원·공통)",
+   "figure": "18",
+   "unit": "건(검색 결과 수)",
+   "evidence_type": "사실",
+   "source_name": "Google Patents 검색 결과",
+   "source_type": "특허",
+   "url": "https://patents.google.com/xhr/query?url=q%3D(hospital)%20(%22mobile%20robot%22%20OR%20%22delivery%20robot%22)%20(tote%20OR%20tray%20OR%20bin)%20(%22docking%20station%22%20OR%20%22receiving%20station%22%20OR%20%22transfer%20station%22)%20(%22automatically%20transfer%22%20OR%20%22unload%22)%26num%3D25%26sort%3Dnew%26type%3DPATENT&exp=",
+   "location": "검색 결과 1~18번",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "개별 특허 페이지는 CN209719780U, CN113911607B, US7261511B2, EP4288255B1만 열어 봄"
+  },
+  {
+   "ref": "e25",
+   "item": "RS-10",
+   "summary": "산업통상자원부 공고 제2022-209호 '2022년 지능형 로봇 실행계획'(관계부처 합동, 2022-02)은 '21년 주요 기술개발 과제로 '엘리베이터 자율 승하차 및 실내 배송이 가능한 로봇 시스템 개발'(12억원, '22년 12억원), '한국형 물류창고 운영 효율화를 위한 모바일 물류 핸들링 로봇 기술개발'(신규 30억원, '22년 40억원)을 들고, '22년에 '유통매장에서 상품의 재고 파악/관리를 자율적으로 수행하는 물품 관리 로봇 개발'(10억원)을 넣었다. '21년 서비스로봇 실증보급 중 물류로봇은 72대로 제조공장 18, 공항물류센터 5, 상급병원 6, 공공시설 1, 실내외 배송 42대였다(분야: 공통—병원·물류창고·유통매장)",
+   "figure": "12; 30→40; 10; 72(상급병원 6)",
+   "unit": "억원; 억원; 억원; 대",
+   "evidence_type": "사실",
+   "source_name": "산업통상자원부(관계부처 합동)",
+   "source_type": "공공·법령",
+   "url": "https://www.motir.go.kr/attach/down/c26df36c4f964b1523b31be51e734922/95144212fb176e141d6a4b4a9ae34875",
+   "location": "5쪽('21년 추진 주요 기술개발 과제 표, 실증보급), 13~14쪽('22년 주요 기술개발 과제 표)",
+   "source_date": "2022-02",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "PDF를 내려받아 텍스트 추출로 확인. 같은 표에 '감염격리병동 內 간호보조 및 환자 모니터링 로봇 시스템 개발'(8억원) 등 의료 과제도 있음. 2022년 물류로봇 200대 도입 지원 계획"
+  },
+  {
+   "ref": "e26",
+   "item": "RS-10",
+   "summary": "산업통상자원부 보도자료(2024-03-21)는 약 2,000억원을 들여 대구 달성군에 16.7만㎡ 규모 국가로봇테스트필드 조성에 착수한다고 밝혔다. 물류·생활·상업·실외 등 로봇이 서비스하는 장소(병원·식당 등)를 모사한 실증 공간과 연동 환경(물류 WCS·물류자동화 장비, 호텔·병원 전산 등)을 제공하며, 첨단로봇 기술개발 로드맵은 5개 분야 67개 핵심기술을 제시했다(분야: 공통)",
+   "figure": "2,000; 16.7; 67",
+   "unit": "억원; 만㎡; 개 핵심기술",
+   "evidence_type": "사실",
+   "source_name": "산업통상자원부 보도자료",
+   "source_type": "공공·법령",
+   "url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/370acf0a7d60db0d3610f3783367de8a/9a9db098b587ee18b321c826f3707a49",
+   "location": "1쪽 본문, 붙임(실증환경 설명)",
+   "source_date": "2024-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "PDF 텍스트 추출로 확인. 한국산업기술기획평가원(집행관리), 한국로봇산업진흥원(사업총괄) 협업"
+  },
+  {
+   "ref": "e27",
+   "item": "RS-10",
+   "summary": "메디포뉴스(2026-10-01)에 따르면 충남대학교병원은 한국로봇산업진흥원 '2026년 서비스로봇 실증사업'으로 뉴빌리티와 함께 자율주행 배송로봇 '뉴비' 2대를 2026-10-01부터 운영해 의료재활센터에서 본관 검체접수실·응급검사실·혈액은행으로 검체를, 본관 약국에서 의료재활센터로 정규약을 실내·외 구간으로 옮긴다. 의료재활센터 로비에 충전 공간과 관제 PC를 갖춘 '로봇 스테이션'을 둔다(분야: 병원)",
+   "figure": "2; 2026-10-01",
+   "unit": "대; 운영 시작일",
+   "evidence_type": "주장",
+   "source_name": "메디포뉴스",
+   "source_type": "언론",
+   "url": "https://www.medifonews.com/news/article.html?no=216214",
+   "location": "기사 본문",
+   "source_date": "2026-10",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "예산은 기사에 없음. 같은 사업 다른 사례는 C7(삼성창원병원), B3:e24(고대구로병원) 참조"
+  },
+  {
+   "ref": "e28",
+   "item": "RS-10",
+   "summary": "고베신문(2021-10-26)은 가와사키중공업과 후지타의과대학이 8월 포괄연계협정을 맺고 후지타의대병원에서 자율주행 반송 로봇(폭 60cm·깊이 70cm·높이 1m) 실증을 시작했다고 보도했다. 1단계는 10월 31일까지 6층 병동에서 1층 검사실로 검체(혈액·소변 시험관) 운반, 2단계(2022년 1월경)는 엘리베이터 자동 승하차와 서류 추가, 3단계(2022년 4월 목표)는 의료기기·식사 운반과 병원 시스템 연동이다(분야: 병원)",
+   "figure": "60×70×100; 3",
+   "unit": "cm; 단계",
+   "evidence_type": "주장",
+   "source_name": "神戸新聞(고베신문)",
+   "source_type": "언론",
+   "url": "https://www.kobe-np.co.jp/news/keizai/202110/0014793386.shtml",
+   "location": "기사 본문",
+   "source_date": "2021-10",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "기사에 국가 보조사업 언급 없음(기업·대학 공동 실증)"
+  },
+  {
+   "ref": "e29",
+   "item": "RS-13",
+   "summary": "YouTube 'Aethon TUG robots deliver medications in hospitals'(채널 ST Engineering, Aethon, 2:00, 검색 시점 '6년 전' 게시, 조회 3,645회)와 'Aethon TUG robots deliver medications through hospitals'(같은 채널, 1:06, '6년 전')가 있다. 뒤 영상 설명 첫머리는 병원을 돌며 간호 병동에 배달하는 데 약 1시간이 걸리고 그 뒤 약 요청 전화가 온다는 현장 발언이다. 같은 채널에 검체·식사 배송 영상도 있다(분야: 병원)",
+   "figure": "2:00; 1:06; 3,645",
+   "unit": "분:초; 분:초; 회",
+   "evidence_type": "주장",
+   "source_name": "YouTube(ST Engineering, Aethon 채널)",
+   "source_type": "기업 자료",
+   "url": "https://www.youtube.com/watch?v=v7dE9AGiKQo",
+   "location": "검색 결과 목록(제목·채널·게시 시점·길이·설명 첫머리)",
+   "source_date": "2020",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "게시 시점은 '6년 전'(2026-12 기준) 상대 표기. 다른 영상: https://www.youtube.com/watch?v=3bJZYAgXkvE . 설명문에 속도·인계 방식 수치 없음"
+  },
+  {
+   "ref": "e30",
+   "item": "RS-13",
+   "summary": "YouTube 'Aethon's TUG System Robot Prescription Delivery'(개인 채널, 3:04, '15년 전', 조회 21,554회) 설명은 미국 볼티모어 Sinai Hospital의 로봇 배송 시스템을 다루며 '로봇 4대가 초과 근무 중'이라는 기사 문구를 인용한다(분야: 병원)",
+   "figure": "4; 3:04; 21,554",
+   "unit": "대; 분:초; 회",
+   "evidence_type": "주장",
+   "source_name": "YouTube(개인 업로드)",
+   "source_type": "커뮤니티",
+   "url": "https://www.youtube.com/watch?v=AFe6A18YTgw",
+   "location": "검색 결과 목록",
+   "source_date": "2011",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "게시 시점 '15년 전' 상대 표기"
+  },
+  {
+   "ref": "e31",
+   "item": "RS-13",
+   "summary": "Diligent Robotics 채널의 'Meet Moxi the Robot from Diligent Robotics'(0:53, '2년 전', 조회 6,206회) 설명은 Moxi가 병원 복도를 자율 주행하며 버튼을 누르고 엘리베이터를 타고 문을 연다고 적는다. Loyola Medicine 채널 'Moxi Delivery Robot at MacNeal Hospital'(1:19, '3년 전', 조회 11,092회)은 키 4피트 로봇이 간호사를 돕는다고, CBS Austin 'Moxi... completes 500k deliveries'(2:42, '2년 전')는 50만 건 배송 달성을 제목으로 단다(분야: 병원)",
+   "figure": "0:53; 500,000",
+   "unit": "분:초; 건(배송, 제목 표기)",
+   "evidence_type": "주장",
+   "source_name": "YouTube(Diligent Robotics, Loyola Medicine, CBS Austin 채널)",
+   "source_type": "기업 자료",
+   "url": "https://www.youtube.com/watch?v=TAS0LpNR-Gw",
+   "location": "검색 결과 목록",
+   "source_date": "2024",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "다른 영상: https://www.youtube.com/watch?v=iGxz2dVorvc , https://www.youtube.com/watch?v=vSVbEwQBpqk . 인계는 로봇 팔이 버튼·문을 다루는 방식으로 설명. 속도 수치 없음"
+  },
+  {
+   "ref": "e32",
+   "item": "RS-13",
+   "summary": "YouTube 마로솔 채널 '[마로솔 도입사례] 한림대학교 강남성심병원에 엘리베이터 타고, 자동문 통과하는 약제배송로봇 등장!'(1:21, '2년 전', 조회 630회)과 '[마로솔 도입사례] … (한림대성심병원 배송로봇 종합편)'(2:36, '1년 전', 조회 453회, 영상 속 LG CLOi 배송로봇 안내 링크)이 있다. 병원 이용 채널(n2tube)의 '[한림대성심병원 로봇 사용기] 혼자서 병원을 누비는 약제배송로봇'(2:06, '1년 전')도 검색된다(분야: 병원)",
+   "figure": "1:21; 2:36",
+   "unit": "분:초",
+   "evidence_type": "주장",
+   "source_name": "YouTube(마로솔 채널 등)",
+   "source_type": "기업 자료",
+   "url": "https://www.youtube.com/watch?v=VwNz0_jlVQI",
+   "location": "검색 결과 목록",
+   "source_date": "2024",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "다른 영상: https://www.youtube.com/watch?v=246aTA_BaX4 , https://www.youtube.com/watch?v=fmakaPcW900 . 한림대성심병원 로봇 운영 수치는 B3·D5에 있음. 설명문에 속도 수치 없음"
+  },
+  {
+   "ref": "e33",
+   "item": "RS-13",
+   "summary": "YouTube 크림봇 대표채널 '병원 약품 이송, 이제 로봇이 합니다!｜크림봇 배송로봇 스마트병원'(1:04, '3개월 전', 조회 603회) 설명은 병원에서 매일 반복되는 약품·검체 이송을 로봇이 맡고, 각 병동에서 생기는 검체와 반납약을 진단(검사실)·약제 쪽으로 옮긴다고 적는다(분야: 병원)",
+   "figure": "1:04",
+   "unit": "분:초",
+   "evidence_type": "주장",
+   "source_name": "YouTube(크림봇 채널)",
+   "source_type": "기업 자료",
+   "url": "https://www.youtube.com/watch?v=zYlX9QAVxQI",
+   "location": "검색 결과 목록",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "반납약 회수 방향 운반을 설명에 명시. 속도 수치 없음"
+  },
+  {
+   "ref": "e34",
+   "item": "RS-13",
+   "summary": "Hai Robotics 채널 'HaiPick Climb Evolved: More Storage, Faster Fulfillment, Same Simplicity'(1:43, '8개월 전', 조회 48,017회)와 'How Mettler Toledo & Arvato Unlocked 300% More Storage with HaiPick Climb'(1:04, '7개월 전')는 토트·박스를 집어 오는 ACR 시스템의 업그레이드와 3PL(Arvato) 적용 사례를 다룬다. 같은 채널에 Malfini(카톤 30,000 로케이션), GIGABYTE, Bella Aurora Labs 사례 영상이 있다(분야: 창고·3PL·제조)",
+   "figure": "300; 48,017; 30,000",
+   "unit": "%(보관량 증가, 제목); 회; 로케이션",
+   "evidence_type": "주장",
+   "source_name": "YouTube(Hai Robotics 채널)",
+   "source_type": "기업 자료",
+   "url": "https://www.youtube.com/watch?v=gmQEMB5O94w",
+   "location": "검색 결과 목록",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "다른 영상: https://www.youtube.com/watch?v=Kj9FDXKSK0g , https://www.youtube.com/watch?v=2m57CT75068 . 설명문에 속도 수치 없음"
+  },
+  {
+   "ref": "e35",
+   "item": "RS-13",
+   "summary": "YouTube AMR Labs 채널 'AMR Order Picking / 오더 피킹 작업영상 (의약품 유통 물류 센터)'(13:15, '1년 전', 조회 2,235회) 설명은 피커가 주행하는 피킹 작업을 시작부터 종료까지 보여 주는 의약품 물류 오더 피킹 영상이라고 적는다(분야: 의약품 유통 물류)",
+   "figure": "13:15",
+   "unit": "분:초",
+   "evidence_type": "주장",
+   "source_name": "YouTube(AMR Labs Inc. 채널)",
+   "source_type": "기업 자료",
+   "url": "https://www.youtube.com/watch?v=famxQ0yFwYY",
+   "location": "검색 결과 목록",
+   "source_date": "2025",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "전체 작업 원본 길이 영상. 속도 수치는 설명에 없음"
+  },
+  {
+   "ref": "e36",
+   "item": "RS-13",
+   "summary": "국내 물류 해설 채널 '물류전문가 테오'의 '토트 하나 옮기는 데 꼭 두 발이 필요할까? | Agility Digit의 GXO 물류센터 투입'(6:50, '2주 전') 설명은 이동로봇이 토트를 가져오고 바로 옆에 컨베이어가 있으며 남은 일은 토트를 들어 옆에 놓는 것이라고 인계 장면을 묘사한다. PyBrain 채널 'AI 물류로봇 4대를 실제 물류센터에 배치했어요! [PICKR EP.6]'(10:10, '3일 전', 조회 10,744회)는 자율주행 피킹 로봇 Py PICKR 배치 과정을 다룬다(분야: 물류센터·3PL)",
+   "figure": "6:50; 4; 10:10",
+   "unit": "분:초; 대; 분:초",
+   "evidence_type": "의견",
+   "source_name": "YouTube(물류전문가 테오, PyBrain 채널)",
+   "source_type": "커뮤니티",
+   "url": "https://www.youtube.com/watch?v=oE99NhaSk84",
+   "location": "검색 결과 목록",
+   "source_date": "2026-11",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "다른 영상: https://www.youtube.com/watch?v=zs9Pw3pnwV4"
+  },
+  {
+   "ref": "e37",
+   "item": "RS-13",
+   "summary": "약국 로봇 영상: Leicestershire Partnership NHS Trust 'The pharmacy robot'(2:24, '3년 전', 조회 14,486회) 설명은 약제팀 조제를 돕는 로봇에 £300,000을 투자했다고 적고, Gateshead Health NHS 'Introduces New State-of-the-Art Pharmacy Robot'(1:18, '1년 전'), BD Rowa Spain 'BD Rowa Vmax 160 Función Dispensar'(0:34)가 있다. 국내는 계명대학교 동산의료원 '약 조제하는 10억짜리 약국 로봇! 국내 최초 도입!'(0:57 쇼츠, '2년 전', 조회 6,132회)과 '약국자동화 장비 EVOTEC 출고 영상'(0:49, '8개월 전')이 있다(분야: 병원 약제부·지역 약국)",
+   "figure": "300,000; 10",
+   "unit": "파운드; 억원(제목 표기)",
+   "evidence_type": "주장",
+   "source_name": "YouTube(NHS 트러스트, BD Rowa, 병원 채널)",
+   "source_type": "기업 자료",
+   "url": "https://www.youtube.com/watch?v=6tsebHepp2k",
+   "location": "검색 결과 목록",
+   "source_date": "2023",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "다른 영상: https://www.youtube.com/watch?v=Dheog44VYcs , https://www.youtube.com/watch?v=ejn5jINmBUw , https://www.youtube.com/watch?v=kf66v53v1p0 , https://www.youtube.com/watch?v=s_B6SGiteZI . 출고(배출) 속도 수치는 설명에 없음"
+  },
+  {
+   "ref": "e38",
+   "item": "RS-13",
+   "summary": "스마트 캐비닛 영상: Pentalym 'Pentalym RFID Smart Cabinet overview'(1:17, '1년 전', 조회 42,686회)는 병원 재고관리용 RFID 스마트 캐비닛 시연, IDENTI Medical Data Sensing 'RFID Smart Cabinet for Consignment & Hospital Inventory Management | Product Demo'(4:15, '4개월 전')는 임플란트·의료기기·고가 품목 위탁재고의 실시간 가시성을 다룬다. 日本RFID研究所(JRI), LogiTag(12년 전), Rife Technologies 수술실용 영상도 검색됐다(분야: 병원)",
+   "figure": "1:17; 4:15; 42,686",
+   "unit": "분:초; 분:초; 회",
+   "evidence_type": "주장",
+   "source_name": "YouTube(Pentalym, IDENTI 등 채널)",
+   "source_type": "기업 자료",
+   "url": "https://www.youtube.com/watch?v=TrNa6Ebr5go",
+   "location": "검색 결과 목록",
+   "source_date": "2025",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "다른 영상: https://www.youtube.com/watch?v=Npx7NCCZa6U , https://www.youtube.com/watch?v=xOyz5BVvUHc , https://www.youtube.com/watch?v=hEIlu_jP9rA"
+  },
+  {
+   "ref": "e39",
+   "item": "RS-02",
+   "summary": "Fastenal 'The Business Case for Automated Supply Technology'(작업 지점 자판기 사업 사례 문서)은 공구실(크립)까지 오가는 데 대기·잡담 포함 1회 15분 이상 걸리고, 담당자가 없을 때 창고 개방·감독자 열쇠 관리 같은 '우회(workaround)'가 생겨 기록 누락·결품·긴급 발주로 이어진다고 적는다. 무인·무통제 창고는 사용량이 보통 15~30% 늘고, 자판기 도입은 소비 10~30% 감소·재고 30~50% 감소를 내세운다. 과거 도입 사례의 실패 요인으로 시스템 연동 미흡으로 수작업이 남는 점 등을 든다(분야: 제조·MRO)",
+   "figure": "15; 15~30; 10~30; 30~50",
+   "unit": "분/회; %(사용량 증가); %(소비 감소); %(재고 감소)",
+   "evidence_type": "주장",
+   "source_name": "Fastenal",
+   "source_type": "기업 자료",
+   "url": "https://crafter.fastenal.com/static-assets/pdfs/automated_supply_technology.pdf",
+   "location": "Current State Norms; Rapid Time-To-Benefit; 도표",
+   "source_date": "2011",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "판매사 문서. 날짜는 PDF 메타데이터(2011-03-03) 기준이라 발행 시점과 다를 수 있음. 공구실 왕복 시간은 RS-03(업무 시간)과도 관련"
+  },
+  {
+   "ref": "e40",
+   "item": "RS-02",
+   "summary": "MSC Industrial Supply 사례 검색 요약: Werk-Brau Co.는 ControlPoint Vending 도입 뒤 결품 80% 감소·작업자 대기(다운타임) 40% 감소, Attica Hydraulic Exchange는 공구실 구매 생산성 85% 이상 향상·공구 발주 검토가 주 3시간 미만으로 줄었다고 했다(분야: 제조·MRO)",
+   "figure": "80; 40; 85; 3",
+   "unit": "%(결품 감소); %(다운타임 감소); %; 시간/주",
+   "evidence_type": "주장",
+   "source_name": "MSC Industrial Supply",
+   "source_type": "기업 자료",
+   "url": "https://www.mscdirect.com/resources/case-studies/werk-brau-co-inc",
+   "location": "검색 결과 요약",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "페이지 열기 403. Attica 사례 PDF: https://www.mscdirect.com/global/media/pdf/solutions/vending/vending-cs-attica.pdf (검색 결과에서만 확인)"
+  },
+  {
+   "ref": "e41",
+   "item": "RS-02",
+   "summary": "KLAS 보고서 'Medication Cabinets, Carts, & BCMA 2014: Technology's Impact on Nurse Efficiency and Patient Safety'(2014-04-14, 간호사 177명 인터뷰) 공개 요약은 간호사들이 모든 캐비닛이 효율을 높인다고 답했고, 약 대부분을 캐비닛에서 꺼내는 간호사 중 '거의 84%'가 효율 향상을 보고했으며, 캐비닛 앞 줄서기는 성가시지만 약국을 기다리는 것보다 낫다고 했다고 적는다. 간호 쪽 평가는 CareFusion(Pyxis)이 가장 높고, 약제 쪽이 가장 높게 본 Omnicell(OmniRx)은 간호 쪽 평가가 가장 낮았다(분야: 병원)",
+   "figure": "177; 84",
+   "unit": "명; %",
+   "evidence_type": "의견",
+   "source_name": "KLAS Research",
+   "source_type": "업계 보고서",
+   "url": "https://klasresearch.com/report/medication-cabinets-carts-and-bcma-2014-technologys-impact-on-nurse-efficiency-and-patient-safety/850",
+   "location": "보고서 소개 페이지",
+   "source_date": "2014-04",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "유료 보고서의 공개 요약만 확인. 같은 장비를 간호와 약제가 다르게 평가"
+  },
+  {
+   "ref": "e42",
+   "item": "RS-14",
+   "summary": "MedicalXpress(2022-12-21, Chicago Tribune 기사 전재)는 시카고 지역 Elmhurst·Edward·MacNeal 병원이 Moxi를 쓰며 Elmhurst와 MacNeal은 각 2대, Elmhurst는 월 약 1,800건, MacNeal은 8~11월 4,800건 이상을 배송했고 병원은 로봇을 소유하지 않고 사용량 기반 구독료를 낸다고 전한다. 간호사들은 처음엔 불안해했고 배송 중 고장이나 복도에 걸리는 것을 걱정했으며, Elmhurst에서는 아직 엘리베이터 훈련 중이라 로봇이 엘리베이터 옆에서 소리 내어 도움을 청한다(분야: 병원)",
+   "figure": "2; 1,800; 4,800",
+   "unit": "대; 건/월; 건(8~11월)",
+   "evidence_type": "의견",
+   "source_name": "MedicalXpress(Chicago Tribune)",
+   "source_type": "언론",
+   "url": "https://medicalxpress.com/news/2022-12-jetsons-style-robots-invading-chicago-area-hospitals.html",
+   "location": "기사 본문",
+   "source_date": "2022-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "가격은 비공개. 간호사가 10~15분 걸리는 심부름에서 벗어난다는 서술"
+  },
+  {
+   "ref": "e43",
+   "item": "RS-14",
+   "summary": "코메디닷컴(2024-04-20) 인터뷰 기사에서 한림대성심병원 로봇 운영 담당 부서는 7종 73대(안내, 검체·약품·물품 배송, 방역)를 들여 2022-08~2024-03 서비스 3만 1,607건을 했다고 밝혔다. 현장 문제로 로봇 제조사가 병원 환자 동선을 잘 몰라 생기는 문제, 엘리베이터 앞 로봇 대기 위치가 휠체어 환자 하차를 막을 수 있어 현장에서 위치를 조정한 일을 들었다(분야: 병원)",
+   "figure": "7종 73; 31,607",
+   "unit": "대; 건",
+   "evidence_type": "의견",
+   "source_name": "코메디닷컴",
+   "source_type": "언론",
+   "url": "https://kormedi.com/1682189/",
+   "location": "기사 본문",
+   "source_date": "2024-04",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "개인 이름은 옮기지 않음. 같은 병원 후속 수치(11종 78대, 월 약 2,300건)는 데일리메디 2026-07 기사(B3·B8·D5에 있는 URL)"
+  },
+  {
+   "ref": "e44",
+   "item": "RS-14",
+   "summary": "미국 간호사 커뮤니티 allnurses에는 'Pros and cons of Pyxis (Omnicell)', 'I cannot trust the Pyxis and its slowing me down', 'Omnicell vs Pyxis', 'Pyxis narcotics count' 같은 글타래가 있다. 검색 요약에 따르면 오전 9시 약제 기사 보충 시간과 간호사 투약 꺼내기가 겹치는 문제, 캐비닛이 줄여 준다던 마약류 수량 확인이 여전히 번거롭다는 불만, Omnicell의 반납·폐기 기능 칭찬이 나온다(분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "의견",
+   "source_name": "allnurses.com",
+   "source_type": "커뮤니티",
+   "url": "https://allnurses.com/pros-cons-pyxis-omnicell-t187910",
+   "location": "검색 결과 요약",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "페이지 열기 403. 다른 글: https://allnurses.com/i-trust-pyxis-slowing-downn-t653681 , https://allnurses.com/omnicell-vs-pyxis-t688628 , https://allnurses.com/pyxis-narcotics-count-t236655 . 게시자 정보는 옮기지 않음"
+  },
+  {
+   "ref": "e45",
+   "item": "RS-14",
+   "summary": "지디넷코리아(2023-07-28)에서 경기 양주 700평 물류센터(2022-12 개장, 패션·뷰티 기업 운영) 관리자는 트위니 '나르고 오더피킹' 2대와 이지WMS를 연동해 직원이 작업 지시서를 들고 상품을 찾아다니던 번거로움이 줄고 정확도가 좋아졌다고 했다. 다만 생산성이 눈에 띄게 높아지지는 않았고 물동량이 적어 시험 단계이며, 멀티 오더피킹은 개발 중이고, 소터 등은 초기 비용이 크고 옮기기 어려워 제외했다고 했다(분야: 이커머스 풀필먼트)",
+   "figure": "700; 2; 30~50; 20",
+   "unit": "평; 대; 대(계획); %(고정비 절감 기대)",
+   "evidence_type": "의견",
+   "source_name": "지디넷코리아",
+   "source_type": "언론",
+   "url": "https://zdnet.co.kr/view/?no=20230724133953",
+   "location": "기사 본문",
+   "source_date": "2023-07",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "관리자 인터뷰 기반, 측정 수치 없음"
+  },
+  {
+   "ref": "e46",
+   "item": "RS-14",
+   "summary": "전자신문(2025-11-16) 르포에서 경기 파주 참물류 물류센터 대표는 트위니 '나르고 오더피킹'을 약 1년 운영해 전체 피킹의 40%(시즌 최대 80%)를 로봇이 맡고, 하루 2만 보 가까이 걷던 피커의 체력 부담이 줄었다고 했다. 해외 제품은 사후관리가 부실해 고장 때 운영이 멈추거나 수리비를 청구받는 사례가 있다는 언급, 반복 동작으로 인한 손목 등 근골격계 위험 언급도 실렸다(분야: 3PL 물류센터)",
+   "figure": "1; 40(최대 80); 20,000",
+   "unit": "년; %; 보/일",
+   "evidence_type": "의견",
+   "source_name": "전자신문",
+   "source_type": "언론",
+   "url": "https://www.etnews.com/20251114000185",
+   "location": "기사 본문(2025-11-17 4면)",
+   "source_date": "2025-11",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "작업자 직접 인용은 없음. 걸음 수는 도입 전후 비교 수치가 아님. RS-03(현장 걷기 부담)과도 관련"
+  },
+  {
+   "ref": "e47",
+   "item": "FD-06",
+   "summary": "Market Spec Media '2020 Mobile Robot Buyers Guide — Warehouse Solutions Edition'(2020-10-30판, 6 River Systems 배포본) 50~51쪽 'Questions for Solutions Providers'는 성능(최고 속도, 정지 거리, 최대 적재, 빈 팔레트·지게차 포크·돌출물 회피, 1회 충전 운행 시간, 완전 충전 시간, 기회 충전·추가 충전기 비용, 무선 충전, Wi-Fi 요건과 Wi-Fi 없이 동작, 실외·소등 운행), 배치(지도 작성 시간, 시설에 붙일 위치 인식물, 첫 로봇 배치 시간, 재위치 인식, 기업 SW 연동 방법·비용, 로봇 추가), SW·보고(웹·앱 원격 제어, 클라우드 보안·대역폭, 작업 재배치, 오류 복구, 주문 누락·중복 방지, 업데이트·롤백, 지도 표시, 알림, 원격 진단, 플릿 관리), 현장 서비스(배터리 수명·교체비, 정기 정비 항목, 지역 서비스 인력, 출동 시간) 질문을 싣는다(분야: 창고·풀필먼트)",
+   "figure": "50~51",
+   "unit": "쪽",
+   "evidence_type": "사실",
+   "source_name": "Market Spec Media(Robotics 24/7 게재)",
+   "source_type": "업계 보고서",
+   "url": "https://www.robotics247.com/images/pdfs/6river_systems_warehouse_buyers_guide.pdf",
+   "location": "50~51쪽 Questions for Solutions Providers; 52쪽~ 제품 데이터",
+   "source_date": "2020-10",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "PDF 텍스트 추출로 확인. 52쪽 제품 데이터 예: 6 River Systems Chuck 적재 90.7kg, 운행 16시간, 가격 'Starts at $400,000'"
+  },
+  {
+   "ref": "e48",
+   "item": "FD-06",
+   "summary": "Locus Robotics 'Top Questions to Ask When Choosing an AMR' 체크리스트는 호환성(실을 물건과 로봇 외형·적재 한계, 바닥재 주행, 충전기 전원·자동 충전 관리, 창고 온도·냉장 환경, 향후 다른 작업 방식 적용), 기동성(건물 내 이동 장애, 통로 폭에서 두 대 교행·회전, 전체 플릿 수용과 혼잡 구역), 사용자 화면(시각적·단순한지, 교육 시간, 다국어 사용자, 인증·로그인)을 묻도록 한다(분야: 창고·풀필먼트)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Locus Robotics",
+   "source_type": "기업 자료",
+   "url": "https://locusrobotics.com/wp-content/uploads/2023/11/Checklist-Top-Questions-to-Ask-When-Choosing-an-AMR.pdf",
+   "location": "전체(1쪽)",
+   "source_date": "2023-11",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "판매사 작성 체크리스트. 파일 경로 기준 2023-11 게시"
+  },
+  {
+   "ref": "e49",
+   "item": "FD-06",
+   "summary": "Robotics 24/7 '2021 Autonomous Mobile Robot RFP Template'(2021-06-22, Körber Supply Chain 작성, 등록 후 내려받기)은 공급사 평가 워크시트를 회사 정보, 기능·기술(기능별 적용 비용·기간과 시연 가능 여부 열), 배치·납품(전문 서비스·연동 지원), 지원(도입 후 지원 정책), 안전·규정 준수(안전 표준과 지역 인증) 5개 구역으로 나눈다(분야: 창고·풀필먼트)",
+   "figure": "5",
+   "unit": "개 구역",
+   "evidence_type": "사실",
+   "source_name": "Robotics 24/7",
+   "source_type": "업계 보고서",
+   "url": "https://www.robotics247.com/resource/2021_autonomous_mobile_robot_rfp_template/warehouse",
+   "location": "자료 소개 페이지",
+   "source_date": "2021-06",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "개별 질문은 내려받기 자료에만 있어 미확인"
+  },
+  {
+   "ref": "e50",
+   "item": "FD-06",
+   "summary": "Swisslog 블로그(2026-09-02) '5 questions that reveal what's really behind a warehouse automation proposal'은 구매자가 공급사에 물을 질문으로 처리량 모델 가정(실제 주문 데이터·SKU 회전·성수기 반영, 가정한 히트율·작업자 처리율), 고부하 시나리오와 주문 프로필 변화(주문당 단위 수, 단품 비율, 봉투·박스 비율, 주문당 라인, 배치 계수), 병목 위치와 빈 경합 관리, 확장 로드맵과 무중단 증설, 프로젝트 핵심 경로(조달 리드타임, 현장 접근·WMS·UAT 등 구매자 측 일정)를 든다(분야: 창고·풀필먼트)",
+   "figure": "5",
+   "unit": "개 질문",
+   "evidence_type": "주장",
+   "source_name": "Swisslog",
+   "source_type": "기업 자료",
+   "url": "https://www.swisslog.com/en-us/blog/2026/09/how-to-evaluate-a-warehouse-automation-vendor-before-you-buy",
+   "location": "블로그 본문",
+   "source_date": "2026-09",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "작성자 개인 이름은 옮기지 않음"
+  },
+  {
+   "ref": "e51",
+   "item": "FD-06",
+   "summary": "미국 Cooper Health는 2026-06-10자 'Autonomous Transport System – Cooper Tower A' RFP를 공개했다. 검색 요약에 따르면 목적은 명시된 필요에 맞는 자율 운송 시스템(ATS)을 설계·구현·지원할 공급사를 고르는 것이며, 과업 범위는 첨부 사용 사례(use-case) 문서를 기준으로 한다(분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Cooper University Health Care",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.cooperhealth.org/sites/default/files/2026-06/Autonomous%20Transport%20System%20-%20Cooper%20Tower%20A%20RFP%2010JUNE2026.pdf",
+   "location": "검색 결과 요약(표지·목차)",
+   "source_date": "2026-06",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "PDF 열기 403(WebFetch·curl 모두). 엘리베이터 연동 조건 등 본문 미확인. 병원 생명안전 설비 연동 목록은 C4에 있는 VA 설계 매뉴얼(dmAT-AGV-AMR) 참조"
+  },
+  {
+   "ref": "e52",
+   "item": "FD-06",
+   "summary": "한림대학교 강남성심병원 '로봇수술센터 Robot Surgical System 구매(재공고)' 물품규격서((학)일송학원 관리국 제2025-123-1호)의 공통사항은 설치·작동·교육 무상 제공, 수요기관 담당자 입회 아래 설치 테스트·시험 작동, 무상 하자담보 검수 후 인수일로부터 1년(계약상대자 추가 제안으로 연장 가능), 하자담보 기간 중 위치 이동 시 협의에 따라 무상 또는 실비, 단종 부속품의 수리·동등 부품 교체, 납품일 기준 제조 12개월 이내 장비, 기존 장비 보상판매 제안 허용을 적는다. 같은 법인의 동탄성심병원 DR X-Ray 규격서(제2025-085호)는 하자담보 3년, 제조 6개월 이내, 교체 부품 보관 의무를 둔다(분야: 병원)",
+   "figure": "1; 12; 3; 6",
+   "unit": "년(하자담보); 개월(제조); 년; 개월",
+   "evidence_type": "사실",
+   "source_name": "한림대학교의료원((학)일송학원 관리국) 입찰 공고",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.hallym.or.kr/chpfile/bid/20250704_F_2_2186.pdf",
+   "location": "공통사항 1~7항",
+   "source_date": "2025-07",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "PDF 텍스트 추출로 확인. 동탄 규격서 URL: https://www.hallym.or.kr/chpfile/bid/20250428_F_2_2125.pdf . 같은 법인 ADC 규격서(하자담보 3년)는 D8:e11·e22"
+  },
+  {
+   "ref": "e53",
+   "item": "FD-06",
+   "summary": "조달청 고시 '용역 다수공급자계약 업무처리규정'(최종 조달청 고시 제2026-40호, 2026-07-21)은 제3조제11호에서 '검사'를 계약목적물이 관련 법령에 맞고 구매규격(과업지시서, 과업설명서, 제안요청서 포함)대로 용역을 수행했는지 확인하는 것으로 정의하고, 수요기관이 제안요청서에 평가방식·동점자 처리기준을 명시하도록 하며(제24조제6항), 제안서 제출기한을 제안요청일 기준 만 5일 이후로 정하고(제25조), 제안요청서에 명시한 방법으로 평가하도록(제31조) 한다(분야: 공공 조달 공통)",
+   "figure": "5",
+   "unit": "일(제안서 제출기한 최소)",
+   "evidence_type": "사실",
+   "source_name": "조달청(국가법령정보센터 첨부파일)",
+   "source_type": "공공·법령",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167393243",
+   "location": "제3조제11호, 제24조제6항, 제25조제1항, 제31조제1항",
+   "source_date": "2026-07",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "PDF 텍스트 추출로 확인. 로봇 구매에 직접 쓰인 제안요청서 원문은 이번에 찾지 못함"
+  }
+ ],
+ "not_found": [
+  {
+   "item": "RS-02",
+   "queries": [
+    "약품자동분배기 ADC 간호사 업무 인식 연구 병동 도입 효과"
+   ],
+   "note": "국내 간호사 대상 병동 ADC 업무 인식·부작용 연구는 찾지 못함(약제부 중심 보도만). 병원 밖 쪽은 산업용 자판기 판매사 문서·사례만 찾았고 독립 학술 연구는 미발견(검색어: industrial vending machine implementation case study consumption reduction stockouts employee workarounds MRO tool crib study results)"
+  },
+  {
+   "item": "RS-03",
+   "queries": [
+    "간호사 물품관리 업무 소요시간 병동 연구 간호업무 분석 물품 청구 재고",
+    "nurses time spent searching for supplies minutes per shift observational study supply chain hospital ward"
+   ],
+   "note": "국내 병동 간호사의 물품관리 소요시간을 직접 잰 연구는 미발견(수술실 물품관리 역량·만족도 연구만). 병원 밖 쪽 전용 검색은 예산 소진으로 미실행. 대신 RS-02의 Fastenal 문서(공구실 1회 15분 이상)와 RS-14 전자신문(피커 하루 2만 보)이 병원 밖 업무 부담 관련 근거"
+  },
+  {
+   "item": "RS-08",
+   "queries": [
+    "병원 물품 이송 로봇 수납함 트레이 교체 특허 등록 출원 KR",
+    "(Google Patents KR) 배송로봇 트레이 병원",
+    "(Google Patents KR) 로봇 수령함·수납함·선반 병원·의료 물품·약품 인계·하역·적재",
+    "(Google Patents KR) 배송·이송 로봇·자율주행 + 트레이·적재함·카트·박스 교체·빈 용기 회수",
+    "(Google Patents KR) 수술·시술·의료 키트·의약품·약품 배출 + 자동·로봇 + 병원·의원·약국"
+   ],
+   "note": "시술 키트 자동 공급, 로봇 수취 선반을 직접 청구한 국내 특허는 이 질의들에서 찾지 못함. KIPRIS는 직접 조회하지 않음(Google Patents 질의 사용)"
+  },
+  {
+   "item": "RS-09",
+   "queries": [
+    "(Google Patents) procedure·surgical·supply·medical kit + automated·robotic + assembl·dispens + cabinet·station·vending",
+    "(Google Patents) case cart·procedure cart + robot·automated + pick·assemble·kitting + hospital·operating room"
+   ],
+   "note": "시술 키트 자동 조립·배출을 직접 다룬 해외 특허는 질의 결과가 잡음이 많아 골라내지 못함(KUKA 케이스 카트 특허만 확인). 일본 특허는 따로 질의하지 않음"
+  },
+  {
+   "item": "RS-10",
+   "queries": [
+    "병원 물류 이송 로봇 국가연구개발 과제 성과 의약품 배송 로봇 개발 과제 결과",
+    "병원 물품 이송 자율주행 로봇 기술개발 최종보고서 산업통상자원부 과제 ScienceON",
+    "病院 搬送ロボット 実証事業 経済産業省 補助 成果報告 薬剤 検体 自律走行"
+   ],
+   "note": "NTIS·ScienceON의 과제 최종보고서(과제번호·성과 수치)는 찾지 못함. 일본 쪽 결과(jara.jp 2024 성과보고서, 총무성 자료, 가나가와현 사례집)는 이미 B7·D4 등에 있어 다시 기록하지 않음. 소규모 물류 자동화 R&D의 최종 성과 수치도 미발견"
+  },
+  {
+   "item": "RS-13",
+   "queries": [
+    "YouTube video hospital autonomous delivery robot in action nurses pharmacy TUG Moxi elevator demonstration",
+    "(YouTube 검색) hospital delivery robot TUG Aethon / Moxi Diligent robot hospital / 병원 배송로봇 / HaiPick tote robot warehouse / 토트 물류로봇 센터 / pharmacy robot BD Rowa Vmax / 약국 자동화 로봇 / RFID smart cabinet hospital supply / 의약품 자동불출기 병원"
+   ],
+   "note": "영상 설명문에 주행 속도·인계 시간 수치는 없었음. 시청 페이지는 접속 제한(자동 요청 차단 페이지)으로 열지 못해 정확한 게시일·전체 설명을 확인하지 못함. 스마트 캐비닛 영상은 병원 쪽만, 국내 의원급 적용 영상은 미발견"
+  },
+  {
+   "item": "RS-14",
+   "queries": [
+    "병원 배송로봇 실제 사용 후기 간호사 불편 블로그 약제배송로봇 엘리베이터 기다림",
+    "약국 자동화기기 도입 후기 약사 장단점 고장 ATC 자동조제기 약국 로봇 사용기",
+    "reddit nursing hospital delivery robot TUG experience annoying elevator pharmacy robot",
+    "allnurses forum Pyxis Omnicell frustrations nurses thread robot delivery TUG hospital",
+    "물류센터 로봇 피킹 근무 후기 AGV 투입 작업자 블라인드 커뮤니티 경험담"
+   ],
+   "note": "reddit은 검색 도구에서 도메인 접근 불가로 실행되지 않음. 국내 간호사·의원 실장 커뮤니티의 직접 후기와 블라인드 등 물류 작업자 직접 후기는 미발견(언론 인터뷰·르포만). 약국 자동화 후기 기사(데일리팜)는 B7·D7에 이미 있어 다시 기록하지 않음. allnurses는 403으로 검색 요약만"
+  },
+  {
+   "item": "FD-06",
+   "queries": [
+    "병원 자율주행 물류 이송로봇 구매 규격서 제안요청서 입찰공고 요구사항",
+    "자율주행 배송로봇 도입 운영 용역 제안요청서 과업지시서 공공기관 로봇 임차 요구사항",
+    "RFI template autonomous mobile robot AMR vendor questionnaire request for information warehouse automation questions",
+    "hospital \"request for proposal\" autonomous mobile robots delivery pharmacy specimens RFP scope of work elevator integration"
+   ],
+   "note": "국내 공공기관·병원의 물류 로봇 구매 제안요청서·과업지시서 원문은 미발견(다른 의료장비 규격서와 조달 규정만). 병원 쪽 RFP(Cooper Health)는 403으로 본문 미확인. Gartner RFP 툴킷·IMDA AMR 가이드북·Infios 템플릿은 유료·열리지 않음. 실제로 어떤 공급사에도 RFI를 보내지 않음"
+  }
+ ],
+ "tech_cards": [],
+ "players": [
+  {
+   "name": "Omnicell",
+   "country": "US",
+   "category": "PC05",
+   "product": "ADC(OmniRx, XT), 자동 분배·포장 장치",
+   "url": "https://patents.google.com/patent/KR20230064039A/ko",
+   "medical_reference": "미국 등 다수 병원(다른 묶음 참조)",
+   "api": "",
+   "note": "한국 특허 KR102637051B1 '자동 분배 및 포장 장치'(2024-02-14 등록)가 Google Patents 검색에 나옴. KLAS 2014 간호 평가 최하·약제 평가 최고",
+   "evidence_refs": [
+    "e16",
+    "e41"
+   ]
+  },
+  {
+   "name": "BD(CareFusion) Pyxis",
+   "country": "US",
+   "category": "PC05",
+   "product": "Pyxis MedStation ADC",
+   "url": "https://klasresearch.com/report/medication-cabinets-carts-and-bcma-2014-technologys-impact-on-nurse-efficiency-and-patient-safety/850",
+   "medical_reference": "",
+   "api": "",
+   "note": "KLAS 2014 간호 평가 최고. allnurses 글타래 다수",
+   "evidence_refs": [
+    "e41",
+    "e44"
+   ]
+  },
+  {
+   "name": "KLAS Research",
+   "country": "US",
+   "category": "PC24",
+   "product": "의료 IT·장비 사용자 평가 보고서",
+   "url": "https://klasresearch.com/report/medication-cabinets-carts-and-bcma-2014-technologys-impact-on-nurse-efficiency-and-patient-safety/850",
+   "medical_reference": "",
+   "api": "",
+   "note": "의료기관 사용자 인터뷰 기반 평가 조사기관",
+   "evidence_refs": [
+    "e41"
+   ]
+  },
+  {
+   "name": "Fastenal",
+   "country": "US",
+   "category": "PC07",
+   "product": "FAST 산업용 자판기(작업 지점 공급)·VMI",
+   "url": "https://crafter.fastenal.com/static-assets/pdfs/automated_supply_technology.pdf",
+   "medical_reference": "",
+   "api": "인터넷 호스팅 SW(Apex 개발)",
+   "note": "",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "name": "Apex Industrial Technologies",
+   "country": "US",
+   "category": "PC07",
+   "product": "산업용 자판기 SW·하드웨어(Fastenal FAST 기계 SW 개발 파트너)",
+   "url": "https://crafter.fastenal.com/static-assets/pdfs/automated_supply_technology.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "Fastenal 문서에 파트너로 언급",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "name": "MSC Industrial Supply",
+   "country": "US",
+   "category": "PC07",
+   "product": "ControlPoint Vending(산업용 자판기)",
+   "url": "https://www.mscdirect.com/resources/case-studies/werk-brau-co-inc",
+   "medical_reference": "",
+   "api": "",
+   "note": "사례 페이지 403, 검색 요약",
+   "evidence_refs": [
+    "e40"
+   ]
+  },
+  {
+   "name": "한국과학기술연구원(KIST)",
+   "country": "KR",
+   "category": "PC22",
+   "product": "힘-토크 센서 기반 병원 간호 카트 로봇 특허(소멸)",
+   "url": "https://patents.google.com/patent/KR101872282B1/ko",
+   "medical_reference": "",
+   "api": "",
+   "note": "특허 KR101872282B1 2024-06-23 소멸",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "국립한국해양대학교산학협력단",
+   "country": "KR",
+   "category": "PC22",
+   "product": "인수인계 및 자원조달로봇 배달시스템 특허출원",
+   "url": "https://patents.google.com/patent/KR20260132807A/ko",
+   "medical_reference": "",
+   "api": "관리서버·관리자 단말",
+   "note": "",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "name": "(주)에이티솔루션",
+   "country": "KR",
+   "category": "PC26",
+   "product": "요양병원 간호 로봇 서비스 시스템 특허 공동출원",
+   "url": "https://patents.google.com/patent/KR102614706B1/ko",
+   "medical_reference": "요양병원(의료법인 건강한의료재단과 공동출원)",
+   "api": "",
+   "note": "업종은 확인하지 못함",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "씨제이대한통운",
+   "country": "KR",
+   "category": "PC27",
+   "product": "풀필먼트·택배, 오더박스 공용 GTP 특허",
+   "url": "https://patents.google.com/patent/KR20230137657A/ko",
+   "medical_reference": "",
+   "api": "",
+   "note": "특허 KR102786446B1",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "노블로지스 주식회사",
+   "country": "KR",
+   "category": "PC02",
+   "product": "저상형 케이지 견인 주행 로봇",
+   "url": "https://patents.google.com/patent/KR102939780B1/ko",
+   "medical_reference": "특허 명세서에 병원을 적용 현장으로 기재",
+   "api": "",
+   "note": "특허 KR102939780B1, KR102853730B1",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "name": "주식회사 케이에이치팜",
+   "country": "KR",
+   "category": "PC19",
+   "product": "의약품 유통 판매용 재고 관리·주문 처리(원격 배출) 시스템 특허",
+   "url": "https://patents.google.com/xhr/query?url=q%3D(%22%EC%88%98%EC%88%A0%20%ED%82%A4%ED%8A%B8%22%20OR%20%22%EC%8B%9C%EC%88%A0%20%ED%82%A4%ED%8A%B8%22%20OR%20%22%EC%9D%98%EB%A3%8C%20%ED%82%A4%ED%8A%B8%22%20OR%20%22%EC%9D%98%EC%95%BD%ED%92%88%20%EB%B0%B0%EC%B6%9C%22%20OR%20%22%EC%95%BD%ED%92%88%20%EB%B0%B0%EC%B6%9C%22)%20(%EC%9E%90%EB%8F%99%20OR%20%EB%A1%9C%EB%B4%87)%20(%EB%B3%91%EC%9B%90%20OR%20%EC%9D%98%EC%9B%90%20OR%20%EC%95%BD%EA%B5%AD)%26country%3DKR%26num%3D25%26sort%3Dnew&exp=",
+   "medical_reference": "",
+   "api": "",
+   "note": "KR102613761B1, 검색 결과 목록에서만 확인",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "티에스엠텍 주식회사",
+   "country": "KR",
+   "category": "PC08",
+   "product": "의약품 자동 판매기 특허출원",
+   "url": "https://patents.google.com/xhr/query?url=q%3D(%22%EC%88%98%EC%88%A0%20%ED%82%A4%ED%8A%B8%22%20OR%20%22%EC%8B%9C%EC%88%A0%20%ED%82%A4%ED%8A%B8%22%20OR%20%22%EC%9D%98%EB%A3%8C%20%ED%82%A4%ED%8A%B8%22%20OR%20%22%EC%9D%98%EC%95%BD%ED%92%88%20%EB%B0%B0%EC%B6%9C%22%20OR%20%22%EC%95%BD%ED%92%88%20%EB%B0%B0%EC%B6%9C%22)%20(%EC%9E%90%EB%8F%99%20OR%20%EB%A1%9C%EB%B4%87)%20(%EB%B3%91%EC%9B%90%20OR%20%EC%9D%98%EC%9B%90%20OR%20%EC%95%BD%EA%B5%AD)%26country%3DKR%26num%3D25%26sort%3Dnew&exp=",
+   "medical_reference": "",
+   "api": "",
+   "note": "KR20240122051A, 검색 결과 목록에서만 확인",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "유야마 세이사쿠쇼(湯山製作所)",
+   "country": "JP",
+   "category": "PC06",
+   "product": "처방 데이터 기반 약품 불출 장치(한국 특허 출원·등록)",
+   "url": "https://patents.google.com/xhr/query?url=q%3D(%22%EC%88%98%EC%88%A0%20%ED%82%A4%ED%8A%B8%22%20OR%20%22%EC%8B%9C%EC%88%A0%20%ED%82%A4%ED%8A%B8%22%20OR%20%22%EC%9D%98%EB%A3%8C%20%ED%82%A4%ED%8A%B8%22%20OR%20%22%EC%9D%98%EC%95%BD%ED%92%88%20%EB%B0%B0%EC%B6%9C%22%20OR%20%22%EC%95%BD%ED%92%88%20%EB%B0%B0%EC%B6%9C%22)%20(%EC%9E%90%EB%8F%99%20OR%20%EB%A1%9C%EB%B4%87)%20(%EB%B3%91%EC%9B%90%20OR%20%EC%9D%98%EC%9B%90%20OR%20%EC%95%BD%EA%B5%AD)%26country%3DKR%26num%3D25%26sort%3Dnew&exp=",
+   "medical_reference": "",
+   "api": "",
+   "note": "KR20200123731A, KR102274422B1",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "주식회사 유림텍",
+   "country": "KR",
+   "category": "PC06",
+   "product": "블리스터 정제포장 약품 분리장치 특허출원",
+   "url": "https://patents.google.com/xhr/query?url=q%3D(%22%EC%88%98%EC%88%A0%20%ED%82%A4%ED%8A%B8%22%20OR%20%22%EC%8B%9C%EC%88%A0%20%ED%82%A4%ED%8A%B8%22%20OR%20%22%EC%9D%98%EB%A3%8C%20%ED%82%A4%ED%8A%B8%22%20OR%20%22%EC%9D%98%EC%95%BD%ED%92%88%20%EB%B0%B0%EC%B6%9C%22%20OR%20%22%EC%95%BD%ED%92%88%20%EB%B0%B0%EC%B6%9C%22)%20(%EC%9E%90%EB%8F%99%20OR%20%EB%A1%9C%EB%B4%87)%20(%EB%B3%91%EC%9B%90%20OR%20%EC%9D%98%EC%9B%90%20OR%20%EC%95%BD%EA%B5%AD)%26country%3DKR%26num%3D25%26sort%3Dnew&exp=",
+   "medical_reference": "",
+   "api": "",
+   "note": "KR20190051102A",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "(주)듀켐바이오",
+   "country": "KR",
+   "category": "PC26",
+   "product": "방사성의약품 자동분배 시스템 특허",
+   "url": "https://patents.google.com/xhr/query?url=q%3D(%22%EC%88%98%EC%88%A0%20%ED%82%A4%ED%8A%B8%22%20OR%20%22%EC%8B%9C%EC%88%A0%20%ED%82%A4%ED%8A%B8%22%20OR%20%22%EC%9D%98%EB%A3%8C%20%ED%82%A4%ED%8A%B8%22%20OR%20%22%EC%9D%98%EC%95%BD%ED%92%88%20%EB%B0%B0%EC%B6%9C%22%20OR%20%22%EC%95%BD%ED%92%88%20%EB%B0%B0%EC%B6%9C%22)%20(%EC%9E%90%EB%8F%99%20OR%20%EB%A1%9C%EB%B4%87)%20(%EB%B3%91%EC%9B%90%20OR%20%EC%9D%98%EC%9B%90%20OR%20%EC%95%BD%EA%B5%AD)%26country%3DKR%26num%3D25%26sort%3Dnew&exp=",
+   "medical_reference": "",
+   "api": "",
+   "note": "KR101733784B1",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "江苏振邦医用智能装备有限公司",
+   "country": "CN",
+   "category": "PC01",
+   "product": "의료 물류 운반 박스 회전 시스템(로봇·거치대) 실용신안",
+   "url": "https://patents.google.com/patent/CN209719780U/en",
+   "medical_reference": "",
+   "api": "관제 센터 무선 연동",
+   "note": "CN209719780U 연차료 미납 종료 표시",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "name": "广州赛特智能科技有限公司",
+   "country": "CN",
+   "category": "PC01",
+   "product": "배송 로봇·다층 배송 박스·자동 도킹 스테이션",
+   "url": "https://patents.google.com/patent/CN113911607B/en",
+   "medical_reference": "특허에 격리병동·약제부·간호사실 예시",
+   "api": "병원 HERP·출입통제·승강기 연동 기재",
+   "note": "CN113911607B",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "name": "UVA Licensing and Ventures Group(University of Virginia Patent Foundation)",
+   "country": "US",
+   "category": "PC22",
+   "product": "로봇 수거·배달 팔레트 인계 특허(소멸)",
+   "url": "https://patents.google.com/patent/US7261511B2/en",
+   "medical_reference": "",
+   "api": "",
+   "note": "US7261511B2",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "Fresenius Medical Care",
+   "country": "US",
+   "category": "PC26",
+   "product": "재택 투석 물품 배송 로봇 특허",
+   "url": "https://patents.google.com/patent/EP4288255B1/en",
+   "medical_reference": "",
+   "api": "",
+   "note": "EP4288255B1",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "name": "KUKA Deutschland GmbH",
+   "country": "DE",
+   "category": "PC10",
+   "product": "수술기구 트레이·케이스 카트·무인 운반차 특허",
+   "url": "https://patents.google.com/patent/EP3638144B1/en",
+   "medical_reference": "",
+   "api": "",
+   "note": "EP3638144B1",
+   "evidence_refs": [
+    "e21"
+   ]
+  },
+  {
+   "name": "Walmart(Walmart Apollo)",
+   "country": "US",
+   "category": "PC27",
+   "product": "매장 내 마이크로 풀필먼트(G2P) 특허",
+   "url": "https://patents.google.com/patent/US20240029145A1/en",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e22",
+    "e23"
+   ]
+  },
+  {
+   "name": "Symbotic",
+   "country": "US",
+   "category": "PC11",
+   "product": "토트 기반 자동창고·주문 처리 워크스테이션 특허군",
+   "url": "https://patents.google.com/xhr/query?url=q%3D(%22empty%20tote%22%20OR%20%22empty%20totes%22)%20(return%20OR%20recirculat*)%20(%22mobile%20robot%22%20OR%20AMR)%20(%22micro-fulfillment%22%20OR%20%22pick%20station%22%20OR%20%22workstation%22)%26num%3D20%26sort%3Dnew%26type%3DPATENT&exp=",
+   "medical_reference": "",
+   "api": "",
+   "note": "빈 토트 검색 결과 상위 다수 출원인",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "name": "Ocado Innovation",
+   "country": "GB",
+   "category": "PC28",
+   "product": "그리드형 자동창고 재고 처리 스테이션 특허",
+   "url": "https://patents.google.com/xhr/query?url=q%3D(%22empty%20tote%22%20OR%20%22empty%20totes%22)%20(return%20OR%20recirculat*)%20(%22mobile%20robot%22%20OR%20AMR)%20(%22micro-fulfillment%22%20OR%20%22pick%20station%22%20OR%20%22workstation%22)%26num%3D20%26sort%3Dnew%26type%3DPATENT&exp=",
+   "medical_reference": "",
+   "api": "",
+   "note": "WO2026068861A1",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "name": "浙江国自机器人技术股份有限公司(Guozi Robotics)",
+   "country": "CN",
+   "category": "PC02",
+   "product": "박스 분기 라인 물류 시스템 특허",
+   "url": "https://patents.google.com/xhr/query?url=q%3D(%22empty%20tote%22%20OR%20%22empty%20totes%22)%20(return%20OR%20recirculat*)%20(%22mobile%20robot%22%20OR%20AMR)%20(%22micro-fulfillment%22%20OR%20%22pick%20station%22%20OR%20%22workstation%22)%26num%3D20%26sort%3Dnew%26type%3DPATENT&exp=",
+   "medical_reference": "",
+   "api": "",
+   "note": "CN119660198A",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "name": "Dematic",
+   "country": "US",
+   "category": "PC20",
+   "product": "재구성형 주문 처리 워크스테이션 특허",
+   "url": "https://patents.google.com/xhr/query?url=q%3D(%22empty%20tote%22%20OR%20%22empty%20totes%22)%20(return%20OR%20recirculat*)%20(%22mobile%20robot%22%20OR%20AMR)%20(%22micro-fulfillment%22%20OR%20%22pick%20station%22%20OR%20%22workstation%22)%26num%3D20%26sort%3Dnew%26type%3DPATENT&exp=",
+   "medical_reference": "",
+   "api": "",
+   "note": "CN120957929A(德马泰克公司)",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "name": "上海木木机器人技术有限公司",
+   "country": "CN",
+   "category": "PC01",
+   "product": "병원·슈퍼·서점·택배 묶음 화물 자동 운송 특허",
+   "url": "https://patents.google.com/xhr/query?url=q%3D(hospital)%20(%22mobile%20robot%22%20OR%20%22delivery%20robot%22)%20(tote%20OR%20tray%20OR%20bin)%20(%22docking%20station%22%20OR%20%22receiving%20station%22%20OR%20%22transfer%20station%22)%20(%22automatically%20transfer%22%20OR%20%22unload%22)%26num%3D25%26sort%3Dnew%26type%3DPATENT&exp=",
+   "medical_reference": "",
+   "api": "",
+   "note": "CN110422529A",
+   "evidence_refs": [
+    "e24"
+   ]
+  },
+  {
+   "name": "Vecna Technologies",
+   "country": "US",
+   "category": "PC02",
+   "product": "이동 로봇 작업 중 재고 파악 특허",
+   "url": "https://patents.google.com/xhr/query?url=q%3D(hospital)%20(%22mobile%20robot%22%20OR%20%22delivery%20robot%22)%20(tote%20OR%20tray%20OR%20bin)%20(%22docking%20station%22%20OR%20%22receiving%20station%22%20OR%20%22transfer%20station%22)%20(%22automatically%20transfer%22%20OR%20%22unload%22)%26num%3D25%26sort%3Dnew%26type%3DPATENT&exp=",
+   "medical_reference": "",
+   "api": "",
+   "note": "US9466046B1",
+   "evidence_refs": [
+    "e24"
+   ]
+  },
+  {
+   "name": "UBTech Robotics(深圳市优必选科技)",
+   "country": "CN",
+   "category": "PC01",
+   "product": "서랍·접이식 팔·리프트 로봇 도우미 특허",
+   "url": "https://patents.google.com/xhr/query?url=q%3D(hospital)%20(%22mobile%20robot%22%20OR%20%22delivery%20robot%22)%20(tote%20OR%20tray%20OR%20bin)%20(%22docking%20station%22%20OR%20%22receiving%20station%22%20OR%20%22transfer%20station%22)%20(%22automatically%20transfer%22%20OR%20%22unload%22)%26num%3D25%26sort%3Dnew%26type%3DPATENT&exp=",
+   "medical_reference": "",
+   "api": "",
+   "note": "WO2021227900A1, KR102907012B1",
+   "evidence_refs": [
+    "e24"
+   ]
+  },
+  {
+   "name": "河南工学院",
+   "country": "CN",
+   "category": "PC22",
+   "product": "ROS2 기반 병동 폐기물 감시·AGV 이송 특허출원",
+   "url": "https://patents.google.com/xhr/query?url=q%3D(hospital)%20(%22mobile%20robot%22%20OR%20%22delivery%20robot%22)%20(tote%20OR%20tray%20OR%20bin)%20(%22docking%20station%22%20OR%20%22receiving%20station%22%20OR%20%22transfer%20station%22)%20(%22automatically%20transfer%22%20OR%20%22unload%22)%26num%3D25%26sort%3Dnew%26type%3DPATENT&exp=",
+   "medical_reference": "",
+   "api": "",
+   "note": "CN116110554A",
+   "evidence_refs": [
+    "e24"
+   ]
+  },
+  {
+   "name": "산업통상자원부",
+   "country": "KR",
+   "category": "PC24",
+   "product": "지능형 로봇 실행계획, 로봇 R&D·실증, 국가로봇테스트필드",
+   "url": "https://www.motir.go.kr/attach/down/c26df36c4f964b1523b31be51e734922/95144212fb176e141d6a4b4a9ae34875",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e25",
+    "e26"
+   ]
+  },
+  {
+   "name": "한국로봇산업진흥원",
+   "country": "KR",
+   "category": "PC24",
+   "product": "서비스로봇 실증사업, 국가로봇테스트필드 사업총괄",
+   "url": "https://www.medifonews.com/news/article.html?no=216214",
+   "medical_reference": "충남대병원 실증(2026) 등",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e27",
+    "e26"
+   ]
+  },
+  {
+   "name": "한국산업기술기획평가원",
+   "country": "KR",
+   "category": "PC24",
+   "product": "국가로봇테스트필드 집행관리",
+   "url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/370acf0a7d60db0d3610f3783367de8a/9a9db098b587ee18b321c826f3707a49",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "name": "뉴빌리티",
+   "country": "KR",
+   "category": "PC01",
+   "product": "실내·외 자율주행 배송로봇 '뉴비'",
+   "url": "https://www.medifonews.com/news/article.html?no=216214",
+   "medical_reference": "충남대학교병원 2대, 2026-10-01 운영 시작(보도)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e27"
+   ]
+  },
+  {
+   "name": "가와사키중공업(川崎重工業)",
+   "country": "JP",
+   "category": "PC01",
+   "product": "병원 반송 로봇·아암 로봇 실증",
+   "url": "https://www.kobe-np.co.jp/news/keizai/202110/0014793386.shtml",
+   "medical_reference": "후지타의대병원 검체 운반 실증(2021-10~), 현재 상태 미확인",
+   "api": "병원 시스템 연동 계획(3단계)",
+   "note": "",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "name": "후지타의과대학(藤田医科大学)",
+   "country": "JP",
+   "category": "PC22",
+   "product": "가와사키중공업과 포괄연계 병원 반송 실증",
+   "url": "https://www.kobe-np.co.jp/news/keizai/202110/0014793386.shtml",
+   "medical_reference": "후지타의대병원",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "name": "ST Engineering Aethon",
+   "country": "US",
+   "category": "PC01",
+   "product": "TUG 자율 배송 로봇",
+   "url": "https://www.youtube.com/watch?v=v7dE9AGiKQo",
+   "medical_reference": "Sinai Hospital(볼티모어), NYU 등 영상 게시(현재 운영 여부 미확인)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e29",
+    "e30"
+   ]
+  },
+  {
+   "name": "Diligent Robotics",
+   "country": "US",
+   "category": "PC01",
+   "product": "Moxi 병원 배송 로봇(팔 장착)",
+   "url": "https://www.youtube.com/watch?v=TAS0LpNR-Gw",
+   "medical_reference": "Elmhurst·Edward·MacNeal 병원(2022 보도)",
+   "api": "",
+   "note": "사용량 기반 구독료(2022 보도)",
+   "evidence_refs": [
+    "e31",
+    "e42"
+   ]
+  },
+  {
+   "name": "마로솔(빅웨이브로보틱스)",
+   "country": "KR",
+   "category": "PC20",
+   "product": "로봇 도입 중개·운영 플랫폼",
+   "url": "https://www.youtube.com/watch?v=VwNz0_jlVQI",
+   "medical_reference": "한림대성심병원·한림대 강남성심병원 배송로봇 도입 영상",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "LG전자(CLOi)",
+   "country": "KR",
+   "category": "PC01",
+   "product": "CLOi 배송로봇",
+   "url": "https://www.youtube.com/watch?v=246aTA_BaX4",
+   "medical_reference": "한림대성심병원(영상 설명)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "크림봇",
+   "country": "KR",
+   "category": "PC01",
+   "product": "병원 약품·검체 이송 배송로봇",
+   "url": "https://www.youtube.com/watch?v=zYlX9QAVxQI",
+   "medical_reference": "영상 설명에 병원 적용(병원명 미기재)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "Hai Robotics",
+   "country": "CN",
+   "category": "PC28",
+   "product": "HaiPick Climb·System 3 토트·박스 ACR",
+   "url": "https://www.youtube.com/watch?v=gmQEMB5O94w",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e34"
+   ]
+  },
+  {
+   "name": "Arvato",
+   "country": "DE",
+   "category": "PC27",
+   "product": "3PL(Mettler Toledo 물류센터 운영)",
+   "url": "https://www.youtube.com/watch?v=Kj9FDXKSK0g",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e34"
+   ]
+  },
+  {
+   "name": "AMR Labs Inc.",
+   "country": "KR",
+   "category": "PC02",
+   "product": "오더 피킹 AMR",
+   "url": "https://www.youtube.com/watch?v=famxQ0yFwYY",
+   "medical_reference": "",
+   "api": "",
+   "note": "의약품 유통 물류센터 작업 영상. 국가는 채널 한국어 설명 기준",
+   "evidence_refs": [
+    "e35"
+   ]
+  },
+  {
+   "name": "파이브레인(PyBrain)",
+   "country": "KR",
+   "category": "PC02",
+   "product": "자율주행 피킹 로봇 Py PICKR",
+   "url": "https://www.youtube.com/watch?v=zs9Pw3pnwV4",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e36"
+   ]
+  },
+  {
+   "name": "Agility Robotics",
+   "country": "US",
+   "category": "PC26",
+   "product": "휴머노이드 Digit(물류센터 토트 이송)",
+   "url": "https://www.youtube.com/watch?v=oE99NhaSk84",
+   "medical_reference": "",
+   "api": "",
+   "note": "GXO 물류센터 투입 해설 영상",
+   "evidence_refs": [
+    "e36"
+   ]
+  },
+  {
+   "name": "GXO Logistics",
+   "country": "US",
+   "category": "PC27",
+   "product": "3PL 물류센터 운영",
+   "url": "https://www.youtube.com/watch?v=oE99NhaSk84",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e36"
+   ]
+  },
+  {
+   "name": "BD Rowa",
+   "country": "DE",
+   "category": "PC06",
+   "product": "Rowa Vmax 약국 보관·불출 로봇",
+   "url": "https://www.youtube.com/watch?v=ejn5jINmBUw",
+   "medical_reference": "NHS 병원 약제부 등(영상)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "name": "에보텍(EVOTEC)",
+   "country": "불명",
+   "category": "PC06",
+   "product": "약국 자동화 장비",
+   "url": "https://www.youtube.com/watch?v=s_B6SGiteZI",
+   "medical_reference": "",
+   "api": "",
+   "note": "영상 제목·설명만 확인",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "name": "Pentalym",
+   "country": "불명",
+   "category": "PC05",
+   "product": "병원용 RFID 스마트 캐비닛",
+   "url": "https://www.youtube.com/watch?v=TrNa6Ebr5go",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e38"
+   ]
+  },
+  {
+   "name": "IDENTI Medical Data Sensing",
+   "country": "불명",
+   "category": "PC05",
+   "product": "RFID 스마트 캐비닛(위탁재고)",
+   "url": "https://www.youtube.com/watch?v=Npx7NCCZa6U",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e38"
+   ]
+  },
+  {
+   "name": "日本RFID研究所(JRI)",
+   "country": "JP",
+   "category": "PC05",
+   "product": "RFID 스마트 캐비닛(고가 의료 소모품)",
+   "url": "https://www.youtube.com/watch?v=xOyz5BVvUHc",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e38"
+   ]
+  },
+  {
+   "name": "LogiTag",
+   "country": "불명",
+   "category": "PC05",
+   "product": "RFID SmartCabinet 재고관리",
+   "url": "https://www.youtube.com/watch?v=hEIlu_jP9rA",
+   "medical_reference": "",
+   "api": "클라우드 연동(영상 설명)",
+   "note": "",
+   "evidence_refs": [
+    "e38"
+   ]
+  },
+  {
+   "name": "트위니",
+   "country": "KR",
+   "category": "PC02",
+   "product": "나르고 오더피킹 AMR",
+   "url": "https://www.etnews.com/20251114000185",
+   "medical_reference": "",
+   "api": "WMS 연동(이지WMS 등)",
+   "note": "",
+   "evidence_refs": [
+    "e45",
+    "e46"
+   ]
+  },
+  {
+   "name": "그루핑",
+   "country": "KR",
+   "category": "PC27",
+   "product": "패션·뷰티 기업, 양주 물류센터 운영",
+   "url": "https://zdnet.co.kr/view/?no=20230724133953",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e45"
+   ]
+  },
+  {
+   "name": "참물류",
+   "country": "KR",
+   "category": "PC27",
+   "product": "3PL 물류센터(파주)",
+   "url": "https://www.etnews.com/20251114000185",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e46"
+   ]
+  },
+  {
+   "name": "Locus Robotics",
+   "country": "US",
+   "category": "PC02",
+   "product": "창고 AMR, 공급사 선택 체크리스트",
+   "url": "https://locusrobotics.com/wp-content/uploads/2023/11/Checklist-Top-Questions-to-Ask-When-Choosing-an-AMR.pdf",
+   "medical_reference": "의료 기업 고객 언급(자사 소개)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e48"
+   ]
+  },
+  {
+   "name": "6 River Systems",
+   "country": "US",
+   "category": "PC02",
+   "product": "Chuck 협업형 AMR",
+   "url": "https://www.robotics247.com/images/pdfs/6river_systems_warehouse_buyers_guide.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "2020 구매 가이드 제품 데이터: 'Starts at $400,000'",
+   "evidence_refs": [
+    "e47"
+   ]
+  },
+  {
+   "name": "Körber Supply Chain",
+   "country": "DE",
+   "category": "PC16",
+   "product": "공급망 SW, AMR RFP 템플릿 작성",
+   "url": "https://www.robotics247.com/resource/2021_autonomous_mobile_robot_rfp_template/warehouse",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e49"
+   ]
+  },
+  {
+   "name": "Swisslog",
+   "country": "CH",
+   "category": "PC20",
+   "product": "창고 자동화 SI",
+   "url": "https://www.swisslog.com/en-us/blog/2026/09/how-to-evaluate-a-warehouse-automation-vendor-before-you-buy",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e50"
+   ]
+  },
+  {
+   "name": "조달청",
+   "country": "KR",
+   "category": "PC24",
+   "product": "용역 다수공급자계약 업무처리규정",
+   "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167393243",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e53"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "RS-02",
+   "where": "쿠오피오대학병원 수술·마취과·ICU(핀란드, 병원)",
+   "what": "ADC 도입 전후 비교",
+   "period": "2014~2016 관찰",
+   "status": "불명",
+   "detail": "OR 불출·준비 시간 8시간당 55→23분, ICU 변화 없음. 다른 사용자 로그인 상태 꺼내기 매일 발생 응답 OR 94%",
+   "evidence_refs": [
+    "e1"
+   ]
+  },
+  {
+   "item": "RS-02",
+   "where": "호주 지역 3차병원 450병상(호주, 병원)",
+   "what": "신축 병원 전면 ADC",
+   "period": "2020 보고",
+   "status": "불명",
+   "detail": "간호사 174명·약제 보조 12명 조사. 대기열·보행 거리·보충 기회 부족 문제, 마약류 과정은 빨라짐",
+   "evidence_refs": [
+    "e2"
+   ]
+  },
+  {
+   "item": "RS-02",
+   "where": "국립대만대병원 3개 병동(대만, 병원)",
+   "what": "ADC 도입",
+   "period": "도입 후 9개월 관찰",
+   "status": "불명",
+   "detail": "투약 준비 시간 증가(환자당 평균 2분), 줄서기 문항 최저 평가",
+   "evidence_refs": [
+    "e3"
+   ]
+  },
+  {
+   "item": "RS-02",
+   "where": "부산대병원 약제부(한국, 병원)",
+   "what": "주사제 자동분배기(ADS) 2대",
+   "period": "2022~",
+   "status": "운영 중",
+   "detail": "업무시간 12→9.5시간, 조제 인력 16→5명(2024-06 보도 기준)",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "item": "RS-02",
+   "where": "국가방위군 보건부 2개 병원(사우디 리야드, 병원)",
+   "what": "ADC 보충 업무",
+   "period": "2021 조사",
+   "status": "불명",
+   "detail": "약제 기사 30명 질적 조사: 수량 불일치, 결품, 보충 중 간호사 방해",
+   "evidence_refs": [
+    "e5"
+   ]
+  },
+  {
+   "item": "RS-02",
+   "where": "Werk-Brau Co.(미국, 제조)",
+   "what": "MSC ControlPoint 산업용 자판기",
+   "period": "불명",
+   "status": "불명",
+   "detail": "결품 80% 감소·다운타임 40% 감소(판매사 사례, 검색 요약)",
+   "evidence_refs": [
+    "e40"
+   ]
+  },
+  {
+   "item": "RS-10",
+   "where": "충남대학교병원(한국, 병원)",
+   "what": "뉴빌리티 실내·외 배송로봇 뉴비 2대(검체·정규약)",
+   "period": "2026-10-01~",
+   "status": "운영 중",
+   "detail": "KIRIA 2026 서비스로봇 실증사업. 의료재활센터↔본관 실내·외 구간, 로봇 스테이션 설치(2026-10 보도 기준)",
+   "evidence_refs": [
+    "e27"
+   ]
+  },
+  {
+   "item": "RS-10",
+   "where": "후지타의대병원(일본, 병원)",
+   "what": "가와사키중공업 반송 로봇(검체→서류→의료기기·식사)",
+   "period": "2021-10~",
+   "status": "불명",
+   "detail": "3단계 계획(2022-04 목표) 이후 상태는 확인하지 못함",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "item": "RS-13",
+   "where": "Sinai Hospital(미국 볼티모어, 병원)",
+   "what": "Aethon TUG 처방약 배송",
+   "period": "약 2011 영상",
+   "status": "불명",
+   "detail": "영상 설명에 로봇 4대 언급",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "item": "RS-14",
+   "where": "Elmhurst·Edward·MacNeal Hospital(미국 시카고 지역, 병원)",
+   "what": "Diligent Moxi 배송 로봇(구독)",
+   "period": "2022~",
+   "status": "불명",
+   "detail": "Elmhurst·MacNeal 각 2대, Elmhurst 월 약 1,800건, MacNeal 4개월 4,800건 이상(2022-12 보도). 엘리베이터 미연동 시 사람 도움 요청",
+   "evidence_refs": [
+    "e42",
+    "e31"
+   ]
+  },
+  {
+   "item": "RS-13",
+   "where": "한림대학교 강남성심병원(한국, 병원)",
+   "what": "약제배송로봇(엘리베이터·자동문 통과)",
+   "period": "약 2024 영상",
+   "status": "불명",
+   "detail": "마로솔 도입 사례 영상",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "item": "RS-13",
+   "where": "Leicestershire Partnership NHS Trust(영국, 병원 약제부)",
+   "what": "약국 로봇",
+   "period": "약 2023 영상",
+   "status": "불명",
+   "detail": "£300,000 투자(영상 설명)",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "item": "RS-13",
+   "where": "계명대학교 동산의료원(한국, 병원 약제부)",
+   "what": "약국 조제 로봇('10억짜리', 제목 표기)",
+   "period": "약 2024 영상",
+   "status": "불명",
+   "detail": "병원 홍보 쇼츠 영상",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "item": "RS-13",
+   "where": "Mettler Toledo 물류센터(Arvato 운영, 3PL)",
+   "what": "Hai Robotics HaiPick Climb",
+   "period": "약 2026 영상",
+   "status": "불명",
+   "detail": "보관량 300% 증가(영상 제목, 주장)",
+   "evidence_refs": [
+    "e34"
+   ]
+  },
+  {
+   "item": "RS-14",
+   "where": "양주 700평 물류센터(한국, 이커머스 풀필먼트)",
+   "what": "트위니 나르고 오더피킹 2대 + 이지WMS",
+   "period": "2022-12~",
+   "status": "불명",
+   "detail": "생산성 뚜렷한 향상은 없고 시험 단계(2023-07 보도). 30~50대 확대 계획",
+   "evidence_refs": [
+    "e45"
+   ]
+  },
+  {
+   "item": "RS-14",
+   "where": "참물류 파주 물류센터(한국, 3PL)",
+   "what": "트위니 나르고 오더피킹",
+   "period": "약 2024-11~",
+   "status": "운영 중",
+   "detail": "피킹의 40%(최대 80%) 로봇 담당(2025-11 보도 기준)",
+   "evidence_refs": [
+    "e46"
+   ]
+  },
+  {
+   "item": "FD-06",
+   "where": "Cooper University Health Care Tower A(미국, 병원)",
+   "what": "자율 운송 시스템(ATS) 공급사 선정 RFP",
+   "period": "2026-06 공고",
+   "status": "불명",
+   "detail": "본문 미확인(검색 요약)",
+   "evidence_refs": [
+    "e51"
+   ]
+  }
+ ],
+ "collection_notes": [
+  "검색 횟수: WebSearch 19회(한국어 10회, 영어 8회, 일본어 1회). reddit 한정 검색 1회는 도메인 차단 오류로 결과 없음(횟수에는 포함). 특허는 Google Patents 질의 엔드포인트, 영상은 YouTube 검색 페이지를 WebFetch·curl로 열어 찾음(예산 외)",
+  "ADC 연구끼리 어긋남: 핀란드(Metsämuuronen) OR은 불출 시간이 크게 줄고 대기열 불편 응답이 적었지만, 대만(Wang)은 투약 준비 시간이 늘고 줄서기 문항이 최저였으며, 호주(Craswell)는 대기열과 보행 거리를 불편으로 꼽음. KLAS 2014는 같은 제품을 간호와 약제가 반대로 평가",
+  "YouTube 게시 시점은 검색 결과의 상대 표기('6년 전' 등)만 확인했고, source_date는 2026-12 기준으로 환산한 대략 연도임. 시청 페이지가 자동 요청 차단 페이지로 넘어가 정확한 게시일과 전체 설명은 확인하지 못함",
+  "Google Patents 질의 엔드포인트(patents.google.com/xhr/query)로 국가·키워드별 목록을 볼 수 있어 KIPRIS 대신 썼음. 국내 특허의 법적 상태는 Google Patents 추정 표시를 옮긴 것",
+  "한림대학교의료원 입찰 게시판(hallym.or.kr/chpfile/bid/)에는 장비별 물품규격서 PDF가 계속 올라와 공통사항(하자담보 기간, 제조 시점, 교육·설치) 비교 출처로 쓸 수 있음",
+  "2022 지능형 로봇 실행계획의 '엘리베이터 자율 승하차 및 실내 배송 로봇 시스템 개발'(12억원/년)과 '한국형 물류창고 모바일 물류 핸들링 로봇'(30→40억원) 과제의 최종 성과는 NTIS 과제명 검색으로 더 확인할 수 있음",
+  "영국 Salisbury NHS FOI 7886 'Logistical robots in healthcare environments' 문서가 검색 결과에 나왔으나 접속이 끊겨 열지 못함(NHS 기관 물류 로봇 도입 질의 응답으로 더 훑을 만함)",
+  "산업용 자판기 판매사 문서(Fastenal)는 무통제 창고 사용량 15~30% 증가와 자판기 소비 10~30% 감소를 함께 제시하나 둘 다 판매사 주장",
+  "새 조사 질문 후보: ADC·스마트 캐비닛 보충(재고 채우기) 인력·시간을 따로 잰 국내 자료, 배송 로봇 구독형 계약 조건(사용량 기반 요금) 공개 사례"
+ ]
+}

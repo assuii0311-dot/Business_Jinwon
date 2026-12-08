@@ -1,0 +1,1787 @@
+{
+ "batch": "F7",
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "TE-K01",
+   "summary": "Infection Control Today 인터뷰(Eastman Chemical·Clorox Healthcare 담당자): 의료기기 하우징은 일부 소독제로 균열·크레이징·변색을 겪으며 장비 고장으로 이어질 수 있고, 살균력이 강한 소독제일수록 표면 호환성이 낮은 경향이 있으며, 소독제와의 표면 호환성을 평가하는 업계 표준은 현재 없다고 함. Eastman은 플라스틱의 소독제 내성을 24시간에 예측하는 4단계 시험법을 개발했다고 주장하고, 장비 RFI·RFQ에 재질 내구성을 명시하고 기기 제조사에 세척·소독 지침을 요구하라고 권고함. (분야: 병원)",
+   "figure": "24",
+   "unit": "시간(시험 소요)",
+   "evidence_type": "주장",
+   "source_name": "Infection Control Today, 'Industry Driving Surface Compatibility Research and Education'",
+   "source_type": "언론",
+   "url": "https://infectioncontroltoday.com/view/industry-driving-surface-compatibility-research-and-education",
+   "location": "본문 인터뷰",
+   "source_date": "2017-09",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "기사 메타데이터상 2020-11 수정. 업계 표준 부재는 인터뷰이 발언"
+  },
+  {
+   "ref": "e2",
+   "item": "TE-K01",
+   "summary": "ISSA 기고(Healthcare Surfaces Institute 설립자, 2022-03-25): 공동 발간 사례연구에서 한 병원의 한 기기에 대한 소독-표면 비호환 관련 비용이 410만 달러였다고 인용하고, 2022-01-07 복막투석용 티타늄 어댑터 긴급 리콜(2만3천 개 이상)이 세척제로 누출·균열이 생길 수 있다고 경고했으며, 2021년 AHRMM 보고서 기준 Class II 리콜 1건 처리 비용이 2,985달러라고 적음. 비호환 위험을 라벨 지워짐(저)·프레임·면판 풀림(중)·기기 작동 불능(고)으로 나눔. (분야: 병원)",
+   "figure": "4.1백만; 23,000; 2,985",
+   "unit": "달러(1기기·1병원); 개(리콜 수량); 달러(리콜 1건 처리)",
+   "evidence_type": "주장",
+   "source_name": "ISSA, 'Surface Disinfection Compatibility Part 3: Costs of Incompatibility in Healthcare'",
+   "source_type": "업계 보고서",
+   "url": "https://www.issa.com/articles/surface-disinfection-compatibility-part-3",
+   "location": "본문",
+   "source_date": "2022-03",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "410만 달러는 Part 1에서 인용한 사례연구 수치로 원 사례연구는 열어 보지 않음"
+  },
+  {
+   "ref": "e3",
+   "item": "TE-K01",
+   "summary": "미국 자동화 SI iAutomation(CAS 계열) 블로그(2026-06-23): IP69K는 근거리 고압·고온 분사 세척에 대한 보호 등급이지만 '화학적 호환성, 재질 적합성, 위생적 형상은 다루지 않는다'고 적고, 세척 환경용으로 스테인리스 하우징·알루미늄 모터·에폭시 코팅 모터와 NSF 인증 로봇을 언급함. (분야: 식품 제조)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "iAutomation, 'Designing Automation Systems for Harsh Washdown Environments'",
+   "source_type": "기업 자료",
+   "url": "https://iautomation.com/?p=4951",
+   "location": "본문",
+   "source_date": "2026-06",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "IP69K 시험 조건(압력·온도·거리) 수치는 본문에 없음"
+  },
+  {
+   "ref": "e4",
+   "item": "TE-K01",
+   "summary": "Automation World(2025-11-26): FANUC 스테인리스 델타 로봇 DR-3iB/6은 IP69K 등급으로 최대 1,500psi 세척 압력을 견디며(가반 6kg, 도달 1,200mm), SCARA SR-12iA/C는 IP65 등급에 Z축 스핀들을 벨로즈로 보호하고 흰색 에폭시 도장이며(가반 12kg, 도달 900mm), 두 기종 모두 NSF H1 식품 등급 윤활제를 써서 일반 그리스보다 정비 주기가 짧아 보통 1년 주기라고 FANUC America 임원이 말함. (분야: 식품 제조)",
+   "figure": "1500; 1",
+   "unit": "psi(세척 압력); 년(윤활 정비 주기)",
+   "evidence_type": "주장",
+   "source_name": "Automation World, Fanuc America hygienic SCARA and stainless delta robot",
+   "source_type": "언론",
+   "url": "https://www.automationworld.com/factory/robotics/news/55328271/fanuc-america-robotic-automation-meets-hygiene-standards-fanucs-solutions-for-food-industry-challenges",
+   "location": "본문",
+   "source_date": "2025-11",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "가격 언급 없음"
+  },
+  {
+   "ref": "e5",
+   "item": "TE-K01",
+   "summary": "ABB 로보틱스 사용자 커뮤니티 글: IRB 360 델타 로봇 중 스테인리스 워시다운 사양(IP69K)만 육가공 공장의 강알칼리·산성 세제 세척을 견디도록 설계됐고 표준·IP67 사양은 그렇지 않다는 사용자 답변. (분야: 식품 제조)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "의견",
+   "source_name": "ABB Robotics Tech Community, 'IRB 360 with standard protection in food industry'",
+   "source_type": "커뮤니티",
+   "url": "https://tech-community.robotics.abb.com/t/irb-360-with-standard-protection-in-food-industry/7460",
+   "location": "스레드 답변",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "제조사 사양서가 아닌 사용자 답변"
+  },
+  {
+   "ref": "e6",
+   "item": "TE-K03",
+   "summary": "중국 Shanghai Benyoud(Beyond) Machinery의 식품·음료 공장용 바스켓(크레이트) 세척기: 세트당 US$14,000~35,000, 최소 주문 1대. BYXXJI-3은 시간당 300개, 증기 250kg/h, 9.1kW, 7000×1250×1110mm, BYXXJI-6은 600개/h·17.2kW·13500×1380×1200mm, BYXXJI-8은 800개/h·18kW·16500×1380×1250mm. SUS304, 80℃ 알칼리 분사→80℃ 온수 분사→상온수 분사(냉각) 3단계. (분야: 식품 제조·물류 용기)",
+   "figure": "14,000~35,000; 300; 7000×1250×1110",
+   "unit": "US$/세트; 개/h(BYXXJI-3); mm(BYXXJI-3)",
+   "evidence_type": "사실",
+   "source_name": "Made-in-China.com, Shanghai Benyoud Machinery Basket Washing Machine",
+   "source_type": "조달·가격 데이터",
+   "url": "https://beyond-machinery.en.made-in-china.com/product/vFMTxBncXLhH/China-Basket-Washing-Machine-for-Food-Beverage-Processing-for-Manufacturing-Plants.html",
+   "location": "가격·사양 표",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "같은 페이지에 처리량 범위가 150~800개/h로도 적혀 BYXXJI-3 수치(300)와 어긋남. 게시 가격 범위이며 실제 거래가 아님"
+  },
+  {
+   "ref": "e7",
+   "item": "TE-K03",
+   "summary": "네덜란드 Elpress 산업용 세척 시스템 브로슈어(2025-04 PDF): 가장 작은 크레이트 세척기 EKW-1500은 길이 2,500×폭 1,200×높이 2,100mm, 3x400VAC 50Hz, 크레이트당 물 0.3~0.5L, 시간당 최대 170개, 크레이트 최대 600×400mm·높이 100~375mm, 본세척+통합 헹굼(예비세척·송풍 없음). 상위 EKW-2500(400개/h, 3,400mm)부터 EKW-7000(1,120개/h, 7,900mm)까지 있으며, 적용 업종으로 육류·수산, 제과, 청과, 유제품, 제과(당류)와 함께 '물류'를 듦. 노름빈·박스·팔레트·카트(트롤리) 세척기도 별도 계열로 있음. (분야: 식품 제조·물류)",
+   "figure": "170; 2500×1200×2100; 0.3~0.5",
+   "unit": "개/h(EKW-1500 최대); mm(EKW-1500); L/크레이트",
+   "evidence_type": "주장",
+   "source_name": "Elpress, Brochure Industrial Washing Systems EN",
+   "source_type": "기업 자료",
+   "url": "https://elpress.com/hubfs/Brochure-Industrial-Washing-Systems-EN.pdf",
+   "location": "목차 13~18쪽 EKW 사양표, 'Applications for industrial washing systems' 절",
+   "source_date": "2025-04",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "가격은 브로슈어에 없음. PDF 생성일 2025-04-22"
+  },
+  {
+   "ref": "e8",
+   "item": "TE-K03",
+   "summary": "STERIS AMSCO 1215 카트·유틸리티 워셔-디스인펙터: 8시간에 카트 최대 43대, 컨테이너 사이클 17분, 외형 W 70\" × H 94-1/4\" × D 74\", 유효 챔버 W 37-1/8\" × H 60\" × D 66-1/8\", 옵션(Acu-Wash·Acu-Rinse) 사용 시 카트 사이클당 물 8갤런, 회전 분사암 2개·제트 20개, 카트·컨테이너·유틸리티·오염제거 사이클과 사용자 정의 10개, ConnectAssure·SPM 수술기구 추적 소프트웨어로 사이클 데이터 연동. (분야: 병원)",
+   "figure": "43; 17; 70×94.25×74",
+   "unit": "대/8시간; 분(컨테이너 사이클); 인치(W×H×D)",
+   "evidence_type": "주장",
+   "source_name": "STERIS, AMSCO 1215 Cart and Utensil Washer-Disinfector",
+   "source_type": "기업 자료",
+   "url": "https://steris.com/healthcare/products/washing-and-decontamination-systems/hospital-cart-washers/amsco-1215-cart-and-utensil-washer-disinfector",
+   "location": "제품 페이지 사양",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "가격·설치(피트) 조건은 페이지에 없음"
+  },
+  {
+   "ref": "e9",
+   "item": "TE-K03",
+   "summary": "검색 결과 요약: STERIS Vision 1300 시리즈 카트·유틸리티 워셔-디스인펙터는 8시간에 카트 최대 192대를 처리하며, 가장 짧은 구성의 외형이 120 × 112.75 × 106인치(3048 × 2864 × 2692mm)라고 함. (분야: 병원)",
+   "figure": "192; 3048×2864×2692",
+   "unit": "대/8시간; mm",
+   "evidence_type": "주장",
+   "source_name": "STERIS, Vision 1300 Series Cart and Utensil Washer Disinfector",
+   "source_type": "기업 자료",
+   "url": "https://tst.steris.com/healthcare/products/washing-and-decontamination-systems/hospital-cart-washers/vision-1300-series-cart-and-utensil-washer-disinfector",
+   "location": "제품 페이지",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "해당 호스트가 이 세션 네트워크에서 열리지 않아 원문 미확인"
+  },
+  {
+   "ref": "e10",
+   "item": "TE-K03",
+   "summary": "Belimed CS 750 카트 세척기 제품 가이드(REV 2022): 카트를 약 8분에 세척·건조하고 사이클당 물 약 8갤런. 유효 챔버(H×W×D) S 2000×1000×1350mm, M 2000×1000×2300mm, L 2000×1000×2950mm, 외형 S 2900×3050×2250mm ~ L 2900×3050×3850mm, 피트 깊이 120mm. 멸균 컨테이너용 카트는 26\"W×49\"L×67\"H, 5단, 7\" 컨테이너 20개 수용. (분야: 병원 중앙공급실)",
+   "figure": "8; 2900×3050×2250; 120",
+   "unit": "분(세척·건조); mm(S형 외형 H×W×D); mm(피트 깊이)",
+   "evidence_type": "주장",
+   "source_name": "Belimed, CS 750 Cart Washer Product Guide",
+   "source_type": "기업 자료",
+   "url": "https://api.belimed.com/assets/33156",
+   "location": "1쪽 사양표",
+   "source_date": "2022",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "가격 없음. 문서 하단 표기 REV2.4.2022"
+  },
+  {
+   "ref": "e11",
+   "item": "TE-K03",
+   "summary": "검색 결과 요약: Getinge 폐쇄형 케이스 카트는 자사 워셔에 맞춘 크기 계열로, Compact 1도어 모델이 깊이 26.87\" × 폭 29.12\", 높이 39.62\" 또는 54.62\"이며, 카트-워셔 호환표는 Getinge 담당자에게 문의하라고 함. 9100E 워셔 챔버 높이는 대부분 2000mm(옵션 2200mm). (분야: 병원)",
+   "figure": "26.87×29.12×39.62",
+   "unit": "인치(D×W×H)",
+   "evidence_type": "주장",
+   "source_name": "Getinge, Getinge Case Carts",
+   "source_type": "기업 자료",
+   "url": "https://www.getinge.com/us/products/getinge-case-carts/",
+   "location": "제품 페이지",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "원문 미확인"
+  },
+  {
+   "ref": "e12",
+   "item": "TE-K03",
+   "summary": "입찰정보 집계 사이트 산군: 경기도 양주소방서 '회천119안전센터 감염관리실 구매 및 설치'(R25BK00822620-000, 2025-05-07) 품목분류 의료기구용세척기기 1식, 추정가격 124,472,727원, 기초금액·배정예산 136,920,000원, 참가 2개사, 낙찰업체 주식회사 엠케이티, 2순위 (주)다산메디코리아 135,550,000원. (분야: 의료(소방 감염관리실))",
+   "figure": "124,472,727; 136,920,000",
+   "unit": "원(추정가격); 원(기초금액)",
+   "evidence_type": "사실",
+   "source_name": "산군 입찰정보(나라장터 공고 집계)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.sankun.com/bid-info/M92SpJNv0ftZv-gJn0uECj9jkJLthtqFnXP95qDSyH4",
+   "location": "공고 상세·투찰 내역",
+   "source_date": "2025-05",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "낙찰금액·낙찰율은 페이지에서 가려져 있음. 감염관리실 설비 일체 구매로 세척기 단품 가격이 아닐 수 있음. 검색 요약에는 낙찰금액 132,700,000원이 나왔으나 페이지에서 확인되지 않음"
+  },
+  {
+   "ref": "e13",
+   "item": "TE-K03",
+   "summary": "산군: 전남대학교병원 '워셔 세척기 1대 구입'(2026-07-02) 품목분류 의료기구용세척기기 1대, 규격서 참조, 추정가격 1원 표기, 개찰 결과 비공개. 강동경희대학교병원 '영양팀 Automatic Washing & Drying System 1set 구매 입찰'(R26BK01572530-000, 2026-06-10)은 추정가격 비공개. (분야: 병원 중앙공급·병원 급식)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "산군 입찰정보(나라장터 공고 집계)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.sankun.com/bid-info/DPjjMWs4Lcw7aeENf6LFNOOfhLc0M8niIExU_vcDYWM",
+   "location": "공고 상세",
+   "source_date": "2026-07",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "강동경희대병원 공고 URL: https://www.sankun.com/bid-info/dNy4KrvUGc-Svb6I505j4u4eQ9rMGxoZcjBg4OErCvI. 두 공고 모두 가격 미확인"
+  },
+  {
+   "ref": "e14",
+   "item": "TE-K03",
+   "summary": "산군: 충남 부여군 농업기술센터 종합검정실 '실험용세척기' 1대 구입(R25BK01240137-000, 2025-12-18) 추정가격 76,890,000원, 기초금액 84,759,000원, 현장설치도, 참가 6개사, 2순위 코리아랩테크 75,096,770원(97.67%), 3순위 다엘시스템 76,415,230원(99.38%). (분야: 실험실)",
+   "figure": "76,890,000; 84,759,000",
+   "unit": "원(추정가격); 원(기초금액)",
+   "evidence_type": "사실",
+   "source_name": "산군 입찰정보(나라장터 공고 집계)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.sankun.com/bid-info/_y7JwGdsi9oPZq-1hgiuWmJlXhFkS4t9BTiy5tX0-R0",
+   "location": "공고 상세·투찰 내역",
+   "source_date": "2025-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "1순위 낙찰 정보는 가려져 있음. 실험기구 세척기로 트레이·용기 전용 세척기는 아님"
+  },
+  {
+   "ref": "e15",
+   "item": "TE-K03",
+   "summary": "산군: 울산과학대학 '대학식당 자동식기세척기 구입'(R26BK01504668-000, 2026-05) 품목분류 상업용식기세척기 1대, 추정가격 24,090,909원, 기초금액 26,500,000원, 기존 세척기 철거·폐기 포함. (분야: 급식(병원 밖))",
+   "figure": "24,090,909; 26,500,000",
+   "unit": "원(추정가격); 원(기초금액)",
+   "evidence_type": "사실",
+   "source_name": "산군 입찰정보(나라장터 공고 집계)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.sankun.com/bid-info/ScB5jk2iPXnRJjUOYNLojGox2HyHroAyU47QSxoPEiE",
+   "location": "공고 상세",
+   "source_date": "2026-05",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "같은 공고의 2026-04-27 게시본 URL: https://www.sankun.com/bid-info/g1fSJ2RgvqhQg0hR7h7LD1sNrfhHDfS8JHlF5o67M78. 낙찰 결과 비공개"
+  },
+  {
+   "ref": "e16",
+   "item": "TE-K04",
+   "summary": "비즈워치(2026-08-24): 콜드체인 IoT 기업 엠투클라우드가 모더나와 백신 관리 솔루션 공급 계약을 맺고 자체 설계·제조 IoT 디바이스 '콜드케어 트레이'로 해동 진행, 해동 완료 시점·사용 가능 시간 실시간 표시, 잔여 유효기간 알림을 제공한다고 함. 회사는 코로나19 때 질병관리청 국가 백신 통합 물류 시스템에서 전국 1만7000여 개소로 배송되는 백신 전 과정을 실시간 모니터링했고 '대한민국 1호 IoT 보안인증'을 받았다고 밝힘. (분야: 의약품 유통·접종기관)",
+   "figure": "17,000",
+   "unit": "개소(코로나19 백신 배송처 모니터링)",
+   "evidence_type": "주장",
+   "source_name": "비즈워치, 엠투클라우드 모더나 콜드케어 서비스 공급",
+   "source_type": "언론",
+   "url": "https://news.bizwatch.co.kr/article/healthcare/2026/08/24/0010",
+   "location": "본문",
+   "source_date": "2026-08",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "계약 금액·기간·가격은 기사에 없음"
+  },
+  {
+   "ref": "e17",
+   "item": "TE-K04",
+   "summary": "뉴스토마토(2021-07-08): 코로나19 예방접종대응추진단이 한국스마트헬스케어협회·심플랫폼㈜과 '코로나 백신 콜드체인 중앙관제 업무협약'을 맺고, 온도일탈 사고가 있었던 위탁의료기관 150개소를 선정해 IoT·AI 데이터 분석 기반 중앙관제(온도일탈 시 문자·유선 실시간 알림) 시범운영에 들어간다고 보도. 기존 기관별 개별 앱의 문자 알림과 구분된다고 함. (분야: 병원·의원(위탁의료기관))",
+   "figure": "150",
+   "unit": "개소(시범 대상 위탁의료기관)",
+   "evidence_type": "사실",
+   "source_name": "뉴스토마토, 정부 AI·IoT 접목 코로나 백신 콜드체인 중앙관제 MOU 체결",
+   "source_type": "언론",
+   "url": "https://newstomato.com/ReadNews.aspx?no=1057778",
+   "location": "본문",
+   "source_date": "2021-07",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "예산·기간·측정 간격은 기사에 없음. 시범사업의 이후 결과는 확인하지 못함"
+  },
+  {
+   "ref": "e18",
+   "item": "TE-K04",
+   "summary": "B2B 플랫폼 링크온비즈의 초이스테크놀로지 '무선 콜드체인 관제 센서 및 솔루션'(온도 관제 CMS): 다수 백신 냉장고 온도를 24시간 통합 모니터링하고, 설정 온도 이탈이 지속되면 지정 담당자 휴대전화로 문자 알람, 초 단위 데이터 전송·저장·출력, 센서별 월·일 보고서, 병원 밖에서 PC·모바일 원격 확인을 지원한다고 소개. 가격 표시 없음. (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "링크온비즈, 초이스테크놀로지 wireless monitoring sensor and solution for cold chain",
+   "source_type": "기업 자료",
+   "url": "https://linkonbiz.com/en/product/3938",
+   "location": "제품 상세",
+   "source_date": "",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "무선 방식(통신 기술)은 페이지에 설명 없음. 같은 회사 CMS 온도계 제품 페이지: https://linkonbiz.com/en/product/1843 (미열람)"
+  },
+  {
+   "ref": "e19",
+   "item": "TE-K04",
+   "summary": "검색 결과 요약(메디칼타임즈): 와이즈맥스의 라디오노드 솔루션은 정전으로 전원·인터넷이 끊기면 병의원 담당자에게 알림 문자를 보내고 센서 자체 메모리에 데이터를 저장했다가 인터넷 복구 후 서버로 전송하며, 데이터는 최소 1분 단위로 전송된다고 함. (분야: 병원·의원)",
+   "figure": "1",
+   "unit": "분(최소 전송 간격)",
+   "evidence_type": "주장",
+   "source_name": "메디칼타임즈",
+   "source_type": "언론",
+   "url": "https://www.medicaltimes.com/Main/view.html?ID=1107281",
+   "location": "본문",
+   "source_date": "",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "원문 503으로 열리지 않아 기사 날짜 미확인"
+  },
+  {
+   "ref": "e20",
+   "item": "TE-K04",
+   "summary": "미국 GlacierGrid LoRaWAN 온습도 모니터링: 센서당 월 $15.00, 스타터 패키지(허브 1+센서 2) 월 $30, 허브-센서 벽 투과 약 1,200피트, 허브는 이더넷 기본에 4G 백업 포함(Wi-Fi 불필요), 전화·문자·이메일·푸시 알림, 온도 정확도 ±0.3℃(25℃), 습도 ±3%(10~90%RH), 2400mAh 배터리 '보통 10년 이상'. 대상 업종으로 외식, 교육, 리테일, 편의점, 시니어 리빙을 듦. 연간 구독은 이메일 견적. (분야: 매장·외식·요양시설)",
+   "figure": "15; 30",
+   "unit": "US$/센서/월; US$/월(허브1+센서2)",
+   "evidence_type": "사실",
+   "source_name": "GlacierGrid, LoRaWAN Monitoring",
+   "source_type": "조달·가격 데이터",
+   "url": "https://glaciergrid.com/monitoring",
+   "location": "가격·사양 절",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "검색 요약에는 다른 페이지에 센서당 월 $12.50, 스타터 월 $20이 나와 페이지·시점별 가격이 다름. 의약품·백신 규정(21 CFR Part 11) 주장은 열어 본 페이지에서는 확인되지 않음"
+  },
+  {
+   "ref": "e21",
+   "item": "TE-K04",
+   "summary": "미국 Monnit 콜드체인 온도 모니터링: '하루 1달러 미만으로 모니터링 시작'(온도 센서, 게이트웨이, 연간 소프트웨어 구독 포함)이라 적고, 게이트웨이 1대(4G LTE CAT-M1/NB2 또는 이더넷)에 센서 최대 100개, Enterprise 센서는 AA 배터리로 최대 10년, Industrial 센서는 IP65·최대 7년, 이메일·문자·전화 알림. 적용처로 쿨러, 창고, 냉동고, 트럭을 듦. (분야: 창고·콜드체인 물류)",
+   "figure": "1; 100",
+   "unit": "US$/일 미만(번들); 센서/게이트웨이",
+   "evidence_type": "주장",
+   "source_name": "Monnit, Cold Chain Temperature Monitoring Systems",
+   "source_type": "기업 자료",
+   "url": "https://www.monnit.com/temperature-monitoring/cold-chain",
+   "location": "본문·각주",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "번들의 달러 금액 자체는 게시되지 않음"
+  },
+  {
+   "ref": "e22",
+   "item": "TE-K04",
+   "summary": "검색 결과 요약: SafetyCulture 쇼핑몰의 Dragino 온습도 센서는 하드웨어 센서당 $75, 연간 구독 센서당 $84로 나뉘어 있고, 같은 플랫폼의 Inauro(콜드체인 운송용)는 기기당 월 $5부터라고 함. myDevices의 상업용 냉장·냉동고 모니터링 제품은 $62에 '구독 불필요'로 표기. (분야: 공통(외식·리테일·운송))",
+   "figure": "75; 84; 62",
+   "unit": "US$/센서(하드웨어); US$/센서/년(구독); US$(myDevices)",
+   "evidence_type": "사실",
+   "source_name": "SafetyCulture Shop, Dragino Temperature Humidity Sensor",
+   "source_type": "조달·가격 데이터",
+   "url": "https://shop.safetyculture.com/products/dragino-temperature-humidity-sensor",
+   "location": "제품 페이지",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "원문은 402로 열리지 않음. myDevices 출처: https://mydevices.com/store/temperature-and-humidity-monitoring/ (미열람)"
+  },
+  {
+   "ref": "e23",
+   "item": "TE-K04",
+   "summary": "검색 결과 요약(국내 유통 가격): Lascar EL-IOT-SP-TH Wi-Fi 온습도 로거는 RS코리아에서 1개 ₩237,568.50(참고 가격), element14 코리아에서 ₩255,792 또는 ₩191,477로 표시되고, Omega OM-EL-WIFI-TH는 541,491원으로 표시됨. Lascar Wi-Fi 제품 배터리 수명은 6개월로 표기. (분야: 공통(창고·실험실·의약품 보관))",
+   "figure": "237,568.50; 541,491",
+   "unit": "원(Lascar EL-IOT-SP-TH, RS); 원(Omega OM-EL-WIFI-TH)",
+   "evidence_type": "사실",
+   "source_name": "RS Components Korea, Lascar EL-IOT-SP-TH",
+   "source_type": "조달·가격 데이터",
+   "url": "https://kr.rs-online.com/web/p/data-loggers/0288139",
+   "location": "제품 페이지 가격",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "RS·element14·Omega 페이지 모두 403/503/리다이렉트로 원문 미확인. element14 URL: https://kr.element14.com/lascar/el-iot-sp-th/data-logger-temp-humidity-wifi/dp/4566242, Omega URL: https://kr.omega.com/pptst/OM-EL-WIFI_SERIES.html. 판매처별 가격 차이 큼"
+  },
+  {
+   "ref": "e24",
+   "item": "TE-K04",
+   "summary": "삼성SDS 첼로스퀘어 블로그(물류신문 2025-02-12 기사 전재): 신선식품 콜드체인은 데이터 기반 온도 관제가 필요하지만 현실은 타코메타·아이스팩·드라이아이스 같은 기본 수단에 머물러 있고 영세 사업자는 비용 부담으로 도입을 망설인다고 하며, 의약품은 온도 관제 강제 규정이 있다고 대비함. 미국 FDA 식품 추적 규정의 주요 추적 사건(CTE) 기록 의무가 2026-01-20부터 적용된다고 적음. (분야: 식품 콜드체인 물류)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "의견",
+   "source_name": "첼로스퀘어 블로그(물류신문 전재), 데이터 기반 '온도 관제' 필수, 신선식품 현실은 '제자리'",
+   "source_type": "언론",
+   "url": "https://www.cello-square.com/kr/blog/view-1646.do",
+   "location": "본문",
+   "source_date": "2025-02",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "IoT 센서·가격 수치 없음"
+  },
+  {
+   "ref": "e25",
+   "item": "TE-K04",
+   "summary": "검색 결과 요약(쿠키뉴스 2019-10-10): SK텔레시스가 IoT 기반 온습도·진동 모니터링 단말 '에스로거'를 출시했고, 저전력 블루투스(BLE)로 게이트웨이와 결합해 무선 데이터 수신이 가능하다고 함. (분야: 물류)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "쿠키뉴스",
+   "source_type": "언론",
+   "url": "https://www.kukinews.com/article/view/kuk201910100260",
+   "location": "본문",
+   "source_date": "2019-10",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "원문 403. 현재 판매 여부·가격 미확인"
+  },
+  {
+   "ref": "e26",
+   "item": "TE-L01",
+   "summary": "미국 유통사 AutomationDirect의 LS Electric XGB PLC 페이지: CPU '$328.00부터', I/O 모듈 '$69.00부터', 버스 커플러 XEL-BSSRT $275.00, EtherCAT 위치결정 모듈 $328.00부터, iX7 서보 드라이브 $571.00부터. 스택형 마이크로 CPU 6종(최대 입력 16·출력 16점, 2축·6축 모션 버전)과 14점 릴레이 출력 CPU, 확장 모듈 최대 7개로 224점 추가, Ethernet·시리얼·USB 내장, EtherNet/IP·Modbus TCP/RTU 확장. 프로그래밍 소프트웨어 XG5000은 무료이고 '소프트웨어 비용·서비스 계약 없음'이라고 적음. (분야: 제조·공통)",
+   "figure": "328.00; 69.00",
+   "unit": "US$(CPU 시작가); US$(I/O 모듈 시작가)",
+   "evidence_type": "사실",
+   "source_name": "AutomationDirect, LS Electric XGB PLC features",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.automationdirect.com/ls/features",
+   "location": "가격·사양 절",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "LS Electric 회사 소개(1974년 럭키포장 창립 등)는 유통사 마케팅 문구. 국내(원화) 가격은 확인하지 못함"
+  },
+  {
+   "ref": "e27",
+   "item": "TE-L01",
+   "summary": "AutomationDirect PLC 목록 페이지의 계열별 시작가: CLICK PLC $104.00, CLICK PLUS CPU $110.00, Productivity P1000 Mini PLC $123.00, Do-more BRX PLC $213.00, LS Electric XGB $328.00, 모든 계열의 프로그래밍 소프트웨어 무료 다운로드. (분야: 공통)",
+   "figure": "104.00; 123.00; 213.00; 328.00",
+   "unit": "US$(CLICK; P1000; BRX; XGB 시작가)",
+   "evidence_type": "사실",
+   "source_name": "AutomationDirect, Programmable Logic Controllers",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.automationdirect.com/programmable-logic-controllers",
+   "location": "계열별 시작가 표",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "시작가 제품의 I/O 점수는 페이지에 없음"
+  },
+  {
+   "ref": "e28",
+   "item": "TE-L01",
+   "summary": "검색 결과 요약(RS코리아 PLC 목록): 미쓰비시 FX5U 16점 ₩1,356,457.60, 40점 ₩2,639,941.12, 80점 MT/ESS ₩4,912,684.40, 지멘스 LOGO! 8 기본형은 모델·전압에 따라 ₩220,467.60, ₩189,974.00 등으로 표시됨. LS일렉트릭 XBC의 국내 가격은 나오지 않음. (분야: 공통)",
+   "figure": "1,356,457.60; 189,974.00",
+   "unit": "원(FX5U 16점); 원(LOGO! 8 기본형 중 하나)",
+   "evidence_type": "사실",
+   "source_name": "RS Components Korea, PLCs Programmable Logic Controllers",
+   "source_type": "조달·가격 데이터",
+   "url": "https://kr.rs-online.com/web/c/automation-control-gear/plcs-hmis-industrial-computing/plcs-programmable-logic-controllers/",
+   "location": "목록 페이지",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "RS 페이지는 이 세션에서 403. 가격 시점·VAT 포함 여부 미확인"
+  },
+  {
+   "ref": "e29",
+   "item": "TE-L01",
+   "summary": "독일 KUNBUS Revolution Pi(라즈베리파이 컴퓨트 모듈 기반 DIN 레일 산업용 제어기) 온라인숍: RevPi Core SE €286.00(병기 €340.34), Connect 4 €448.00(€533.12), Connect 5 €581.00(€691.39), 확장 모듈 DIO €196.00(€233.24), AIO €317.00(€377.23), RO €153.00(€182.07), PROFINET IRT 게이트웨이 €204.00(€242.76). (분야: 공통(제조·IoT))",
+   "figure": "286.00; 448.00; 196.00",
+   "unit": "EUR(Core SE); EUR(Connect 4); EUR(DIO)",
+   "evidence_type": "사실",
+   "source_name": "Revolution Pi Shop",
+   "source_type": "조달·가격 데이터",
+   "url": "https://revolutionpi.com/en/shop",
+   "location": "Base Modules·Expansion Modules 목록",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "두 가격 중 높은 쪽은 독일 부가세 19% 포함으로 보이나 페이지에 표기 없음(286×1.19=340.34). 사양·인증은 개별 제품 페이지 미열람"
+  },
+  {
+   "ref": "e30",
+   "item": "TE-L01",
+   "summary": "검색 결과 요약(EtherCAT 기술협회 게재 Beckhoff PC-Control 기사, 2017): 핀란드 약국 자동화 기업 NewIcon의 로봇 보조 저장·인출 시스템 Mega-Fixu는 주로 병원 약제부에 설치되며 저장 유닛 1대에 의약품 약 30,000포장을 둔다. 제어·DB·ERP 연동을 TwinCAT 기반으로 하고 중앙 플랫폼은 Beckhoff C6650 산업용 PC, 서보 축은 DIN 레일형 CX5020 임베디드 PC, 통신은 EtherCAT이며, 입고 유닛은 바코드와 이미지 처리로 포장을 식별·측정하고 DB는 보관 위치용 데이터 포인트 150,000개를 가진다. 이후 TwinCAT IoT·Analytics로 클라우드 서비스·진단·상태 감시를 계획한다고 함. (분야: 병원 약제부)",
+   "figure": "30,000; 150,000",
+   "unit": "포장/저장 유닛; 데이터 포인트",
+   "evidence_type": "주장",
+   "source_name": "EtherCAT Technology Group, PC-Control: Pharmacy automation advances with PC-based control technology",
+   "source_type": "기업 자료",
+   "url": "https://www.ethercat.org/jp/downloads/downloads_E6E5EF99A4194BD0827E8723DF94F427.htm",
+   "location": "기사 본문",
+   "source_date": "2017",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "원문(ethercat.org, designworldonline.com) 모두 403. 출처에 따라 제어 역할을 C6650 또는 CX5020으로 달리 적음"
+  },
+  {
+   "ref": "e31",
+   "item": "TE-L02",
+   "summary": "산업일보(2021-07-03): SICK nanoScan3(높이 80mm, 길이 106.6mm, 폭 117.5mm, 기존 대비 크기 절반), Pilz PSENscan(감지 각도 275°, 최대 작동 거리 5.5m, 분해능 30/40/50/70/150mm), Leuze RSL 425(270°, 최대 감지 거리 50m, 감지 영역 최대 100개)를 AGV 충돌 방지용 안전 레이저 스캐너로 소개. IndustryARC를 인용해 시장이 2021~2026년 연 6.3% 성장해 2026년 약 4억120만 달러가 되고 높은 스캐너 비용이 과제라고 적음. 그 밖의 공급사로 Rockwell Automation, TURCK, KEYENCE, Omron, Banner Engineering. (분야: 물류창고·제조 AGV)",
+   "figure": "275; 5.5; 401.2백만; 6.3",
+   "unit": "°(PSENscan); m(PSENscan); 달러(2026 시장 추정); %(연평균 성장)",
+   "evidence_type": "주장",
+   "source_name": "산업일보, AGV의 충돌 없는 운행, 안전 레이저 스캐너로 실현",
+   "source_type": "언론",
+   "url": "https://kidd.co.kr/news/222989",
+   "location": "본문",
+   "source_date": "2021-07",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "시장 규모는 조사기관 추정. 응답시간·안전등급·가격은 기사에 없음"
+  },
+  {
+   "ref": "e32",
+   "item": "TE-L02",
+   "summary": "Banner Engineering 한국어 SX5 시리즈 안전 스캐너 페이지: 보호 영역 0.05~5.5m, 스캔 각도 최대 275°, 필드 세트 SX5-M70·ME70 70개, M10 10개, B6 6개, 안전 출력(OSSD) 3쌍·2쌍·1쌍, 마스터·리모트·단독형, 엔코더 입력은 ME70만, 일체형 소형 설계로 이동 차량·이동 시스템 보호. 가격 없음. (분야: 공통(이동 차량·기계))",
+   "figure": "0.05~5.5; 275; 70",
+   "unit": "m(보호 영역); °; 개(필드 세트, M70)",
+   "evidence_type": "주장",
+   "source_name": "Banner Engineering Korea, SX5 시리즈 안전 스캐너",
+   "source_type": "기업 자료",
+   "url": "https://www.bannerengineering.com/kr/ko/products/machine-safety/safety-laser-scanners/sx-series.html",
+   "location": "제품 목록·필터",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "응답시간·안전등급은 페이지에 없음(데이터시트 필요)"
+  },
+  {
+   "ref": "e33",
+   "item": "TE-L02",
+   "summary": "검색 결과 요약(유통사 게시가): SICK nanoScan3 안전 레이저 스캐너(최대 3m 계열)는 RS UK에서 NANS3-AAAZ30AN1 £2,057.55(VAT 별도, 포함 £2,469.06), RS 뉴질랜드에서 NANS3-CAAZ30AN1 약 NZ$7,744(참고가), element14 싱가포르에서 NANS3-CAAZ30AA1 S$6,007.17(GST 별도, 5개부터 수량 할인, 영국 재고 3~4영업일), Farnell 포르투갈에서 같은 모델 €3,892.00(VAT 별도). (분야: 공통)",
+   "figure": "2,057.55; 3,892.00",
+   "unit": "GBP(VAT 별도, RS UK); EUR(VAT 별도, Farnell PT)",
+   "evidence_type": "사실",
+   "source_name": "RS Components UK, SICK NANS3 Series Laser Scanner",
+   "source_type": "조달·가격 데이터",
+   "url": "https://uk.rs-online.com/web/p/light-detection-and-ranging/2856790",
+   "location": "제품 페이지 가격",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "RS·element14·Farnell 페이지가 403/503으로 원문 미확인. element14 URL: https://sg.element14.com/sick/nans3-caaz30aa1/safety-laser-scanner-type-3-sil2/dp/4723530, Farnell URL: https://pt.farnell.com/en-PT/sick/nans3-caaz30aa1/safety-laser-scanner-type-3-sil2/dp/4723530. RS 한국 페이지(https://kr.rs-online.com/web/p/light-detection-and-ranging/2856791)도 검색 결과에 있었으나 원화 가격 미확인"
+  },
+  {
+   "ref": "e34",
+   "item": "TE-L02",
+   "summary": "Pepperl+Fuchs 적용 사례: 많은 병원에서 세탁물·의약품·식사를 금속 롤 컨테이너에 실어 공급 통로·수직 샤프트로 옮기는 천장형(오버헤드) 자동 운반 시스템은 크기 때문에 레이저 스캐너 설치가 불가능하고 모서리 회전·샤프트 진입 때 컨테이너 홀더에 의해 손상·분리될 수 있어, 초음파 안전 센서 시스템 USi-safety를 충돌 가드 앞에 보호 영역으로 둔다고 함. 반응 시간 '일반적으로 99ms', EN ISO 13849 카테고리 3 PL d, 감지 거리 최대 2,500mm, 음장 개방각 ±17°·±5°. (분야: 병원)",
+   "figure": "99; 2500",
+   "unit": "ms(반응 시간); mm(감지 거리)",
+   "evidence_type": "주장",
+   "source_name": "Pepperl+Fuchs, Ultrasonic Sensors for Automated Guided Transport Systems Keep Personnel Safe",
+   "source_type": "기업 자료",
+   "url": "https://www.pepperl-fuchs.com/en/ga2569",
+   "location": "적용 사례 본문",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "병원명·국가 미기재. 게시일 없음(바닥글 © 2026)"
+  },
+  {
+   "ref": "e35",
+   "item": "TE-L02",
+   "summary": "SICK(UK) 블로그(2021-02-09, 기계안전 제품 전문가): 산업용 자율주행차의 보호 영역 길이는 정지 거리(SA)가 보통 가장 크며, SA는 차량 제동 거리, 스캐너 응답 시간 동안의 이동 거리, 안전 제어기 응답 시간 동안의 이동 거리로 구성되고, 스캐너 응답 거리는 기본 응답 시간·최대 속도·다중 샘플링·전송·케이스 전환 시간에 좌우된다고 설명. 기본값은 연속 2회전 감지이고 응답 시간·샘플링 설정에 따라 보호 영역 차이가 경우에 따라 10m 이상이 될 수 있다고 함. 관련 규격 EN 61496-1(Type 3), EN ISO 13849(PLd), IEC 62061(SIL2), IEC 61496-3. (분야: 공통(산업용 자율주행차))",
+   "figure": "10",
+   "unit": "m 이상(설정에 따른 보호 영역 차이)",
+   "evidence_type": "주장",
+   "source_name": "SICK, The perfect size of the protective field on an industrial autonomous vehicle",
+   "source_type": "기업 자료",
+   "url": "https://sick.com/blog-size-protective-field-industrial-autonomous-vehicle",
+   "location": "블로그 본문",
+   "source_date": "2021-02",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "계산식은 이미지로만 제시됨. ISO 3691-4는 본문에 언급 없음(RG-10 D4:e1 참고)"
+  },
+  {
+   "ref": "e36",
+   "item": "TE-L03",
+   "summary": "ITWorld(2023-02-28): KT가 MWC 2023에서 클라우드 기반 로봇 통합관제 플랫폼 '로봇 메이커스'를 소개하고, 사전컨설팅·로봇 설치·원격관제·현장 A/S·네트워크 구축을 묶은 종합 서비스를 제공하며, 여러 기종 로봇과 엘리베이터, 주문·결제 앱, 출입문, 인터폰, 콜드체인 인프라를 연결하고 SDK·API를 제공한다고 함. 배송로봇 적재함의 온·습도를 조절하는 콜드체인 시스템도 적용. (분야: 건물·매장·호텔 공통)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "ITWorld, KT MWC 2023서 로봇 메이커스 플랫폼 및 콜드체인 시스템",
+   "source_type": "언론",
+   "url": "https://www.itworld.co.kr/article/3553869/kt-mwc-2023서-로봇-메이커스-플랫폼-및-콜드체인-시스템.html",
+   "location": "본문",
+   "source_date": "2023-02",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "연동 로봇 수·요금 미기재. KT 로봇 서비스 이용료는 E6:e25·e27(KT AI 로봇 이용약관) 참고"
+  },
+  {
+   "ref": "e37",
+   "item": "TE-L03",
+   "summary": "InOrbit Developer Edition 페이지: '정액 연간 요금', 로봇 최대 8대까지 전체 기능, 고급 원격조작, 로봇 잠금, 다중 지도, 고급 영상, 사용자 정의 역할, 보안 데이터 파이프, 데이터 백필과 무제한 대시보드·원격 동작·감사 로그·카메라·통합·Time Capsule. 금액은 공개하지 않음. 검색 요약상 Standard Edition은 로봇당 종량제(물량 할인)로 소개됨. (분야: 물류·제조 공통)",
+   "figure": "8",
+   "unit": "대(Developer Edition 로봇 한도)",
+   "evidence_type": "주장",
+   "source_name": "InOrbit, Developer Edition pricing",
+   "source_type": "기업 자료",
+   "url": "https://developer.inorbit.ai/pricing-dev",
+   "location": "요금·기능 비교표",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "https://inorbit.ai/plans 는 열었을 때 요금제 정보가 보이지 않아 Standard Edition 문구는 검색 요약"
+  },
+  {
+   "ref": "e38",
+   "item": "TE-L03",
+   "summary": "The Robot Report(2022-10-26): 로봇 원격 운영 플랫폼 Formant가 무료(프리미엄) 등급을 내놓았으며 사용자 1명으로 제한되나 로봇 대수·데이터 대역폭 제한은 없고, ROS 토픽·주요 지표 모니터링, 명령 전송, 원격조작을 지원하며 코드 한 줄 복사로 연결한다고 보도. 고객으로 Canvas, Blue River Technologies, Burro(현장 배치 로봇)를 들고 RaaS 기업을 대상으로 함. (분야: 공통(현장 로봇·농업·건설))",
+   "figure": "1",
+   "unit": "명(무료 등급 사용자 수)",
+   "evidence_type": "주장",
+   "source_name": "The Robot Report, Formant launches new freemium level for solution",
+   "source_type": "언론",
+   "url": "https://www.therobotreport.com/formant-launches-new-freemium-level-for-solution/",
+   "location": "본문",
+   "source_date": "2022-10",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "유료 요금은 기사에 없음. formant.ai/pricing 은 404"
+  },
+  {
+   "ref": "e39",
+   "item": "TE-L03",
+   "summary": "검색 결과 요약(소프트웨어 비교 사이트 SoftwareFinder): Formant 구독 비용을 차량당 월 $50~150, 구축·온보딩 비용을 $10,000~50,000으로 추정. (분야: 공통)",
+   "figure": "50~150; 10,000~50,000",
+   "unit": "US$/차량/월(추정); US$(구축 추정)",
+   "evidence_type": "추정",
+   "source_name": "SoftwareFinder, Formant",
+   "source_type": "커뮤니티",
+   "url": "https://softwarefinder.com/fleet-management-software/formant",
+   "location": "가격 절",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "제3자 추정치로 제조사 게시가 아님. 원문 미열람"
+  },
+  {
+   "ref": "e40",
+   "item": "TE-L03",
+   "summary": "Aethon 홈페이지 게재 RIA 매거진 기사(2015-12-15): 피츠버그 본사의 원격 지휘 센터가 연중무휴 24시간 운영되고 '로봇이 보내는 경보의 97% 이상을 원격으로 해결'하며 나머지 3%는 현장 직원이 침대나 로봇을 옮겨야 하는 경우라고 함. 원격 지원은 구매·리스 모든 TUG에 포함되고, 통신은 Wi-Fi와 인터넷 경유 보안 VPN, 경로 변경은 지원 센터에서 처리해 고객이 재매핑할 필요가 없다고 함. 당시 TUG는 125개 병원에 450대 이상(최대 UCSF 25대), 적재 1,000파운드, 통상 ROI 약 18개월이라고 주장. (분야: 병원)",
+   "figure": "97; 125; 450",
+   "unit": "%(원격 해결 경보); 개 병원; 대 이상",
+   "evidence_type": "주장",
+   "source_name": "Aethon, Aethon TUG Autonomous Mobile Robot Discussed in RIA Magazine",
+   "source_type": "기업 자료",
+   "url": "https://aethon.com/aethon-tug-autonomous-mobile-robot-discussed-ria-magazine/",
+   "location": "본문",
+   "source_date": "2015-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "2015년 시점 수치. 검색 요약에는 2006년 클라우드 지휘 센터 개설, 800대 TUG 소프트웨어 원격 갱신이라는 다른 시점 수치도 나옴(출처 페이지 미확인)"
+  }
+ ],
+ "not_found": [
+  {
+   "item": "TE-K01",
+   "queries": [
+    "hospital delivery robot user manual cleaning disinfection approved disinfectants wipe surfaces alcohol quaternary"
+   ],
+   "note": "병원 쪽: 배송·물류 로봇 제조사가 공개한 사용 가능 소독제 목록(소독제 호환 목록)은 찾지 못함. HOSBOT 표면 오염 연구는 D3:e52에 이미 있음"
+  },
+  {
+   "item": "TE-K01",
+   "queries": [
+    "의료기기 소독제 호환성 표면 재질 변색 균열 제조사 권장 소독제 목록"
+   ],
+   "note": "한국어 검색이었으나 국내(한국어) 자료는 나오지 않음. 국내 의료기기·장비 제조사의 소독제 호환 목록이나 식약처 자료는 미발견"
+  },
+  {
+   "item": "TE-K03",
+   "queries": [
+    "트레이 세척기 컨테이너 세척기 가격 식품 공장 바스켓 세척기 사양"
+   ],
+   "note": "병원 밖 쪽 국내 자료 미발견: 한국어 검색이었으나 국내 트레이·컨테이너·바스켓 세척기 제조사와 원화 가격은 나오지 않음(중국·인도 자료만)"
+  },
+  {
+   "item": "TE-K03",
+   "queries": [
+    "병원 중앙공급실 카트세척기 워셔디스인펙터 구매 입찰 가격",
+    "hospital cart washer sterile processing case cart washer dimensions price Getinge STERIS Belimed"
+   ],
+   "note": "병원 쪽: 국내 병원 카트세척기 조달 가격과 해외 병원 카트 세척기 게시가는 찾지 못함(의료기구용세척기기 공고만 확인). Hobart CL64T 토트 워셔·Elpress 판매 가격도 원문 403·미게시"
+  },
+  {
+   "item": "TE-K04",
+   "queries": [
+    "백신냉장고 온도 모니터링 IoT 무선 온도계 알림 문자 병의원 약국 월 이용료"
+   ],
+   "note": "국내 병의원·약국용 온도 모니터링 서비스의 월 이용료·기기 가격은 찾지 못함"
+  },
+  {
+   "item": "TE-L01",
+   "queries": [
+    "소형 PLC 가격 LS일렉트릭 XBC 미쓰비시 FX5U 지멘스 LOGO 비교 장비 제어",
+    "Beckhoff PC-based control pharmacy automation picking robot hospital case study embedded PC"
+   ],
+   "note": "LS일렉트릭 XBC 국내 판매가 미발견. 병원 쪽은 NewIcon 1건(검색 요약)뿐이며 원문 403"
+  },
+  {
+   "item": "TE-L02",
+   "queries": [
+    "안전 레이저 스캐너 가격 라이트커튼 국산 제조사 비상정지 스위치 AGV AMR 안전센서",
+    "hospital AGV safety laser scanner personnel protection field TransCar Swisslog SICK case study"
+   ],
+   "note": "국산 라이트 커튼·비상정지 스위치 제조사와 가격 미발견. 비상정지 스위치 가격은 어느 쪽도 확인 못함. 병원 AGV(TransCar)의 스캐너 사양·사례 미발견"
+  },
+  {
+   "item": "TE-L03",
+   "queries": [
+    "로봇 원격 모니터링 원격 진단 서비스 관제 플랫폼 병원 배송로봇 장애 원격 지원 이용료",
+    "robot fleet remote monitoring diagnostics platform pricing per robot per month InOrbit Formant",
+    "Aethon TUG hospital robot remote monitoring command center 24/7 support diagnostics"
+   ],
+   "note": "InOrbit·Formant 공식 게시가 미발견(제3자 추정만). 국내 병원 배송로봇 원격 관제 단독 이용료는 B3:e34 RaaS 요금 외에 미발견"
+  },
+  {
+   "item": "TE-K01",
+   "queries": [],
+   "note": "식품 공장 IP69K 로봇·장비의 국내(한국어) 자료와 병원 장비 소독제 호환 목록 추가 검색은 예산 소진으로 미실행"
+  }
+ ],
+ "tech_cards": [
+  {
+   "item": "TE-K01",
+   "기능": "로봇·장비 외장 표면이 병원 소독제나 공장 세척제·고압 세척에 반복 노출돼도 균열·변색·부식·누수 없이 견디는 정도(소독제 내성·세척 등급)",
+   "작동 원리": "[병원] 재질(플라스틱 하우징 등)과 소독제(표백제, 4급 암모늄 등)의 화학적 호환성에 좌우되며, 강한 소독제일수록 호환성이 낮은 경향(e1). 기기 제조사가 사용 설명서(IFU)에 허용 소독제·농도를 적는 방식이 일반적이나 표면 호환성 평가 업계 표준은 없다고 함(e1). [식품 제조] IP69K는 근거리 고압·고온 분사에 대한 침투 보호 등급이고 화학적 호환성·재질 적합성·위생적 형상은 다루지 않음(e3). 산·알칼리·염소 세척액이 관절 내부로 들어가면 부식이 빨라져 관절 밀봉이 필요(검색 요약 특허)",
+   "대표 제품·공급사": "[식품] FANUC DR-3iB/6(IP69K 스테인리스 델타)·SR-12iA/C(IP65, 벨로즈)(e4), ABB IRB 360 스테인리스 워시다운(IP69K)(e5). [병원] Eastman(내성 시험 소재), Clorox Healthcare(소독제)(e1)",
+   "용량·처리량": "",
+   "크기·설치 조건": "",
+   "다룰 수 있는 품목": "",
+   "적용 사례": "[병원] 병원 물류 AMR HOSBOT 표면 10곳 오염 측정·수동 소독 대 비접촉 훈증 비교(D3:e52). 한 병원 한 기기의 소독 비호환 관련 비용 410만 달러 사례 인용, 2022-01 복막투석 어댑터 리콜 2만3천 개 이상(e2) / [식품 제조] DR-3iB/6 최대 1,500psi 세척, NSF H1 윤활(e4). 육가공 공장 강알칼리·산 세제 세척은 IP69K 스테인리스 사양만 견딘다는 사용자 의견(e5)",
+   "연동 방식": "",
+   "안전·인증": "IP69K(고압·고온 세척), IP65·IP67, NSF(식품 접촉), USDA·FDA 위생 요건(e3, e4)",
+   "위생": "[병원] 한의의료기관 감염관리 표준 매뉴얼: 청소·소독할 수 있는 장비·표면을 설치하고 청소·소독이 불가능한 장비는 구입하지 않음(D3:e18). 미세 균열·틈은 병원체가 머무는 곳이 된다는 업계 설명(검색 요약) / [식품] 위생적 형상·FDA 적합 재질(e3)",
+   "유지보수": "[식품] 식품 등급 그리스는 일반 그리스보다 정비 주기가 짧아 보통 1년(e4)",
+   "가격": "[병원] Class II 리콜 1건 처리 비용 2,985달러(AHRMM 2021, e2 인용)",
+   "리드타임": "",
+   "알려진 문제": "[병원] 하우징 균열·크레이징·변색, 잔류물·끈적임, 라벨 지워짐, 프레임·면판 풀림, 작동 불능(e1, e2). 배송 로봇 제조사의 허용 소독제 목록은 공개 자료에서 찾지 못함 / [식품] IP 등급만으로 세제 내성을 알 수 없음(e3)",
+   "evidence_refs": [
+    "e1",
+    "e2",
+    "e3",
+    "e4",
+    "e5",
+    "D3:e52",
+    "D3:e18"
+   ]
+  },
+  {
+   "item": "TE-K03",
+   "기능": "트레이·바스켓·크레이트·토트·케이스 카트·멸균 컨테이너를 자동으로 세척(·소독·건조)하는 장비",
+   "작동 원리": "[식품·물류] 터널형: 컨베이어로 용기를 보내며 예비세척·본세척·헹굼·송풍 구간을 통과(e7). 80℃ 알칼리 분사→80℃ 온수→상온수 냉각 3단계 예(e6). 헹굼수 재사용 역류 방식(검색 요약) / [병원] 챔버형 카트·유틸리티 워셔-디스인펙터: 카트·컨테이너를 챔버에 넣고 회전 분사암·제트로 세척, 고온 헹굼·증기 건조(e8, e10)",
+   "대표 제품·공급사": "[식품·물류] Elpress EKW·EDW·EPW·EMW(카트 세척)(e7), Shanghai Benyoud BYXXJI(e6), JBT Marel(검색 요약), Hobart CL64T 토트 워셔(검색 결과에만 있음, 원문 403) / [병원] STERIS AMSCO 1215·Vision 1300(e8, e9), Belimed CS 750(e10), Getinge 9100E·케이스 카트(e11) / [국내 조달] 엠케이티·다산메디코리아(의료기구용세척기기)(e12), 코리아랩테크·다엘시스템(실험용세척기)(e14)",
+   "용량·처리량": "[식품·물류] EKW-1500 최대 170개/h, EKW-2500 400개/h ~ EKW-7000 1,120개/h(e7). BYXXJI-3 300개/h, -8 800개/h(e6) / [병원] AMSCO 1215 8시간 카트 43대, 컨테이너 사이클 17분(e8). Vision 1300 8시간 카트 192대(e9). CS 750 카트 세척·건조 약 8분(e10)",
+   "크기·설치 조건": "[식품·물류] EKW-1500 2,500×1,200×2,100mm, 3x400VAC, 크레이트 최대 600×400mm·높이 100~375mm(e7). BYXXJI-3 7000×1250×1110mm, 9.1kW, 증기 250kg/h(e6) / [병원] AMSCO 1215 외형 W70\"×H94-1/4\"×D74\"(e8). Vision 1300 3048×2864×2692mm(e9). CS 750 S 외형 2900×3050×2250mm, 피트 깊이 120mm(e10)",
+   "다룰 수 있는 품목": "[식품·물류] E-크레이트, CBL·PVF·생선 크레이트, 노름빈, 박스, 팔레트, 카트·트롤리(e7) / [병원] 케이스 카트, 멸균 컨테이너·뚜껑, 유틸리티(e8, e10)",
+   "적용 사례": "[병원] 경기 양주소방서 119안전센터 감염관리실 의료기구용세척기기(2025)(e12), 전남대병원 워셔 세척기·강동경희대병원 영양팀 자동 세척·건조 시스템 구매 공고(2026)(e13). 미국 Greenville Memorial Hospital 케이스 카트 AGV와 자동 카트 세척(E1:e37·E3:e15), UToledo 멸균처리부 카트 세척 정책(E1:e40) / [실험실] 부여군 농업기술센터 실험용세척기(2025)(e14) / [급식] 울산과학대 자동식기세척기(2026)(e15) / [식품·물류] Elpress 적용 업종에 물류 포함(e7)",
+   "연동 방식": "[병원] STERIS ConnectAssure·SPM 수술기구 추적 소프트웨어로 사이클 데이터 보고(e8)",
+   "안전·인증": "[병원] ANSI/AAMI ST79 7.5.2.2(사용 후 컨테이너 세척) 권고 지원(e8)",
+   "위생": "[병원] 워셔-디스인펙터(세척+소독), 순수 헹굼 지원(e8) / [식품] SUS304(e6)",
+   "유지보수": "",
+   "가격": "[식품·물류] 중국산 바스켓 세척기 세트당 US$14,000~35,000(e6). 인도 마켓 200개/h ₹7,00,000, 100개/h ₹5,00,000(검색 요약) / [의료] 의료기구용세척기기(감염관리실) 추정가격 124,472,727원·기초금액 136,920,000원(e12) / [실험실] 실험용세척기 추정 76,890,000원(e14) / [급식] 자동식기세척기 추정 24,090,909원(e15). 병원 카트 세척기 게시가는 찾지 못함",
+   "리드타임": "",
+   "알려진 문제": "[병원] 자동 케이스 카트 시스템에서 AGV가 승강기를 오래 기다리는 문제(E1:e38). 카트-워셔 호환표는 제조사 문의 필요(e11) / [식품·물류] 게시 사양끼리 수치 불일치(e6)",
+   "evidence_refs": [
+    "e6",
+    "e7",
+    "e8",
+    "e9",
+    "e10",
+    "e11",
+    "e12",
+    "e13",
+    "e14",
+    "e15",
+    "E1:e37",
+    "E1:e38",
+    "E1:e40",
+    "E3:e15"
+   ]
+  },
+  {
+   "item": "TE-K04",
+   "기능": "냉장고·보관실·창고·운송 중 온도(·습도)를 자동 기록하고 이탈 시 문자·전화·앱으로 알리는 IoT 로거·모니터링 서비스",
+   "작동 원리": "센서가 일정 간격으로 측정해 게이트웨이(LoRaWAN, BLE, Wi-Fi, 셀룰러)로 클라우드에 올리고 설정 범위를 벗어나면 담당자에게 알림. 정전·인터넷 단절 때 센서 메모리에 저장했다가 복구 후 전송(e19). 중앙관제형은 여러 기관 데이터를 한곳에서 감시(e17)",
+   "대표 제품·공급사": "[국내] 엠투클라우드(콜드케어)(e16), 심플랫폼(e17), 초이스테크놀로지(온도 관제 CMS)(e18), 와이즈맥스 라디오노드(e19), SK텔레시스 에스로거(e25) / [해외] GlacierGrid(e20), Monnit(e21), Dragino·Inauro·myDevices(e22), Lascar EL-IOT, Omega OM-EL-WIFI(e23)",
+   "용량·처리량": "Monnit 게이트웨이 1대에 센서 최대 100개(e21). 초이스테크놀로지 초 단위 전송(e18), 라디오노드 최소 1분 단위 전송(e19)",
+   "크기·설치 조건": "GlacierGrid 허브-센서 약 1,200피트, 허브 이더넷+4G 백업(e20). 배터리: GlacierGrid 10년 이상, Monnit AA 최대 10년·Industrial 7년(e20, e21), Lascar Wi-Fi 6개월(e23)",
+   "다룰 수 있는 품목": "백신·의약품 냉장고, 식품 냉장·냉동고, 창고, 트럭",
+   "적용 사례": "[병원·의원] 2021 코로나 백신 위탁의료기관 150개소 중앙관제 시범(e17). 병원 백신 냉장고 통합 모니터링 CMS(e18). 백신 보관 가이드라인의 자동온도기록장치(DDL) 요건은 C5:e2, 자동온도기록장치 활용 확대 방침은 C5:e3 / [의약품 유통] 국가 백신 물류 1만7000여 개소 모니터링(주장), 모더나 콜드케어(2026)(e16) / [매장·외식·요양] GlacierGrid 대상 업종(e20) / [창고·물류] Monnit 쿨러·창고·트럭(e21), 신선식품 콜드체인은 기본 수단에 머문다는 업계 기사(e24)",
+   "연동 방식": "클라우드 대시보드·PC·모바일, 문자·이메일·전화·푸시 알림(e18, e20, e21)",
+   "안전·인증": "엠투클라우드 'IoT 보안인증' 주장(e16). 검색 요약상 일부 업체 21 CFR Part 11 주장(원문 미확인)",
+   "위생": "",
+   "유지보수": "배터리 교체 주기(위 크기·설치 조건 참조)",
+   "가격": "[해외] GlacierGrid 센서당 월 $15, 허브1+센서2 월 $30(다른 페이지 $12.50·$20)(e20). Dragino 하드웨어 $75+연 구독 $84, Inauro 월 $5부터, myDevices $62(구독 불필요)(e22). Monnit '하루 1달러 미만'(e21) / [국내 유통] Lascar EL-IOT-SP-TH ₩191,477~₩255,792, Omega OM-EL-WIFI-TH 541,491원(e23) / 국내 병의원용 모니터링 월 이용료는 찾지 못함",
+   "리드타임": "",
+   "알려진 문제": "정전·인터넷 단절(e19). 영세 사업자 비용 부담(e24). 판매처·페이지별 가격 차이(e20, e23)",
+   "evidence_refs": [
+    "e16",
+    "e17",
+    "e18",
+    "e19",
+    "e20",
+    "e21",
+    "e22",
+    "e23",
+    "e24",
+    "e25",
+    "C5:e2",
+    "C5:e3"
+   ]
+  },
+  {
+   "item": "TE-L01",
+   "기능": "소형 장비(컨베이어, 캐비닛, 인계 장치, 세척기 등)의 입출력·모터·통신을 제어하는 PLC, 산업용 PC, 임베디드 제어기",
+   "작동 원리": "PLC: 래더 등으로 프로그램한 CPU가 디지털·아날로그 I/O와 모션 모듈을 제어하고 Ethernet·Modbus·EtherNet/IP로 상위 시스템과 통신(e26). PC 기반 제어: 산업용 PC 한 대에 제어·DB·이미지 처리·ERP 연동을 통합하고 EtherCAT으로 I/O·서보를 묶음(e30). 라즈베리파이 기반 DIN 레일 제어기에 I/O·필드버스 확장 모듈을 붙이는 방식(e29)",
+   "대표 제품·공급사": "LS Electric XGB(XBC 등)(e26), AutomationDirect CLICK·Productivity·BRX(e27), 미쓰비시 FX5U, 지멘스 LOGO! 8(e28), KUNBUS Revolution Pi(e29), Beckhoff C6650 IPC·CX5020 임베디드 PC(e30)",
+   "용량·처리량": "LS XGB 마이크로 CPU 최대 입력 16·출력 16점, 확장 7개로 224점 추가(e26)",
+   "크기·설치 조건": "DIN 레일 장착형(CX5020, RevPi)(e29, e30)",
+   "다룰 수 있는 품목": "",
+   "적용 사례": "[병원] NewIcon Mega-Fixu(병원 약제부 약품 저장·인출)를 Beckhoff IPC·임베디드 PC·EtherCAT으로 제어(e30). IKI AMR 토퍼 온보드 PLC(C4:e12), Siemens SIDOOR 자동문 제어기 PLC 연동(C4:e29) / [제조·물류] MiR Modbus TCP·PLC 연동(D2:e41, e42), LS PLC 사용 기업으로 현대차·기아·삼성·LG를 듦(유통사 문구, e26)",
+   "연동 방식": "Ethernet, 시리얼, USB, EtherNet/IP, Modbus TCP/RTU, EtherCAT, PROFINET(e26, e29, e30)",
+   "안전·인증": "",
+   "위생": "",
+   "유지보수": "LS XG5000 등 프로그래밍 소프트웨어 무료, '소프트웨어 비용·서비스 계약 없음'(e26, e27)",
+   "가격": "[미국] CLICK $104, P1000 $123, BRX $213, LS XGB CPU $328부터, I/O 모듈 $69부터(e26, e27) / [국내 RS] FX5U 16점 ₩1,356,457.60, LOGO! 8 ₩189,974~₩220,467.60(e28) / [독일] RevPi Core SE €286, Connect 4 €448, Connect 5 €581, DIO €196(e29) / LS XBC 국내 가격은 찾지 못함",
+   "리드타임": "",
+   "알려진 문제": "",
+   "evidence_refs": [
+    "e26",
+    "e27",
+    "e28",
+    "e29",
+    "e30",
+    "C4:e12",
+    "C4:e29",
+    "D2:e41",
+    "D2:e42"
+   ]
+  },
+  {
+   "item": "TE-L02",
+   "기능": "이동 로봇·장비 주변 사람을 감지해 감속·정지시키는 안전 레이저 스캐너, 라이트 커튼, 초음파 안전 센서, 비상 정지",
+   "작동 원리": "안전 레이저 스캐너: 회전 레이저로 보호·경고 영역을 감시하고 침입 시 안전 출력(OSSD)을 끊음. 보호 영역 길이는 제동 거리+스캐너 응답 거리+안전 제어기 응답 거리로 정하며 응답 시간·속도·샘플링 설정에 따라 10m 이상 달라질 수 있음(e35). 속도별 필드 세트 전환(Banner SX5 70개, Pilz PSENscan 최대 70개)(e32, 검색 요약). 초음파 안전 센서: 차량 전방 음장으로 보호 영역 형성(e34). 라이트 커튼: 광선 차단 감지(C6:e56)",
+   "대표 제품·공급사": "SICK nanoScan3·microScan3(e31, e33, e35), Pilz PSENscan, Leuze RSL 425(e31), Banner SX5·EZ-Array(e32, C6:e56), Pepperl+Fuchs USi-safety(e34), Rockwell·TURCK·KEYENCE·Omron(e31)",
+   "용량·처리량": "보호 영역: SX5 0.05~5.5m·275°(e32), PSENscan 275°·5.5m(e31). USi-safety 최대 2,500mm·반응 99ms(e34)",
+   "크기·설치 조건": "nanoScan3 높이 80×길이 106.6×폭 117.5mm(e31)",
+   "다룰 수 있는 품목": "",
+   "적용 사례": "[병원] 병원 오버헤드 자동 운반 시스템은 레이저 스캐너 대신 초음파 안전 센서 사용(e34). Swisslog TransCar 병원 AGV(B3:e11), Panasonic HOSPi ISO 13482 인증(D4:e57) / [물류·제조] 물류창고·포장 AGV 충돌 방지(e31). SICK microScan3 물류 AGV(검색 요약). Mecalux 피킹 스테이션 라이트 커튼(E4:e31)",
+   "연동 방식": "OSSD 안전 출력(SX5 1~3쌍), 엔코더 입력(SX5-ME70), 마스터·리모트 연결(e32)",
+   "안전·인증": "EN 61496-1·IEC 61496-3(Type 3), EN ISO 13849 PLd, IEC 62061 SIL2(e35). USi-safety Cat.3 PL d(e34). 이동 로봇 안전 규격은 D4 RG-10(ISO 3691-4, ISO 13482), 컨베이어 비상정지장치 의무는 D4:e22(안전보건규칙 제192조)",
+   "위생": "",
+   "유지보수": "",
+   "가격": "nanoScan3: RS UK £2,057.55(VAT 별도), Farnell PT €3,892.00(VAT 별도), element14 SG S$6,007.17, RS NZ 약 NZ$7,744(e33). Banner EZ-Array 광커튼 SGD 4,486.98(C6:e56). 국산 제품·비상정지 스위치 가격은 찾지 못함",
+   "리드타임": "element14 영국 재고 3~4영업일(e33)",
+   "알려진 문제": "높은 스캐너 비용이 시장 과제로 지적(e31). 차량 구조상 스캐너를 달 수 없거나 모서리·샤프트 통과 때 손상될 수 있는 경우(e34). 설정에 따라 보호 영역이 과대해질 수 있음(e35)",
+   "evidence_refs": [
+    "e31",
+    "e32",
+    "e33",
+    "e34",
+    "e35",
+    "C6:e56",
+    "B3:e11",
+    "D4:e57",
+    "D4:e22",
+    "E4:e31"
+   ]
+  },
+  {
+   "item": "TE-L03",
+   "기능": "현장에 배치된 로봇·장비의 상태·경보·위치·로그를 원격으로 보고 원격 조작·경로 변경·소프트웨어 갱신·장애 대응을 하는 플랫폼과 서비스",
+   "작동 원리": "로봇이 Wi-Fi·셀룰러와 VPN·클라우드로 상태·경보를 올리고, 지원 센터나 대시보드에서 원격 해결·원격 조작(e40, e38). 이종 로봇 통합관제와 엘리베이터·출입문 연동(e36)",
+   "대표 제품·공급사": "[병원] Aethon 원격 지휘 센터(e40), 빅웨이브로보틱스 솔링크(B3:e34, C8:e35) / [공통] KT 로봇 메이커스(e36), InOrbit(e37), Formant(e38, e39), KINEXON 플릿 매니저(D1:e40), OTTO Fleet Manager(D2:e44)",
+   "용량·처리량": "Aethon: 경보 97% 이상 원격 해결(2015, 주장)(e40). InOrbit Developer Edition 최대 8대(e37). Formant 무료 등급 사용자 1명·로봇 무제한(e38)",
+   "크기·설치 조건": "",
+   "다룰 수 있는 품목": "",
+   "적용 사례": "[병원] TUG 2015 기준 125개 병원·450대 이상, 원격 지원은 구매·리스 모두 포함(e40). 한림대성심병원 RaaS(솔링크 원격 유지보수)(B3:e34). STERIS 카트 워셔 ConnectAssure 사이클 데이터 연동(e8) / [건설·농업·현장 로봇] Formant 고객 Canvas·Blue River·Burro(e38) / [건물·매장] KT 로봇 메이커스 원격관제·현장 A/S(e36)",
+   "연동 방식": "Wi-Fi+보안 VPN(e40), SDK·API(e36), ROS(e38), WMS·ERP·WES 연동(e37 원문 inorbit.ai), Open-RMF 어댑터(D2:e4)",
+   "안전·인증": "",
+   "위생": "",
+   "유지보수": "원격 지원으로 현장 출동을 줄인다는 주장(e40). 연간 유지보수비 원가의 5~15%라는 제3자 자료(D8:e25)",
+   "가격": "[병원·국내] 빅웨이브로보틱스 병원 RaaS: 로봇 1대당 기본료 100여만원부터, 사용량 포함 기종별 최대 150만~200만원, 최초 약정 6개월, 설치·연동비 없음(B3:e34 기사 원문을 F7에서 확인). KT AI 로봇 서비스 이용료 월 5만원(E6:e25) / [해외] Formant 차량당 월 $50~150·구축 $10,000~50,000(제3자 추정)(e39). KINEXON 플릿 매니저 연 29,000유로부터(D1:e40). InOrbit Developer Edition 정액 연간(금액 비공개)(e37)",
+   "리드타임": "",
+   "알려진 문제": "주요 플랫폼 가격 비공개(e37, e38). 나머지 3% 경보는 현장 인력 필요(e40)",
+   "evidence_refs": [
+    "e36",
+    "e37",
+    "e38",
+    "e39",
+    "e40",
+    "e8",
+    "B3:e34",
+    "C8:e35",
+    "D1:e40",
+    "D2:e44",
+    "D2:e4",
+    "D8:e25",
+    "E6:e25"
+   ]
+  }
+ ],
+ "players": [
+  {
+   "name": "Eastman Chemical Company",
+   "country": "US",
+   "category": "PC26",
+   "product": "의료기기 하우징용 특수 플라스틱, 소독제 내성 24시간 시험법",
+   "url": "https://infectioncontroltoday.com/view/industry-driving-surface-compatibility-research-and-education",
+   "medical_reference": "",
+   "api": "",
+   "note": "소재 공급사",
+   "evidence_refs": [
+    "e1"
+   ]
+  },
+  {
+   "name": "Clorox Healthcare",
+   "country": "US",
+   "category": "PC26",
+   "product": "병원용 표면 소독제",
+   "url": "https://infectioncontroltoday.com/view/industry-driving-surface-compatibility-research-and-education",
+   "medical_reference": "",
+   "api": "",
+   "note": "소독제 제조사",
+   "evidence_refs": [
+    "e1"
+   ]
+  },
+  {
+   "name": "ISSA (Healthcare Division) / Healthcare Surfaces Institute",
+   "country": "US",
+   "category": "PC24",
+   "product": "표면 소독 호환성 기고 시리즈",
+   "url": "https://www.issa.com/articles/surface-disinfection-compatibility-part-3",
+   "medical_reference": "",
+   "api": "",
+   "note": "청소·위생 업계 협회",
+   "evidence_refs": [
+    "e2"
+   ]
+  },
+  {
+   "name": "iAutomation (CAS, Complete Automation Solutions)",
+   "country": "US",
+   "category": "PC20",
+   "product": "세척(워시다운) 환경 자동화 설계",
+   "url": "https://iautomation.com/?p=4951",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e3"
+   ]
+  },
+  {
+   "name": "FANUC (FANUC America)",
+   "country": "JP",
+   "category": "PC09",
+   "product": "IP69K 스테인리스 델타 로봇 DR-3iB/6, 위생형 SCARA SR-12iA/C",
+   "url": "https://www.automationworld.com/factory/robotics/news/55328271/fanuc-america-robotic-automation-meets-hygiene-standards-fanucs-solutions-for-food-industry-challenges",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "name": "ABB Robotics",
+   "country": "CH",
+   "category": "PC09",
+   "product": "IRB 360 델타 로봇(스테인리스 워시다운 IP69K 사양)",
+   "url": "https://tech-community.robotics.abb.com/t/irb-360-with-standard-protection-in-food-industry/7460",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e5"
+   ]
+  },
+  {
+   "name": "Shanghai Benyoud (Beyond) Machinery Group",
+   "country": "CN",
+   "category": "PC14",
+   "product": "식품 공장용 바스켓·크레이트 세척기 BYXXJI 시리즈",
+   "url": "https://beyond-machinery.en.made-in-china.com/product/vFMTxBncXLhH/China-Basket-Washing-Machine-for-Food-Beverage-Processing-for-Manufacturing-Plants.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "용기 세척 장비",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "name": "Elpress",
+   "country": "NL",
+   "category": "PC14",
+   "product": "크레이트·박스·노름빈·팔레트·카트 세척기(EKW, EDW, EPW, EMW 등)",
+   "url": "https://elpress.com/hubfs/Brochure-Industrial-Washing-Systems-EN.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "식품·물류용 용기 세척 장비",
+   "evidence_refs": [
+    "e7"
+   ]
+  },
+  {
+   "name": "STERIS",
+   "country": "US",
+   "category": "PC14",
+   "product": "병원 카트·유틸리티 워셔-디스인펙터 AMSCO 1215, Vision 1300",
+   "url": "https://steris.com/healthcare/products/washing-and-decontamination-systems/hospital-cart-washers/amsco-1215-cart-and-utensil-washer-disinfector",
+   "medical_reference": "병원 중앙공급실용 제품(개별 병원 미확인)",
+   "api": "ConnectAssure, SPM 수술기구 추적 소프트웨어로 사이클 데이터 연동",
+   "note": "세척·멸균 장비",
+   "evidence_refs": [
+    "e8",
+    "e9"
+   ]
+  },
+  {
+   "name": "Belimed",
+   "country": "CH",
+   "category": "PC14",
+   "product": "카트 세척기 CS 750, 멸균 컨테이너 카트",
+   "url": "https://api.belimed.com/assets/33156",
+   "medical_reference": "병원 중앙공급실(CSSD)용 제품",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "name": "Getinge",
+   "country": "SE",
+   "category": "PC15",
+   "product": "폐쇄형 케이스 카트, 9100E 워셔",
+   "url": "https://www.getinge.com/us/products/getinge-case-carts/",
+   "medical_reference": "병원 수술실·중앙공급용 제품",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "name": "주식회사 엠케이티",
+   "country": "KR",
+   "category": "PC19",
+   "product": "의료기구용세척기기(감염관리실) 공급",
+   "url": "https://www.sankun.com/bid-info/M92SpJNv0ftZv-gJn0uECj9jkJLthtqFnXP95qDSyH4",
+   "medical_reference": "경기도 양주소방서 회천119안전센터 감염관리실 낙찰(2025)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "(주)다산메디코리아",
+   "country": "KR",
+   "category": "PC19",
+   "product": "의료기구용세척기기 입찰 참가",
+   "url": "https://www.sankun.com/bid-info/M92SpJNv0ftZv-gJn0uECj9jkJLthtqFnXP95qDSyH4",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "경기도 양주소방서",
+   "country": "KR",
+   "category": "PC24",
+   "product": "119안전센터 감염관리실 설비 구매(2025)",
+   "url": "https://www.sankun.com/bid-info/M92SpJNv0ftZv-gJn0uECj9jkJLthtqFnXP95qDSyH4",
+   "medical_reference": "",
+   "api": "",
+   "note": "구매 기관",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "전남대학교병원",
+   "country": "KR",
+   "category": "PC26",
+   "product": "병원(워셔 세척기 1대 구매 공고 2026-07)",
+   "url": "https://www.sankun.com/bid-info/DPjjMWs4Lcw7aeENf6LFNOOfhLc0M8niIExU_vcDYWM",
+   "medical_reference": "자체",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "강동경희대학교병원",
+   "country": "KR",
+   "category": "PC26",
+   "product": "병원(영양팀 자동 세척·건조 시스템 구매 공고 2026-06)",
+   "url": "https://www.sankun.com/bid-info/dNy4KrvUGc-Svb6I505j4u4eQ9rMGxoZcjBg4OErCvI",
+   "medical_reference": "자체",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "코리아랩테크",
+   "country": "KR",
+   "category": "PC26",
+   "product": "실험용세척기 입찰 참가",
+   "url": "https://www.sankun.com/bid-info/_y7JwGdsi9oPZq-1hgiuWmJlXhFkS4t9BTiy5tX0-R0",
+   "medical_reference": "",
+   "api": "",
+   "note": "실험실 장비 공급",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "다엘시스템",
+   "country": "KR",
+   "category": "PC26",
+   "product": "실험용세척기 입찰 참가",
+   "url": "https://www.sankun.com/bid-info/_y7JwGdsi9oPZq-1hgiuWmJlXhFkS4t9BTiy5tX0-R0",
+   "medical_reference": "",
+   "api": "",
+   "note": "실험실 장비 공급",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "충청남도 부여군 농업기술센터",
+   "country": "KR",
+   "category": "PC24",
+   "product": "종합검정실 실험용세척기 구매(2025-12)",
+   "url": "https://www.sankun.com/bid-info/_y7JwGdsi9oPZq-1hgiuWmJlXhFkS4t9BTiy5tX0-R0",
+   "medical_reference": "",
+   "api": "",
+   "note": "구매 기관(실험실)",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "울산과학대학",
+   "country": "KR",
+   "category": "PC26",
+   "product": "대학식당 자동식기세척기 구매(2026)",
+   "url": "https://www.sankun.com/bid-info/ScB5jk2iPXnRJjUOYNLojGox2HyHroAyU47QSxoPEiE",
+   "medical_reference": "",
+   "api": "",
+   "note": "구매 기관(급식)",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "name": "산군(입찰정보 집계 서비스)",
+   "country": "KR",
+   "category": "PC24",
+   "product": "나라장터·기관 입찰 공고·개찰 정보 집계",
+   "url": "https://www.sankun.com",
+   "medical_reference": "",
+   "api": "",
+   "note": "일부 낙찰 정보는 회원 전용으로 가려짐",
+   "evidence_refs": [
+    "e12",
+    "e13",
+    "e14",
+    "e15"
+   ]
+  },
+  {
+   "name": "엠투클라우드",
+   "country": "KR",
+   "category": "PC25",
+   "product": "콜드체인 IoT 온습도 모니터링, 콜드케어(ColdCare) 서비스·콜드케어 트레이",
+   "url": "https://news.bizwatch.co.kr/article/healthcare/2026/08/24/0010",
+   "medical_reference": "코로나19 국가 백신 물류(전국 1만7000여 개소 배송) 모니터링(주장), 모더나 공급 계약(2026-08)",
+   "api": "",
+   "note": "온습도 IoT 모니터링",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "Moderna(모더나)",
+   "country": "US",
+   "category": "PC26",
+   "product": "백신 제조사(엠투클라우드 콜드케어 서비스 고객)",
+   "url": "https://news.bizwatch.co.kr/article/healthcare/2026/08/24/0010",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "질병관리청 코로나19 예방접종대응추진단",
+   "country": "KR",
+   "category": "PC24",
+   "product": "코로나 백신 콜드체인 중앙관제 시범사업(위탁의료기관 150개소, 2021)",
+   "url": "https://newstomato.com/ReadNews.aspx?no=1057778",
+   "medical_reference": "",
+   "api": "",
+   "note": "D3 players의 질병관리청과 같은 기관",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "name": "한국스마트헬스케어협회",
+   "country": "KR",
+   "category": "PC24",
+   "product": "코로나 백신 콜드체인 중앙관제 업무협약 참여(2021)",
+   "url": "https://newstomato.com/ReadNews.aspx?no=1057778",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "name": "심플랫폼㈜",
+   "country": "KR",
+   "category": "PC25",
+   "product": "IoT·AI 기반 백신 콜드체인 중앙관제(2021 시범)",
+   "url": "https://newstomato.com/ReadNews.aspx?no=1057778",
+   "medical_reference": "위탁의료기관 150개소 시범(2021, 이후 상태 미확인)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "name": "초이스테크놀로지",
+   "country": "KR",
+   "category": "PC25",
+   "product": "무선 콜드체인 관제 센서·온도 관제 CMS(백신 냉장고 통합 모니터링, 문자 알람)",
+   "url": "https://linkonbiz.com/en/product/3938",
+   "medical_reference": "병원 백신 냉장고 용도로 소개(사용 병원명 미확인)",
+   "api": "",
+   "note": "제조업(의료기기·컴퓨터 주변기기)",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "name": "와이즈맥스(라디오노드)",
+   "country": "KR",
+   "category": "PC25",
+   "product": "라디오노드 온도 모니터링 솔루션(정전 시 문자 알림, 센서 메모리 저장)",
+   "url": "https://www.medicaltimes.com/Main/view.html?ID=1107281",
+   "medical_reference": "병의원 대상(검색 요약)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "GlacierGrid",
+   "country": "US",
+   "category": "PC25",
+   "product": "LoRaWAN 온습도 모니터링 구독(센서당 월 $15)",
+   "url": "https://glaciergrid.com/monitoring",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "name": "Monnit",
+   "country": "US",
+   "category": "PC25",
+   "product": "ALTA 무선 온도 센서·게이트웨이·iMonnit 소프트웨어",
+   "url": "https://www.monnit.com/temperature-monitoring/cold-chain",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e21"
+   ]
+  },
+  {
+   "name": "SafetyCulture",
+   "country": "AU",
+   "category": "PC25",
+   "product": "센서 판매·구독(Dragino, Inauro 등) 쇼핑몰",
+   "url": "https://shop.safetyculture.com/products/dragino-temperature-humidity-sensor",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "name": "Dragino",
+   "country": "CN",
+   "category": "PC25",
+   "product": "LoRaWAN 온습도 센서",
+   "url": "https://shop.safetyculture.com/products/dragino-temperature-humidity-sensor",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "name": "Inauro",
+   "country": "",
+   "category": "PC25",
+   "product": "콜드체인 운송 모니터링(기기당 월 $5부터, 검색 요약)",
+   "url": "https://shop.safetyculture.com/products/dragino-temperature-humidity-sensor",
+   "medical_reference": "",
+   "api": "",
+   "note": "국가 미확인",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "name": "myDevices",
+   "country": "US",
+   "category": "PC25",
+   "product": "상업용 냉장·냉동고 모니터링($62, 구독 불필요 표기)",
+   "url": "https://mydevices.com/store/temperature-and-humidity-monitoring/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "name": "Lascar Electronics",
+   "country": "GB",
+   "category": "PC25",
+   "product": "EL-IOT Wi-Fi 온습도 데이터로거",
+   "url": "https://kr.rs-online.com/web/p/data-loggers/0288139",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "name": "DwyerOmega (Omega Engineering)",
+   "country": "US",
+   "category": "PC25",
+   "product": "OM-EL-WIFI 무선 온습도 데이터로거",
+   "url": "https://kr.omega.com/pptst/OM-EL-WIFI_SERIES.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "name": "RS Components (RS코리아)",
+   "country": "GB",
+   "category": "PC26",
+   "product": "전자·산업 부품 유통(데이터로거, PLC, 안전 스캐너)",
+   "url": "https://kr.rs-online.com/web/p/data-loggers/0288139",
+   "medical_reference": "",
+   "api": "",
+   "note": "유통사",
+   "evidence_refs": [
+    "e23",
+    "e28",
+    "e33"
+   ]
+  },
+  {
+   "name": "element14 / Farnell",
+   "country": "GB",
+   "category": "PC26",
+   "product": "전자·산업 부품 유통",
+   "url": "https://sg.element14.com/sick/nans3-caaz30aa1/safety-laser-scanner-type-3-sil2/dp/4723530",
+   "medical_reference": "",
+   "api": "",
+   "note": "유통사",
+   "evidence_refs": [
+    "e23",
+    "e33"
+   ]
+  },
+  {
+   "name": "삼성SDS 첼로스퀘어",
+   "country": "KR",
+   "category": "PC27",
+   "product": "물류 플랫폼(블로그에 물류신문 콜드체인 기사 전재)",
+   "url": "https://www.cello-square.com/kr/blog/view-1646.do",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e24"
+   ]
+  },
+  {
+   "name": "SK텔레시스",
+   "country": "KR",
+   "category": "PC25",
+   "product": "IoT 온습도·진동 모니터링 단말 '에스로거'(BLE, 2019 출시)",
+   "url": "https://www.kukinews.com/article/view/kuk201910100260",
+   "medical_reference": "",
+   "api": "",
+   "note": "현재 판매 여부 미확인",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "name": "LS Electric",
+   "country": "KR",
+   "category": "PC21",
+   "product": "XGB(XBC 등) 소형 PLC, XG5000 무료 소프트웨어",
+   "url": "https://www.automationdirect.com/ls/features",
+   "medical_reference": "",
+   "api": "Ethernet, EtherNet/IP, Modbus TCP/RTU, EtherCAT 모듈",
+   "note": "PLC 제조",
+   "evidence_refs": [
+    "e26",
+    "e27"
+   ]
+  },
+  {
+   "name": "AutomationDirect",
+   "country": "US",
+   "category": "PC21",
+   "product": "PLC(CLICK, Productivity, BRX, LS XGB)·안전 부품 온라인 유통",
+   "url": "https://www.automationdirect.com/programmable-logic-controllers",
+   "medical_reference": "",
+   "api": "",
+   "note": "유통사",
+   "evidence_refs": [
+    "e26",
+    "e27"
+   ]
+  },
+  {
+   "name": "Mitsubishi Electric",
+   "country": "JP",
+   "category": "PC21",
+   "product": "FX5U 소형 PLC",
+   "url": "https://kr.rs-online.com/web/c/automation-control-gear/plcs-hmis-industrial-computing/plcs-programmable-logic-controllers/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "name": "Siemens",
+   "country": "DE",
+   "category": "PC21",
+   "product": "LOGO! 8 로직 모듈",
+   "url": "https://kr.rs-online.com/web/c/automation-control-gear/plcs-hmis-industrial-computing/plcs-programmable-logic-controllers/",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "name": "KUNBUS (Revolution Pi)",
+   "country": "DE",
+   "category": "PC21",
+   "product": "라즈베리파이 컴퓨트 모듈 기반 DIN 레일 산업용 제어기 RevPi Core·Connect",
+   "url": "https://revolutionpi.com/en/shop",
+   "medical_reference": "",
+   "api": "PROFINET 등 게이트웨이 모듈",
+   "note": "",
+   "evidence_refs": [
+    "e29"
+   ]
+  },
+  {
+   "name": "NewIcon",
+   "country": "FI",
+   "category": "PC06",
+   "product": "로봇 보조 약품 저장·인출 시스템 Mega-Fixu",
+   "url": "https://www.ethercat.org/jp/downloads/downloads_E6E5EF99A4194BD0827E8723DF94F427.htm",
+   "medical_reference": "주로 병원 약제부에 설치(2017 기사, 개별 병원·현재 운영 미확인)",
+   "api": "ERP 연동(TwinCAT 기반)",
+   "note": "",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "name": "Beckhoff Automation",
+   "country": "DE",
+   "category": "PC21",
+   "product": "산업용 PC(C6650), 임베디드 PC(CX5020), TwinCAT, EtherCAT",
+   "url": "https://www.ethercat.org/jp/downloads/downloads_E6E5EF99A4194BD0827E8723DF94F427.htm",
+   "medical_reference": "NewIcon 병원 약제부 자동화 제어(2017 기사)",
+   "api": "EtherCAT, TwinCAT IoT",
+   "note": "",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "name": "SICK",
+   "country": "DE",
+   "category": "PC21",
+   "product": "안전 레이저 스캐너 nanoScan3, microScan3",
+   "url": "https://sick.com/blog-size-protective-field-industrial-autonomous-vehicle",
+   "medical_reference": "",
+   "api": "",
+   "note": "안전 센서",
+   "evidence_refs": [
+    "e31",
+    "e33",
+    "e35"
+   ]
+  },
+  {
+   "name": "Pilz",
+   "country": "DE",
+   "category": "PC21",
+   "product": "안전 레이저 스캐너 PSENscan",
+   "url": "https://kidd.co.kr/news/222989",
+   "medical_reference": "",
+   "api": "",
+   "note": "안전 센서",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "name": "Leuze electronic",
+   "country": "DE",
+   "category": "PC21",
+   "product": "안전 레이저 스캐너 RSL 425, 안전 라이트 커튼",
+   "url": "https://kidd.co.kr/news/222989",
+   "medical_reference": "",
+   "api": "",
+   "note": "안전 센서",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "name": "Rockwell Automation / TURCK / KEYENCE / Omron",
+   "country": "",
+   "category": "PC21",
+   "product": "안전 레이저 스캐너 공급사로 기사에 언급",
+   "url": "https://kidd.co.kr/news/222989",
+   "medical_reference": "",
+   "api": "",
+   "note": "4개사를 한 줄로 묶음(US/DE/JP/JP)",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "name": "Banner Engineering",
+   "country": "US",
+   "category": "PC21",
+   "product": "SX5 안전 레이저 스캐너, EZ-Array 광커튼",
+   "url": "https://www.bannerengineering.com/kr/ko/products/machine-safety/safety-laser-scanners/sx-series.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "광커튼 가격은 C6:e56",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "Pepperl+Fuchs",
+   "country": "DE",
+   "category": "PC21",
+   "product": "초음파 안전 센서 시스템 USi-safety",
+   "url": "https://www.pepperl-fuchs.com/en/ga2569",
+   "medical_reference": "병원 오버헤드 자동 운반 시스템 적용(병원명 미기재)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e34"
+   ]
+  },
+  {
+   "name": "KT",
+   "country": "KR",
+   "category": "PC17",
+   "product": "로봇 메이커스 클라우드 통합관제 플랫폼(원격관제·현장 A/S)",
+   "url": "https://www.itworld.co.kr/article/3553869/kt-mwc-2023서-로봇-메이커스-플랫폼-및-콜드체인-시스템.html",
+   "medical_reference": "",
+   "api": "SDK·API 제공(엘리베이터·출입문·주문결제 앱 연동)",
+   "note": "KT AI 로봇 약관은 E6:e25·e27",
+   "evidence_refs": [
+    "e36"
+   ]
+  },
+  {
+   "name": "InOrbit",
+   "country": "US",
+   "category": "PC17",
+   "product": "로봇 운영(RobOps) 플랫폼, Developer Edition(최대 8대 정액 연간)",
+   "url": "https://developer.inorbit.ai/pricing-dev",
+   "medical_reference": "",
+   "api": "WMS·ERP·WES 연동, Open-RMF 어댑터(D2:e4)",
+   "note": "",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "name": "Formant",
+   "country": "US",
+   "category": "PC17",
+   "product": "로봇 원격 모니터링·원격조작 클라우드 플랫폼(무료 등급 2022)",
+   "url": "https://www.therobotreport.com/formant-launches-new-freemium-level-for-solution/",
+   "medical_reference": "",
+   "api": "ROS 연동",
+   "note": "",
+   "evidence_refs": [
+    "e38",
+    "e39"
+   ]
+  },
+  {
+   "name": "Canvas / Blue River Technologies / Burro",
+   "country": "US",
+   "category": "PC26",
+   "product": "Formant 사용 현장 로봇 기업(건설·농업)",
+   "url": "https://www.therobotreport.com/formant-launches-new-freemium-level-for-solution/",
+   "medical_reference": "",
+   "api": "",
+   "note": "3개사를 한 줄로 묶음",
+   "evidence_refs": [
+    "e38"
+   ]
+  },
+  {
+   "name": "SoftwareFinder",
+   "country": "",
+   "category": "PC26",
+   "product": "소프트웨어 비교 사이트(Formant 비용 추정)",
+   "url": "https://softwarefinder.com/fleet-management-software/formant",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "name": "Aethon",
+   "country": "US",
+   "category": "PC01",
+   "product": "병원 배송 로봇 TUG, 피츠버그 24시간 원격 지휘 센터",
+   "url": "https://aethon.com/aethon-tug-autonomous-mobile-robot-discussed-ria-magazine/",
+   "medical_reference": "2015 기준 125개 병원·450대 이상(UCSF 25대)(주장), 현재 수치 미확인",
+   "api": "Wi-Fi + 보안 VPN으로 원격 지휘 센터 연결",
+   "note": "B3:e1 등과 같은 회사",
+   "evidence_refs": [
+    "e40"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "TE-K03",
+   "where": "경기도 양주소방서 회천119안전센터 감염관리실 — 한국(분야: 의료(소방 감염관리))",
+   "what": "의료기구용세척기기 1식 구매·설치",
+   "period": "2025-05 공고~",
+   "status": "불명",
+   "detail": "추정가격 124,472,727원, 기초금액 136,920,000원, 2개사 참가, 낙찰 엠케이티. 감염관리실 설비 일체일 수 있어 세척기 단품가는 아닐 수 있음.",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "item": "TE-K03",
+   "where": "충남 부여군 농업기술센터 종합검정실 — 한국(분야: 실험실)",
+   "what": "실험용세척기 1대 구매(현장설치)",
+   "period": "2025-12 공고~",
+   "status": "불명",
+   "detail": "추정가격 76,890,000원, 기초금액 84,759,000원, 6개사 참가. 2·3순위 투찰 75,096,770원·76,415,230원.",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "item": "TE-K03",
+   "where": "전남대학교병원·강동경희대학교병원 — 한국(분야: 병원 중앙공급·병원 급식)",
+   "what": "워셔 세척기 1대(의료기구용세척기기), 영양팀 자동 세척·건조 시스템 1set 구매 공고",
+   "period": "2026-06~07 공고",
+   "status": "불명",
+   "detail": "두 공고 모두 가격·낙찰 결과 비공개(전남대병원은 추정가격 1원 표기).",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "item": "TE-K04",
+   "where": "한국 위탁의료기관 150개소(온도일탈 사고 기관) — 한국(분야: 병원·의원 백신 보관)",
+   "what": "IoT·AI 기반 코로나 백신 콜드체인 중앙관제(문자·유선 실시간 알림) 시범",
+   "period": "2021-07 협약~",
+   "status": "불명",
+   "detail": "코로나19 예방접종대응추진단·한국스마트헬스케어협회·심플랫폼 협약. 기관별 개별 앱 문자 알림과 달리 중앙에서 알림. 시범 이후 확대·종료 여부 미확인.",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "item": "TE-K04",
+   "where": "질병관리청 국가 백신 통합 물류(코로나19)·모더나 — 한국(분야: 의약품 유통·접종기관)",
+   "what": "엠투클라우드 IoT 실시간 온습도 모니터링, 2026년 모더나 '콜드케어 서비스'(해동·유효기간 알림 IoT 트레이)",
+   "period": "코로나19 시기~, 모더나 계약 2026-08",
+   "status": "불명",
+   "detail": "회사는 전국 1만7000여 개소 배송 백신 전 과정을 모니터링했다고 주장. 모더나 계약 금액·기간 미공개.",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "item": "TE-L01",
+   "where": "병원 약제부(핀란드 NewIcon 고객, 병원명 미확인) — (분야: 병원 약제부)",
+   "what": "로봇 보조 약품 저장·인출 Mega-Fixu를 Beckhoff 산업용 PC·임베디드 PC·EtherCAT으로 제어",
+   "period": "2017 기사 시점",
+   "status": "불명",
+   "detail": "저장 유닛 1대 약 30,000포장, DB 데이터 포인트 150,000개, 향후 TwinCAT IoT·Analytics로 원격 진단 계획(검색 요약).",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "item": "TE-L02",
+   "where": "여러 병원의 오버헤드 자동 운반 시스템(병원명 미기재) — (분야: 병원)",
+   "what": "세탁물·의약품·식사 롤 컨테이너 운반 차량 전방에 초음파 안전 센서(USi-safety) 보호 영역",
+   "period": "",
+   "status": "불명",
+   "detail": "레이저 스캐너는 크기와 모서리·샤프트 통과 시 손상 우려로 쓰지 못했다고 함. 반응 99ms, Cat.3 PL d, 감지 최대 2,500mm.",
+   "evidence_refs": [
+    "e34"
+   ]
+  },
+  {
+   "item": "TE-L03",
+   "where": "미국 등 TUG 도입 병원(2015 기준 125개, 최대 UCSF Medical Center 25대) — (분야: 병원)",
+   "what": "Aethon 피츠버그 24시간 원격 지휘 센터에서 TUG 경보 처리·경로 변경",
+   "period": "2004 첫 배치~(2015 기사)",
+   "status": "불명",
+   "detail": "경보 97% 이상 원격 해결, 3%는 현장 직원이 침대·로봇을 옮기는 경우. 원격 지원은 구매·리스 모두 포함. 현재 지휘 센터 운영 형태는 미확인.",
+   "evidence_refs": [
+    "e40"
+   ]
+  },
+  {
+   "item": "TE-L03",
+   "where": "Canvas, Blue River Technologies, Burro — 미국(분야: 건설·농업 현장 로봇)",
+   "what": "Formant 클라우드 플랫폼으로 현장 배치 로봇 원격 관리",
+   "period": "2022 기사 시점",
+   "status": "불명",
+   "detail": "Formant는 2022-10 사용자 1명·로봇 대수 무제한 무료 등급 출시.",
+   "evidence_refs": [
+    "e38"
+   ]
+  }
+ ],
+ "collection_notes": [
+  "TE-K01: IP69K는 물·먼지 침투 등급이고 세제·소독제의 화학적 호환성은 별개라는 서술이 여러 곳에 있음(e3, 검색 요약 e5). 병원 쪽은 소독제 호환 비용·리콜 자료(e1, e2)는 있으나 배송 로봇 제조사가 허용 소독제를 공개한 문서는 찾지 못함. 더 볼 만한 곳: 각 로봇 사용설명서의 청소 절, 대형 의료기기사(GE, Philips 등) 소독제 호환 목록, EPA 등록 소독제 라벨.",
+  "TE-K03: Elpress 브로슈어(56쪽)에 크레이트 외에 노름빈·박스·팔레트·카트(트롤리)·유텐실 세척기 사양이 더 있어 캐리어 순환(빈 토트 세척) 관점에서 추가로 읽을 수 있음(dl/F7/elpress.txt). 산군 공고 페이지는 낙찰금액·1순위가 회원 전용으로 가려져 있고, 검색 요약에 나온 양주소방서 낙찰금액 132,700,000원(낙찰율 106.61%)은 열어 본 페이지에서 확인되지 않음.",
+  "TE-K03: '의료기구용세척기기'는 조달 품목분류명으로 기구 워셔와 카트 워셔를 구분하지 않아, 국내 카트·트레이 세척기 가격을 분리하려면 공고 첨부 규격서를 열어야 함.",
+  "TE-K04: 검색 요약에서는 GlacierGrid 가격이 센서당 월 $12.50/$15.00, 스타터 월 $20/$25/$30으로 페이지·시점마다 다르게 나옴. 열어 본 현재 페이지는 $15·$30.",
+  "TE-L01: 국내 PLC 가격은 RS코리아 목록(검색 요약)만 있고 LS일렉트릭 XBC 국내 판매가는 찾지 못함. 미국 AutomationDirect에서는 LS XGB를 $328부터 판매(e26). 국내 쇼핑몰(예: 자동화 부품몰)·나라장터 종합쇼핑몰 PLC 단가가 더 훑을 만한 출처.",
+  "TE-L02: nanoScan3 게시가는 지역별로 GBP 2,057.55~NZD 7,744 범위로 차이가 큼(모델 변형 포함). 국산 안전 레이저 스캐너·라이트 커튼(국내 제조사) 자료는 한국어 검색에서 나오지 않음.",
+  "TE-L03: B3:e34(바이라인네트워크 2024-10-14) 메모에 '요금 수준은 미확인'으로 남아 있었는데, 같은 URL 원문을 이번에 열어 기본료 로봇 1대당 100여만원, 사용량 포함 최대 150만~200만원, 최초 약정 6개월, 설치·연동비 없음, 적용 예정 10여 개 병원(경기도의료원 수원병원, 강남성심병원 등)을 확인함. 같은 URL이라 새 근거로 기록하지 않고 TE-L03 카드 가격 칸에 B3:e34로 연결함.",
+  "TE-L03: Aethon 원격 지휘 센터 수치는 2015년 기사(125개 병원·450대)와 검색 요약의 다른 자료(2006년 개설, TUG 800대 원격 갱신)가 시점별로 다름.",
+  "검색 예산 18회 사용(한국어 8회, 영어 10회). 원문 403/503이 많았던 사이트: rs-online, element14/farnell, hobartcorp, ethercat.org, designworldonline, kukinews, medicaltimes, safetyculture(402), exapro. tst.steris.com은 이 세션 네트워크에서 열리지 않음."
+ ]
+}
