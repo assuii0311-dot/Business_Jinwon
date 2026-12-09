@@ -2,7 +2,8 @@
 '후'는 보충 수집(S1~S5)과, 있으면 빠진 것 메우기(G01~G24) 결과까지 더한 것이다."""
 import json, glob, re, sys, os, unicodedata, collections
 from openpyxl import load_workbook
-R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
+# '전' 말뭉치는 보충 수집을 합치기 전 기록부(supp/base)다. 합친 뒤 docs/research의 기록부를 읽으면 '전'이 부풀려진다
+R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'base')
 bench_dir, raw_dir = sys.argv[1], sys.argv[2]
 out = sys.argv[3] if len(sys.argv) > 3 else None
 

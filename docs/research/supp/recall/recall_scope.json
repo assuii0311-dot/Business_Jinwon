@@ -1,0 +1,9185 @@
+{
+"summary": {
+"구간 0|모두": {
+"범위 안·적음": 28,
+"n": 74,
+"이름 맞음": 28,
+"이미 있음(다른 이름)": 2,
+"확인 불가": 16,
+"분모": 58,
+"메우기 전": 51.7,
+"메우기 후": 100.0,
+"분모(확인 불가 포함)": 74,
+"메우기 후(확인 불가 포함)": 78.4
+},
+"구간 1|모두": {
+"이름 맞음": 2,
+"n": 2,
+"분모": 2,
+"메우기 전": 100.0,
+"메우기 후": 100.0,
+"분모(확인 불가 포함)": 2,
+"메우기 후(확인 불가 포함)": 100.0
+},
+"구간 2|모두": {
+"범위 밖": 83,
+"n": 1184,
+"부품·소재": 48,
+"이름 맞음": 589,
+"범위 안·적음": 384,
+"확인 불가": 45,
+"이미 있음(다른 이름)": 35,
+"분모": 1008,
+"메우기 전": 61.9,
+"메우기 후": 100.0,
+"분모(확인 불가 포함)": 1053,
+"메우기 후(확인 불가 포함)": 95.7
+},
+"구간 3|모두": {
+"이름 맞음": 3,
+"n": 3,
+"분모": 3,
+"메우기 전": 100.0,
+"메우기 후": 100.0,
+"분모(확인 불가 포함)": 3,
+"메우기 후(확인 불가 포함)": 100.0
+},
+"구간 4|모두": {
+"범위 안·적음": 17,
+"n": 108,
+"부품·소재": 39,
+"이름 맞음": 29,
+"범위 밖": 5,
+"확인 불가": 17,
+"이미 있음(다른 이름)": 1,
+"분모": 47,
+"메우기 전": 63.8,
+"메우기 후": 100.0,
+"분모(확인 불가 포함)": 64,
+"메우기 후(확인 불가 포함)": 73.4
+},
+"구간 불명|모두": {
+"범위 안·적음": 151,
+"n": 824,
+"범위 밖": 99,
+"이름 맞음": 249,
+"확인 불가": 212,
+"이미 있음(다른 이름)": 40,
+"부품·소재": 73,
+"분모": 440,
+"메우기 전": 65.7,
+"메우기 후": 100.0,
+"분모(확인 불가 포함)": 652,
+"메우기 후(확인 불가 포함)": 67.5
+},
+"전체|모두": {
+"범위 밖": 187,
+"n": 2195,
+"부품·소재": 160,
+"이름 맞음": 900,
+"범위 안·적음": 580,
+"확인 불가": 290,
+"이미 있음(다른 이름)": 78,
+"분모": 1558,
+"메우기 전": 62.8,
+"메우기 후": 100.0,
+"분모(확인 불가 포함)": 1848,
+"메우기 후(확인 불가 포함)": 84.3
+},
+"전체|제품": {
+"이름 맞음": 239,
+"n": 404,
+"범위 안·적음": 147,
+"부품·소재": 1,
+"범위 밖": 8,
+"확인 불가": 3,
+"이미 있음(다른 이름)": 6,
+"분모": 392,
+"메우기 전": 62.5,
+"메우기 후": 100.0,
+"분모(확인 불가 포함)": 395,
+"메우기 후(확인 불가 포함)": 99.2
+},
+"전체|회사": {
+"범위 밖": 179,
+"n": 1791,
+"부품·소재": 159,
+"이름 맞음": 661,
+"범위 안·적음": 433,
+"확인 불가": 287,
+"이미 있음(다른 이름)": 72,
+"분모": 1166,
+"메우기 전": 62.9,
+"메우기 후": 100.0,
+"분모(확인 불가 포함)": 1453,
+"메우기 후(확인 불가 포함)": 80.2
+}
+},
+"missing_detail": [
+{
+"gid": "G03-021",
+"name": "3D Storage Systems by Euroroll",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G05-002",
+"name": "A.T.I.B Elettronica srl",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G03-024",
+"name": "Aegis Sortation",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G05-003",
+"name": "ALLFLAT Concrete Profiling, Inc.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G05-007",
+"name": "Alphaplan Group North America LLC",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G05-008",
+"name": "Alstef Group",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G05-010",
+"name": "Amerden AGVS",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G05-011",
+"name": "Anantak Robotics Inc.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G03-022",
+"name": "AND & OR AMERICA",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G05-012",
+"name": "Anhui Heli Co., Ltd.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G03-026",
+"name": "Anhui Younglift Intelligent Equipment Co., Ltd.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G03-027",
+"name": "Applied Motion Products, Inc.",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G03-028",
+"name": "AppliedeX",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G03-032",
+"name": "Baumer",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G05-017",
+"name": "BIHL+WIEDEMANN, INC.",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G05-021",
+"name": "Bluepath Robotics",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G03-035",
+"name": "Cartken",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G05-026",
+"name": "Cascade Corporation",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G03-034",
+"name": "CASSIOLI GROUP",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G05-024",
+"name": "CDWdrives",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G03-037",
+"name": "Cherry's Industrial Equipment Corp.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G05-001",
+"name": "da Roller Corp",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G05-031",
+"name": "Durable Surfaces",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G05-032",
+"name": "ELOKON Inc.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G03-044",
+"name": "Equipment Technica International Inc.",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G06-042",
+"name": "eve autonomy, inc.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G05-035",
+"name": "Fives Intralogistics Corp.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G05-033",
+"name": "FORTNA",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G05-040",
+"name": "HANGCHA GROUP CO., LTD.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G05-041",
+"name": "HANGZHOU OLE-SYSTEMS CO., LTD",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G03-053",
+"name": "Innok Robotics GmbH",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G03-054",
+"name": "Inogec Inc.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G05-047",
+"name": "Irwin Car & Equipment",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G03-052",
+"name": "ISD - Integrated Systems Design",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G05-048",
+"name": "Jtec Industries, Inc.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G05-049",
+"name": "K.Hartwall",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G03-059",
+"name": "Kolektor Mobility d.o.o.",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G05-051",
+"name": "KPI Solutions",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G05-054",
+"name": "Leadec",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G05-052",
+"name": "LOG-X Systems GmbH",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G04-003",
+"name": "Logisnext Americas",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G05-059",
+"name": "Macrovey",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G04-005",
+"name": "Motrec International Inc.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G04-007",
+"name": "Movexx International B.V.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G04-011",
+"name": "ONDERLIFT",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G06-011",
+"name": "Ouster",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G06-014",
+"name": "ParBikes LLC",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G04-019",
+"name": "Powerfleet",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G04-020",
+"name": "Powerhouse Controls",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G06-018",
+"name": "Prime Robotics",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G04-023",
+"name": "Regal Rexnord",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G06-022",
+"name": "Rightline Equipment, Inc.",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G04-025",
+"name": "Rocrich AGV Solutions",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G06-027",
+"name": "SEW-EURODRIVE",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G06-029",
+"name": "Siempelkamp Transport Systems",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G06-030",
+"name": "Siggins",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G04-027",
+"name": "SK International",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G04-031",
+"name": "Smart IS International",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G06-028",
+"name": "SMARTLOGISTIX Americas Inc.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G04-033",
+"name": "Stellana US",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G04-037",
+"name": "Synex Robotics Inc.",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G04-043",
+"name": "The Raymond Corporation",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G04-045",
+"name": "Titans Intelligent Power American Inc.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G04-039",
+"name": "TLD Robotics",
+"kind": "회사",
+"segment": "2",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G04-046",
+"name": "Top Industries Inc",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G04-053",
+"name": "Unbox Robotics",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G06-038",
+"name": "Verity",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G06-037",
+"name": "VETTER Forks, Inc.",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G04-060",
+"name": "Zion Solutions Group",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G03-025",
+"name": "Aetna Group (Robopac)",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G05-019",
+"name": "Big Joe Forklifts",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G03-038",
+"name": "Combilift",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G03-042",
+"name": "Enatel",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G05-060",
+"name": "Matrix Design Group LLC",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G06-005",
+"name": "NavFlex Inc.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G06-010",
+"name": "Nyobolt",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G04-016",
+"name": "Pickle Robot Co.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G04-024",
+"name": "Retina Robotics",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G04-032",
+"name": "Smart Loop (Zhiqian) Intelligent Engineering Co. Ltd.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G04-038",
+"name": "THB Bearings Co., Ltd.",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G04-047",
+"name": "Trelleborg Tires",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G04-058",
+"name": "ZC Rubber",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G04-059",
+"name": "ZOWELL MATERIAL HANDLING EQUIPMENT NORTH AMERICA LLC",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G05-013",
+"name": "Anyware Robotics Inc",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G03-029",
+"name": "AsReader, Inc.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G05-022",
+"name": "Boston Dynamics",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G05-025",
+"name": "CaPow",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G05-027",
+"name": "Contoro Robotics",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G05-029",
+"name": "Dexory",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G05-030",
+"name": "Doosan Bobcat North America",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G05-036",
+"name": "Flexcon Container",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G05-038",
+"name": "Gideon",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G05-039",
+"name": "Gurki Intelligent Equipment Co., Ltd.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G05-042",
+"name": "HWAROBOTICS LLC",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G05-044",
+"name": "Infios",
+"kind": "회사",
+"segment": "2",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G05-050",
+"name": "KEMARO INC.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G04-006",
+"name": "Mountain Leverage",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G06-004",
+"name": "NPSG Global",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G06-009",
+"name": "Numina Group Inc.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G04-018",
+"name": "Powercast Corporation",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G06-019",
+"name": "Pyramid",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G06-021",
+"name": "RF-SMART",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G06-023",
+"name": "Robust.AI",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G04-030",
+"name": "Sitma USA, Inc.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G04-028",
+"name": "SKILD AI",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G06-031",
+"name": "Slip Robotics",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G04-036",
+"name": "Synergy Logistics",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G06-033",
+"name": "Tennant Company",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G04-048",
+"name": "Trew",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G04-052",
+"name": "Ulti Robotics",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G04-051",
+"name": "US POWER SOLUTION INDUSTRIES INC",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G06-036",
+"name": "Uvionix",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G05-006",
+"name": "Advance Storage Products",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G05-004",
+"name": "AR Racking Inc.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G05-005",
+"name": "ARC by ChargeItSpot",
+"kind": "회사",
+"segment": "4",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G03-030",
+"name": "Auric Wisdom Industries LLC",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G05-015",
+"name": "Automha Americas",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G03-031",
+"name": "Ballymore Safety Products",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G05-016",
+"name": "BHD Storage Solutions-USA",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G05-018",
+"name": "BITO Storage Solutions US, Inc.",
+"kind": "회사",
+"segment": "2",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G05-020",
+"name": "Blue Giant Equipment Corporation",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G03-036",
+"name": "Chengdu Hikove Intelligent Equipment Co., Ltd.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G03-040",
+"name": "DAMBACH Lagersysteme GmbH & Co. KG",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G03-045",
+"name": "Exol",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G03-047",
+"name": "ForwardPass",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G03-048",
+"name": "Frazier",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G03-049",
+"name": "Godrej and Boyce Manufacturing Company Limited",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G05-043",
+"name": "Hanel Storage Systems",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G03-055",
+"name": "Intelligent Dispensing Solutions (IDS)",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G05-045",
+"name": "Interflo",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G03-056",
+"name": "Intertex North America",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G03-057",
+"name": "KEITH Manufacturing Co.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G03-058",
+"name": "KINGMORE RACKING VIET NAM CO., LTD",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G05-056",
+"name": "Logiqs B.V.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G05-053",
+"name": "LTW Intralogistics Inc.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G04-004",
+"name": "Metalprogetti S.p.A.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G05-057",
+"name": "MIAS Inc.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G06-002",
+"name": "Movu Robotics",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G06-003",
+"name": "NEDCON USA LLC",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G04-009",
+"name": "NewCold Metal Construction LLC",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G06-008",
+"name": "Nucor Warehouse Systems",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G06-007",
+"name": "NuMove Robotics & Vision",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G04-012",
+"name": "ONO North America",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G04-015",
+"name": "Pesmel North America LLC",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G06-012",
+"name": "PINAXIS, LLC",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G06-016",
+"name": "Planiform",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G06-013",
+"name": "PLASGAD USA LLC",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G06-020",
+"name": "REB Storage Systems International",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G06-024",
+"name": "Roller Die + Forming",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G04-042",
+"name": "Temesist Endüstriyel Depo Ve Raf Sist. San. Dis Tic. A.S.,",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G04-040",
+"name": "TXR ROBOTICS",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G06-035",
+"name": "United Material Handling",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G06-039",
+"name": "Vidir Solutions",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G06-040",
+"name": "Webb-Stiles Company",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G04-056",
+"name": "WireCrafters, LLC",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G04-057",
+"name": "Witron Integrated Logistics",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G05-009",
+"name": "AmbaFlex Inc.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G03-023",
+"name": "ARI-HETRA",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G05-028",
+"name": "Conveline Systems Pvt Ltd",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G03-043",
+"name": "Enerpac",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G03-050",
+"name": "HAMACO Industries Corporation",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G04-010",
+"name": "OCS IntelliTrak, Inc.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G06-025",
+"name": "Ryson International, Inc.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G04-044",
+"name": "TiMOTION USA, Inc.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G04-054",
+"name": "Valley Craft",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G03-060",
+"name": "LAPP USA Inc.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G04-008",
+"name": "NORD DRIVESYSTEMS",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G04-013",
+"name": "Optibelt",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G06-041",
+"name": "Wildeck, Inc.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G05-014",
+"name": "Apex Mobile Power",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G05-023",
+"name": "Bretford Manufacturing",
+"kind": "회사",
+"segment": "4",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G03-033",
+"name": "Bulldog Battery Corporation",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G03-039",
+"name": "Crown Battery Manufacturing Company",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G03-041",
+"name": "East Penn Manufacturing Co., Inc.",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G05-037",
+"name": "Flux Power",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G05-034",
+"name": "FSIP Electronics",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G03-046",
+"name": "FUTURE SOLUTIONS",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G03-051",
+"name": "Hangzhou Aodi Electronic Control Co. Ltd.",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G05-046",
+"name": "Inventus Power",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G05-055",
+"name": "Lester Electrical",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G04-001",
+"name": "Lithium Storage Co., Ltd.",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G04-002",
+"name": "Lithium Werks",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G05-058",
+"name": "MICROLIFT INC",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G06-001",
+"name": "Micropower Group",
+"kind": "회사",
+"segment": "4",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G06-006",
+"name": "Newcastle Systems",
+"kind": "회사",
+"segment": "4",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G04-014",
+"name": "PHD Energy Group Corp",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G06-015",
+"name": "Philadelphia Scientific LLC",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G06-017",
+"name": "Plug Power Inc.",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G04-017",
+"name": "PosiCharge",
+"kind": "회사",
+"segment": "4",
+"verdict": "범위 밖"
+},
+{
+"gid": "G04-021",
+"name": "Quick Cable Corporation",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G04-026",
+"name": "Rose Batteries",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G04-022",
+"name": "RRC power solutions Inc.",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G06-026",
+"name": "S.P.E. Elettronica Industriale",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G04-029",
+"name": "ST Charger",
+"kind": "회사",
+"segment": "4",
+"verdict": "확인 불가"
+},
+{
+"gid": "G04-034",
+"name": "Stryten Energy",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G04-035",
+"name": "Sunlight Batteries USA",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G04-041",
+"name": "Tecate Group",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G04-049",
+"name": "TruTech Servo Motors & Systems",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G06-032",
+"name": "TVH Parts Co.",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G04-050",
+"name": "U.S. Battery Mfg. Co.",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G06-034",
+"name": "UgoWork",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G04-055",
+"name": "WEIHAI TL POWER CO., LTD",
+"kind": "회사",
+"segment": "4",
+"verdict": "확인 불가"
+},
+{
+"gid": "G01-014",
+"name": "Ace/Avant Concrete Construction",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G01-015",
+"name": "Advanced Intralogistics",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G01-016",
+"name": "Alba Manufacturing Incorporated",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G01-017",
+"name": "Amer Electric Motion, Inc.",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G01-021",
+"name": "Ati Motors",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G01-027",
+"name": "Bolzoni Inc.",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G01-028",
+"name": "CASSIOLI Srl",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G01-030",
+"name": "Cimcorp USA, Inc.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G01-031",
+"name": "Cleanfix Robotics",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G01-032",
+"name": "CoGri USA Inc.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G01-034",
+"name": "Cornerstone Specialty Wood Products, LLC",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G01-035",
+"name": "Cowintech Co., Ltd",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G01-043",
+"name": "Encoder Products Company",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G01-040",
+"name": "EQSolutions",
+"kind": "회사",
+"segment": "2",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G01-048",
+"name": "Euroimpianti S.p.A.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G01-049",
+"name": "Exponential Power",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G01-050",
+"name": "Ferag America Inc.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G01-053",
+"name": "Foth",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G01-055",
+"name": "Green Valley Manufacturing",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G01-060",
+"name": "Hubtex North America Inc.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G02-001",
+"name": "Hyundai Movex",
+"kind": "회사",
+"segment": "2",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G02-007",
+"name": "JBT Automated Systems, a JBT Marel Company",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G02-013",
+"name": "Kolektor Mobility",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G02-011",
+"name": "KUKA Robotics Corporation",
+"kind": "회사",
+"segment": "2",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G02-018",
+"name": "Libiao Robotics",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G02-021",
+"name": "Lopos",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G02-023",
+"name": "MiloX Robotics",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G02-024",
+"name": "Multiway Robotics America Inc.",
+"kind": "회사",
+"segment": "2",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G02-027",
+"name": "Noblelift North America",
+"kind": "회사",
+"segment": "2",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G02-032",
+"name": "Oceaneering Mobile Robotics",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G02-030",
+"name": "OMNIA WHEEL",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G02-034",
+"name": "P&H Casters",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G02-037",
+"name": "PowerWave Co.,Ltd.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G02-039",
+"name": "Qingdao Desiree Intelligent Equipment Co., Ltd.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G02-043",
+"name": "Rbot9",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G02-045",
+"name": "Riibotics",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G02-047",
+"name": "Rugged Science LLC",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G02-042",
+"name": "RWM Casters",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G02-053",
+"name": "Seyond",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G02-054",
+"name": "ShieldMark Inc. - Mighty Line Floor Tape",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G02-056",
+"name": "Slamcore",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G02-057",
+"name": "Smart Wasp USA",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G02-049",
+"name": "SPG Industrial",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G02-060",
+"name": "Stoecklin Logistics, Inc.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G02-051",
+"name": "STONKAM CO., LTD.",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G03-003",
+"name": "TECHNOSOFT SA",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G03-004",
+"name": "THIRA ROBOTICS",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G03-007",
+"name": "TractEasy",
+"kind": "회사",
+"segment": "2",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G03-008",
+"name": "Tryon Solutions, Inc.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G03-011",
+"name": "Vahle Inc.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G03-014",
+"name": "XCOM RAN by Globalstar",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G03-017",
+"name": "ZenaTech, Inc.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G01-019",
+"name": "ArcBest",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G01-023",
+"name": "Bar Code Integrators, Inc.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G01-039",
+"name": "Destro AI",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G02-020",
+"name": "LivePoint Smart Facilities",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G02-026",
+"name": "Ningbo Staxx Material Handling Equipment Co. Ltd.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G03-012",
+"name": "Welser Profile North America",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G03-013",
+"name": "Winmate Inc.",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G03-019",
+"name": "Zikoo Robotics",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G03-016",
+"name": "ZIMARK",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G01-020",
+"name": "AsReader",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G01-025",
+"name": "Belden Inc.",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G01-026",
+"name": "Blaxtair Inc.",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G01-033",
+"name": "Concentric, LLC",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G01-059",
+"name": "Haply Robotics",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G01-056",
+"name": "HP SitePrint",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G02-004",
+"name": "Idaka America, Inc.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G02-006",
+"name": "Integrated Systems Design (ISD)",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G02-008",
+"name": "Jacobi Robotics",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G02-012",
+"name": "Karcher North America",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G02-015",
+"name": "LOGISTEED Solutions America, Ltd.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G02-016",
+"name": "LUCID Vision Labs, Inc.",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G02-025",
+"name": "NILKAMAL LIMITED",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G02-033",
+"name": "Onward Robotics",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G02-046",
+"name": "Robopac USA",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G02-055",
+"name": "SilMan Industries",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G02-050",
+"name": "STEER Tech",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G03-001",
+"name": "StreamTech Engineering",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G03-002",
+"name": "Systems In Motion",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G03-009",
+"name": "VCO Systems",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G01-012",
+"name": "4Sight Connect",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G01-018",
+"name": "Applied Wireless IDentifications Group (AWID) Inc.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G01-022",
+"name": "Atlanta Pallet Rack",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G01-024",
+"name": "Beijing Tegene Robots Co., Ltd.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G01-029",
+"name": "Carine, Inc.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G01-038",
+"name": "DAMBACH Lagersysteme Inc.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G03-020",
+"name": "ecos systems Inc.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G01-045",
+"name": "Engineered Products",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G01-047",
+"name": "Eurofork S.p.A.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G01-052",
+"name": "Forming USA",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G01-054",
+"name": "Frazier Industrial Company",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G01-057",
+"name": "Hammerhead Warehouse Systems",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G02-002",
+"name": "IDEM Safety Switches USA",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G02-003",
+"name": "INDUSTRIAS MONTILLA",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G02-005",
+"name": "Instant Systems USA",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G02-009",
+"name": "KASTO INC.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G02-010",
+"name": "KEITH Mfg. Co.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G02-017",
+"name": "Lenze Americas",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G02-022",
+"name": "Mekins Industries Private Limited",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G02-028",
+"name": "Nova Steel",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G02-029",
+"name": "OMCO Roll Forming Corp.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G02-031",
+"name": "ONOMATIC",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G02-035",
+"name": "PM Forming srl",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G02-038",
+"name": "Pteris Global (USA) Inc.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G02-040",
+"name": "QuickFreeze",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G02-041",
+"name": "RAX Industries Inc.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G02-044",
+"name": "Real Time Networks Inc.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G02-058",
+"name": "Speedrack Products Group, Ltd.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G03-006",
+"name": "Toppy America",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G03-015",
+"name": "ZELL System, Inc",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G03-018",
+"name": "Ziglift Material Handling",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G01-037",
+"name": "Custom Industrial Products",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G01-058",
+"name": "Handling Systems International Inc.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G02-019",
+"name": "Liftpoint by Mohawk Lifts",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G02-048",
+"name": "SAMCO Industries Corp.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G01-013",
+"name": "93Energy",
+"kind": "회사",
+"segment": "4",
+"verdict": "범위 밖"
+},
+{
+"gid": "G01-036",
+"name": "Crown Battery Manufacturing Company, Inc.",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G01-042",
+"name": "Electrovaya",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G01-044",
+"name": "Enertech International, Inc",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G01-046",
+"name": "Ethium by EControls",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G01-041",
+"name": "EVE Energy North America",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G01-051",
+"name": "First America",
+"kind": "회사",
+"segment": "4",
+"verdict": "범위 밖"
+},
+{
+"gid": "G02-014",
+"name": "LEOCH® Battery Corporation",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G02-036",
+"name": "PowRparts.com",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G02-052",
+"name": "Schaltbau North America",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G02-059",
+"name": "Stanbury Electrical Engineering LLC",
+"kind": "회사",
+"segment": "4",
+"verdict": "범위 밖"
+},
+{
+"gid": "G03-005",
+"name": "TelcoMotion",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G03-010",
+"name": "VEBAR USA, LLC",
+"kind": "회사",
+"segment": "4",
+"verdict": "범위 밖"
+},
+{
+"gid": "G01-008",
+"name": "Artisteril Robotics S.A.",
+"kind": "회사",
+"segment": "0",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-006",
+"name": "Innok Flottenmanager",
+"kind": "제품",
+"segment": "4",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G01-009",
+"name": "NEOintralogistics GmbH",
+"kind": "회사",
+"segment": "0",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-004",
+"name": "AMR-Plattform (Movitrans)",
+"kind": "제품",
+"segment": "4",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-005",
+"name": "Filics Unit",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-008",
+"name": "Melkus G130 3.0",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-007",
+"name": "Melkus BLS4060 Rack Stacker",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G01-010",
+"name": "Expresso Deutschland GmbH & Co. KG",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G20-009",
+"name": "Automatic Truck Loader (ATL)",
+"kind": "제품",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-010",
+"name": "Node.OS",
+"kind": "제품",
+"segment": "4",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-011",
+"name": "ADAR-Sensor",
+"kind": "제품",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G20-003",
+"name": "TWISERION",
+"kind": "제품",
+"segment": "4",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G06-047",
+"name": "Agile Robots",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G06-043",
+"name": "HEBI Robotics",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G06-050",
+"name": "Servus",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G06-048",
+"name": "Labfly",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G06-049",
+"name": "Morpheus Logistik",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G01-001",
+"name": "Automate-X",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G01-002",
+"name": "EP EQUIPMENT AUSTRALIA",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G01-003",
+"name": "MIMA Forklift Australia",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G01-004",
+"name": "Production Reality Group",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G01-005",
+"name": "DOOG INTERNATIONAL",
+"kind": "회사",
+"segment": "2",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G01-006",
+"name": "Kole Robots",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-001",
+"name": "EZGO AMR pallet truck",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-002",
+"name": "ROCKETSOLUTION eXperience 2",
+"kind": "제품",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G01-007",
+"name": "Storojet",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G06-044",
+"name": "MHP Management- und IT-Beratung GmbH",
+"kind": "회사",
+"segment": "4",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G06-046",
+"name": "dpm Daum + Partner Maschinenbau GmbH",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G06-045",
+"name": "WAITKUS",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G01-011",
+"name": "Elvio Robotics",
+"kind": "회사",
+"segment": "4",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G09-050",
+"name": "CSSC 云南昆船智能装备有限公司",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G10-023",
+"name": "HANGCHA",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G12-048",
+"name": "今天国际",
+"kind": "회사",
+"segment": "0",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G12-027",
+"name": "iRAYPLE 华睿科技",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G09-049",
+"name": "CSG 华晓",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G10-009",
+"name": "EP 中力",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G12-055",
+"name": "北京特种机械研究所",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G10-011",
+"name": "FAIRYLAND 法睿兰达",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G11-019",
+"name": "MEGVII 旷视",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G10-028",
+"name": "HITO ROBOTIC SYSTEM",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G10-033",
+"name": "HUAWEI",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G10-025",
+"name": "HELI 合力",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G11-006",
+"name": "LGIM 临工智科",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G10-027",
+"name": "HINSON 兴颂机器人",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G10-058",
+"name": "Kinco 步科",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G13-039",
+"name": "泰坦智能",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-006",
+"name": "壹悟 YI WU",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-038",
+"name": "沃美诺 WO MEI NUO",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G10-024",
+"name": "HANKE 汉科",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G10-042",
+"name": "JATEN 嘉腾",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G13-034",
+"name": "杰美康机电 JMC",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G10-044",
+"name": "JDL 京东物流",
+"kind": "회사",
+"segment": "0",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G12-046",
+"name": "井源机电",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G11-015",
+"name": "MAKIKAWA",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G09-055",
+"name": "D-COW 木牛流马",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G14-009",
+"name": "镭神智能",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G13-008",
+"name": "天工院 TRICM",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G11-049",
+"name": "SUNLI 顺力智能物流",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G09-034",
+"name": "Aotto",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G10-039",
+"name": "INUCHIP 银牛",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G10-041",
+"name": "J-ELEPHANT 捷象灵越",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G11-010",
+"name": "LITRA",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-029",
+"name": "智拓科技 ZHITUO",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G12-030",
+"name": "rexroth A Bosch Company",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G13-035",
+"name": "欣奕华 SINEVA",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G11-047",
+"name": "SLEC 锂平能源",
+"kind": "회사",
+"segment": "4",
+"verdict": "확인 불가"
+},
+{
+"gid": "G11-050",
+"name": "SUNNY BÄR 舜宇贝尔",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-027",
+"name": "日博機電",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G12-022",
+"name": "ZTX 众泰兴",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G11-017",
+"name": "MANDA 曼大智能",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G10-056",
+"name": "KUNG FU ROBOTICS",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G12-004",
+"name": "TriPow 同普电力",
+"kind": "회사",
+"segment": "4",
+"verdict": "확인 불가"
+},
+{
+"gid": "G12-021",
+"name": "ZTE 中兴",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G11-001",
+"name": "LANXIN ROBOTICS",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G11-028",
+"name": "Nidec 尼得科",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G11-037",
+"name": "RoboTek 中强光智能",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-057",
+"name": "轩田科技 SHARETEK",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G13-012",
+"name": "安歌科技 Enotek",
+"kind": "회사",
+"segment": "0",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G13-053",
+"name": "英博特智能",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G09-057",
+"name": "DENSITY ROBOTICS 扒拔",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G09-020",
+"name": "ADY POWER 安德普",
+"kind": "회사",
+"segment": "4",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G12-003",
+"name": "Toyou 予柚",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-055",
+"name": "衡开智能 HENGKAI INTELLIGENT",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G09-023",
+"name": "AI-LINK",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G13-040",
+"name": "湘聚实业 SUNET INDUSTRY",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G10-032",
+"name": "HUAHENG",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G11-054",
+"name": "SYNEXENS 矽印科技",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G09-030",
+"name": "AiTEN 海豚之星",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G12-024",
+"name": "cascade",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G10-012",
+"name": "FAR 非凡",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G10-037",
+"name": "IDENCODER 艾迪科电子",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-004",
+"name": "图漾科技 PERCIPIO.XYZ",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G10-020",
+"name": "Greenway 博力威",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G12-041",
+"name": "中棋电子 SEIKI",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G12-018",
+"name": "ZEKO",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G12-005",
+"name": "VAHLE",
+"kind": "회사",
+"segment": "4",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G12-056",
+"name": "北京计算机技术及应用研究所",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G14-013",
+"name": "领域科技 LEAD-WIN",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G09-022",
+"name": "AGV 艾吉威",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G13-047",
+"name": "科奥信",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G12-006",
+"name": "VEICHI 伟创电气",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G09-056",
+"name": "DAMON 德马",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G11-005",
+"name": "LESUS 利耀科技",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G12-001",
+"name": "TechSum",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G11-020",
+"name": "METOAK 元橡",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G11-023",
+"name": "MiMA 米玛",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G09-048",
+"name": "CRRI",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G09-036",
+"name": "BEFANBY",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G10-002",
+"name": "DÜRR",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G10-034",
+"name": "HUAZH 拆零拣选专家",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G11-027",
+"name": "NOBLELIFT 诺力",
+"kind": "회사",
+"segment": "2",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G10-030",
+"name": "HRG 哈工库讯",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G12-025",
+"name": "casun 佳顺智能",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G10-050",
+"name": "KC 科聪",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G13-022",
+"name": "弗迪电池 FinDreams Battery",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G11-021",
+"name": "MOONS'",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G09-042",
+"name": "CASCOO",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G11-003",
+"name": "LEADINX 凌顶",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G12-050",
+"name": "允仁传动 Yunren Geared Motor",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G11-033",
+"name": "PLANET 行星",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G09-041",
+"name": "CACTI",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G12-014",
+"name": "YANLING 研凌",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G12-002",
+"name": "Tidecol 太可机器人",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G14-016",
+"name": "鹏翔汽车 PX AUTOMOBILE",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G12-037",
+"name": "三菱综合材料管理(上海)",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G11-036",
+"name": "RIDING 日鼎",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-019",
+"name": "嵌入式机器人",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G12-033",
+"name": "wayzim",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G09-046",
+"name": "CIZON 驰众机器人",
+"kind": "회사",
+"segment": "2",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G10-003",
+"name": "EED TRANSMISSION",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G09-040",
+"name": "Bytorent",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G09-054",
+"name": "Concise",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G10-046",
+"name": "JONHON",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G12-032",
+"name": "unicorecomm 和芯星通",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G13-007",
+"name": "大森塑胶 DASEN PLASTIC",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G13-037",
+"name": "汇博机器人 HUIBO ROBOTICS",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G12-013",
+"name": "Xnergy 星能新能源",
+"kind": "회사",
+"segment": "4",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G13-059",
+"name": "运控电子 YUNKONG ELECTRONIC",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G14-010",
+"name": "阿普奇 APQ",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G12-010",
+"name": "Vecow 超恩股份",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G11-042",
+"name": "SEAVO 缇卓科技",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G11-038",
+"name": "SAFETY-AT 赛福德",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G12-042",
+"name": "中科微行 WISHINGROBOT",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G12-039",
+"name": "东风21",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-041",
+"name": "爱格威",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G10-018",
+"name": "GRSOFTER",
+"kind": "회사",
+"segment": "4",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-046",
+"name": "神州数码 Digital China",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G10-015",
+"name": "G-TEK",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G12-028",
+"name": "kudan",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G12-054",
+"name": "勤诺智能 KingNuo IntelliCom",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-058",
+"name": "达明机器人",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G09-058",
+"name": "DM 芯源微",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G10-059",
+"name": "Kübler",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G11-058",
+"name": "TUNGRAY 同日",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-013",
+"name": "安谋科技 arm China",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G09-024",
+"name": "AIOPOWER",
+"kind": "회사",
+"segment": "4",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-054",
+"name": "蓝海光电",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G12-040",
+"name": "中微普业 AUMIWALKER",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G09-035",
+"name": "Astroime 航天智造",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G11-034",
+"name": "POWERAMP",
+"kind": "회사",
+"segment": "4",
+"verdict": "확인 불가"
+},
+{
+"gid": "G10-001",
+"name": "Direct Drive Tech",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-015",
+"name": "宝胜智能 BAOSHENG INTELLIGENT",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G11-053",
+"name": "SURGE POWER",
+"kind": "회사",
+"segment": "4",
+"verdict": "확인 불가"
+},
+{
+"gid": "G12-038",
+"name": "上汽安吉物流 SAIC AnJi Logistics",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G09-060",
+"name": "DPD 傅普达",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-056",
+"name": "誉林轮业 YU LIN WHEEL",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G09-029",
+"name": "AZURENGINE",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G11-057",
+"name": "Skywave 天波",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-016",
+"name": "富锐光学 FREE OPTICS",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G11-002",
+"name": "LEAD 先导",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G12-036",
+"name": "万集科技 WANJI",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G12-007",
+"name": "VLINK PLUS 威联加",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G13-044",
+"name": "睿芯行 RUIXINXING",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-026",
+"name": "慧合科技 HC ROBOTICS",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G10-049",
+"name": "JWIPC 智微智能",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G14-014",
+"name": "风得控 WINDCON",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G12-020",
+"name": "ZIKOO 智库智能",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G12-053",
+"name": "劢微机器人 Multiway Robotics",
+"kind": "회사",
+"segment": "2",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G11-014",
+"name": "LuminWave 洛微",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G11-004",
+"name": "LEADOR 立得空间",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G09-027",
+"name": "ARATEK 亚略特",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G13-011",
+"name": "奥驱 工业车辆电驱动系统",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G11-039",
+"name": "SAIYA 赛亚",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-002",
+"name": "和利时电机 HOLLYSYS ELECTRIC",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G12-017",
+"name": "ZD 中大力德",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G12-051",
+"name": "凌鸟智能 Linbir",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G09-037",
+"name": "BUREAU VERITAS",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G10-026",
+"name": "HERDAR 禾达智能",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G12-045",
+"name": "云彰智能",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G10-004",
+"name": "EFORK 宇锋智能",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G13-023",
+"name": "弘德智信",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G10-029",
+"name": "HKT Robot 恒科通机器人",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G12-057",
+"name": "华丰史密斯互连",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G10-031",
+"name": "HUACHENG",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G11-052",
+"name": "SUPO 向荣动力",
+"kind": "회사",
+"segment": "4",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-005",
+"name": "墨影科技 MOYING ROBOTICS",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G11-013",
+"name": "LONYU 天津·朗誉",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G14-003",
+"name": "里工 LI-Gong",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G13-021",
+"name": "广角电器",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-028",
+"name": "智千 smart",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G13-018",
+"name": "山速 SUNSPEED",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G10-051",
+"name": "KELi 科力",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-036",
+"name": "比亚迪叉车 BYD",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G13-051",
+"name": "航天思尔特",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-003",
+"name": "国辰机器人 GUOCHEN ROBOT",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G10-045",
+"name": "JHCTECH 集和诚",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G13-031",
+"name": "曼普拉斯 MEMSPlus",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G09-028",
+"name": "AYAN 艾研",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G10-019",
+"name": "Goode",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-017",
+"name": "导迹智行",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G10-055",
+"name": "KOFON",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G11-056",
+"name": "SinoFEN 浙江华叉",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G10-036",
+"name": "HiCTRL 汇控",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G12-011",
+"name": "WORLD 沃德检测",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-009",
+"name": "天河电子 GALAXY ELECTRONIC",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G12-034",
+"name": "xilin 西林",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G13-042",
+"name": "理工精密 PMECH",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G12-026",
+"name": "hazardtex",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G09-045",
+"name": "CIMC TIANDA 中集天达",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G14-006",
+"name": "金鹰科技Ex",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-033",
+"name": "机械九院",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G11-016",
+"name": "MALUS ROBOT",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G12-043",
+"name": "中鼎集成",
+"kind": "회사",
+"segment": "0",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G12-044",
+"name": "丹巴赫 DANBACH",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G09-059",
+"name": "DMKE 德马克电机",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G09-043",
+"name": "CHIAPHUA COMPONENTS 捷和电机",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-050",
+"name": "航发机器人",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G11-022",
+"name": "MRDVS",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G12-008",
+"name": "VMMORE 微秒控制",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G09-039",
+"name": "BlueSword 兰剑智能",
+"kind": "회사",
+"segment": "0",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G11-031",
+"name": "PANAWINCN",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G10-007",
+"name": "EIT 恒邦新创",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G12-012",
+"name": "XIZI iParking 西子智能",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G11-030",
+"name": "OSIGHT 傲视智绘",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G11-008",
+"name": "LINKHOU 灵猴机器人",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G09-052",
+"name": "Canaan 123Robot",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G09-031",
+"name": "Altra Motion",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G12-031",
+"name": "robosense",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G09-051",
+"name": "CSTIPC 康士达科技",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G13-030",
+"name": "智铧科技 ZHIHUA TECH",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G12-023",
+"name": "Zowell",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G11-055",
+"name": "SYNTRONIC",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G11-024",
+"name": "MyControl",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G10-021",
+"name": "Grenergy 彭力能科技",
+"kind": "회사",
+"segment": "4",
+"verdict": "확인 불가"
+},
+{
+"gid": "G11-051",
+"name": "SUPEREC 萨牌电器",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G09-025",
+"name": "ALLSPARK",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G14-004",
+"name": "金源环宇 JINYUANHUANYU",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G11-012",
+"name": "LNTECH",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G09-053",
+"name": "CoTEK 科钛",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G11-048",
+"name": "SUNCARVE 三凯传动",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-043",
+"name": "瑞特回转支承",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G10-048",
+"name": "JUNION",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G10-054",
+"name": "KOCEL 共享",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G10-013",
+"name": "FASTBOT",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-048",
+"name": "联核科技 LIANHE TECH",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G10-006",
+"name": "EHIGHER",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G09-047",
+"name": "CJKB",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G14-005",
+"name": "金陵智造研究院",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G09-033",
+"name": "AnQuny 安坤力智能",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G12-035",
+"name": "万仑集团 WANLUN GROUP",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G14-007",
+"name": "链昇科技 LINKINSENSE",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G11-011",
+"name": "LIVOX",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G14-011",
+"name": "阿路比科技 alubi",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G11-035",
+"name": "REBOT 瑞博特叉车",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G09-032",
+"name": "Ampace",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G10-043",
+"name": "JCSE",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G09-021",
+"name": "AEGIS X",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G11-018",
+"name": "MASONRY INTELLIGENT",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G12-015",
+"name": "YOJU 优久",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-014",
+"name": "宏电 Hongdian",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G12-059",
+"name": "卫特机器人 WEITE ROBOT",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G11-025",
+"name": "NEWSTART 纽氏达特",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G10-008",
+"name": "ENSIN 稳信",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G11-041",
+"name": "SANFBOT 三丰机器人",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G14-015",
+"name": "鲁浦能源",
+"kind": "회사",
+"segment": "4",
+"verdict": "확인 불가"
+},
+{
+"gid": "G12-052",
+"name": "力爱科技 LIAO",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-052",
+"name": "航天星航",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G11-043",
+"name": "SENFOTO 未感科技",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G14-008",
+"name": "镭眸 LEIMOU",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-045",
+"name": "知运 ZYUN",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G10-010",
+"name": "ESP 意普",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G10-040",
+"name": "InnoFusion",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G14-001",
+"name": "道克科技 DOUCH POWER",
+"kind": "회사",
+"segment": "4",
+"verdict": "확인 불가"
+},
+{
+"gid": "G11-029",
+"name": "OLEI 欧镭激光",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G12-029",
+"name": "lierda 利尔达科技集团",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-025",
+"name": "思益达 INVIDA",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G10-035",
+"name": "Hcrobot 恒昌",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G10-005",
+"name": "EGO-CORP 意构智能",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G10-047",
+"name": "JUNGHEINRICH 永恒力",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G12-047",
+"name": "亿嘉和 YIJIAHE",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G10-053",
+"name": "KINGOR",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G10-014",
+"name": "Fancy Creativity 佳创博为",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G12-049",
+"name": "众驰自动化",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-049",
+"name": "聚云新能源 Clouds Power",
+"kind": "회사",
+"segment": "4",
+"verdict": "확인 불가"
+},
+{
+"gid": "G12-009",
+"name": "VWFAW EDL",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-024",
+"name": "思博 sakan",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G11-040",
+"name": "SAKADY",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G12-016",
+"name": "YUNLY 云力",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G10-052",
+"name": "KEYA ELECTRON",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G11-026",
+"name": "NGT 尼佳特 NIGAT",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G11-032",
+"name": "PIESIA",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G09-026",
+"name": "ANGSTRONG 安思疆科技",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G12-019",
+"name": "ZHUO LAN 卓蓝",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G14-012",
+"name": "雷赛智能 Leadshine",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G10-022",
+"name": "HAN'S ROBOT 大族机器人",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G10-017",
+"name": "GEODOM 极点",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-020",
+"name": "帧仓 止于智善",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G11-009",
+"name": "LINKOM",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G11-045",
+"name": "SIMANC",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G11-046",
+"name": "SLAMOPTO LIDAR",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G10-016",
+"name": "GEJU",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G14-002",
+"name": "酷马奇迹",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G11-007",
+"name": "LINDIN 凌鼎智能",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-001",
+"name": "合盛新能 HESHENG",
+"kind": "회사",
+"segment": "4",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-010",
+"name": "奥锐达 ORADAR",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G09-044",
+"name": "CHISAGE 中科新能源",
+"kind": "회사",
+"segment": "4",
+"verdict": "확인 불가"
+},
+{
+"gid": "G09-038",
+"name": "Befine 佰凡锂电",
+"kind": "회사",
+"segment": "4",
+"verdict": "확인 불가"
+},
+{
+"gid": "G13-032",
+"name": "有人物联网 usr.cn",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G12-058",
+"name": "华源电科",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G11-044",
+"name": "SENSING 森云智能",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G11-059",
+"name": "Talowe 眺望",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G10-057",
+"name": "KUNWEI 坤维科技",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G10-038",
+"name": "INNO LIGHT",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G06-054",
+"name": "HUAXIAO",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G06-056",
+"name": "Jaten Robotics",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G06-060",
+"name": "LGIM",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G07-007",
+"name": "iRAYPLE",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G06-055",
+"name": "Heli EFORK",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G06-052",
+"name": "EP Equipment",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G07-006",
+"name": "TUSKROBOTS",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G06-059",
+"name": "LEAD LOGISTICS",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G07-005",
+"name": "Smart Loop",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G06-057",
+"name": "LANXIN",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G07-004",
+"name": "SANFBOT",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G06-053",
+"name": "FAIRYLAND",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G06-058",
+"name": "LANYU",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G06-051",
+"name": "AiTEN",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G07-002",
+"name": "LOGIANT",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G07-001",
+"name": "LINDIN",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G07-003",
+"name": "Lanhai Robot",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G07-012",
+"name": "Hubei SANFBOT Co., Ltd.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G07-013",
+"name": "Ningbo Zhiqian Intelligent Engineering Co., Ltd.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G07-011",
+"name": "Hangzhou Xiaowu Intelligent Co., Ltd.",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G07-008",
+"name": "Beijing Mybull Robot Teachnology Co., Ltd.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G07-010",
+"name": "Hangzhou EED Transmission Equipment Co., Ltd.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G07-015",
+"name": "Qingdao Honest Electric Drive Equipment Co., Ltd.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G07-014",
+"name": "Percipio.XYZ",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G07-009",
+"name": "Foshan Fengdong Casters and Wheels Co., Ltd.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G20-039",
+"name": "XQE-122",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-038",
+"name": "VMR (3D vision-only guided mobile robot)",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-037",
+"name": "Dual-station counterbalanced forklift AGV",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-036",
+"name": "240/360/600-ton heavy-duty AGV, Chuangyu",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-012",
+"name": "300 tons of unmanned AGV",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-021",
+"name": "Mobile automatic receiving robot",
+"kind": "제품",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-030",
+"name": "Smart charging robot for cars",
+"kind": "제품",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G20-024",
+"name": "New high performance heavy load counterbalance AGV",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-032",
+"name": "Unmanned forklifts",
+"kind": "제품",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G20-013",
+"name": "Cage handling robot FR4800P",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-029",
+"name": "Six-direction shuttle",
+"kind": "제품",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-028",
+"name": "Single arm forklift",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-018",
+"name": "KH counterbalance unmanned forklift AGV (KH-E30)",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-020",
+"name": "Latent forking robot FR31201P",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-025",
+"name": "Outdoor omnidirectional heavy load mobile robot",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-015",
+"name": "Counterbalance logistics robot PS15-CB",
+"kind": "제품",
+"segment": "2",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G20-026",
+"name": "Pallet truck T16EA",
+"kind": "제품",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G20-014",
+"name": "Counterbalance fork type AMR FPE150",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-017",
+"name": "Intelligent case handling mobile robot",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-031",
+"name": "Stacking series D150 fork type AMR",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-022",
+"name": "Mobile charging robot",
+"kind": "제품",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G20-033",
+"name": "Wali heavy-load omnidirectional robot H3000",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-023",
+"name": "Narrow channel unmanned forklift",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-027",
+"name": "Side-oriented intelligent loading and unloading forklift",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-019",
+"name": "Latent AMRs C060 and C100",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-016",
+"name": "Heavy load AMR",
+"kind": "제품",
+"segment": "2",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G20-035",
+"name": "VMR-RCS, OmniHead",
+"kind": "제품",
+"segment": "4",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-034",
+"name": "FlyPick",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G07-016",
+"name": "HCGZ Intelligent",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G08-058",
+"name": "Schabmüller",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G08-015",
+"name": "AGLIOX",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G08-033",
+"name": "Haikang",
+"kind": "회사",
+"segment": "2",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G08-050",
+"name": "Muxing",
+"kind": "회사",
+"segment": "2",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G08-043",
+"name": "Lingniao",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G08-019",
+"name": "Bito Robotics",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G08-049",
+"name": "Mooe",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G08-023",
+"name": "Coevolution",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G08-042",
+"name": "Li Gong",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G08-025",
+"name": "Django",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G09-008",
+"name": "Yuxing",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G08-046",
+"name": "Mach-Mind AE CORP",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G08-044",
+"name": "Lingong intelligent",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G08-054",
+"name": "OX Pont",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G08-052",
+"name": "Navagraha",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G08-036",
+"name": "Jiateng",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G08-035",
+"name": "HiCTRL",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G08-021",
+"name": "Bozhong",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G09-002",
+"name": "Siwei",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G08-034",
+"name": "Haitong",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G08-038",
+"name": "Jingyuan",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G08-040",
+"name": "Kuaijie",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G08-041",
+"name": "Kunming Shipbuilding Equipment",
+"kind": "회사",
+"segment": "0",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G08-018",
+"name": "Beijing Material Handling Research Institute",
+"kind": "회사",
+"segment": "0",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G08-053",
+"name": "Nti Logis-tech",
+"kind": "회사",
+"segment": "0",
+"verdict": "확인 불가"
+},
+{
+"gid": "G09-009",
+"name": "Zhongding",
+"kind": "회사",
+"segment": "0",
+"verdict": "확인 불가"
+},
+{
+"gid": "G08-022",
+"name": "CIMC",
+"kind": "회사",
+"segment": "0",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G09-010",
+"name": "Zikoo",
+"kind": "회사",
+"segment": "0",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G08-055",
+"name": "Phoebus",
+"kind": "회사",
+"segment": "0",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G09-004",
+"name": "Vstrong",
+"kind": "회사",
+"segment": "0",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G08-031",
+"name": "Ginfon",
+"kind": "회사",
+"segment": "0",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G08-017",
+"name": "Automha",
+"kind": "회사",
+"segment": "0",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G08-027",
+"name": "FIVES",
+"kind": "회사",
+"segment": "0",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G08-032",
+"name": "HUAZHANG",
+"kind": "회사",
+"segment": "0",
+"verdict": "확인 불가"
+},
+{
+"gid": "G08-039",
+"name": "KENGIC",
+"kind": "회사",
+"segment": "0",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G08-051",
+"name": "NEW BEIYANG",
+"kind": "회사",
+"segment": "0",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G08-016",
+"name": "Anji Tech",
+"kind": "회사",
+"segment": "0",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G08-029",
+"name": "GANGYU",
+"kind": "회사",
+"segment": "0",
+"verdict": "확인 불가"
+},
+{
+"gid": "G08-028",
+"name": "Formosa Heavy Industry",
+"kind": "회사",
+"segment": "0",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G08-020",
+"name": "BlueSword",
+"kind": "회사",
+"segment": "0",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G08-056",
+"name": "Putian",
+"kind": "회사",
+"segment": "0",
+"verdict": "확인 불가"
+},
+{
+"gid": "G08-030",
+"name": "GaoKowl",
+"kind": "회사",
+"segment": "0",
+"verdict": "확인 불가"
+},
+{
+"gid": "G08-047",
+"name": "Megvii",
+"kind": "회사",
+"segment": "0",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G08-060",
+"name": "Shenyang Aircraft Industry Group Logistics Equipment",
+"kind": "회사",
+"segment": "0",
+"verdict": "확인 불가"
+},
+{
+"gid": "G09-006",
+"name": "Yayi",
+"kind": "회사",
+"segment": "0",
+"verdict": "확인 불가"
+},
+{
+"gid": "G08-048",
+"name": "Mongolian",
+"kind": "회사",
+"segment": "0",
+"verdict": "확인 불가"
+},
+{
+"gid": "G09-001",
+"name": "Shitong",
+"kind": "회사",
+"segment": "0",
+"verdict": "확인 불가"
+},
+{
+"gid": "G08-037",
+"name": "Jingxing",
+"kind": "회사",
+"segment": "0",
+"verdict": "확인 불가"
+},
+{
+"gid": "G09-007",
+"name": "Yinfei",
+"kind": "회사",
+"segment": "0",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G08-026",
+"name": "Enotek",
+"kind": "회사",
+"segment": "0",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G08-059",
+"name": "Shanghong",
+"kind": "회사",
+"segment": "0",
+"verdict": "확인 불가"
+},
+{
+"gid": "G09-003",
+"name": "TWSL",
+"kind": "회사",
+"segment": "0",
+"verdict": "확인 불가"
+},
+{
+"gid": "G08-057",
+"name": "Robotech",
+"kind": "회사",
+"segment": "0",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G08-045",
+"name": "Liuwei",
+"kind": "회사",
+"segment": "0",
+"verdict": "확인 불가"
+},
+{
+"gid": "G09-005",
+"name": "Wuhao",
+"kind": "회사",
+"segment": "0",
+"verdict": "확인 불가"
+},
+{
+"gid": "G08-024",
+"name": "Dinghu",
+"kind": "회사",
+"segment": "0",
+"verdict": "확인 불가"
+},
+{
+"gid": "G08-006",
+"name": "苏州坤厚自动化科技有限公司",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G07-022",
+"name": "上海音锋机器人股份有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G07-057",
+"name": "浙江德马科技股份有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G07-049",
+"name": "江苏六维智能物流装备股份有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G07-037",
+"name": "山东兰剑物流科技股份有限公司",
+"kind": "회사",
+"segment": "0",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G08-011",
+"name": "苏州金峰物流设备有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G07-031",
+"name": "合肥井松自动化科技有限公司",
+"kind": "회사",
+"segment": "0",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G07-044",
+"name": "杭州慧仓信息科技有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G07-035",
+"name": "太仓长臂猿机器人科技有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G07-034",
+"name": "天津京东深拓机器人科技有限公司",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G07-027",
+"name": "北京机械工业自动化研究所有限公司",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G07-056",
+"name": "浙江华睿科技有限公司",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G07-026",
+"name": "北京普罗格科技股份有限公司",
+"kind": "회사",
+"segment": "0",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G07-051",
+"name": "江苏小黄蜂智能科技有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G07-021",
+"name": "上海道仁输送机械有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G07-050",
+"name": "江苏力维智能滚筒有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G07-043",
+"name": "杭州康奋威科技股份有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G08-009",
+"name": "苏州牧星智能科技有限公司",
+"kind": "회사",
+"segment": "2",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G07-059",
+"name": "浙江立镖机器人有限公司",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G07-045",
+"name": "杭州迦智科技有限公司",
+"kind": "회사",
+"segment": "2",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G08-010",
+"name": "苏州艾吉威机器人有限公司",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G07-029",
+"name": "北京艾瑞思机器人技术有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G07-020",
+"name": "上海快仓智能科技有限公司",
+"kind": "회사",
+"segment": "2",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G07-028",
+"name": "北京极智嘉科技有限公司",
+"kind": "회사",
+"segment": "2",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G07-019",
+"name": "上海同毅自动化技术有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G07-054",
+"name": "浙江众导机器人科技有限公司",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G08-008",
+"name": "苏州斯锐奇机器人有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G07-048",
+"name": "横骏机器人科技（上海）有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G08-001",
+"name": "深圳市安德普电源科技有限公司",
+"kind": "회사",
+"segment": "4",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G07-047",
+"name": "桂林风得控科技有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G08-005",
+"name": "苏州博众机器人有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G07-039",
+"name": "康稳移动供电设备（上海）有限公司",
+"kind": "회사",
+"segment": "4",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G07-018",
+"name": "上海同普电力技术有限公司",
+"kind": "회사",
+"segment": "4",
+"verdict": "확인 불가"
+},
+{
+"gid": "G07-040",
+"name": "成都四威高科技产业园有限公司",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G07-053",
+"name": "河南埃尔森智能科技有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G07-058",
+"name": "浙江科钛机器人股份有限公司",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G08-002",
+"name": "深圳市镭神智能系统有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G07-030",
+"name": "北醒（北京）光子科技有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G07-017",
+"name": "上海仙知机器人科技有限公司",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G07-023",
+"name": "临沂临工智能信息科技有限公司",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G07-036",
+"name": "宁波舜宇贝尔自动化有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G07-046",
+"name": "柯尼科（厦门）智能科技有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G08-013",
+"name": "金石机器人常州股份有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G07-041",
+"name": "成都航发机器人有限公司",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G08-003",
+"name": "深圳怡丰机器人科技有限公司",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G07-033",
+"name": "合肥柯金自动化科技股份有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G07-025",
+"name": "凌鸟（苏州）智能系统有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G07-038",
+"name": "山西东杰智能物流装备股份有限公司",
+"kind": "회사",
+"segment": "0",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G07-042",
+"name": "易控自动化设备（昆山）有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G08-014",
+"name": "青岛海通机器人系统有限公司",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G07-024",
+"name": "佛山市兴颂机器人科技有限公司",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G07-060",
+"name": "深圳力子机器人有限公司",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G08-007",
+"name": "苏州快捷机器人有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G08-012",
+"name": "西林搬运设备河北有限公司",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G07-055",
+"name": "浙江华叉搬运设备有限公司",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G08-004",
+"name": "深圳步科电气有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G07-052",
+"name": "江苏福瑞士电池科技有限公司",
+"kind": "회사",
+"segment": "4",
+"verdict": "부품·소재"
+},
+{
+"gid": "G07-032",
+"name": "合肥搬易通科技发展有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G09-017",
+"name": "北京猎户星空科技有限公司",
+"kind": "회사",
+"segment": "2",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G09-015",
+"name": "上海飒智智能科技有限公司",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G09-018",
+"name": "杭州艾米机器人有限公司",
+"kind": "회사",
+"segment": "2",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G09-016",
+"name": "北京泰和鼎业医学技术有限公司",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G09-019",
+"name": "武汉库柏特科技有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G09-011",
+"name": "北京三维海容",
+"kind": "회사",
+"segment": "0",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G09-014",
+"name": "蓓安科仪",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G09-013",
+"name": "苏州沃伦韦尔",
+"kind": "회사",
+"segment": "2",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G09-012",
+"name": "奥地利舒密",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G14-017",
+"name": "大和(青岛)医疗科技",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G16-041",
+"name": "株式会社ホープラン東京",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G15-038",
+"name": "アイニックス株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G16-008",
+"name": "富士工業株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-049",
+"name": "株式会社明和eテック",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G15-052",
+"name": "ビー・エル・オートテック株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G16-058",
+"name": "第一実業株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G15-046",
+"name": "テクトレ株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-024",
+"name": "株式会社アフレル",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-004",
+"name": "鈴与商事株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-012",
+"name": "日研機器株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G15-053",
+"name": "フィブイントラロジスティクス株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G15-050",
+"name": "ハイウィン株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-034",
+"name": "株式会社ジェーイーエル",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G17-001",
+"name": "芳賀電機株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-011",
+"name": "建ロボテック株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-002",
+"name": "藤川伝導機株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G17-006",
+"name": "高津伝動精機株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-036",
+"name": "株式会社ステラリンク",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-051",
+"name": "株式会社横山商会",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-003",
+"name": "西川産業株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-038",
+"name": "株式会社ダルトン",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G15-048",
+"name": "ナガセテクノエンジニアリング株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G16-005",
+"name": "吉田テクノワークス株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G16-046",
+"name": "株式会社土佐電子",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G15-039",
+"name": "アルクトス精密株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G16-054",
+"name": "水戸工業株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-002",
+"name": "五洋商事株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-014",
+"name": "東朋テクノロジー株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-001",
+"name": "中立電機株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G16-033",
+"name": "株式会社システム技研",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G15-043",
+"name": "スターテクノ株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G15-059",
+"name": "三進金属工業株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-047",
+"name": "株式会社徳永製作所",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G16-017",
+"name": "株式会社F&Lソリューション",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-053",
+"name": "株式会社竜製作所",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-016",
+"name": "株式会社BRICS",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-022",
+"name": "株式会社SUPCON JAPAN",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G15-040",
+"name": "アルバック・クライオ株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G17-005",
+"name": "高丸工業株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-026",
+"name": "株式会社エム・エー・シーテクノロジー",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G16-009",
+"name": "山下機械株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-043",
+"name": "株式会社マーブル株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-035",
+"name": "株式会社ジャロック",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-048",
+"name": "株式会社日本アドシス",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G15-041",
+"name": "アローズエンジニアリング株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-059",
+"name": "芝浦機械株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G15-057",
+"name": "ヴイストン株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-015",
+"name": "東海岡谷機材株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-023",
+"name": "株式会社アイテック",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G15-051",
+"name": "ビーコア株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G16-044",
+"name": "株式会社ロジアスジャパン",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-045",
+"name": "株式会社ロボット応用ジャパン",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-018",
+"name": "株式会社FAMS",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G15-058",
+"name": "三栄電子株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G15-033",
+"name": "KYM機械商事株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G15-036",
+"name": "SHI合同会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-025",
+"name": "株式会社ウイスト",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G16-010",
+"name": "常盤産業株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G15-032",
+"name": "KUKA Japan株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G16-037",
+"name": "株式会社セキュリティデザイン",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-056",
+"name": "知能技術株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-019",
+"name": "株式会社JPC　JPC CO.,LTD.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G16-004",
+"name": "八洲産業株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-030",
+"name": "株式会社クマヒラ",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G15-045",
+"name": "ダブル技研株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-032",
+"name": "株式会社シィ・エィ・ティ",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G16-013",
+"name": "有限会社サン・テクニカル",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G16-042",
+"name": "株式会社マルエム商会",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G15-037",
+"name": "アイズロボ株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G15-055",
+"name": "プレミアエンジニアリング株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-028",
+"name": "株式会社オカムラ　物流システム事業本部",
+"kind": "회사",
+"segment": "2",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G15-042",
+"name": "オートストア システム株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G16-055",
+"name": "湊ハマ株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-020",
+"name": "株式会社MIRAI-LAB",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G15-035",
+"name": "Panorama Data Insights Ltd.",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G16-057",
+"name": "福島県 次世代産業課",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G15-034",
+"name": "Meet New Solution",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G16-039",
+"name": "株式会社デンソーウェーブ",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-006",
+"name": "大和鉄工株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G16-040",
+"name": "株式会社ナ・デックス",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-027",
+"name": "株式会社オカスギ",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G16-031",
+"name": "株式会社サーボアームサービス",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G15-049",
+"name": "ニイガタ機電株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G15-056",
+"name": "ホリゾン・ジャパン株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-003",
+"name": "信濃電材株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-007",
+"name": "大江電機株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G15-044",
+"name": "センコー商事株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-021",
+"name": "株式会社N＆K JAPAN",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-052",
+"name": "株式会社正興サービス＆エンジニアリング",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-050",
+"name": "株式会社松浦鉄工所",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G15-047",
+"name": "テックトレーディング株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G16-029",
+"name": "株式会社キビテク",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G15-054",
+"name": "フォースウェーブ・パートナーズ株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-005",
+"name": "現場と業務をつなぐフィジカルAIと自律搬送ロボットAMR",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-042",
+"name": "拡張・再構築・移動が可能な物流システム｜人手不足対策やDX推進に",
+"kind": "제품",
+"segment": "2",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G22-023",
+"name": "自律走行型搬送ロボット『me-Rabo（ミラボ）』",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-031",
+"name": "自律走行型搬送ロボット【SUNRISE-1200E-SRF】",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-046",
+"name": "AGVでもAMRでもない 無人搬送ロボット『SIGNAS』",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-034",
+"name": "自律走行搬送ロボットAMR『MiR（ミヤ）』",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-048",
+"name": "AMR(自律走行搬送口ボット)『iRAYPLE』",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-039",
+"name": "重量級AMR 自動搬送で2000kg以上もお任せください",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-035",
+"name": "台車搬送用AGV・AMR『AMI-Carry(アミキャリー)』",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-049",
+"name": "AMRで省力化貢献『KeiganALI　30kg可搬』",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-036",
+"name": "資材搬送ロボット｜不整地走破の足回りと自動追従走行で省人化",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-004",
+"name": "『PUDU T600』最大積載量600kgで運送効率向上",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-051",
+"name": "AMR搬送 自律走行搬送ロボット【※デモ機でお試し可能】",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-051",
+"name": "無人搬送ロボット『AGV』",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-044",
+"name": "400kg搬送対応・自動急速充電の低床リフト型AMR",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-049",
+"name": "次世代AMR GK400",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-024",
+"name": "フレキシブル次世代搬送ロボットSIGNAS (AGV/AMR)",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-046",
+"name": "板金インサートの誤挿入・向き間違いを防止｜内製ロボ＋カメラで解決",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G21-012",
+"name": "【共同開発パートナー募集】止まらないAMR現場を導入前から設計",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-026",
+"name": "メカナムロボット『TDAMNEW』　※動画あり",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-022",
+"name": "自律移動 搬送ロボット(AGV)『SIGNAS』：THK",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-020",
+"name": "スマート自動搬送ロボット　PuduBot2",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-040",
+"name": "高速パウチピッキングロボット『TPRシリーズ』",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-007",
+"name": "【400kg積載型AMR】最小幅1mの通路走行可24時間連続稼働",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-050",
+"name": "水平搬送ラック　アイシャトル",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-015",
+"name": "自動搬送ロボット『EMMA-Lシリーズ』",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-003",
+"name": "「ロボットテクノロジージャパン2026」出展のお知らせ",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-003",
+"name": "物流倉庫向けAGV・AMR｜入出庫・仕分け搬送を自動化",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-011",
+"name": "【全方向に移動可能・人追従】AGV ・メカナム搬送ロボット",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-052",
+"name": "AMR（自律走行型 協働搬送ロボット）",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-019",
+"name": "自律型搬送ロボット『TiTraG500』",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-009",
+"name": "【ロボット×人】協働するAMR「シリウス」で業務効率化＆省人化！",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-012",
+"name": "第四世代ＡＭＲ～自律走行搬送ロボット",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-021",
+"name": "自律搬送AMR＆AGVトータル導入ソリューション",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-035",
+"name": "自律走行搬送ロボット『iSONA』",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-006",
+"name": "磁石インサート成形の誤挿入ゼロ｜極性検知ロボット内製",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G20-050",
+"name": "AMR型搬送ロボット『ジェニアント』",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-008",
+"name": "【システム開発実績】製造トレサビリティ・自動搬送システム",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-029",
+"name": "倉庫内自動搬送ロボット『inViaロボット』",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-017",
+"name": "自動走行搬送用ロボット",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-032",
+"name": "自律走行型搬送ロボット・AGF【Gulf-MP15】",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-019",
+"name": "カメラ越しに自動操縦！「自律走行可能な搬送システム開発」",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-011",
+"name": "空中搬送ロボット【GOCOOL（ゴクー）】※最新実機画像初公開！",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-023",
+"name": "ピッキングロボット『FlexSwift』",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-047",
+"name": "AGVロボ導入メリット",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-025",
+"name": "マルチ誘導方式無人自動搬送ロボット『Σone100』",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-055",
+"name": "無人自動搬送ロボット『Σone100』【拡張SLAM機能搭載】",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-001",
+"name": "[マーケットレポート］ピースピッキングロボットの世界市場",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G22-014",
+"name": "自動搬送ロボット『EMMA-Kシリーズ』",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-013",
+"name": "統合管理型自動搬送ロボットプラットフォーム",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-015",
+"name": "【物流業界で活躍】AGVで無駄を減らし、人手不足を解消",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-045",
+"name": "搬送作業の省人化｜AGV・AMRで人員配置を最適化",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-010",
+"name": "【ロボットフェスタふくしま2025】出展企業紹介",
+"kind": "제품",
+"segment": "2",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G21-021",
+"name": "ニチエツ株式会社",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-002",
+"name": "物流ロボティクス製品が多数『国際物流総合展2021 出展情報』",
+"kind": "제품",
+"segment": "2",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G22-037",
+"name": "運搬ロボットDL用資料-SHI LLC",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-040",
+"name": "工場向け自律走行搬送ロボット『RPX-100』",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-022",
+"name": "ピッキングロボット『EVE』",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-009",
+"name": "空中搬送ロボット『ゴクー』※テレビ東京トレたまで放映されました！",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-054",
+"name": "IoT向け取組",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-017",
+"name": "【自動化・省力化・遠隔作業】先端マグネット式 重量物搬送ロボット",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G21-014",
+"name": "【手間の自動化による人件費削減に！】バラ積みピッキングロボット",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-002",
+"name": "「HAIPICK」倉庫の高密度保管とピッキングの作業効率を向上",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-048",
+"name": "業務用小型搬送ロボットトライアルサービスKACHAKA　PRO",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-042",
+"name": "24時間稼働×30kgワーク搬送×超高精度AMR『REX16』",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-044",
+"name": "搬送ロボット『LDシリーズ』　デモ機有",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-032",
+"name": "倉庫向け自律走行搬送ロボット『RPX-100』",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-045",
+"name": "AGV/AMRシステムで搬送自動化・省力化・生産性の向上を実現",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-013",
+"name": "【完全ティーチレス】3Dランダムピッキングロボット",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-043",
+"name": "3Dランダムピッキングロボット【超小型IP65相当の高耐久性】",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-036",
+"name": "呼び出し機能付き配送ロボット『HolaBot』",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-043",
+"name": "搬送ロボット「SIGNAS」のご紹介！",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-016",
+"name": "自動搬送ロボットで人手不足を解消「自動搬送ネコボットーF1」",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-006",
+"name": "【1000kg可搬】前後工程を含めたAMRシステムで自働化提案",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-033",
+"name": "全天候型 自律走行搬送ロボット",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-024",
+"name": "自律走行型搬送ロボット【Oasis-1200E-JP-SRL】",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-053",
+"name": "GCR4210SN(クローズドループ制御)",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G21-027",
+"name": "不二越　ロングリーチタイプ　重量物搬送用ロボット『SC400L』",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-016",
+"name": "【画像認識自立走行】搬送ロボットS-CART-V100：ニデック",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-037",
+"name": "国産自律型搬送ロボット『TiTraシリーズ』",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-018",
+"name": "自律型搬送ロボット『TiTra G500/TiTra S100』",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-038",
+"name": "運搬業務の自動化を実現■扉付き自動搬送ロボット SwiftBot",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-041",
+"name": "悪路・建屋間を自由に移動！搬送ロボット『SIGNAS』",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-053",
+"name": "無人自動搬送ロボット『Σone100』【インテリジェント群制御】",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-039",
+"name": "小型で安価な自律搬送ロボット『kachaka Pro』",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-004",
+"name": "物流拠点特化型AMRスマート搬送ソリューション",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-030",
+"name": "自律走行型搬送ロボット【Oasis-600E-JP】",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-027",
+"name": "自律走行型搬送ロボット【Oasis-300E-JP-SRL】",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-028",
+"name": "不二越　世界最大クラス 重量物搬送ロボット『SC700』",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-007",
+"name": "移動ロボット『オーダー作成例』",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-020",
+"name": "自律型搬送ロボットの月額プラン『シンプルパッケージ』",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-010",
+"name": "空中搬送ロボット『ゴクー（GOCOOL）』～見学、デモ受付中～",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-038",
+"name": "地図・位置情報が不要！自律型搬送ロボット『SIGNAS』",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-008",
+"name": "積載・牽引のどちらも対応！搬送ロボット『SIGNAS』",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-052",
+"name": "無人自動搬送ロボット『Σone100』【400kgまで積載可能】",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-054",
+"name": "無人自動搬送ロボット『Σone100』【全方向に移動可能】",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-001",
+"name": "無人自動搬送ロボット『Σone100』【生産ラインと連携】",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-005",
+"name": "『StarLift150』簡単作業で即実行可 自動搬送ロボット",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-047",
+"name": "柔軟ルート対応AMR自律搬送ロボット導入支援",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-034",
+"name": "動的ルート対応AMR搬送最適化ソリューション",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-055",
+"name": "SC400LC",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G21-030",
+"name": "倉庫内自動搬送ロボット『inViaロボット』＜導入工程編＞",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-031",
+"name": "倉庫内自動搬送ロボット『inViaロボット』＜機能編＞",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-028",
+"name": "自律走行型搬送ロボット【Oasis-300E-JP】",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-033",
+"name": "自律走行型搬送ロボット・ローラー機能付",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-025",
+"name": "自律走行型搬送ロボット【Oasis-1200E-JP】",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-026",
+"name": "自律走行型搬送ロボット【Oasis-2000E-JP】",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-029",
+"name": "自律走行型搬送ロボット【Oasis-600E-JP-SRL】",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G21-018",
+"name": "オムニ駆動型自律走行ロボット・半導体前工程向け【LINK】",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-007",
+"name": "エース産業株式会社 本社工場",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-008",
+"name": "スマートホールディングス株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G17-009",
+"name": "トヨタL＆F静岡株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-010",
+"name": "ホクショー株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-011",
+"name": "京栄ニチユ株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G17-012",
+"name": "因幡電機産業株式会社 産機カンパニー",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-013",
+"name": "日邦興産株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G17-014",
+"name": "株式会社IES 本社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-015",
+"name": "株式会社カナデン 本社",
+"kind": "회사",
+"segment": "2",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G17-016",
+"name": "株式会社サム・コーポレーション",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G17-017",
+"name": "株式会社シコウ 本社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-018",
+"name": "株式会社ソリッド・ソリューションズ",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G17-019",
+"name": "株式会社日立インダストリアルプロダクツ",
+"kind": "회사",
+"segment": "2",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G17-020",
+"name": "株式会社木田鉄工所",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G15-030",
+"name": "MUマテックス株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 밖"
+},
+{
+"gid": "G15-031",
+"name": "株式会社アキュレイトシステムズ 伊那事業所",
+"kind": "회사",
+"segment": "2",
+"verdict": "부품·소재"
+},
+{
+"gid": "G22-048",
+"name": "配膳・配送サービスロボット＜PuduBot-プドゥボット＞",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-042",
+"name": "AGVより導入が手軽！工業用配送ロボット-PUDUT300",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-047",
+"name": "配膳・配送サービスロボット＜HolaBot-ホラボット＞",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-050",
+"name": "配送ロボットLucki",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-046",
+"name": "自動配送ロボット『RICE』",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-044",
+"name": "ホテル用『配送ロボット-W3-』",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-045",
+"name": "検体配送ロボット　GAEMI",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-043",
+"name": "【資料】配送ロボット『SC CAPION』",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-049",
+"name": "配膳・配送サービスロボット＜PuduBot2-プドゥボット2＞",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-041",
+"name": "移載装置・台車類製品",
+"kind": "제품",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-045",
+"name": "株式会社ケンコントロールズ",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-044",
+"name": "中西金属工業株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-046",
+"name": "株式会社ロジスネクスト",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-043",
+"name": "不二輸送機工業株式会社",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-041",
+"name": "オムニヨシダ株式会社",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-042",
+"name": "ワタベ産業株式会社",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-040",
+"name": "【RoboPath】搬送・清掃業務を支援！1台多機能サービスロボット RPX-100",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G14-019",
+"name": "アイテックス",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-021",
+"name": "Aiten Japan smart robot",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-030",
+"name": "オムニヨシダ",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-032",
+"name": "ギークプラス",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G17-029",
+"name": "ZS ROBOTICS",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-040",
+"name": "日本マイブルロボットテクノロジー",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G17-024",
+"name": "Hangzhou Lanxin Robotics",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-026",
+"name": "Phoxter",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-025",
+"name": "Multiway Robotics Japan",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G17-034",
+"name": "ハクオウロボティクス",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-027",
+"name": "TOYOROBO",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-039",
+"name": "ロジスネクスト",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-035",
+"name": "ホクショー",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-022",
+"name": "Dopro Material Handling Equipment",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G17-028",
+"name": "Tongtianxiao Japan",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G17-033",
+"name": "ナ・デックス",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-038",
+"name": "リンクス",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-023",
+"name": "HANGCHA JAPAN",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-036",
+"name": "ムーブリスタ",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G17-031",
+"name": "キトー",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G17-037",
+"name": "メイキコウ",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G14-022",
+"name": "(주) MIAS",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G14-023",
+"name": "(주) 대광스테버",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G14-024",
+"name": "(주) 삼송캐스터",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G14-025",
+"name": "(주) 아이나비시스템즈",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G14-026",
+"name": "(주) 에스알파트너",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G14-027",
+"name": "(주) 에스엠디 코리아",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G14-028",
+"name": "(주) 은현산업",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G14-029",
+"name": "(주) 케이씨씨",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G14-030",
+"name": "(주) 케이이씨",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G14-031",
+"name": "(주) 코파스",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G14-032",
+"name": "(주) 토비카",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G14-033",
+"name": "Hangzhou Ougan Techology Co., Ltd.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G14-034",
+"name": "IR수성 주식회사",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G14-035",
+"name": "TUSKROBOTS(스크린에이치디코리아)",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G14-036",
+"name": "Wuxi Fuping Logistics Equipment Co., Ltd.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G14-037",
+"name": "석림세이프티",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G14-038",
+"name": "신키코리아",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G14-039",
+"name": "씨컨트롤",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G14-040",
+"name": "어드밴텍케이알 (주)",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G14-041",
+"name": "에어젠 (주)",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G14-042",
+"name": "엑트엔지니어링 (주)",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G14-043",
+"name": "용리코리아 주식회사",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G14-044",
+"name": "유모스원",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G14-045",
+"name": "주식회사 모터라이즈",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G14-046",
+"name": "주식회사 삼인이엔지",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G14-047",
+"name": "주식회사 와따에이아이",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G14-048",
+"name": "주식회사 이터니티솔루션",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G14-049",
+"name": "주식회사 일렉트릭스",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G14-050",
+"name": "주식회사 코펙스코리아",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G14-051",
+"name": "토탈엔지니어링 주식회사",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G14-052",
+"name": "하이로보틱스코리아",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G14-053",
+"name": "한스타기술 (주)",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G14-054",
+"name": "한양기업 (주)",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G14-055",
+"name": "(주) 대호이엠이",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G14-056",
+"name": "(주) 디씨팩",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G14-057",
+"name": "(주) 디에스아이",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G14-058",
+"name": "(주) 라온로보틱스",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G14-059",
+"name": "(주) 마텍무역",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G15-001",
+"name": "(주) 비티알수성",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G15-002",
+"name": "(주) 신한에프에이시스템",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G15-003",
+"name": "(주) 씨엠티",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G15-004",
+"name": "(주) 알토스",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G15-005",
+"name": "(주) 에스더블유에프 & 게이트원",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G15-006",
+"name": "(주) 오르스마트테크",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G15-007",
+"name": "(주) 유로사이언스",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G15-008",
+"name": "(주) 진성테크템",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G15-009",
+"name": "(주) 코리아사이언텍",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G15-010",
+"name": "(주) 퓨리텍",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G15-011",
+"name": "SHIBUYA CORPORATION",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G15-012",
+"name": "넥스캠",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G15-013",
+"name": "디아이 바이오",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G15-014",
+"name": "미키풀리코리아 주식회사",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G15-015",
+"name": "삼성로지피아 (주)",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G15-016",
+"name": "시그노드 코리아 (주)",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G15-017",
+"name": "아이에스피 주식회사",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G15-018",
+"name": "안톤파 코리아",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G15-019",
+"name": "에이앤아이",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G15-020",
+"name": "엠에스로보틱스",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G15-021",
+"name": "유한회사 유니컨트롤스코리아",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G15-022",
+"name": "이타코리아 (주)",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G15-023",
+"name": "주식회사 델타봇",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G15-024",
+"name": "주식회사 아테스",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G15-025",
+"name": "케이시시정공 (주)",
+"kind": "회사",
+"segment": "불명",
+"verdict": "부품·소재"
+},
+{
+"gid": "G15-026",
+"name": "코닉오토메이션",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G15-027",
+"name": "한국이구스",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G15-028",
+"name": "한선임펙스컴패니",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G15-029",
+"name": "흥아기연",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G22-055",
+"name": "실외 배송 로봇 배로미",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-054",
+"name": "골리 (GOALIE) GL_N",
+"kind": "제품",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G17-051",
+"name": "㈜엘라인",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-051",
+"name": "엘라인 AMR 물류 관제 시스템",
+"kind": "제품",
+"segment": "4",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-056",
+"name": "어드밴스솔루션",
+"kind": "회사",
+"segment": "2",
+"verdict": "확인 불가"
+},
+{
+"gid": "G17-052",
+"name": "㈜팀로보틱스",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-050",
+"name": "㈜쉐어플랫",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-053",
+"name": "건솔루션",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-057",
+"name": "이스턴기어",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-054",
+"name": "드라이브텍",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-052",
+"name": "페브(FAEV)",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-055",
+"name": "로보라이프",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G22-053",
+"name": "인프라 구축이 필요없는 자율주행 물류로봇",
+"kind": "제품",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G14-018",
+"name": "에이알247(AR24.7)",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G14-021",
+"name": "유온로보틱스",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G14-020",
+"name": "XGEN ROBOT",
+"kind": "회사",
+"segment": "4",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-049",
+"name": "칼만텍",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-048",
+"name": "스튜디오3S코리아",
+"kind": "회사",
+"segment": "2",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G17-047",
+"name": "디하이브",
+"kind": "회사",
+"segment": "2",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G20-041",
+"name": "Camello+(キャメロ・プラス)",
+"kind": "제품",
+"segment": "2",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G18-029",
+"name": "United Parcel Service of America, Inc.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G18-001",
+"name": "A&A物流设备集团公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G18-044",
+"name": "中西金属工业株式会社",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G18-027",
+"name": "Stratom, Inc.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G19-041",
+"name": "苏州博田自动化技术有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G18-059",
+"name": "南京理工大学北方研究院",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G19-001",
+"name": "南京社区集网络科技有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G18-041",
+"name": "上海核工程研究设计院股份有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G18-014",
+"name": "Logistics and Supply Chain MultiTech R&D Centre Limited",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G18-007",
+"name": "Eliport, Inc.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G19-003",
+"name": "厦门奇达电子有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G18-025",
+"name": "Slip Robotics Inc.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G18-033",
+"name": "アマゾン テクノロジーズ インコーポレイテッド",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G18-055",
+"name": "北京极智嘉科技股份有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G19-058",
+"name": "풀필 솔루션스, 인크.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G19-039",
+"name": "自动存储科技股份有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G18-003",
+"name": "Autonomy Squared Llc",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G19-029",
+"name": "深▲せん▼市海柔▲創▼新科技有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G18-028",
+"name": "Taewoolt Co., Ltd.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G19-055",
+"name": "오토스토어 테크놀로지 에이에스",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G18-045",
+"name": "丰田自动车株式会社",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G19-046",
+"name": "莫比奥工业机器人公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G18-022",
+"name": "Roeq机器人设备有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G18-026",
+"name": "Staples, Inc.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G18-017",
+"name": "Nimble Robotics, Inc.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G19-053",
+"name": "심보틱 엘엘씨",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G19-019",
+"name": "杭州师范大学钱江学院",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G18-031",
+"name": "Wuyi University",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G18-054",
+"name": "北京未末卓然科技有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G19-024",
+"name": "江苏海事职业技术学院",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G18-056",
+"name": "北京航天测控技术有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G19-002",
+"name": "南京美桥信息科技有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G19-037",
+"name": "绍兴上虞渡进电子科技有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G19-025",
+"name": "河海大学",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G19-018",
+"name": "杭州创锐光谱科技集团有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G19-034",
+"name": "磐吉奥科技股份有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G18-039",
+"name": "上海御微半导体技术有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G18-050",
+"name": "冠佳技术股份有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G18-040",
+"name": "上海微电子装备（集团）股份有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G19-048",
+"name": "阿里巴巴集团控股有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G19-056",
+"name": "주식회사 탑런토탈솔루션",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G18-057",
+"name": "华晓精密工业(苏州)有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G19-033",
+"name": "爱驰汽车有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G19-009",
+"name": "平田机工株式会社",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G18-053",
+"name": "北京旷视机器人技术有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G19-023",
+"name": "江苏华章物流科技股份有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G19-014",
+"name": "拉布拉多系统公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G18-051",
+"name": "北京京东尚科信息技术有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G18-049",
+"name": "兰剑智能科技股份有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G19-032",
+"name": "灵动科技（北京）有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G19-011",
+"name": "广东塔斯克机器人有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G19-040",
+"name": "苏州博实机器人技术有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G19-021",
+"name": "株式会社オオボリ",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G19-020",
+"name": "株式会社Keigan",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G18-034",
+"name": "デマティック ゲーエムベーハー",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G19-022",
+"name": "株式会社フレームワークス",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G18-038",
+"name": "ペプシコ・インク",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G19-059",
+"name": "하이 로보틱스 씨오., 엘티디.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G19-049",
+"name": "가부시키가이샤 다이후쿠",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G19-057",
+"name": "테크매직 가부시키가이샤",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G19-054",
+"name": "오카도 이노베이션 리미티드",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G19-050",
+"name": "더 보잉 컴파니",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G18-023",
+"name": "Servus Intralogistics Gmbh",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G19-036",
+"name": "细美事有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G18-046",
+"name": "亚马逊技术股份有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G18-011",
+"name": "Kabushiki Kaisha Toshiba",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G18-035",
+"name": "ドアーファー コーポレーション",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G18-036",
+"name": "ハイ ロボティクス カンパニー リミテッド",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G19-013",
+"name": "德国邮政股份公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G18-021",
+"name": "Roeq Aps",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G18-037",
+"name": "フォーミュラトリクス・インターナショナル・ホールディング・リミテッド",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G18-030",
+"name": "Urbx, Inc.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G17-058",
+"name": "(주)필드로",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G18-032",
+"name": "Zoox, Inc.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G19-038",
+"name": "美国联合包裹服务公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G18-009",
+"name": "Hall Labs Llc",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G18-047",
+"name": "优必康(青岛)科技有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G18-058",
+"name": "南京理工大学",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G18-052",
+"name": "北京工业大学",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G18-016",
+"name": "Neuenhauser Maschinenbau Gmbh",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G18-005",
+"name": "Bhs Intralogistics Gmbh",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G18-015",
+"name": "Max Bögl Stiftung & Co. Kg",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G18-010",
+"name": "Heidelberger Druckmaschinen Intellectual Property Ag & Co. Kg",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G18-004",
+"name": "Bayerische Motoren Werke Ag",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G18-012",
+"name": "Koenig & Bauer Ag",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G18-013",
+"name": "LKE Gesellschaft für Logistik- und Kommunikationsequipment mbH",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G18-019",
+"name": "Robert Bosch Gesellschaft mit beschränkter Haftung",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G19-035",
+"name": "福特全球技术公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G19-030",
+"name": "深圳市旺龙智能科技有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G19-005",
+"name": "国家电网公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G19-031",
+"name": "深圳市海能达通信有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G19-004",
+"name": "合肥焕智科技有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G19-006",
+"name": "安徽宇锋智能科技有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G19-012",
+"name": "广州市远能物流自动化设备科技有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G19-008",
+"name": "宏泰机电科技（漳州）有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G19-044",
+"name": "苏州艾斯达克智能科技有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G19-047",
+"name": "银川隆基硅材料有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G19-007",
+"name": "安徽锐谷科技有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G18-043",
+"name": "东莞盛翔精密金属有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G19-042",
+"name": "苏州和自兴智能科技有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G19-026",
+"name": "泉州通维科技有限责任公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G19-027",
+"name": "泸州老窖股份有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G19-028",
+"name": "浙江斐尔德智能设备有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G18-042",
+"name": "上海轩田智能科技股份有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G19-051",
+"name": "베이징 징동 콴시 테크놀로지 코., 엘티디.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G19-052",
+"name": "세큐럼 캡사, 인크.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G19-010",
+"name": "平田機工株式会社",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G18-048",
+"name": "住友重機械工業株式会社",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G18-018",
+"name": "Nissui Engineering Co Ltd",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G18-020",
+"name": "Robust AI, Inc.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G19-045",
+"name": "英特诺控股公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "이미 있음(다른 이름)"
+},
+{
+"gid": "G19-016",
+"name": "无锡职业技术学院",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G19-043",
+"name": "苏州玖物智能科技股份有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G19-015",
+"name": "新明和工業株式会社",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G18-002",
+"name": "Alternative Engineering, Inc.",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G19-017",
+"name": "昆明昆船智慧机场技术有限公司",
+"kind": "회사",
+"segment": "불명",
+"verdict": "확인 불가"
+},
+{
+"gid": "G18-008",
+"name": "Ford-Werke Gmbh",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 밖"
+},
+{
+"gid": "G18-024",
+"name": "Sew-Eurodrive Gmbh & Co Kg",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G17-059",
+"name": "A&A Logistik-Equipment GmbH & Co. KG",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+},
+{
+"gid": "G18-006",
+"name": "Dürr Systems Ag",
+"kind": "회사",
+"segment": "불명",
+"verdict": "범위 안·적음"
+}
+]
+}
