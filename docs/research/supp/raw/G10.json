@@ -1,0 +1,1452 @@
+{
+ "batch": "G10",
+ "searches_used": 34,
+ "site_searches_used": 0,
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "NEW",
+   "segment": "2",
+   "method": "Mobile Robot EAE 212a; automatische Lagersysteme; Regalbediengeräte",
+   "summary": "Jungheinrich 홈페이지는 포트폴리오에 자동 창고 시스템(automatische Lagersysteme)과 Mobile Robots를 두고, Mobile Robot EAE 212a가 2026 iF 디자인상을 받았으며 Tsubakimoto가 Dordrecht 사업장 내부 운송을 Jungheinrich Mobile Robots로 자동화한다고 적는다. (분야: 공장·창고)",
+   "field": "공장·창고",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Jungheinrich 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.jungheinrich.com/",
+   "location": "메인 페이지 포트폴리오·뉴스·FAQ",
+   "source_date": "2026",
+   "lang": "de",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e2",
+   "item": "NEW",
+   "segment": "2",
+   "method": "合力堆垛式叉车AGV; FICS合力智能车队管理系统",
+   "summary": "안휘합력(安徽合力股份有限公司) 홈페이지 제품 분류에 AGV 항목이 있고 '合力堆垛式叉车AGV'와 'FICS合力智能车队管理系统'을 소개하며, 회사는 '中国自动化物流设备供应商'이 되겠다고 적는다. (분야: 공장·창고)",
+   "field": "공장·창고",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "安徽合力 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.helichina.com/",
+   "location": "메인 페이지 제품 분류·AGV 메뉴",
+   "source_date": "2026",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e3",
+   "item": "NEW",
+   "segment": "2",
+   "method": "Pallet Truck AGV; Straddle Stacker AGV; Counterbalanced AGV; Omni-directional Counterbalanced AGV",
+   "summary": "HELI 영문 사이트 Intelligent Logistics 페이지는 forward-moving, stacking, heavy-duty, handling AGV를 제공한다고 하며 1.5-3t Pallet Truck AGV, 4-6t i-Series Straddle Stacker AGV, 3.5t i-Series Counterbalanced AGV, 1.0t Omni-directional Counterbalanced AGV를 나열한다. (분야: 공장·창고)",
+   "field": "공장·창고",
+   "figure": "1.0~6",
+   "unit": "t(제품명 표기 하중)",
+   "evidence_type": "주장",
+   "source_name": "HELI Intelligence Logistics",
+   "source_type": "기업 자료",
+   "url": "https://www.helichina.net/agvs/",
+   "location": "Related products",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e4",
+   "item": "NEW",
+   "segment": "2",
+   "method": "叉车机器人; LogiMind(杭叉智枢模型)",
+   "summary": "杭叉集团은 2026-07-22 첫 AI Day에서 평형중 3점·4점, 전진식(약 8m 고위 보관), 托盘搬运车, 堆垛车 5종의 '叉车机器人'을 공개했고, 3D 라이다·다중 카메라·LogiMind 모델을 쓰며 다차량 배차, 디지털 트윈, 원격 예외 개입, 24/7 자동 충전을 갖춘다고 보도됐다. (분야: 공장·창고)",
+   "field": "공장·창고",
+   "figure": "8",
+   "unit": "m(전진식 보관 높이)",
+   "evidence_type": "주장",
+   "source_name": "潮新闻(tidenews) 杭叉 AI Day 보도",
+   "source_type": "언론",
+   "url": "https://tidenews.com.cn/news.html?id=3508822",
+   "location": "본문",
+   "source_date": "2026-07",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "stock.10jqka.com.cn 링크가 이 페이지로 리디렉션됨"
+  },
+  {
+   "ref": "e5",
+   "item": "NEW",
+   "segment": "2",
+   "method": "autonomous forklifts; LINGTRA AI-Fork Robots",
+   "summary": "Hangcha 영문 사이트 뉴스는 'a complete lineup of autonomous forklifts'(3륜·4륜 평형중, 리치트럭, 팔레트트럭, 스태커)를 소개하고 제품 찾기에 AGV·AMR 항목을 두며, 2026-11 'LINGTRA AI-Fork Robots' 공개를 적는다. (분야: 공장·창고)",
+   "field": "공장·창고",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Hangcha 뉴스 'Welcome to the Era of Autonomous Material Handling'",
+   "source_type": "기업 자료",
+   "url": "https://www.hcforklift.com/news/news_read/261",
+   "location": "본문·최근 뉴스 목록",
+   "source_date": "2026-07",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e6",
+   "item": "NEW",
+   "segment": "2",
+   "method": "单臂货叉AGV(AGV-414-FSA200A)",
+   "summary": "嘉腾机器人은 2025-03 단팔 포크 AGV AGV-414-FSA200A를 발표했으며, 하부 틈이 작아 리프팅형 AMR로 옮기기 어려운 물료차를 대상으로 포크 높이 125mm, 적재 200kg, 레이저 내비게이션, 폭을 인식해 조이는 클램프 장치를 갖춘다고 전시 매체가 적었다. (분야: 공장)",
+   "field": "공장",
+   "figure": "125; 200",
+   "unit": "mm(포크 높이); kg",
+   "evidence_type": "주장",
+   "source_name": "世展网 '嘉腾发布单臂无人叉车'",
+   "source_type": "전시회",
+   "url": "https://www.shifair.com/informationDetails/319817.html",
+   "location": "본문",
+   "source_date": "2025-03",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "원문에 정밀도 수치 없음"
+  },
+  {
+   "ref": "e7",
+   "item": "NEW",
+   "segment": "2",
+   "method": "XP15; XPL201 AMR",
+   "summary": "EP Equipment AMR 페이지·브로슈어 검색 결과에 따르면 XP15는 자율 이동 로봇과 전동 팔레트트럭으로 겸용되고, XPL201 중량형 AMR은 SLAM 내비게이션, 정위 정밀도 ±10mm, 3D 비전 유도 화물 맞춤을 내세운다. (분야: 창고·공장)",
+   "field": "창고·공장",
+   "figure": "±10",
+   "unit": "mm(정위 정밀도)",
+   "evidence_type": "주장",
+   "source_name": "EP Equipment AMR 페이지(검색 결과)",
+   "source_type": "기업 자료",
+   "url": "https://ep-equipment.com/amr/?p=318",
+   "location": "검색 결과 요약",
+   "source_date": "2025",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "ep-equipment.com 원문은 403으로 열지 못함"
+  },
+  {
+   "ref": "e8",
+   "item": "NEW",
+   "segment": "2",
+   "method": "VNA Forklift, Reach Truck, AMR, AGV, AS/RS, WCS, WMS, EFMS",
+   "summary": "Forkliftaction 업체 공고는 EFORK Robotics가 VNA 지게차, 리치트럭, 평형중 지게차, 팔레트 스태커, 견인차와 AMR, AGV(자기·레이저 내비게이션 맞춤), AS/RS, WCS, WMS, EFMS를 제공한다고 적는다. (분야: 창고·공장)",
+   "field": "창고·공장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Forkliftaction 'EFORK - embracing the future of Intelligent Logistics Systems'",
+   "source_type": "언론",
+   "url": "https://www.forkliftaction.com/news/efork-embracing-the-future-of-intelligent-logistics-systems-and-leading-the-world.aspx?n=28348",
+   "location": "Business Announcements #1142",
+   "source_date": "2023-08",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "검색 결과(chinaagv.com 등)에는 '安徽合力宇锋智能科技有限公司', 2025 전시 사방향차(四向车) 최대 2T·2m/s로 나옴(검색 요약)"
+  },
+  {
+   "ref": "e9",
+   "item": "NEW",
+   "segment": "2",
+   "method": "Light-load indoor laser navigation AGV",
+   "summary": "HRG는 2019-10 LEAP Expo에서 200kg·300kg 두 가지 적재의 실내 레이저 SLAM 내비게이션 AGV를 선보였고, 레이저 레이더로 2D 지도를 만들어 스스로 경로를 계획한다고 보도됐다. (분야: 물류)",
+   "field": "물류",
+   "figure": "200; 300",
+   "unit": "kg",
+   "evidence_type": "주장",
+   "source_name": "Robotics & Automation News 'HRG launches new automated guided vehicle'",
+   "source_type": "언론",
+   "url": "https://roboticsandautomationnews.com/2019/10/22/hrg-launches-new-automated-guided-vehicle/26375",
+   "location": "본문",
+   "source_date": "2019-10",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "원문에 '库讯' 언급 없음, 링크 hrgrobotics.cn"
+  },
+  {
+   "ref": "e10",
+   "item": "NEW",
+   "segment": "기타",
+   "method": "托盘立库机器人VPR(Vertical Pallet Robot)",
+   "summary": "捷象灵越는 '托盘立库机器人VPR'을 중심으로 한 유연 입체창고 업체로, 4~11m 고위 안정 입출고, 극협 통로, 생산 중단 없는 구역별 설치를 내세우고, 개방형 구조·표준 통신 프로토콜로 Geek+ 및 제3자 창고 스케줄링 플랫폼에 연결한다고 한다. 2026-06 극지가(Geek+)의 전략 투자와 협력 계약 체결이 보도됐다. (분야: 의약·식품·신에너지·반도체 창고)",
+   "field": "창고",
+   "figure": "4~11",
+   "unit": "m(입출고 높이)",
+   "evidence_type": "주장",
+   "source_name": "中华网 '捷象灵越与极智嘉达成深度合作'",
+   "source_type": "언론",
+   "url": "https://m.tech.china.com/hea/articles/20260617/202606171895887.html",
+   "location": "본문",
+   "source_date": "2026-06",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "검색 요약에는 '无人叉车AMR'도 있었으나 이 원문에는 없음"
+  },
+  {
+   "ref": "e11",
+   "item": "NEW",
+   "segment": "2",
+   "method": "SNEAK AMR; Galaxy Battleship; Elf Mouse",
+   "summary": "苏州海通机器人系统(HITO)은 2013년 설립, HANNOVER MESSE 2024에서 150mm 초박형 차체에 레이저·비전·QR 코드 내비게이션, 최대 100kg 적재의 신형 SNEAK AMR과 Galaxy Battleship, Elf Mouse를 선보였고, 하중 ≤1000kg·대규모 배차 스케줄링 시스템을 함께 적었다. (분야: 공장)",
+   "field": "공장",
+   "figure": "150; 100",
+   "unit": "mm(차체 높이); kg",
+   "evidence_type": "주장",
+   "source_name": "CMRA 'HITO brings quality solutions'",
+   "source_type": "전시회",
+   "url": "https://cnmra.com/?p=9313",
+   "location": "본문",
+   "source_date": "2024-04",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "≤1000kg가 어느 모델 값인지 원문에 없음"
+  },
+  {
+   "ref": "e12",
+   "item": "NEW",
+   "segment": "2",
+   "method": "ProFleet; MultiSLAM; DXQ Software",
+   "summary": "Dürr ProFleet 페이지는 2017년부터 도장 공장·최종 조립 공장용 AGV를 만들어 왔고, 경량·중량·고양정 시스템으로 차체·자재를 옮기며, 적재 인터페이스는 trolleys, skids, pallets, fixtures를 다루는 모듈식이고, 3D LiDAR MultiSLAM으로 반사판·고정 표식 없이 ±5mm 정확도를 낸다고 적는다. (분야: 자동차 공장)",
+   "field": "자동차 공장",
+   "figure": "±5",
+   "unit": "mm",
+   "evidence_type": "주장",
+   "source_name": "Dürr 'ProFleet - Automated guided vehicles for all applications'",
+   "source_type": "기업 자료",
+   "url": "https://durr.com/en/products/automated-guided-vehicles",
+   "location": "본문 Fleet·Navigation",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e13",
+   "item": "NEW",
+   "segment": "2",
+   "method": "EcoProFleet (fahrerloses Transportsystem)",
+   "summary": "Dürr EcoProFleet은 도장 공장 전용 첫 AGV로 2019-05 공개됐고, 플랫폼 높이 225mm, 자중 850kg, 최대 하중 1,000kg, 48V 커패시터 에너지 저장, Wi-Fi 통신, 360° 안전 레이저 스캐너 2개, BlueBotics ANT 내비게이션, DXQcontrol 중앙 제어를 쓴다고 검색 결과에 나온다. (분야: 자동차 도장 공장)",
+   "field": "자동차 공장",
+   "figure": "225; 1000",
+   "unit": "mm; kg",
+   "evidence_type": "주장",
+   "source_name": "Dürr EcoProFleet 페이지·데이터시트(검색 결과)",
+   "source_type": "기업 자료",
+   "url": "https://durr.com/pl/products/conveyor-technology/conveyor-technology-for-paint-shops/ecoprofleet",
+   "location": "검색 결과 요약",
+   "source_date": "2019",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": ""
+  },
+  {
+   "ref": "e14",
+   "item": "NEW",
+   "segment": "2",
+   "method": "地狼(搬运式货到人拣选系统)",
+   "summary": "京东物流은 2021-06 티베트 라싸 자치구급 공공물류 창고배송센터에 최고 500kg을 싣는 '地狼' 로봇 100여 대를 동시에 투입했고, 바닥 QR 코드로 경로를 계획·유도하고 센서로 충돌을 피하며, 인력 대비 효율이 2배 올랐다고 밝혔다. (분야: 물류 창고)",
+   "field": "물류 창고",
+   "figure": "100+; 500",
+   "unit": "대; kg",
+   "evidence_type": "주장",
+   "source_name": "凤凰网科技 '京东物流在西藏落地首个大型智能仓'",
+   "source_type": "언론",
+   "url": "https://tech.ifeng.com/c/86vhgdfnXtr",
+   "location": "본문",
+   "source_date": "2021-06",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "검색 요약에 2026-09 '超脑+狼族' 9종 11대 로봇 라인업 보도도 있음"
+  },
+  {
+   "ref": "e15",
+   "item": "NEW",
+   "segment": "기타",
+   "method": "Elfin系列协作机器人; MAiRA系列智能协作机器人; 复合机器人",
+   "summary": "36氪은 2021-06 大族机器人이 3.95억 위안 B1 투자를 받았다고 전하며, Elfin 협동로봇(3/5/10/12kg)을 조립·픽업·용접·연마·도장·도포·공작기계 상하역과 의료·리테일에 쓰고, MAiRA 시리즈와 复合机器人도 제품군에 있다고 적는다. (분야: 공장·의료·리테일)",
+   "field": "공장·의료·리테일",
+   "figure": "3; 5; 10; 12",
+   "unit": "kg(가반하중)",
+   "evidence_type": "주장",
+   "source_name": "36氪 '大族机器人完成3.95亿元B1轮融资'",
+   "source_type": "언론",
+   "url": "https://www.36kr.com/p/1282210409754629",
+   "location": "본문",
+   "source_date": "2021-06",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "이동 로봇 언급 없음"
+  },
+  {
+   "ref": "e16",
+   "item": "NEW",
+   "segment": "2",
+   "method": "omnidirectional AGV; AI vision system; cloud command system",
+   "summary": "Crunchbase 프로필(검색 결과)은 KungFu Robotics(功夫机器人)가 유연 생산·스마트 물류용 이동 로봇을 개발하며 핵심 제품으로 전방향(omnidirectional) AGV, AI 비전 시스템, 클라우드 지휘 시스템을 든다고 적는다. (분야: 공장·물류)",
+   "field": "공장·물류",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Crunchbase KungFu Robotics(검색 결과)",
+   "source_type": "기업 자료",
+   "url": "https://www.crunchbase.com/organization/kungfu-robotics",
+   "location": "검색 결과 요약",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "원문 403"
+  }
+ ],
+ "prices": [],
+ "handoff_specs": [
+  {
+   "ref": "e6",
+   "existing_ev": "",
+   "product": "AGV-414-FSA200A",
+   "maker": "嘉腾机器人",
+   "handoff": "单臂货叉 삽입 후 夹抱装置로 물료차 폭에 맞춰 조임",
+   "height_mm": "125",
+   "precision_mm": "",
+   "max_kg": "200",
+   "max_size": "",
+   "cycle_s": "",
+   "signal": "",
+   "safety": "",
+   "note": "포크 팔 높이"
+  },
+  {
+   "ref": "e7",
+   "existing_ev": "",
+   "product": "XPL201",
+   "maker": "EP Equipment",
+   "handoff": "3D 비전 유도 화물 맞춤",
+   "height_mm": "",
+   "precision_mm": "±10",
+   "max_kg": "",
+   "max_size": "",
+   "cycle_s": "",
+   "signal": "",
+   "safety": "",
+   "note": "검색 요약"
+  },
+  {
+   "ref": "e11",
+   "existing_ev": "",
+   "product": "SNEAK AMR",
+   "maker": "HITO",
+   "handoff": "",
+   "height_mm": "150",
+   "precision_mm": "",
+   "max_kg": "100",
+   "max_size": "",
+   "cycle_s": "",
+   "signal": "",
+   "safety": "기계식 충돌 방지, 음성·조명 경보",
+   "note": "차체 높이"
+  },
+  {
+   "ref": "e13",
+   "existing_ev": "",
+   "product": "EcoProFleet",
+   "maker": "Dürr",
+   "handoff": "플랫폼 위 차체 적재",
+   "height_mm": "225",
+   "precision_mm": "",
+   "max_kg": "1000",
+   "max_size": "",
+   "cycle_s": "",
+   "signal": "Wi-Fi",
+   "safety": "360° safety laser scanner 2개",
+   "note": "플랫폼 높이, 검색 요약"
+  },
+  {
+   "ref": "e12",
+   "existing_ev": "",
+   "product": "ProFleet",
+   "maker": "Dürr",
+   "handoff": "modular load interfaces(trolleys, skids, pallets, fixtures, assemblies)",
+   "height_mm": "",
+   "precision_mm": "±5",
+   "max_kg": "",
+   "max_size": "",
+   "cycle_s": "",
+   "signal": "",
+   "safety": "",
+   "note": "MultiSLAM 정위 정확도"
+  }
+ ],
+ "chain_cases": [],
+ "domestic_supply": [],
+ "players": [
+  {
+   "name": "Jungheinrich (永恒力)",
+   "country": "DE",
+   "category": "PC02 산업용 AMR·AGV / PC11 소형 AS/RS·VLM",
+   "product": "Mobile Robot EAE 212a 등 Mobile Robots, automatische Lagersysteme",
+   "url": "https://www.jungheinrich.com/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "출처: CMRA 회원 로고판",
+   "evidence_refs": [
+    "e1"
+   ]
+  },
+  {
+   "name": "安徽合力股份有限公司 (HELI, 合力)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV / PC17 WCS·WES·플릿 관리·연동 미들웨어",
+   "product": "合力堆垛式叉车AGV, Pallet Truck AGV, Counterbalanced AGV, FICS合力智能车队管理系统",
+   "url": "https://www.helichina.com/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "자회사로 안휘합력우봉지능(EFORK) 별도 행",
+   "evidence_refs": [
+    "e2",
+    "e3"
+   ]
+  },
+  {
+   "name": "杭叉集团 (HANGCHA, Hangcha Group)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "叉车机器人(LINGTRA AI-Fork Robots), LogiMind",
+   "url": "https://www.hcforklift.com/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e4",
+    "e5"
+   ]
+  },
+  {
+   "name": "广东嘉腾机器人自动化有限公司 (JATEN, 嘉腾)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "单臂货叉AGV AGV-414-FSA200A 등 AGV",
+   "url": "https://www.shifair.com/informationDetails/319817.html",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "홈페이지 url 확인 못함(jaten.com.cn 503). 사명은 검색 요약(36kr) 기준",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "name": "EP Equipment (中力, 浙江中力机械)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "XP15, XPL201 AMR",
+   "url": "https://ep-equipment.com/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "EP와 中力의 관계는 입력 로고 표기 기준. 검색 결과 요약은 두 이름의 관련성을 확인하지 못했다고 함",
+   "evidence_refs": [
+    "e7"
+   ]
+  },
+  {
+   "name": "安徽合力宇锋智能科技有限公司 (EFORK, 宇锋智能)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV / PC11 소형 AS/RS·VLM / PC16 WMS·재고관리 / PC17 WCS·WES·플릿 관리·연동 미들웨어",
+   "product": "AMR, AGV, AS/RS, WCS, WMS, EFMS, 四向车",
+   "url": "https://www.forkliftaction.com/news/efork-embracing-the-future-of-intelligent-logistics-systems-and-leading-the-world.aspx?n=28348",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "검색 요약에 홈페이지 eforkrobot.com 언급(열지 않음)",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "name": "HRG (哈工大机器人集团 계열, 哈工库讯)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "Light-load indoor laser navigation AGV(200kg/300kg)",
+   "url": "https://roboticsandautomationnews.com/2019/10/22/hrg-launches-new-automated-guided-vehicle/26375",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "원문의 HRG가 '哈工库讯'과 같은 법인인지는 확인 못함",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "name": "捷象灵越 (J-ELEPHANT)",
+   "country": "CN",
+   "category": "PC11 소형 AS/RS·VLM",
+   "product": "托盘立库机器人VPR",
+   "url": "https://m.tech.china.com/hea/articles/20260617/202606171895887.html",
+   "medical_reference": "",
+   "api": "표준 통신 프로토콜로 Geek+ 및 제3자 창고 스케줄링 플랫폼 연결(주장)",
+   "korea": "",
+   "note": "jelep.com 도메인이 검색 결과에 보였으나 열지 않음",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "name": "Dürr (DÜRR, Dürr Systems)",
+   "country": "DE",
+   "category": "PC02 산업용 AMR·AGV / PC17 WCS·WES·플릿 관리·연동 미들웨어",
+   "product": "ProFleet AGV, EcoProFleet, DXQcontrol/DXQlogistics.control",
+   "url": "https://durr.com/en/products/automated-guided-vehicles",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e12",
+    "e13"
+   ]
+  },
+  {
+   "name": "苏州海通机器人系统有限公司 (HITO ROBOTIC SYSTEM, 海通机器人)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "SNEAK AMR, Galaxy Battleship, Elf Mouse",
+   "url": "https://cnmra.com/?p=9313",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "검색 요약: 미국 법인 Hito Robotic System Inc.(Riverside, CA)",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "name": "京东物流 (JDL, JD Logistics)",
+   "country": "CN",
+   "category": "PC27 풀필먼트 서비스·3PL·다크스토어 운영 / PC28 토트·랙 이송 로봇(ACR·GTP)",
+   "product": "智能仓储, 狼族 로봇(地狼·天狼·智狼 등)",
+   "url": "https://www.jdl.com/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "known_players의 京东健康과는 다른 법인",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "大族机器人 (HAN'S ROBOT)",
+   "country": "CN",
+   "category": "PC10 협동로봇",
+   "product": "Elfin, MAiRA 협동로봇, 复合机器人",
+   "url": "https://www.36kr.com/p/1282210409754629",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "hansrobot.com은 huayan-robotics.com으로 리디렉션되어 홈페이지 미확인",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "name": "功夫机器人 (KungFu Robotics)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "omnidirectional AGV",
+   "url": "https://www.crunchbase.com/organization/kungfu-robotics",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "검색 요약만",
+   "evidence_refs": [
+    "e16"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "NEW",
+   "where": "西藏拉萨 자치구급 공공물류 창고배송센터(CN, 물류 창고)",
+   "what": "京东物流 '地狼' 搬运式货到人 로봇 100여 대",
+   "period": "2021-06~",
+   "status": "불명",
+   "detail": "최고 500kg, 바닥 QR 코드 유도, 인력 대비 효율 2배(회사 발표)",
+   "evidence_refs": [
+    "e14"
+   ]
+  }
+ ],
+ "tech_cards": [],
+ "not_found": [
+  {
+   "item": "G10-005",
+   "queries": [
+    "意构智能 移动机器人"
+   ],
+   "note": ""
+  },
+  {
+   "item": "G10-007",
+   "queries": [
+    "恒邦新创 AGV"
+   ],
+   "note": ""
+  },
+  {
+   "item": "G10-008",
+   "queries": [
+    "稳信 ENSIN 无线通讯 AGV"
+   ],
+   "note": ""
+  },
+  {
+   "item": "G10-011",
+   "queries": [
+    "法睿兰达 AGV 叉车"
+   ],
+   "note": ""
+  },
+  {
+   "item": "G10-013",
+   "queries": [
+    "FASTBOT 机器人 AGV 公司"
+   ],
+   "note": "같은 이름 계열로 SSI SCHAEFER 'FastBots Solution' 제품군이 검색됐으나 로고판 회원과 같은지 확인 못함"
+  },
+  {
+   "item": "G10-014",
+   "queries": [
+    "佳创博为 机器人"
+   ],
+   "note": ""
+  },
+  {
+   "item": "G10-017",
+   "queries": [
+    "极点 GEODOM 机器人 AMR"
+   ],
+   "note": ""
+  },
+  {
+   "item": "G10-021",
+   "queries": [
+    "彭力能科技 锂电池 AGV"
+   ],
+   "note": ""
+  },
+  {
+   "item": "G10-026",
+   "queries": [
+    "禾达智能 AGV 叉车"
+   ],
+   "note": ""
+  },
+  {
+   "item": "G10-034",
+   "queries": [
+    "拆零拣选专家 华章 HUAZH 拣选系统"
+   ],
+   "note": ""
+  },
+  {
+   "item": "G10-035",
+   "queries": [
+    "恒昌机器人 Hcrobot AGV"
+   ],
+   "note": "가장 가까운 결과는 杭叉 계열 Zhejiang HCGZ Intelligence Technology Robotics Co., Ltd.(AGV/AMR fleets, 2,000+ projects)이나 원문에 중문명이 없어 '恒昌'과 같은지 확인 못함"
+  },
+  {
+   "item": "G10-036",
+   "queries": [
+    "汇控 HiCTRL 机器人 控制"
+   ],
+   "note": ""
+  },
+  {
+   "item": "G10-037",
+   "queries": [
+    "艾迪科电子 编码器"
+   ],
+   "note": "가장 가까운 결과는 BEI-IDEACOD(艾迪克, 엔코더)이나 같은 회사인지 확인 못함"
+  },
+  {
+   "item": "G10-040",
+   "queries": [
+    "InnoFusion 机器人 公司"
+   ],
+   "note": "유사 이름 INNFOS, IntelliFusion, Innovusion이 검색됨"
+  },
+  {
+   "item": "G10-048",
+   "queries": [
+    "JUNION 无人叉车 AGV"
+   ],
+   "note": ""
+  },
+  {
+   "item": "G10-054",
+   "queries": [
+    "共享智能装备 AGV 移动机器人 KOCEL"
+   ],
+   "note": "AGV 제품 근거 없음"
+  }
+ ],
+ "collection_notes": [
+  "회원 로고판에 업종 설명이 없어 이름만으로 찾았고, 영문 약칭만 있는 회사(Direct Drive Tech, EED, EHIGHER, ESP, FAR, G-TEK, GEJU, GRSOFTER, Goode, HANKE, HUACHENG, HUAHENG, INNO LIGHT, JCSE, KELi, KINGOR, KOFON)는 검색 예산 34회를 넘어 시도하지 못했다.",
+  "EFORK(安徽合力宇锋智能)은 검색 요약상 安徽合力 계열이고, HCGZ는 杭叉 계열이다. 모회사·자회사 관계는 기록만 하고 행은 따로 두었다.",
+  "EP와 中力의 관계는 입력 로고 표기('EP 中力')를 따랐다. 검색 요약은 둘의 관계를 확인하지 못했다고 적었다.",
+  "hansrobot.com은 huayan-robotics.com으로 리디렉션되어 大族机器人 홈페이지로 쓰지 않았다. kinco.com은 동명의 장갑 회사였다.",
+  "ep-equipment.com(403), jaten.com.cn(503), hangcha.com(503), kinco.cn(503), kocel-robot.com(503), www.inuchip.com(DNS 미해결)은 열지 못했고 우회하지 않았다."
+ ],
+ "scope": [
+  {
+   "gid": "G10-001",
+   "name": "Direct Drive Tech",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 소진, 홈페이지 주소를 알 수 없어 열지 못함"
+  },
+  {
+   "gid": "G10-002",
+   "name": "DÜRR",
+   "verdict": "범위 안",
+   "what": "도장 공장·최종 조립용 ProFleet AGV와 도장 공장 전용 EcoProFleet, DXQ 제어 소프트웨어",
+   "segment": "2",
+   "country": "DE",
+   "known_as": "",
+   "url": "https://durr.com/en/products/automated-guided-vehicles",
+   "evidence_refs": [
+    "e12",
+    "e13"
+   ],
+   "note": "메인 홈페이지엔 AGV 언급 없음, 제품 페이지에서 확인"
+  },
+  {
+   "gid": "G10-003",
+   "name": "EED TRANSMISSION",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 소진, 홈페이지 주소를 알 수 없어 열지 못함"
+  },
+  {
+   "gid": "G10-004",
+   "name": "EFORK 宇锋智能",
+   "verdict": "범위 안",
+   "what": "VNA·리치·평형중 지게차와 AMR, AGV, AS/RS, WCS, WMS, EFMS를 제공",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.forkliftaction.com/news/efork-embracing-the-future-of-intelligent-logistics-systems-and-leading-the-world.aspx?n=28348",
+   "evidence_refs": [
+    "e8"
+   ],
+   "note": "안휘합력(HELI) 계열사명(검색 요약)"
+  },
+  {
+   "gid": "G10-005",
+   "name": "EGO-CORP 意构智能",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "검색 결과에 해당 회사 없음."
+  },
+  {
+   "gid": "G10-006",
+   "name": "EHIGHER",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 소진, 홈페이지 주소를 알 수 없어 열지 못함"
+  },
+  {
+   "gid": "G10-007",
+   "name": "EIT 恒邦新创",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "검색 결과에 해당 회사 없음."
+  },
+  {
+   "gid": "G10-008",
+   "name": "ENSIN 稳信",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "검색 결과에 해당 회사 없음."
+  },
+  {
+   "gid": "G10-009",
+   "name": "EP 中力",
+   "verdict": "범위 안",
+   "what": "XP15(자율 이동 로봇 겸 전동 팔레트트럭), XPL201 중량 AMR(SLAM, ±10mm)",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://ep-equipment.com/amr/?p=318",
+   "evidence_refs": [
+    "e7"
+   ],
+   "note": "원문 403, 검색 요약 기준"
+  },
+  {
+   "gid": "G10-010",
+   "name": "ESP 意普",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 소진, 홈페이지 주소를 알 수 없어 열지 못함"
+  },
+  {
+   "gid": "G10-011",
+   "name": "FAIRYLAND 法睿兰达",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "검색 결과에 해당 회사 없음."
+  },
+  {
+   "gid": "G10-012",
+   "name": "FAR 非凡",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 소진, 홈페이지 주소를 알 수 없어 열지 못함"
+  },
+  {
+   "gid": "G10-013",
+   "name": "FASTBOT",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "검색 결과에 해당 회사 없음. 같은 이름 계열로 SSI SCHAEFER 'FastBots Solution' 제품군이 검색됐으나 로고판 회원과 같은지 확인 못함"
+  },
+  {
+   "gid": "G10-014",
+   "name": "Fancy Creativity 佳创博为",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "검색 결과에 해당 회사 없음."
+  },
+  {
+   "gid": "G10-015",
+   "name": "G-TEK",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 소진, 홈페이지 주소를 알 수 없어 열지 못함"
+  },
+  {
+   "gid": "G10-016",
+   "name": "GEJU",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 소진, 홈페이지 주소를 알 수 없어 열지 못함"
+  },
+  {
+   "gid": "G10-017",
+   "name": "GEODOM 极点",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "검색 결과에 해당 회사 없음."
+  },
+  {
+   "gid": "G10-018",
+   "name": "GRSOFTER",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 소진, 홈페이지 주소를 알 수 없어 열지 못함"
+  },
+  {
+   "gid": "G10-019",
+   "name": "Goode",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 소진, 홈페이지 주소를 알 수 없어 열지 못함"
+  },
+  {
+   "gid": "G10-020",
+   "name": "Greenway 博力威",
+   "verdict": "부품·소재",
+   "what": "'lithium battery solutions'(경량 차량·에너지 저장·로봇·청소기·의료기기용 배터리, Pan-Robot) 제조",
+   "segment": "4",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.greenway-battery.com/",
+   "evidence_refs": [],
+   "note": "사명 GUANG DONG GREENWAY TECHNOLOGY CO.,LTD; AGV 언급 없음"
+  },
+  {
+   "gid": "G10-021",
+   "name": "Grenergy 彭力能科技",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "검색 결과에 해당 회사 없음."
+  },
+  {
+   "gid": "G10-022",
+   "name": "HAN'S ROBOT 大族机器人",
+   "verdict": "범위 안",
+   "what": "Elfin·MAiRA 협동로봇과 复合机器人",
+   "segment": "기타",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.36kr.com/p/1282210409754629",
+   "evidence_refs": [
+    "e15"
+   ],
+   "note": "이동 로봇 단독 제품은 확인 못함"
+  },
+  {
+   "gid": "G10-023",
+   "name": "HANGCHA",
+   "verdict": "범위 안",
+   "what": "평형중·리치·팔레트트럭·스태커 '叉车机器人'(autonomous forklifts)과 AGV·AMR 제품군, 다차량 배차·자동 충전",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.hcforklift.com/news/news_read/261",
+   "evidence_refs": [
+    "e4",
+    "e5"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G10-024",
+   "name": "HANKE 汉科",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 소진, 홈페이지 주소를 알 수 없어 열지 못함"
+  },
+  {
+   "gid": "G10-025",
+   "name": "HELI 合力",
+   "verdict": "범위 안",
+   "what": "'合力堆垛式叉车AGV' 등 지게차형 AGV와 'FICS合力智能车队管理系统'",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.helichina.com/",
+   "evidence_refs": [
+    "e2",
+    "e3"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G10-026",
+   "name": "HERDAR 禾达智能",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "검색 결과에 해당 회사 없음."
+  },
+  {
+   "gid": "G10-027",
+   "name": "HINSON 兴颂机器人",
+   "verdict": "부품·소재",
+   "what": "'laser sensors, visual sensors, magnetic sensors, RFID sensors, optical communication sensors, drivers, and main controllers' 등 AGV·AMR·무인 지게차용 센서·제어기",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://cnmra.com/?p=8345",
+   "evidence_refs": [],
+   "note": "兴颂科技(Guangdong Hinson Technology)"
+  },
+  {
+   "gid": "G10-028",
+   "name": "HITO ROBOTIC SYSTEM",
+   "verdict": "범위 안",
+   "what": "SNEAK AMR(150mm, 100kg), Galaxy Battleship 중량 AMR 등 무궤도 내비게이션 물류 로봇",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://cnmra.com/?p=9313",
+   "evidence_refs": [
+    "e11"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G10-029",
+   "name": "HKT Robot 恒科通机器人",
+   "verdict": "부품·소재",
+   "what": "'AGV motors, steering drive wheels, differential drive wheels', AGV Lifting & Rotating Mechanism, gearbox, caster 등 AGV 구동 부품",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.agvmotor.com/",
+   "evidence_refs": [],
+   "note": "AGV Motor(HKT Robot) 브랜드, 완성차 아님"
+  },
+  {
+   "gid": "G10-030",
+   "name": "HRG 哈工库讯",
+   "verdict": "범위 안",
+   "what": "실내 레이저 SLAM 내비게이션 AGV(200kg/300kg)",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://roboticsandautomationnews.com/2019/10/22/hrg-launches-new-automated-guided-vehicle/26375",
+   "evidence_refs": [
+    "e9"
+   ],
+   "note": "원문은 HRG만 표기, '哈工库讯'은 확인 못함"
+  },
+  {
+   "gid": "G10-031",
+   "name": "HUACHENG",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 소진, 홈페이지 주소를 알 수 없어 열지 못함"
+  },
+  {
+   "gid": "G10-032",
+   "name": "HUAHENG",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 소진, 홈페이지 주소를 알 수 없어 열지 못함"
+  },
+  {
+   "gid": "G10-033",
+   "name": "HUAWEI",
+   "verdict": "범위 밖",
+   "what": "홈페이지 사업 영역: 企业业务, 运营商业务, 消费者业务, 华为云业务, 数字能源业务, 智能汽车解决方案业务",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.huawei.com/cn/",
+   "evidence_refs": [],
+   "note": "AGV·이동 로봇 제품 언급 없음. 연맹 회원 가입 이유는 확인 못함"
+  },
+  {
+   "gid": "G10-034",
+   "name": "HUAZH 拆零拣选专家",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "검색 결과에 해당 회사 없음."
+  },
+  {
+   "gid": "G10-035",
+   "name": "Hcrobot 恒昌",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://www.hcforklift.com/news/news_read/254",
+   "evidence_refs": [],
+   "note": "검색 결과에 해당 회사 없음. 가장 가까운 결과는 杭叉 계열 Zhejiang HCGZ Intelligence Technology Robotics Co., Ltd.(AGV/AMR fleets, 2,000+ projects)이나 원문에 중문명이 없어 '恒昌'과 같은지 확인 못함"
+  },
+  {
+   "gid": "G10-036",
+   "name": "HiCTRL 汇控",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "검색 결과에 해당 회사 없음."
+  },
+  {
+   "gid": "G10-037",
+   "name": "IDENCODER 艾迪科电子",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "검색 결과에 해당 회사 없음. 가장 가까운 결과는 BEI-IDEACOD(艾迪克, 엔코더)이나 같은 회사인지 확인 못함"
+  },
+  {
+   "gid": "G10-038",
+   "name": "INNO LIGHT",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 소진, 홈페이지 주소를 알 수 없어 열지 못함"
+  },
+  {
+   "gid": "G10-039",
+   "name": "INUCHIP 银牛",
+   "verdict": "부품·소재",
+   "what": "3D 깊이 인식·AI·SLAM 통합 칩 NU4000/NU4100과 로봇용 3D 기계비전 모듈 C158",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.donews.com/news/detail/1/3183254.html",
+   "evidence_refs": [],
+   "note": "검색 요약 기준(银牛微电子)"
+  },
+  {
+   "gid": "G10-040",
+   "name": "InnoFusion",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "검색 결과에 해당 회사 없음. 유사 이름 INNFOS, IntelliFusion, Innovusion이 검색됨"
+  },
+  {
+   "gid": "G10-041",
+   "name": "J-ELEPHANT 捷象灵越",
+   "verdict": "범위 안",
+   "what": "'托盘立库机器人VPR' 중심의 유연 입체창고(4~11m)",
+   "segment": "기타",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://m.tech.china.com/hea/articles/20260617/202606171895887.html",
+   "evidence_refs": [
+    "e10"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G10-042",
+   "name": "JATEN 嘉腾",
+   "verdict": "범위 안",
+   "what": "无人搬运车(AGV)·搬运机器人, 단팔 포크 AGV AGV-414-FSA200A",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.shifair.com/informationDetails/319817.html",
+   "evidence_refs": [
+    "e6"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G10-043",
+   "name": "JCSE",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 소진, 홈페이지 주소를 알 수 없어 열지 못함"
+  },
+  {
+   "gid": "G10-044",
+   "name": "JDL 京东物流",
+   "verdict": "범위 안",
+   "what": "智能仓储·물류 서비스와 '地狼' 货到人 搬运 로봇 등 狼族 로봇 운용",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://tech.ifeng.com/c/86vhgdfnXtr",
+   "evidence_refs": [
+    "e14"
+   ],
+   "note": "jdl.com 메인은 '智能仓储'만 표기"
+  },
+  {
+   "gid": "G10-045",
+   "name": "JHCTECH 集和诚",
+   "verdict": "부품·소재",
+   "what": "'物理 AI 核心硬件服务商'으로 엣지 컴퓨터·임베디드 PC·엣지 컨트롤러·차량용 컴퓨터, BRAV-7823 로봇 컨트롤러",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.jhctech.com.cn/",
+   "evidence_refs": [],
+   "note": "深圳市集和诚科技开发有限公司; AGV 언급 없음"
+  },
+  {
+   "gid": "G10-046",
+   "name": "JONHON",
+   "verdict": "부품·소재",
+   "what": "'中高端光、电、流体连接技术与设备'(커넥터·인터커넥트) 제조",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.jonhon.cn/",
+   "evidence_refs": [],
+   "note": "中航光电科技股份有限公司; AGV·충전 언급 없음"
+  },
+  {
+   "gid": "G10-047",
+   "name": "JUNGHEINRICH 永恒力",
+   "verdict": "범위 안",
+   "what": "Mobile Robots(Mobile Robot EAE 212a)와 automatische Lagersysteme",
+   "segment": "2",
+   "country": "DE",
+   "known_as": "",
+   "url": "https://www.jungheinrich.com/",
+   "evidence_refs": [
+    "e1"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G10-048",
+   "name": "JUNION",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "검색 결과에 해당 회사 없음."
+  },
+  {
+   "gid": "G10-049",
+   "name": "JWIPC 智微智能",
+   "verdict": "부품·소재",
+   "what": "산업용 컴퓨터·임베디드 PC·PAC 컨트롤러와 'Robotic Controller'",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.jwipc.com/",
+   "evidence_refs": [],
+   "note": "JWIPC Technology Co., Ltd.; 이동 로봇 언급 없음"
+  },
+  {
+   "gid": "G10-050",
+   "name": "KC 科聪",
+   "verdict": "부품·소재",
+   "what": "MRC5000 등 범용 이동 로봇 컨트롤러와 로봇 설계 소프트웨어(IEC 61131-3)",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://pdf.directindustry.com/pdf/zhejiang-kecong-control-technology-co-ltd/kc-totally-integrated-mobile-robot-solution/242124-1101464.html",
+   "evidence_refs": [],
+   "note": "浙江科聪控制技术有限公司, 검색 요약 기준(directindustry 원문 403)"
+  },
+  {
+   "gid": "G10-051",
+   "name": "KELi 科力",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 소진, 홈페이지 주소를 알 수 없어 열지 못함"
+  },
+  {
+   "gid": "G10-052",
+   "name": "KEYA ELECTRON",
+   "verdict": "부품·소재",
+   "what": "AGV·AMR용 DC 서보 모터(50W~15kW)·서보 드라이브(10~500A)·감속기, BLDC 컨트롤러",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://damodev.csdn.net/6af5869de5f4ca4eff90cd2b.html",
+   "evidence_refs": [],
+   "note": "济南科亚电子科技有限公司, 검색 요약 기준(원문 404)"
+  },
+  {
+   "gid": "G10-053",
+   "name": "KINGOR",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 소진, 홈페이지 주소를 알 수 없어 열지 못함"
+  },
+  {
+   "gid": "G10-054",
+   "name": "KOCEL 共享",
+   "verdict": "확인 불가",
+   "what": "共享装备股份有限公司: 주물 3D 프린팅 장비, 주물·금형·정밀가공, '智能装备'(내용 없음)",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.kocel.com/",
+   "evidence_refs": [],
+   "note": "AGV 언급 없음. 검색 요약: 자회사 共享智能装备有限公司(KOCEL INTELLIGENT MACHINERY) 홈페이지 kocel-robot.com은 503으로 열지 못함"
+  },
+  {
+   "gid": "G10-055",
+   "name": "KOFON",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 소진, 홈페이지 주소를 알 수 없어 열지 못함"
+  },
+  {
+   "gid": "G10-056",
+   "name": "KUNG FU ROBOTICS",
+   "verdict": "범위 안",
+   "what": "유연 생산·스마트 물류용 omnidirectional AGV, AI 비전 시스템, 클라우드 지휘 시스템",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.crunchbase.com/organization/kungfu-robotics",
+   "evidence_refs": [
+    "e16"
+   ],
+   "note": "검색 요약 기준(원문 403)"
+  },
+  {
+   "gid": "G10-057",
+   "name": "KUNWEI 坤维科技",
+   "verdict": "부품·소재",
+   "what": "六维力传感器, 关节扭矩传感器, 单轴力传感器 등 로봇용 힘 센서",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.36kr.com/p/2499706157586560",
+   "evidence_refs": [],
+   "note": "坤维科技, 검색 요약 기준"
+  },
+  {
+   "gid": "G10-058",
+   "name": "Kinco 步科",
+   "verdict": "부품·소재",
+   "what": "AGV·AMR용 iWMC 일체형 서보 휠 모듈(서보 모터·드라이브·감속기·엔코더·휠 일체, CANopen)",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.robotics247.com/article/kinco-iwmc-integrated-servo-wheel-modules-for-mobile-material-handling",
+   "evidence_refs": [],
+   "note": "검색 요약 기준. kinco.com은 동명 장갑 회사"
+  },
+  {
+   "gid": "G10-059",
+   "name": "Kübler",
+   "verdict": "부품·소재",
+   "what": "엔코더, 베어링리스 엔코더, 모터 피드백, 슬립링, 안전 속도 모니터 등 측정·전송 제품",
+   "segment": "불명",
+   "country": "DE",
+   "known_as": "",
+   "url": "https://www.kuebler.com/",
+   "evidence_refs": [],
+   "note": "홈페이지에 AGV 언급 없음"
+  }
+ ]
+}

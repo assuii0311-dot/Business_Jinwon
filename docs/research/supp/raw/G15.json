@@ -1,0 +1,1626 @@
+{
+ "batch": "G15",
+ "searches_used": 34,
+ "site_searches_used": 0,
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "TE-A06",
+   "segment": "2",
+   "method": "レーザーSLAM方式 回転昇降型搬送ロボット（JX-600）",
+   "summary": "KYM機械商事가 판매하는 JX-600은 최대 600kg을 싣는 레이저 SLAM 회전·승강형 반송 로봇으로, 승강 플랫폼 850×650mm, 최대 승강 60±2mm, 위치결정 정밀도 ±5mm, 자동충전 대응, 가격은 요상담, 표준기 납기 수주 후 약 3개월이라고 적혀 있다. 제조사는 명시되지 않음 (분야: 물류창고·공장·EC 물류센터)",
+   "field": "물류창고·공장",
+   "figure": "600",
+   "unit": "kg",
+   "evidence_type": "주장",
+   "source_name": "イプロス 製品ページ (KYM機械商事)",
+   "source_type": "기업 자료",
+   "url": "https://mono.ipros.com/product/detail/2001661640/",
+   "location": "제품 상세(仕様表·価格·納期)",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e2",
+   "item": "TE-A04",
+   "segment": "2",
+   "method": "CarryBot（自律移動ロボット）",
+   "summary": "SHI合同会社(사이타마 가와구치 상사, 주로 중국산 수입품 판매)가 판매하는 CarryBot 1/2/3은 최대 적재 150kg, 마커리스 V-SLAM, 최장 12시간 가동의 AMR로 마이크로 풀필먼트 센터·공장용이라고 소개된다. 제조사·원산지는 명시되지 않음 (분야: MFC·공장·창고·리테일)",
+   "field": "MFC·공장·리테일",
+   "figure": "150",
+   "unit": "kg",
+   "evidence_type": "주장",
+   "source_name": "イプロス 製品ページ (SHI合同会社)",
+   "source_type": "기업 자료",
+   "url": "https://www.ipros.com/product/detail/2001532390/",
+   "location": "제품 상세(仕様表)",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e3",
+   "item": "TE-B05",
+   "segment": "2",
+   "method": "AGVロボ（協働ロボット搭載AGV、オートツールチェンジャー、磁気テープ走行、非接触給電）",
+   "summary": "アイズロボ의 AGVロボ는 협동로봇을 실은 AGV로 자동 툴체인저로 핸드를 바꿔 운반·적재·나사 체결을 하고, 자기 테이프로 주행하며 비접촉 급전으로 24시간 무인 작업을 한다고 적혀 있다 (분야: 제조 현장)",
+   "field": "제조",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "イプロス 製品ページ (アイズロボ)",
+   "source_type": "기업 자료",
+   "url": "https://mono.ipros.com/product/detail/2000655572/",
+   "location": "제품 상세",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e4",
+   "item": "TE-A04",
+   "segment": "2",
+   "method": "自律走行搬送ロボット『iSONA』",
+   "summary": "アローズエンジニアリング(반도체 부대사업 회사)가 취급하는 iSONA는 공장·물류창고 반송 공정용 자율주행 반송 로봇으로 자율주행 정밀도 ±3mm, API 인터페이스와 실시간 모니터링, 컨베이어·리프트 등 주변기기 확장을 적고 있다 (분야: 공장·물류창고)",
+   "field": "공장·물류창고",
+   "figure": "±3",
+   "unit": "mm",
+   "evidence_type": "주장",
+   "source_name": "イプロス 製品ページ (アローズエンジニアリング)",
+   "source_type": "기업 자료",
+   "url": "https://mono.ipros.com/product/detail/2001540613/",
+   "location": "제품 상세",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e5",
+   "item": "TE-A04",
+   "segment": "2",
+   "method": "次世代AMR 月光 GK400",
+   "summary": "テクトレ(로봇·IoT·5G 하이테크 제품 수입)가 취급하는 AMR 月光 GK400은 가반 400kg, 정지 정밀도 최고 ±10mm, 도킹 정밀도 ±5mm(옵션 하향 카메라), 실내 레이저 SLAM, 1시간 충전 8시간 가동이라고 적혀 있다. 2000kg 이상 중량 AMR도 취급 (분야: 금속가공·용접·도장 현장)",
+   "field": "공장",
+   "figure": "400",
+   "unit": "kg",
+   "evidence_type": "주장",
+   "source_name": "イプロス 製品ページ (テクトレ)",
+   "source_type": "기업 자료",
+   "url": "https://www.ipros.com/product/detail/2001516176/",
+   "location": "제품 상세(仕様)",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e6",
+   "item": "TE-D07",
+   "segment": "2",
+   "method": "HAIPICK（HAIPICK A42）",
+   "summary": "センコー商事(センコー 물류그룹 종합상사)가 HAIPICK 로봇을 판매하며, 한 번에 최대 8케이스(최대 300kg)를 동시 반송하고 1~5.53m(표준 4.33m) 높이에서 피킹한다고 소개한다. 제조사는 페이지에 명시되지 않음 (분야: 물류창고)",
+   "field": "물류창고",
+   "figure": "300",
+   "unit": "kg/회",
+   "evidence_type": "주장",
+   "source_name": "イプロス 製品ページ (センコー商事)",
+   "source_type": "기업 자료",
+   "url": "https://mono.ipros.com/product/detail/2000792673/",
+   "location": "제품 상세",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e7",
+   "item": "TE-A07",
+   "segment": "2",
+   "method": "誘導方式の搬送ロボット『SIGNAS』（サインポスト誘導式）",
+   "summary": "テックトレーディング(정밀기계부품·반송기기 상사)의 SIGNAS는 카메라가 표지(サインポスト)를 인식해 주행하는 반송 로봇으로 경로 테이프나 맵 재설정 없이 표지 배치로 경로를 바꾸며, 건물 간 반송·연결 대차 견인 용도라고 적혀 있다 (분야: 공장)",
+   "field": "공장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "イプロス 製品ページ (テックトレーディング)",
+   "source_type": "기업 자료",
+   "url": "https://mono.ipros.com/product/detail/2000792623/",
+   "location": "제품 상세",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e8",
+   "item": "TE-A04",
+   "segment": "2",
+   "method": "自動搬送ロボット「AMR/AGV/AGF」取扱製品",
+   "summary": "三栄電子(1968년 설립 전자부품 상사)가 FEXA(FEXA-D·FEXA-M), LONYU, AiTEN, Quicktron, Mulutiway Lobotics, IPLUSMOBOT, E-P의 AMR/AGV/AGF를 적재 50kg~700,000kg 범위로 취급한다고 적고 있다 (분야: 공장·물류)",
+   "field": "공장·물류",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "イプロス 製品ページ (三栄電子)",
+   "source_type": "기업 자료",
+   "url": "https://mono.ipros.com/product/detail/2001547301/",
+   "location": "제품 상세(資料案内)",
+   "source_date": "2025-09",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e9",
+   "item": "TE-A05",
+   "segment": "2",
+   "method": "台車搬送用AGV・AMR『AMI-Carry』（AMI-Carry-C / AMI-Carry-D）",
+   "summary": "フィブイントラロジスティクス의 AMI-Carry는 기존 かご台車(C형)·ドーリー台車(D형)를 그대로 쓰는 대차 반송 AGV/AMR로 SLAM과 2차원 코드 하이브리드 제어, 자동충전을 적고 있다. 같은 회사는 仕分け용 AMR 『ジェニアント』도 게재 (분야: EC·일용품·의류·신선식품 물류창고)",
+   "field": "물류창고",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "イプロス 製品ページ (フィブイントラロジスティクス)",
+   "source_type": "기업 자료",
+   "url": "https://www.ipros.com/product/detail/2001521165/",
+   "location": "제품 상세",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e10",
+   "item": "TE-M01",
+   "segment": "0",
+   "method": "Smart Factory事業（協働ロボット・AGV/AMRを取り入れたシステム）",
+   "summary": "ホリゾン・ジャパン(제본·지가공 기계)은 2019년부터 협동로봇과 AGV·AMR을 넣은 시스템을 전개해 후가공 자동화, 자동 포장, 타사 인쇄기 용지 반송, 자사 공장 부품 조달 자동화 AGV/AMR 시스템을 소개한다. 로봇 브랜드는 명시되지 않음 (분야: 인쇄·제본 공장)",
+   "field": "인쇄·제본 공장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "イプロス 製品ページ (ホリゾン・ジャパン)",
+   "source_type": "기업 자료",
+   "url": "https://www.ipros.com/product/detail/2001138570/",
+   "location": "제품 상세(Smart Factory事業のご案内)",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e11",
+   "item": "TE-F11",
+   "segment": "기타",
+   "method": "食肉 搬送 ロボット（食肉専用ハンド、走行軸付きロボット）",
+   "summary": "ニイガタ機電은 냉동 식육을 로봇으로 반송해 가공기에 공급하는 자동화 시스템을 게재하며 식육 전용 핸드, '走行軸付きロボット' 납입 예 카탈로그를 언급한다. 회사는 FA와 의료기기 분야를 다룬다고 적고 있다 (분야: 식품 공장)",
+   "field": "식품 공장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "イプロス 製品ページ (ニイガタ機電)",
+   "source_type": "기업 자료",
+   "url": "https://mono.ipros.com/product/detail/2000568637/",
+   "location": "제품 상세",
+   "source_date": "2023-06",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e12",
+   "item": "TE-D07",
+   "segment": "1",
+   "method": "水平搬送ラック アイシャトル（シャトル台車）",
+   "summary": "三進金属工業의 アイシャトル은 레인 위 셔틀 대차가 팔레트 화물을 반송해 고밀도 보관을 하는 랙으로, 선입선출·선입후출, 냉장 사양, 간이 재고 시스템 추가가 가능하고 전기공사가 거의 없다고 적혀 있다. '某倉庫様' 도입 사례 1건 게재 (분야: 창고·냉장 창고)",
+   "field": "창고",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "イプロス 製品ページ (三進金属工業)",
+   "source_type": "기업 자료",
+   "url": "https://www.ipros.com/product/detail/2000419625/",
+   "location": "제품 상세",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e13",
+   "item": "TE-B05",
+   "segment": "2",
+   "method": "30kg可搬ロボット付きAMR『REX16』（REX16AMR-III）",
+   "summary": "フォースウェーブ・パートナーズ의 REX16AMR-III는 협동로봇을 실은 AMR로 30kg 워크·지그를 반송하며 X·Y·θ 3축 보정으로 1.5~1.7m 앞 φ40 구멍에 φ38 봉을 넣는 위치결정, 비접촉 급전 24시간 가동, 공작기계 직접 세팅을 적고 있다 (분야: 공장 공정 간 반송)",
+   "field": "공장",
+   "figure": "30",
+   "unit": "kg",
+   "evidence_type": "주장",
+   "source_name": "イプロス 製品ページ (フォースウェーブ・パートナーズ)",
+   "source_type": "기업 자료",
+   "url": "https://mono.ipros.com/product/detail/2001645908/",
+   "location": "제품 상세",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e14",
+   "item": "TE-F12",
+   "segment": "2",
+   "method": "JAKA Zu 7（研究開発用搬送ロボット・AGV向け協働ロボット）／ROS対応台車ロボット",
+   "summary": "ヴイストン(커뮤니케이션·연구개발용 로봇 제조사)은 중국 JAKA의 6축 협동로봇 Zu 7(가반 7kg, 반복정밀도 ±0.02mm)을 연구개발용 반송 로봇·AGV 용도로 게재하고, ROS 대응 대차 로봇과 대차용 로봇암 AMIR 740 카탈로그도 올리고 있다 (분야: 연구·교육)",
+   "field": "연구·교육",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "イプロス 製品ページ (ヴイストン)",
+   "source_type": "기업 자료",
+   "url": "https://mono.ipros.com/product/detail/2001227518/",
+   "location": "제품 상세·관련 카탈로그",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e15",
+   "item": "NEW",
+   "segment": "2",
+   "method": "空中搬送ロボット GOCOOL（ゴクー）",
+   "summary": "ダブル技研의 GOCOOL은 4개의 와이어로 끝단 유닛을 상하좌우로 움직이는 공중 반송형 시스템으로, 창고·시장 하역, 온실 파종·살포, 가공기 워크 착탈 등을 용도로 든다. 가반·작업 범위·속도는 페이지에 없음 (분야: 물류·농업·제조)",
+   "field": "물류·농업·제조",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "イプロス 製品ページ (ダブル技研)",
+   "source_type": "기업 자료",
+   "url": "https://mono.ipros.com/product/detail/2000642091/",
+   "location": "제품 상세",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e16",
+   "item": "TE-G01",
+   "segment": "기타",
+   "method": "間欠可変速付き汎用コンベア／自動縁貼機パネル投入ロボットシステム",
+   "summary": "スターテクノ는 반송 로봇 카테고리에 간헐 가변속 범용 컨베이어 시스템과 로봇으로 패널을 자동 투입하는 시스템을 게재하며 산업용 로봇 시스템 개발·설계를 사업으로 적고 있다 (분야: 공장)",
+   "field": "공장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "イプロス 搬送ロボット カテゴリ",
+   "source_type": "기업 자료",
+   "url": "https://mono.ipros.com/category/07acb2ec7fd4fc47/index.html",
+   "location": "카테고리 목록(スターテクノ 항목)",
+   "source_date": "2026-12",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e17",
+   "item": "TE-F11",
+   "segment": "기타",
+   "method": "HIWIN 産業用ロボット／ウエハ搬送ロボット【Aシリーズ】【Eシリーズ】",
+   "summary": "ハイウィン은 직동 부품, 산업용 로봇, 위치결정 시스템을 사업으로 적고, 반송 로봇 카테고리에 2-12인치 웨이퍼 반송 로봇 A·E 시리즈를 게재한다 (분야: 반도체·공장)",
+   "field": "반도체·공장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "イプロス 搬送ロボット カテゴリ",
+   "source_type": "기업 자료",
+   "url": "https://mono.ipros.com/category/07acb2ec7fd4fc47/index.html",
+   "location": "카테고리 목록(ハイウィン 항목)",
+   "source_date": "2026-12",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e18",
+   "item": "TE-F12",
+   "segment": "기타",
+   "method": "カメラ内蔵協働型ロボット『テックマンロボット』／ASPINA AMR",
+   "summary": "プレミアエンジニアリング은 테크맨 협동로봇 판매·지원과 ASPINA AMR 제안을 사업으로 적고 카메라 내장 협동로봇을 게재한다 (분야: 공장)",
+   "field": "공장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "イプロス 搬送ロボット カテゴリ",
+   "source_type": "기업 자료",
+   "url": "https://mono.ipros.com/category/07acb2ec7fd4fc47/index.html",
+   "location": "카테고리 목록(プレミアエンジニアリング 항목)",
+   "source_date": "2026-12",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e19",
+   "item": "TE-A11",
+   "segment": "기타",
+   "method": "모듈형 산업용 리프트(화물 모듈러 리프트)／무인 지게차·물류 로봇 유통",
+   "summary": "삼성로지피아(충남 아산)는 지게차 등 물류 장비를 공급하며 삼성E&A와 공장 제작·현장 조립형 모듈형 산업용 리프트를 공동 개발해 특허를 냈고(공정 약 30일→1일, 대표 발언), 송도 대형 바이오 공장에 도입됐으며, 무인 지게차·물류 로봇은 글로벌 기업과 협업해 국내 유통을 추진한다고 보도됐다 (분야: 바이오 공장·물류)",
+   "field": "바이오 공장·물류",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "MTN 머니투데이방송",
+   "source_type": "언론",
+   "url": "https://news.mtn.co.kr/news-detail/2026030316431761854",
+   "location": "기사 본문",
+   "source_date": "2026-03",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e20",
+   "item": "TE-G01",
+   "segment": "기타",
+   "method": "이송 컨베이어–팔레타이징–택배 포장 연속 공정(델타 로봇·수직다관절 로봇)",
+   "summary": "아테스(ARTES, 자동화 설비 전문 기업)는 한국포장전 2025에서 이송 컨베이어→팔레타이징→택배 포장으로 이어지는 박스 포장 공정을 시연하고 델타 로봇과 수직다관절 로봇을 핵심 라인업으로 내세웠다 (분야: 포장·물류)",
+   "field": "포장·물류",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "산업일보",
+   "source_type": "언론",
+   "url": "https://kidd.co.kr/news/243738",
+   "location": "기사 본문",
+   "source_date": "2025-10",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e21",
+   "item": "NEW",
+   "segment": "기타",
+   "method": "自動包装システム・包装関連FAシステム",
+   "summary": "진성테크템은 1986년 설립된 자동포장시스템·포장 관련 FA 시스템 업체로 소개된다 (분야: 포장)",
+   "field": "포장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "산업일보",
+   "source_type": "언론",
+   "url": "https://kidd.co.kr/news/175208",
+   "location": "검색 결과 요약",
+   "source_date": "",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": ""
+  }
+ ],
+ "prices": [],
+ "handoff_specs": [
+  {
+   "ref": "e1",
+   "existing_ev": "",
+   "product": "JX-600",
+   "maker": "(미기재) / 판매 KYM機械商事",
+   "handoff": "回転昇降(リフト)型 棚・台車搬送",
+   "height_mm": "최대 승강 60±2 (최저 지상고 25)",
+   "precision_mm": "±5 (자세각 ±0.5°)",
+   "max_kg": "600",
+   "max_size": "승강 플랫폼 850×650",
+   "cycle_s": "",
+   "signal": "Wi-Fi 로밍",
+   "safety": "전후 LiDAR",
+   "note": "QR코드 고정밀 위치결정 옵션, 자동충전 대응"
+  },
+  {
+   "ref": "e5",
+   "existing_ev": "",
+   "product": "月光 GK400",
+   "maker": "(테크트레 취급)",
+   "handoff": "",
+   "height_mm": "",
+   "precision_mm": "정지 ±10, 도킹 ±5(옵션 하향 카메라)",
+   "max_kg": "400",
+   "max_size": "본체 550×800×300",
+   "cycle_s": "",
+   "signal": "Wi-Fi(옵션 4G/5G)",
+   "safety": "듀얼 라이다 360°, 3D 카메라, 범퍼, 비상정지 2개",
+   "note": ""
+  },
+  {
+   "ref": "e4",
+   "existing_ev": "",
+   "product": "iSONA",
+   "maker": "(アローズエンジニアリング 취급)",
+   "handoff": "컨베이어·리프트 등 주변기기 확장",
+   "height_mm": "",
+   "precision_mm": "±3(바닥 상태에 따라 변동)",
+   "max_kg": "",
+   "max_size": "",
+   "cycle_s": "",
+   "signal": "API",
+   "safety": "",
+   "note": ""
+  },
+  {
+   "ref": "e13",
+   "existing_ev": "",
+   "product": "REX16AMR-III",
+   "maker": "フォースウェーブ・パートナーズ",
+   "handoff": "협동로봇 탑재 AMR, 공작기계 직접 세팅",
+   "height_mm": "",
+   "precision_mm": "X·Y·θ 3축 보정, 1.5~1.7m 앞 φ40 구멍에 φ38 봉 삽입",
+   "max_kg": "30",
+   "max_size": "",
+   "cycle_s": "",
+   "signal": "",
+   "safety": "",
+   "note": "비접촉 급전"
+  },
+  {
+   "ref": "e6",
+   "existing_ev": "",
+   "product": "HAIPICK A42",
+   "maker": "(미기재) / 판매 センコー商事",
+   "handoff": "케이스 피킹(랙 선반)",
+   "height_mm": "1000~5530(표준 4330)",
+   "precision_mm": "",
+   "max_kg": "300(최대 8케이스/회)",
+   "max_size": "",
+   "cycle_s": "",
+   "signal": "",
+   "safety": "",
+   "note": ""
+  },
+  {
+   "ref": "e2",
+   "existing_ev": "",
+   "product": "CarryBot 1/2/3",
+   "maker": "(미기재) / 판매 SHI合同会社",
+   "handoff": "선반·트레이 적재(CarryBot 2: 1단 30kg)",
+   "height_mm": "",
+   "precision_mm": "",
+   "max_kg": "150",
+   "max_size": "600×525×1377",
+   "cycle_s": "",
+   "signal": "",
+   "safety": "",
+   "note": "14인치 터치패널"
+  }
+ ],
+ "chain_cases": [],
+ "domestic_supply": [],
+ "players": [
+  {
+   "name": "KYM機械商事株式会社 (KYM Kikai Shoji)",
+   "country": "JP",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "JX-600 レーザーSLAM方式 回転昇降型搬送ロボット(최대 600kg) 판매; 본업은 포장기계 수입·판매",
+   "url": "https://kym-kikai.co.jp/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "제조사 미기재",
+   "evidence_refs": [
+    "e1"
+   ]
+  },
+  {
+   "name": "SHI合同会社 (SHI LLC)",
+   "country": "JP",
+   "category": "PC01 배송 로봇(서비스형) / PC02 산업용 AMR·AGV",
+   "product": "CarryBot 1/2/3 AMR 판매(중국산 수입품 상사)",
+   "url": "https://shillc.cloudfree.jp/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "제조사 미기재, 무료 체험 기간 있음",
+   "evidence_refs": [
+    "e2"
+   ]
+  },
+  {
+   "name": "アイズロボ株式会社 (Aiz Robo)",
+   "country": "JP",
+   "category": "PC09 피스 피킹·로봇팔 키팅 / PC02 산업용 AMR·AGV",
+   "product": "AGVロボ(협동로봇 탑재 AGV), 산업용 로봇 기획·설계·제조·설치",
+   "url": "https://www.aizrobo.co.jp/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e3"
+   ]
+  },
+  {
+   "name": "アローズエンジニアリング株式会社 (Arrows Engineering)",
+   "country": "JP",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "自律走行搬送ロボット iSONA 취급; 반도체 부대사업",
+   "url": "http://www.arrows.co.jp/",
+   "medical_reference": "",
+   "api": "API 인터페이스, 실시간 모니터링(페이지 기재)",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "name": "テクトレ株式会社 (Techtrade)",
+   "country": "JP",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "AMR 月光(GK) 시리즈 GK400, 2000kg 이상 중량 AMR, AGF",
+   "url": "https://techtrade.jp/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "제품 사이트 https://gekkou.ai/products/amr/gk-400/",
+   "evidence_refs": [
+    "e5"
+   ]
+  },
+  {
+   "name": "センコー商事株式会社 (Senko Shoji)",
+   "country": "JP",
+   "category": "PC28 토트·랙 이송 로봇(ACR·GTP) / PC20 물류·병원 자동화 SI·컨설팅",
+   "product": "HAIPICK(A42) 판매, 물류기기·물류 IT",
+   "url": "https://www.senko-shoji.co.jp/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "センコー 그룹 상사",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "name": "テックトレーディング株式会社 (Tech Trading)",
+   "country": "JP",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "SIGNAS サインポスト誘導式 搬送ロボット; 정밀기계부품·반송기기 상사",
+   "url": "http://techtrading.co.jp/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e7"
+   ]
+  },
+  {
+   "name": "三栄電子株式会社 (Sanei Electronics)",
+   "country": "JP",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "AMR/AGV/AGF 취급(FEXA, LONYU, AiTEN, Quicktron, Mulutiway Lobotics, IPLUSMOBOT, E-P)",
+   "url": "http://www.3ei.co.jp/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "전자부품 상사, 청소·반송 로봇 취급",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "name": "フィブイントラロジスティクス株式会社 (Fives Intralogistics Japan)",
+   "country": "JP",
+   "category": "PC02 산업용 AMR·AGV / PC14 컨베이어·트레이 핸들링·버퍼",
+   "product": "AMI-Carry 대차 반송 AGV/AMR, ジェニアント 仕分けAMR, 소터·디팔레타이징 로봇·자동보관",
+   "url": "https://fivesintralogistics.jp/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "모회사 관계로 프랑스 Syleps 언급",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "name": "ホリゾン・ジャパン株式会社 (Horizon Japan)",
+   "country": "JP",
+   "category": "PC20 물류·병원 자동화 SI·컨설팅",
+   "product": "Smart Factory 사업: 협동로봇·AGV/AMR 시스템(제본·지가공 기계 제조사)",
+   "url": "http://www.horizon.co.jp",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "name": "ニイガタ機電株式会社 (Niigata Kiden)",
+   "country": "JP",
+   "category": "PC20 물류·병원 자동화 SI·컨설팅",
+   "product": "식육 반송 로봇 시스템, 走行軸付きロボット 납입; FA·의료기기",
+   "url": "http://www.niigata-kiden.co.jp",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "name": "三進金属工業株式会社 (Sanshin Metal Industry)",
+   "country": "JP",
+   "category": "PC11 소형 AS/RS·VLM",
+   "product": "水平搬送ラック アイシャトル, 이동 랙·팔레트 랙·자동창고",
+   "url": "https://www.sanshinkinzoku.co.jp/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "フォースウェーブ・パートナーズ株式会社 (The 4th-Wave Partners)",
+   "country": "JP",
+   "category": "PC09 피스 피킹·로봇팔 키팅 / PC02 산업용 AMR·AGV",
+   "product": "REX16AMR-III 협동로봇 탑재 AMR(30kg)",
+   "url": "https://www.the4th-wave.co.jp/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "ヴイストン株式会社 (Vstone)",
+   "country": "JP",
+   "category": "PC10 협동로봇 / PC22 대학·연구소",
+   "product": "JAKA 협동로봇 판매, ROS 대응 연구용 대차 로봇, 대차용 로봇암 AMIR 740",
+   "url": "https://www.vstone.co.jp/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "ダブル技研株式会社 (Double Giken)",
+   "country": "JP",
+   "category": "PC09 피스 피킹·로봇팔 키팅",
+   "product": "空中搬送ロボット GOCOOL(ゴクー), 로봇 핸드·로봇 비전",
+   "url": "https://www.j-d.co.jp/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "name": "スターテクノ株式会社 (Star Techno)",
+   "country": "JP",
+   "category": "PC14 컨베이어·트레이 핸들링·버퍼 / PC20 물류·병원 자동화 SI·컨설팅",
+   "product": "범용 컨베이어 시스템, 산업용 로봇 시스템 개발·설계",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "홈페이지 미확인",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "ハイウィン株式会社 (HIWIN Japan)",
+   "country": "JP",
+   "category": "PC10 협동로봇 / PC09 피스 피킹·로봇팔 키팅",
+   "product": "산업용 로봇, 직동 부품, 웨이퍼 반송 로봇",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "웨이퍼 반송 로봇은 반도체 전용; 홈페이지 미확인",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "name": "プレミアエンジニアリング株式会社 (Premier Engineering)",
+   "country": "JP",
+   "category": "PC10 협동로봇 / PC20 물류·병원 자동화 SI·컨설팅",
+   "product": "Techman 협동로봇 판매·지원, ASPINA AMR 제안",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "홈페이지 미확인",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "name": "삼성로지피아 (Samsung Logipia)",
+   "country": "KR",
+   "category": "PC14 컨베이어·트레이 핸들링·버퍼 / PC02 산업용 AMR·AGV",
+   "product": "지게차 등 물류 장비 공급, 모듈형 산업용 리프트, 무인 지게차·물류 로봇 국내 유통 추진",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "korea": "충남 아산 공장, 전국 유통망",
+   "note": "KOREA MAT 2026(COPHEX) 참가; 협업 글로벌 기업명 미공개",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "아테스 (ARTES)",
+   "country": "KR",
+   "category": "PC14 컨베이어·트레이 핸들링·버퍼 / PC09 피스 피킹·로봇팔 키팅",
+   "product": "이송 컨베이어·팔레타이징·택배 포장 라인, 델타 로봇·수직다관절 로봇",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "korea": "국내 업체",
+   "note": "로봇 제조 주체는 기사에 명시되지 않음",
+   "evidence_refs": [
+    "e20"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "TE-D07",
+   "where": "某倉庫様(일본, 창고)",
+   "what": "三進金属工業 水平搬送ラック アイシャトル",
+   "period": "",
+   "status": "불명",
+   "detail": "제품 페이지에 도입 사례 1건으로 게재, 규모 미기재",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "item": "TE-A11",
+   "where": "송도 대형 바이오 공장(한국, 제조)",
+   "what": "삼성로지피아·삼성E&A 모듈형 산업용 리프트",
+   "period": "2025~2026 보도",
+   "status": "불명",
+   "detail": "공장 제작·현장 조립, 공정 약 30일→1일(대표 발언)",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "item": "TE-M01",
+   "where": "ホリゾン 자사 공장(일본, 제본기계 제조)",
+   "what": "부품 조달 자동화 AGV/AMR 시스템",
+   "period": "2019~ (Smart Factory 사업 시작)",
+   "status": "불명",
+   "detail": "로봇 브랜드·대수 미기재",
+   "evidence_refs": [
+    "e10"
+   ]
+  }
+ ],
+ "tech_cards": [
+  {
+   "item": "NEW",
+   "name": "空中搬送ロボット（ワイヤー懸垂式）GOCOOL",
+   "기능": "4개 와이어로 끝단 유닛을 공중에서 상하좌우로 움직여 물건을 옮기거나 작업",
+   "작동 원리": "4本のワイヤーで先端ユニットを上下左右自在に動かす",
+   "대표 제품·공급사": "ダブル技研 GOCOOL(ゴクー)",
+   "용량·처리량": "",
+   "크기·설치 조건": "",
+   "적용 사례": "[물류] 창고·시장 하역 / [공장] 가공기 워크 착탈 / [농업] 온실 파종·살포",
+   "연동 방식": "",
+   "가격": "",
+   "알려진 문제": "",
+   "evidence_refs": [
+    "e15"
+   ]
+  }
+ ],
+ "not_found": [
+  {
+   "item": "G15 확인 불가 행(한국 출품사)",
+   "queries": [
+    "비티알수성 AMR AGV",
+    "비티알수성 회사",
+    "신한에프에이시스템 로봇",
+    "씨엠티 물류자동화 로봇 포장",
+    "씨엠티 컨베이어 물류자동화 시스템 회사",
+    "알토스 실험실 로봇 장비",
+    "알토스 KOREA LAB 전시 로봇 분석장비",
+    "\"에스더블유에프\" 게이트원 로봇",
+    "오르스마트테크 물류자동화",
+    "유로사이언스 실험실 자동화 로봇",
+    "퓨리텍 AMR 제약 클린룸",
+    "퓨리텍 제약 이송 장비 회사",
+    "넥스캠 실험실 로봇",
+    "디아이바이오 로봇 실험",
+    "아이에스피 주식회사 AGV 자율주행 포장 로봇",
+    "에이앤아이 자율주행 AMR 제약",
+    "에이앤아이 제약 자동화 무인 운반 로봇",
+    "엠에스로보틱스 로봇",
+    "유니컨트롤스코리아 기송관 병원",
+    "델타봇 주식회사 이송 로봇",
+    "한선임펙스 이송 로봇 제약",
+    "COPHEX 2026 AMR 무인 이송 참가기업"
+   ],
+   "note": "KOREA MAT·KOREA PACK 참가업체 검색 페이지는 'COMING SOON' 상태라 출품사 상세를 열 수 없었음"
+  }
+ ],
+ "collection_notes": [
+  "KOREA MAT 2026 통합 참가업체 검색(koreamat.org)과 koreapack 참가업체 검색은 2026-12-09 기준 'COMING SOON'으로 출품사 상세·소개를 볼 수 없었다. 한국 출품사 29곳 중 16곳은 일반 검색으로도 회사를 특정하지 못했다.",
+  "이프로스 搬送ロボット 카테고리(https://mono.ipros.com/category/07acb2ec7fd4fc47/index.html, 약 35만 자)를 끝까지 읽어 회사별 게재 제품을 확인했다. 게재 기업에는 냉동기·제본기·입퇴실 관리 등 반송 로봇과 무관한 회사가 섞여 있다.",
+  "판매사 페이지(KYM機械商事 JX-600, SHI合同会社 CarryBot, センコー商事 HAIPICK)는 제조사를 적지 않는다. 三栄電子 자료에는 FEXA, LONYU, AiTEN, Quicktron, Mulutiway Lobotics, IPLUSMOBOT, E-P가 취급 메이커로 나온다.",
+  "Meet New Solution 게재 페이지의 ニチエツ株式会社('重量物搬送のロボティクス')는 제품 세부가 없어 따로 확인하지 못했다. 공식 사이트 링크는 https://ota-tech.biz/202512/.",
+  "퓨리텍은 '주식회사 퓨리텍'(크린룸 소모품)과 'Puritech Corporation'(충전·캡핑 장비) 두 곳이 검색되어 출품사가 어느 쪽인지 가리지 못했다.",
+  "이타코리아가 총판인 ATLANTA STRETCH가 스스로 이동하며 랩핑하는 AI 제품을 한국에 공개할 예정이라는 보도가 있다(산업일보 2025)."
+ ],
+ "scope": [
+  {
+   "gid": "G15-001",
+   "name": "(주) 비티알수성",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_search.asp",
+   "evidence_refs": [],
+   "note": "검색 2회('비티알수성 AMR AGV','비티알수성 회사')로 같은 이름 회사를 찾지 못함. '비티알' 상호 법인 2곳이 나왔으나 동일성 미확인. KOREA MAT 참가업체 검색 페이지는 'COMING SOON' 상태"
+  },
+  {
+   "gid": "G15-002",
+   "name": "(주) 신한에프에이시스템",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_search.asp",
+   "evidence_refs": [],
+   "note": "검색 '신한에프에이시스템 로봇' 결과에 해당 회사 없음"
+  },
+  {
+   "gid": "G15-003",
+   "name": "(주) 씨엠티",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_search.asp",
+   "evidence_refs": [],
+   "note": "검색 2회('씨엠티 물류자동화 로봇 포장','씨엠티 컨베이어 물류자동화 시스템 회사') 결과에 해당 회사 없음"
+  },
+  {
+   "gid": "G15-004",
+   "name": "(주) 알토스",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_search.asp",
+   "evidence_refs": [],
+   "note": "검색 2회('알토스 실험실 로봇 장비','알토스 KOREA LAB 전시 로봇 분석장비') 결과에 해당 회사 없음"
+  },
+  {
+   "gid": "G15-005",
+   "name": "(주) 에스더블유에프 & 게이트원",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_search.asp",
+   "evidence_refs": [],
+   "note": "검색 '\"에스더블유에프\" 게이트원 로봇' 결과에 해당 회사 없음"
+  },
+  {
+   "gid": "G15-006",
+   "name": "(주) 오르스마트테크",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_search.asp",
+   "evidence_refs": [],
+   "note": "검색 '오르스마트테크 물류자동화' 결과에 해당 회사 없음"
+  },
+  {
+   "gid": "G15-007",
+   "name": "(주) 유로사이언스",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_search.asp",
+   "evidence_refs": [],
+   "note": "검색 '유로사이언스 실험실 자동화 로봇' 결과에 해당 회사 없음"
+  },
+  {
+   "gid": "G15-008",
+   "name": "(주) 진성테크템",
+   "verdict": "범위 밖",
+   "what": "자동포장시스템 및 포장 관련 FA시스템 전문 업체(1986년 설립), 비전 연동 델타 로봇 언급",
+   "segment": "기타",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://kidd.co.kr/news/175208",
+   "evidence_refs": [
+    "e21"
+   ],
+   "note": "검색 요약(산업일보, komachine 기업 페이지). komachine 페이지는 열었으나 본문이 비어 있음"
+  },
+  {
+   "gid": "G15-009",
+   "name": "(주) 코리아사이언텍",
+   "verdict": "범위 밖",
+   "what": "무기분석 전문기업으로 마이크로웨이브 전처리 시스템·휴대용 성분분석기를 전시(KOREA LAB 2022 기사)",
+   "segment": "기타",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://kidd.co.kr/news/227888",
+   "evidence_refs": [],
+   "note": "검색 요약만, 원문 미열람"
+  },
+  {
+   "gid": "G15-010",
+   "name": "(주) 퓨리텍",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://puritech.tradekorea.com/",
+   "evidence_refs": [],
+   "note": "검색 2회. '주식회사 퓨리텍'(평택, 크린룸 소모품, thevc.kr)과 'Puritech Corporation'(충전·캡핑 등 포장 공정 장비, tradekorea)이 나왔으나 출품사와 같은 회사인지 미확인. 이송 장비 근거 없음"
+  },
+  {
+   "gid": "G15-011",
+   "name": "SHIBUYA CORPORATION",
+   "verdict": "범위 밖",
+   "what": "무균 충전·아이솔레이터·제염 라인과 FANUC 로봇암을 아이솔레이터에 넣은 세포 처리 시스템(CellPRO, Cell Processing Isolator CPi)",
+   "segment": "기타",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://www.packworld.com/home/product/22959449/shibuya-corporation-pharmaceutical-systems-for-advanced-aseptic-manufacturing",
+   "evidence_refs": [],
+   "note": "검색 요약만(packworld, pharmtech, pharmaceuticalprocessingworld)"
+  },
+  {
+   "gid": "G15-012",
+   "name": "넥스캠",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_search.asp",
+   "evidence_refs": [],
+   "note": "검색 '넥스캠 실험실 로봇' 결과에 해당 회사 없음"
+  },
+  {
+   "gid": "G15-013",
+   "name": "디아이 바이오",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_search.asp",
+   "evidence_refs": [],
+   "note": "검색 '디아이바이오 로봇 실험' 결과에 해당 회사 없음"
+  },
+  {
+   "gid": "G15-014",
+   "name": "미키풀리코리아 주식회사",
+   "verdict": "부품·소재",
+   "what": "미키풀리(일본 Miki Pulley) 커플링, 스프링 작동형·전자 브레이크, 전자 클러치·브레이크 유닛",
+   "segment": "기타",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://www.mikipulley.co.jp/KR/Products/FlexibleCouplings/",
+   "evidence_refs": [],
+   "note": "검색 요약. 한국 법인 자체 페이지는 확인 못함"
+  },
+  {
+   "gid": "G15-015",
+   "name": "삼성로지피아 (주)",
+   "verdict": "범위 안",
+   "what": "지게차 등 물류 장비 공급, 삼성E&A와 모듈형 산업용 리프트 공동 개발, 무인 지게차·물류 로봇 국내 유통 추진(보도)",
+   "segment": "기타",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://news.mtn.co.kr/news-detail/2026030316431761854",
+   "evidence_refs": [
+    "e19"
+   ],
+   "note": "무인 지게차·물류 로봇 유통은 '추진' 단계로 보도됨, 협업 기업명 미공개"
+  },
+  {
+   "gid": "G15-016",
+   "name": "시그노드 코리아 (주)",
+   "verdict": "이미 있음(다른 이름)",
+   "what": "",
+   "segment": "불명",
+   "country": "KR",
+   "known_as": "Signode",
+   "url": "https://koreamat.org/kor/about/company_search.asp",
+   "evidence_refs": [],
+   "note": "known_players P-2101 Signode(US)의 한국 법인명"
+  },
+  {
+   "gid": "G15-017",
+   "name": "아이에스피 주식회사",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_search.asp",
+   "evidence_refs": [],
+   "note": "검색 '아이에스피 주식회사 AGV 자율주행 포장 로봇' 결과에 해당 회사 없음"
+  },
+  {
+   "gid": "G15-018",
+   "name": "안톤파 코리아",
+   "verdict": "이미 있음(다른 이름)",
+   "what": "",
+   "segment": "불명",
+   "country": "KR",
+   "known_as": "Anton Paar",
+   "url": "https://koreamat.org/kor/about/company_search.asp",
+   "evidence_refs": [],
+   "note": "known_players P-1250 Anton Paar(AT)의 한국 법인명"
+  },
+  {
+   "gid": "G15-019",
+   "name": "에이앤아이",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_search.asp",
+   "evidence_refs": [],
+   "note": "검색 2회('에이앤아이 자율주행 AMR 제약','에이앤아이 제약 자동화 무인 운반 로봇') 결과에 해당 회사 없음"
+  },
+  {
+   "gid": "G15-020",
+   "name": "엠에스로보틱스",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_search.asp",
+   "evidence_refs": [],
+   "note": "검색 '엠에스로보틱스 로봇' 결과에 해당 회사 없음"
+  },
+  {
+   "gid": "G15-021",
+   "name": "유한회사 유니컨트롤스코리아",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_search.asp",
+   "evidence_refs": [],
+   "note": "검색 '유니컨트롤스코리아 기송관 병원' 결과에 해당 회사 없음"
+  },
+  {
+   "gid": "G15-022",
+   "name": "이타코리아 (주)",
+   "verdict": "범위 밖",
+   "what": "이탈리아 ATLANTA STRETCH의 이동식 로봇 랩핑기(암 타입) 한국 단독 총판",
+   "segment": "기타",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://kidd.co.kr/news/243734",
+   "evidence_refs": [],
+   "note": "검색 요약(산업일보 2022·2025 기사). 랩핑기는 물건을 싣고 옮기지 않음. 원제조사가 스스로 이동하며 랩핑하는 AI 제품을 개발해 한국 공개 예정이라고 보도"
+  },
+  {
+   "gid": "G15-023",
+   "name": "주식회사 델타봇",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_search.asp",
+   "evidence_refs": [],
+   "note": "검색 '델타봇 주식회사 이송 로봇' 결과에 해당 회사 없음"
+  },
+  {
+   "gid": "G15-024",
+   "name": "주식회사 아테스",
+   "verdict": "범위 안",
+   "what": "자동화 설비 전문 기업으로 이송 컨베이어→팔레타이징→택배 포장 공정을 시연, 델타 로봇·수직다관절 로봇이 핵심 라인업",
+   "segment": "기타",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://kidd.co.kr/news/243738",
+   "evidence_refs": [
+    "e20"
+   ],
+   "note": "로봇 제조 주체는 기사에 명시되지 않음"
+  },
+  {
+   "gid": "G15-025",
+   "name": "케이시시정공 (주)",
+   "verdict": "부품·소재",
+   "what": "유공압기기 전문(실린더·휘팅·핸드밸브), 공압 그리퍼 KBG·KHS3 시리즈",
+   "segment": "기타",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://www.komachine.com/ko/companies/kcc/products/62830-block-gripper-pneumatic-cylinder-kbg-series",
+   "evidence_refs": [],
+   "note": "검색 요약"
+  },
+  {
+   "gid": "G15-026",
+   "name": "코닉오토메이션",
+   "verdict": "범위 밖",
+   "what": "실험실 검사 자동화 솔루션 K-LAS(이차전지 소재 품질 검사 무인화), 자율실험실 시스템에서 실험용기 이송·캡 체결에 로봇 적용",
+   "segment": "기타",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://www.etnews.com/20231112000009",
+   "evidence_refs": [],
+   "note": "검색 요약. 분석 시료 처리 설비로 일반 물건 운반·보관 장치 근거 없음"
+  },
+  {
+   "gid": "G15-027",
+   "name": "한국이구스",
+   "verdict": "이미 있음(다른 이름)",
+   "what": "",
+   "segment": "불명",
+   "country": "KR",
+   "known_as": "igus",
+   "url": "https://koreamat.org/kor/about/company_search.asp",
+   "evidence_refs": [],
+   "note": "known_players P-204 igus(DE)의 한국 법인명"
+  },
+  {
+   "gid": "G15-028",
+   "name": "한선임펙스컴패니",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_search.asp",
+   "evidence_refs": [],
+   "note": "검색 '한선임펙스 이송 로봇 제약' 결과에 해당 회사 없음"
+  },
+  {
+   "gid": "G15-029",
+   "name": "흥아기연",
+   "verdict": "범위 밖",
+   "what": "제약·비제약 자동 포장기계(블리스터, 카토너, 번들러, 케이스 패커, 팔레타이저) 제작",
+   "segment": "기타",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://www.komachine.com/ko/companies/hoonga",
+   "evidence_refs": [],
+   "note": "검색 요약"
+  },
+  {
+   "gid": "G15-030",
+   "name": "MUマテックス株式会社",
+   "verdict": "범위 밖",
+   "what": "AGV・AMR対応『タフレベラーGプラス極』: AGV·AMR이 달리는 현장용 고강도·박리저항 바닥 하지재",
+   "segment": "2",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://www.ipros.com/cg2/AGV/",
+   "evidence_refs": [],
+   "note": "바닥재만"
+  },
+  {
+   "gid": "G15-031",
+   "name": "株式会社アキュレイトシステムズ 伊那事業所",
+   "verdict": "부품·소재",
+   "what": "AGV(無人搬送車)用磁気誘導センサ【UDS-1213】",
+   "segment": "2",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://www.ipros.com/cg2/AGV/",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G15-032",
+   "name": "KUKA Japan株式会社",
+   "verdict": "이미 있음(다른 이름)",
+   "what": "산업용 로봇(KR QUANTEC extra HA 등)",
+   "segment": "기타",
+   "country": "JP",
+   "known_as": "KUKA",
+   "url": "https://mono.ipros.com/category/07acb2ec7fd4fc47/index.html",
+   "evidence_refs": [],
+   "note": "known_players P-292 KUKA / P-1492 KUKA Deutschland의 일본 법인"
+  },
+  {
+   "gid": "G15-033",
+   "name": "KYM機械商事株式会社",
+   "verdict": "범위 안",
+   "what": "JX-600 レーザーSLAM方式 回転昇降型搬送ロボット 판매(본업 포장기계 수입·판매)",
+   "segment": "2",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://mono.ipros.com/product/detail/2001661640/",
+   "evidence_refs": [
+    "e1"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G15-034",
+   "name": "Meet New Solution",
+   "verdict": "범위 밖",
+   "what": "전국 스타트업이 모이는 조직(公益・特殊・独立行政法人 분류). ニチエツ株式会社 '重量物搬送のロボティクス' 게재",
+   "segment": "기타",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://mono.ipros.com/product/detail/2001558724/",
+   "evidence_refs": [],
+   "note": "게재된 ニチエツ의 제품 세부는 페이지에 없음"
+  },
+  {
+   "gid": "G15-035",
+   "name": "Panorama Data Insights Ltd.",
+   "verdict": "범위 밖",
+   "what": "시장조사·컨설팅(ピースピッキングロボット世界市場レポート 게재)",
+   "segment": "기타",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://mono.ipros.com/category/07acb2ec7fd4fc47/index.html",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G15-036",
+   "name": "SHI合同会社",
+   "verdict": "범위 안",
+   "what": "CarryBot AMR 수입 판매 상사",
+   "segment": "2",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://www.ipros.com/product/detail/2001532390/",
+   "evidence_refs": [
+    "e2"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G15-037",
+   "name": "アイズロボ株式会社",
+   "verdict": "범위 안",
+   "what": "협동로봇 탑재 AGVロボ, 산업용 로봇 설비 기획·제조·설치",
+   "segment": "2",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://mono.ipros.com/product/detail/2000655572/",
+   "evidence_refs": [
+    "e3"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G15-038",
+   "name": "アイニックス株式会社",
+   "verdict": "이미 있음(다른 이름)",
+   "what": "拡張・再構築・移動が可能な物流システム(AMR 포함)",
+   "segment": "2",
+   "country": "JP",
+   "known_as": "아이닉스(AINIX)",
+   "url": "https://mono.ipros.com/product/detail/2001675108/",
+   "evidence_refs": [],
+   "note": "known_players P-1516. 이번 페이지는 카테고리 목록에서 확인"
+  },
+  {
+   "gid": "G15-039",
+   "name": "アルクトス精密株式会社",
+   "verdict": "범위 밖",
+   "what": "반도체 제조장치 주변기기 로봇 수리·개조·특주 제작, 공압·정밀기계·모터 제품 상사",
+   "segment": "기타",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://mono.ipros.com/category/07acb2ec7fd4fc47/index.html",
+   "evidence_refs": [],
+   "note": "제품 상세 페이지는 404, 카테고리 목록 문구로 판정"
+  },
+  {
+   "gid": "G15-040",
+   "name": "アルバック・クライオ株式会社",
+   "verdict": "범위 밖",
+   "what": "4K GM 극저온 냉동기(UHE10·UHE15), 진공기기",
+   "segment": "기타",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://mono.ipros.com/category/07acb2ec7fd4fc47/index.html",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G15-041",
+   "name": "アローズエンジニアリング株式会社",
+   "verdict": "범위 안",
+   "what": "自律走行搬送ロボット iSONA 취급",
+   "segment": "2",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://mono.ipros.com/product/detail/2001540613/",
+   "evidence_refs": [
+    "e4"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G15-042",
+   "name": "オートストア システム株式会社",
+   "verdict": "이미 있음(다른 이름)",
+   "what": "AutoStore 큐브 보관 자동화",
+   "segment": "1",
+   "country": "JP",
+   "known_as": "AutoStore",
+   "url": "https://mono.ipros.com/category/07acb2ec7fd4fc47/index.html",
+   "evidence_refs": [],
+   "note": "known_players P-051 AutoStore의 일본 법인"
+  },
+  {
+   "gid": "G15-043",
+   "name": "スターテクノ株式会社",
+   "verdict": "범위 안",
+   "what": "간헐 가변속 범용 컨베이어 시스템, 로봇 패널 자동 투입 시스템, 산업용 로봇 시스템 개발",
+   "segment": "기타",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://mono.ipros.com/category/07acb2ec7fd4fc47/index.html",
+   "evidence_refs": [
+    "e16"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G15-044",
+   "name": "センコー商事株式会社",
+   "verdict": "범위 안",
+   "what": "HAIPICK 케이스 핸들링 로봇 판매(センコー 그룹 상사)",
+   "segment": "1",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://mono.ipros.com/product/detail/2000792673/",
+   "evidence_refs": [
+    "e6"
+   ],
+   "note": "HAIPICK 제조사 Hai Robotics는 known_players에 있음(P-1217); 판매사로 새로 기록"
+  },
+  {
+   "gid": "G15-045",
+   "name": "ダブル技研株式会社",
+   "verdict": "범위 안",
+   "what": "空中搬送ロボット GOCOOL(와이어 4개 현수식 반송), 로봇 핸드·로봇 비전",
+   "segment": "2",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://mono.ipros.com/product/detail/2000642091/",
+   "evidence_refs": [
+    "e15"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G15-046",
+   "name": "テクトレ株式会社",
+   "verdict": "범위 안",
+   "what": "AMR 月光 GK400, 2000kg 이상 중량 AMR 취급",
+   "segment": "2",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://www.ipros.com/product/detail/2001516176/",
+   "evidence_refs": [
+    "e5"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G15-047",
+   "name": "テックトレーディング株式会社",
+   "verdict": "범위 안",
+   "what": "SIGNAS サインポスト誘導式 搬送ロボット",
+   "segment": "2",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://mono.ipros.com/product/detail/2000792623/",
+   "evidence_refs": [
+    "e7"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G15-048",
+   "name": "ナガセテクノエンジニアリング株式会社",
+   "verdict": "범위 밖",
+   "what": "극저온 냉동기(4K GM-JT, RDK-408D2), 진공·반도체 관련 장치",
+   "segment": "기타",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://mono.ipros.com/category/07acb2ec7fd4fc47/index.html",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G15-049",
+   "name": "ニイガタ機電株式会社",
+   "verdict": "범위 안",
+   "what": "냉동 식육 로봇 반송·가공기 공급 자동화 시스템, 走行軸付きロボット 납입",
+   "segment": "기타",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://mono.ipros.com/product/detail/2000568637/",
+   "evidence_refs": [
+    "e11"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G15-050",
+   "name": "ハイウィン株式会社",
+   "verdict": "범위 안",
+   "what": "산업용 로봇·직동 부품·위치결정 시스템, 2-12인치 웨이퍼 반송 로봇",
+   "segment": "기타",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://mono.ipros.com/category/07acb2ec7fd4fc47/index.html",
+   "evidence_refs": [
+    "e17"
+   ],
+   "note": "반송 로봇 카테고리 게재품은 웨이퍼 전용; 범위 안 판정은 산업용 로봇(로봇팔) 사업 기재에 따름"
+  },
+  {
+   "gid": "G15-051",
+   "name": "ビーコア株式会社",
+   "verdict": "범위 밖",
+   "what": "자동인식·화상처리 기술, 비접촉 입퇴실 관리 서비스 '彩色兼備 ヒト'",
+   "segment": "기타",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://mono.ipros.com/category/07acb2ec7fd4fc47/index.html",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G15-052",
+   "name": "ビー・エル・オートテック株式会社",
+   "verdict": "부품·소재",
+   "what": "ロボット用 クイックチェンジ(엔드이펙터 자동 교환 장치) QC·QCP·Flex 시리즈",
+   "segment": "기타",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://mono.ipros.com/category/07acb2ec7fd4fc47/index.html",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G15-053",
+   "name": "フィブイントラロジスティクス株式会社",
+   "verdict": "범위 안",
+   "what": "AMI-Carry 대차 반송 AGV/AMR, AMR型搬送ロボット ジェニアント, 소터·자동보관",
+   "segment": "2",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://www.ipros.com/product/detail/2001521165/",
+   "evidence_refs": [
+    "e9"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G15-054",
+   "name": "フォースウェーブ・パートナーズ株式会社",
+   "verdict": "범위 안",
+   "what": "REX16AMR-III 협동로봇 탑재 AMR, 패키지 자동화 시스템",
+   "segment": "2",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://mono.ipros.com/product/detail/2001645908/",
+   "evidence_refs": [
+    "e13"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G15-055",
+   "name": "プレミアエンジニアリング株式会社",
+   "verdict": "범위 안",
+   "what": "Techman 협동로봇 판매·지원, ASPINA AMR 제안",
+   "segment": "기타",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://mono.ipros.com/category/07acb2ec7fd4fc47/index.html",
+   "evidence_refs": [
+    "e18"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G15-056",
+   "name": "ホリゾン・ジャパン株式会社",
+   "verdict": "범위 안",
+   "what": "Smart Factory 사업: 협동로봇·AGV/AMR 시스템 구축(본업 제본·지가공 기계)",
+   "segment": "0",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://www.ipros.com/product/detail/2001138570/",
+   "evidence_refs": [
+    "e10"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G15-057",
+   "name": "ヴイストン株式会社",
+   "verdict": "범위 안",
+   "what": "JAKA 협동로봇 판매(연구개발용 반송 로봇·AGV 용도), ROS 대응 대차 로봇",
+   "segment": "2",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://mono.ipros.com/product/detail/2001227518/",
+   "evidence_refs": [
+    "e14"
+   ],
+   "note": "JAKA는 known_players P-637"
+  },
+  {
+   "gid": "G15-058",
+   "name": "三栄電子株式会社",
+   "verdict": "범위 안",
+   "what": "AMR/AGV/AGF 취급(FEXA, LONYU, AiTEN, Quicktron 등)",
+   "segment": "2",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://mono.ipros.com/product/detail/2001547301/",
+   "evidence_refs": [
+    "e8"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G15-059",
+   "name": "三進金属工業株式会社",
+   "verdict": "범위 안",
+   "what": "水平搬送ラック アイシャトル(셔틀 대차 팔레트 반송), 자동창고",
+   "segment": "1",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://www.ipros.com/product/detail/2000419625/",
+   "evidence_refs": [
+    "e12"
+   ],
+   "note": ""
+  }
+ ]
+}

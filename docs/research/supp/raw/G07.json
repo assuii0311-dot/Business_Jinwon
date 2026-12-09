@@ -1,0 +1,1483 @@
+{
+ "batch": "G07",
+ "searches_used": 34,
+ "site_searches_used": 0,
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "NEW",
+   "segment": "3",
+   "method": "AGV智能分拣系统「小黄人」",
+   "summary": "浙江立镖机器人의 AGV 분拣 시스템 '小黄人'(4세대). AGV가 전자 운송장 QR을 인식해 목적지를 정하고 시스템 지시에 따라 해당 格口로 가서 '精准投递'한다. 약 10000대가 중국·미국·동남아·유럽에 설치, 연간 약 20억 건 처리라고 밝힘. 표준 1개 플랫폼: 350대·1300㎡·入口 10개·格口 240개·시간당 1.5만 건(이론 1.8만). 직접 구매·금융 리스·피크 임대·RaaS(건당 과금) 제공 (분야: 택배·전자상거래·리테일·의약 등)",
+   "field": "택배·전자상거래·리테일·의약",
+   "figure": "15000",
+   "unit": "件/小时(1개 플랫폼 350대)",
+   "evidence_type": "주장",
+   "source_name": "36氪",
+   "source_type": "언론",
+   "url": "https://www.36kr.com/p/1725302882305",
+   "location": "본문",
+   "source_date": "2020-03",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e2",
+   "item": "NEW",
+   "segment": "0",
+   "method": "仓储自动化“大脑”(软硬件一体化)",
+   "summary": "普罗格(湖北普罗格科技股份有限公司, 2012년 설립, 무한)는 규획 설계부터 운영까지 원스톱 물류·공급망 서비스와 창고 자동화 프로젝트(소프트웨어+하드웨어)를 제공하며 大健康·新零售·智能制造 고객을 주로 맡는다고 소개됨. 2018 CeMAT 목록상 법인명은 北京普罗格科技股份有限公司 (분야: 의약(大健康)·리테일·제조)",
+   "field": "의약·리테일·제조",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "36氪 PitchHub/36氪",
+   "source_type": "언론",
+   "url": "https://pitchhub.36kr.com/project/1713135814158848",
+   "location": "",
+   "source_date": "",
+   "lang": "zh",
+   "source_check": "검색 요약",
+   "note": "北京/湖北 법인명 차이는 검색 결과에서 확인 못함"
+  },
+  {
+   "ref": "e3",
+   "item": "NEW",
+   "segment": "0",
+   "method": "Blue Brain通用大脑 / 蜘蛛侠All-in-One全域方案 / 料箱机器人",
+   "summary": "兰剑智能(688557)은 LET2026에서 Blue Brain과 '蜘蛛侠All-in-One全域方案2.0'을 발표. 사업은 智能仓储整体系统·自动化立体仓库·巷道堆垛机·密集库穿梭车·全系列AGV搬运机器人 5개 판으로 소개됨. All-in-One은 穿梭车·提升机·AGV 조합을 장비 1대로 대체한다고 주장 (분야: 창고·제조 20여 업종)",
+   "field": "창고·제조",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "界面新闻",
+   "source_type": "언론",
+   "url": "https://www.jiemian.com/article/14563814.html",
+   "location": "",
+   "source_date": "2026",
+   "lang": "zh",
+   "source_check": "검색 요약",
+   "note": "山东兰剑物流科技股份有限公司과 兰剑智能이 같은 법인인지는 검색 결과에서 직접 확인 못함"
+  },
+  {
+   "ref": "e4",
+   "item": "NEW",
+   "segment": "0",
+   "method": "智能物流输送系统 / 智能物流仓储系统",
+   "summary": "东杰智能 증권사 리포트: 주영업은 智能成套装备의 설계·제조·설치·판매이며 주요 제품은 智能物流输送系统·智能物流仓储系统·智能立体停车系统·智能涂装系统, 매출 약 40%가 자동차·부품 업종 (분야: 자동차 제조)",
+   "field": "자동차 제조",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "华鑫证券 리포트(东方财富 PDF)",
+   "source_type": "업계 보고서",
+   "url": "https://pdf.dfcfw.com/pdf/H3_AP202109101515400160_1.pdf",
+   "location": "",
+   "source_date": "2021",
+   "lang": "zh",
+   "source_check": "검색 요약",
+   "note": ""
+  },
+  {
+   "ref": "e5",
+   "item": "NEW",
+   "segment": "0",
+   "method": "智能仓储 / 智能无人叉车 / 智能软件系统",
+   "summary": "井松智能(GEN-SONG, 688251, 2022 과창판 상장) 홍보 책자: '一站式内物流解决方案', 20년간 智能仓储·智能无人叉车·智能软件系统에 집중, 방안 자문부터 설비 제조·A/S까지 (분야: 공장 내 물류)",
+   "field": "제조 내 물류",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "井松智能 홍보 책자(yunzhan365)",
+   "source_type": "기업 자료",
+   "url": "https://www.yunzhan365.com/basic/68704203.html",
+   "location": "",
+   "source_date": "",
+   "lang": "zh",
+   "source_check": "검색 요약",
+   "note": ""
+  },
+  {
+   "ref": "e6",
+   "item": "NEW",
+   "segment": "0",
+   "method": "智能仓储整体解决方案",
+   "summary": "북자과기(北自科技)는 北京机械工业自动化研究所 物流事业部에서 출발, 2025년 말 유효 특허 299건·수주 잔고 52.50억 위안. 2026-07 汇川技术와 '国产化智能仓储整体解决方案' 전략 협력 (분야: 제조·화섬 등)",
+   "field": "제조",
+   "figure": "52.50",
+   "unit": "억 위안(在手订单, 2025년 말)",
+   "evidence_type": "사실",
+   "source_name": "长江商报(同花顺 전재)",
+   "source_type": "언론",
+   "url": "https://news.10jqka.com.cn/20260714/c678151640.shtml",
+   "location": "",
+   "source_date": "2026-07",
+   "lang": "zh",
+   "source_check": "검색 요약",
+   "note": ""
+  },
+  {
+   "ref": "e7",
+   "item": "NEW",
+   "segment": "2",
+   "method": "AGV驱动器 / 激光扫描传感器 / 磁导航传感器 / 主控制器",
+   "summary": "佛山市兴颂机器人科技有限公司는 AGV 零部件과 AGV 整车运动控制方案에 집중, AGV 드라이버·RFID 센서·레이저 스캐닝 센서·자기 유도 센서·주제어기를 제공한다고 전시 소개됨 (분야: AGV 부품)",
+   "field": "AGV 부품",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "聚展网 전시 소식",
+   "source_type": "전시회",
+   "url": "https://www.jufair.com/information/22389.html",
+   "location": "",
+   "source_date": "2023",
+   "lang": "zh",
+   "source_check": "검색 요약",
+   "note": ""
+  },
+  {
+   "ref": "e8",
+   "item": "NEW",
+   "segment": "2",
+   "method": "混合激光导航叉车 / 混合激光导航AGV / 激光导航机器人底盘",
+   "summary": "深圳力子机器人(LZRobotics, 2015 설립, 선전)는 混合激光导航 기술을 쓰는 AGV 제조사로, 혼합 레이저 내비게이션 지게차·AGV 시리즈, 스마트 창고 로봇, 레이저 내비게이션 로봇 섀시를 갖춤 (분야: 공장·창고)",
+   "field": "공장·창고",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Craft 기업 목록",
+   "source_type": "기업 자료",
+   "url": "https://craft.co/shenzhen-lzrobotics",
+   "location": "",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "원문 열기 403"
+  },
+  {
+   "ref": "e9",
+   "item": "NEW",
+   "segment": "2",
+   "method": "核心控制器 + 无人叉车 + 顶升移动机器人",
+   "summary": "浙江科钛机器人(COTEK, 2016 설립, 항저우)는 2019년 '一个核心+两翼产品': 공업 차량·이동 로봇용 核心控制器, 자율주행 컨트롤러를 단 无人叉车와 顶升移动机器人. 尤恩叉车와 三向叉车 공동 출시 (분야: 공장 내 물류)",
+   "field": "제조 내 물류",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "36氪",
+   "source_type": "언론",
+   "url": "https://www.36kr.com/p/1723649949697",
+   "location": "",
+   "source_date": "2019",
+   "lang": "zh",
+   "source_check": "검색 요약",
+   "note": ""
+  },
+  {
+   "ref": "e10",
+   "item": "NEW",
+   "segment": "2",
+   "method": "AGV / AMR / 激光叉车(非标)",
+   "summary": "临沂临工智能信息科技有限公司(临工智科)는 临工集团 전액 출자 자회사, 2013년부터 공업 자동화 핵심 제품. 제품은 AGV·桁架/搬运机械手·自动拧紧机·로봇·정보화 소프트웨어, 激光叉车 등 비표준품. Automate 페이지는 LGIM이 맞춤형 AGV·AMR·스마트 물류 솔루션 제공이라고 적음 (분야: 공장)",
+   "field": "제조",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Automate 기업 페이지 / CNPP",
+   "source_type": "기업 자료",
+   "url": "https://www.automate.org/companies/linyi-lingong-intelligent-information-technology-co-ltd",
+   "location": "",
+   "source_date": "",
+   "lang": "zh",
+   "source_check": "검색 요약",
+   "note": ""
+  },
+  {
+   "ref": "e11",
+   "item": "NEW",
+   "segment": "2",
+   "method": "AI-driven AGV/AMR fleets / Hangcha AI-Fork Robots",
+   "summary": "Zhejiang HCGZ Intelligence Technology Robotics Co., Ltd.(HCGZ)는 杭叉(Hangcha) 70년 R&D·제조를 배경으로 'AI-driven AGV/AMR fleets and 24/7 smart automation solutions'을 제공한다고 소개. CMRA 2025 키워드: 바퀴형 휴머노이드 물류 로봇, 2025-10 X1 시리즈 휴머노이드 발표, 国智机器人 인수 (분야: 공장·창고)",
+   "field": "공장·창고",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Hangcha(hcforklift.com) 뉴스",
+   "source_type": "기업 자료",
+   "url": "https://www.hcforklift.com/news/news_read/254",
+   "location": "뉴스 본문",
+   "source_date": "2026-05",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e12",
+   "item": "NEW",
+   "segment": "0",
+   "method": "intelligent logistics system and core equipment",
+   "summary": "Damon Technology Group(德马科技, 688360.SH)는 'Leading provider of intelligent logistics system and core equipment'로 소개: 컨베이어(카톤·팔레트·벨트), 분류기(크로스벨트·슬라이딩 슈), 고밀도 보관·피킹 시스템, WMS·WCS (분야: 창고·물류센터)",
+   "field": "창고·물류센터",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Damon 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.damon-group.com/",
+   "location": "홈페이지",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e13",
+   "item": "NEW",
+   "segment": "2",
+   "method": "Driverless Towing Robot / FlyPick sorting robot / LCS Software (Logistics Control System)",
+   "summary": "Qingdao ANT Robotics(브랜드 LOGIANT)는 'a high-tech enterprise providing AGV (Automated Guided Vehicle) and AMR' 솔루션. 제품: FlyPick 분류 로봇(1.5/5/10kg), 무인 견인 로봇 ANR-T30~T300-H, BinPick, VNA·reach·counterbalance 지게차 AMR, 잠입형 AMR, 팔레트 AMR, 전방향 AGV, LCS 소프트웨어. '8000+' AGV 가동, 'Fastest project deployment within 8 hours' 주장. 고객 사례로 Buchang Pharma(2019 계약), Geely, Hitachi Elevators 언급 (분야: 자동차·전자상거래·제약·콜드체인)",
+   "field": "자동차·전자상거래·제약",
+   "figure": "8000+",
+   "unit": "대(가동 AGV, 회사 주장)",
+   "evidence_type": "주장",
+   "source_name": "LOGIANT 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.ant-robots.com/",
+   "location": "홈페이지",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e14",
+   "item": "NEW",
+   "segment": "2",
+   "method": "AMR/AGV + 智能立库、智能分拣物流线、智能制造管理系统",
+   "summary": "广州蓝海机器人系统有限公司는 AMR/AGV를 핵심으로 광전·리튬전지·자동차 공장 내 물류 제공. 자체 스케줄링이 '多达512台设备、2000个上下料点的中央监管与调度', '磁条导航、激光导航等多种导航方式'. 2024 생산액 8억 위안 이상, 고객 '厂内物流效率提升超60%，人工成本降低40%以上' (분야: 광전·리튬전지·자동차 제조)",
+   "field": "제조",
+   "figure": "512",
+   "unit": "대(스케줄링 상한)",
+   "evidence_type": "주장",
+   "source_name": "36氪",
+   "source_type": "언론",
+   "url": "https://eu.36kr.com/zh/p/3817374949213313",
+   "location": "본문",
+   "source_date": "2026-06",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e15",
+   "item": "NEW",
+   "segment": "2",
+   "method": "Lift Assembly Type AGV / Laser Guided AGV (Forklift Type) / Traction AGV Trolley",
+   "summary": "Hubei SANFBOT Co., Ltd.는 AGV·搬运 로봇·로봇 자동화 라인을 설계·제조·설치·서비스. 리프트 조립형 AGV, 2대 연동 섀시 조립 AGV, 레이저 유도 지게차형 AGV, 레이저 SLAM AGV, 견인 AGV, 중량형 최대 100톤, 통합 스케줄링·모니터링 플랫폼, '300 projects' 이상 주장. 검색 결과(CNPP)상 三丰智能装备集团(300276.SZ) 자회사, 자동차 용접·도장 라인 위주 (분야: 자동차 제조)",
+   "field": "자동차 제조",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Industrial Automation India 디렉터리",
+   "source_type": "기업 자료",
+   "url": "https://www.industrialautomationindia.in/directory/hubei-sanfbot-co-ltd",
+   "location": "회사 소개",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e16",
+   "item": "NEW",
+   "segment": "2",
+   "method": "多层料箱机器人 / 潜伏机器人 / 托盘四向车 / 自动存储立体柜 / 堆垛机",
+   "summary": "SmartLoop(智千智能, 宁波 鄞州区, '舒普集团旗下子公司') 홈페이지 제품: 多层料箱机器人, 窄巷道侧叉机器人, 自动存储立体柜, 潜伏机器人, 轻型穿梭车, 托盘四向车, 堆垛机, 自动输送线, 智能吊挂, 清洁机器人. CeMAT Russia 목록상 영문 법인명 Ningbo Smart-loop Intelligent Engineering Co., Ltd., 범주 'Mobile robots (AGV, AMR, CTU)' (분야: 의류·자동차·3C 전자)",
+   "field": "의류·자동차·전자",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "SmartLoop 홈페이지 / CeMAT Russia 출품 목록",
+   "source_type": "기업 자료",
+   "url": "https://www.smart-loop.com/",
+   "location": "제품 목록·About",
+   "source_date": "2026",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e17",
+   "item": "NEW",
+   "segment": "2",
+   "method": "Pallet transport AMR TUSKROBOTS",
+   "summary": "일본 상사 三共精機가 'Pallet transport AMR TUSKROBOTS' 취급: 'Transportation capacity of up to 1,000 kg (depending on the model)', 'SLAM and QR codes' 주행, 전용 대차 없이 팔레트 직접 운반, 수평 운반(E10, E08)·보관 운반(FL10), 자동창고·엘리베이터·팔레타이저 연동 가능. 가격은 문의 (분야: 제조)",
+   "field": "제조",
+   "figure": "1000",
+   "unit": "kg(모델별 최대)",
+   "evidence_type": "주장",
+   "source_name": "三共精機(이프로스 제품 페이지)",
+   "source_type": "기업 자료",
+   "url": "https://pr.mono.ipros.com/en/sankyo-seiki/product/detail/2001646492/",
+   "location": "제품 페이지",
+   "source_date": "",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e18",
+   "item": "NEW",
+   "segment": "2",
+   "method": "autonomous forklifts TMN-FP20 / autonomous tow tractors TMN-T series / TMB-PNS positioning navigation",
+   "summary": "MyBull Intelligent Machinery는 ProMat 2025에서 무인 지게차 TMN-FP20-HL0·TMN-FP20-AE(2~3톤, 리프트 9~10ft), 무인 견인차 TMN-T20~T400(2~40톤), 위치·항법 시스템 TMB-PNS-A01·TMN-PNS-A02pro 소개. 'fully automatic indoor/outdoor 24/7 operation', 다선 라이다·RTK·관성 항법으로 cm급 정확도 주장 (분야: 공장·실외 물류)",
+   "field": "공장·실외 물류",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "New Equipment Digest",
+   "source_type": "언론",
+   "url": "https://www.newequipment.com/home/product/55277158/promat-2025-mybull-intelligent-machinerys-autonomous-forklifts-tractors-make-us-debut",
+   "location": "본문",
+   "source_date": "2025-03",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e19",
+   "item": "NEW",
+   "segment": "2",
+   "method": "AMR(自主移动机器人) + 机器视觉",
+   "summary": "华睿科技(浙江华睿科技股份有限公司)는 大华股份 지배 자회사(32.58%)로 机器视觉와 AMR 두 사업. AMR은 물류·3C·자동차·신에너지·반도체에 쓰이고 일본·한국·동남아·북미·유럽 판매. 2026-01 홍콩 상장 신청 (분야: 제조·물류)",
+   "field": "제조·물류",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "36氪",
+   "source_type": "언론",
+   "url": "https://www.36kr.com/p/3647561532755844",
+   "location": "",
+   "source_date": "2026-01",
+   "lang": "zh",
+   "source_check": "검색 요약",
+   "note": ""
+  },
+  {
+   "ref": "e20",
+   "item": "NEW",
+   "segment": "4",
+   "method": "WirelessCharger 3.0 / KontaktCharger / Nano+·Enduro+ 充电触点 / Chargeline 0865",
+   "summary": "康稳(Conductix-Wampfler)의 AGV/AMR 충전: 유도식 비접촉 'WirelessCharger 3.0', 접촉식 충전 접점 Nano+(5-25A, 50A, 75A)·Enduro+, 리튬 배터리용 KontaktCharger(2~9kW, 24V·48V, 효율 90% 이상), 2극 도체 레일 Chargeline 0865. 정차 중 기회 충전(대기 구역·작업대·적재 스테이션). 리튬/LFP 배터리(22~120Ah)·BMS, 데이터 통신·무선 비상정지도 제공 (분야: 공장·창고)",
+   "field": "공장·창고",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Hannover Messe 출품 정보 / Conductix 자료",
+   "source_type": "전시회",
+   "url": "https://www.hannovermesse.de/product/energy-and-data-solutions-for-agvs/443709/N1543294",
+   "location": "",
+   "source_date": "2026",
+   "lang": "zh",
+   "source_check": "검색 요약",
+   "note": "conductix.com.cn 원문은 봇 차단(Anubis), directindustry 403으로 열지 못함"
+  }
+ ],
+ "prices": [],
+ "handoff_specs": [
+  {
+   "ref": "e20",
+   "existing_ev": "",
+   "product": "KontaktCharger",
+   "maker": "Conductix-Wampfler",
+   "handoff": "접촉식 충전(Charging electrical contact)",
+   "height_mm": "",
+   "precision_mm": "",
+   "max_kg": "",
+   "max_size": "",
+   "cycle_s": "",
+   "signal": "접촉 전극(전력)",
+   "safety": "",
+   "note": "2~9kW, 24V/48V, 효율 90% 이상(검색 요약)"
+  }
+ ],
+ "chain_cases": [],
+ "domestic_supply": [],
+ "players": [
+  {
+   "name": "浙江立镖机器人有限公司(立镖机器人, Libiao Robotics)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV / PC14 컨베이어·트레이 핸들링·버퍼",
+   "product": "AGV 분拣 시스템 '小黄人', 飞箱 계열",
+   "url": "https://www.36kr.com/p/1725302882305",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "RaaS(按件计费)·融资租赁·高峰租赁 제공(36氪 2020). 의료기관 사용처 미확인",
+   "evidence_refs": [
+    "e1"
+   ]
+  },
+  {
+   "name": "普罗格(北京普罗格科技股份有限公司 / 湖北普罗格科技股份有限公司, PROLOG)",
+   "country": "CN",
+   "category": "PC20 물류·병원 자동화 SI·컨설팅 / PC17 WCS·WES·플릿 관리·연동 미들웨어",
+   "product": "창고 자동화 규획·SI, 소프트웨어+하드웨어 일체 솔루션",
+   "url": "https://pitchhub.36kr.com/project/1713135814158848",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "홈페이지 prolog-int.com은 이 세션에서 열리지 않음(DNS)",
+   "evidence_refs": [
+    "e2"
+   ]
+  },
+  {
+   "name": "兰剑智能(兰剑智能科技股份有限公司, 구 山东兰剑物流科技股份有限公司로 추정; Lanjian)",
+   "country": "CN",
+   "category": "PC11 소형 AS/RS·VLM / PC28 토트·랙 이송 로봇(ACR·GTP) / PC02 산업용 AMR·AGV",
+   "product": "自动化立体仓库, 巷道堆垛机, 密集库穿梭车, AGV, 蜘蛛侠 料箱机器人",
+   "url": "https://www.jiemian.com/article/14563814.html",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "CeMAT 2018 목록 표기 '山东兰剑物流科技股份有限公司'과의 동일성은 미확인(검색 결과 자체도 확인 못한다고 함)",
+   "evidence_refs": [
+    "e3"
+   ]
+  },
+  {
+   "name": "东杰智能(山西东杰智能物流装备股份有限公司 / 东杰智能科技集团)",
+   "country": "CN",
+   "category": "PC14 컨베이어·트레이 핸들링·버퍼 / PC11 소형 AS/RS·VLM",
+   "product": "智能物流输送系统, 智能物流仓储系统, 智能立体停车系统, 智能涂装系统",
+   "url": "https://pdf.dfcfw.com/pdf/H3_AP202109101515400160_1.pdf",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "AGV 제품 정보는 검색에서 확인 못함",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "name": "井松智能(合肥井松智能科技股份有限公司 / 合肥井松自动化科技有限公司, GEN-SONG)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV / PC11 소형 AS/RS·VLM",
+   "product": "智能仓储, 智能无人叉车, 智能软件系统",
+   "url": "https://www.yunzhan365.com/basic/68704203.html",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e5"
+   ]
+  },
+  {
+   "name": "北自科技(北京机械工业自动化研究所有限公司 물류사업부 계열)",
+   "country": "CN",
+   "category": "PC11 소형 AS/RS·VLM / PC20 물류·병원 자동화 SI·컨설팅",
+   "product": "智能仓储整体解决方案(물류 시스템)",
+   "url": "https://news.10jqka.com.cn/20260714/c678151640.shtml",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "AGV 제품 라인은 검색에서 확인 못함",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "name": "深圳力子机器人有限公司(LZRobotics)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "混合激光导航叉车·AGV, 激光导航机器人底盘",
+   "url": "https://craft.co/shenzhen-lzrobotics",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "Craft 페이지 403(검색 요약만)",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "name": "浙江科钛机器人股份有限公司(COTEK Robotics)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "无人叉车, 顶升移动机器人, 无人驾驶控制器, 多智能体调度系统",
+   "url": "https://www.36kr.com/p/1723649949697",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "자료가 2019년 전후",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "name": "临沂临工智能信息科技有限公司(临工智科, LGIM)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "AGV, AMR, 激光叉车, 搬运机械手",
+   "url": "https://www.automate.org/companies/linyi-lingong-intelligent-information-technology-co-ltd",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "name": "浙江杭叉智能科技(Zhejiang HCGZ Intelligence Technology Robotics Co., Ltd., HCGZ; 杭叉集团 계열)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "AGV/AMR 플릿, AI-Fork Robots(무인 지게차), 바퀴형 휴머노이드 X1",
+   "url": "https://www.hcforklift.com/news/news_read/254",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "한자 법인명은 출처에 없음(추정 표기 '杭叉智能'은 확인 안 됨)",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "name": "德马科技集团股份有限公司(浙江德马科技股份有限公司, Damon Technology)",
+   "country": "CN",
+   "category": "PC14 컨베이어·트레이 핸들링·버퍼 / PC11 소형 AS/RS·VLM / PC17 WCS·WES·플릿 관리·연동 미들웨어",
+   "product": "conveying systems, sorting systems, high-density storage and pick-up systems, WMS/WCS",
+   "url": "https://www.damon-group.com/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "青岛安特机器人(Qingdao ANT Robotics Co., Ltd; 브랜드 LOGIANT)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV / PC17 WCS·WES·플릿 관리·연동 미들웨어",
+   "product": "무인 견인 로봇, FlyPick 분류 로봇, 지게차 AMR, LCS(여러 브랜드 로봇 통합 스케줄링)",
+   "url": "https://www.ant-robots.com/",
+   "medical_reference": "Buchang Pharma(제약사, 2019 계약; 의료기관 아님)",
+   "api": "LOGIANT Logistics Cloud System이 여러 브랜드·모델 로봇과 그 스케줄링 시스템을 통합한다고 소개(브로슈어, 검색 요약)",
+   "korea": "",
+   "note": "한자 법인명은 출처에 없음(이름 앞 한자 표기는 확인 안 됨)",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "广州蓝海机器人系统有限公司(Lanhai Robot / Lan Hai Robot)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV / PC17 WCS·WES·플릿 관리·연동 미들웨어",
+   "product": "AMR/AGV, 智能立库, 智能分拣物流线, 스케줄링 시스템",
+   "url": "https://eu.36kr.com/zh/p/3817374949213313",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "주주에 海目星激光(36氪 PitchHub)",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "湖北三丰机器人有限公司(Hubei SANFBOT Co., Ltd.; 三丰智能装备集团 계열)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "리프트 조립형 AGV, 레이저 지게차형 AGV, SLAM AGV, 견인 AGV, 스케줄링 플랫폼",
+   "url": "https://www.industrialautomationindia.in/directory/hubei-sanfbot-co-ltd",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "모회사 관계는 CNPP 검색 요약 기준",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "name": "智千智能(Ningbo Smart-loop Intelligent Engineering Co., Ltd.; SmartLoop; 舒普集团 자회사)",
+   "country": "CN",
+   "category": "PC28 토트·랙 이송 로봇(ACR·GTP) / PC02 산업용 AMR·AGV / PC11 소형 AS/RS·VLM",
+   "product": "多层料箱机器人, 潜伏机器人, 托盘四向车, 自动存储立体柜, 堆垛机, 自动输送线",
+   "url": "https://www.smart-loop.com/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "广东图斯克机器人(Guangdong Tuskrobots Co.; TUSKROBOTS)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "팔레트 하부 진입형 운반 AMR(E10·E08·FL10)",
+   "url": "https://pr.mono.ipros.com/en/sankyo-seiki/product/detail/2001646492/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "본사 佛山(Craft, 검색 요약). 일본 유통 三共精機. 한자 법인명은 출처에 없음(확인 안 됨). Xiaomi 투자(CB Insights 검색 요약)",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "name": "北京迈宝(MyBull Intelligent Machinery; Beijing Mybull Robot Technology Co., Ltd.)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "무인 지게차, 무인 견인차(실내외), 위치·항법 시스템",
+   "url": "https://www.newequipment.com/home/product/55277158/promat-2025-mybull-intelligent-machinerys-autonomous-forklifts-tractors-make-us-debut",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "미국 법인 MyBull Robotics U.S.(미시간). '北京迈宝' 한자 표기는 검색 요약에서만 봄. 북경 사무소는 검색 요약 기준",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "name": "浙江华睿科技股份有限公司(华睿科技; 大华 계열)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV / PC13 식별(바코드·RFID·비전·중량)",
+   "product": "AMR, 机器视觉",
+   "url": "https://www.36kr.com/p/3647561532755844",
+   "medical_reference": "",
+   "api": "",
+   "korea": "AMR 판매 지역에 한국 포함(검색 요약). 국내 유통사 미확인",
+   "note": "영문 iRAYPLE과의 동일성은 출처로 확인 못함(irayple.com은 제목만 보임)",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "康稳移动供电设备（上海）有限公司(Conductix-Wampfler)",
+   "country": "DE",
+   "category": "PC02 산업용 AMR·AGV(충전·급전 설비)",
+   "product": "AGV/AMR 무선·접촉식 충전기, 충전 레일, 배터리·BMS, 데이터 전송",
+   "url": "https://www.hannovermesse.de/product/energy-and-data-solutions-for-agvs/443709/N1543294",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "2018 목록의 상하이 법인. 국가는 그룹 기준(독일)으로 적음(출처에 명시 없음)",
+   "evidence_refs": [
+    "e20"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "NEW",
+   "where": "Walmart, Nordstorm(원문 표기) 등(국가 미기재, 리테일)",
+   "what": "AGV 분拣 시스템 '小黄人'",
+   "period": "~2020",
+   "status": "불명",
+   "detail": "36氪 기사가 고객으로 언급. 규모 미기재",
+   "evidence_refs": [
+    "e1"
+   ]
+  }
+ ],
+ "tech_cards": [],
+ "not_found": [
+  {
+   "item": "G07 미확인 회사",
+   "queries": [
+    "合肥柯金自动化 AGV 产品",
+    "四威高科 AGV 成都 物流",
+    "成都航发机器人 AGV 产品",
+    "杭州慧仓 智能仓储 穿梭车 公司",
+    "京东深拓机器人 天津 AGV",
+    "LINDIN AGV robot China company",
+    "杭州晓吾智能 OR 小吴智能 移动机器人 Xiaowu Intelligent",
+    "浙江华叉搬运设备 Sinofork AGV 无人叉车",
+    "浙江众导机器人科技 AGV",
+    "青岛豪迈电驱 Honest Electric Drive AGV 舵轮",
+    "上海仙知机器人科技 仙工智能 SEER 更名"
+   ],
+   "note": "각 검색에서 해당 회사가 무엇을 하는지 적은 출처를 찾지 못함"
+  }
+ ],
+ "collection_notes": [
+  "CeMAT ASIA 2018 목록 PDF(/tmp/gap/G07/dl)에는 회사 설명 없이 영문·중문 이름과 부스만 있음. 영문 이름은 scope note에 옮김. 太仓长臂猿·杭州慧仓 줄은 PDF 열 밀림이 있어 영문 대응이 불확실",
+  "Smart Loop(G07-005)와 Ningbo Zhiqian Intelligent Engineering(G07-013)은 같은 회사(智千智能, Ningbo Smart-loop Intelligent Engineering)",
+  "SANFBOT(G07-004)와 Hubei SANFBOT(G07-012)은 같은 회사",
+  "iRAYPLE(G07-007)과 浙江华睿科技(G07-056)은 같은 회사로 보이나 출처로 확인 못함",
+  "上海仙知机器人科技(G07-017)와 SEER(上海仙工智能科技, P-446)의 관계, 上海快仓(G07-020)과 无锡快仓의 법인 관계는 확인 못함",
+  "山东兰剑物流科技(G07-037)→兰剑智能, 北京普罗格(G07-026)→湖北普罗格 처럼 2018 목록 법인명과 현재 법인명이 다른 경우가 있어 동일성 확인이 필요함",
+  "도메인을 추정해 연 것: benewake.com·damon-group.com·geekplus.com·quicktron.com.cn·iplusmobot.com·irayple.com·percipio.xyz 는 열렸고, omh.com.cn(503)·libiao-robot.com·prolog-int.com(DNS 실패)은 열지 못함"
+ ],
+ "scope": [
+  {
+   "gid": "G07-001",
+   "name": "LINDIN",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://cnmra.com/?p=14976",
+   "evidence_refs": [],
+   "note": "'LINDIN AGV robot China company' 검색에서 이 이름의 회사 없음(CMRA 목록에도 설명 없음)"
+  },
+  {
+   "gid": "G07-002",
+   "name": "LOGIANT",
+   "verdict": "범위 안",
+   "what": "'providing AGV (Automated Guided Vehicle) and AMR' — 무인 견인 로봇·FlyPick 분류 로봇·지게차 AMR·LCS 소프트웨어",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.ant-robots.com/",
+   "evidence_refs": [
+    "e13"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G07-003",
+   "name": "Lanhai Robot",
+   "verdict": "범위 안",
+   "what": "AMR/AGV를 핵심으로 智能立库·智能分拣物流线·스케줄링(최대 512대) 제공",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://eu.36kr.com/zh/p/3817374949213313",
+   "evidence_refs": [
+    "e14"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G07-004",
+   "name": "SANFBOT",
+   "verdict": "범위 안",
+   "what": "AGV(리프트 조립형·레이저 지게차형·SLAM·견인), 搬运 로봇, 로봇 자동화 라인 설계·제조·설치",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.industrialautomationindia.in/directory/hubei-sanfbot-co-ltd",
+   "evidence_refs": [
+    "e15"
+   ],
+   "note": "G07-004와 G07-012는 같은 회사"
+  },
+  {
+   "gid": "G07-005",
+   "name": "Smart Loop",
+   "verdict": "범위 안",
+   "what": "多层料箱机器人·潜伏机器人·托盘四向车·自动存储立体柜·堆垛机·输送线",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.smart-loop.com/",
+   "evidence_refs": [
+    "e16"
+   ],
+   "note": "Smart Loop = 智千智能(Ningbo Smart-loop Intelligent Engineering) = G07-013과 같은 회사"
+  },
+  {
+   "gid": "G07-006",
+   "name": "TUSKROBOTS",
+   "verdict": "범위 안",
+   "what": "팔레트 아래로 들어가 운반하는 'Pallet transport AMR TUSKROBOTS'(최대 1,000kg)",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://pr.mono.ipros.com/en/sankyo-seiki/product/detail/2001646492/",
+   "evidence_refs": [
+    "e17"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G07-007",
+   "name": "iRAYPLE",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.irayple.com/",
+   "evidence_refs": [],
+   "note": "irayple.com은 제목 'Empowering intelligent manufacturing with AI - iRAYPLE'만 보임. 华睿科技(G07-056)과 같은 회사로 보이나 출처로 확인 못함"
+  },
+  {
+   "gid": "G07-008",
+   "name": "Beijing Mybull Robot Teachnology Co., Ltd.",
+   "verdict": "범위 안",
+   "what": "autonomous forklifts·autonomous tow tractors·positioning and navigation systems",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.newequipment.com/home/product/55277158/promat-2025-mybull-intelligent-machinerys-autonomous-forklifts-tractors-make-us-debut",
+   "evidence_refs": [
+    "e18"
+   ],
+   "note": "Beijing 법인과 MyBull Intelligent Machinery 동일성은 검색 요약(북경·Novi 사무소) 기준"
+  },
+  {
+   "gid": "G07-009",
+   "name": "Foshan Fengdong Casters and Wheels Co., Ltd.",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://cnmra.com/list-of-2015-2025-china-mobile-robot-decade-of-glory-award-winners/",
+   "evidence_refs": [],
+   "note": "미시도: WebSearch 예산(34회) 소진. 목록상 공급망(부품) 부문 수상"
+  },
+  {
+   "gid": "G07-010",
+   "name": "Hangzhou EED Transmission Equipment Co., Ltd.",
+   "verdict": "부품·소재",
+   "what": "'reducers, geared motors, and steering wheel power systems' — AGV/AMR 舵轮(헬리컬 유성 감속기)",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://cnmra.com/?p=10834",
+   "evidence_refs": [],
+   "note": "원문 확인(CMRA 2025-01-12)"
+  },
+  {
+   "gid": "G07-011",
+   "name": "Hangzhou Xiaowu Intelligent Co., Ltd.",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "'杭州晓吾智能 OR 小吴智能 移动机器人 Xiaowu Intelligent' 검색에서 자료 없음(한자 이름 불명)"
+  },
+  {
+   "gid": "G07-012",
+   "name": "Hubei SANFBOT Co., Ltd.",
+   "verdict": "범위 안",
+   "what": "AGV(리프트 조립형·레이저 지게차형·SLAM·견인), 搬运 로봇, 로봇 자동화 라인 설계·제조·설치",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.industrialautomationindia.in/directory/hubei-sanfbot-co-ltd",
+   "evidence_refs": [
+    "e15"
+   ],
+   "note": "G07-004와 G07-012는 같은 회사"
+  },
+  {
+   "gid": "G07-013",
+   "name": "Ningbo Zhiqian Intelligent Engineering Co., Ltd.",
+   "verdict": "범위 안",
+   "what": "多层料箱机器人·潜伏机器人·托盘四向车·自动存储立体柜·堆垛机·输送线",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.cemat-russia.ru/en/exhibition/catalogue/company/28111/",
+   "evidence_refs": [
+    "e16"
+   ],
+   "note": "'Zhiqian' = 智千. 영문 법인명 Ningbo Smart-loop Intelligent Engineering. G07-005와 같은 회사"
+  },
+  {
+   "gid": "G07-014",
+   "name": "Percipio.XYZ",
+   "verdict": "부품·소재",
+   "what": "图漾科技: '面向工业场景的 3D 机器视觉产品与方案' — ToF·구조광 3D 산업 카메라, RVS 소프트웨어",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.percipio.xyz/",
+   "evidence_refs": [],
+   "note": "원문 확인"
+  },
+  {
+   "gid": "G07-015",
+   "name": "Qingdao Honest Electric Drive Equipment Co., Ltd.",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "'青岛豪迈电驱 Honest Electric Drive AGV 舵轮' 검색에서 이 회사 자료 없음(한자 이름은 추측 표기였음). 목록상 공급망(부품) 부문 수상"
+  },
+  {
+   "gid": "G07-016",
+   "name": "HCGZ Intelligent",
+   "verdict": "범위 안",
+   "what": "'AI-driven AGV/AMR fleets and 24/7 smart automation solutions'(杭叉 계열)",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.hcforklift.com/news/news_read/254",
+   "evidence_refs": [
+    "e11"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G07-017",
+   "name": "上海仙知机器人科技有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://seer-robotics.ai/",
+   "evidence_refs": [],
+   "note": "SEER(上海仙工智能科技, known_players P-446)와 같은 회사일 수 있으나 '上海仙知机器人科技'와의 관계(옛 이름 여부)를 출처로 확인 못함. 검색 1회·홈페이지 확인"
+  },
+  {
+   "gid": "G07-018",
+   "name": "上海同普电力技术有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.cemat-asia.com/upload/file/1542157559.pdf",
+   "evidence_refs": [],
+   "note": "미시도: WebSearch 예산(34회) 소진. 영문 Shanghai Tongpu Electronics Co.,Ltd (CeMAT ASIA 2018 목록 PDF에서 확인, 회사 설명 없음)"
+  },
+  {
+   "gid": "G07-019",
+   "name": "上海同毅自动化技术有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.cemat-asia.com/upload/file/1542157559.pdf",
+   "evidence_refs": [],
+   "note": "미시도: WebSearch 예산(34회) 소진. 영문 Shanghai Tongyi Automation Technology Co.,LTD (CeMAT ASIA 2018 목록 PDF에서 확인, 회사 설명 없음)"
+  },
+  {
+   "gid": "G07-020",
+   "name": "上海快仓智能科技有限公司",
+   "verdict": "이미 있음(다른 이름)",
+   "what": "Quicktron: '提供多种自主移动机器人（AMRs）' — M·C·F 시리즈, QuickBin 등",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "Quicktron(快仓, Wuxi Quicktron Intelligent Technology) (P-1255)",
+   "url": "https://www.quicktron.com.cn/",
+   "evidence_refs": [],
+   "note": "홈페이지 법인명은 无锡快仓智能科技股份有限公司. 목록의 上海快仓智能科技有限公司와 법인 관계는 출처로 확인 못함(같은 '快仓' 브랜드)"
+  },
+  {
+   "gid": "G07-021",
+   "name": "上海道仁输送机械有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.cemat-asia.com/upload/file/1542157559.pdf",
+   "evidence_refs": [],
+   "note": "미시도: WebSearch 예산(34회) 소진. 영문 ShanghaiI Daoren Automotion Co.,Ltd (CeMAT ASIA 2018 목록 PDF에서 확인, 회사 설명 없음)"
+  },
+  {
+   "gid": "G07-022",
+   "name": "上海音锋机器人股份有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.cemat-asia.com/upload/file/1542157559.pdf",
+   "evidence_refs": [],
+   "note": "미시도: WebSearch 예산(34회) 소진. 영문 Shanghai Enfon Robotics Co.,Ltd (CeMAT ASIA 2018 목록 PDF에서 확인, 회사 설명 없음)"
+  },
+  {
+   "gid": "G07-023",
+   "name": "临沂临工智能信息科技有限公司",
+   "verdict": "범위 안",
+   "what": "临工集团 자회사로 AGV·AMR·激光叉车 및 搬运机械手 등 공업 자동화 제품",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.automate.org/companies/linyi-lingong-intelligent-information-technology-co-ltd",
+   "evidence_refs": [
+    "e10"
+   ],
+   "note": "검색 요약 기준"
+  },
+  {
+   "gid": "G07-024",
+   "name": "佛山市兴颂机器人科技有限公司",
+   "verdict": "부품·소재",
+   "what": "AGV驱动器·RFID传感器·激光扫描传感器·磁导航传感器·主控制器 등 AGV 핵심 부품",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.jufair.com/information/22389.html",
+   "evidence_refs": [
+    "e7"
+   ],
+   "note": "2023 전시 소식(검색 요약)"
+  },
+  {
+   "gid": "G07-025",
+   "name": "凌鸟（苏州）智能系统有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.cemat-asia.com/upload/file/1542157559.pdf",
+   "evidence_refs": [],
+   "note": "미시도: WebSearch 예산(34회) 소진. 영문 Lingniao(Suzhou)Intelligent System Co.,Ltd (CeMAT ASIA 2018 목록 PDF에서 확인, 회사 설명 없음)"
+  },
+  {
+   "gid": "G07-026",
+   "name": "北京普罗格科技股份有限公司",
+   "verdict": "범위 안",
+   "what": "规划设计부터 运营落地까지 원스톱 물류·공급망 서비스, 软硬件一体化 창고 자동화 프로젝트(SI)",
+   "segment": "0",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://pitchhub.36kr.com/project/1713135814158848",
+   "evidence_refs": [
+    "e2"
+   ],
+   "note": "검색 요약 기준. 北京/湖北 법인명 관계 미확인"
+  },
+  {
+   "gid": "G07-027",
+   "name": "北京机械工业自动化研究所有限公司",
+   "verdict": "범위 안",
+   "what": "물류사업부에서 분리된 北自科技가 智能仓储整体解决方案(물류 창고 시스템)을 제공",
+   "segment": "0",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://news.10jqka.com.cn/20260714/c678151640.shtml",
+   "evidence_refs": [
+    "e6"
+   ],
+   "note": "검색 요약 기준"
+  },
+  {
+   "gid": "G07-028",
+   "name": "北京极智嘉科技有限公司",
+   "verdict": "이미 있음(다른 이름)",
+   "what": "Geekplus: Shelf-to-Person·Tote-to-Person·Pallet-to-Person 로봇, 분류·창고 내 이송 로봇, WES/RMS",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "极智嘉(Geek+) (P-2029) / Geek+ (P-019) / Geekplus (P-635)",
+   "url": "https://www.geekplus.com/",
+   "evidence_refs": [],
+   "note": "한자 이름 '极智嘉'가 known_players에 그대로 있음. 홈페이지 원문 확인"
+  },
+  {
+   "gid": "G07-029",
+   "name": "北京艾瑞思机器人技术有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.cemat-asia.com/upload/file/1542157559.pdf",
+   "evidence_refs": [],
+   "note": "미시도: WebSearch 예산(34회) 소진. CeMAT ASIA 2018 목록 PDF에 이름만 있음"
+  },
+  {
+   "gid": "G07-030",
+   "name": "北醒（北京）光子科技有限公司",
+   "verdict": "부품·소재",
+   "what": "北醒(Benewake): '高性能激光测距传感器生产商' — 단점 레이저 거리 센서, 2D·3D 라이다",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.benewake.com/",
+   "evidence_refs": [],
+   "note": "원문 확인"
+  },
+  {
+   "gid": "G07-031",
+   "name": "合肥井松自动化科技有限公司",
+   "verdict": "범위 안",
+   "what": "'一站式内物流解决方案': 智能仓储·智能无人叉车·智能软件系统",
+   "segment": "0",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.yunzhan365.com/basic/68704203.html",
+   "evidence_refs": [
+    "e5"
+   ],
+   "note": "검색 요약 기준. 2018 목록 법인명(合肥井松自动化科技)과 현 법인명 차이"
+  },
+  {
+   "gid": "G07-032",
+   "name": "合肥搬易通科技发展有限公司",
+   "verdict": "범위 밖",
+   "what": "전동 지게차(팔레트 스태커·오더피커·견인차·카운터·리치) 제조사(브랜드 MiMA); 이프로스 소개에 'AGV車体' 세분 분야 언급",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.ipros.com/company/detail/2101883",
+   "evidence_refs": [],
+   "note": "검색 요약 기준. 주력은 사람이 모는 전동 지게차. 'AGV 车体' 공급이 언급되어 부품(AGV 차체)으로 볼 여지도 있음—자율 주행 제품 판매는 출처로 확인 못함"
+  },
+  {
+   "gid": "G07-033",
+   "name": "合肥柯金自动化科技股份有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "'合肥柯金自动化 AGV 产品' 검색에서 이 회사 자료 없음"
+  },
+  {
+   "gid": "G07-034",
+   "name": "天津京东深拓机器人科技有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "'京东深拓机器人 天津 AGV' 검색에서 이 법인 자료를 찾지 못함(京东 물류 로봇 일반 기사만 나옴). JD Logistics 계열로 보이나 출처로 확인 못함"
+  },
+  {
+   "gid": "G07-035",
+   "name": "太仓长臂猿机器人科技有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.cemat-asia.com/upload/file/1542157559.pdf",
+   "evidence_refs": [],
+   "note": "미시도: WebSearch 예산(34회) 소진. 영문은 Taicang Apesfork Robot Technology로 보임(PDF 줄 밀림으로 慧仓 옆에 찍힘) (CeMAT ASIA 2018 목록 PDF에서 확인, 회사 설명 없음)"
+  },
+  {
+   "gid": "G07-036",
+   "name": "宁波舜宇贝尔自动化有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.cemat-asia.com/upload/file/1542157559.pdf",
+   "evidence_refs": [],
+   "note": "미시도: WebSearch 예산(34회) 소진. 영문 NINGBO SUNNY BAER AUTOMATION CO.,LTD (CeMAT ASIA 2018 목록 PDF에서 확인, 회사 설명 없음)"
+  },
+  {
+   "gid": "G07-037",
+   "name": "山东兰剑物流科技股份有限公司",
+   "verdict": "범위 안",
+   "what": "智能仓储整体系统·自动化立体仓库·巷道堆垛机·密集库穿梭车·AGV搬运机器人(兰剑智能 기준)",
+   "segment": "0",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.jiemian.com/article/14563814.html",
+   "evidence_refs": [
+    "e3"
+   ],
+   "note": "이름 동일성(山东兰剑物流科技→兰剑智能)은 검색 결과로 직접 확인 못함"
+  },
+  {
+   "gid": "G07-038",
+   "name": "山西东杰智能物流装备股份有限公司",
+   "verdict": "범위 안",
+   "what": "智能物流输送系统·智能物流仓储系统 등 智能成套装备 설계·제조·설치",
+   "segment": "0",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://pdf.dfcfw.com/pdf/H3_AP202109101515400160_1.pdf",
+   "evidence_refs": [
+    "e4"
+   ],
+   "note": "검색 요약 기준"
+  },
+  {
+   "gid": "G07-039",
+   "name": "康稳移动供电设备（上海）有限公司",
+   "verdict": "범위 안",
+   "what": "AGV/AMR용 'WirelessCharger 3.0'·충전 접점(Nano+, Enduro+)·KontaktCharger·충전 레일 등 에너지·데이터 전송",
+   "segment": "4",
+   "country": "DE",
+   "known_as": "",
+   "url": "https://www.hannovermesse.de/product/energy-and-data-solutions-for-agvs/443709/N1543294",
+   "evidence_refs": [
+    "e20"
+   ],
+   "note": "검색 요약 기준"
+  },
+  {
+   "gid": "G07-040",
+   "name": "成都四威高科技产业园有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "'四威高科 AGV 成都 物流' 검색에서 이 회사 자료 없음"
+  },
+  {
+   "gid": "G07-041",
+   "name": "成都航发机器人有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "'成都航发机器人 AGV 产品' 검색 결과 중 이 회사 설명은 대화 기록 페이지(출처로 쓰기 어려움)뿐: 이동 로봇·全向轮·자동화 설비라고만 언급. 공식 출처 확인 못함"
+  },
+  {
+   "gid": "G07-042",
+   "name": "易控自动化设备（昆山）有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.cemat-asia.com/upload/file/1542157559.pdf",
+   "evidence_refs": [],
+   "note": "미시도: WebSearch 예산(34회) 소진. 영문 E-CON Automation (Kunshan) Co., LTD. (CeMAT ASIA 2018 목록 PDF에서 확인, 회사 설명 없음)"
+  },
+  {
+   "gid": "G07-043",
+   "name": "杭州康奋威科技股份有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.cemat-asia.com/upload/file/1542157559.pdf",
+   "evidence_refs": [],
+   "note": "미시도: WebSearch 예산(34회) 소진. 영문 Hangzhou ConfirmWare Technology Co.,Ltd (CeMAT ASIA 2018 목록 PDF에서 확인, 회사 설명 없음)"
+  },
+  {
+   "gid": "G07-044",
+   "name": "杭州慧仓信息科技有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "'杭州慧仓 智能仓储 穿梭车 公司' 검색에서 이 회사 자료 없음"
+  },
+  {
+   "gid": "G07-045",
+   "name": "杭州迦智科技有限公司",
+   "verdict": "이미 있음(다른 이름)",
+   "what": "IPLUSMOBOT: AMR(EMMA·OMNI), 지게차 AMR(FOLA), 실외 AMR(LUNA), 플릿 관리 CLOUDIA",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "Zhejiang IPLUSMOBOT Technology (P-2096)",
+   "url": "https://www.iplusmobot.com/",
+   "evidence_refs": [],
+   "note": "'杭州迦智科技 iPlusMobot' 검색 결과(Bamboo Works 등)가 迦智科技=IPLUSMOBOT로 적음. 홈페이지 원문 확인"
+  },
+  {
+   "gid": "G07-046",
+   "name": "柯尼科（厦门）智能科技有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.cemat-asia.com/upload/file/1542157559.pdf",
+   "evidence_refs": [],
+   "note": "미시도: WebSearch 예산(34회) 소진. 영문 Coninco (Xiamen) Intelligence Technology Co.,Ltd (CeMAT ASIA 2018 목록 PDF에서 확인, 회사 설명 없음)"
+  },
+  {
+   "gid": "G07-047",
+   "name": "桂林风得控科技有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.cemat-asia.com/upload/file/1542157559.pdf",
+   "evidence_refs": [],
+   "note": "미시도: WebSearch 예산(34회) 소진. 영문 Guilin windcom Co.,Ltd (CeMAT ASIA 2018 목록 PDF에서 확인, 회사 설명 없음)"
+  },
+  {
+   "gid": "G07-048",
+   "name": "横骏机器人科技（上海）有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.cemat-asia.com/upload/file/1542157559.pdf",
+   "evidence_refs": [],
+   "note": "미시도: WebSearch 예산(34회) 소진. 영문 Hengjun robot technology (Shanghai) Co.ltd (CeMAT ASIA 2018 목록 PDF에서 확인, 회사 설명 없음)"
+  },
+  {
+   "gid": "G07-049",
+   "name": "江苏六维智能物流装备股份有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.cemat-asia.com/upload/file/1542157559.pdf",
+   "evidence_refs": [],
+   "note": "미시도: WebSearch 예산(34회) 소진. 영문 Jiangsu Nova Intelligent Logistics Equipment Co.,Ltd. (CeMAT ASIA 2018 목록 PDF에서 확인, 회사 설명 없음)"
+  },
+  {
+   "gid": "G07-050",
+   "name": "江苏力维智能滚筒有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.cemat-asia.com/upload/file/1542157559.pdf",
+   "evidence_refs": [],
+   "note": "미시도: WebSearch 예산(34회) 소진. 영문 Jiangsu Leev intelligent roller Co., Ltd. (CeMAT ASIA 2018 목록 PDF에서 확인, 회사 설명 없음)"
+  },
+  {
+   "gid": "G07-051",
+   "name": "江苏小黄蜂智能科技有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.cemat-asia.com/upload/file/1542157559.pdf",
+   "evidence_refs": [],
+   "note": "미시도: WebSearch 예산(34회) 소진. 영문 Smart Wasp Intelligent Technology(Suzhou) Co.,Ltd (CeMAT ASIA 2018 목록 PDF에서 확인, 회사 설명 없음)"
+  },
+  {
+   "gid": "G07-052",
+   "name": "江苏福瑞士电池科技有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.cemat-asia.com/upload/file/1542157559.pdf",
+   "evidence_refs": [],
+   "note": "미시도: WebSearch 예산(34회) 소진. 영문 JiangSu Frey Battery Technology Co.,Ltd (CeMAT ASIA 2018 목록 PDF에서 확인, 회사 설명 없음)"
+  },
+  {
+   "gid": "G07-053",
+   "name": "河南埃尔森智能科技有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.cemat-asia.com/upload/file/1542157559.pdf",
+   "evidence_refs": [],
+   "note": "미시도: WebSearch 예산(34회) 소진. 영문 ALSONTECH (CeMAT ASIA 2018 목록 PDF에서 확인, 회사 설명 없음)"
+  },
+  {
+   "gid": "G07-054",
+   "name": "浙江众导机器人科技有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "'浙江众导机器人科技 AGV' 검색에서 이 이름을 적은 출처 없음. 영문 ZheJiang ZhongDao Robot Technology(CeMAT 2018). VisionNav일 가능성은 검색 도구 자체 지식일 뿐 출처 없음"
+  },
+  {
+   "gid": "G07-055",
+   "name": "浙江华叉搬运设备有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "'浙江华叉搬运设备 Sinofork AGV 无人叉车' 검색에서 이 회사 자료 없음. 영문 Sinofork Equipment(CeMAT 2018)"
+  },
+  {
+   "gid": "G07-056",
+   "name": "浙江华睿科技有限公司",
+   "verdict": "범위 안",
+   "what": "机器视觉와 AMR(물류·3C·자동차·신에너지·반도체용)",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.36kr.com/p/3647561532755844",
+   "evidence_refs": [
+    "e19"
+   ],
+   "note": "검색 요약 기준"
+  },
+  {
+   "gid": "G07-057",
+   "name": "浙江德马科技股份有限公司",
+   "verdict": "범위 안",
+   "what": "'intelligent logistics system and core equipment': 컨베이어·분류기·고밀도 보관/피킹·WMS/WCS",
+   "segment": "0",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.damon-group.com/",
+   "evidence_refs": [
+    "e12"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G07-058",
+   "name": "浙江科钛机器人股份有限公司",
+   "verdict": "범위 안",
+   "what": "공업 차량용 无人控制器와 无人叉车·顶升移动机器人·多智能体调度系统",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.36kr.com/p/1723649949697",
+   "evidence_refs": [
+    "e9"
+   ],
+   "note": "검색 요약 기준, 2019년 자료"
+  },
+  {
+   "gid": "G07-059",
+   "name": "浙江立镖机器人有限公司",
+   "verdict": "범위 안",
+   "what": "QR 코드를 인식해 이동하며 소포를 格口로 투입하는 'AGV智能分拣系统「小黄人」'을 만든다",
+   "segment": "3",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.36kr.com/p/1725302882305",
+   "evidence_refs": [
+    "e1"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G07-060",
+   "name": "深圳力子机器人有限公司",
+   "verdict": "범위 안",
+   "what": "混合激光导航 叉车·AGV 시리즈와 레이저 내비게이션 로봇 섀시를 만드는 AGV 제조사",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://craft.co/shenzhen-lzrobotics",
+   "evidence_refs": [
+    "e8"
+   ],
+   "note": "검색 요약 기준(원문 403)"
+  }
+ ]
+}

@@ -1,0 +1,1305 @@
+{
+ "batch": "G09",
+ "searches_used": 34,
+ "site_searches_used": 0,
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "TE-A04",
+   "segment": "2",
+   "method": "Autonomous Fork Trucks / Autonomous Mobile Robots",
+   "summary": "AiTEN(海豚之星)은 2017년 설립, 쑤저우 주소의 업체로 MHI 회원 페이지에 'Automatic Guided Vehicle Systems', 'Autonomous Fork Trucks', 'Autonomous Mobile Robots' 제품 분류가 올라 있다. (분야: 공장·창고)",
+   "field": "공장·창고",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "MHI member page - AiTEN Robotics",
+   "source_type": "기업 자료",
+   "url": "https://og.mhi.org/members/118014",
+   "location": "회사 소개·Product categories",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "홈페이지 http://www.aitenrobot.com (MHI 페이지 표기)"
+  },
+  {
+   "ref": "e2",
+   "item": "TE-D07",
+   "segment": "0",
+   "method": "stacker cranes, conveyors, and shuttles; WMS/WCS",
+   "summary": "Inform Storage 보도자료(2022-06)는 Beijing VSTRONG을 중국 물류 시스템 통합사로 소개하고, 스태커 크레인·컨베이어·셔틀과 WMS/WCS 소프트웨어를 만든다고 적었다. 같은 글은 Inform Storage를 셔틀·스태커 크레인·AGV·랙 제조사로 소개한다. (분야: 창고·물류)",
+   "field": "창고·물류",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Inform Storage news: Inform Storage and Beijing VSTRONG Officially Established a Cooperative Relationship",
+   "source_type": "기업 자료",
+   "url": "https://inform-international.com/news/congratulate%EF%BC%81-inform-storage-and-beijing-vstrong-officially-established-a-cooperative-relationship",
+   "location": "본문",
+   "source_date": "2022-06",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e3",
+   "item": "TE-D07",
+   "segment": "0",
+   "method": "货架+穿梭车+堆垛机",
+   "summary": "音飞储存(603066)이 '货架+穿梭车+堆垛机' 등 자체 장비를 묶어 계획·설계부터 실시·인도까지 시스템 통합 방식으로 전환 중이라는 2026-04 보도. (분야: 창고·물류)",
+   "field": "창고·물류",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "同花顺财经: 音飞储存深化系统集成转型 核心装备赋能业务模式升级",
+   "source_type": "언론",
+   "url": "https://news.10jqka.com.cn/20260429/c676393822.shtml",
+   "location": "검색 결과 요약",
+   "source_date": "2026-04",
+   "lang": "zh",
+   "source_check": "검색 요약",
+   "note": ""
+  },
+  {
+   "ref": "e4",
+   "item": "TE-D07",
+   "segment": "0",
+   "method": "four-way and six-way shuttle technologies; WMS, WCS, RCS",
+   "summary": "ZIKOO ROBOTICS는 CeMAT SEA 출품사 페이지에 'intelligent warehouse automation and intralogistics solutions' 전문, 4방향·6방향 셔틀 고밀도 보관 시스템과 WMS·WCS·RCS 소프트웨어를 소개한다. 산업은 제조·전자상거래·제약·에너지. (분야: 창고·제약·제조)",
+   "field": "창고·제조·제약",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "CeMAT SEA exhibitor page - ZIKOO ROBOTICS",
+   "source_type": "전시회",
+   "url": "https://cematseasia.com/exhibitors/zikoo-robotics-y8of",
+   "location": "출품사 소개",
+   "source_date": "2027",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "홈페이지 https://www.zikooint.com/ (출품사 페이지 표기). KION이 ZIKOO에 투자했다는 KION 뉴스룸 글이 검색 결과에 있음(미열람)"
+  },
+  {
+   "ref": "e5",
+   "item": "TE-A07",
+   "segment": "2",
+   "method": "无人叉车; 核心模块(自研MCU控制器); AIDT&系统",
+   "summary": "艾吉威机器人(ROBEST AGV) 홈페이지는 각종 표준화 무인 지게차(无人叉车), 자체 MCU 컨트롤러 기반 핵심 모듈, 물류 정보관리 시스템을 소개하고 '700+ 实施交付客户'를 적었다. 본사는 쑤저우 공업원구. (분야: 공장·창고)",
+   "field": "공장·창고",
+   "figure": "700+",
+   "unit": "실시·인도 고객",
+   "evidence_type": "주장",
+   "source_name": "艾吉威机器人 홈페이지",
+   "source_type": "기업 자료",
+   "url": "http://www.agvsz.com/",
+   "location": "메인 페이지",
+   "source_date": "",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e6",
+   "item": "TE-D07",
+   "segment": "0",
+   "method": "Blue Brain 通用大脑; 蜘蛛侠料箱机器人; 单立柱货叉提升机",
+   "summary": "兰剑智能(688557)이 물류 로봇 통합 제어 'Blue Brain'을 발표하고 RMS·WCS·WES를 묶어 여러 로봇을 배차하며, 전시에서 '蜘蛛侠' 料箱机器人·단주식 포크 리프트를 보였다는 보도. 1000건 이상 프로젝트라고 회사가 말함. (분야: 창고·물류)",
+   "field": "창고·물류",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "界面新闻: 兰剑智能发布Blue Brain通用大脑+蜘蛛侠All-in-One全域方案",
+   "source_type": "언론",
+   "url": "https://www.jiemian.com/article/14563814.html",
+   "location": "검색 결과 요약",
+   "source_date": "2026",
+   "lang": "zh",
+   "source_check": "검색 요약",
+   "note": ""
+  },
+  {
+   "ref": "e7",
+   "item": "TE-B05",
+   "segment": "2",
+   "method": "智能移动作业复合机器人",
+   "summary": "上海飒智智能科技(SAGE, 2017-11 설립)은 智能巡检作业机器人·智能盘点作业机器人·智能移动作业复合机器人·多功能消杀机器人을 만들고 국내 병원·학교 등에서 쓰인다고 소개된다. 위건위 2022 의료 로봇 우수 장면 공시의 '配送转运机器人' 방향에 이름이 올랐다(입력 목록). (분야: 병원·제조)",
+   "field": "병원·제조",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "36氪 PitchHub 프로젝트 페이지",
+   "source_type": "기업 자료",
+   "url": "https://pitchhub.36kr.com/project/1679818804056839",
+   "location": "검색 결과 요약",
+   "source_date": "",
+   "lang": "zh",
+   "source_check": "검색 요약",
+   "note": "검색 요약에서는 병원 배송 로봇 제품명을 확인하지 못함"
+  },
+  {
+   "ref": "e8",
+   "item": "TE-E10",
+   "segment": "1",
+   "method": "门诊药房机器人(补发一体)",
+   "summary": "武汉库柏特(Cobot, 2016 설립)은 의료용 AI 로봇을 개발하며, 약 상자 촬영·이미지 인식으로 보충하는 '补发一体' 외래 약국 로봇을 내놓았고 武汉同济·武汉协和 등 병원에 쓰인다고 소개된다. (분야: 병원 약국)",
+   "field": "병원 약국",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "药渡云 资讯",
+   "source_type": "언론",
+   "url": "https://www.pharnexcloud.com/zixun/shiye/zjgd_48557",
+   "location": "검색 결과 요약",
+   "source_date": "",
+   "lang": "zh",
+   "source_check": "검색 요약",
+   "note": ""
+  },
+  {
+   "ref": "e9",
+   "item": "TE-A07",
+   "segment": "2",
+   "method": "Forklift Automated Guided Vehicles (AGVs); sortation systems, AGV forklifts, AGV platforms",
+   "summary": "Yunnan KSEC(昆船)는 쿤밍에 있으며 컨베이어·지게차형 AGV, 분류 시스템·AGV 플랫폼을 제공한다고 mobile-robots 디렉터리에 적혀 있다. 검색 요약상 1995년 AGV 개발 시작, 1998년 红河卷烟厂 레이저 유도 AGV 첫 적용, ATIS 배차 시스템으로 AGV·AMR·스태커·RGV 통합 배차. (분야: 담배·주류·제약·자동차)",
+   "field": "공장·창고",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "mobile-robots.com manufacturer: Yunnan KSEC",
+   "source_type": "업계 보고서",
+   "url": "https://www.mobile-robots.com/manufacturer/yunnan-ksec/",
+   "location": "제조사 프로필",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "홈페이지 http://www.cstckm.cn/ (디렉터리 표기). 연혁은 검색 요약(https://news.10jqka.com.cn/20260713/c678137181.shtml 등)"
+  },
+  {
+   "ref": "e10",
+   "item": "TE-G01",
+   "segment": "2",
+   "method": "rollers, automation conveyors and sorters, AGVs",
+   "summary": "Zhejiang Damon Technology(德马)는 1997년 후저우 설립, 상하이 본사로 롤러·자동 컨베이어·분류기·AGV를 제공한다고 MHI 회원 페이지에 적혀 있다. (분야: 전자상거래·택배·창고)",
+   "field": "창고·물류",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "MHI member page - Zhejiang Damon Technology",
+   "source_type": "기업 자료",
+   "url": "https://og.mhi.org/members/72473",
+   "location": "회사 소개",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "홈페이지 http://www.damonconveyor.com"
+  },
+  {
+   "ref": "e11",
+   "item": "TE-A07",
+   "segment": "2",
+   "method": "核心控制器 + 无人叉车 + 顶升移动机器人",
+   "summary": "浙江科钛机器人(CoTEK)은 '一个核心+两翼产品' 전략으로 산업 차량·이동 로봇용 핵심 컨트롤러와 무인 지게차·리프트형 이동 로봇을 만들며, 尤恩叉车와 3방향 지게차, 中力와 팔레트·스태킹·견인 로봇을 공동 개발했다는 2019 인터뷰. (분야: 창고·공장)",
+   "field": "창고·공장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "36氪: 新科技创业2019 | 「科钛」",
+   "source_type": "언론",
+   "url": "https://www.36kr.com/p/1723649949697",
+   "location": "검색 결과 요약(원문은 보안 확인 화면으로 열리지 않음)",
+   "source_date": "2019",
+   "lang": "zh",
+   "source_check": "검색 요약",
+   "note": ""
+  },
+  {
+   "ref": "e12",
+   "item": "TE-A07",
+   "segment": "2",
+   "method": "牵引车、AGV平台、叉车、潜伏式搬运车",
+   "summary": "华晓精密工业(苏州)(CSG Huaxiao)은 산업용 이동 로봇·디지털 소프트웨어 회사로 견인차·AGV 플랫폼·지게차·컨베이어·잠입식 운반차를 만들며, 고객의 약 90%가 자동차·부품 업계라고 회사 뉴스(2018)가 적었다. (분야: 자동차 공장)",
+   "field": "자동차 공장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "CNPP 品牌页 / 华晓 영문 뉴스",
+   "source_type": "기업 자료",
+   "url": "https://www.cnpp.cn/pinpai/1637305.html",
+   "location": "검색 결과 요약",
+   "source_date": "",
+   "lang": "zh",
+   "source_check": "검색 요약",
+   "note": "en.huaxiao.com.cn은 이 세션 네트워크에서 열리지 않음"
+  },
+  {
+   "ref": "e13",
+   "item": "NEW",
+   "segment": "4",
+   "method": "工业智能充电机; 叉车锂电池; 智能充电模块",
+   "summary": "安德普(ADY POWER)는 선전의 산업용 배터리 스마트 충전 솔루션 업체로 지게차 리튬전지·스마트 충전 모듈·산업용 스마트 충전기를 만든다고 소개된다. 설립 연도는 2017/2010으로 출처마다 다르다. (분야: 산업 차량)",
+   "field": "산업 차량",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "安德普 Alibaba company profile 등",
+   "source_type": "기업 자료",
+   "url": "https://andepu.en.alibaba.com/company_profile.html",
+   "location": "검색 결과 요약",
+   "source_date": "",
+   "lang": "zh",
+   "source_check": "검색 요약",
+   "note": ""
+  }
+ ],
+ "prices": [],
+ "handoff_specs": [],
+ "chain_cases": [],
+ "domestic_supply": [],
+ "players": [
+  {
+   "name": "AiTEN Robotics (海豚之星)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "무인 지게차(AGF)·AMR·AGV 시스템",
+   "url": "http://www.aitenrobot.com",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e1"
+   ]
+  },
+  {
+   "name": "Beijing VSTRONG Intelligent (北京VSTRONG)",
+   "country": "CN",
+   "category": "PC20 물류·병원 자동화 SI·컨설팅 / PC11 소형 AS/RS·VLM / PC17 WCS·WES·플릿 관리·연동 미들웨어",
+   "product": "물류 시스템 통합, 스태커 크레인·컨베이어·셔틀, WMS/WCS",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e2"
+   ]
+  },
+  {
+   "name": "南京音飞储存 (Inform Storage, Yinfei)",
+   "country": "CN",
+   "category": "PC11 소형 AS/RS·VLM / PC20 물류·병원 자동화 SI·컨설팅",
+   "product": "랙·셔틀·스태커 크레인·AGV, 시스템 통합",
+   "url": "https://inform-international.com/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "CeMAT 2023 브로슈어 표기 'Yinfei'를 音飞로 대응한 것은 병음 일치에 따름",
+   "evidence_refs": [
+    "e2",
+    "e3"
+   ]
+  },
+  {
+   "name": "ZIKOO ROBOTICS (江苏智库智能科技)",
+   "country": "CN",
+   "category": "PC11 소형 AS/RS·VLM / PC17 WCS·WES·플릿 관리·연동 미들웨어",
+   "product": "4방향·6방향 셔틀 고밀도 보관, WMS·WCS·RCS",
+   "url": "https://www.zikooint.com/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "name": "苏州艾吉威机器人 (Suzhou AGV Robot / ROBEST AGV)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "무인 지게차, AGV 핵심 모듈(MCU 컨트롤러), 물류 정보 시스템",
+   "url": "http://www.agvsz.com/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e5"
+   ]
+  },
+  {
+   "name": "兰剑智能 (BlueSword)",
+   "country": "CN",
+   "category": "PC20 물류·병원 자동화 SI·컨설팅 / PC28 토트·랙 이송 로봇(ACR·GTP) / PC17 WCS·WES·플릿 관리·연동 미들웨어",
+   "product": "Blue Brain 통합 제어, 料箱 로봇, 입체 창고·AGV",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "name": "上海飒智智能科技有限公司 (SAGE)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV / PC09 피스 피킹·로봇팔 키팅",
+   "product": "智能移动作业复合机器人, 巡检·盘点 로봇",
+   "url": "",
+   "medical_reference": "병원 적용 언급(구체 병원명 미확인); 위건위 2022 의료 로봇 우수 장면 공시 '配送转运机器人' 방향 명단",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e7"
+   ]
+  },
+  {
+   "name": "武汉库柏特科技有限公司 (Cobot)",
+   "country": "CN",
+   "category": "PC06 약국·조제 자동화",
+   "product": "补发一体 门诊药房机器人 등 약국 로봇",
+   "url": "",
+   "medical_reference": "武汉同济·武汉协和 등(회사 측 보도, 운영 여부 미확인)",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "name": "云南昆船智能装备有限公司 (KSEC)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV / PC14 컨베이어·트레이 핸들링·버퍼 / PC17 WCS·WES·플릿 관리·연동 미들웨어",
+   "product": "지게차형 AGV, AGV 플랫폼, 분류 시스템, ATIS 배차",
+   "url": "http://www.cstckm.cn/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "name": "Zhejiang Damon Technology (德马科技)",
+   "country": "CN",
+   "category": "PC14 컨베이어·트레이 핸들링·버퍼 / PC02 산업용 AMR·AGV",
+   "product": "롤러·컨베이어·분류기·AGV/AMR",
+   "url": "http://www.damonconveyor.com",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "name": "浙江科钛机器人 (CoTEK)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV / PC21 기구·제어 설계·시제품 제작·제조 매칭",
+   "product": "산업 차량·이동 로봇 컨트롤러, 무인 지게차, 리프트형 이동 로봇",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "name": "华晓精密工业(苏州) (CSG Huaxiao)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "견인·잠입식·지게차형 AGV, AGV 플랫폼",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "安德普 (ADY POWER)",
+   "country": "CN",
+   "category": "PC03 AMR 상부 모듈·인계 장치",
+   "product": "산업용 스마트 충전기, 지게차 리튬전지, 충전 모듈",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "충전기 공급으로 범위 안 판정. AGV 전용 충전 제품 사양은 미확인",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "北京三维海容",
+   "country": "CN",
+   "category": "PC14 컨베이어·트레이 핸들링·버퍼 / PC02 산업용 AMR·AGV",
+   "product": "箱式物流传输系统, 气动物流传输系统, 物流机器人, 负压管道式污物回收系统",
+   "url": "",
+   "medical_reference": "山东 齐河县人民医院 新院区 중형 箱式物流系统(기사)",
+   "api": "",
+   "korea": "",
+   "note": "known_players P-1665 'Beijing Sunway Hero Science & Technology'와 같은 회사일 수 있으나 출처로 확인 못 함",
+   "evidence_refs": [
+    "EV-0329"
+   ]
+  },
+  {
+   "name": "蓓安科仪",
+   "country": "CN",
+   "category": "PC14 컨베이어·트레이 핸들링·버퍼",
+   "product": "智能气动物流传输系统 계획·시공",
+   "url": "",
+   "medical_reference": "平乡县人民医院 새 종합 병동(기사)",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "EV-0329"
+   ]
+  },
+  {
+   "name": "奥地利舒密",
+   "country": "AT",
+   "category": "PC14 컨베이어·트레이 핸들링·버퍼",
+   "product": "병원 물류 시스템(수입 브랜드로 언급)",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "known_players P-1660 Sumetzberger(AT)와 같은 회사일 수 있으나 기사에 라틴 표기 없어 확인 못 함",
+   "evidence_refs": [
+    "EV-0329"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "TE-G01",
+   "where": "山东省德州市齐河县人民医院 新院区(CN, 병원)",
+   "what": "北京三维海容 건설 中型箱式物流系统",
+   "period": "",
+   "status": "불명",
+   "detail": "기사 문장 인용만 있음",
+   "evidence_refs": [
+    "EV-0329"
+   ]
+  },
+  {
+   "item": "TE-A09",
+   "where": "莆田涵江医院(CN, 병원)",
+   "what": "苏州沃伦韦尔 智能轨道物流系统",
+   "period": "",
+   "status": "불명",
+   "detail": "기사 문장 인용만 있음",
+   "evidence_refs": [
+    "EV-0329"
+   ]
+  },
+  {
+   "item": "TE-A10",
+   "where": "平乡县人民医院 새 종합 병동(CN, 병원)",
+   "what": "蓓安科仪 계획·시공 智能气动物流传输系统",
+   "period": "최근 2년(기사 2025-05 기준)",
+   "status": "불명",
+   "detail": "기사 문장 인용만 있음",
+   "evidence_refs": [
+    "EV-0329"
+   ]
+  }
+ ],
+ "tech_cards": [],
+ "not_found": [
+  {
+   "item": "G09 회사 확인",
+   "queries": [
+    "Siwei AGV 四维 移动机器人 公司",
+    "TWSL 物流 自动化 仓储 公司",
+    "Wuhao 五好 物流设备 输送 仓储",
+    "Yuxing AGV 宇星 移动机器人 CeMAT",
+    "北京泰和鼎业医学技术 手术室 物资配送",
+    "中集天达 智能物流 AGV 机场",
+    "扒拔 Density Robotics 机器人",
+    "佰凡锂电 AGV 电池",
+    "捷和电机 Chiaphua Components AGV 驱动",
+    "嘉楠 123Robot 机器人",
+    "航天智造 Astroime AGV 移动机器人",
+    "北京三维海容科技 Sunwayhero 箱式物流"
+   ],
+   "note": "회사 정보를 찾지 못한 검색어"
+  }
+ ],
+ "collection_notes": [
+  "CeMAT ASIA 2023 브로슈어(Leading Exhibitors)는 약칭(영문 병음)만 적어 Zhongding처럼 후보가 둘 이상인 경우 특정할 수 없었다. 전시회 출품사 상세 목록(full name)을 보면 풀릴 수 있다.",
+  "cnmra.com 회원 페이지는 로고 이미지뿐이라 텍스트로 이름·링크를 얻을 수 없었다.",
+  "北京三维海容(P-1665 Beijing Sunway Hero?), 奥地利舒密(P-1660 Sumetzberger?)는 known_players의 영문 이름과 같은 회사일 수 있으나 출처로 대응을 확인하지 못해 범위 안으로 따로 적었다. 합칠 때 확인 필요.",
+  "华晓 설립 연도·본사(2003 苏州 vs 2002 长沙), 安德普 설립 연도(2017 vs 2010)가 출처마다 다르다.",
+  "en.huaxiao.com.cn은 이 세션 네트워크에서 열리지 않았고, 36kr 기사는 보안 확인 화면으로 열리지 않았다."
+ ],
+ "scope": [
+  {
+   "gid": "G09-001",
+   "name": "Shitong",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cemat-asia.com/static/file/1680491861.pdf",
+   "evidence_refs": [],
+   "note": "미시도: 브로슈어에 약칭만 있고 검색 예산 안에서 다른 행을 먼저 확인함"
+  },
+  {
+   "gid": "G09-002",
+   "name": "Siwei",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cemat-asia.com/static/file/1680491861.pdf",
+   "evidence_refs": [],
+   "note": "'Siwei AGV 四维 移动机器人 公司' 검색에서 해당 회사 못 찾음"
+  },
+  {
+   "gid": "G09-003",
+   "name": "TWSL",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cemat-asia.com/static/file/1680491861.pdf",
+   "evidence_refs": [],
+   "note": "'TWSL 物流 自动化 仓储 公司' 검색에서 해당 회사 못 찾음(TGW만 나옴)"
+  },
+  {
+   "gid": "G09-004",
+   "name": "Vstrong",
+   "verdict": "범위 안",
+   "what": "물류 시스템 통합사로 stacker cranes, conveyors, and shuttles와 WMS/WCS를 만든다",
+   "segment": "0",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://inform-international.com/news/congratulate%EF%BC%81-inform-storage-and-beijing-vstrong-officially-established-a-cooperative-relationship",
+   "evidence_refs": [
+    "e2"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G09-005",
+   "name": "Wuhao",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cemat-asia.com/static/file/1680491861.pdf",
+   "evidence_refs": [],
+   "note": "'Wuhao 五好 物流设备 输送 仓储' 검색에서 해당 회사 못 찾음"
+  },
+  {
+   "gid": "G09-006",
+   "name": "Yayi",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cemat-asia.com/static/file/1680491861.pdf",
+   "evidence_refs": [],
+   "note": "미시도: 브로슈어에 약칭만 있고 검색 예산 안에서 다른 행을 먼저 확인함"
+  },
+  {
+   "gid": "G09-007",
+   "name": "Yinfei",
+   "verdict": "범위 안",
+   "what": "音飞储存(Inform Storage): 货架+穿梭车+堆垛机 자체 장비와 AGV, 시스템 통합",
+   "segment": "0",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://news.10jqka.com.cn/20260429/c676393822.shtml",
+   "evidence_refs": [
+    "e2",
+    "e3"
+   ],
+   "note": "Yinfei=音飞는 병음 대응. 브로슈어 분류(Complete System for Warehouse Logistics)와 일치"
+  },
+  {
+   "gid": "G09-008",
+   "name": "Yuxing",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cemat-asia.com/static/file/1680491861.pdf",
+   "evidence_refs": [],
+   "note": "'Yuxing AGV 宇星 移动机器人 CeMAT' 검색에서 해당 회사 못 찾음"
+  },
+  {
+   "gid": "G09-009",
+   "name": "Zhongding",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cemat-asia.com/static/file/1680491861.pdf",
+   "evidence_refs": [],
+   "note": "'Zhongding' 후보가 둘(无锡中鼎集成, 合肥中鼎信息科技). 둘 다 물류 시스템·스태커 업체로 검색되나 브로슈어 약칭으로 어느 쪽인지 확인 못 함"
+  },
+  {
+   "gid": "G09-010",
+   "name": "Zikoo",
+   "verdict": "범위 안",
+   "what": "four-way and six-way shuttle 고밀도 보관 시스템과 WMS·WCS·RCS",
+   "segment": "0",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://cematseasia.com/exhibitors/zikoo-robotics-y8of",
+   "evidence_refs": [
+    "e4"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G09-011",
+   "name": "北京三维海容",
+   "verdict": "범위 안",
+   "what": "箱式物流传输系统、气动物流传输系统、物流机器人、负压管道式污物回收系统",
+   "segment": "0",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.cn-healthcare.com/articlewm/20250522/content-1650576.html",
+   "evidence_refs": [
+    "EV-0329"
+   ],
+   "note": "known_players P-1665 Beijing Sunway Hero와 같은 회사일 수 있음(미확인). 근거는 기존 EV-0329 기사"
+  },
+  {
+   "gid": "G09-012",
+   "name": "奥地利舒密",
+   "verdict": "범위 안",
+   "what": "早期 국내 병원 물류 시스템의 수입 브랜드로 언급(欧泰、奥地利舒密、瑞士格…)",
+   "segment": "불명",
+   "country": "AT",
+   "known_as": "",
+   "url": "https://www.cn-healthcare.com/articlewm/20250522/content-1650576.html",
+   "evidence_refs": [
+    "EV-0329"
+   ],
+   "note": "known_players P-1660 Sumetzberger와 같을 수 있으나 기사에 라틴 표기 없음"
+  },
+  {
+   "gid": "G09-013",
+   "name": "苏州沃伦韦尔",
+   "verdict": "이미 있음(다른 이름)",
+   "what": "智能轨道物流系统(莆田涵江医院)",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "沃伦韦尔",
+   "url": "https://www.cn-healthcare.com/articlewm/20250522/content-1650576.html",
+   "evidence_refs": [
+    "EV-0329"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G09-014",
+   "name": "蓓安科仪",
+   "verdict": "범위 안",
+   "what": "智能气动物流传输系统 계획·시공(平乡县人民医院)",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.cn-healthcare.com/articlewm/20250522/content-1650576.html",
+   "evidence_refs": [
+    "EV-0329"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G09-015",
+   "name": "上海飒智智能科技有限公司",
+   "verdict": "범위 안",
+   "what": "智能移动作业复合机器人·巡检·盘点 로봇; 위건위 공시 配送转运机器人 방향 명단",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://pitchhub.36kr.com/project/1679818804056839",
+   "evidence_refs": [
+    "e7"
+   ],
+   "note": "병원 배송 로봇 제품명은 검색 요약에서 확인 못 함"
+  },
+  {
+   "gid": "G09-016",
+   "name": "北京泰和鼎业医学技术有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.cn-healthcare.com/articlewm/20220618/content-1384110.html",
+   "evidence_refs": [],
+   "note": "'北京泰和鼎业医学技术 手术室 物资配送' 검색에서 회사 정보 못 찾음"
+  },
+  {
+   "gid": "G09-017",
+   "name": "北京猎户星空科技有限公司",
+   "verdict": "이미 있음(다른 이름)",
+   "what": "배송 로봇(서비스형)",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "OrionStar",
+   "url": "https://www.cn-healthcare.com/articlewm/20220618/content-1384110.html",
+   "evidence_refs": [],
+   "note": "猎户星空=OrionStar 대응은 명칭 번역에 따름"
+  },
+  {
+   "gid": "G09-018",
+   "name": "杭州艾米机器人有限公司",
+   "verdict": "이미 있음(다른 이름)",
+   "what": "배송 로봇(서비스형)",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "Hangzhou AMY Robot Co., Ltd.",
+   "url": "https://www.cn-healthcare.com/articlewm/20220618/content-1384110.html",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G09-019",
+   "name": "武汉库柏特科技有限公司",
+   "verdict": "범위 안",
+   "what": "补发一体 门诊药房机器人 등 약국 자동화 로봇",
+   "segment": "1",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.pharnexcloud.com/zixun/shiye/zjgd_48557",
+   "evidence_refs": [
+    "e8"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G09-020",
+   "name": "ADY POWER 安德普",
+   "verdict": "범위 안",
+   "what": "工业智能充电机·叉车锂电池·智能充电模块",
+   "segment": "4",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://andepu.en.alibaba.com/company_profile.html",
+   "evidence_refs": [
+    "e13"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G09-021",
+   "name": "AEGIS X",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 안에서 다른 행을 먼저 확인함. 입력 목록(로고판)에 업종 설명 없음"
+  },
+  {
+   "gid": "G09-022",
+   "name": "AGV 艾吉威",
+   "verdict": "범위 안",
+   "what": "无人叉车, AGV 核心模块(MCU 控制器), 物流信息系统",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "http://www.agvsz.com/",
+   "evidence_refs": [
+    "e5"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G09-023",
+   "name": "AI-LINK",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 안에서 다른 행을 먼저 확인함. 입력 목록(로고판)에 업종 설명 없음"
+  },
+  {
+   "gid": "G09-024",
+   "name": "AIOPOWER",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 안에서 다른 행을 먼저 확인함. 입력 목록(로고판)에 업종 설명 없음"
+  },
+  {
+   "gid": "G09-025",
+   "name": "ALLSPARK",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 안에서 다른 행을 먼저 확인함. 입력 목록(로고판)에 업종 설명 없음"
+  },
+  {
+   "gid": "G09-026",
+   "name": "ANGSTRONG 安思疆科技",
+   "verdict": "부품·소재",
+   "what": "AI 기반 3D 视觉感知 솔루션(로봇 비전 등)",
+   "segment": "기타",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://s1.iotexpo.com.cn/IOTE/CoFile/SZ202608/0E84D5A08979766A.pdf",
+   "evidence_refs": [],
+   "note": "검색 요약(안思疆 제품 소개 책자)"
+  },
+  {
+   "gid": "G09-027",
+   "name": "ARATEK 亚略特",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 안에서 다른 행을 먼저 확인함. 입력 목록(로고판)에 업종 설명 없음"
+  },
+  {
+   "gid": "G09-028",
+   "name": "AYAN 艾研",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 안에서 다른 행을 먼저 확인함. 입력 목록(로고판)에 업종 설명 없음"
+  },
+  {
+   "gid": "G09-029",
+   "name": "AZURENGINE",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 안에서 다른 행을 먼저 확인함. 입력 목록(로고판)에 업종 설명 없음"
+  },
+  {
+   "gid": "G09-030",
+   "name": "AiTEN 海豚之星",
+   "verdict": "범위 안",
+   "what": "Autonomous Fork Trucks, Autonomous Mobile Robots, AGV 시스템",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://og.mhi.org/members/118014",
+   "evidence_refs": [
+    "e1"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G09-031",
+   "name": "Altra Motion",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 안에서 다른 행을 먼저 확인함. 입력 목록(로고판)에 업종 설명 없음"
+  },
+  {
+   "gid": "G09-032",
+   "name": "Ampace",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 안에서 다른 행을 먼저 확인함. 입력 목록(로고판)에 업종 설명 없음"
+  },
+  {
+   "gid": "G09-033",
+   "name": "AnQuny 安坤力智能",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 안에서 다른 행을 먼저 확인함. 입력 목록(로고판)에 업종 설명 없음"
+  },
+  {
+   "gid": "G09-034",
+   "name": "Aotto",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 안에서 다른 행을 먼저 확인함. 입력 목록(로고판)에 업종 설명 없음"
+  },
+  {
+   "gid": "G09-035",
+   "name": "Astroime 航天智造",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "'航天智造 Astroime AGV 移动机器人' 검색에서 회사 정보 못 찾음"
+  },
+  {
+   "gid": "G09-036",
+   "name": "BEFANBY",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 안에서 다른 행을 먼저 확인함. 입력 목록(로고판)에 업종 설명 없음"
+  },
+  {
+   "gid": "G09-037",
+   "name": "BUREAU VERITAS",
+   "verdict": "범위 밖",
+   "what": "testing, inspection and certification services (TIC)",
+   "segment": "기타",
+   "country": "FR",
+   "known_as": "",
+   "url": "https://group.bureauveritas.com/",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G09-038",
+   "name": "Befine 佰凡锂电",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "'佰凡锂电 AGV 电池' 검색에서 회사 정보 못 찾음"
+  },
+  {
+   "gid": "G09-039",
+   "name": "BlueSword 兰剑智能",
+   "verdict": "범위 안",
+   "what": "Blue Brain 物流机器人通用大脑(RMS·WCS·WES 통합), 料箱机器人, 立体仓库·AGV",
+   "segment": "0",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.jiemian.com/article/14563814.html",
+   "evidence_refs": [
+    "e6"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G09-040",
+   "name": "Bytorent",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 안에서 다른 행을 먼저 확인함. 입력 목록(로고판)에 업종 설명 없음"
+  },
+  {
+   "gid": "G09-041",
+   "name": "CACTI",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 안에서 다른 행을 먼저 확인함. 입력 목록(로고판)에 업종 설명 없음"
+  },
+  {
+   "gid": "G09-042",
+   "name": "CASCOO",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 안에서 다른 행을 먼저 확인함. 입력 목록(로고판)에 업종 설명 없음"
+  },
+  {
+   "gid": "G09-043",
+   "name": "CHIAPHUA COMPONENTS 捷和电机",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "'捷和电机 Chiaphua Components AGV 驱动' 검색에서 회사 정보 못 찾음"
+  },
+  {
+   "gid": "G09-044",
+   "name": "CHISAGE 中科新能源",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 안에서 다른 행을 먼저 확인함. 입력 목록(로고판)에 업종 설명 없음"
+  },
+  {
+   "gid": "G09-045",
+   "name": "CIMC TIANDA 中集天达",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "'中集天达 智能物流 AGV 机场' 검색에서 회사 정보 못 찾음"
+  },
+  {
+   "gid": "G09-046",
+   "name": "CIZON 驰众机器人",
+   "verdict": "이미 있음(다른 이름)",
+   "what": "AGV",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "Hunan Cizon Robot Co., Ltd.",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G09-047",
+   "name": "CJKB",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 안에서 다른 행을 먼저 확인함. 입력 목록(로고판)에 업종 설명 없음"
+  },
+  {
+   "gid": "G09-048",
+   "name": "CRRI",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 안에서 다른 행을 먼저 확인함. 입력 목록(로고판)에 업종 설명 없음"
+  },
+  {
+   "gid": "G09-049",
+   "name": "CSG 华晓",
+   "verdict": "범위 안",
+   "what": "牵引车、AGV平台、叉车、潜伏式搬运车 등 산업용 이동 로봇",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.cnpp.cn/pinpai/1637305.html",
+   "evidence_refs": [
+    "e12"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G09-050",
+   "name": "CSSC 云南昆船智能装备有限公司",
+   "verdict": "범위 안",
+   "what": "Forklift AGVs, AGV platforms, sortation systems; ATIS 배차",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.mobile-robots.com/manufacturer/yunnan-ksec/",
+   "evidence_refs": [
+    "e9"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G09-051",
+   "name": "CSTIPC 康士达科技",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 안에서 다른 행을 먼저 확인함. 입력 목록(로고판)에 업종 설명 없음"
+  },
+  {
+   "gid": "G09-052",
+   "name": "Canaan 123Robot",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "'嘉楠 123Robot 机器人' 검색에서 회사 정보 못 찾음"
+  },
+  {
+   "gid": "G09-053",
+   "name": "CoTEK 科钛",
+   "verdict": "범위 안",
+   "what": "工业车辆·移动机器人 核心控制器 + 无人叉车·顶升移动机器人",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.36kr.com/p/1723649949697",
+   "evidence_refs": [
+    "e11"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G09-054",
+   "name": "Concise",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 안에서 다른 행을 먼저 확인함. 입력 목록(로고판)에 업종 설명 없음"
+  },
+  {
+   "gid": "G09-055",
+   "name": "D-COW 木牛流马",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "'木牛流马 D-COW 叉车机器人' 검색에서 '木牛机器人'(무인 평형중 지게차)이 나왔으나 D-COW·木牛流马와 같은 회사인지 확인 못 함 (https://www.donews.com/news/detail/4/4547664.html)"
+  },
+  {
+   "gid": "G09-056",
+   "name": "DAMON 德马",
+   "verdict": "범위 안",
+   "what": "rollers, automation conveyors and sorters, AGVs",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://og.mhi.org/members/72473",
+   "evidence_refs": [
+    "e10"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G09-057",
+   "name": "DENSITY ROBOTICS 扒拔",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "'扒拔 Density Robotics 机器人' 검색에서 회사 정보 못 찾음"
+  },
+  {
+   "gid": "G09-058",
+   "name": "DM 芯源微",
+   "verdict": "범위 밖",
+   "what": "前道涂胶显影·前道清洗·后道先进封装 등 반도체 설비",
+   "segment": "기타",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://news.10jqka.com.cn/20261010/c680542885.shtml",
+   "evidence_refs": [],
+   "note": "검색 요약. AMR·웨이퍼 반송 사업은 검색에서 확인 못 함"
+  },
+  {
+   "gid": "G09-059",
+   "name": "DMKE 德马克电机",
+   "verdict": "부품·소재",
+   "what": "AGV·로봇용 브러시리스·서보 허브 모터와 서보 드라이버",
+   "segment": "기타",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://gzdmkemotor.en.made-in-china.com/product/bQJpCVZKkShs/China-Dmke-24V-36V-7-5A-180W-Can-RS485-DC-Hub-Servo-Motor-for-Delivery-Robot.html",
+   "evidence_refs": [],
+   "note": "검색 요약. 广州德马克电机"
+  },
+  {
+   "gid": "G09-060",
+   "name": "DPD 傅普达",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 안에서 다른 행을 먼저 확인함. 입력 목록(로고판)에 업종 설명 없음"
+  }
+ ]
+}

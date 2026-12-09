@@ -1,0 +1,1211 @@
+{
+ "batch": "G12",
+ "searches_used": 34,
+ "site_searches_used": 0,
+ "scope": [
+  {
+   "gid": "G12-001",
+   "name": "TechSum",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 소진 전에 우선순위에서 밀림. 홈페이지 추정 도메인(techsum.cn/.com)도 응답 없음"
+  },
+  {
+   "gid": "G12-002",
+   "name": "Tidecol 太可机器人",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "검색했으나 회사 정체를 확인하지 못함(검색어: 太可机器人 Tidecol). tidecol.com 응답 없음"
+  },
+  {
+   "gid": "G12-003",
+   "name": "Toyou 予柚",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "검색했으나 회사 정체를 확인하지 못함(검색어: 予柚 Toyou 机器人)"
+  },
+  {
+   "gid": "G12-004",
+   "name": "TriPow 同普电力",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "검색했으나 회사 정체를 확인하지 못함(검색어: 同普电力 AGV 充电 / \"Tripow\" AGV battery charger). 입력의 구간4 표시는 추정 그대로"
+  },
+  {
+   "gid": "G12-005",
+   "name": "VAHLE",
+   "verdict": "범위 안",
+   "what": "에너지 전송 제품으로 비접촉 급전(CPS 140kHz/20kHz), 충전 접점, 셔틀 충전 시스템(SLS)과 도체 레일·데이터 통신·위치 결정 장치를 만든다(적용 분야에 AGV)",
+   "segment": "4",
+   "country": "DE",
+   "known_as": "",
+   "url": "https://www.vahle.com",
+   "evidence_refs": [
+    "e1"
+   ],
+   "note": "도체 레일 등 급전 설비 비중이 크고, 충전 제품의 AGV 연결은 적용 분야 목록 수준"
+  },
+  {
+   "gid": "G12-006",
+   "name": "VEICHI 伟创电气",
+   "verdict": "범위 안",
+   "what": "인버터·서보 등 구동·제어 제품과 함께 협동로봇(VCC 5종, 3~30kg)·6축·4축 로봇을 싣고, AGV/AMR용 일체형 서보 휠 등 모션 제어를 제공한다",
+   "segment": "1",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.veichi.com/product/collaborative-robot/",
+   "evidence_refs": [
+    "e11",
+    "e12"
+   ],
+   "note": "주력은 구동 부품(부품·소재 성격). 로봇팔 판매를 근거로 범위 안"
+  },
+  {
+   "gid": "G12-007",
+   "name": "VLINK PLUS 威联加",
+   "verdict": "범위 안",
+   "what": "AGV 지능 배차·물류 중간 플랫폼 VConn(30여 AGV 브랜드·VDA5050 혼합 배차, 컨베이어·리프트·셔터문 등 장비 연동)과 WMS",
+   "segment": "4",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.vlinkplus.com",
+   "evidence_refs": [
+    "e3"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G12-008",
+   "name": "VMMORE 微秒控制",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산 부족. vmmore.com/.cn 응답 없음"
+  },
+  {
+   "gid": "G12-009",
+   "name": "VWFAW EDL",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산 부족"
+  },
+  {
+   "gid": "G12-010",
+   "name": "Vecow 超恩股份",
+   "verdict": "부품·소재",
+   "what": "대만 임베디드 컴퓨터 업체로 AMR/AGV용 팬리스 시스템(ECX, VCM 계열), Jetson 기반 AMR 개발 키트, ROS 소프트웨어 플랫폼 VHub ROS를 낸다",
+   "segment": "기타",
+   "country": "TW",
+   "known_as": "",
+   "url": "https://www.intel.com/content/www/us/en/partner/showcase/offering/a5b3b000000PTNyAAO/vhub-ros--a-turnkey-solution-with-ai-and-robotic-control-functions-that-accel.html",
+   "evidence_refs": [],
+   "note": "검색 요약 기준. vecow.com은 봇 확인 페이지라 열지 않음"
+  },
+  {
+   "gid": "G12-011",
+   "name": "WORLD 沃德检测",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "검색했으나 회사 정체를 확인하지 못함(검색어: 沃德检测 移动机器人 检测认证)"
+  },
+  {
+   "gid": "G12-012",
+   "name": "XIZI iParking 西子智能",
+   "verdict": "범위 밖",
+   "what": "西子智能停车: 레이저·비전 유도 분리형 AGV 두 대로 차량을 옮기는 AGV 주차 로봇",
+   "segment": "기타",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://damodev.csdn.net/68244a6aa5baf817cf4bd806.html",
+   "evidence_refs": [
+    "e13"
+   ],
+   "note": "적재물이 자동차로 한정된 주차 설비라 일반 물건을 다루지 않는 것으로 봄. 다르게 볼 여지가 있어 진행자 검토 필요"
+  },
+  {
+   "gid": "G12-013",
+   "name": "Xnergy 星能新能源",
+   "verdict": "범위 안",
+   "what": "자율 지게차·로봇용 고출력 비접촉 충전기(BE 3~9kW, PH 1.5kW)",
+   "segment": "4",
+   "country": "SG",
+   "known_as": "",
+   "url": "https://www.xnergytech.com",
+   "evidence_refs": [
+    "e2"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G12-014",
+   "name": "YANLING 研凌",
+   "verdict": "부품·소재",
+   "what": "Iwill Technology 사이트(ylminipc)는 미니PC·산업용 PC·터치패널 PC·메인보드를 주력으로 하고, 2021년 기사에서 \"Yanling\" 포장 로봇(팔레타이징·박싱·핸들링) 솔루션을 소개",
+   "segment": "기타",
+   "country": "HK/CN",
+   "known_as": "",
+   "url": "https://www.iwillminipc.com/news/intelligent-packaging-robot-solution-48594554.html",
+   "evidence_refs": [],
+   "note": "사이트가 研凌을 직접 쓰지 않아 동일 회사인지 확실하지 않음"
+  },
+  {
+   "gid": "G12-015",
+   "name": "YOJU 优久",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "검색했으나 회사 정체를 확인하지 못함(검색어: 优久 AGV 驱动单元 舵轮)"
+  },
+  {
+   "gid": "G12-016",
+   "name": "YUNLY 云力",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "yunly.com은 대만 마케팅 대행사(로봇 무관)로, 로고의 云力와 같은 회사인지 확인 못 함. 별도 검색 미시도(예산)"
+  },
+  {
+   "gid": "G12-017",
+   "name": "ZD 中大力德",
+   "verdict": "부품·소재",
+   "what": "宁波中大力德: 영구자석 DC 모터, AC 기어드 모터, 지능 물류 동력 유닛, 유성·로봇 감속기, 드라이브 제조",
+   "segment": "기타",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.zd-motor.com",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G12-018",
+   "name": "ZEKO",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "검색했으나 회사 정체를 확인하지 못함(검색어: ZEKO AGV robot China company)"
+  },
+  {
+   "gid": "G12-019",
+   "name": "ZHUO LAN 卓蓝",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산 부족"
+  },
+  {
+   "gid": "G12-020",
+   "name": "ZIKOO 智库智能",
+   "verdict": "범위 안",
+   "what": "팔레트 4방향 셔틀 R-bot, 수직 2방향 차 H-bot, 전방향 스태커 로봇 U-bot과 창고 소프트웨어 PTP(고밀도 입체창고)",
+   "segment": "1",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.zikoo-int.com",
+   "evidence_refs": [
+    "e8"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G12-021",
+   "name": "ZTE 中兴",
+   "verdict": "범위 밖",
+   "what": "통신 장비(무선·광·IP·코어망)·서버·스마트폰 등; 홈페이지에 로봇·AGV 언급 없음",
+   "segment": "기타",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.zte.com.cn",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G12-022",
+   "name": "ZTX 众泰兴",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "검색했으나 회사 정체를 확인하지 못함(검색어: 众泰兴 AGV 电池)"
+  },
+  {
+   "gid": "G12-023",
+   "name": "Zowell",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "zowell.com은 도메인 판매 페이지. 별도 검색 미시도(예산)"
+  },
+  {
+   "gid": "G12-024",
+   "name": "cascade",
+   "verdict": "부품·소재",
+   "what": "Cascade: 지게차 어태치먼트·포크 제조(샤먼 공장), AGV용 전동 어태치먼트(Trilateral Head, 티슈롤 클램프)와 AGV OEM 통합 지원",
+   "segment": "기타",
+   "country": "US/CN",
+   "known_as": "",
+   "url": "https://www.forkliftaction.com/news/newsdisplay.aspx?nwid=23457",
+   "evidence_refs": [],
+   "note": "검색 요약 기준. cascorp.com은 Access Denied"
+  },
+  {
+   "gid": "G12-025",
+   "name": "casun 佳顺智能",
+   "verdict": "범위 안",
+   "what": "선전의 AGV 제조사: 카트 하부·컨베이어·지게차·리프팅 AGV, 굿투퍼슨, 견인, 층간 AGV",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.mobile-robots.com/manufacturer/casun/",
+   "evidence_refs": [
+    "e6"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G12-026",
+   "name": "hazardtex",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "검색했으나 회사 정체를 확인하지 못함(검색어: Hazardtex AGV mobile robot)"
+  },
+  {
+   "gid": "G12-027",
+   "name": "iRAYPLE 华睿科技",
+   "verdict": "범위 안",
+   "what": "머신비전과 이동로봇(잠입형·포크형·이재형 AMR, 순찰 로봇, 플랫폼 소프트웨어)",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://pitchhub.36kr.com/project/2180610831912068",
+   "evidence_refs": [
+    "e4"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G12-028",
+   "name": "kudan",
+   "verdict": "부품·소재",
+   "what": "Kudan: 로봇 내비게이션 스택(SLAM·공간 인식·위치 추정·장애물 회피) 소프트웨어",
+   "segment": "기타",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://www.kudan.io/robotics/",
+   "evidence_refs": [],
+   "note": "페이지에 본사 표기 없음. 하드웨어는 파트너 네트워크로 선정한다고 함"
+  },
+  {
+   "gid": "G12-029",
+   "name": "lierda 利尔达科技集团",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "검색했으나 회사 정체를 확인하지 못함(검색어: 利尔达 AGV 移动机器人 模组). lierda.com은 접근 보호 페이지라 열지 않음"
+  },
+  {
+   "gid": "G12-030",
+   "name": "rexroth A Bosch Company",
+   "verdict": "이미 있음(다른 이름)",
+   "what": "Bosch Rexroth",
+   "segment": "기타",
+   "country": "DE",
+   "known_as": "Bosch Rexroth",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "known_players P-1547"
+  },
+  {
+   "gid": "G12-031",
+   "name": "robosense",
+   "verdict": "부품·소재",
+   "what": "RoboSense: 로봇용 라이다(E2, E1R, Airy, Fairy)와 Active Camera(AC1, AC2)",
+   "segment": "기타",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.robosense.cn/en/product",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G12-032",
+   "name": "unicorecomm 和芯星通",
+   "verdict": "부품·소재",
+   "what": "和芯星通: GNSS SoC 칩·모듈·보드와 보정 서비스(로봇은 응용 분야로만 표기)",
+   "segment": "기타",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.unicorecomm.com/products",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G12-033",
+   "name": "wayzim",
+   "verdict": "범위 안",
+   "what": "中科微至: 교차벨트 등 분류기, 자동 컨베이어, 전동 롤러, 스태커크레인 자동창고, 공항 수하물 처리, 비전",
+   "segment": "1",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.wayzim.com",
+   "evidence_refs": [
+    "e5"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G12-034",
+   "name": "xilin 西林",
+   "verdict": "범위 밖",
+   "what": "宁波如意(Xilin): 수동·전동 팔레트 트럭, 스태커, 리치트럭, VNA, 오더피커 등 사람이 모는 창고 차량",
+   "segment": "기타",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.xilinforklift.com",
+   "evidence_refs": [],
+   "note": "열어 본 페이지에 AGV·무인 제품 없음"
+  },
+  {
+   "gid": "G12-035",
+   "name": "万仑集团 WANLUN GROUP",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산 부족"
+  },
+  {
+   "gid": "G12-036",
+   "name": "万集科技 WANJI",
+   "verdict": "범위 밖",
+   "what": "北京万集科技: ETC·V2X·노변/차량용 라이다·동적 계량 등 지능형 교통(ITS) 제품; 로봇·AGV 언급 없음",
+   "segment": "기타",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.wanji.net.cn",
+   "evidence_refs": [],
+   "note": "라이다를 만들지만 열어 본 페이지에서는 차량·도로용만 확인"
+  },
+  {
+   "gid": "G12-037",
+   "name": "三菱综合材料管理(上海)",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산 부족. known_players의 미쓰비시 계열(三菱商事, Mitsubishi Electric)과 같은 회사로 볼 근거 없음"
+  },
+  {
+   "gid": "G12-038",
+   "name": "上汽安吉物流 SAIC AnJi Logistics",
+   "verdict": "범위 밖",
+   "what": "上汽安吉物流: 완성차 물류·부품 공급망·국제 물류 서비스; 홈페이지에 AGV·로봇·자동창고 언급 없음(2026-07 완성차 자동 상하차 시스템 소식만)",
+   "segment": "기타",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.anji-logistics.com",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G12-039",
+   "name": "东风21",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산 부족"
+  },
+  {
+   "gid": "G12-040",
+   "name": "中微普业 AUMIWALKER",
+   "verdict": "범위 밖",
+   "what": "Beijing Aumiwalker Technology: RF·마이크로파 시험 장비(OTA, 스위치 매트릭스, 채널 시뮬레이터)와 철도 통신 제품",
+   "segment": "기타",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://ims-ieee.org/ims-exhibitor/beijing-aumiwalker-technology-co-ltd",
+   "evidence_refs": [],
+   "note": "페이지에 중문명 없음. 中微普业와 같은 회사라는 것은 로고판의 병기로 본 것"
+  },
+  {
+   "gid": "G12-041",
+   "name": "中棋电子 SEIKI",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산 부족"
+  },
+  {
+   "gid": "G12-042",
+   "name": "中科微行 WISHINGROBOT",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "검색했으나 회사 정체를 확인하지 못함(검색어: 中科微行 机器人 WISHINGROBOT)"
+  },
+  {
+   "gid": "G12-043",
+   "name": "中鼎集成",
+   "verdict": "이미 있음(다른 이름)",
+   "what": "诺力股份 산하의 자동화 입체창고 시스템 집성·제조사(유궤 통로 스태커크레인)",
+   "segment": "0",
+   "country": "CN",
+   "known_as": "诺力股份",
+   "url": "https://damodev.csdn.net/6a73040d662f9a54cb986554.html",
+   "evidence_refs": [
+    "e10"
+   ],
+   "note": "known_players P-2035(모회사)"
+  },
+  {
+   "gid": "G12-044",
+   "name": "丹巴赫 DANBACH",
+   "verdict": "범위 안",
+   "what": "江西丹巴赫机器人: 산업용 로봇·창고 시스템·AGV(제3자 정보)",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.cbinsights.com/company/danbach-robot",
+   "evidence_refs": [
+    "e9"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G12-045",
+   "name": "云彰智能",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산 부족"
+  },
+  {
+   "gid": "G12-046",
+   "name": "井源机电",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산 부족"
+  },
+  {
+   "gid": "G12-047",
+   "name": "亿嘉和 YIJIAHE",
+   "verdict": "범위 밖",
+   "what": "亿嘉和: 상업용 청소 로봇, 전력 활선 작업·조작 로봇, 순찰 로봇, 정형외과·최소침습 수술, 휴머노이드, 신에너지 충전 시스템; 물건 운반 제품 없음",
+   "segment": "기타",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.yijiahe.com",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G12-048",
+   "name": "今天国际",
+   "verdict": "범위 안",
+   "what": "今天国际: 스태커크레인 고층창고·AGV 무인 반송 시스템 중심의 스마트 물류·제조 시스템 종합 솔루션",
+   "segment": "0",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://damodev.csdn.net/6a73040d662f9a54cb986554.html",
+   "evidence_refs": [
+    "e10"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G12-049",
+   "name": "众驰自动化",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "검색했으나 회사 정체를 확인하지 못함(검색어: 众驰自动化 AGV)"
+  },
+  {
+   "gid": "G12-050",
+   "name": "允仁传动 Yunren Geared Motor",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "검색했으나 회사 정체를 확인하지 못함(검색어: 允仁传动 减速电机 AGV)"
+  },
+  {
+   "gid": "G12-051",
+   "name": "凌鸟智能 Linbir",
+   "verdict": "범위 안",
+   "what": "凌鸟(苏州): 지게차 AGV(金丝雀L100), 섀시차, 중량 잠입 AGV, 서비스형 로봇",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.linbir.com",
+   "evidence_refs": [
+    "e7"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G12-052",
+   "name": "力爱科技 LIAO",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "liaotech.com은 봇 확인 페이지라 열지 않음. 검색 미시도(예산)"
+  },
+  {
+   "gid": "G12-053",
+   "name": "劢微机器人 Multiway Robotics",
+   "verdict": "이미 있음(다른 이름)",
+   "what": "Multiway Robotics(劢微机器人)",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "Multiway Robotics Korea Co., Ltd.",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "known_players P-639(한국 법인 이름으로 등재)"
+  },
+  {
+   "gid": "G12-054",
+   "name": "勤诺智能 KingNuo IntelliCom",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "검색했으나 회사 정체를 확인하지 못함(검색어: 勤诺智能 AGV)"
+  },
+  {
+   "gid": "G12-055",
+   "name": "北京特种机械研究所",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "검색했으나 회사 정체를 확인하지 못함(검색어: 北京特种机械研究所 AGV 重载 搬运)"
+  },
+  {
+   "gid": "G12-056",
+   "name": "北京计算机技术及应用研究所",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산 부족"
+  },
+  {
+   "gid": "G12-057",
+   "name": "华丰史密斯互连",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "검색했으나 회사 정체를 확인하지 못함(검색어: Huafeng Smiths Interconnect AGV charging connector)"
+  },
+  {
+   "gid": "G12-058",
+   "name": "华源电科",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "검색했으나 회사 정체를 확인하지 못함(검색어: 华源电科 AGV 无线充电)"
+  },
+  {
+   "gid": "G12-059",
+   "name": "卫特机器人 WEITE ROBOT",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "검색했으나 회사 정체를 확인하지 못함(검색어: 卫特机器人 AGV 搬运)"
+  }
+ ],
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "TE-A14",
+   "segment": "4",
+   "method": "Contactless power supply (CPS 140kHz, CPS 20kHz), Charging contacts, Shuttle charging system (SLS)",
+   "summary": "VAHLE 홈페이지는 에너지 전송(vPOWER) 제품군으로 도체 레일·케이블 릴과 함께 비접촉 급전 CPS 140kHz/20kHz, 충전 접점(Charging contacts), 셔틀 충전 시스템(SLS)을 싣고 있고, 적용 분야에 AGV가 있다. 독일 Kamen 소재. (분야: 공장·창고·항만)",
+   "field": "공장·창고·항만",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "VAHLE",
+   "source_type": "기업 자료",
+   "url": "https://www.vahle.com",
+   "location": "홈페이지 제품 메뉴(vPOWER, vCOM, vPOS)",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "페이지에는 각 충전 제품 설명이 없고 AGV와 직접 연결한 문장은 없음(적용 분야 목록에만 AGV)"
+  },
+  {
+   "ref": "e2",
+   "item": "TE-A14",
+   "segment": "4",
+   "method": "High Power Contactless Charging (Beyond BE Series, Phoenix PH Series)",
+   "summary": "Xnergy는 자율 지게차·로봇용 고출력 비접촉(무선) 충전기를 판다. BE 시리즈 3kW(9kW까지 확장), 최대 90A, 15~60V, 에어갭 최대 7cm; PH 시리즈 1.5kW, 최대 30A, 16~60V, 에어갭 최대 5.5cm(서비스·배송 로봇·드론용). 40여 개국 3,000건 이상 배치라고 주장. 연락처 싱가포르. (분야: 공장·창고·서비스 로봇)",
+   "field": "공장·창고·서비스 로봇",
+   "figure": "3; 1.5; 3000",
+   "unit": "kW(BE); kW(PH); 배치 건수(주장)",
+   "evidence_type": "주장",
+   "source_name": "Xnergy",
+   "source_type": "기업 자료",
+   "url": "https://www.xnergytech.com",
+   "location": "홈페이지 제품 소개·고객 후기",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e3",
+   "item": "TE-A15",
+   "segment": "4",
+   "method": "VConn智能物流中台 (AGV智能调度系统, 智能仓储)",
+   "summary": "苏州威联加信息科技(VLINK PLUS)는 AGV 지능 배차·물류 중간 플랫폼 VConn을 판다. 30여 AGV 브랜드 사설 프로토콜과 VDA5050 AGV 호환, 한 지도에서 혼합 브랜드 배차, 컨베이어·리프트·로봇팔·셔터문 등 약 100종 장비 어댑터, 스태커크레인·크레인·전자표시 선반·분류벽 연동, WMS 결합. 3C·태양광·리튬전지·반도체·사출·자동차 부품 등 \"수백 곳 대형 고객\"이라고 주장. (분야: 공장·창고)",
+   "field": "공장·창고",
+   "figure": "30; 100",
+   "unit": "호환 AGV 브랜드 수; 장비 어댑터 수(약)",
+   "evidence_type": "주장",
+   "source_name": "苏州威联加信息科技有限公司 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.vlinkplus.com",
+   "location": "홈페이지 본문",
+   "source_date": "2026",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e4",
+   "item": "TE-A06",
+   "segment": "2",
+   "method": "潜伏AMR、叉取AMR、移载AMR、巡检机器人和平台软件",
+   "summary": "浙江华睿科技(iRAYPLE)는 머신비전과 이동로봇 제품을 연구·생산·판매하는 회사로, 이동로봇 제품에 잠입형(潜伏) AMR, 포크형(叉取) AMR, 이재(移载) AMR, 순찰 로봇, 플랫폼 소프트웨어가 있다(36氪 기업 정보 페이지). (분야: 공장·창고)",
+   "field": "공장·창고",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "36氪 PitchHub 华睿科技",
+   "source_type": "언론",
+   "url": "https://pitchhub.36kr.com/project/2180610831912068",
+   "location": "기업 소개 본문",
+   "source_date": "불명",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "공식 홈페이지 irayple.com은 JS 페이지라 본문을 읽지 못함"
+  },
+  {
+   "ref": "e5",
+   "item": "TE-G01",
+   "segment": "1",
+   "method": "智能分拣系统(交叉带、直线、窄带、摆轮分拣机), 自动输送, 电动辊筒, 堆垛机立库",
+   "summary": "中科微至(Wayzim)는 스스로를 \"智能物流装备·机器人·智能视觉供应商\"이라 하며 교차벨트·직선·좁은벨트·스윙휠 분류기, 벨트 컨베이어와 로봇 소포 투입 시스템, 전동 롤러, 공항 수하물 처리, 바코드 스캔 터널, 스태커크레인 자동창고를 싣고 있다. 본사 장쑤성 우시. AGV 언급은 없음. (분야: 택배·공항·창고)",
+   "field": "택배·공항·창고",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "中科微至 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.wayzim.com",
+   "location": "홈페이지 제품 메뉴·뉴스",
+   "source_date": "2026",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e6",
+   "item": "TE-A06",
+   "segment": "2",
+   "method": "Anchoring Below Cart / Conveyor / Forklift / Lifting AGVs",
+   "summary": "Shenzhen Casun Intelligent Robot(佳顺智能)은 선전 소재 AGV 제조사로, 카트 하부 결합·컨베이어(롤러 상부)·지게차·리프팅 AGV 계열(C1~C5 모델)과 굿투퍼슨, 견인(AGC), 층간 AGV를 낸다. 목록상 적재량 100kg(C3-01)~2,500kg(C1-13). 공식 사이트 casun-agv.com. (분야: 공장·창고)",
+   "field": "공장·창고",
+   "figure": "100~2500",
+   "unit": "kg(모델별 정격 적재)",
+   "evidence_type": "주장",
+   "source_name": "mobile-robots.com 제조사 프로필(Casun)",
+   "source_type": "업계 보고서",
+   "url": "https://www.mobile-robots.com/manufacturer/casun/",
+   "location": "제조사 프로필",
+   "source_date": "불명",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "casun-agv.com은 HTTP 416으로 열리지 않음"
+  },
+  {
+   "ref": "e7",
+   "item": "TE-A07",
+   "segment": "2",
+   "method": "叉车AGV(金丝雀L100), 底盘车, 重载潜伏AGV, 服务型机器人",
+   "summary": "凌鸟(苏州)智能系统(Linbir)은 \"智能小巧经济型AGV\"를 내세워 지게차 AGV(주력 金丝雀L100, 레이저 내비·차동 구동·레이저/초음파 장애물 회피), 섀시차, 중량 잠입 AGV, 서비스형 로봇, 비표준 맞춤 계열을 판다. 가격·적재는 전화 문의. 전자상거래 물류·전력·바이오의약·타이어 등에 쓰였다고 하며 약 30일 배치를 주장. (분야: 창고·공장·의약)",
+   "field": "창고·공장·의약",
+   "figure": "30",
+   "unit": "일(최단 배치, 주장)",
+   "evidence_type": "주장",
+   "source_name": "凌鸟智能 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.linbir.com",
+   "location": "홈페이지 본문",
+   "source_date": "2026",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e8",
+   "item": "TE-D07",
+   "segment": "1",
+   "method": "R-bot 四向穿梭车, H-bot 垂直双向车, U-bot 全向堆垛机器人, PTP 软件",
+   "summary": "江苏智库智能科技(ZIKOO)는 팔레트 4방향 셔틀 R-bot, 수직 2방향 차 H-bot, 전방향 스태커 로봇 U-bot, 창고 소프트웨어 PTP를 만든다. 본사·생산기지 장자강. 400건 이상 프로젝트(전력·냉장·신에너지·식품·제조·의약·3PL)를 주장하고, 허베이 의약 포장재 창고에 4방향 셔틀 4대·리프트 4대·맞춤 소프트웨어를 넣은 사례를 싣는다. 병원 사례 언급 없음. (분야: 창고·의약·냉장)",
+   "field": "창고·의약·냉장",
+   "figure": "400",
+   "unit": "프로젝트 수(주장)",
+   "evidence_type": "주장",
+   "source_name": "智库智能 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.zikoo-int.com",
+   "location": "홈페이지 제품·사례",
+   "source_date": "2026",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e9",
+   "item": "TE-A07",
+   "segment": "2",
+   "method": "AGV, warehouse systems (DBH-AGV)",
+   "summary": "江西丹巴赫机器人(Danbach Robot, DBH)은 난창 고신구 소재로, CB Insights는 산업용 로봇·창고 시스템·AGV 회사로 분류하고 경쟁사로 BALYO, Multiway Robotics, Vecna Robotics를 든다(검색 결과 요약). Scribd에 DBH-AGV 제품 자료가 있다. (분야: 공장·창고)",
+   "field": "공장·창고",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "CB Insights Danbach Robot",
+   "source_type": "업계 보고서",
+   "url": "https://www.cbinsights.com/company/danbach-robot",
+   "location": "검색 결과 요약",
+   "source_date": "불명",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "공식 사이트 dbhrobot.com은 503으로 열리지 않음"
+  },
+  {
+   "ref": "e10",
+   "item": "TE-M01",
+   "segment": "0",
+   "method": "堆垛机高架库, AGV无人搬运系统 / 有轨巷道堆垛机",
+   "summary": "2026년 국내 자동화 입체창고 업체 관찰 기사: 今天国际는 \"智慧物流与智能制造系统综合解决方案提供商\"으로 40여 업종, 1,000개 이상 프로젝트, 스태커크레인 고층창고와 AGV 무인 반송 시스템에 집중, 2024년 매출 23.67억 위안. 中鼎集成은 诺力股份 산하의 \"自动化立体仓库系统专业集成制造商\"으로 유궤 통로 스태커크레인 기술을 가짐. (분야: 공장·창고)",
+   "field": "공장·창고",
+   "figure": "1000; 23.67",
+   "unit": "프로젝트 수(주장); 억 위안(2024 매출)",
+   "evidence_type": "주장",
+   "source_name": "CSDN(damodev) 2026年国内自动化立体仓库厂商观察",
+   "source_type": "언론",
+   "url": "https://damodev.csdn.net/6a73040d662f9a54cb986554.html",
+   "location": "今天国际·中鼎集成 단락",
+   "source_date": "2026",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e11",
+   "item": "TE-F12",
+   "segment": "1",
+   "method": "Collaborative Robot VCC03-580 / VCC05-900 / VCC10-1310 / VCC20-1650 / VCC30-1800",
+   "summary": "VEICHI(伟创电气)는 협동로봇 5종을 싣는다: VCC03-580(3kg/585mm), VCC05-900(5kg/900mm), VCC10-1310(10kg/1310mm), VCC20-1650(20kg/1650mm), VCC30-1800(30kg/1800mm). 별도로 로봇 핵심 부품, 6축·4축·SCARA 로봇 메뉴가 있다. (분야: 공장)",
+   "field": "공장",
+   "figure": "3~30",
+   "unit": "kg(가반하중)",
+   "evidence_type": "주장",
+   "source_name": "VEICHI 홈페이지 협동로봇 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.veichi.com/product/collaborative-robot/",
+   "location": "제품 표",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e12",
+   "item": "TE-N01",
+   "segment": "2",
+   "method": "Integrated servo wheels, low-voltage Servo Systems, AGV/AMR motion control",
+   "summary": "VEICHI는 CeMAT ASIA 2026(2026-11-03 개막, 부스 N3C1)에서 스마트 물류용 일체형 서보 휠, 저전압 서보, 로봇 관절 모듈, 프레임리스 토크 모터를 보이며 \"flexible motion control configurations for AGVs and AMRs\"를 제공한다고 했다. (분야: 창고·공장)",
+   "field": "창고·공장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "VEICHI 뉴스",
+   "source_type": "기업 자료",
+   "url": "https://www.veichi.com/news/veichi-showcases-motion-control-solutions-for-smart-logistics-at-cemat-asia-2026.html",
+   "location": "기사 본문",
+   "source_date": "2026-11",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e13",
+   "item": "기타",
+   "segment": "기타",
+   "method": "AGV停车机器人(激光+视觉导引分体式AGV)",
+   "summary": "2019-03 CSDN 글: 西子智能停车股份有限公司의 새 AGV 주차 로봇은 레이저·비전 유도의 분리형 AGV 두 대로 차를 옮기며 차판·주차 랙이 필요 없다고 소개하고, 海康机器人·昆船智能·深圳怡丰·松灵机器人 등과 함께 AGV 주차 로봇 업체로 든다. (분야: 주차장)",
+   "field": "주차장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "CSDN(damodev) AGV停车机器人 글",
+   "source_type": "언론",
+   "url": "https://damodev.csdn.net/68244a6aa5baf817cf4bd806.html",
+   "location": "西子智能 단락",
+   "source_date": "2019-03",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": ""
+  }
+ ],
+ "prices": [],
+ "handoff_specs": [],
+ "chain_cases": [],
+ "domestic_supply": [],
+ "players": [
+  {
+   "name": "VAHLE (Paul Vahle GmbH & Co. KG)",
+   "country": "DE",
+   "category": "PC02 산업용 AMR·AGV / PC17 WCS·WES·플릿 관리·연동 미들웨어",
+   "product": "비접촉 급전 CPS, 충전 접점, 셔틀 충전 시스템(SLS), 도체 레일",
+   "url": "https://www.vahle.com",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "카테고리는 충전·급전 설비라 가장 가까운 코드 사용(전용 코드 없음)",
+   "evidence_refs": [
+    "e1"
+   ]
+  },
+  {
+   "name": "Xnergy (星能新能源)",
+   "country": "SG",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "고출력 비접촉 충전기 BE·PH 시리즈",
+   "url": "https://www.xnergytech.com",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "충전기 전용 코드 없음. 파트너 로고에 Balyo, Asti Mobile Robotics",
+   "evidence_refs": [
+    "e2"
+   ]
+  },
+  {
+   "name": "苏州威联加信息科技有限公司 (VLINK PLUS)",
+   "country": "CN",
+   "category": "PC17 WCS·WES·플릿 관리·연동 미들웨어 / PC16 WMS·재고관리",
+   "product": "VConn 智能物流中台(AGV 혼합 배차), WMS",
+   "url": "https://www.vlinkplus.com",
+   "medical_reference": "",
+   "api": "30여 AGV 브랜드 사설 프로토콜·VDA5050 호환, 약 100종 장비 어댑터(컨베이어·리프트·로봇팔·셔터문)",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e3"
+   ]
+  },
+  {
+   "name": "浙江华睿科技股份有限公司 (iRAYPLE, 华睿科技)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV / PC13 식별(바코드·RFID·비전·중량)",
+   "product": "잠입형·포크형·이재형 AMR, 순찰 로봇, 산업용 카메라",
+   "url": "https://www.irayple.com",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "name": "中科微至 (Wayzim Technology)",
+   "country": "CN",
+   "category": "PC14 컨베이어·트레이 핸들링·버퍼 / PC20 물류·병원 자동화 SI·컨설팅",
+   "product": "교차벨트 분류기, 자동 컨베이어, 전동 롤러, 스태커크레인 자동창고",
+   "url": "https://www.wayzim.com",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e5"
+   ]
+  },
+  {
+   "name": "Shenzhen Casun Intelligent Robot Co., Ltd. (佳顺智能)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "카트 하부·컨베이어·지게차·리프팅 AGV(C1~C5)",
+   "url": "https://casun-agv.com/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "name": "凌鸟(苏州)智能系统有限公司 (Linbir, 凌鸟智能)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "지게차 AGV 金丝雀L100, 중량 잠입 AGV",
+   "url": "https://www.linbir.com",
+   "medical_reference": "바이오의약 업종 언급(의료기관 사용처 확인 안 됨)",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e7"
+   ]
+  },
+  {
+   "name": "江苏智库智能科技有限公司 (ZIKOO, 智库智能)",
+   "country": "CN",
+   "category": "PC11 소형 AS/RS·VLM / PC17 WCS·WES·플릿 관리·연동 미들웨어",
+   "product": "4방향 셔틀 R-bot, H-bot, U-bot, PTP 소프트웨어",
+   "url": "https://www.zikoo-int.com",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "팔레트 단위 고밀도 창고",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "name": "江西丹巴赫机器人股份有限公司 (Danbach Robot, DBH)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV / PC20 물류·병원 자동화 SI·컨설팅",
+   "product": "AGV, 창고 시스템",
+   "url": "https://www.dbhrobot.com",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "공식 사이트 503으로 미확인; 제3자 정보",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "name": "今天国际",
+   "country": "CN",
+   "category": "PC20 물류·병원 자동화 SI·컨설팅",
+   "product": "스태커크레인 고층창고, AGV 무인 반송 시스템",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "정식 법인명·홈페이지는 출처에서 확인하지 않음",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "name": "VEICHI Electric (伟创电气)",
+   "country": "CN",
+   "category": "PC10 협동로봇 / PC21 기구·제어 설계·시제품 제작·제조 매칭",
+   "product": "협동로봇 VCC 계열, AGV/AMR용 서보 휠·서보 시스템",
+   "url": "https://www.veichi.com",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e11",
+    "e12"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "TE-D07",
+   "where": "허베이(河北) 의약 포장재 창고(중국, 의약)",
+   "what": "4방향 셔틀 4대 + 리프트 4대 + 맞춤 소프트웨어, 자모 팔레트로 여러 팔레트 규격 보관",
+   "period": "불명",
+   "status": "불명",
+   "detail": "ZIKOO 홈페이지 사례",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "item": "TE-A14",
+   "where": "Meanwhile SAS(프랑스, 모바일 로봇)",
+   "what": "Xnergy 충전기를 모바일 로봇에 통합",
+   "period": "불명",
+   "status": "불명",
+   "detail": "Xnergy 홈페이지 고객 후기(기술·운영 이사)",
+   "evidence_refs": [
+    "e2"
+   ]
+  }
+ ],
+ "tech_cards": [],
+ "not_found": [
+  {
+   "item": "G12 회사 확인",
+   "queries": [
+    "太可机器人 Tidecol",
+    "同普电力 AGV 充电",
+    "予柚 Toyou 机器人",
+    "\"Tripow\" AGV battery charger",
+    "中科微行 机器人 WISHINGROBOT",
+    "优久 AGV 驱动单元 舵轮",
+    "ZEKO AGV robot China company",
+    "北京特种机械研究所 AGV 重载 搬运",
+    "利尔达 AGV 移动机器人 模组",
+    "勤诺智能 AGV",
+    "卫特机器人 AGV 搬运",
+    "Hazardtex AGV mobile robot",
+    "Huafeng Smiths Interconnect AGV charging connector",
+    "允仁传动 减速电机 AGV",
+    "华源电科 AGV 无线充电",
+    "众泰兴 AGV 电池",
+    "沃德检测 移动机器人 检测认证",
+    "众驰自动化 AGV"
+   ],
+   "note": "이 회사들은 검색 결과에 나오지 않음"
+  }
+ ],
+ "collection_notes": [
+  "cnmra.com 회원 페이지는 로고 이미지뿐이고 alt 텍스트·링크가 없어 회원사 홈페이지로 이어지지 않음.",
+  "일반 검색에서 중국 중소 부품·기관 이름은 거의 잡히지 않음. 기업 정보 사이트(天眼查·企查查)나 회사 공식 계정으로 보면 더 찾을 수 있음.",
+  "XIZI iParking(西子智能停车)은 AGV 주차 로봇이라 판정을 범위 밖(차량 전용)으로 두었으나 경계 사례임.",
+  "VEICHI는 주력이 구동 부품이지만 협동로봇 완제품을 싣고 있어 범위 안으로 둠.",
+  "Xilin은 열어 본 페이지에 사람이 모는 장비만 있었고, AGV 제품이 따로 있는지는 확인하지 못함.",
+  "wayzim 로고는 中科微至(wayzim.com)로 확인함. 中科微至는 S0 다른 묶음에서 다른 이름으로 나올 수 있음."
+ ]
+}
