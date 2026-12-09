@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>2억 미만 자동 배송안</title>
-<meta name="claude:search" content="의원 규모 물품 자동 배송을 2억 원 아래로 꾸리는 설계안 2판. 사람이 정해진 칸이나 선반에 넣어 두면 시스템 요청에 따라 로봇에게 자동으로 넘어가고, 로봇이 시술실 앞에 자동으로 두고 돌아오는 구간을 기준으로 장비를 골랐다. 롤러 인계형, 롤러 인계와 빈 트레이 자동 회수, 선반 운반형 세 묶음의 기준 충족, 배송 1건당 사람 손 횟수, 항목별 근거 가격과 초기 투자, 로봇 후보별 합계를 보여 주는 견적 계산기.">
+<meta name="claude:search" content="의원 규모 물품 자동 배송을 2억 원 아래로 꾸리는 설계안 3판. 사람은 품목별로 분류해 여러 개씩 채워 두기만 하고, 시스템 요청에 따라 자판기형 자동 출고 장치가 필요한 품목과 개수를 골라 롤러 로봇에게 넘기면 로봇이 시술실 앞 수취대에 두고 빈 트레이를 받아 돌아온다. 대기열형, 직접형, 박스 피커형(참고) 세 묶음의 기준 충족, 배송 1건당 사람 손 횟수, 항목별 근거 가격과 초기 투자, 출고 장치 대수와 로봇·출고 장치 후보별 합계를 보여 주는 견적 계산기.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap">
@@ -15,7 +15,8 @@
    COLOUR white ground, emerald #00a86b band, pale pink #ffd6e0 strip, black ink; night #04140d
    TYPE Schibsted Grotesk 800 for titles and figures, Noto Sans KR for Hangul
    LAYOUT emerald band with title and three bundle figures; conclusion; the user's three criteria and a pass table; pink strip with the human-touch table; range bars; calculator with sticky result; tables
-   v2: criteria-first, human touches per delivery are the second picture after the bars */
+   v2: criteria-first, human touches per delivery are the second picture after the bars
+   v3: origin is an automatic dispenser stocked in bulk by item; two candidate types (robot, dispenser) and a dispenser-count input */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#04140d);--ink:light-dark(#0b0f0d,#e8f3ec);--mut:light-dark(#4b5a53,#9db3a7);--line:light-dark(#d5ded9,#1b3829);--card:light-dark(#ffffff,#08201a);--em:#00a86b;--emk:#04140d;--emt:light-dark(#e3f6ee,#0d3325);--pk:light-dark(#ffd6e0,#3a1d28);--pkd:#ff5c8a;--chip:light-dark(#f1f5f3,#0f2a20)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
@@ -46,7 +47,7 @@ h2{font-size:28px;line-height:1.1;margin:0 0 6px;font-weight:800;letter-spacing:
 .rb .bar{position:absolute;top:5px;bottom:5px;border-radius:3px;background:var(--mut);opacity:.55}
 .rb .bar.lc{background:var(--em);opacity:1}
 .rb .bar.sel{outline:3px solid var(--ink)}
-#robt tr.sel td{background:var(--pk)}
+#candt tr.sel td{background:var(--pk)}
 .rb .v{font-size:14px;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right}
 .rb .ln{position:absolute;top:-4px;bottom:-4px;width:3px;background:var(--pkd)}
 .axis{position:relative;height:22px;font-size:13px;color:var(--mut)}
@@ -97,6 +98,7 @@ footer{border-top:3px solid var(--ink);font-size:14px;color:var(--mut)}
 @media(prefers-reduced-motion:no-preference){.rb .bar{transition:left .35s,width .35s}}
 .vchip{display:inline-block;font-size:14px;font-weight:800;padding:2px 10px;border-radius:999px;background:var(--emk);color:#e8f3ec;vertical-align:middle;margin-left:8px;letter-spacing:0}
 .hum{display:inline-block;font-size:12px;font-weight:800;padding:1px 7px;border-radius:5px;background:var(--pkd);color:#fff;margin-right:6px;white-space:nowrap}
+.rep{display:inline-block;font-size:12px;font-weight:800;padding:0 6px;border-radius:5px;border:2px solid var(--ink);margin-right:6px;white-space:nowrap}
 .aut{display:inline-block;font-size:12px;font-weight:800;padding:1px 7px;border-radius:5px;background:var(--em);color:var(--emk);margin-right:6px;white-space:nowrap}
 #tt td{background:var(--bg)}
 #tt tr.sum td{font-weight:800;border-top:2px solid var(--ink)}
@@ -108,21 +110,24 @@ footer{border-top:3px solid var(--ink);font-size:14px;color:var(--mut)}
 .no1{color:var(--pkd);font-weight:700}
 .opts{display:flex;flex-direction:column;gap:6px}
 .opts label{flex-direction:row;align-items:center;gap:8px;font-weight:600;min-height:32px}
-.opts input{width:22px;min-height:22px;height:22px}
+.opts input{width:22px;min-height:22px;height:22px;flex:none;margin-top:2px}
+.opts label{align-items:flex-start}
+.opts span{display:flex;flex-direction:column}
+@media(min-width:601px){#items td:first-child{min-width:240px}}
 </style>
 </head>
 <body>
 <header class="band top"><div class="wrap">
 <div>
 <h1>2억 미만 자동 배송안<span class="vchip" id="ver"></span></h1>
-<p class="lede">사람은 정해진 칸이나 선반에 넣기만 한다. 시스템이 부르면 장치가 로봇에게 넘기고, 로봇은 시술실 앞에 스스로 두고 돌아온다. 이 구간에서 사람 손을 늘리지 않는 장비는 뺐다.</p>
+<p class="lede">사람은 품목별로 분류해 여러 개씩 채워 두기만 한다. 시스템이 요청하면 출고 장치가 필요한 품목과 개수를 골라 로봇에게 넘기고, 로봇은 시술실 앞에 스스로 두고 빈 트레이를 받아 돌아온다. 이 구간에서 사람 손을 늘리지 않는 장비는 뺐다.</p>
 </div>
 <div class="figs" id="figs"></div>
 </div></header>
-<nav class="scroll" aria-label="쪽 안 이동"><a href="#sum">결론</a><a href="#crit">기준</a><a href="#touch">사람 손</a><a href="#cmp">비교</a><a href="#calc">계산</a><a href="#cuts">뺀 것</a><a href="#swap">줄어든 곳</a><a href="#robots">로봇 후보</a><a href="#give">포기하는 것</a><a href="#risk">위험</a><a href="#next">확인 순서</a><a href="#src">근거</a></nav>
+<nav class="scroll" aria-label="쪽 안 이동"><a href="#sum">결론</a><a href="#crit">기준</a><a href="#touch">사람 손</a><a href="#cmp">비교</a><a href="#calc">계산</a><a href="#cuts">뺀 것</a><a href="#swap">줄어든 곳</a><a href="#cands">후보</a><a href="#give">포기하는 것</a><a href="#risk">위험</a><a href="#next">확인 순서</a><a href="#src">근거</a></nav>
 <section class="band" id="sum"><div class="wrap">
 <h2>결론</h2>
-<p class="sub">처음 값(시술실 6실, 롤러 로봇 R1, 선반 로봇 S1, 선택 추가 없음) 기준. 아래 계산표에서 값을 바꾸면 막대와 합계만 바뀐다.</p>
+<p class="sub">처음 값(시술실 6실, 출고 장치 D2 2대, 롤러 로봇 R1, 선택 추가 없음) 기준. 아래 계산표에서 값을 바꾸면 막대와 합계만 바뀐다.</p>
 <ul class="list" id="sumlist"></ul>
 </div></section>
 <section class="band" id="crit" style="background:var(--emt)"><div class="wrap">
@@ -148,12 +153,15 @@ footer{border-top:3px solid var(--ink);font-size:14px;color:var(--mut)}
 <div class="calc">
 <div class="ctl">
 <div><div style="font-size:14px;font-weight:600;margin-bottom:4px">묶음</div><div class="seg" id="seg"></div><small id="pkline"></small></div>
-<div class="two"><label>시술실 수<input type="number" id="rooms" min="1" max="30" step="1"></label><label>출발 대기 선반(P3)<input type="number" id="buf" min="0" max="30" step="1"></label></div>
-<label>롤러 상부 로봇(P1·P2)<select id="rsel"></select></label>
-<label>선반·카트 운반 로봇(P3)<select id="ssel"></select></label>
-<small id="rbnote"></small>
-<div class="two"><label><span id="ovl">로봇 1대 하한</span><input type="number" id="rlo" min="0" step="10" placeholder="후보값"></label><label>로봇 1대 상한<input type="number" id="rhi" min="0" step="10" placeholder="후보값"></label></div>
-<small>견적을 받으면 위 두 칸에 넣는다(만원). 지금 고른 묶음이 쓰는 로봇에 들어간다. 비우면 후보값.</small>
+<div class="two"><label>시술실 수<input type="number" id="rooms" min="1" max="30" step="1"></label><label>출고 장치 대수(P1·P2)<input type="number" id="units" min="1" max="10" step="1"></label></div>
+<small id="unote"></small>
+<label>자동 출고 장치(P1·P2)<select id="dsel"></select></label>
+<small id="dnote"></small>
+<div class="two"><label>출고 장치 1대 하한<input type="number" id="dlo" min="0" step="10" placeholder="후보값"></label><label>출고 장치 1대 상한<input type="number" id="dhi" min="0" step="10" placeholder="후보값"></label></div>
+<label>롤러 상부 로봇<select id="rsel"></select></label>
+<small id="rnote"></small>
+<div class="two"><label>로봇 1대 하한<input type="number" id="rlo" min="0" step="10" placeholder="후보값"></label><label>로봇 1대 상한<input type="number" id="rhi" min="0" step="10" placeholder="후보값"></label></div>
+<small>견적을 받으면 하한·상한 칸에 넣는다(만원). 비우면 후보값. 출고 장치 개조비는 표의 '출고 장치 개조' 항목에 따로 있다.</small>
 <div class="two"><label>내부 일단가<input type="number" id="md" min="0" step="0.5"></label><label>예비비 %<input type="number" id="cont" min="0" max="50" step="1"></label></div>
 <div><div style="font-size:14px;font-weight:600;margin-bottom:4px">선택 추가</div><div class="opts" id="opts"></div></div>
 <button class="btn" id="reset" type="button">처음 값으로</button>
@@ -171,13 +179,13 @@ footer{border-top:3px solid var(--ink);font-size:14px;color:var(--mut)}
 </div></section>
 <section class="band" id="swap"><div class="wrap">
 <h2>구축 계획 A에서 어디가 줄었나</h2>
-<p class="sub">A 자동 커스텀의 항목을 이 안의 항목으로 바꾼 값. '이 안'은 세 묶음 중 가장 낮은 하한~가장 높은 상한(처음 값). 줄어든 금액은 하한끼리, 상한끼리 뺀 값.</p>
+<p class="sub">A 자동 커스텀의 항목을 이 안의 항목으로 바꾼 값. '이 안'은 그 항목이 있는 묶음 중 가장 낮은 하한~가장 높은 상한(처음 값). 줄어든 금액은 하한끼리, 상한끼리 뺀 값.</p>
 <div class="scroll"><table class="stack" id="swapt"><thead><tr><th>구축 계획 A 항목</th><th class="n">A</th><th>이 안</th><th class="n">이 안</th><th class="n">줄어든 금액</th><th>남는 사람 일</th></tr></thead><tbody></tbody></table></div>
 </div></section>
-<section class="band" id="robots" style="background:var(--emt)"><div class="wrap">
-<h2>로봇 후보</h2>
-<p class="sub">계산표의 로봇 단가가 이 표에서 온다. 묶음 칸은 계산표의 현재 입력값에 로봇 단가만 그 후보값으로 바꾼 합계이고, 굵은 값은 상한이 2억 미만이다. 게시가는 협상 전 값이고 운송·관세·설치가 빠진 경우가 많다.</p>
-<div class="scroll"><table class="stack" id="robt"><thead></thead><tbody></tbody></table></div>
+<section class="band" id="cands" style="background:var(--emt)"><div class="wrap">
+<h2>후보: 출고 장치와 로봇</h2>
+<p class="sub">계산표의 출고 장치·로봇 단가가 이 표에서 온다. 묶음 칸은 계산표의 현재 입력값에 그 종류의 단가만 이 후보값으로 바꾼 합계이고, 굵은 값은 상한이 2억 미만이다. 분홍 줄이 지금 고른 후보다. 게시가는 협상 전 값이고 운송·관세·설치·개조가 빠진 경우가 많다.</p>
+<div class="scroll"><table class="stack" id="candt"><thead></thead><tbody></tbody></table></div>
 <ul class="list" id="robnotes" style="margin-top:14px"></ul>
 </div></section>
 <section class="band" id="give"><div class="wrap cols">
@@ -207,51 +215,64 @@ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const man=v=>v>=10000?(v/10000).toFixed(2)+'억':Math.round(v).toLocaleString('ko-KR')+'만';
 const rng=(a,b)=>a>=10000&&b>=10000?(a/10000).toFixed(2)+'~'+(b/10000).toFixed(2)+'억':(Math.round(a)===Math.round(b)?man(a):man(a)+'~'+man(b));
 const num=v=>v>=100?Math.round(v).toLocaleString('ko-KR'):String(Math.round(v*100)/100);
-const KEY='lowcost.v2',TG=20000,TYPES=['roller','shelf'];
-const DEF={pk:0,rooms:D.params.rooms.v,buf:D.params.buf.v,md:D.params.md.v,cont:Math.round(D.params.cont.v*100),sel:Object.assign({},D.robot_default),ov:{roller:{lo:'',hi:''},shelf:{lo:'',hi:''}},opts:{}};
+const KEY='lowcost.v3',TG=20000,TYPES=['roller','disp'],BASEG=['common','infra'];
+const DEF={pk:0,rooms:D.params.rooms.v,units:D.params.units.v,md:D.params.md.v,cont:Math.round(D.params.cont.v*100),sel:Object.assign({},D.cand_default),ov:{roller:{lo:'',hi:''},disp:{lo:'',hi:''}},opts:{}};
 const clone=o=>JSON.parse(JSON.stringify(o));
 let S=clone(DEF);
 try{const v=JSON.parse(localStorage.getItem(KEY)||'{}');Object.assign(S,v)}catch(e){}
-for(const t of TYPES){if(!D.robots.some(r=>r.id===S.sel[t]&&r.type===t))S.sel[t]=D.robot_default[t];if(!S.ov[t])S.ov[t]={lo:'',hi:''}}
+if(!S.sel||typeof S.sel!=='object')S.sel={};if(!S.ov||typeof S.ov!=='object')S.ov={};if(!S.opts||typeof S.opts!=='object')S.opts={};
+for(const t of TYPES){if(!D.cands.some(r=>r.id===S.sel[t]&&r.type===t))S.sel[t]=D.cand_default[t];if(!S.ov[t])S.ov[t]={lo:'',hi:''}}
+for(const k of ['rooms','units','md','cont'])if(!(typeof S[k]==='number'&&S[k]>=0))S[k]=DEF[k];
 if(!(S.pk>=0&&S.pk<D.packages.length))S.pk=0;
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
-const cand=id=>D.robots.find(r=>r.id===id);
-const rp=()=>{const o={};for(const t of TYPES){const r=cand(S.sel[t]),v=S.ov[t];let lo=v.lo!==''?+v.lo:r.lo,hi=v.hi!==''?+v.hi:r.hi;if(hi<lo)hi=lo;o[t]=[lo,hi]}return o};
-const qn=q=>q==='rooms'?S.rooms:q==='rooms+buf'?S.rooms+S.buf:q;
-function line(it,p){if(it.robot)return p[it.robot];const q=it.q;if(Array.isArray(q))return[q[0]*S.md,q[1]*S.md];const n=qn(q);return[n*it.lo,n*it.hi]}
+const cand=id=>D.cands.find(r=>r.id===id);
+const has=(pi,t)=>D.packages[pi].types.includes(t);
+const cp=()=>{const o={};for(const t of TYPES){const r=cand(S.sel[t]),v=S.ov[t];let lo=v.lo!==''?+v.lo:r.lo,hi=v.hi!==''?+v.hi:r.hi;if(hi<lo)hi=lo;o[t]=[lo,hi]}return o};
+const qn=(q,u)=>typeof q==='number'?q:String(q).split('+').reduce((s,k)=>{k=k.trim();return s+(k==='rooms'?S.rooms:k==='units'?(u??S.units):parseFloat(k))},0);
+function line(it,p,u){const q=it.q;if(Array.isArray(q))return[q[0]*S.md,q[1]*S.md];const n=qn(q,u);if(it.cand)return[n*p[it.cand][0],n*p[it.cand][1]];return[n*it.lo,n*it.hi]}
 const inc=(it,pi)=>!!it.pk[pi]&&(!it.opt||!!S.opts[it.opt]);
-function tot(pi,p){p=p||rp();const r={ext:[0,0],link:[0,0],sep:[0,0],rob:0};for(const it of D.items){if(!inc(it,pi))continue;const[a,b]=line(it,p);const k=it.pay==='외부'?'ext':it.pay==='연동'?'link':'sep';r[k][0]+=a;r[k][1]+=b;if(it.robot)r.rob++}
-const c=S.cont/100;r.cont=[r.ext[0]*c,r.ext[1]*c];r.t=[0,1].map(i=>r.ext[i]+r.link[i]+r.cont[i]);const rh=p[D.packages[pi].rtype][1];r.ceil=r.rob?(TG-(r.t[1]-r.rob*rh*(1+c)))/(r.rob*(1+c)):null;return r}
-const withC=(pi,x)=>{const p=rp();p[x.type]=[x.lo,x.hi];return tot(pi,p)};
-const qtxt=it=>Array.isArray(it.q)?it.q[0]+'~'+it.q[1]+'MD':qn(it.q)+(it.u&&it.u!=='식'?' '+it.u:'');
-const utxt=it=>{if(it.robot){const[a,b]=rp()[it.robot];return a===b?num(a):num(a)+'~'+num(b)}if(Array.isArray(it.q))return num(S.md)+'/일';return it.lo===it.hi?num(it.lo):num(it.lo)+'~'+num(it.hi)};
+function tot(pi,p,u){p=p||cp();const r={ext:[0,0],link:[0,0],sep:[0,0],base:[0,0],cnt:{roller:0,disp:0}};
+for(const it of D.items){if(!inc(it,pi))continue;const[a,b]=line(it,p,u);const k=it.pay==='외부'?'ext':it.pay==='연동'?'link':'sep';r[k][0]+=a;r[k][1]+=b;if(k==='ext'&&BASEG.includes(it.g)){r.base[0]+=a;r.base[1]+=b}if(it.cand)r.cnt[it.cand]+=qn(it.q,u)}
+const c=S.cont/100;r.cont=[r.ext[0]*c,r.ext[1]*c];r.t=[0,1].map(i=>r.ext[i]+r.link[i]+r.cont[i]);r.core=[0,1].map(i=>r.t[i]-r.base[i]*(1+c));r.ceil={};
+for(const t of TYPES){const n=r.cnt[t];r.ceil[t]=n?(TG-(r.t[1]-n*p[t][1]*(1+c)))/(n*(1+c)):null}return r}
+const withC=(pi,x)=>{const p=cp();p[x.type]=[x.lo,x.hi];return tot(pi,p)};
+const qtxt=it=>Array.isArray(it.q)?it.q[0]+'~'+it.q[1]+'MD':num(qn(it.q))+(it.u&&it.u!=='식'?' '+it.u:'');
+const utxt=it=>{if(it.cand){const[a,b]=cp()[it.cand];return a===b?num(a):num(a)+'~'+num(b)}if(Array.isArray(it.q))return num(S.md)+'/일';return it.lo===it.hi?num(it.lo):num(it.lo)+'~'+num(it.hi)};
 const evl=ids=>(ids||[]).map(i=>{const l=D.links[i];return l&&l.url?`<a href="${esc(l.url)}" rel="noopener" target="_blank">${esc(i)}</a>`:esc(i)}).join('');
-const mark=t=>{const m=/^(사람|자동)(: )?/.exec(t);if(!m)return esc(t);return`<span class="${m[1]==='사람'?'hum':'aut'}">${m[1]}</span>${esc(t.slice(m[0].length))}`};
+const mark=t=>{const m=/^(사람|자동|보충)(: )?/.exec(t);if(!m)return esc(t);return`<span class="${m[1]==='사람'?'hum':m[1]==='보충'?'rep':'aut'}">${m[1]==='보충'?'보충(주기)':m[1]}</span>${esc(t.slice(m[0].length))}`};
 function figs(){$('#figs').innerHTML=D.packages.map((p,i)=>{const t=tot(i);return`<div class="${i===S.pk?'on':''}"><span>${esc(p.id)} ${esc(p.name)}</span><b>${rng(t.t[0],t.t[1]).split('~').map((x,j,a)=>`<span>${x}${j<a.length-1?'~':''}</span>`).join('<wbr>')}</b></div>`}).join('')}
 function bars(){const MX=72000,pc=v=>Math.min(100,v/MX*100);const rows=D.plan.map(p=>({n:p.name.replace('구축 계획 ',''),s:'구축 계획(내부 SW 개발 제외)',lo:p.xlo,hi:p.xhi,lc:false})).reverse().concat(D.packages.map((p,i)=>{const t=tot(i);return{n:p.id+' '+p.name,s:'이 안',lo:t.t[0],hi:t.t[1],lc:true,sel:i===S.pk}}));
 const ax=[0,1,2,3,4,5,6,7].map(v=>`<span class="${v===2?'two':''}" style="left:${pc(v*10000)}%">${v}${v?'억':''}</span>`).join('');
 $('#rb').innerHTML='<div class="rb">'+rows.map(r=>`<div class="nm"><b>${esc(r.n)}</b>${esc(r.s)}</div><div class="tr"><div class="bar${r.lc?' lc':''}${r.sel?' sel':''}" style="left:${pc(r.lo)}%;width:${Math.max(.6,pc(r.hi)-pc(r.lo))}%"></div><div class="ln" style="left:${pc(TG)}%"></div></div><div class="v">${rng(r.lo,r.hi)}</div>`).join('')+`<div></div><div class="axis">${ax}</div><div></div></div>`;
 const t=tot(S.pk),A=D.plan.find(p=>p.id==='A');$('#cmph').textContent=`${D.packages[S.pk].id}는 ${rng(t.t[0],t.t[1])}: 구축 계획 A(내부 SW 개발 제외 ${rng(A.xlo,A.xhi)})의 하한끼리 ${Math.round(t.t[0]/A.xlo*100)}%, 상한끼리 ${Math.round(t.t[1]/A.xhi*100)}%`}
-function res(){const t=tot(S.pk),p=D.packages[S.pk];const ok=t.t[1]<TG,c=t.ceil;const on=D.opts.filter(o=>S.opts[o.id]).map(o=>o.name);
-$('#res').innerHTML=`<div style="font-size:14px;font-weight:700">${esc(p.id)} ${esc(p.name)} 초기 투자${on.length?' (선택 추가: '+esc(on.join(', '))+')':''}</div><div class="big">${rng(t.t[0],t.t[1])}</div><div class="br"><span>외부 지출 ${rng(t.ext[0],t.ext[1])}</span><span>연동·시험·교육 ${rng(t.link[0],t.link[1])}</span><span>예비비 ${rng(t.cont[0],t.cont[1])}</span><span>별도(합계 밖) 내부 SW 개발 ${rng(t.sep[0],t.sep[1])}</span></div><div class="vd ${ok?'ok':'no'}">${ok?'상한까지 2억 미만':'상한이 2억을 넘는다'}${c!==null?(c>0?` · 상한을 2억 미만에 두려면 ${esc(D.tname[p.rtype])} 1대 ${man(Math.floor(c))} 이하`:' · 로봇 값과 무관하게 상한이 2억을 넘는다'):''}</div>`}
-function items(){const p=rp();let h='';for(const g of D.groups){const its=D.items.filter(i=>i.g===g.id);if(!its.length)continue;let s=[0,0];its.forEach(i=>{if(inc(i,S.pk)){const[a,b]=line(i,p);s[0]+=a;s[1]+=b}});h+=`<tr class="g"><td colspan="3">${esc(g.name)}<div style="font-weight:400;font-size:13px;color:var(--mut)">${esc(g.note)}</div></td><td class="n">${s[1]?rng(s[0],s[1]):'0'}</td><td></td><td></td></tr>`;
-for(const it of its){const on=inc(it,S.pk);const[a,b]=line(it,p);const why=!it.pk[S.pk]?'이 묶음에 없음':(it.opt&&!S.opts[it.opt]?'선택 추가, 꺼 둠':'');h+=`<tr class="${on?'':'off'}"><td data-l="항목">${esc(it.name)}${why?` <span class="tag">(${why})</span>`:''}<div class="note">${esc(it.src)}</div></td><td class="n" data-l="수량">${esc(qtxt(it))}</td><td class="n" data-l="단가">${esc(utxt(it))}</td><td class="n" data-l="합계">${a===b?man(a):rng(a,b)}</td><td data-l="자료"><span class="k${it.k.includes('추정')||it.k==='산정식'?' est':''}">${esc(it.k)}</span> <span class="k">${esc(it.pay==='별도'?'별도(합계 밖)':it.pay)}</span></td><td class="ev" data-l="근거">${evl(it.ev)||'<span class="note">없음</span>'}</td></tr>`}}
+function res(){const t=tot(S.pk),p=D.packages[S.pk];const ok=t.t[1]<TG;const on=D.opts.filter(o=>S.opts[o.id]).map(o=>o.name);
+let vd=ok?'상한까지 2억 미만':'상한이 2억을 넘는다';
+if(!ok){const parts=TYPES.filter(k=>t.ceil[k]!==null).map(k=>t.ceil[k]>0?`${D.tnames[k]} 1대 ${man(Math.floor(t.ceil[k]))} 이하`:`${D.tnames[k]} 값을 0으로 해도 넘는다`);if(parts.length)vd+=' · 나머지를 그대로 두면 '+parts.join(', ')}
+let ul='';if(has(S.pk,'disp')){const us=[1,2,3].map(u=>{const x=tot(S.pk,null,u).t;return`${u}대 ${rng(x[0],x[1])}`});ul=`<span style="white-space:normal">출고 장치 대수별: ${us.join(' · ')}</span>`}
+$('#res').innerHTML=`<div style="font-size:14px;font-weight:700">${esc(p.id)} ${esc(p.name)} 초기 투자${on.length?' (선택 추가: '+esc(on.join(', '))+')':''}</div><div class="big">${rng(t.t[0],t.t[1])}</div><div class="br"><span>외부 지출 ${rng(t.ext[0],t.ext[1])}</span><span>연동·시험·교육 ${rng(t.link[0],t.link[1])}</span><span>예비비 ${rng(t.cont[0],t.cont[1])}</span><span>공통 기반·인프라를 빼면 ${rng(t.core[0],t.core[1])}</span>${ul}<span>별도(합계 밖) 내부 SW 개발 ${rng(t.sep[0],t.sep[1])}</span></div><div class="vd ${ok?'ok':'no'}">${esc(vd)}</div>`}
+function items(){const p=cp();let h='';for(const g of D.groups){const its=D.items.filter(i=>i.g===g.id);if(!its.length)continue;let s=[0,0];its.forEach(i=>{if(inc(i,S.pk)){const[a,b]=line(i,p);s[0]+=a;s[1]+=b}});h+=`<tr class="g"><td colspan="3">${esc(g.name)}<div style="font-weight:400;font-size:13px;color:var(--mut)">${esc(g.note)}</div></td><td class="n">${s[1]?rng(s[0],s[1]):'0'}</td><td></td><td></td></tr>`;
+for(const it of its){const on=inc(it,S.pk);const[a,b]=line(it,p);const why=!it.pk[S.pk]?'이 묶음에 없음':(it.opt&&!S.opts[it.opt]?'선택 추가, 꺼 둠':'');const src=it.cand?`${cand(S.sel[it.cand]).id} ${cand(S.sel[it.cand]).name}${S.ov[it.cand].lo!==''||S.ov[it.cand].hi!==''?' (입력한 견적)':''}. ${it.src}`:it.src;const ev=it.cand?[...(it.ev||[]),...(cand(S.sel[it.cand]).ev||[])]:it.ev;
+h+=`<tr class="${on?'':'off'}"><td data-l="항목">${esc(it.name)}${why?` <span class="tag">(${why})</span>`:''}<div class="note">${esc(src)}</div></td><td class="n" data-l="수량">${esc(qtxt(it))}</td><td class="n" data-l="단가">${esc(utxt(it))}</td><td class="n" data-l="합계">${a===b?man(a):rng(a,b)}</td><td data-l="자료"><span class="k${it.k.includes('추정')||it.k==='산정식'?' est':''}">${esc(it.k)}</span> <span class="k">${esc(it.pay==='별도'?'별도(합계 밖)':it.pay)}</span></td><td class="ev" data-l="근거">${evl(ev)||'<span class="note">없음</span>'}</td></tr>`}}
 $('#items tbody').innerHTML=h}
 function ctl(){$('#seg').innerHTML=D.packages.map((p,i)=>`<button type="button" aria-pressed="${i===S.pk}" data-i="${i}">${esc(p.id)}</button>`).join('');$('#pkline').textContent=D.packages[S.pk].name+': '+D.packages[S.pk].line;
-for(const k of ['rooms','buf','md','cont'])$('#'+k).value=S[k];
-for(const [id,t] of [['rsel','roller'],['ssel','shelf']])$('#'+id).innerHTML=D.robots.filter(r=>r.type===t).map(r=>`<option value="${esc(r.id)}"${r.id===S.sel[t]?' selected':''}>${esc(r.id+' '+r.name)} (${esc(rng(r.lo,r.hi))})</option>`).join('');
-const t=D.packages[S.pk].rtype,r=cand(S.sel[t]);$('#rbnote').textContent=`${S.pk+1>0?D.packages[S.pk].id:''} 사용: ${r.id} ${r.kind}. ${r.src||''}`;$('#ovl').textContent=D.tname[t]+' 1대 하한';$('#rlo').value=S.ov[t].lo;$('#rhi').value=S.ov[t].hi;const[a,b]=rp()[t];$('#rlo').placeholder=num(a);$('#rhi').placeholder=num(b);
-$('#opts').innerHTML=D.opts.map(o=>`<label><input type="checkbox" data-o="${esc(o.id)}"${S.opts[o.id]?' checked':''}>${esc(o.name)} <small>${esc(o.note)}</small></label>`).join('')}
+for(const k of ['rooms','units','md','cont'])$('#'+k).value=S[k];
+$('#unote').textContent=D.params.units.note;
+for(const [id,t,nt] of [['rsel','roller','rnote'],['dsel','disp','dnote']]){$('#'+id).innerHTML=D.cands.filter(r=>r.type===t).map(r=>`<option value="${esc(r.id)}"${r.id===S.sel[t]?' selected':''}>${esc(r.id+' '+r.name)} (${esc(rng(r.lo,r.hi))})</option>`).join('');
+const r=cand(S.sel[t]);$('#'+nt).textContent=(has(S.pk,t)?'':D.packages[S.pk].id+'는 이 종류를 쓰지 않는다. ')+r.kind+'. '+(r.src||'');
+const k=t==='roller'?'r':'d';$('#'+k+'lo').value=S.ov[t].lo;$('#'+k+'hi').value=S.ov[t].hi;const[a,b]=cp()[t];$('#'+k+'lo').placeholder=num(a);$('#'+k+'hi').placeholder=num(b)}
+$('#opts').innerHTML=D.opts.map(o=>`<label><input type="checkbox" data-o="${esc(o.id)}"${S.opts[o.id]?' checked':''}><span>${esc(o.name)}<small>${esc(o.note)}</small></span></label>`).join('')}
 function touch(){const cols=D.touch_cols;$('#tt thead').innerHTML='<tr><th>단계</th>'+cols.map((c,j)=>`<th class="${j===S.pk?'on':''}">${esc(c)}${D.packages[j]?' '+esc(D.packages[j].name):''}</th>`).join('')+'</tr>';
 $('#tt tbody').innerHTML=D.touches.map(x=>`<tr><td data-l="단계"><b>${esc(x.st)}</b></td>`+x.c.map((c,j)=>`<td class="${j===S.pk?'on':''}" data-l="${esc(cols[j])}"><span>${mark(c)}</span></td>`).join('')+'</tr>').join('')+`<tr class="sum"><td data-l="">사람 손(건당)</td>`+cols.map((c,j)=>`<td class="${j===S.pk?'on':''}" data-l="${esc(c)}">${D.touches.reduce((s,x)=>s+x.h[j],0)}번</td>`).join('')+'</tr>'}
-function robt(){$('#robt thead').innerHTML='<tr><th>후보</th><th class="n">1대 가격</th>'+D.packages.map(p=>`<th class="n">${esc(p.id)}</th>`).join('')+'<th>근거</th><th>메모</th></tr>';
-$('#robt tbody').innerHTML=D.robots.map(r=>`<tr${r.id===S.sel[r.type]?' class="sel"':''}><td data-l="후보"><b>${esc(r.id)} ${esc(r.name)}</b><div class="note">${esc(D.tname[r.type])}. ${esc(r.kind)}</div></td><td class="n" data-l="1대 가격">${rng(r.lo,r.hi)}</td>`+D.packages.map((p,i)=>{if(p.rtype!==r.type)return`<td class="n note" data-l="${esc(p.id)}">해당 없음</td>`;const t=withC(i,r).t;const v=rng(t[0],t[1]);return`<td class="n" data-l="${esc(p.id)}">${t[1]<TG?'<b>'+v+'</b>':v}</td>`}).join('')+`<td class="ev" data-l="근거">${evl(r.ev)}</td><td data-l="메모" class="note">${esc(r.src||'')}</td></tr>`).join('')}
-function all(){ctl();figs();bars();res();items();touch();robt();save()}
+function candt(){$('#candt thead').innerHTML='<tr><th>후보</th><th class="n">1대 가격</th>'+D.packages.map(p=>`<th class="n">${esc(p.id)}</th>`).join('')+'<th>근거</th><th>메모</th></tr>';
+let h='';for(const t of TYPES){h+=`<tr class="g"><td colspan="${D.packages.length+4}">${esc(D.tnames[t])}</td></tr>`;
+h+=D.cands.filter(r=>r.type===t).map(r=>`<tr${r.id===S.sel[r.type]?' class="sel"':''}><td data-l="후보"><b>${esc(r.id)} ${esc(r.name)}</b><div class="note">${esc(r.kind)}</div></td><td class="n" data-l="1대 가격">${rng(r.lo,r.hi)}</td>`+D.packages.map((p,i)=>{if(!p.types.includes(r.type))return`<td class="n note" data-l="${esc(p.id)}">해당 없음</td>`;const x=withC(i,r).t;const v=rng(x[0],x[1]);return`<td class="n" data-l="${esc(p.id)}">${x[1]<TG?'<b>'+v+'</b>':v}</td>`}).join('')+`<td class="ev" data-l="근거">${evl(r.ev)}</td><td data-l="메모" class="note">${esc(r.src||'')}</td></tr>`).join('')}
+$('#candt tbody').innerHTML=h}
+function all(){ctl();figs();bars();res();items();touch();candt();save()}
 $('#seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;S.pk=+b.dataset.i;all()});
-for(const k of ['rooms','buf','md','cont'])$('#'+k).addEventListener('change',e=>{const v=parseFloat(e.target.value);if(!isNaN(v)&&v>=0)S[k]=v;all()});
-for(const k of ['lo','hi'])$('#r'+k).addEventListener('change',e=>{const v=e.target.value.trim(),t=D.packages[S.pk].rtype;S.ov[t][k]=v===''||isNaN(parseFloat(v))?'':parseFloat(v);all()});
+for(const k of ['rooms','units','md','cont'])$('#'+k).addEventListener('change',e=>{const v=parseFloat(e.target.value);if(!isNaN(v)&&v>=0)S[k]=v;all()});
+for(const [k,t] of [['r','roller'],['d','disp']])for(const b of ['lo','hi'])$('#'+k+b).addEventListener('change',e=>{const v=e.target.value.trim();S.ov[t][b]=v===''||isNaN(parseFloat(v))?'':parseFloat(v);all()});
 $('#rsel').addEventListener('change',e=>{S.sel.roller=e.target.value;all()});
-$('#ssel').addEventListener('change',e=>{S.sel.shelf=e.target.value;all()});
+$('#dsel').addEventListener('change',e=>{S.sel.disp=e.target.value;all()});
 $('#opts').addEventListener('change',e=>{const o=e.target.dataset.o;if(o){S.opts[o]=e.target.checked;all()}});
 $('#reset').addEventListener('click',()=>{S=clone(DEF);all()});
 $('#ver').textContent=D.meta.version;
