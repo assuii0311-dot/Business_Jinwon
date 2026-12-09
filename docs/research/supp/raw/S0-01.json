@@ -1,7 +1,7 @@
 {
  "batch": "S0-01",
- "searches_used": 19,
- "site_searches_used": 38,
+ "searches_used": 35,
+ "site_searches_used": 50,
  "bench": [
   {
    "name": "3D Storage Systems by Euroroll",
@@ -8088,6 +8088,604 @@
    "list_source": "Automatische Warentransportanlage (AWT) Krankenhaus – Anbieterhinweise (Websuche-Ergebnis)",
    "url": "https://www.rofa-group.com/wp-content/uploads/sites/5/downloads/Broschueren/Produktbrosch%C3%BCre%20Kliniken%20und%20Krankenh%C3%A4user.pdf",
    "note": "검색 결과 요약에서 확인"
+  },
+  {
+   "name": "Automate-X",
+   "kind": "회사",
+   "maker": "",
+   "source_term": "Stand E27; end-to-end warehouse automation ... goods-to-person systems and mobile robotic platforms (AMRs)",
+   "segment": "2",
+   "field": "",
+   "country": "AU",
+   "lang": "en",
+   "list_source": "CeMAT Australia 2026 exhibitor directory (cemat.com.au exhibitors-backend, 출품사 상세 페이지 설명)",
+   "url": "https://www.cemat.com.au/exhibitors-backend/automate-x",
+   "note": ""
+  },
+  {
+   "name": "Botsync",
+   "kind": "회사",
+   "maker": "",
+   "source_term": "Stand D28; automates enterprise intralogistics through a fleet of AMRs, and ... vendor-agnostic automation control platform called SyncOS™ ... manage multi-robot fleets, integrate machines like conveyors and robotic arms; 7 AMR types",
+   "segment": "2",
+   "field": "",
+   "country": "",
+   "lang": "en",
+   "list_source": "CeMAT Australia 2026 exhibitor directory (cemat.com.au exhibitors-backend, 출품사 상세 페이지 설명)",
+   "url": "https://www.cemat.com.au/exhibitors-backend/botsync",
+   "note": "구간 4(다중 로봇·설비 연동 소프트웨어)도 해당"
+  },
+  {
+   "name": "EP EQUIPMENT AUSTRALIA",
+   "kind": "회사",
+   "maker": "",
+   "source_term": "Stand N35; Digital Autonomous System for Parts (DASP) warehouse solution and the XQE122 Autonomous Pantograph Reach Stacker",
+   "segment": "2",
+   "field": "",
+   "country": "AU",
+   "lang": "en",
+   "list_source": "CeMAT Australia 2026 exhibitor directory (cemat.com.au exhibitors-backend, 출품사 상세 페이지 설명)",
+   "url": "https://www.cemat.com.au/exhibitors-backend/ep-equipment-australia",
+   "note": ""
+  },
+  {
+   "name": "HIRAIWAS TECHNOLOGY",
+   "kind": "회사",
+   "maker": "",
+   "source_term": "C1Flow system manages lineside logistics and robotic transport, integrating interfaces to drive various automated equipments, linking ERP/WMS/MES with on-site execution",
+   "segment": "4",
+   "field": "",
+   "country": "",
+   "lang": "en",
+   "list_source": "CeMAT Australia 2026 exhibitor directory (cemat.com.au exhibitors-backend, 출품사 상세 페이지 설명)",
+   "url": "https://www.cemat.com.au/exhibitors-backend/hiraiwas-technology",
+   "note": "CeMAT Australia 2026 Stand L7, CeMAT SEA 2026 Stand A16에도 같은 설명"
+  },
+  {
+   "name": "MIMA Forklift Australia",
+   "kind": "회사",
+   "maker": "",
+   "source_term": "Stand J1; VNA trucks, multi-directional forklifts, customized warehouse equipment, and industry-leading AGV bodies",
+   "segment": "2",
+   "field": "",
+   "country": "AU",
+   "lang": "en",
+   "list_source": "CeMAT Australia 2026 exhibitor directory (cemat.com.au exhibitors-backend, 출품사 상세 페이지 설명)",
+   "url": "https://www.cemat.com.au/exhibitors-backend/mima-forklift-australia",
+   "note": ""
+  },
+  {
+   "name": "Production Reality Group",
+   "kind": "회사",
+   "maker": "",
+   "source_term": "Stand E41; intralogistics automation and robotics solutions ... from automated storage and material handling to intelligent robotics",
+   "segment": "불명",
+   "field": "",
+   "country": "AU",
+   "lang": "en",
+   "list_source": "CeMAT Australia 2026 exhibitor directory (cemat.com.au exhibitors-backend, 출품사 상세 페이지 설명)",
+   "url": "https://www.cemat.com.au/exhibitors-backend/production-reality-group",
+   "note": ""
+  },
+  {
+   "name": "SHELFBOT",
+   "kind": "회사",
+   "maker": "",
+   "source_term": "Stand I13; Goods-to-Person (G2P) Automated Storage & Retrieval System; subscription-based robots retrofit to standard pallet racking and bring bins directly to operators",
+   "segment": "불명",
+   "field": "",
+   "country": "AU",
+   "lang": "en",
+   "list_source": "CeMAT Australia 2026 exhibitor directory (cemat.com.au exhibitors-backend, 출품사 상세 페이지 설명)",
+   "url": "https://www.cemat.com.au/exhibitors-backend/shelfbot",
+   "note": "보관 장치+로봇 인계 여부는 목록에서 판단 불가"
+  },
+  {
+   "name": "Superior Swift Technologies",
+   "kind": "회사",
+   "maker": "",
+   "source_term": "Stand N19; heavy-load courier robots for intra-logistics, commercial cleaning robots, collaborative robots with 3D vision",
+   "segment": "2",
+   "field": "",
+   "country": "",
+   "lang": "en",
+   "list_source": "CeMAT Australia 2026 exhibitor directory (cemat.com.au exhibitors-backend, 출품사 상세 페이지 설명)",
+   "url": "https://www.cemat.com.au/exhibitors-backend/superior-swift-technologies",
+   "note": ""
+  },
+  {
+   "name": "MAXAGV FX08 Automated Guided Vehicle",
+   "kind": "제품",
+   "maker": "Robotic Automation",
+   "source_term": "The compact design of the FX08 AGV makes it perfect for pallet handling in small aisles and marshalling lanes. It can be equipped with various mast types and fork lengths.",
+   "segment": "2",
+   "field": "",
+   "country": "AU",
+   "lang": "en",
+   "list_source": "Forkliftaction Virtual Expo: CeMAT Exhibitor Directory 2025 (CeMAT Australia 2025)",
+   "url": "https://www.forkliftaction.com/virtualexpo/showroom-cemat-exhibitor-directory-2025.aspx?s=43",
+   "note": ""
+  },
+  {
+   "name": "Open Shuttles",
+   "kind": "제품",
+   "maker": "KNAPP Australia",
+   "source_term": "KNAPP's Open Shuttles are autonomous mobile robots that transport goods flexibly across warehouse zones",
+   "segment": "2",
+   "field": "",
+   "country": "",
+   "lang": "en",
+   "list_source": "Forkliftaction Virtual Expo: CeMAT Exhibitor Directory 2025 (CeMAT Australia 2025)",
+   "url": "https://www.forkliftaction.com/virtualexpo/showroom-cemat-exhibitor-directory-2025.aspx?s=43",
+   "note": ""
+  },
+  {
+   "name": "Aegis Explosion-proof Technology",
+   "kind": "회사",
+   "maker": "",
+   "source_term": "Stand i15; customized explosion-proof safety solutions ... for equipment ... Material Handling Equipment, Automated Guided Vehicles (AGVs), aerial work equipment, cleaning equipment, automated warehousing equipment, robots",
+   "segment": "2",
+   "field": "",
+   "country": "CN",
+   "lang": "en",
+   "list_source": "CeMAT South East Asia 2026 Event Guide – Exhibitor Listing (Singapore, May 2026)",
+   "url": "https://cdn.asp.events/CLIENT_Hannover_0951A339_E071_215F_6004B96FAE3D505F/sites/cematSEA2024New/media/CeMAT-SEA-26-Event-Guide-5.pdf",
+   "note": "방폭형 개조·인증 서비스 회사"
+  },
+  {
+   "name": "Beijing Huiwen Technology (Group)",
+   "kind": "회사",
+   "maker": "",
+   "source_term": "Stand i11; AMR material handling robots, intelligent service robots, intelligent inventory robots, commercial cleaning robots, and intelligent disinfection robots",
+   "segment": "2",
+   "field": "",
+   "country": "CN",
+   "lang": "en",
+   "list_source": "CeMAT South East Asia 2026 Event Guide – Exhibitor Listing (Singapore, May 2026)",
+   "url": "https://cdn.asp.events/CLIENT_Hannover_0951A339_E071_215F_6004B96FAE3D505F/sites/cematSEA2024New/media/CeMAT-SEA-26-Event-Guide-5.pdf",
+   "note": "www.ibenrobot.com"
+  },
+  {
+   "name": "DOOG INTERNATIONAL",
+   "kind": "회사",
+   "maker": "",
+   "source_term": "Stand A5; THOUZER, a KAIZEN Mobile Robot powered by the Doog Navigation Engine (DNE)",
+   "segment": "2",
+   "field": "",
+   "country": "JP",
+   "lang": "en",
+   "list_source": "CeMAT South East Asia 2026 Event Guide – Exhibitor Listing (Singapore, May 2026)",
+   "url": "https://cdn.asp.events/CLIENT_Hannover_0951A339_E071_215F_6004B96FAE3D505F/sites/cematSEA2024New/media/CeMAT-SEA-26-Event-Guide-5.pdf",
+   "note": ""
+  },
+  {
+   "name": "Hangzhou SuperAnt Technology",
+   "kind": "회사",
+   "maker": "",
+   "source_term": "Stand F15; autonomous material handling robots ... high-precision point-to-point pallet transport; ADAS for traditional forklifts",
+   "segment": "2",
+   "field": "",
+   "country": "CN",
+   "lang": "en",
+   "list_source": "CeMAT South East Asia 2026 Event Guide – Exhibitor Listing (Singapore, May 2026)",
+   "url": "https://cdn.asp.events/CLIENT_Hannover_0951A339_E071_215F_6004B96FAE3D505F/sites/cematSEA2024New/media/CeMAT-SEA-26-Event-Guide-5.pdf",
+   "note": ""
+  },
+  {
+   "name": "iFACT",
+   "kind": "회사",
+   "maker": "",
+   "source_term": "Stand K13; Intelligent Factory Sdn Bhd; regional master distributor of PUDU Robotics ... service robotics for hospitality, healthcare, manufacturing",
+   "segment": "2",
+   "field": "",
+   "country": "MY",
+   "lang": "en",
+   "list_source": "CeMAT South East Asia 2026 Event Guide – Exhibitor Listing (Singapore, May 2026)",
+   "url": "https://cdn.asp.events/CLIENT_Hannover_0951A339_E071_215F_6004B96FAE3D505F/sites/cematSEA2024New/media/CeMAT-SEA-26-Event-Guide-5.pdf",
+   "note": "유통사"
+  },
+  {
+   "name": "ICAS TECHNOLOGY (S) PTE LTD",
+   "kind": "회사",
+   "maker": "",
+   "source_term": "Stand E21; System Integrator for Intralogistics Solutions; Key Solutions: VLM, Four Way Shuttle, AMR, Sorting System",
+   "segment": "불명",
+   "field": "",
+   "country": "SG",
+   "lang": "en",
+   "list_source": "CeMAT South East Asia 2026 Event Guide – Exhibitor Listing (Singapore, May 2026)",
+   "url": "https://cdn.asp.events/CLIENT_Hannover_0951A339_E071_215F_6004B96FAE3D505F/sites/cematSEA2024New/media/CeMAT-SEA-26-Event-Guide-5.pdf",
+   "note": ""
+  },
+  {
+   "name": "INTELLIHUB ROBOTICS TECHNOLOGY PTE. LTD.",
+   "kind": "회사",
+   "maker": "",
+   "source_term": "Stand H25; industrial logistics AMR/AGV and commercial service robots",
+   "segment": "2",
+   "field": "",
+   "country": "SG",
+   "lang": "en",
+   "list_source": "CeMAT South East Asia 2026 Event Guide – Exhibitor Listing (Singapore, May 2026)",
+   "url": "https://cdn.asp.events/CLIENT_Hannover_0951A339_E071_215F_6004B96FAE3D505F/sites/cematSEA2024New/media/CeMAT-SEA-26-Event-Guide-5.pdf",
+   "note": ""
+  },
+  {
+   "name": "Kole Robots",
+   "kind": "회사",
+   "maker": "",
+   "source_term": "Stand J13; focuses on logistics robots ... drone cluster scheduling technology applied to the field of logistics robots",
+   "segment": "불명",
+   "field": "",
+   "country": "SG",
+   "lang": "en",
+   "list_source": "CeMAT South East Asia 2026 Event Guide – Exhibitor Listing (Singapore, May 2026)",
+   "url": "https://cdn.asp.events/CLIENT_Hannover_0951A339_E071_215F_6004B96FAE3D505F/sites/cematSEA2024New/media/CeMAT-SEA-26-Event-Guide-5.pdf",
+   "note": ""
+  },
+  {
+   "name": "Jinan Gradin Machinery",
+   "kind": "회사",
+   "maker": "",
+   "source_term": "Stand G8; lifting platforms, aerial work platforms, logistics and transportation, lifting equipment, AGV etc.",
+   "segment": "2",
+   "field": "",
+   "country": "CN",
+   "lang": "en",
+   "list_source": "CeMAT South East Asia 2026 Event Guide – Exhibitor Listing (Singapore, May 2026)",
+   "url": "https://cdn.asp.events/CLIENT_Hannover_0951A339_E071_215F_6004B96FAE3D505F/sites/cematSEA2024New/media/CeMAT-SEA-26-Event-Guide-5.pdf",
+   "note": ""
+  },
+  {
+   "name": "SLAMTEC",
+   "kind": "회사",
+   "maker": "",
+   "source_term": "Stand J21; autonomous localization and navigation solutions for robots ... Lidar sensors, SLAM mapping and localization solutions, as well as robot base",
+   "segment": "불명",
+   "field": "",
+   "country": "CN",
+   "lang": "en",
+   "list_source": "CeMAT South East Asia 2026 Event Guide – Exhibitor Listing (Singapore, May 2026)",
+   "url": "https://cdn.asp.events/CLIENT_Hannover_0951A339_E071_215F_6004B96FAE3D505F/sites/cematSEA2024New/media/CeMAT-SEA-26-Event-Guide-5.pdf",
+   "note": "부품·섀시 공급사"
+  },
+  {
+   "name": "SONEPAR SINGAPORE PTE. LTD.",
+   "kind": "회사",
+   "maker": "",
+   "source_term": "Stand G23; robot solutions for material handling and intralogistics, including mobile collaborative robot and autonomous mobile carrier",
+   "segment": "2",
+   "field": "",
+   "country": "SG",
+   "lang": "en",
+   "list_source": "CeMAT South East Asia 2026 Event Guide – Exhibitor Listing (Singapore, May 2026)",
+   "url": "https://cdn.asp.events/CLIENT_Hannover_0951A339_E071_215F_6004B96FAE3D505F/sites/cematSEA2024New/media/CeMAT-SEA-26-Event-Guide-5.pdf",
+   "note": "유통사"
+  },
+  {
+   "name": "Phoebus IoT Technology",
+   "kind": "회사",
+   "maker": "",
+   "source_term": "Stand A8; shuttle robot ... \"multi shuttle system\", \"flexshuttle system\", \"conveyor system\"",
+   "segment": "불명",
+   "field": "",
+   "country": "CN",
+   "lang": "en",
+   "list_source": "CeMAT South East Asia 2026 Event Guide – Exhibitor Listing (Singapore, May 2026)",
+   "url": "https://cdn.asp.events/CLIENT_Hannover_0951A339_E071_215F_6004B96FAE3D505F/sites/cematSEA2024New/media/CeMAT-SEA-26-Event-Guide-5.pdf",
+   "note": ""
+  },
+  {
+   "name": "Linde Material Handling",
+   "kind": "회사",
+   "maker": "",
+   "source_term": "Linde showcases its Robotic Case Picker (RoCaP), an autonomous order-picking vehicle",
+   "segment": "2",
+   "field": "",
+   "country": "",
+   "lang": "en",
+   "list_source": "Forkliftaction Virtual Expo: LogiMAT 2026 Gallery",
+   "url": "https://www.forkliftaction.com/virtualexpo/showroom-logimat-2026-gallery.aspx?s=53",
+   "note": ""
+  },
+  {
+   "name": "STILL",
+   "kind": "회사",
+   "maker": "",
+   "source_term": "STILL shows off its new FM-X iGo, an automated reach truck designed for high-bay storage",
+   "segment": "2",
+   "field": "",
+   "country": "",
+   "lang": "en",
+   "list_source": "Forkliftaction Virtual Expo: LogiMAT 2026 Gallery",
+   "url": "https://www.forkliftaction.com/virtualexpo/showroom-logimat-2026-gallery.aspx?s=53",
+   "note": ""
+  },
+  {
+   "name": "TRAPO",
+   "kind": "회사",
+   "maker": "",
+   "source_term": "TLS 3600 automated loading system ... load 33 Euro pallets (14-meter trailer)",
+   "segment": "불명",
+   "field": "",
+   "country": "",
+   "lang": "en",
+   "list_source": "Forkliftaction Virtual Expo: LogiMAT 2026 Gallery",
+   "url": "https://www.forkliftaction.com/virtualexpo/showroom-logimat-2026-gallery.aspx?s=53",
+   "note": ""
+  },
+  {
+   "name": "EZGO AMR pallet truck",
+   "kind": "제품",
+   "maker": "HANGCHA",
+   "source_term": "newly launched EZGO AMR pallet truck; live demo ... mini-stacker AGV and their new EZGO AMR",
+   "segment": "2",
+   "field": "",
+   "country": "",
+   "lang": "en",
+   "list_source": "Forkliftaction Virtual Expo: LogiMAT 2026 Gallery",
+   "url": "https://www.forkliftaction.com/virtualexpo/showroom-logimat-2026-gallery.aspx?s=53",
+   "note": ""
+  },
+  {
+   "name": "ROCKETSOLUTION eXperience 2",
+   "kind": "제품",
+   "maker": "Rocket Solution GmbH",
+   "source_term": "Ausstellungsbereich: Fahrerlose Transport Fahrzeuge (FTS) / Shuttles; mehr als ein klassisches automatisches Behältershuttle: hochkompaktes ... Behälter- und Tablarlager",
+   "segment": "불명",
+   "field": "",
+   "country": "DE",
+   "lang": "de",
+   "list_source": "LogiMAT 2026 Ausstellerverzeichnis – LogiMAT Premiere (Neuheiten mit Ausstellungsbereich)",
+   "url": "https://www.logimat-messe.de/en/fair/exhibitor-directory/logimat-premiere",
+   "note": "Halle Eingang Ost, Stand ES26"
+  },
+  {
+   "name": "Freigabeeinheit DIN/DOUT 24V",
+   "kind": "제품",
+   "maker": "item Industrietechnik GmbH",
+   "source_term": "Ausstellungsbereich: Lagereinrichtung / Förder- und Lagertechnik / Automatisierung; verbindet stationäre und mobile Abläufe ... ermöglicht autonome Shooter- und Vereinzelungsprozesse ... selektive Freigabe einzelner KLT",
+   "segment": "불명",
+   "field": "",
+   "country": "DE",
+   "lang": "de",
+   "list_source": "LogiMAT 2026 Ausstellerverzeichnis – LogiMAT Premiere (Neuheiten mit Ausstellungsbereich)",
+   "url": "https://www.logimat-messe.de/en/fair/exhibitor-directory/logimat-premiere",
+   "note": "Halle 5 Stand 5B21. 고정 설비와 이동 로봇 사이 KLT 인계 장치 후보(구간 1·3), 목록상 판단 불가"
+  },
+  {
+   "name": "AirRob",
+   "kind": "제품",
+   "maker": "Libiao Robotics",
+   "source_term": "automatisches Good-to-Person-System ... kombiniert Hochdichtelagerung – mit Einheiten auf bestehenden Regalen – und agilen Bodenrobotern für schnelle Transporte",
+   "segment": "2",
+   "field": "",
+   "country": "CN",
+   "lang": "de",
+   "list_source": "LogiMAT 2026 Ausstellerverzeichnis – LogiMAT Premiere (Neuheiten mit Ausstellungsbereich)",
+   "url": "https://www.logimat-messe.de/en/fair/exhibitor-directory/logimat-premiere",
+   "note": "Halle 4 Stand B65; Forkliftaction 갤러리에는 \"AirRob robot tote handling system\""
+  },
+  {
+   "name": "LEO flow",
+   "kind": "제품",
+   "maker": "Bito-Lagertechnik",
+   "source_term": "Fahrerloses Transportsystem; nimmt am Stückgutdurchlaufregal leere Behälter auf ... transportiert ... zu einer Produktionsmaschine ... Behälter gelangen anschließend über das gleiche Fahrzeug zurück in das Regalsystem",
+   "segment": "4",
+   "field": "",
+   "country": "DE",
+   "lang": "de",
+   "list_source": "LOGISTIK HEUTE LogiMAT Daily 2026 (Mittwoch-Ausgabe)",
+   "url": "https://logistik-heute.de/sites/default/files/public/data-statische-seiten/logimat-daily/logimat-daily_2026_mittwoch_.pdf",
+   "note": "빈 용기 회수(구간 4) 및 선반 인계(구간 1·3) 장면"
+  },
+  {
+   "name": "LEO carrier",
+   "kind": "제품",
+   "maker": "Bito-Lagertechnik",
+   "source_term": "Fahrerlose Transportsysteme „LEO flow“ und „LEO carrier“ in ein durchgängig automatisiertes Szenario eingebunden (simulierte Produktionsversorgung)",
+   "segment": "2",
+   "field": "",
+   "country": "DE",
+   "lang": "de",
+   "list_source": "LOGISTIK HEUTE LogiMAT Daily 2026 (Mittwoch-Ausgabe)",
+   "url": "https://logistik-heute.de/sites/default/files/public/data-statische-seiten/logimat-daily/logimat-daily_2026_mittwoch_.pdf",
+   "note": ""
+  },
+  {
+   "name": "RackBot ELEVATE",
+   "kind": "제품",
+   "maker": "SSI Schäfer",
+   "source_term": "skalierbares Robotiksystem für Behälterlager; jeder Roboter kann nicht nur horizontal fahren, sondern auch vertikal an Regalen bis zu zwölf Meter Höhe emporklettern",
+   "segment": "불명",
+   "field": "",
+   "country": "DE",
+   "lang": "de",
+   "list_source": "LOGISTIK HEUTE LogiMAT Daily 2026 (Mittwoch-Ausgabe)",
+   "url": "https://logistik-heute.de/sites/default/files/public/data-statische-seiten/logimat-daily/logimat-daily_2026_mittwoch_.pdf",
+   "note": ""
+  },
+  {
+   "name": "SSI Pallet Roaming Shuttle",
+   "kind": "제품",
+   "maker": "SSI Schäfer",
+   "source_term": "Messepremiere; System kann sich in vier Richtungen bewegen ... einschließlich Tiefkühlanwendungen",
+   "segment": "불명",
+   "field": "",
+   "country": "DE",
+   "lang": "de",
+   "list_source": "LOGISTIK HEUTE LogiMAT Daily 2026 (Mittwoch-Ausgabe)",
+   "url": "https://logistik-heute.de/sites/default/files/public/data-statische-seiten/logimat-daily/logimat-daily_2026_mittwoch_.pdf",
+   "note": ""
+  },
+  {
+   "name": "Storojet",
+   "kind": "회사",
+   "maker": "",
+   "source_term": "Automatisiertes Kleinteilelagersystem; Pickstationen, Aufzüge und Übergabestrecken sind als Systembausteine kombinierbar; als Versorgungssystem für Fertigungszellen, Montagelinien",
+   "segment": "불명",
+   "field": "",
+   "country": "DE",
+   "lang": "de",
+   "list_source": "LOGISTIK HEUTE LogiMAT Daily 2026 (Mittwoch-Ausgabe)",
+   "url": "https://logistik-heute.de/sites/default/files/public/data-statische-seiten/logimat-daily/logimat-daily_2026_mittwoch_.pdf",
+   "note": "Halle Eingang Ost, Stand EO30"
+  },
+  {
+   "name": "MHP Management- und IT-Beratung GmbH",
+   "kind": "회사",
+   "maker": "",
+   "source_term": "is providing the master control system (VDA 5050)",
+   "segment": "4",
+   "field": "",
+   "country": "DE",
+   "lang": "en",
+   "list_source": "VDMA Mobile Robots in Production: Mesh-Up 2025 (automatica 2025, Halle B4 Stand 330) – Teilnehmerliste",
+   "url": "https://www.vdma.org/en/mesh-up",
+   "note": ""
+  },
+  {
+   "name": "Bosch Rexroth AG",
+   "kind": "회사",
+   "maker": "",
+   "source_term": "providing the mixed fleet of mobile robots",
+   "segment": "2",
+   "field": "",
+   "country": "DE",
+   "lang": "en",
+   "list_source": "VDMA Mobile Robots in Production: Mesh-Up 2025 (automatica 2025, Halle B4 Stand 330) – Teilnehmerliste",
+   "url": "https://www.vdma.org/en/mesh-up",
+   "note": ""
+  },
+  {
+   "name": "dpm Daum + Partner Maschinenbau GmbH",
+   "kind": "회사",
+   "maker": "",
+   "source_term": "providing the mixed fleet of mobile robots",
+   "segment": "2",
+   "field": "",
+   "country": "DE",
+   "lang": "en",
+   "list_source": "VDMA Mobile Robots in Production: Mesh-Up 2025 (automatica 2025, Halle B4 Stand 330) – Teilnehmerliste",
+   "url": "https://www.vdma.org/en/mesh-up",
+   "note": ""
+  },
+  {
+   "name": "ek robotics GmbH",
+   "kind": "회사",
+   "maker": "",
+   "source_term": "providing the mixed fleet of mobile robots",
+   "segment": "2",
+   "field": "",
+   "country": "DE",
+   "lang": "en",
+   "list_source": "VDMA Mobile Robots in Production: Mesh-Up 2025 (automatica 2025, Halle B4 Stand 330) – Teilnehmerliste",
+   "url": "https://www.vdma.org/en/mesh-up",
+   "note": "LogiMAT 2026 X MOVE 제조사"
+  },
+  {
+   "name": "Fraunhofer IML",
+   "kind": "회사",
+   "maker": "",
+   "source_term": "providing the mixed fleet of mobile robots",
+   "segment": "2",
+   "field": "",
+   "country": "DE",
+   "lang": "en",
+   "list_source": "VDMA Mobile Robots in Production: Mesh-Up 2025 (automatica 2025, Halle B4 Stand 330) – Teilnehmerliste",
+   "url": "https://www.vdma.org/en/mesh-up",
+   "note": "연구소"
+  },
+  {
+   "name": "SAFELOG GmbH",
+   "kind": "회사",
+   "maker": "",
+   "source_term": "providing the mixed fleet of mobile robots",
+   "segment": "2",
+   "field": "",
+   "country": "DE",
+   "lang": "en",
+   "list_source": "VDMA Mobile Robots in Production: Mesh-Up 2025 (automatica 2025, Halle B4 Stand 330) – Teilnehmerliste",
+   "url": "https://www.vdma.org/en/mesh-up",
+   "note": ""
+  },
+  {
+   "name": "ProLog Automation GmbH & Co. KG",
+   "kind": "회사",
+   "maker": "",
+   "source_term": "independent system service provider ... project preparation and implementation for the Mesh-Up",
+   "segment": "0",
+   "field": "",
+   "country": "DE",
+   "lang": "en",
+   "list_source": "VDMA Mobile Robots in Production: Mesh-Up 2025 (automatica 2025, Halle B4 Stand 330) – Teilnehmerliste",
+   "url": "https://www.vdma.org/en/mesh-up",
+   "note": ""
+  },
+  {
+   "name": "FLEXUS AG",
+   "kind": "회사",
+   "maker": "",
+   "source_term": "represented in the Mesh-Up community area, another VDMA member company that can implement fleet control with VDA 5050",
+   "segment": "4",
+   "field": "",
+   "country": "DE",
+   "lang": "en",
+   "list_source": "VDMA Mobile Robots in Production: Mesh-Up 2025 (automatica 2025, Halle B4 Stand 330) – Teilnehmerliste",
+   "url": "https://www.vdma.org/en/mesh-up",
+   "note": ""
+  },
+  {
+   "name": "Inos",
+   "kind": "회사",
+   "maker": "",
+   "source_term": "Technology partners of the Mesh-Up 2025",
+   "segment": "불명",
+   "field": "",
+   "country": "",
+   "lang": "en",
+   "list_source": "VDMA Mobile Robots in Production: Mesh-Up 2025 (automatica 2025, Halle B4 Stand 330) – Teilnehmerliste",
+   "url": "https://www.vdma.org/en/mesh-up",
+   "note": ""
+  },
+  {
+   "name": "WAITKUS",
+   "kind": "회사",
+   "maker": "",
+   "source_term": "Technology partners of the Mesh-Up 2025",
+   "segment": "불명",
+   "field": "",
+   "country": "",
+   "lang": "en",
+   "list_source": "VDMA Mobile Robots in Production: Mesh-Up 2025 (automatica 2025, Halle B4 Stand 330) – Teilnehmerliste",
+   "url": "https://www.vdma.org/en/mesh-up",
+   "note": ""
+  },
+  {
+   "name": "United Robotics Group GmbH",
+   "kind": "회사",
+   "maker": "",
+   "source_term": "At their booth, visitors can see solutions for patient transport, among others (MEDICA 2026); Hospital of the Future \"Showcases by\" URG",
+   "segment": "불명",
+   "field": "병원",
+   "country": "DE",
+   "lang": "en",
+   "list_source": "MEDICA 2026 preview page (MEDICA live / Hospital of the Future)",
+   "url": "https://www.medica-tradefair.com/en/media-news/medica-live",
+   "note": "환자 이송인지 물품 운반인지 목록상 불명"
+  },
+  {
+   "name": "Elvio Robotics",
+   "kind": "회사",
+   "maker": "",
+   "source_term": "Hospital robotics: When robots work together as a fleet – vendor-neutral orchestration of individual robots creates integrated solutions for everyday hospital operations",
+   "segment": "4",
+   "field": "병원",
+   "country": "",
+   "lang": "en",
+   "list_source": "MEDICA Sphere magazine: Robotics in medicine & the OR (2025-2026)",
+   "url": "https://origin-www.medica-tradefair.com/en/media-news/spheres-of-medica-magazine/medtech-devices/robotics-home",
+   "note": ""
   }
  ],
  "search_terms": {
@@ -8113,7 +8711,27 @@
    "Goods-to-person AMR",
    "order fulfillment automation",
    "mobile robots in production VDA 5050",
-   "Mesh-Up mixed robot fleet interoperable"
+   "Mesh-Up mixed robot fleet interoperable",
+   "autonomous mobile carrier",
+   "heavy-load courier robots",
+   "AGV bodies",
+   "mobile robotic platforms (AMRs)",
+   "lineside logistics and robotic transport",
+   "robot tote handling system",
+   "shelf AMR",
+   "Autonomous Pantograph Reach Stacker",
+   "explosion-proof AGV",
+   "KAIZEN Mobile Robot",
+   "master control system (VDA 5050)",
+   "mixed fleet of mobile robots",
+   "full and empty carriers transported and transferred",
+   "vendor-neutral orchestration of robots (hospital)",
+   "automated loading system",
+   "autonomous order-picking vehicle",
+   "automated reach truck",
+   "AMR pallet truck",
+   "Open Shuttles",
+   "robot base"
   ],
   "zh": [],
   "ja": [],
@@ -8143,7 +8761,22 @@
    "Shuttlesysteme",
    "Carrybots",
    "Hersteller von Fahrerlosen Transportfahrzeugen (FTF) und -systemen (FTS)",
-   "Mobile Roboter (VDMA Fachabteilung)"
+   "Mobile Roboter (VDMA Fachabteilung)",
+   "Freigabeeinheit",
+   "Behältershuttle",
+   "Behälter- und Tablarlager",
+   "Übergabestrecken",
+   "Stückgutdurchlaufregal",
+   "Fahrerlose Transport Fahrzeuge (FTS) / Shuttles",
+   "Ausstellungsbereich: Roboter",
+   "Leitsteuerung (VDA 5050)",
+   "Mischflotte mobiler Roboter",
+   "leere Behälter aufnehmen",
+   "Produktionsversorgung",
+   "vertikal kletternde Roboter",
+   "kabelloses Laden für Roboterflotten",
+   "Roboterkufen",
+   "Batterie und Energiemanagement"
   ],
   "it": [],
   "nl": [],
@@ -8247,6 +8880,76 @@
    "url": "",
    "count": 3,
    "note": "검색 결과 요약 기반(원문 일부 403/미열람)"
+  },
+  {
+   "name": "CeMAT Australia 2026 exhibitor directory (cemat.com.au exhibitors-backend, 출품사 상세 페이지 설명)",
+   "year": "2026 (Melbourne 23-25 June 2026; 사이트는 2027 판으로 넘어감)",
+   "url": "https://www.cemat.com.au/exhibitors-backend/",
+   "count": 8,
+   "note": "목록 페이지(390 링크, 정상 출품사 상세 246개)에 분류 필터 없음 → 상세 설명에 AGV/AMR/robot 등 언급 40곳 중 기존에 없는 8곳만 추가. Addverb·Geek+·Locus·Hai·Mushiny·SEER·ZS·Zikoo·Libiao·Dexory·Pudu·Unbox·Muvro·Hangcha·KNAPP·KUKA 등은 이미 있음."
+  },
+  {
+   "name": "Forkliftaction Virtual Expo: CeMAT Exhibitor Directory 2025 (CeMAT Australia 2025)",
+   "year": "2025",
+   "url": "https://www.forkliftaction.com/virtualexpo/showroom-cemat-exhibitor-directory-2025.aspx?s=43",
+   "count": 2,
+   "note": "전시품 소개 카드. 대부분 지게차·배터리."
+  },
+  {
+   "name": "Forkliftaction Virtual Expo: CeMAT Australia 2026 Gallery",
+   "year": "2026",
+   "url": "https://www.forkliftaction.com/virtualexpo/showroom-cemat-australia-2026-gallery.aspx?s=57",
+   "count": 0,
+   "note": "Hangcha(AGV), HELI Oceania(AGV), Mushiny, Libiao, KNAPP, Dematic — 모두 기존 항목과 겹쳐 추가 없음."
+  },
+  {
+   "name": "CeMAT South East Asia 2026 Event Guide – Exhibitor Listing (Singapore, May 2026)",
+   "year": "2026",
+   "url": "https://cdn.asp.events/CLIENT_Hannover_0951A339_E071_215F_6004B96FAE3D505F/sites/cematSEA2024New/media/CeMAT-SEA-26-Event-Guide-5.pdf",
+   "count": 12,
+   "note": "공식 출품사 PDF 안내서(설명 포함). cematseasia.com exhibitor-list 페이지는 404. Damon·Geek+·Libiao·SEER·Gurki·Smart-Loop·BlueSword·TGW·Dematic 등은 기존 항목."
+  },
+  {
+   "name": "Forkliftaction Virtual Expo: LogiMAT 2026 Gallery",
+   "year": "2026",
+   "url": "https://www.forkliftaction.com/virtualexpo/showroom-logimat-2026-gallery.aspx?s=53",
+   "count": 4,
+   "note": "현장 사진 캡션. Agilox·Multiway·SEER·Wellwit·Bolzoni·Dematic은 기존."
+  },
+  {
+   "name": "LogiMAT 2026 Ausstellerverzeichnis – LogiMAT Premiere (Neuheiten mit Ausstellungsbereich)",
+   "year": "2026",
+   "url": "https://www.logimat-messe.de/en/fair/exhibitor-directory/logimat-premiere",
+   "count": 3,
+   "note": "서버에서 그려지는 신제품 목록 70건(Ausstellungsbereich 표시). 필터 파라미터는 무시되어 전체 목록을 받음. FTS/Shuttles 분류 3건(igus ReBeLMove Pro, Innok INDUROS, Rocket Solution), Roboter 1건(MartinSystems MBT08) 등 대부분 기존 항목. 일반 출품사 검색은 여전히 스크립트 필요."
+  },
+  {
+   "name": "LOGISTIK HEUTE LogiMAT Daily 2026 (Mittwoch-Ausgabe)",
+   "year": "2026",
+   "url": "https://logistik-heute.de/sites/default/files/public/data-statische-seiten/logimat-daily/logimat-daily_2026_mittwoch_.pdf",
+   "count": 5,
+   "note": "업계지 전시 일간지 PDF. 기사 본문에서 제품명만 옮김."
+  },
+  {
+   "name": "VDMA Mobile Robots in Production: Mesh-Up 2025 (automatica 2025, Halle B4 Stand 330) – Teilnehmerliste",
+   "year": "2025",
+   "url": "https://www.vdma.org/en/mesh-up",
+   "count": 10,
+   "note": "VDMA Fördertechnik und Intralogistik 페이지의 참가사·기술 파트너 목록. automatica 2025 Visitor Guide(https://d2n1n6byqxibyi.cloudfront.net/asset/933560888063/document_j1ufgdei8521357l7hr29dde7k/automatica_2025_Visitor%20Guide.pdf) 홀 B4 도면 범례에도 같은 명단. KUKA·Omron·Kärcher는 기존."
+  },
+  {
+   "name": "MEDICA 2026 preview page (MEDICA live / Hospital of the Future)",
+   "year": "2026",
+   "url": "https://www.medica-tradefair.com/en/media-news/medica-live",
+   "count": 1,
+   "note": "Hospital of the Future \"Showcases by\": ADKA, ASANUS, BBraun, Cardisio, dfki, Dräger, Getinge, huawei, OR.NET, Osora, Philips, servus, URG(https://origin-www.medica-tradefair.com/en/Program/Specials/MEDICA_HOSPITAL_OF_THE_FUTURE). 운반 관련은 servus(기존)·URG. GESSbot(기존)이 병동 약품 자율 배송 시연."
+  },
+  {
+   "name": "MEDICA Sphere magazine: Robotics in medicine & the OR (2025-2026)",
+   "year": "2025-2026",
+   "url": "https://origin-www.medica-tradefair.com/en/media-news/spheres-of-medica-magazine/medtech-devices/robotics-home",
+   "count": 1,
+   "note": "매거진 기사 목록. HELIA(로봇견, 병원 물품 운반 구상)는 연구 시제품이라 제외."
   }
  ],
  "not_found": [
@@ -8313,6 +9016,87 @@
    "item": "MHI 산업그룹(AGVS 등) 회원 목록",
    "queries": [],
    "note": "mhi.org 산업그룹 페이지가 JS 앱이라 명단 미획득."
+  },
+  {
+   "item": "CeMAT ASIA 2026(상하이) 출품사 목록",
+   "queries": [
+    "CeMAT Asia 2026 exhibitor list AGV AMR mobile robots",
+    "cemat-asia.com exhibitor list 2026 AGV AMR hall"
+   ],
+   "note": "cemat-asia.com이 Vue 스크립트로 그려져 목록 없음. 유료 카탈로그 사이트는 쓰지 않음."
+  },
+  {
+   "item": "CeMAT Australia 분야별 목록",
+   "queries": [
+    "CeMAT Australia 2026 exhibitor list AGV AMR"
+   ],
+   "note": "공식 목록에 분류 필터·키워드 검색(GET) 없음 → 상세 설명 문구로만 골라냄."
+  },
+  {
+   "item": "WHX Dubai/Miami 출품사 목록(병원 물류)",
+   "queries": [
+    "WHX Dubai 2026 exhibitors hospital logistics automation pneumatic tube autonomous delivery robot",
+    "hospital engineering exhibition 2026 exhibitor list pneumatic tube system automated guided vehicles hospital"
+   ],
+   "note": "WHX 출품사 목록은 connections.whxevents.com 위젯(스크립트). WHX Miami 사전 안내서 PDF에는 MiloX Robotics(기존)만 해당."
+  },
+  {
+   "item": "med.Logistica 2025 Ausstellerliste",
+   "queries": [
+    "Krankenhauslogistik Kongress 2026 Aussteller Liste Transportroboter AWT Rohrpost"
+   ],
+   "note": "medlogistica.de 출품사 목록 페이지는 있으나 Vue 스크립트로 그려져 내용 없음."
+  },
+  {
+   "item": "MEDICA 2026 Healthcare Transformation Campus 출품사",
+   "queries": [
+    "medica-tradefair.com exhibitor product transport robot hospital logistics 2025",
+    "MEDICA 2026 \"Healthcare Transformation Campus\" Hall 12 exhibitors robot logistics"
+   ],
+   "note": "출품사 검색(vis)은 스크립트. 소개 페이지 2곳에서 이름만."
+  },
+  {
+   "item": "Forum-FTS/VDMA/VDI FTS 회원·공급사 목록",
+   "queries": [
+    "Forum-FTS Mitglieder Hersteller fahrerlose Transportsysteme Mitgliederliste",
+    "VDMA Einkaufsführer Fahrerlose Transportfahrzeuge Hersteller Lieferanten Verzeichnis"
+   ],
+   "note": "공개 회원 명단 못 찾음. VDMA Mesh-Up 참가사 목록으로 일부 대체."
+  },
+  {
+   "item": "독일어 업계지 Marktübersicht(AMR/FTS)",
+   "queries": [
+    "Marktübersicht autonome mobile Roboter Anbieter Tabelle Nutzlast Navigation 2025 Intralogistik"
+   ],
+   "note": "industrial-production.de 403(우회 안 함). 나머지는 시장조사 보고서 광고."
+  },
+  {
+   "item": "AMR 공급사 디렉터리(robotics.press 등)",
+   "queries": [
+    "AMR supplier directory list of autonomous mobile robot companies hospital delivery manufacturing 2026"
+   ],
+   "note": "robotics.press 404(\"Coming later\"). 나머지는 기업 블로그 순위 글이라 제외."
+  },
+  {
+   "item": "LOGISTICS & AUTOMATION Dortmund(easyfairs) 출품사",
+   "queries": [
+    "LOGISTICS & AUTOMATION Dortmund 2026 Aussteller fahrerlose Transportsysteme easyfairs"
+   ],
+   "note": "출품사 목록 페이지를 찾지 못함."
+  },
+  {
+   "item": "FTS-Übergabestation 공급사 목록(구간 1·3)",
+   "queries": [
+    "wlw Übergabestation fahrerlose Transportsysteme Anbieter Hersteller"
+   ],
+   "note": "분류 목록 없음. LogiMAT Premiere의 item Freigabeeinheit, LogiMAT Daily의 Storojet Übergabestrecken·BITO LEO flow만 관련 후보."
+  },
+  {
+   "item": "automatica 2025 출품사 목록(분야별)",
+   "queries": [
+    "automatica 2025 Ausstellerliste PDF mobile Robotik Halle B4 Aussteller"
+   ],
+   "note": "Visitor Guide PDF에 출품사 A-Z(홀·부스)는 있으나 분야 표시가 없어 Mesh-Up 명단만 옮김."
   }
  ],
  "collection_notes": [
@@ -8320,6 +9104,10 @@
   "segment 규칙: AGV/AMR/Autonomous Fork Trucks 분류 포함 → 2, 그 외 Batteries/Chargers → 4, AS/RS·VLM·VRC만 → 불명(보관장치 로봇 포트 여부는 목록에서 판단 불가).",
   "MapYourShow 키워드 검색(hospital, healthcare, transfer station, charging, fleet management, tote 등 14회)은 모두 0건 — 이름 검색만 지원하는 것으로 보임.",
   "검색 요약에서만 본 항목은 note에 '검색 결과 요약에서 확인'으로 표시.",
-  "country는 목록에 없으면 비움. MapYourShow 항목의 url은 첫 번째 전시의 출품사 상세 주소(형식 기반, 개별 열람은 안 함)."
+  "country는 목록에 없으면 비움. MapYourShow 항목의 url은 첫 번째 전시의 출품사 상세 주소(형식 기반, 개별 열람은 안 함).",
+  "2회차(이어 돌리기): WebSearch 16회(누적 35/42), 사이트 내부 목록·검색 요청 12회(CeMAT AU 목록·키워드 3, LogiMAT Premiere 필터 4, cematseasia 목록 2, Hannover Messe 검색 1, WHX 목록 1, med.Logistica 목록 1) + CeMAT Australia 출품사 상세 페이지 390개 일괄 열람(목록에서 링크된 페이지, 검색 아님).",
+  "2회차 추가 항목 46개. 회사 이름이 이미 있으면(자회사·지사 포함, 예: Hangcha Australia, HELI Oceania, Toyota Material Handling Australia, Damon Australia) 넣지 않음. 기존 항목의 maker로만 있던 회사(SSI Schäfer, Bito)는 제품 단위로 추가.",
+  "CeMAT Australia는 분류 필터가 없어 출품사 자기소개 문구에 AGV/AMR/robot/autonomous 등이 있는 곳만 골랐음(문구는 원문 그대로).",
+  "미수행: CeMAT ASIA(상하이) 출품사 목록(스크립트), MEDICA·COMPAMED 출품사 검색(스크립트), WHX 출품사 목록(위젯), med.Logistica 출품사 목록(스크립트), LogiMAT 일반 출품사 검색의 FTS/Übergabe 분류(스크립트), 독일어 Marktübersicht(403), VDMA·Forum-FTS 회원 명단(공개 명단 없음), 업계지 AMR 공급사 지도 신규분."
  ]
 }
