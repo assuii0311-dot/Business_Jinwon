@@ -1,6 +1,6 @@
 {
   "batch": "S0-03",
-  "searches_used": 16,
+  "searches_used": 39,
   "site_searches_used": 40,
   "bench": [
     {
@@ -8374,6 +8374,630 @@
       "list_source": "한국로봇산업진흥원 실외이동로봇 운행안전인증 인증제품현황 (2026-12 열람)",
       "url": "https://www.kiria.org/portal/cert/portalCertEstiStats.do",
       "note": ""
+    },
+    {
+      "name": "다임리서치",
+      "kind": "회사",
+      "maker": "",
+      "source_term": "이기종 물류로봇(AMR, AGV, OHT) 통합 관제 솔루션 ‘xMS’, 제조 물류 통합 운영 / 부스번호 B19",
+      "segment": "4",
+      "field": "제조",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "아이로봇뉴스 2024 로보월드 특집호 (2024-10-23) 출품업체 소개·참가기업 리스트",
+      "url": "https://www.irobotnews.com/pdf/image/irobot_241025.pdf",
+      "note": "AW 2025 참가 보도에도 나옴(SW 기반 물류 로봇 플랫폼)"
+    },
+    {
+      "name": "xMS (이기종 물류로봇 통합 관제 솔루션)",
+      "kind": "제품",
+      "maker": "다임리서치",
+      "source_term": "이기종 물류로봇(AGV, AMR, OHT) 통합 관제 솔루션",
+      "segment": "4",
+      "field": "제조",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "아이로봇뉴스 2024 로보월드 특집호 (2024-10-23) 출품업체 소개·참가기업 리스트",
+      "url": "https://www.irobotnews.com/pdf/image/irobot_241025.pdf",
+      "note": ""
+    },
+    {
+      "name": "㈜엘라인",
+      "kind": "회사",
+      "maker": "",
+      "source_term": "수요 맞춤형 물류로봇 / 물류 로봇(AMR) 개발, 로봇용 배터리팩",
+      "segment": "2",
+      "field": "제조(중소기업)",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "아이로봇뉴스 2024 로보월드 특집호 (2024-10-23) 출품업체 소개·참가기업 리스트",
+      "url": "https://www.irobotnews.com/pdf/image/irobot_241025.pdf",
+      "note": ""
+    },
+    {
+      "name": "엘라인 AMR 물류 관제 시스템",
+      "kind": "제품",
+      "maker": "㈜엘라인",
+      "source_term": "섹터 담당 AMR 배정, 이송 후 출발 스테이션으로 이동, 관제는 적재품·이송 장소·이송 상황 기록",
+      "segment": "4",
+      "field": "제조",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "아이로봇뉴스 2024 로보월드 특집호 (2024-10-23) 출품업체 소개·참가기업 리스트",
+      "url": "https://www.irobotnews.com/pdf/image/irobot_241025.pdf",
+      "note": ""
+    },
+    {
+      "name": "어드밴스솔루션",
+      "kind": "회사",
+      "maker": "",
+      "source_term": "AMR 및 방역로봇 전문 기업",
+      "segment": "2",
+      "field": "",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "아이로봇뉴스 2024 로보월드 특집호 (2024-10-23) 출품업체 소개·참가기업 리스트",
+      "url": "https://www.irobotnews.com/pdf/image/irobot_241025.pdf",
+      "note": ""
+    },
+    {
+      "name": "시스콘로보틱스",
+      "kind": "회사",
+      "maker": "",
+      "source_term": "자율주행 물류 로봇 공급 / 부스번호 C02",
+      "segment": "2",
+      "field": "자동차·전기차 배터리·가전 제조",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "아이로봇뉴스 2024 로보월드 특집호 (2024-10-23) 출품업체 소개·참가기업 리스트",
+      "url": "https://www.irobotnews.com/pdf/image/irobot_241025.pdf",
+      "note": "2026 로보월드 산업부 보도자료 참석자 명단에도 ㈜시스콘로보틱스 있음"
+    },
+    {
+      "name": "물류로봇 SRS시리즈",
+      "kind": "제품",
+      "maker": "시스콘로보틱스",
+      "source_term": "랙(Rack) 이송 로봇, 다방향 주행 쿼드타입 로봇, 견인형 로봇, 풀필먼트 물류 이송용 트레이형 로봇; 차상 컨베이어·리프트·턴테이블",
+      "segment": "2",
+      "field": "제조·물류창고",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "아이로봇뉴스 2024 로보월드 특집호 (2024-10-23) 출품업체 소개·참가기업 리스트",
+      "url": "https://www.irobotnews.com/pdf/image/irobot_241025.pdf",
+      "note": ""
+    },
+    {
+      "name": "서울다이나믹스",
+      "kind": "회사",
+      "maker": "",
+      "source_term": "V2X 기반 특수 목적 무인 자율 로봇 / 30톤 컨테이너 운반 무인자율로봇 / 부스번호 E10-2",
+      "segment": "2",
+      "field": "공장·물류센터·창고·항만",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "아이로봇뉴스 2024 로보월드 특집호 (2024-10-23) 출품업체 소개·참가기업 리스트",
+      "url": "https://www.irobotnews.com/pdf/image/irobot_241025.pdf",
+      "note": ""
+    },
+    {
+      "name": "티라노(Tyranno)",
+      "kind": "제품",
+      "maker": "서울다이나믹스",
+      "source_term": "30톤 컨테이너 운반 무인자율로봇, 레벨 3 자율주행",
+      "segment": "2",
+      "field": "항만·물류센터",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "아이로봇뉴스 2024 로보월드 특집호 (2024-10-23) 출품업체 소개·참가기업 리스트",
+      "url": "https://www.irobotnews.com/pdf/image/irobot_241025.pdf",
+      "note": ""
+    },
+    {
+      "name": "㈜팀로보틱스",
+      "kind": "회사",
+      "maker": "",
+      "source_term": "산업용 모바일 로봇 솔루션 (한국로봇산업진흥원 공동홍보관)",
+      "segment": "불명",
+      "field": "",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "아이로봇뉴스 2024 로보월드 특집호 (2024-10-23) 출품업체 소개·참가기업 리스트",
+      "url": "https://www.irobotnews.com/pdf/image/irobot_241025.pdf",
+      "note": ""
+    },
+    {
+      "name": "㈜쉐어플랫",
+      "kind": "회사",
+      "maker": "",
+      "source_term": "자율주행 과수농가 추종형 운반 로봇 (한국로봇산업진흥원 공동홍보관)",
+      "segment": "2",
+      "field": "농업",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "아이로봇뉴스 2024 로보월드 특집호 (2024-10-23) 출품업체 소개·참가기업 리스트",
+      "url": "https://www.irobotnews.com/pdf/image/irobot_241025.pdf",
+      "note": ""
+    },
+    {
+      "name": "엑스와이지",
+      "kind": "회사",
+      "maker": "",
+      "source_term": "병원 내 혈액을 운반하는 헬스케어 로봇, 푸드테크 및 자율주행 로봇 / 부스번호 E10-1",
+      "segment": "2",
+      "field": "병원·식음료",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "아이로봇뉴스 2024 로보월드 특집호 (2024-10-23) 출품업체 소개·참가기업 리스트",
+      "url": "https://www.irobotnews.com/pdf/image/irobot_241025.pdf",
+      "note": ""
+    },
+    {
+      "name": "건솔루션",
+      "kind": "회사",
+      "maker": "",
+      "source_term": "AMMR (GoCart250 + H2017) 물류 이동 및 운송 자동화 모바일 로봇, 자재 이송",
+      "segment": "2",
+      "field": "제조",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "아이로봇뉴스 2024 로보월드 특집호 (2024-10-23) 출품업체 소개·참가기업 리스트",
+      "url": "https://www.irobotnews.com/pdf/image/irobot_241025.pdf",
+      "note": ""
+    },
+    {
+      "name": "한국로봇융합연구원",
+      "kind": "회사",
+      "maker": "",
+      "source_term": "자율 이송 모바일 매니퓰레이팅 기반 지능형 제조 물류 시스템, 양팔 모바일 매니퓰레이터(모바일 로봇 최대 2톤 운반), 무인 식기 수거 로봇",
+      "segment": "불명",
+      "field": "",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "아이로봇뉴스 2024 로보월드 특집호 (2024-10-23) 출품업체 소개·참가기업 리스트",
+      "url": "https://www.irobotnews.com/pdf/image/irobot_241025.pdf",
+      "note": "연구기관"
+    },
+    {
+      "name": "이스턴기어",
+      "kind": "회사",
+      "maker": "",
+      "source_term": "고강성 웜기어세트, 고정밀용 웜감속기, AMR 출품 / 부스번호 E12-2",
+      "segment": "불명",
+      "field": "",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "아이로봇뉴스 2024 로보월드 특집호 (2024-10-23) 출품업체 소개·참가기업 리스트",
+      "url": "https://www.irobotnews.com/pdf/image/irobot_241025.pdf",
+      "note": ""
+    },
+    {
+      "name": "드라이브텍",
+      "kind": "회사",
+      "maker": "",
+      "source_term": "물류용 전동차량 및 물류 로봇, 주행 플랫폼 / 실내외 물류 수송용 자율주행 로봇 플랫폼 / E08-5 (부천 지역거점센터)",
+      "segment": "2",
+      "field": "",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "아이로봇뉴스 2024 로보월드 특집호 (2024-10-23) 출품업체 소개·참가기업 리스트",
+      "url": "https://www.irobotnews.com/pdf/image/irobot_241025.pdf",
+      "note": ""
+    },
+    {
+      "name": "페브(FAEV)",
+      "kind": "제품",
+      "maker": "드라이브텍",
+      "source_term": "고하중 물류 로봇, 전기차형 물류 수송 로봇 / 원격 자율주행 물류로봇, 유인·무인 전환 모드, 최대 1t 적재·5t 견인",
+      "segment": "2",
+      "field": "건설·항만·공항·냉동창고·농장",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "아이로봇뉴스 2024 로보월드 특집호 (2024-10-23) 출품업체 소개·참가기업 리스트",
+      "url": "https://www.irobotnews.com/pdf/image/irobot_241025.pdf",
+      "note": ""
+    },
+    {
+      "name": "로보라이프",
+      "kind": "회사",
+      "maker": "",
+      "source_term": "휠체어 동력 보조 장치, 자율주행 전동 카트(대차 상판 활용, 가반 하중 150kg) / E09-4 (부천 지역거점센터)",
+      "segment": "2",
+      "field": "",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "아이로봇뉴스 2024 로보월드 특집호 (2024-10-23) 출품업체 소개·참가기업 리스트",
+      "url": "https://www.irobotnews.com/pdf/image/irobot_241025.pdf",
+      "note": ""
+    },
+    {
+      "name": "한국형 GTM(Goods to man) 방식 스마트 물류 로봇 시스템",
+      "kind": "제품",
+      "maker": "마로로봇테크",
+      "source_term": "QR코드 인식형 위치인식 물류 이송 로봇, 자동 충전 도크 지원",
+      "segment": "2",
+      "field": "",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "아이로봇뉴스 2024 로보월드 특집호 (2024-10-23) 출품업체 소개·참가기업 리스트",
+      "url": "https://www.irobotnews.com/pdf/image/irobot_241025.pdf",
+      "note": "회사((주) 마로로봇테크)는 이미 있음; 제품만 추가"
+    },
+    {
+      "name": "오르고",
+      "kind": "회사",
+      "maker": "",
+      "source_term": "물류 로봇용 리프트(Lift) 설계·제작, AGV·AMR 물류 로봇 부품 / 오르고 리프트, 리프트 제어기 / E08-1",
+      "segment": "불명",
+      "field": "",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "아이로봇뉴스 2024 로보월드 특집호 (2024-10-23) 출품업체 소개·참가기업 리스트",
+      "url": "https://www.irobotnews.com/pdf/image/irobot_241025.pdf",
+      "note": "로봇 쪽 적재·리프트 부품"
+    },
+    {
+      "name": "쿳션",
+      "kind": "회사",
+      "maker": "",
+      "source_term": "팔레타이징 로봇, 픽앤플레이스 로봇, 용접 로봇 및 AMR 융합 로봇 / 부스번호 A04",
+      "segment": "불명",
+      "field": "",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "아이로봇뉴스 2024 로보월드 특집호 (2024-10-23) 출품업체 소개·참가기업 리스트",
+      "url": "https://www.irobotnews.com/pdf/image/irobot_241025.pdf",
+      "note": ""
+    },
+    {
+      "name": "유진로봇",
+      "kind": "회사",
+      "maker": "",
+      "source_term": "자율주행 물류로봇 / 공장, 병원, 호텔 등에서 사용, 엘리베이터 연동을 통한 층간 이동 가능",
+      "segment": "2",
+      "field": "공장·병원·호텔",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "산업통상자원부 보도자료 2019 로보월드 주요 전시기업 (2019-10-09)",
+      "url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/1e8cd29dc6b4122f1089a0e272dc79b5/778bdbf5db9ced7c8fd52756c00bf0cd",
+      "note": "2025 로보월드·AW 2025·AW 2026 보도에도 나옴"
+    },
+    {
+      "name": "인프라 구축이 필요없는 자율주행 물류로봇",
+      "kind": "제품",
+      "maker": "",
+      "source_term": "인프라 구축 없이도 각종 센서를 통해 넓고 복잡한 실내공간을 자유롭게 움직일 수 있는 완전 자율 주행형 물류로봇",
+      "segment": "2",
+      "field": "",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "조달청 보도자료 붙임 '23년 3차 수요매칭 대표 혁신제품 (2023-10-05)",
+      "url": "https://www.korea.kr/common/download.do?fileId=197481689&tblKey=GMN",
+      "note": "표에 업체명 없음"
+    },
+    {
+      "name": "나르고60",
+      "kind": "제품",
+      "maker": "트위니",
+      "source_term": "자율주행 물류 이송 로봇, 조달청 혁신제품 지정(2023-05 보도)",
+      "segment": "2",
+      "field": "",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "조달청 혁신제품 지정 보도 (검색 결과, 2023·2026)",
+      "url": "https://www.fnnews.com/news/202305011406444654",
+      "note": "회사(트위니)는 이미 있음; 검색 결과 요약에서 확인"
+    },
+    {
+      "name": "협동작업이 가능한 모듈형 이동로봇",
+      "kind": "제품",
+      "maker": "지오로봇",
+      "source_term": "조달청 혁신제품 지정(2026-09 보도)",
+      "segment": "2",
+      "field": "",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "조달청 혁신제품 지정 보도 (검색 결과, 2023·2026)",
+      "url": "https://kbmaeil.com/article/20260908500646",
+      "note": "검색 결과 요약에서 확인"
+    },
+    {
+      "name": "티로보틱스",
+      "kind": "회사",
+      "maker": "",
+      "source_term": "공정 물류 로봇 라인업, 무인지게차, AMR과 협동 로봇을 융합한 모바일 매니퓰레이터",
+      "segment": "2",
+      "field": "",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "2025 로보월드 참가사 보도 (검색 결과, 2025-11)",
+      "url": "https://www.hellot.net/news/article.html?no=107682",
+      "note": "사전 보도 기준; 검색 결과 요약"
+    },
+    {
+      "name": "에이알247(AR24.7)",
+      "kind": "회사",
+      "maker": "",
+      "source_term": "실외 특화 자율주행 물류 AMR(개발 중)",
+      "segment": "2",
+      "field": "",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "2025 로보월드 참가사 보도 (검색 결과, 2025-11)",
+      "url": "https://kidd.co.kr/news/243858",
+      "note": "제품 '실외 배송 로봇 배로미'는 이미 있음; 회사 항목만 추가. 검색 결과 요약"
+    },
+    {
+      "name": "자율이송 모바일 매니플레이터 기반 지능형 제조 물류시스템",
+      "kind": "방식",
+      "maker": "유진로봇",
+      "source_term": "과기부·IITP 과제 결과물 시연(2025 로보월드)",
+      "segment": "0",
+      "field": "",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "2025 로보월드 참가사 보도 (검색 결과, 2025-11)",
+      "url": "https://www.inews24.com/view/1903283",
+      "note": "검색 결과 요약"
+    },
+    {
+      "name": "현대글로비스",
+      "kind": "회사",
+      "maker": "",
+      "source_term": "AMR(자율주행 물류 로봇) 시리즈, 6-Way 셔틀 시스템 / 스마트물류 특별관",
+      "segment": "0",
+      "field": "물류",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "AW 2025·AW 2026 참가사 보도 (검색 결과)",
+      "url": "https://www.sidae.com/article/2025031215150822882",
+      "note": "검색 결과 요약"
+    },
+    {
+      "name": "현대무벡스",
+      "kind": "회사",
+      "maker": "",
+      "source_term": "스마트 물류 특별관, 이송자율로봇(AMR) 5대 군집 주행 시연 (AW 2026)",
+      "segment": "2",
+      "field": "",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "AW 2025·AW 2026 참가사 보도 (검색 결과)",
+      "url": "https://www.inews24.com/view/1945176",
+      "note": "검색 결과 요약"
+    },
+    {
+      "name": "베어로보틱스",
+      "kind": "회사",
+      "maker": "",
+      "source_term": "고하중 AMR ‘카티 600(Carti 600)’ (AW 2026)",
+      "segment": "2",
+      "field": "",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "AW 2025·AW 2026 참가사 보도 (검색 결과)",
+      "url": "https://hellot.net/mobile/article.html?no=111373",
+      "note": "일본 쪽 'Carti' 제품 항목은 이미 있음; 검색 결과 요약"
+    },
+    {
+      "name": "이레온 M3",
+      "kind": "제품",
+      "maker": "폴라리스쓰리디",
+      "source_term": "전기·전자 및 반도체 이송 특화 자동화 솔루션 (AW 2026 / KOREA MAT 2025 첫 공개 보도)",
+      "segment": "2",
+      "field": "",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "AW 2025·AW 2026 참가사 보도 (검색 결과)",
+      "url": "https://hellot.net/mobile/article.html?no=111373",
+      "note": "회사는 이미 있음; 검색 결과 요약"
+    },
+    {
+      "name": "원익로보틱스",
+      "kind": "회사",
+      "maker": "",
+      "source_term": "300kg·500kg·1t 중량물 대응 AMR 모듈화, 실시간 통합 관제 시스템 ACS (KOREA MAT 2024)",
+      "segment": "2",
+      "field": "",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "KOREA MAT 2024·2025 참가사 보도 (검색 결과)",
+      "url": "https://kidd.co.kr/news/236638",
+      "note": "검색 결과 요약"
+    },
+    {
+      "name": "유온로보틱스",
+      "kind": "회사",
+      "maker": "",
+      "source_term": "오더피킹 시스템, 구분 분류기, 제품 이송용 AMR (KOREA MAT 2025)",
+      "segment": "2",
+      "field": "",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "KOREA MAT 2024·2025 참가사 보도 (검색 결과)",
+      "url": "https://venturesquare.net/966312",
+      "note": "검색 결과 요약"
+    },
+    {
+      "name": "CJ대한통운",
+      "kind": "회사",
+      "maker": "",
+      "source_term": "오토스토어, 피킹 AGV, 이송 AMR, 3D 소터 소개 (KOREA MAT 2025)",
+      "segment": "0",
+      "field": "물류",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "KOREA MAT 2024·2025 참가사 보도 (검색 결과)",
+      "url": "https://heraldk.com/?p=2538878",
+      "note": "운영사 전시; 검색 결과 요약"
+    },
+    {
+      "name": "XGEN ROBOT",
+      "kind": "회사",
+      "maker": "",
+      "source_term": "중량 화물용 AMR, 협업형 피킹 로봇, 자동충전 도킹 시스템 (KOREA MAT 2025)",
+      "segment": "4",
+      "field": "",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "KOREA MAT 2024·2025 참가사 보도 (검색 결과)",
+      "url": "https://hellot.net/news/tag_list_all.html?tag=KOREAMAT2025",
+      "note": "검색 결과 요약"
+    },
+    {
+      "name": "칼만텍",
+      "kind": "회사",
+      "maker": "",
+      "source_term": "볼휠 기반 다단 적재 전방향 자율이송로봇 (2026 전남광주미래산업박람회 출품)",
+      "segment": "2",
+      "field": "제조",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "로봇 실증·규제샌드박스·지역 박람회 보도 (검색 결과, 2020~2026)",
+      "url": "https://m.etnews.com/20260822000024",
+      "note": "검색 결과 요약"
+    },
+    {
+      "name": "스튜디오3S코리아",
+      "kind": "회사",
+      "maker": "",
+      "source_term": "2024 서비스로봇 실증사업, 삼성창원병원 물품 배송 로봇",
+      "segment": "2",
+      "field": "병원",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "로봇 실증·규제샌드박스·지역 박람회 보도 (검색 결과, 2020~2026)",
+      "url": "https://www.asiae.co.kr/en/article/2024120313082185739",
+      "note": "검색 결과 요약"
+    },
+    {
+      "name": "유엔에스네트웍스",
+      "kind": "회사",
+      "maker": "",
+      "source_term": "2024 서비스로봇 실증사업, 삼성창원병원 물품 배송 로봇",
+      "segment": "불명",
+      "field": "병원",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "로봇 실증·규제샌드박스·지역 박람회 보도 (검색 결과, 2020~2026)",
+      "url": "https://www.asiae.co.kr/en/article/2024120313082185739",
+      "note": "검색 결과 요약; 역할 불명"
+    },
+    {
+      "name": "디하이브",
+      "kind": "회사",
+      "maker": "",
+      "source_term": "지능형 로봇 방범 및 택배 새벽배송 (수원시, 2023 스마트도시 규제샌드박스 선정)",
+      "segment": "2",
+      "field": "",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "로봇 실증·규제샌드박스·지역 박람회 보도 (검색 결과, 2020~2026)",
+      "url": "https://news.mtn.co.kr/news-detail/2023102013125277734",
+      "note": "검색 결과 요약"
+    },
+    {
+      "name": "LG전자",
+      "kind": "회사",
+      "maker": "",
+      "source_term": "서빙로봇 실증사업(2020, 한국로봇산업진흥원) / 서울시 자율주행 배달로봇 실증(2022~2023)",
+      "segment": "2",
+      "field": "식당·배달",
+      "country": "KR",
+      "lang": "ko",
+      "list_source": "로봇 실증·규제샌드박스·지역 박람회 보도 (검색 결과, 2020~2026)",
+      "url": "https://www.lg.co.kr/media/release/21996",
+      "note": "검색 결과 요약"
+    },
+    {
+      "name": "X101",
+      "kind": "제품",
+      "maker": "KEENON Robotics",
+      "source_term": "院内搬送を想定(医薬品、衣類、食事、医療廃棄物など)、合計90リットル収納、パスワード保護",
+      "segment": "2",
+      "field": "病院",
+      "country": "CN",
+      "lang": "ja",
+      "list_source": "LOGISTICS TODAY 丸文 HOSPEX JAPAN 2026 出展記事 (2026-11-05)",
+      "url": "https://www.logi-today.com/1018676",
+      "note": "丸文がHOSPEX JAPAN 2026に出展"
+    },
+    {
+      "name": "TransCar(トランスカー)",
+      "kind": "제품",
+      "maker": "オットソー",
+      "source_term": "医療用自動搬送ロボット、既存の病院用カートの下に潜り込みリフトアップして搬送、最大500キロ",
+      "segment": "2",
+      "field": "病院",
+      "country": "SG",
+      "lang": "ja",
+      "list_source": "LOGISTICS TODAY モレーン 第41回日本環境感染学会 展示記事 (2026-07-08)",
+      "url": "https://www.logi-today.com/974628",
+      "note": ""
+    },
+    {
+      "name": "Camello+(キャメロ・プラス)",
+      "kind": "제품",
+      "maker": "",
+      "source_term": "検体や物品をオンデマンドで運ぶマルチパーパスロボット、最大積載50キロ",
+      "segment": "2",
+      "field": "病院",
+      "country": "KR",
+      "lang": "ja",
+      "list_source": "LOGISTICS TODAY モレーン 第41回日本環境感染学会 展示記事 (2026-07-08)",
+      "url": "https://www.logi-today.com/974628",
+      "note": "モレーンが国内総合代理店; 製造元は記事に明記なし"
+    },
+    {
+      "name": "モレーンコーポレーション",
+      "kind": "회사",
+      "maker": "",
+      "source_term": "TransCar国内代理店、Camello+国内総合代理店、院内物流の自動化を提案",
+      "segment": "2",
+      "field": "病院",
+      "country": "JP",
+      "lang": "ja",
+      "list_source": "LOGISTICS TODAY モレーン 第41回日本環境感染学会 展示記事 (2026-07-08)",
+      "url": "https://www.logi-today.com/974628",
+      "note": ""
+    },
+    {
+      "name": "オットソー",
+      "kind": "회사",
+      "maker": "",
+      "source_term": "シンガポールのロボティクス企業、TransCarを開発",
+      "segment": "2",
+      "field": "病院",
+      "country": "SG",
+      "lang": "ja",
+      "list_source": "LOGISTICS TODAY モレーン 第41回日本環境感染学会 展示記事 (2026-07-08)",
+      "url": "https://www.logi-today.com/974628",
+      "note": ""
+    },
+    {
+      "name": "AI-MHOS(アイモス)",
+      "kind": "제품",
+      "maker": "アーストレックロボティクス",
+      "source_term": "自律搬送ロボット、複数部署への配送や置き配を想定した運用",
+      "segment": "2",
+      "field": "病院",
+      "country": "JP",
+      "lang": "ja",
+      "list_source": "LOGISTICS TODAY アーストレックロボティクス 大阪けいさつ病院デモ記事 (2026-04-04)",
+      "url": "https://www.logi-today.com/933608",
+      "note": "展示会ではなくデモ走行記事"
+    },
+    {
+      "name": "アーストレックロボティクス",
+      "kind": "회사",
+      "maker": "",
+      "source_term": "自律搬送ロボットAI-MHOSのデモ走行(大阪けいさつ病院)",
+      "segment": "2",
+      "field": "病院",
+      "country": "JP",
+      "lang": "ja",
+      "list_source": "LOGISTICS TODAY アーストレックロボティクス 大阪けいさつ病院デモ記事 (2026-04-04)",
+      "url": "https://www.logi-today.com/933608",
+      "note": ""
     }
   ],
   "search_terms": {
@@ -8410,7 +9034,14 @@
       "ガイドレスAGV",
       "集中制御システム(AOS)",
       "物資搬送システム・装置",
-      "自動ラック"
+      "自動ラック",
+      "院内搬送ロボット",
+      "医療用自動搬送ロボット",
+      "自律搬送ロボット",
+      "リフトアップ搬送",
+      "マルチパーパスロボット",
+      "置き配",
+      "院内物流の自動化"
     ],
     "ko": [
       "AGV · AMR",
@@ -8433,14 +9064,36 @@
       "물류 자동화",
       "이송로봇",
       "자율주행 실외이동로봇",
-      "로봇관제서비스"
+      "로봇관제서비스",
+      "물류 이송 로봇",
+      "랙 이송 로봇",
+      "견인형 로봇",
+      "트레이형 로봇",
+      "추종형 운반 로봇",
+      "자율주행 전동카트",
+      "물류 로봇용 리프트",
+      "이기종 물류로봇 통합 관제",
+      "모바일 매니퓰레이터",
+      "자동 충전 도크",
+      "물품배송로봇",
+      "고하중 물류 로봇",
+      "이송자율로봇",
+      "자동충전 도킹 시스템",
+      "전방향 자율이송로봇",
+      "혁신제품 수요매칭",
+      "서비스로봇 실증사업"
     ],
     "en": [
       "AMR",
       "AGV",
       "Fleet Management",
       "Robot-Ops",
-      "Moving Cart System"
+      "Moving Cart System",
+      "AMMR",
+      "Goods to man (GTM)",
+      "ACS (AMR control system)",
+      "mobile manipulator",
+      "6-Way shuttle"
     ],
     "zh": [],
     "de": [],
@@ -8560,6 +9213,69 @@
       "url": "https://www.kiria.org/portal/cert/portalCertEstiStats.do",
       "count": 10,
       "note": "인증제품현황 표 전체 중 순찰 전용 제품(뉴비 패트롤, 두루아이, 뉴비 쉴드, 순로미, 패트로버)은 제외"
+    },
+    {
+      "name": "아이로봇뉴스 2024 로보월드 특집호 (2024-10-23) 출품업체 소개·참가기업 리스트",
+      "year": "2024",
+      "url": "https://www.irobotnews.com/pdf/image/irobot_241025.pdf",
+      "count": 20,
+      "note": "32쪽 PDF. 출품업체 소개면(5·11~13·15·18~21·24~26쪽)에서 물류·운반 설명이 있는 곳만 옮김. 30쪽 참가기업 리스트는 이름·부스만 있어 전체를 옮기지 않음. 언론사 특집호(주최측 목록 아님)"
+    },
+    {
+      "name": "산업통상자원부 보도자료 2019 로보월드 주요 전시기업 (2019-10-09)",
+      "year": "2019",
+      "url": "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/1e8cd29dc6b4122f1089a0e272dc79b5/778bdbf5db9ced7c8fd52756c00bf0cd",
+      "count": 1,
+      "note": "주요 전시기업 표 중 자율주행 물류로봇 2개사(트위니는 이미 있음)"
+    },
+    {
+      "name": "조달청 보도자료 붙임 '23년 3차 수요매칭 대표 혁신제품 (2023-10-05)",
+      "year": "2023",
+      "url": "https://www.korea.kr/common/download.do?fileId=197481689&tblKey=GMN",
+      "count": 1,
+      "note": "HWPX 붙임 표. 업체명 없음"
+    },
+    {
+      "name": "조달청 혁신제품 지정 보도 (검색 결과, 2023·2026)",
+      "year": "2023, 2026",
+      "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156593125",
+      "count": 2,
+      "note": "검색 결과 요약에서 확인. 혁신장터 전체 지정 목록은 열지 않음"
+    },
+    {
+      "name": "2025 로보월드 참가사 보도 (검색 결과, 2025-11)",
+      "year": "2025",
+      "url": "https://www.hellot.net/news/article.html?no=107682",
+      "count": 3,
+      "note": "검색 결과 요약. 공식 참가사 목록 아님"
+    },
+    {
+      "name": "AW 2025·AW 2026 참가사 보도 (검색 결과)",
+      "year": "2025, 2026",
+      "url": "https://hellot.net/mobile/article.html?no=111373",
+      "count": 4,
+      "note": "검색 결과 요약. 스탠다드 로봇·로크웰 OTTO·하이크로봇은 이미 있어 제외"
+    },
+    {
+      "name": "KOREA MAT 2024·2025 참가사 보도 (검색 결과)",
+      "year": "2024, 2025",
+      "url": "https://kidd.co.kr/news/236638",
+      "count": 4,
+      "note": "검색 결과 요약. 포워드엑스·오토스토어·푸두·iRAYPLE·Bluesword·KCC는 이미 있어 제외"
+    },
+    {
+      "name": "로봇 실증·규제샌드박스·지역 박람회 보도 (검색 결과, 2020~2026)",
+      "year": "2020-2026",
+      "url": "https://www.asiae.co.kr/en/article/2024120313082185739",
+      "count": 5,
+      "note": "검색 결과 요약. 선정 결과 첨부 목록은 못 찾음"
+    },
+    {
+      "name": "LOGISTICS TODAY 院内搬送ロボット関連記事 3件 (2026)",
+      "year": "2026",
+      "url": "https://www.logi-today.com/1018676",
+      "count": 7,
+      "note": "HOSPEX JAPAN 2026 出展(丸文)、日本環境感染学会展示(モレーン)、病院デモ(アーストレック)。公式出展者一覧ではない"
     }
   ],
   "not_found": [
@@ -8634,6 +9350,88 @@
       "item": "日本産業車両協会",
       "queries": [],
       "note": "jiva.or.jp 503"
+    },
+    {
+      "item": "KOREA MAT 2024·2025 공식 참가사 목록",
+      "queries": [
+        "\"KOREA MAT 2024\" 참가업체 AMR AGV 리스트",
+        "KOREA MAT 2025 국제물류산업대전 AMR 물류로봇 참가 기업"
+      ],
+      "note": "사이트 검색의 연도 선택이 주석 처리됨. 목록은 Ajax 내부 호출로만 나와 부르지 않음"
+    },
+    {
+      "item": "로보월드 2024~2026 공식 참가사 목록(분류 포함)",
+      "queries": [
+        "로보월드 2025 참가업체 목록 AMR 물류로봇",
+        "\"로보월드\" 참가업체 디렉토리 pdf 2024",
+        "irobotnews.com pdf 특집호 로보월드 2025",
+        "2026 로보월드 물류로봇 AMR 참가 기업 전시"
+      ],
+      "note": "2024 특집호 PDF만 열림. 2025·2026 특집호 PDF 못 찾음"
+    },
+    {
+      "item": "KIMES 2024·2025·2026 참가사 목록",
+      "queries": [
+        "KIMES 2025 참가업체 목록 pdf 자율주행 이송로봇 병원 물류",
+        "KIMES 2024 exhibitor list autonomous mobile robot hospital logistics Korea",
+        "KIMES 2026 병원 물류 이송로봇 자율주행 출품 기업"
+      ],
+      "note": "정적 목록 없음. 병원 물류 로봇 출품 보도도 못 찾음"
+    },
+    {
+      "item": "AW 2024·2025 공식 참가사 목록",
+      "queries": [
+        "스마트공장·자동화산업전 AW 2025 참가업체 리스트 스마트물류특별관 AMR"
+      ],
+      "note": "AW 2025 지속가능경영보고서 PDF에는 참가사 목록 없음"
+    },
+    {
+      "item": "한국로봇산업진흥원·산업부·지자체 보급·실증 선정 결과(공급기업 목록)",
+      "queries": [
+        "로봇 활용 사회적 약자 편의지원 물류로봇 실증 수요기업 공급기업 선정 결과 공고",
+        "서비스로봇 활용 실증사업 공급기업 목록 물류로봇 서빙로봇 업체명 첨부",
+        "kiria.org 공지 선정 결과 안내 로봇 보급 확산 사업 공급기업 2024",
+        "지자체 로봇 실증 지원사업 선정기업 명단 자율주행 이송로봇 2023 첨부 목록",
+        "병원 물류로봇 실증 선정 공급기업 수요병원 컨소시엄 한국로봇산업진흥원 2022",
+        "로봇 보급사업 공급기업 풀 등록 기업 목록 배송로봇 서빙로봇 시청 공고 2024"
+      ],
+      "note": "모집 공고(KIRIA-PMS-2024-007 등)만 나옴. kitech 첨부 HWP 3건은 텍스트 추출 도구 설치가 거부되어 읽지 못함. 산업부 첨부 PDF 3건은 실행계획·로드맵 문서"
+    },
+    {
+      "item": "조달청 혁신제품·우수조달 운반 로봇 목록",
+      "queries": [
+        "조달청 혁신제품 자율주행 운반로봇 지정 목록",
+        "우수조달물품 지정 자율주행 운반로봇 물류로봇 조달청"
+      ],
+      "note": "혁신장터 목록은 열지 않음. 2026년 3차 지정 보도(korea.kr 156495373)는 503"
+    },
+    {
+      "item": "물류로봇 관련 협회·협의회 회원 목록",
+      "queries": [
+        "물류로봇 협의회 회원사 명단 AMR 기업 한국"
+      ],
+      "note": "한국통합물류협회(koila.or.kr) 봇 확인 페이지. 우회하지 않음"
+    },
+    {
+      "item": "스마트상점 기술공급기업 현황(서빙로봇 공급기업)",
+      "queries": [
+        "스마트상점 기술보급 서빙로봇 공급기업 목록 pdf"
+      ],
+      "note": "data.go.kr 파일데이터(124행) 확인했으나 다운로드가 내부 호출 방식이라 받지 않음"
+    },
+    {
+      "item": "국토부 디지털 물류실증 선정 사업 참여기업",
+      "queries": [
+        "물류센터 로봇 실증 지원사업 선정 기업 목록 국토교통부 스마트물류 AMR 공급기업"
+      ],
+      "note": "smartcity.go.kr 기사 페이지 404/503"
+    },
+    {
+      "item": "HOSPEX Japan 2025 出展者一覧(院内物流)",
+      "queries": [
+        "HOSPEX Japan 2025 出展者一覧 院内物流 搬送ロボット"
+      ],
+      "note": "公式一覧は見つからず。報道記事で補った"
     }
   ],
   "collection_notes": [
@@ -8645,6 +9443,11 @@
     "미수행: iREX(403), 한국로봇산업협회 회원(봇 확인), Robot World(503), 日本産業車両協会(503), AW 2026(DNS 실패) — 우회하지 않음.",
     "미수행: KIMES 2026 참가사(스크립트 페이지; 내부 API 직접 호출은 권한 검사에서 거부되어 멈춤).",
     "미수행: LTT 2026 공식 웹 가이드(503, 평면도 PDF 색인으로 대신), KIRIA 보급·실증 공급기업 목록(2018 공고만 있음), 関西物流展·ロボデックス 공식 목록(못 찾음).",
-    "검색 횟수: WebSearch 16회(예산 42), 사이트 내부 검색 약 40회."
+    "검색 횟수: WebSearch 16회(예산 42), 사이트 내부 검색 약 40회.",
+    "2회차(이어 돌리기): 한국 쪽 보충. 결과 파일 S0-03.json 외 저장소 조사 자료는 읽지 않음.",
+    "2회차 추가 항목 48개. 주요 출처는 아이로봇뉴스 2024 로보월드 특집호 PDF(출품업체 소개면). 그 밖은 검색 결과 요약·보도 기사로, 공식 목록이 아님을 note와 sources_used에 적음.",
+    "2회차 검색 횟수: WebSearch 23회(누적 39회, 예산 42), 사이트 내부 검색 0회(사이트 페이지 직접 열람만).",
+    "미수행(2회차): KOREA MAT 2024·2025 공식 목록(Ajax 내부 호출이라 안 함), 로보월드 2025·2026 공식 목록, KIMES 2024~2026 목록, AW 2024·2025 공식 목록, KIRIA·산업부·지자체 보급·실증 선정 결과 첨부 목록(못 찾음; HWP 3건 미판독), 조달청 혁신장터 전체 목록, 한국통합물류협회 회원(봇 확인), 스마트상점 기술공급기업 CSV(내부 호출 다운로드), HOSPEX Japan 공식 출품사 목록.",
+    "이미 있는 회사·제품(트위니, 모빈, 우아한형제들, 폴라리스쓰리디, 푸두, 스탠다드 로봇/Oasis, OTTO, HIKROBOT, iRAYPLE, Bluesword, 오토스토어, KCC, 마로로봇테크, 로보티즈 개미 등)은 다시 넣지 않음."
   ]
 }
