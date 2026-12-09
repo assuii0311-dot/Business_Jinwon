@@ -33,6 +33,12 @@
    "G21",
    "G22",
    "G24"
+  ],
+  "GF": [
+   "G25",
+   "G26",
+   "G27",
+   "G28"
   ]
  },
  "chunks": [
@@ -227,6 +233,34 @@
    "search_budget": 45,
    "input": "docs/research/supp/gap/in/G24.json",
    "out": "docs/research/supp/raw/G24.json"
+  },
+  {
+   "chunk": "G25",
+   "kind": "회사",
+   "rows": 34,
+   "search_budget": 34,
+   "out": "docs/research/supp/raw/G25.json"
+  },
+  {
+   "chunk": "G26",
+   "kind": "회사",
+   "rows": 34,
+   "search_budget": 34,
+   "out": "docs/research/supp/raw/G26.json"
+  },
+  {
+   "chunk": "G27",
+   "kind": "회사",
+   "rows": 34,
+   "search_budget": 34,
+   "out": "docs/research/supp/raw/G27.json"
+  },
+  {
+   "chunk": "G28",
+   "kind": "회사",
+   "rows": 31,
+   "search_budget": 34,
+   "out": "docs/research/supp/raw/G28.json"
   }
  ],
  "counts": {
@@ -234,5 +268,22 @@
   "제품": 165,
   "방식(판단 불가)": 71,
   "새 유형": 3
+ },
+ "round3": {
+  "rows": 133,
+  "chunks": [
+   "G25",
+   "G26",
+   "G27",
+   "G28"
+  ],
+  "sessions": {
+   "GF": [
+    "G25",
+    "G26",
+    "G27",
+    "G28"
+   ]
+  }
  }
 }

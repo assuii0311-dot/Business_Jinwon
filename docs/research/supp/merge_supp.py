@@ -488,19 +488,21 @@ for f in sorted(glob.glob(os.path.join(B, "gap", "in", "G*.json"))):
     for r in d["rows"]:
         if "gid" in r:
             gap_in[r["gid"]] = r
-sc_rows = []
-sc_count = collections.Counter()
-for b in batches:
+sc_by = {}
+for b in batches:  # 묶음 순서대로: 메우기 2차(G25~)의 판정이 1차 '미시도' 판정을 덮는다
     for x in b.get("scope", []):
         g = gap_in.get(s(x.get("gid")), {})
         ids = refs(b["batch"], x.get("evidence_refs"))
-        sc_rows.append([s(x.get("gid")), s(x.get("name")) or g.get("name", ""), g.get("kind", ""), s(x.get("verdict")), s(x.get("what")),
-                        s(x.get("segment")), s(x.get("country")) or g.get("country", ""), s(x.get("known_as")), s(x.get("url")), ", ".join(ids),
-                        g.get("list_source", ""), g.get("bench_batch", ""), s(x.get("note"))])
-        sc_count[(g.get("kind", ""), s(x.get("verdict")))] += 1
+        prev = sc_by.get(s(x.get("gid")))
+        note = s(x.get("note")) + (f" [앞 판정 {prev[3]}({prev[13]})]" if prev else "")
+        sc_by[s(x.get("gid"))] = [s(x.get("gid")), s(x.get("name")) or g.get("name", ""), g.get("kind", ""), s(x.get("verdict")), s(x.get("what")),
+                                  s(x.get("segment")), s(x.get("country")) or g.get("country", ""), s(x.get("known_as")), s(x.get("url")),
+                                  ", ".join(ids), g.get("list_source", ""), g.get("bench_batch", ""), note.strip(), b["batch"]]
+sc_rows = list(sc_by.values())
+sc_count = collections.Counter((r[2], r[3]) for r in sc_rows)
 if sc_rows:
     put_sheet(pwb, "기준 목록 범위 판정", ["ID", "이름(목록 표기)", "종류", "판정", "무엇을 만들거나 파는지", "구간", "국가", "다른 이름(이미 있음)", "확인 출처",
-                                    "근거 ID", "목록 출처", "기준 목록 묶음", "메모"], sc_rows, [10, 28, 6, 14, 50, 6, 6, 20, 30, 12, 36, 8, 30], index=1)
+                                    "근거 ID", "목록 출처", "기준 목록 묶음", "메모", "판정 묶음"], sc_rows, [10, 28, 6, 14, 50, 6, 6, 20, 30, 12, 36, 8, 30, 8], index=1)
 pwb.save(os.path.join(RES, "player-db.xlsx"))
 
 # ---------------- 새 방식 카드 ----------------

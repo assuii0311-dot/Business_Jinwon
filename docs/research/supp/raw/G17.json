@@ -1,0 +1,2510 @@
+{
+ "batch": "G17",
+ "searches_used": 31,
+ "site_searches_used": 1,
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "NEW",
+   "segment": "기타",
+   "method": "塗装用ハンガー掛けシステム＆検査・搬送ロボット",
+   "summary": "芳賀電機는 \"メーカー機能を持った技術商社\"로, 트롤리 컨베이어에 동기해 도장 제품을 행거에 거는 로봇 시스템(\"搬送同期機能により、トロリーコンベアに合わせた自動ワーク掛けが可能\")을 게시. AGV·AMR 제품은 페이지에 없음 (분야: 공장 도장 라인)",
+   "field": "공장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "イプロス 芳賀電機株式会社 企業ページ",
+   "source_type": "기업 자료",
+   "url": "https://mono.ipros.com/company/detail/2056286/",
+   "location": "이프로스 기업 페이지 제품 목록",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e2",
+   "item": "NEW",
+   "segment": "기타",
+   "method": "搬送ロボット向けソリューション提案(BLV Series R Type/BLH Series ブラシレスモーター)",
+   "summary": "藤川伝導機는 FA 기기·동력 전동 부품 종합상사로, 반송 로봇(AGV/AMR/GTP)의 차축·탑재 반송장치용 브러시리스 모터를 제안. 완성 로봇 판매는 페이지에 없음 (분야: 공장)",
+   "field": "공장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "イプロス 藤川伝導機 製品ページ",
+   "source_type": "기업 자료",
+   "url": "https://pr.mono.ipros.com/en/f-d/product/detail/2001509662/",
+   "location": "이프로스 제품 페이지 \"Proposal for solutions for delivery robots\"",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e3",
+   "item": "TE-A04",
+   "segment": "2",
+   "method": "PUDU T300 / PUDU T600",
+   "summary": "西川産業(営業本部エンジニアリンググループ)은 \"ロボットシステム、自動機、専用機の販売と工事\"를 하며 DOBOT·Pudu를 주목 메이커로 들고, 반송 로봇 PUDU T300(\"製造・物流現場の搬送を省力化\")·PUDU T600(\"最大積載量600kg\")을 게시 (분야: 제조·물류)",
+   "field": "공장",
+   "figure": "600",
+   "unit": "kg(T600 최대 적재)",
+   "evidence_type": "주장",
+   "source_name": "イプロス 西川産業 企業ページ",
+   "source_type": "기업 자료",
+   "url": "https://mono.ipros.com/company/detail/2107531/",
+   "location": "이프로스 기업 페이지 사업 내용·제품 목록",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e4",
+   "item": "TE-A04",
+   "segment": "2",
+   "method": "自動搬送ソリューション(協働ロボット搭載AGV・移載機搭載AGV・無人フォークリフト・コンベヤ搬送設備)",
+   "summary": "鈴与商事 FA솔루션 영업부 자료: AGV 도입 검토부터 \"①現状分析→②AGV能力計算･ルート計算→③システム構想設計→④AGV選定→⑤システム設計・アプリ開発→⑥現地導入・運用サポート\"까지 지원. 사례로 \"旧型の無人フォークリフトを使用した工場内搬送システムを、自律型AGVシステムへ大規模リプレイス。既設のお客様上位システムや自動倉庫、垂直搬送機とも連携\" 제안 (분야: 공장)",
+   "field": "공장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "鈴与商事 自動搬送ソリューション 리플릿",
+   "source_type": "기업 자료",
+   "url": "https://suzuyoshoji.co.jp/uploads/business_service/agvsolution.pdf",
+   "location": "PDF 1~2쪽",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e5",
+   "item": "TE-B05",
+   "segment": "기타",
+   "method": "ハンドリングロボットシステム(パレタイズロボット等)",
+   "summary": "高丸工業 西宮工場은 \"工作機械への部品の搬入搬出、製品の整列や積み上げ、積み降ろし\"를 하는 핸들링 로봇 시스템과 팔레타이즈 로봇 실적을 게시. 사업 내용에 \"搬送ロボット、溶接ロボット、溶断ロボット、バリ取りロボット\" 기재. AGV는 언급 없음 (분야: 공장)",
+   "field": "공장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "イプロス 高丸工業 製品ページ",
+   "source_type": "기업 자료",
+   "url": "https://pr.mono.ipros.com/takamaru/product/detail/2000518122/",
+   "location": "이프로스 제품 페이지",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e6",
+   "item": "TE-A04",
+   "segment": "2",
+   "method": "ガイドレス無人搬送車『S‐CART』シリーズ(日本電産シンポ/ニデック)",
+   "summary": "高津伝動精機(산업설비 전문상사)가 판매하는 S-CART: \"レーザセンサで磁気テープ要らずのガイドレス走行\". S-CART 100은 반송 100kg 이하·견인 400kg, S-CART 1000은 1000kg 이하·천판 920×1020mm. 가격은 문의 (분야: 공장)",
+   "field": "공장",
+   "figure": "100 / 1000",
+   "unit": "kg",
+   "evidence_type": "주장",
+   "source_name": "イプロス 高津伝動精機 製品ページ",
+   "source_type": "기업 자료",
+   "url": "https://www.ipros.com/product/detail/2000328188/",
+   "location": "이프로스 제품 페이지 사양",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e7",
+   "item": "TE-A05",
+   "segment": "2",
+   "method": "AGV『エースマン』(テープ走行・けん引)",
+   "summary": "エース産業의 AGV『エースマン』은 \"自動でテープの上を走行する運搬装置\", 견인 가능 중량 500kg. 가격 \"760,000円(税抜)〜 ※.設置及び周辺工事も含めてお問い合わせ下さい。\" (분야: 공장)",
+   "field": "공장",
+   "figure": "760000",
+   "unit": "JPY(세별)~",
+   "evidence_type": "사실",
+   "source_name": "イプロス エース産業 製品ページ",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.ipros.com/product/detail/2000274354/",
+   "location": "이프로스 제품 페이지 가격 칸",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e8",
+   "item": "TE-A07",
+   "segment": "2",
+   "method": "無人搬送車シリーズ(販売・レンタル・リース)",
+   "summary": "トヨタL＆F静岡의 사업 내용: \"自動倉庫、無人搬送車、コンベヤ、各種棚、パレットなどの物流機器、システムの販売、レンタル、リースおよびその修理のご提供\" 및 지게차 판매·렌탈·수리 (분야: 물류·공장)",
+   "field": "물류",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "イプロス トヨタL&F静岡 企業ページ",
+   "source_type": "기업 자료",
+   "url": "https://mono.ipros.com/company/detail/2001306/",
+   "location": "이프로스 기업 페이지 사업 내용(2020-04-07 갱신)",
+   "source_date": "2020-04",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e9",
+   "item": "TE-A06",
+   "segment": "2",
+   "method": "自動ラック無人搬送車『HART500』(リフトアップ式・2次元コード誘導)",
+   "summary": "ホクショー HART500: \"リフトアップ式の無人搬送車\", 리프트 스트로크 65mm, 최대 500kg, 베이스 랙 W1,100×L1,100mm(T11 팔레트·박스 팔레트·스틸 선반 대응), 차체 W800×L995×H290mm·180kg, \"床面に貼り付けた2次元コードを読み取り誘導\". 2층 공장은 전용 오토리프터로 층간 연결 가능. 가격 문의 (분야: 창고·공장)",
+   "field": "공장",
+   "figure": "500",
+   "unit": "kg",
+   "evidence_type": "주장",
+   "source_name": "イプロス ホクショー 製品ページ",
+   "source_type": "기업 자료",
+   "url": "https://www.ipros.com/product/detail/2000512189/",
+   "location": "이프로스 제품 페이지 사양",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e10",
+   "item": "TE-G05",
+   "segment": "1",
+   "method": "垂直搬送システムVTSシリーズ / 仕分け搬送システムASシリーズ / 無人搬送車システムHART500 / クリーン垂直搬送システム",
+   "summary": "ホクショー 홈페이지: 기업 사명 \"製造から小売までのサプライチェーンの自動化・効率化に貢献する\", 스탠다드 제품으로 수직반송 VTS, 바라물 자동 분류 PAS, 분류 반송 AS, HART500, 클린 수직반송, 컨베이어, 점포별 분류 지원 EASY (분야: 물류·제조)",
+   "field": "물류",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "ホクショー 公式サイト",
+   "source_type": "기업 자료",
+   "url": "https://www.hokusho.co.jp/",
+   "location": "홈페이지 제품 목록",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e11",
+   "item": "TE-A04",
+   "segment": "2",
+   "method": "無人搬送車（AGVやAMR）：SHARP／omron／ヘッズ／ダイヘン／シナノケンシ／明電舎／iRAYPLE",
+   "summary": "因幡電機産業(産機カンパニー)은 \"開発機能とメーカー機能を併せ持つ技術商社\"로, 무인반송차 취급 브랜드로 SHARP·omron·ヘッズ·ダイヘン·シナノケンシ·明電舎·iRAYPLE를 게시하고 AGV 기초지식 자료를 배포 (분야: 공장 내 물류)",
+   "field": "공장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "イプロス 因幡電機産業 企業ページ",
+   "source_type": "기업 자료",
+   "url": "https://mono.ipros.com/company/detail/274272/",
+   "location": "이프로스 기업 페이지",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e12",
+   "item": "TE-A07",
+   "segment": "2",
+   "method": "無人搬送車『AGVマシン』",
+   "summary": "株式会社IES(省エネコンサルタント会社)의 \"『AGVマシン』は、自律制御技術を使用した無人搬送車\". \"2-30Tからの負荷の自動移動\", 유도는 바닥·레이저·환경 유도 장치 (분야: 공장)",
+   "field": "공장",
+   "figure": "2-30",
+   "unit": "t",
+   "evidence_type": "주장",
+   "source_name": "イプロス IES 製品ページ",
+   "source_type": "기업 자료",
+   "url": "https://www.ipros.com/product/detail/2000708013/",
+   "location": "이프로스 제품 페이지",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e13",
+   "item": "TE-A01",
+   "segment": "2",
+   "method": "AGV（無人搬送車）/ 病院施設で食事を配膳するロボット / 協働ロボット搭載型AGV",
+   "summary": "シコウ: \"AGV（無人搬送車）とよばれる、工場などの生産現場における部品搬送や、病院施設で食事を配膳するロボットの開発と製造まで一貫して手掛ける、北陸で唯一のメーカー\". 이프로스 사례: 드럼통·팔레트 반송 AGV, 카고 대차 운반 AGV, 지상고 160mm 초저상 AGV, 협동로봇 탑재 AGV 등 (분야: 공장·병원)",
+   "field": "병원",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "イプロス シコウ 企業ページ",
+   "source_type": "기업 자료",
+   "url": "https://mono.ipros.com/company/detail/2078314/",
+   "location": "이프로스 기업 페이지 소개문",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e14",
+   "item": "TE-A04",
+   "segment": "2",
+   "method": "自律走行搬送ロボット（AMR）/ 無人フォークリフト（AGF）",
+   "summary": "中国の物流ロボットメーカーAiTEN Robotics가 2025-11-27 나고야에 일본 법인 본사 오피스 겸 쇼룸을 개설, AMR·AGF 확판을 목표로 하고 \"2、3年後をめどに日本国内にも自社製造拠点を開設したい\"고 함 (분야: 물류·공장)",
+   "field": "물류",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "LOGISTICS TODAY",
+   "source_type": "언론",
+   "url": "https://www.logi-today.com/880391",
+   "location": "기사 본문",
+   "source_date": "2025-11",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e15",
+   "item": "TE-A04",
+   "segment": "2",
+   "method": "スマートAMR EZGO / スマート物流ソリューション（Automated Guided Vehicle）",
+   "summary": "HANGCHA JAPAN株式会社(千葉市美浜区)의 제품 페이지: \"スマートAMR EZGO\" 정격하중 2,000kg, 스마트 물류 솔루션(AGV)은 프로젝트별 사양. 그 밖에 팔레트 트럭·스태커·지게차·고소작업차 (분야: 물류·공장)",
+   "field": "물류",
+   "figure": "2000",
+   "unit": "kg",
+   "evidence_type": "주장",
+   "source_name": "HANGCHA JAPAN 公式サイト",
+   "source_type": "기업 자료",
+   "url": "https://hangchajp.com/product/AGV/",
+   "location": "제품 페이지",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e16",
+   "item": "TE-A07",
+   "segment": "2",
+   "method": "Hangcha AGV (Kollmorgen NDC8 system 기반)",
+   "summary": "杭叉(Hangcha) AGV 페이지: BMW Brilliance 공장에 첫 AGV 시스템, CHAOYANG Tire는 AGV 11대가 유인 운반기 20대를 대체, Seraphim Solar 창고 24시간 협통로 하이리치 AGV (분야: 공장·창고)",
+   "field": "공장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Hangcha Forklift",
+   "source_type": "기업 자료",
+   "url": "https://www.hcforklift.com/product/agvs/2",
+   "location": "AGV 페이지 사례 섹션",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e17",
+   "item": "TE-A04",
+   "segment": "2",
+   "method": "LX-MRDVS®(Lanxin Mobile Robot Depth Vision System) / Autonomous Mobile Robots / Autonomous Fork Trucks",
+   "summary": "Lanxin Robotics(杭州): \"one of the earliest robotics companies to develop 3D vision-based mobile robots\", 제품 분류 AGV 시스템·AMR·자율 포크 트럭 (분야: 물류·공장)",
+   "field": "물류",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "MHI member directory",
+   "source_type": "기업 자료",
+   "url": "https://www.mhi.org/members/118718",
+   "location": "MHI 회원 페이지",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e18",
+   "item": "TE-A04",
+   "segment": "2",
+   "method": "多方向に走行できる無人フォークリフト",
+   "summary": "勱微機器人科技(Multiway Robotics)이 국제물류종합전에 \"多方向に走行できる無人フォークリフト\"를 출전. 일본 법인은 \"トヨタ自動車や住友、コマツなどの日本企業で導入\"되었고 올해 일본 판매가 \"100台近く\"라고 밝힘 (분야: 공장)",
+   "field": "공장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "36Kr Japan",
+   "source_type": "언론",
+   "url": "https://36kr.jp/502580/",
+   "location": "기사 본문",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e19",
+   "item": "TE-A04",
+   "segment": "2",
+   "method": "StellaDrive(生成AI搭載AMR) / 6方向に対応した3Dパレットシャトル / StellaController 2.0",
+   "summary": "Phoxter(大阪府豊中市)가 2025 국제로봇전에 6방향 3D 팔레트 셔틀, 생성 AI 챗봇 장애 대응 기능을 갖춘 AMR StellaDrive(온프레미스·클라우드 선택), 화상처리 StellaController 2.0을 출전 (분야: 물류·제조)",
+   "field": "물류",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "LOGISTICS TODAY",
+   "source_type": "언론",
+   "url": "https://www.logi-today.com/876888",
+   "location": "기사 본문",
+   "source_date": "2025-11",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e20",
+   "item": "TE-A15",
+   "segment": "2",
+   "method": "i-BOX / ACR（自律走行ケースハンドリングロボット）/ APR（自律走行パレットハンドリングロボット）/ 4-wayパレットシャトル",
+   "summary": "TOYOROBO(도쿄 고토구, 2024-10 창업)는 \"倉庫・物流・製造現場向けロボティクス／マテハンの導入・運用支援、および統合ソフトウェア（WMS／WCS／WES）の開発・提供\", 설계~도입·통합·보수 일관 지원. LTT2026 부스 W2-G34에 i-BOX, ACR, APR, 4-way 팔레트 셔틀, 청소 로봇 출전 (분야: 창고·물류·제조)",
+   "field": "물류",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "TOYOROBO プレスリリース(PR TIMES)",
+   "source_type": "기업 자료",
+   "url": "https://prtimes.jp/main/html/rd/p/000000020.000154457.html",
+   "location": "보도자료 본문",
+   "source_date": "2026-08",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e21",
+   "item": "TE-D01",
+   "segment": "4",
+   "method": "ZS-H125型4方向シャトル / シングルパレット用垂直搬送機",
+   "summary": "ZS ROBOTICS(\"パレット自動倉庫システム（AS／RS）の製造・販売\"): 높이 125mm 박형 4방향 셔틀로 3단 고밀도 보관, 10~12시간 연속 가동·-25℃ 대응. 일본에서 \"4方向シャトル52台、垂直搬送機24台など、約80台\", 10건 이상 프로젝트 가동, 현지 설치를 \"3名で7日間\"→\"2名で1～2日間\"으로 단축 (분야: 창고·자동차·일용품·식품)",
+   "field": "창고",
+   "figure": "약 80",
+   "unit": "대(일본 도입)",
+   "evidence_type": "주장",
+   "source_name": "LNEWS",
+   "source_type": "언론",
+   "url": "https://www.lnews.jp/2026/09/s0917704.html",
+   "location": "기사 본문(PR)",
+   "source_date": "2026-09",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e22",
+   "item": "TE-G05",
+   "segment": "1",
+   "method": "垂直搬送機",
+   "summary": "일본산업차량·물류기기 단체(JIMH) 제품별 메이커 검색 \"運ぶ機器 > 垂直搬送機\" 정회원: オークラ輸送機, オムニヨシダ, 不二輸送機工業, ホクショー, ワタベ産業 (분야: 물류)",
+   "field": "물류",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "jimh.or.jp 製品別メーカー検索 垂直搬送機",
+   "source_type": "기업 자료",
+   "url": "https://www.jimh.or.jp/custom_post/custom06/",
+   "location": "정회원 목록",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "업계 단체 회원 목록"
+  },
+  {
+   "ref": "e23",
+   "item": "TE-B01",
+   "segment": "2",
+   "method": "Delivery Robot Solution(約70社のAGVメーカーから提案・AGV上物設計製造・AGV可視化システム)",
+   "summary": "ナ・デックス: \"We suggest the optimal conveyance robots from approximately 70 AGV manufacturers\", 사내 기술자가 AGV 상부(승강 기구·컨베이어·연결 금구 등)를 설계·제조, AGV 가시화 시스템과 WMS 등 상위 시스템 연동 지원 (분야: 공장·물류)",
+   "field": "공장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "IPROS ナ・デックス 製品ページ",
+   "source_type": "기업 자료",
+   "url": "https://www.ipros.com/en/product/detail/2000837022/",
+   "location": "이프로스 제품 페이지(2024-07-02 갱신)",
+   "source_date": "2024-07",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e24",
+   "item": "TE-A07",
+   "segment": "2",
+   "method": "AutoFork Lite(ウォーキー型自動フォークリフト)",
+   "summary": "ハクオウロボティクス(東京都荒川区)의 AutoFork Lite: \"自動搬送に必要な機能を絞り込むことで従来モデルの60％のコストを実現\", 가격 \"590万円（税別）\", 자동 반송과 수동 조작 전환, 이용자 셋업 대응, 2025-09-10부터 수량 한정 판매 (분야: 창고·공장)",
+   "field": "창고",
+   "figure": "5900000",
+   "unit": "JPY(세별)",
+   "evidence_type": "사실",
+   "source_name": "LOGISTICS TODAY",
+   "source_type": "언론",
+   "url": "https://www.logi-today.com/841950",
+   "location": "기사 본문",
+   "source_date": "2025-09",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e25",
+   "item": "TE-G01",
+   "segment": "1",
+   "method": "シザーリフト / コンベヤシステム / ロボット ハンドリングシステム / トラッキュレータシリーズ",
+   "summary": "株式会社メイキコウ: \"シザーリフト、コンベヤ、クリーンシステムの三つの事業をてがけるマテリアルハンドリングのトップメーカ\". 제품: 대차용 이동식 단차 해소 시저리프트, 물류센터 컨베이어 라인·블록 모듈 컨베이어, 자동 하역·팔레타이즈 로봇 핸들링, 트럭 하역 합리화 장치 (분야: 물류센터·공장)",
+   "field": "물류",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "イプロス メイキコウ 製品ページ",
+   "source_type": "기업 자료",
+   "url": "https://www.ipros.com/product/detail/2000684862",
+   "location": "이프로스 기업·제품 소개",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e26",
+   "item": "TE-B01",
+   "segment": "1",
+   "method": "iRAYPLE AMR(ハンドリフト型・潜り込み式) / CTR（ケース搬送ロボット）/ 産業用コードリーダー・3Dセンサー",
+   "summary": "リンクス(東京都品川区)가 LTT2026에 \"可搬重量60―3000キロに対応する「iRAYPLE」シリーズ\" AMR, 최대 1500kg 평치 팔레트용 핸드리프트형, 잠입식 AMR, 첫 출전 CTR을 전시하고 \"コンベヤー上の荷物を3Dセンサーとコードリーダーで識別し、AMRが受け取って搬送するまでの流れ\"를 시연 (분야: 창고)",
+   "field": "창고",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "LOGISTICS TODAY",
+   "source_type": "언론",
+   "url": "https://www.logi-today.com/995909",
+   "location": "기사 본문",
+   "source_date": "2026-09",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e27",
+   "item": "TE-A07",
+   "segment": "2",
+   "method": "無人搬送車両 / プラッターオートHタイプ レーザー誘導方式",
+   "summary": "株式会社ロジスネクスト(\"総合物流機器メーカー\")의 국내 제품 사이트 상품 분류: 배터리·엔진 지게차, 특수 반송 차량, 물류 주변기기, 건설기계, \"無人搬送車両\". 배너 제품 \"プラッターオートHタイプ レーザー誘導方式\" (분야: 물류·공장)",
+   "field": "물류",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "ロジスネクストジャパン",
+   "source_type": "기업 자료",
+   "url": "https://solutions.logisnext.com/lnjp/",
+   "location": "국내 제품 사이트 상품 정보",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e28",
+   "item": "TE-A11",
+   "segment": "1",
+   "method": "ペットリフト(小荷物専用昇降機) / 簡易リフト / 自動搬送装置",
+   "summary": "ワタベ産業(\"簡易リフト・昇降機・荷物用エレベーター専門メーカー\")의 소하물 전용 승강기 펫리프트: 적재 30~500kg, 스탠다드 테이블 1,000×1,000×1,200mm·8m/min, 컴팩트 400×400×500~800×800×900mm·20m/min(50Hz), 피트리스 사양 가능. 호출 신호·가격은 페이지에 없음 (분야: 건물 내 소화물)",
+   "field": "기타",
+   "figure": "30~500",
+   "unit": "kg",
+   "evidence_type": "주장",
+   "source_name": "ワタベ産業 公式サイト",
+   "source_type": "기업 자료",
+   "url": "https://www.watabesangyou.co.jp/product/lifpet.html",
+   "location": "제품 페이지 사양표",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e29",
+   "item": "TE-A09",
+   "segment": "2",
+   "method": "有軌道台車／トラバーサ / 垂直搬送機",
+   "summary": "不二輸送機工業: \"物流を自動化するソリューションを提供する総合マテハン機器メーカー\". 협회 제품별 메이커 검색에서 \"有軌道台車／トラバーサ\"와 \"垂直搬送機\" 정회원 (분야: 물류·공장)",
+   "field": "물류",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "jimh.or.jp 製品別メーカー検索 有軌道台車／トラバーサ",
+   "source_type": "기업 자료",
+   "url": "https://www.jimh.or.jp/custom_post/custom14/",
+   "location": "정회원 목록 + 홈페이지 소개문",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "홈페이지 https://www.fujiyusoki.com/ 에서 제품 세부는 못 읽음"
+  },
+  {
+   "ref": "e30",
+   "item": "TE-A06",
+   "segment": "2",
+   "method": "KOLEC ROBO Rook / ROBO Fork15・20 / ROBO Pullca / ROBO Carry Rack",
+   "summary": "中西金属工業 輸送機事業部(nkc-conveyor) 제품: 저상 AGV ROBO Rook(높이 180mm, 최대 1t, 대차·바구니 밑 잠입, SLAM+자기 테이프·QR 병용, 정지 정밀도 ±10mm), 무인 지게차 ROBO Fork15·20(2t), 무인 견인차 ROBO Pullca(3t), 고밀도 보관+무인 배송 ROBO Carry Rack (분야: 공장·창고)",
+   "field": "공장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "中西金属工業 輸送機事業部",
+   "source_type": "기업 자료",
+   "url": "https://nkc-conveyor.com/product/",
+   "location": "제품 목록 페이지",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e31",
+   "item": "TE-A04",
+   "segment": "2",
+   "method": "球駆動 / shifty / らくだ / 自動充電装置 / カスタム(自動移載機付き・潜り込み式・牽引式)",
+   "summary": "ケンコントロールズ: 무인차 시스템 설계·제작. \"車輪の代わりに球を用いた移動自在な球駆動式\"(특허), shifty(전방향), らくだ(적재 100·200·300kg 3타입), 자동 충전 장치, 커스텀(자동 이재기 부착, 잠입식, 옥외, 견인식, 2,000~5,000kg) (분야: 공장)",
+   "field": "공장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "ケンコントロールズ 公式サイト",
+   "source_type": "기업 자료",
+   "url": "http://www.kencontrols.co.jp",
+   "location": "홈페이지 제품 섹션",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e32",
+   "item": "TE-A17",
+   "segment": "3",
+   "method": "지능형 자율주행 로봇(택배 새벽배송·방범)",
+   "summary": "수원시가 2023-11~2025-06 광교 일대 아파트 단지에서 ㈜디하이브의 지능형 자율주행 로봇으로 \"아파트 단지에 인근에 배송된 택배 물품들을 각 세대 앞까지 배달\"하고 방범 순찰. 국토부 지역주도형 스마트도시 규제샌드박스 지원사업 선정, 국비 5억원 (분야: 공동주택 택배)",
+   "field": "공동주택",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "머니투데이방송(MTN)",
+   "source_type": "언론",
+   "url": "https://news.mtn.co.kr/news-detail/2023102013125277734",
+   "location": "기사 본문",
+   "source_date": "2023-10",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e33",
+   "item": "TE-B06",
+   "segment": "1",
+   "method": "볼휠 기반 다단 적재 전방향 자율이송로봇 / 원샷(one-shot) 도킹",
+   "summary": "칼만텍: \"볼휠 기반 전방향 이동 플랫폼 위에 다단 적재 구조를 결합한 자율이동로봇(AMR)\", \"한 번에 최대 8박스, 총 120㎏\", \"정지 정밀도 ±2㎜ 이내로 10초 안에 실패 없이 한 번에 도킹\", ROS2 기반 제어 SW 제공, 여러 공정 스테이션을 돌며 부품 공급·회수. 2021년 설립, 2024-06 삼보모터스그룹 편입 (분야: 제조)",
+   "field": "공장",
+   "figure": "120",
+   "unit": "kg",
+   "evidence_type": "주장",
+   "source_name": "전자신문",
+   "source_type": "언론",
+   "url": "https://m.etnews.com/20260822000024",
+   "location": "기사 본문",
+   "source_date": "2026-08",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e34",
+   "item": "TE-A08",
+   "segment": "2",
+   "method": "자율주행 과수농가 추종형 운반 로봇",
+   "summary": "2024 로보월드 한국로봇산업진흥원 공동홍보관(유망 로봇 IR 특별관) 참가 8개사 중 ㈜쉐어플랫이 \"자율주행 과수농가 추종형 운반 로봇\"을 전시 (분야: 농업)",
+   "field": "농업",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "아이로봇뉴스 2024 로보월드 특집호",
+   "source_type": "전시회",
+   "url": "https://www.irobotnews.com/pdf/image/irobot_241025.pdf",
+   "location": "15쪽 한국로봇산업진흥원 공동홍보관 기사·표",
+   "source_date": "2024-10",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e35",
+   "item": "TE-A15",
+   "segment": "4",
+   "method": "물류 로봇(AMR) / AMR 물류 관제 시스템 / 로봇용 배터리팩",
+   "summary": "엘라인: 로봇용 배터리팩 사업화, \"물류 로봇(AMR) 개발에 성공해 현재 테스트베드를 구축해 수요기업 실증\", 작업 규모·기능을 수요에 맞춰 제작하는 맞춤형 물류 로봇, 관제는 이송 명령 시 가장 가까운 AMR에 명령·경로 지정 (분야: 제조)",
+   "field": "공장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "아이로봇뉴스 2024 로보월드 특집호",
+   "source_type": "전시회",
+   "url": "https://www.irobotnews.com/pdf/image/irobot_241025.pdf",
+   "location": "12쪽 엘라인 소개",
+   "source_date": "2024-10",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e36",
+   "item": "TE-A07",
+   "segment": "2",
+   "method": "자율 로봇 지게차 솔루션(센서 융합 SLAM, 브라운필드)",
+   "summary": "팀로보틱스: 2024년 2월 설립, SLAM 기반 자율주행 로봇 솔루션으로 제조공장·물류센터 물류 작업 자동화, 기존 공장(브라운필드) 겨냥, \"현재 자율 로봇 지게차 솔루션 개발에 집중\" (분야: 제조·물류센터)",
+   "field": "공장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "와우테일",
+   "source_type": "언론",
+   "url": "https://wowtale.net/2024/10/17/231361/",
+   "location": "기사(검색 결과 요약)",
+   "source_date": "2024-10",
+   "lang": "ko",
+   "source_check": "검색 요약",
+   "note": "원문은 403으로 열지 못함. 아이로봇뉴스 15쪽에 \"산업용 모바일 로봇 솔루션\" 전시 표기(원문 확인)"
+  },
+  {
+   "ref": "e37",
+   "item": "TE-B05",
+   "segment": "2",
+   "method": "AMMR (GoCart250 + H2017)",
+   "summary": "건솔루션은 2024 로보월드에서 \"AMMR (GoCart250 + H2017)은 물류 이동 및 운송을 자동화하는 모바일 로봇으로서 제조 환경에서의 자재 이송을 효율적으로 수행\"한다고 소개, MCT·EQUATOR·소재 랙과 Machine Tending System 출품. 본업은 금형·사출·조립가공 자율제조 솔루션 (분야: 제조)",
+   "field": "공장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "아이로봇뉴스 2024 로보월드 특집호",
+   "source_type": "전시회",
+   "url": "https://www.irobotnews.com/pdf/image/irobot_241025.pdf",
+   "location": "20쪽 건솔루션 소개",
+   "source_date": "2024-10",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e38",
+   "item": "TE-A17",
+   "segment": "2",
+   "method": "고하중 물류 로봇 페브(Faev) / 실내외 물류 수송용 자율주행 로봇 플랫폼",
+   "summary": "드라이브텍: 물류용 전동차량·물류 로봇·주행 플랫폼 R&D·제조. 페브(Faev)는 최대 1t 적재·5t 견인, 속도 50km 이하 설정, 3~4시간 충전으로 8시간, 자율주행·유무인 겸용·원격·추종 모드, 관제·모니터링으로 집단 로봇 운영, 로봇 팔 탈부착형 구조 (분야: 건설·항만·공항·냉동창고·농장)",
+   "field": "기타",
+   "figure": "1",
+   "unit": "t(적재)",
+   "evidence_type": "주장",
+   "source_name": "아이로봇뉴스 2024 로보월드 특집호",
+   "source_type": "전시회",
+   "url": "https://www.irobotnews.com/pdf/image/irobot_241025.pdf",
+   "location": "25쪽 드라이브텍 소개(부스 E08-5)",
+   "source_date": "2024-10",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e39",
+   "item": "TE-A08",
+   "segment": "2",
+   "method": "자율주행 전동카트(대차 상판 활용)",
+   "summary": "로보라이프는 교육용·공연 로봇, 모터 드라이브, 산업용·의료 보조 로봇을 공급하며 2024 로보월드에 휠체어 동력 보조 장치와 \"기존 작업 환경에 사용 중인 대차(카트) 상판을 활용한\" 자율주행 전동카트(가반 하중 150kg, 외부 서버 없이 단독 자율주행, 위치 기억·자동 왕복)를 출품 (분야: 공장·일반)",
+   "field": "공장",
+   "figure": "150",
+   "unit": "kg",
+   "evidence_type": "주장",
+   "source_name": "아이로봇뉴스 2024 로보월드 특집호",
+   "source_type": "전시회",
+   "url": "https://www.irobotnews.com/pdf/image/irobot_241025.pdf",
+   "location": "25쪽 로보라이프 소개(부스 E09-4)",
+   "source_date": "2024-10",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e40",
+   "item": "TE-A04",
+   "segment": "2",
+   "method": "AMR(글로보이드 웜감속기 적용 물류로봇)",
+   "summary": "이스턴기어는 로봇·자동차·산업 장비용 맞춤형 기어 감속기 제조 전문기업으로, 2024 로보월드에 고강성 웜기어세트·고정밀 웜감속기와 함께 \"글로보이드 웜감속기를 적용한 물류로봇\" AMR(내부 공간 확보로 소형화, 이동형 로봇 배터리팩 사용)을 출품 (분야: 제조)",
+   "field": "공장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "아이로봇뉴스 2024 로보월드 특집호",
+   "source_type": "전시회",
+   "url": "https://www.irobotnews.com/pdf/image/irobot_241025.pdf",
+   "location": "21쪽 이스턴기어 소개(부스 E10-10)",
+   "source_date": "2024-10",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e41",
+   "item": "TE-B06",
+   "segment": "1",
+   "method": "로봇 물류보관배송 통합자동화시스템(택배보관함 물품보관플랫폼 + 배송로봇)",
+   "summary": "KR20230052426A(출원 2021-10-13, 거절): 택배를 트레이에 실어 보관함에 넣고, 감시제어부가 로봇에 실을 택배를 골라 이재부가 트레이를 로봇 적재함에 싣고, 로봇은 경로대로 이동해 목적지에서 문을 열고 트레이를 들어 기울여 택배를 내린 뒤 빈 적재함으로 플랫폼에 복귀 (분야: 공동주택 택배)",
+   "field": "공동주택",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Google Patents",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/KR20230052426A",
+   "location": "초록·청구항 1",
+   "source_date": "2023-04",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "출원인 (주)필드로"
+  },
+  {
+   "ref": "e42",
+   "item": "TE-B06",
+   "segment": "1",
+   "method": "캐리박스(무인 물류 거점) / 캐리봇 프로 / 캐리봇 스카이",
+   "summary": "필드로의 \"캐리박스\"는 \"물품을 보관하다가 로봇에 자동으로 실어주는 시스템\", \"캐리봇 프로\"는 \"실내외를 오가며 물품을 반복 운반하는 로봇\"(김해 기지 시험운영), \"캐리봇 스카이\"는 승강 장치 카메라로 고층 선반 바코드·QR 인식 재고조사(평택 미군기지 창고 시연). 여수 송도 도서지역 배송 실증 진행 (분야: 군 물류·도서 배송)",
+   "field": "기타",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "산업일보",
+   "source_type": "언론",
+   "url": "https://kidd.co.kr/news/248062",
+   "location": "기사 본문",
+   "source_date": "2026-11",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e43",
+   "item": "TE-B01",
+   "segment": "1",
+   "method": "Fahrerloses Transportfahrzeug mit Verfahrelement",
+   "summary": "DE102019104051A1(A&A Logistik-Equipment, 출원 2019-02-18, 취하): 무인반송차 프레임 밖으로 수평 출몰하는 Verfahrelement의 그리퍼가 Förderhilfsmittel(팔레트·컨테이너·박스)의 손잡이에 걸려 차량 롤러 컨베이어 위로 당겨 싣고, 역순으로 작업장에 내려 놓아 작업장에 능동 부품이 필요 없음 (분야: 공장 라인 공급)",
+   "field": "공장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Google Patents",
+   "source_type": "특허",
+   "url": "https://patents.google.com/patent/DE102019104051A1",
+   "location": "초록·청구항 1·설명",
+   "source_date": "2020-08",
+   "lang": "de",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e44",
+   "item": "TE-A04",
+   "segment": "2",
+   "method": "A&A elephant board / selbstfahrender Pick- und Transportwagen / Routenzugsystem LiftLiner",
+   "summary": "2018-01-29 보도자료: Logivations와 A&A Logistik Equipment(Heidenau, 1992년부터)가 카메라 유도 자율 피킹·운반차(약 500kg, A&A elephant board 기반)를 공동 개발, LogiMAT 2018 공개, W2MO·SAP 등 LVS 연동. \"ca. 40 Fahrzeugen ... je Fahrzeug nur Kosten unter 20.000 €\". A&A는 롤 팔레트, 루트 트레인 LiftLiner, 무인반송 시스템을 독일에서 개발·생산 (분야: 창고·생산)",
+   "field": "창고",
+   "figure": "20000",
+   "unit": "EUR 미만/대(약 40대 기준)",
+   "evidence_type": "주장",
+   "source_name": "Logivations/A&A Pressemitteilung",
+   "source_type": "기업 자료",
+   "url": "https://forms.logivations.com/de/pdf/20180126_Presse_Logivations_A&A.pdf",
+   "location": "보도자료 1~2쪽",
+   "source_date": "2018-01",
+   "lang": "de",
+   "source_check": "원문 확인",
+   "note": ""
+  }
+ ],
+ "prices": [
+  {
+   "ref": "e7",
+   "existing_ev": "",
+   "product": "AGV『エースマン』",
+   "maker": "エース産業株式会社",
+   "seller": "",
+   "what": "본체",
+   "amount": "760000",
+   "currency": "JPY",
+   "per": "1대",
+   "vat": "별도",
+   "moq": "",
+   "config": "본체(설치·주변 공사 별도 문의). 페이지 가격대 표기 50만~100만엔",
+   "price_type": "게시가",
+   "date": "2026-12",
+   "country": "JP"
+  },
+  {
+   "ref": "e24",
+   "existing_ev": "",
+   "product": "AutoFork Lite",
+   "maker": "ハクオウロボティクス",
+   "seller": "",
+   "what": "본체",
+   "amount": "5900000",
+   "currency": "JPY",
+   "per": "1대",
+   "vat": "별도",
+   "moq": "",
+   "config": "자동 반송·수동 조작 전환 기능 포함, 수량 한정",
+   "price_type": "보도",
+   "date": "2025-09",
+   "country": "JP"
+  },
+  {
+   "ref": "e44",
+   "existing_ev": "",
+   "product": "kamerageführter Pick- und Transportwagen (A&A elephant board 기반)",
+   "maker": "A&A Logistik Equipment / Logivations",
+   "seller": "",
+   "what": "본체",
+   "amount": "20000",
+   "currency": "EUR",
+   "per": "1대",
+   "vat": "불명",
+   "moq": "약 40대 운용 기준",
+   "config": "10,000㎡ 피킹 창고 약 40대 운용 시 대당 비용 \"unter 20.000 €\"(미만)",
+   "price_type": "보도",
+   "date": "2018-01",
+   "country": "DE"
+  }
+ ],
+ "handoff_specs": [
+  {
+   "ref": "e9",
+   "existing_ev": "",
+   "product": "HART500",
+   "maker": "ホクショー株式会社",
+   "handoff": "リフトアップ式(専用ベースラック下に潜り込み持ち上げ)",
+   "height_mm": "차체 높이 290 / 리프트 스트로크 65",
+   "precision_mm": "",
+   "max_kg": "500",
+   "max_size": "베이스 랙 W1,100×L1,100",
+   "cycle_s": "",
+   "signal": "床面2次元コード誘導",
+   "safety": "",
+   "note": "2층 공장은 전용 오토리프터로 층간 연결"
+  },
+  {
+   "ref": "e26",
+   "existing_ev": "",
+   "product": "iRAYPLE AMR + 3D센서·코드리더(전시 시연)",
+   "maker": "iRAYPLE / リンクス",
+   "handoff": "コンベヤー上の荷物を識別し、AMRが受け取って搬送",
+   "height_mm": "",
+   "precision_mm": "",
+   "max_kg": "60~3000(시리즈), 핸드리프트형 1500",
+   "max_size": "田の字型パレット対応(핸드리프트형)",
+   "cycle_s": "",
+   "signal": "3Dセンサー・コードリーダーで識別",
+   "safety": "",
+   "note": "전시 시연 내용"
+  },
+  {
+   "ref": "e28",
+   "existing_ev": "",
+   "product": "ペットリフト(小荷物専用昇降機)",
+   "maker": "ワタベ産業",
+   "handoff": "テーブル(カゴ)昇降",
+   "height_mm": "컴팩트 취출 높이 510/550/650/800",
+   "precision_mm": "",
+   "max_kg": "500(스탠다드), 30/50/80(컴팩트)",
+   "max_size": "스탠다드 1,000×1,000×1,200 / 컴팩트 400×400×500~800×800×900",
+   "cycle_s": "",
+   "signal": "",
+   "safety": "",
+   "note": "속도 스탠다드 8m/min, 컴팩트 20~23m/min"
+  },
+  {
+   "ref": "e30",
+   "existing_ev": "",
+   "product": "ROBO Rook",
+   "maker": "中西金属工業(KOLEC)",
+   "handoff": "台車・カゴの下に潜り込み",
+   "height_mm": "180(차체)",
+   "precision_mm": "±10(정지)",
+   "max_kg": "1000",
+   "max_size": "",
+   "cycle_s": "",
+   "signal": "SLAM+磁気テープ・QRコード",
+   "safety": "",
+   "note": ""
+  },
+  {
+   "ref": "e33",
+   "existing_ev": "",
+   "product": "볼휠 기반 다단 적재 전방향 자율이송로봇",
+   "maker": "칼만텍",
+   "handoff": "원샷(one-shot) 도킹",
+   "height_mm": "",
+   "precision_mm": "±2",
+   "max_kg": "120(최대 8박스)",
+   "max_size": "",
+   "cycle_s": "10 이내(도킹)",
+   "signal": "",
+   "safety": "",
+   "note": "여러 공정 스테이션 순회 공급·회수"
+  },
+  {
+   "ref": "e41",
+   "existing_ev": "",
+   "product": "로봇 물류보관배송 통합자동화시스템(특허)",
+   "maker": "(주)필드로",
+   "handoff": "이재부가 선택된 트레이를 로봇 적재함에 적재 / 목적지에서 트레이 승강·경사로 하역",
+   "height_mm": "",
+   "precision_mm": "",
+   "max_kg": "",
+   "max_size": "",
+   "cycle_s": "",
+   "signal": "감시제어부가 경로 데이터 생성·이송 제어",
+   "safety": "",
+   "note": "특허(거절)"
+  },
+  {
+   "ref": "e43",
+   "existing_ev": "",
+   "product": "Fahrerloses Transportfahrzeug (DE102019104051A1)",
+   "maker": "A&A Logistik-Equipment",
+   "handoff": "Verfahrelement(수평 출몰) 그리퍼가 Förderhilfsmittel을 차량 롤러 컨베이어로 당겨 싣기/내리기",
+   "height_mm": "",
+   "precision_mm": "",
+   "max_kg": "",
+   "max_size": "",
+   "cycle_s": "",
+   "signal": "",
+   "safety": "",
+   "note": "작업장은 능동 부품 불필요(passive station)"
+  }
+ ],
+ "chain_cases": [],
+ "domestic_supply": [
+  {
+   "refs": [
+    "e33"
+   ],
+   "product": "볼휠 기반 다단 적재 전방향 AMR",
+   "maker": "칼만텍",
+   "importer": "",
+   "si": "",
+   "service": "",
+   "cert": "",
+   "domestic_sites": "",
+   "note": "국내 제조사. 고중량 이송·무인 지게차 로봇으로 확장 중(기사)"
+  },
+  {
+   "refs": [
+    "e38"
+   ],
+   "product": "고하중 물류 로봇 Faev",
+   "maker": "드라이브텍",
+   "importer": "",
+   "si": "",
+   "service": "",
+   "cert": "",
+   "domestic_sites": "",
+   "note": "국내 제조사, 고객 맞춤형 제작(기사)"
+  },
+  {
+   "refs": [
+    "e42"
+   ],
+   "product": "캐리박스·캐리봇 프로",
+   "maker": "(주)필드로",
+   "importer": "",
+   "si": "",
+   "service": "",
+   "cert": "",
+   "domestic_sites": "김해 기지(시험운영), 평택 미군기지 창고(캐리봇 스카이 시연), 여수 송도(도서 배송 실증)",
+   "note": ""
+  }
+ ],
+ "players": [
+  {
+   "name": "芳賀電機株式会社 (Haga Denki)",
+   "country": "JP",
+   "category": "PC09 피스 피킹·로봇팔 키팅 / PC20 물류·병원 자동화 SI·컨설팅",
+   "product": "塗装用ハンガー掛けシステム＆検査・搬送ロボット(트롤리 컨베이어 동기 워크 걸기)",
+   "url": "http://www.haga.co.jp/index.html",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "도장 라인 전용. 기술상사(エンジニアリング事業)",
+   "evidence_refs": [
+    "e1"
+   ]
+  },
+  {
+   "name": "西川産業株式会社",
+   "country": "JP",
+   "category": "PC20 물류·병원 자동화 SI·컨설팅 / PC02 산업용 AMR·AGV",
+   "product": "PUDU T300·T600 반송 로봇 판매·시공, DOBOT 협동로봇",
+   "url": "http://www.nishikawa-nbc.co.jp/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "Pudu Robotics 일본 판매처(로봇 시스템 판매와 공사)",
+   "evidence_refs": [
+    "e3"
+   ]
+  },
+  {
+   "name": "鈴与商事株式会社 (FAソリューション営業部)",
+   "country": "JP",
+   "category": "PC20 물류·병원 자동화 SI·컨설팅",
+   "product": "AGV·무인 지게차 반송 솔루션(설계~도입·운용 지원), 상위 시스템·자동창고·수직반송기 연동",
+   "url": "https://www.suzuyoshoji.co.jp",
+   "medical_reference": "",
+   "api": "기존 상위 시스템·자동창고·수직반송기와 연동 제안(자료 표현)",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "name": "高丸工業株式会社",
+   "country": "JP",
+   "category": "PC09 피스 피킹·로봇팔 키팅 / PC20 물류·병원 자동화 SI·컨설팅",
+   "product": "핸들링 로봇 시스템(반입출·팔레타이즈), 용접 로봇",
+   "url": "http://www.takamaru.com",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e5"
+   ]
+  },
+  {
+   "name": "高津伝動精機株式会社",
+   "country": "JP",
+   "category": "PC20 물류·병원 자동화 SI·컨설팅 / PC02 산업용 AMR·AGV",
+   "product": "니덱 S-CART(S-CART 100/1000/Mini) 판매",
+   "url": "https://mono.ipros.com/company/detail/2049047/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "제조사는 ニデック(日本電産シンポ)",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "name": "エース産業株式会社",
+   "country": "JP",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "AGV『エースマン』 테이프 주행·견인 500kg",
+   "url": "https://mono.ipros.com/company/detail/2054169/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e7"
+   ]
+  },
+  {
+   "name": "トヨタL＆F静岡株式会社",
+   "country": "JP",
+   "category": "PC23 렌탈·리스·보험 / PC20 물류·병원 자동화 SI·컨설팅",
+   "product": "무인반송차·자동창고·컨베이어 판매·렌탈·리스·수리, 지게차",
+   "url": "http://toyota-lf-shizuoka.jp/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "name": "ホクショー株式会社 (Hokusho)",
+   "country": "JP",
+   "category": "PC02 산업용 AMR·AGV / PC14 컨베이어·트레이 핸들링·버퍼",
+   "product": "수직반송 VTS, 분류 반송, 리프트업 AGV HART500, 클린 수직반송",
+   "url": "https://www.hokusho.co.jp/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e9",
+    "e10"
+   ]
+  },
+  {
+   "name": "因幡電機産業株式会社 産機カンパニー",
+   "country": "JP",
+   "category": "PC20 물류·병원 자동화 SI·컨설팅",
+   "product": "AGV/AMR 유통(SHARP, omron, ヘッズ, ダイヘン, シナノケンシ, 明電舎, iRAYPLE)",
+   "url": "https://www.inaba.co.jp/ourbusiness/industrial/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "name": "株式会社IES",
+   "country": "JP",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "무인반송차 AGVマシン(2~30t)",
+   "url": "https://mono.ipros.com/company/detail/2061425/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "본업 표기: 省エネコンサルタント",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "株式会社シコウ (Shiko)",
+   "country": "JP",
+   "category": "PC02 산업용 AMR·AGV / PC01 배송 로봇(서비스형)",
+   "product": "주문형 AGV(카고 대차·드럼통·롤 반송, 초저상 160mm, 협동로봇 탑재), 병원 배식 로봇",
+   "url": "http://www.shiko.biz/",
+   "medical_reference": "병원 배식 로봇 개발·제조(구체 병원명·운영 여부는 출처에 없음)",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "AiTEN Robotics (日本法人, 名古屋)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "AMR, 무인 지게차(AGF)",
+   "url": "https://www.logi-today.com/880391",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "본사 중국 쑤저우(검색 요약). 일본 제조 거점 2~3년 내 계획(주장)",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "HANGCHA JAPAN株式会社 (杭叉集团 일본 법인)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "스마트 AMR EZGO, AGV 솔루션, 지게차",
+   "url": "https://hangchajp.com/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "일본 사무소 千葉市美浜区, 물류센터 佐倉市",
+   "evidence_refs": [
+    "e15",
+    "e16"
+   ]
+  },
+  {
+   "name": "Hangzhou Lanxin Robotics (杭州蓝芯科技)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "3D 비전 AMR(VMR 시리즈), 자율 포크 트럭, LX-MRDVS",
+   "url": "http://www.lanxinrobotics.com",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "일본 자회사(나고야) 있다는 검색 요약 있음, 미확인",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "name": "Phoxter (フォクスター)",
+   "country": "JP",
+   "category": "PC02 산업용 AMR·AGV / PC11 소형 AS/RS·VLM / PC17 WCS·WES·플릿 관리·연동 미들웨어",
+   "product": "AMR StellaDrive, 3D 팔레트 셔틀, StellaController 2.0",
+   "url": "https://www.logi-today.com/876888",
+   "medical_reference": "",
+   "api": "온프레미스/클라우드 선택(주장)",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "TOYOROBO",
+   "country": "JP",
+   "category": "PC20 물류·병원 자동화 SI·컨설팅 / PC17 WCS·WES·플릿 관리·연동 미들웨어 / PC28 토트·랙 이송 로봇(ACR·GTP)",
+   "product": "ACR·APR·4-way 팔레트 셔틀·i-BOX 도입·통합, WMS/WCS/WES",
+   "url": "https://prtimes.jp/main/html/rd/p/000000020.000154457.html",
+   "medical_reference": "",
+   "api": "WMS/WCS/WES 자체 개발(주장)",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "name": "ZS ROBOTICS (智世机器人)",
+   "country": "CN",
+   "category": "PC11 소형 AS/RS·VLM",
+   "product": "팔레트 4방향 셔틀(ZS-H125), 싱글 팔레트 수직반송기",
+   "url": "https://www.lnews.jp/2026/09/s0917704.html",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "일본 내 예비 부품 창고·서비스 체제(기사)",
+   "evidence_refs": [
+    "e21"
+   ]
+  },
+  {
+   "name": "オムニヨシダ株式会社",
+   "country": "JP",
+   "category": "PC14 컨베이어·트레이 핸들링·버퍼",
+   "product": "수직반송기",
+   "url": "https://www.omni-yoshida.co.jp/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "홈페이지 503. 제품 세부 미확인",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "name": "株式会社ナ・デックス (NADEX)",
+   "country": "JP",
+   "category": "PC03 AMR 상부 모듈·인계 장치 / PC20 물류·병원 자동화 SI·컨설팅",
+   "product": "AGV 선정·상부 모듈 설계 제조·가시화 시스템·WMS 연동",
+   "url": "https://www.ipros.com/en/company/detail/2008872/",
+   "medical_reference": "",
+   "api": "WMS 등 상위 시스템 연동 지원(주장)",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "name": "ハクオウロボティクス (Hakuou Robotics)",
+   "country": "JP",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "자동 지게차 AutoFork / AutoFork Lite",
+   "url": "https://www.logi-today.com/841950",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "三菱ロジスネクスト와 차체 공급·판매 제휴(검색 요약, 미확인)",
+   "evidence_refs": [
+    "e24"
+   ]
+  },
+  {
+   "name": "株式会社メイキコウ (MEIKIKOU)",
+   "country": "JP",
+   "category": "PC14 컨베이어·트레이 핸들링·버퍼 / PC09 피스 피킹·로봇팔 키팅",
+   "product": "시저리프트, 컨베이어, 로봇 핸들링, 트라큘레이터",
+   "url": "https://www.ipros.com/product/detail/2000684862",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "name": "株式会社リンクス (LINX)",
+   "country": "JP",
+   "category": "PC02 산업용 AMR·AGV / PC13 식별(바코드·RFID·비전·중량) / PC28 토트·랙 이송 로봇(ACR·GTP)",
+   "product": "iRAYPLE AMR·CTR 판매, 산업용 코드리더, 3D 센서",
+   "url": "https://www.logi-today.com/995909",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "name": "株式会社ロジスネクスト (LOGISNEXT, 구 三菱ロジスネクスト)",
+   "country": "JP",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "무인반송차량(プラッターオート), 지게차",
+   "url": "https://www.logisnext.com/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "홈페이지 인스타그램 핸들 mitsubishi.logisnext. 모회사 관계는 페이지에 없음",
+   "evidence_refs": [
+    "e27"
+   ]
+  },
+  {
+   "name": "ワタベ産業株式会社",
+   "country": "JP",
+   "category": "PC14 컨베이어·트레이 핸들링·버퍼",
+   "product": "소하물 전용 승강기 펫리프트, 간이 리프트, 화물 엘리베이터, 자동 반송 장치",
+   "url": "https://www.watabesangyou.co.jp/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "타사 설비 리뉴얼 보수도 함",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "name": "不二輸送機工業株式会社",
+   "country": "JP",
+   "category": "PC14 컨베이어·트레이 핸들링·버퍼",
+   "product": "유궤도 대차/트래버서, 수직반송기",
+   "url": "https://www.fujiyusoki.com/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e29",
+    "e22"
+   ]
+  },
+  {
+   "name": "中西金属工業株式会社 (NKC, KOLEC)",
+   "country": "JP",
+   "category": "PC02 산업용 AMR·AGV / PC14 컨베이어·트레이 핸들링·버퍼",
+   "product": "ROBO Rook 저상 AGV, ROBO Fork, ROBO Pullca, ROBO Carry Rack, 컨베이어 시스템",
+   "url": "https://www.nkc-j.co.jp/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "name": "株式会社ケンコントロールズ (KENCONTROLS)",
+   "country": "JP",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "球駆動 AGV, shifty, らくだ, 자동 충전 장치, 커스텀 무인차",
+   "url": "http://www.kencontrols.co.jp",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "name": "㈜디하이브",
+   "country": "KR",
+   "category": "PC01 배송 로봇(서비스형)",
+   "product": "지능형 자율주행 로봇(택배 세대 앞 배송·방범)",
+   "url": "https://news.mtn.co.kr/news-detail/2023102013125277734",
+   "medical_reference": "",
+   "api": "",
+   "korea": "국내 기업",
+   "note": "",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "칼만텍 (Kalmantec)",
+   "country": "KR",
+   "category": "PC02 산업용 AMR·AGV / PC03 AMR 상부 모듈·인계 장치",
+   "product": "볼휠 다단 적재 전방향 AMR, ROS2 제어 SW",
+   "url": "https://m.etnews.com/20260822000024",
+   "medical_reference": "",
+   "api": "ROS2 기반 제어 소프트웨어",
+   "korea": "국내 제조(삼보모터스그룹)",
+   "note": "",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "㈜쉐어플랫 (Share Plat)",
+   "country": "KR",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "자율주행 과수농가 추종형 운반 로봇",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "korea": "국내 기업",
+   "note": "",
+   "evidence_refs": [
+    "e34"
+   ]
+  },
+  {
+   "name": "주식회사 엘라인 (L-line Co., Ltd)",
+   "country": "KR",
+   "category": "PC02 산업용 AMR·AGV / PC17 WCS·WES·플릿 관리·연동 미들웨어",
+   "product": "맞춤형 AMR, AMR 관제, 로봇용 배터리팩",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "korea": "국내 기업(2014 설립)",
+   "note": "",
+   "evidence_refs": [
+    "e35"
+   ]
+  },
+  {
+   "name": "㈜팀로보틱스 (TIM Robotics)",
+   "country": "KR",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "자율 로봇 지게차 솔루션",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "korea": "국내 기업",
+   "note": "",
+   "evidence_refs": [
+    "e36"
+   ]
+  },
+  {
+   "name": "건솔루션",
+   "country": "KR",
+   "category": "PC20 물류·병원 자동화 SI·컨설팅 / PC09 피스 피킹·로봇팔 키팅",
+   "product": "AMMR(GoCart250 + H2017) 자재 이송, Machine Tending System",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "korea": "국내 기업",
+   "note": "",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "name": "드라이브텍 주식회사 (DRIVETECH)",
+   "country": "KR",
+   "category": "PC02 산업용 AMR·AGV / PC17 WCS·WES·플릿 관리·연동 미들웨어",
+   "product": "고하중 물류 로봇 Faev, 자율주행 로봇 플랫폼, 관제",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "korea": "국내 제조(부천)",
+   "note": "",
+   "evidence_refs": [
+    "e38"
+   ]
+  },
+  {
+   "name": "㈜로보라이프 (ROBOLIFE)",
+   "country": "KR",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "자율주행 전동카트(150kg), 휠체어 동력 보조 장치",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "korea": "국내 기업(부천)",
+   "note": "",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "name": "㈜이스턴기어 (EasternGear)",
+   "country": "KR",
+   "category": "PC02 산업용 AMR·AGV / PC21 기구·제어 설계·시제품 제작·제조 매칭",
+   "product": "글로보이드 웜감속기, 물류로봇 AMR",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "korea": "국내 제조",
+   "note": "",
+   "evidence_refs": [
+    "e40"
+   ]
+  },
+  {
+   "name": "(주)필드로 (Fieldro)",
+   "country": "KR",
+   "category": "PC01 배송 로봇(서비스형) / PC03 AMR 상부 모듈·인계 장치 / PC11 소형 AS/RS·VLM",
+   "product": "캐리박스(보관→로봇 자동 적재), 캐리봇 프로, 캐리봇 스카이",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "korea": "국내 기업",
+   "note": "",
+   "evidence_refs": [
+    "e41",
+    "e42"
+   ]
+  },
+  {
+   "name": "A&A Logistik-Equipment GmbH & Co. KG",
+   "country": "DE",
+   "category": "PC02 산업용 AMR·AGV / PC15 트레이·토트·수납 가구·패스박스",
+   "product": "무인반송 시스템, 루트 트레인 LiftLiner, 롤 팔레트, elephant board",
+   "url": "https://www.a-und-a.com",
+   "medical_reference": "",
+   "api": "W2MO 플랫폼·SAP 등 LVS 연동(2018 보도자료)",
+   "korea": "",
+   "note": "특허 권리자가 K. Hartwall GmbH로 변경 기록(2024)",
+   "evidence_refs": [
+    "e43",
+    "e44"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "TE-A07",
+   "where": "공장(고객명 미기재, 일본)",
+   "what": "구형 무인 지게차 공장 내 반송을 자율형 AGV 시스템으로 대규모 교체 제안 사례",
+   "period": "불명",
+   "status": "불명",
+   "detail": "상위 시스템·자동창고·수직반송기와 연동하도록 설계한다는 제안 예시. 대수·현장명 없음",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "item": "TE-A07",
+   "where": "CHAOYANG Tire(중국, 공장)",
+   "what": "Hangcha AGV",
+   "period": "불명",
+   "status": "불명",
+   "detail": "AGV 11대가 유인 운반기 20대를 대체(제조사 주장)",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "item": "TE-A07",
+   "where": "BMW Brilliance(중국, 자동차 공장)",
+   "what": "Hangcha 첫 AGV 시스템",
+   "period": "불명",
+   "status": "불명",
+   "detail": "제조사 사례 소개",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "item": "TE-D01",
+   "where": "일본 내 10건 이상 프로젝트(자동차·일용품·식품·슈퍼마켓, 혼슈·규슈)",
+   "what": "4방향 팔레트 셔틀 52대, 수직반송기 24대 등 약 80대",
+   "period": "~2026-09",
+   "status": "운영 중",
+   "detail": "지원 창고 면적 7,565㎡ 이상(기사, PR 표기)",
+   "evidence_refs": [
+    "e21"
+   ]
+  },
+  {
+   "item": "TE-A17",
+   "where": "수원시 광교 아파트 단지(한국, 공동주택)",
+   "what": "자율주행 로봇 택배 세대 앞 배송·방범 순찰 실증",
+   "period": "2023-11~2025-06(계획)",
+   "status": "불명",
+   "detail": "스마트도시 규제샌드박스, 국비 5억원. 로봇 사양·결과는 기사에 없음",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "item": "TE-B06",
+   "where": "공군 김해 기지(한국, 군 물류)",
+   "what": "캐리봇 프로 실내외 반복 운반",
+   "period": "2026",
+   "status": "불명",
+   "detail": "시험운영(기사)",
+   "evidence_refs": [
+    "e42"
+   ]
+  }
+ ],
+ "tech_cards": [],
+ "not_found": [
+  {
+   "item": "G17-022 Dopro Material Handling Equipment",
+   "queries": [
+    "Dopro Material Handling Equipment",
+    "Dopro forklift stacker manufacturer China"
+   ],
+   "note": "회사 정보 없음"
+  },
+  {
+   "item": "G17-028 Tongtianxiao Japan",
+   "queries": [
+    "通天晓 Tongtianxiao 物流 机器人 日本",
+    "Tongtianxiao robot company",
+    "通天晓 WMS 仓储 软件 杭州"
+   ],
+   "note": "通天晓WMS 언급 글만 있음, 동일사 확인 불가"
+  },
+  {
+   "item": "G17-036 ムーブリスタ",
+   "queries": [
+    "ムーブリスタ 物流 製品",
+    "ムーブリスタ株式会社 AMR ロボット",
+    "\"ムーブリスタ\""
+   ],
+   "note": ""
+  },
+  {
+   "item": "G17-040 日本マイブルロボットテクノロジー",
+   "queries": [
+    "日本マイブルロボットテクノロジー",
+    "マイブル ロボット 日本法人 物流 搬送",
+    "\"マイブルロボット\""
+   ],
+   "note": ""
+  },
+  {
+   "item": "G17-031 キトー LTT2026 출전 내용",
+   "queries": [
+    "キトー 自動倉庫 搬送 ロジテックトーキョー 2026",
+    "キトー 国際物流総合展 2026 出展"
+   ],
+   "note": "홈페이지로 호이스트 메이커만 확인"
+  }
+ ],
+ "collection_notes": [
+  "G17-057 이스턴기어: 입력 부스번호 E12-2, 아이로봇뉴스 PDF 21쪽 본문·30쪽 목록은 E10-10.",
+  "G17-048 스튜디오3S코리아: 입력 url(아시아경제 영문)은 삼성창원병원 스마트 로봇 물류 시스템을 소개하나 공급사 이름이 없음. 한국어 기사나 병원 발표에서 공급사·모델 확인 필요.",
+  "G17-019 日立インダストリアルプロダクツ의 Racrew(500/750kg, W916×D990×H380mm, 고정 마커 추적, 24시간 가동 리튬이온)는 known_players의 Hitachi 항목과 합칠 때 사양으로 쓸 수 있음(https://www.ipros.com/product/detail/2000502453/).",
+  "이프로스 無人搬送車 분류 페이지에는 입력에 없는 회사도 있음: ヘッズ, 愛知機械テクノシステム(CarryBee), 東京機械製作所/KKS, モノリクス, JUKI, センコー商事(キャリ太郎), オカムラ, Haloworld/カンテック.",
+  "ハクオウロボティクス: 三菱ロジスネクスト와 차체 공급 제휴, AutoForkリーチ 목표가 1490만엔(세별), 小野包装 도입은 검색 요약으로만 봄(logi-today 796445, 995061, 953176) — 원문 확인 필요.",
+  "ロジスネクスト: プラッターオートHタイプ 제품 페이지(/platterauto_h/)는 404. 무인반송차량 카탈로그(/lnjp/products/catalog/#07) 내용 미확인.",
+  "オムニヨシダ 홈페이지가 503(두 번 시도)이라 제품 세부를 못 봄.",
+  "사이트 내부 검색 1회: 이프로스 영문 분류 페이지(Transport Robot Solutions)에서 ナ・デックス 제품 찾기."
+ ],
+ "scope": [
+  {
+   "gid": "G17-001",
+   "name": "芳賀電機株式会社",
+   "verdict": "범위 안",
+   "what": "트롤리 컨베이어에 동기해 도장 워크를 행거에 거는 로봇(塗装用ハンガー掛けシステム＆検査・搬送ロボット)을 파는 기술상사",
+   "segment": "기타",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://mono.ipros.com/company/detail/2056286/",
+   "evidence_refs": [
+    "e1"
+   ],
+   "note": "로봇팔↔컨베이어 인계에 해당하는 도장 라인 전용 설비. AGV·AMR 제품은 확인 안 됨. 합칠 때 범위 재검토 여지"
+  },
+  {
+   "gid": "G17-002",
+   "name": "藤川伝導機株式会社",
+   "verdict": "부품·소재",
+   "what": "FA 기기·동력 전동 부품 종합상사. 반송 로봇 차축·탑재 장치용 브러시리스 모터(BLV/BLH) 제안",
+   "segment": "기타",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://pr.mono.ipros.com/en/f-d/product/detail/2001509662/",
+   "evidence_refs": [
+    "e2"
+   ],
+   "note": "기업 페이지(https://mono.ipros.com/company/detail/383392/)에는 コンベア・テーブルリフター・キャスター・運搬車 취급 표기도 있음"
+  },
+  {
+   "gid": "G17-003",
+   "name": "西川産業株式会社",
+   "verdict": "범위 안",
+   "what": "Pudu 반송 로봇 PUDU T300·T600과 DOBOT 협동로봇을 판매·시공하는 상사",
+   "segment": "2",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://mono.ipros.com/company/detail/2107531/",
+   "evidence_refs": [
+    "e3"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G17-004",
+   "name": "鈴与商事株式会社",
+   "verdict": "범위 안",
+   "what": "AGV(협동로봇 탑재·이재기 탑재)·무인 지게차·컨베이어를 선정·설계·도입하는 자동 반송 솔루션 상사",
+   "segment": "2",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://suzuyoshoji.co.jp/uploads/business_service/agvsolution.pdf",
+   "evidence_refs": [
+    "e4"
+   ],
+   "note": "이프로스 기업 페이지(https://mono.ipros.com/company/detail/2083937/)에는 에너지·OA 위주로 반송 로봇 제품 없음"
+  },
+  {
+   "gid": "G17-005",
+   "name": "高丸工業株式会社",
+   "verdict": "범위 안",
+   "what": "산업용 로봇 SI: 공작기계 부품 반입출·정렬·적재·팔레타이즈 핸들링 로봇 시스템",
+   "segment": "기타",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://pr.mono.ipros.com/takamaru/product/detail/2000518122/",
+   "evidence_refs": [
+    "e5"
+   ],
+   "note": "고정식 로봇팔 핸들링. 이동 반송 제품은 확인 안 됨. 기업 페이지 제품은 WELDEMOTO 원격 용접 위주"
+  },
+  {
+   "gid": "G17-006",
+   "name": "高津伝動精機株式会社",
+   "verdict": "범위 안",
+   "what": "니덱(구 日本電産シンポ) 가이드리스 AGV S-CART 시리즈를 판매하는 산업설비 전문상사",
+   "segment": "2",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://www.ipros.com/product/detail/2000328188/",
+   "evidence_refs": [
+    "e6"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G17-007",
+   "name": "エース産業株式会社 本社工場",
+   "verdict": "범위 안",
+   "what": "테이프 주행 견인형 AGV エースマン(견인 500kg)을 만드는 회사",
+   "segment": "2",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://www.ipros.com/product/detail/2000274354/",
+   "evidence_refs": [
+    "e7"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G17-008",
+   "name": "スマートホールディングス株式会社",
+   "verdict": "범위 밖",
+   "what": "스마트스케이프 등 그룹사: 정보통신 기술 연구개발·CAD/CG 데이터·자동차 제어계 개발 지원. 이프로스 게재 제품은 AI 통합·SS4M 등",
+   "segment": "기타",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://mono.ipros.com/company/detail/2098082/",
+   "evidence_refs": [],
+   "note": "이프로스 분류(コンテナ/自動搬送ロボット/無人搬送車)와 달리 기업 페이지에 반송 기기 없음"
+  },
+  {
+   "gid": "G17-009",
+   "name": "トヨタL＆F静岡株式会社",
+   "verdict": "범위 안",
+   "what": "지게차와 무인반송차·자동창고·컨베이어를 판매·렌탈·리스·수리하는 판매사",
+   "segment": "2",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://mono.ipros.com/company/detail/2001306/",
+   "evidence_refs": [
+    "e8"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G17-010",
+   "name": "ホクショー株式会社",
+   "verdict": "범위 안",
+   "what": "수직반송기·분류 반송기·리프트업식 AGV(HART500) 전업 메이커(설계·제조·판매·설치·보수)",
+   "segment": "2",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://www.ipros.com/product/detail/2000512189/",
+   "evidence_refs": [
+    "e9",
+    "e10"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G17-035",
+   "name": "ホクショー",
+   "verdict": "범위 안",
+   "what": "수직반송기·분류 반송기·리프트업식 AGV(HART500) 전업 메이커",
+   "segment": "2",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://www.hokusho.co.jp/",
+   "evidence_refs": [
+    "e9",
+    "e10"
+   ],
+   "note": "G17-010과 같은 회사(LTT2026 부스 E7-ZB11)"
+  },
+  {
+   "gid": "G17-011",
+   "name": "京栄ニチユ株式会社",
+   "verdict": "확인 불가",
+   "what": "\"総合物流機器の販売並びにメンテナンス\". 게재 제품은 배터리 지게차(ウォーキーAC, Transer) — 무인반송차 취급은 출처에서 확인 못 함",
+   "segment": "불명",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://mono.ipros.com/company/detail/2084504/",
+   "evidence_refs": [],
+   "note": "홈페이지(http://www.kyoei-ni.co.jp/)는 회사명만 읽힘"
+  },
+  {
+   "gid": "G17-012",
+   "name": "因幡電機産業株式会社 産機カンパニー",
+   "verdict": "범위 안",
+   "what": "SHARP·omron·ヘッズ·ダイヘン·シナノケンシ·明電舎·iRAYPLE의 AGV·AMR을 취급하는 기술상사",
+   "segment": "2",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://mono.ipros.com/company/detail/274272/",
+   "evidence_refs": [
+    "e11"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G17-013",
+   "name": "日邦興産株式会社",
+   "verdict": "확인 불가",
+   "what": "오더메이드 기계 제작사. 사업 내용에 \"搬送ロボットシステム\"·\"自動ローダ装置\", 카탈로그명 \"ロボット搬送システム【省人化・自動化】\"이 있으나 내용 확인 못 함",
+   "segment": "불명",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://mono.ipros.com/company/detail/2108276/",
+   "evidence_refs": [],
+   "note": "홈페이지 robot 페이지(http://www.nippoindustry.com/robot/index.html)는 로봇 실링 시스템만 설명"
+  },
+  {
+   "gid": "G17-014",
+   "name": "株式会社IES 本社",
+   "verdict": "범위 안",
+   "what": "2~30t 하중을 자동 이동하는 자율 제어 무인반송차 AGV 머신을 파는 회사(본업은 에너지 절감 컨설팅)",
+   "segment": "2",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://www.ipros.com/product/detail/2000708013/",
+   "evidence_refs": [
+    "e12"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G17-015",
+   "name": "株式会社カナデン 本社",
+   "verdict": "이미 있음(다른 이름)",
+   "what": "전자·FA·중전 기기 상사. 이프로스에 계단 승강 반송 로봇 CT50, 협동로봇 FAIRINO FR 게재",
+   "segment": "기타",
+   "country": "JP",
+   "known_as": "カナデン(Kanaden)",
+   "url": "https://mono.ipros.com/company/detail/2090916/",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G17-016",
+   "name": "株式会社サム・コーポレーション",
+   "verdict": "확인 불가",
+   "what": "이프로스 사업 내용에 \"■搬送用ロボット、各種車両及び機械部品、設備部品\" 취급 표기만 있고 브랜드·제품명 없음. 홈페이지는 수출입 상사(필터·퍼지제 등)",
+   "segment": "불명",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://mono.ipros.com/company/detail/2088235/",
+   "evidence_refs": [],
+   "note": "홈페이지 http://www.sam-yokohama.com/ 에 반송 로봇 없음"
+  },
+  {
+   "gid": "G17-017",
+   "name": "株式会社シコウ 本社",
+   "verdict": "범위 안",
+   "what": "공장 부품 반송 AGV와 병원 배식 로봇을 개발·제조하는 AGV 메이커(협동로봇 탑재형·초저상형 등)",
+   "segment": "2",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://mono.ipros.com/company/detail/2078314/",
+   "evidence_refs": [
+    "e13"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G17-018",
+   "name": "株式会社ソリッド・ソリューションズ",
+   "verdict": "확인 불가",
+   "what": "우주항공·방위 기기 수입 전문상사. 이프로스 제품 \"多目的UGV\"(용도: 부상자 운반·중량물 운반) — 자율 주행 여부·물품 반송 기능 확인 못 함",
+   "segment": "불명",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://www.ipros.com/product/detail/2001436654/",
+   "evidence_refs": [],
+   "note": "기업 페이지 https://mono.ipros.com/company/detail/2032443/"
+  },
+  {
+   "gid": "G17-019",
+   "name": "株式会社日立インダストリアルプロダクツ",
+   "verdict": "이미 있음(다른 이름)",
+   "what": "소형 저상식 무인반송차 Racrew(전용 선반 밑으로 들어가 선반을 작업자에게 반송, 500/750kg, H380mm, 고정 마커 추적)",
+   "segment": "2",
+   "country": "JP",
+   "known_as": "Hitachi(日立製作所) 물류 솔루션 / 히타치(Hitachi)",
+   "url": "https://www.ipros.com/product/detail/2000502453/",
+   "evidence_refs": [],
+   "note": "日立グループ 회사. 일본산업차량협회 AGV 정회원 목록에도 있음"
+  },
+  {
+   "gid": "G17-020",
+   "name": "株式会社木田鉄工所",
+   "verdict": "범위 밖",
+   "what": "인쇄 공장 생력화 장치(원지 반전·종이 정렬·지분 제거 일관 시스템, 고적재 종이 정렬 장치), 검사 장치, 가습기",
+   "segment": "기타",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://mono.ipros.com/company/detail/2054659/",
+   "evidence_refs": [],
+   "note": "이프로스 분류 昇降・搬送システム/無人搬送車와 달리 기업 페이지(2016 갱신)에 AGV 없음"
+  },
+  {
+   "gid": "G17-021",
+   "name": "Aiten Japan smart robot",
+   "verdict": "범위 안",
+   "what": "중국 물류 로봇 메이커 AiTEN Robotics의 일본 법인(나고야): AMR·무인 지게차(AGF)",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.logi-today.com/880391",
+   "evidence_refs": [
+    "e14"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G17-022",
+   "name": "Dopro Material Handling Equipment",
+   "verdict": "확인 불가",
+   "what": "출처에서 회사 정보를 찾지 못함",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://www.logis-tech-tokyo.gr.jp/ltt/img/etc/LTT2026_map.pdf",
+   "evidence_refs": [],
+   "note": "검색어 \"Dopro Material Handling Equipment\", \"Dopro forklift stacker manufacturer China\" 결과 없음"
+  },
+  {
+   "gid": "G17-023",
+   "name": "HANGCHA JAPAN",
+   "verdict": "범위 안",
+   "what": "항차(杭叉) 일본 법인: 지게차·스태커와 AMR EZGO(2,000kg)·AGV 솔루션 판매",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://hangchajp.com/product/AGV/",
+   "evidence_refs": [
+    "e15",
+    "e16"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G17-024",
+   "name": "Hangzhou Lanxin Robotics",
+   "verdict": "범위 안",
+   "what": "3D 비전 기반 AMR·자율 포크 트럭 메이커(蓝芯科技)",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.mhi.org/members/118718",
+   "evidence_refs": [
+    "e17"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G17-025",
+   "name": "Multiway Robotics Japan",
+   "verdict": "이미 있음(다른 이름)",
+   "what": "다방향 주행 무인 지게차 메이커 勱微機器人科技(Multiway Robotics)의 일본 법인",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "Multiway Robotics Korea Co., Ltd.",
+   "url": "https://36kr.jp/502580/",
+   "evidence_refs": [
+    "e18"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G17-026",
+   "name": "Phoxter",
+   "verdict": "범위 안",
+   "what": "자사 AMR StellaDrive와 6방향 3D 팔레트 셔틀, 로우코드 WCS를 개발·도입하는 회사",
+   "segment": "2",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://www.logi-today.com/876888",
+   "evidence_refs": [
+    "e19"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G17-027",
+   "name": "TOYOROBO",
+   "verdict": "범위 안",
+   "what": "여러 메이커 물류 로봇(ACR·APR·팔레트 셔틀·i-BOX) 도입·통합과 WMS/WCS/WES 개발 회사",
+   "segment": "4",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://prtimes.jp/main/html/rd/p/000000020.000154457.html",
+   "evidence_refs": [
+    "e20"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G17-028",
+   "name": "Tongtianxiao Japan",
+   "verdict": "확인 불가",
+   "what": "출처에서 회사 정보를 확인하지 못함",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://www.logis-tech-tokyo.gr.jp/ltt/img/etc/LTT2026_map.pdf",
+   "evidence_refs": [],
+   "note": "\"通天晓WMS\"를 소개하는 중국 WMS 비교 글(검색 요약)이 있으나 이 출품사와 같은 회사인지 확인 못 함. 검색어: \"通天晓 Tongtianxiao 物流 机器人 日本\", \"Tongtianxiao robot company\", \"通天晓 WMS 仓储 软件 杭州\""
+  },
+  {
+   "gid": "G17-029",
+   "name": "ZS ROBOTICS",
+   "verdict": "범위 안",
+   "what": "팔레트 자동창고(AS/RS)용 4방향 셔틀·수직반송기 제조·판매",
+   "segment": "4",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.lnews.jp/2026/09/s0917704.html",
+   "evidence_refs": [
+    "e21"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G17-030",
+   "name": "オムニヨシダ",
+   "verdict": "범위 안",
+   "what": "수직반송기 메이커(협회 \"垂直搬送機\" 정회원)",
+   "segment": "1",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://www.jimh.or.jp/custom_post/custom06/",
+   "evidence_refs": [
+    "e22"
+   ],
+   "note": "홈페이지 https://www.omni-yoshida.co.jp/ 는 503으로 열지 못함"
+  },
+  {
+   "gid": "G17-041",
+   "name": "オムニヨシダ株式会社",
+   "verdict": "범위 안",
+   "what": "수직반송기 메이커(협회 \"垂直搬送機\" 정회원)",
+   "segment": "1",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://www.jimh.or.jp/custom_post/custom06/",
+   "evidence_refs": [
+    "e22"
+   ],
+   "note": "G17-030과 같은 회사. 홈페이지 503"
+  },
+  {
+   "gid": "G17-031",
+   "name": "キトー",
+   "verdict": "범위 밖",
+   "what": "1932년 창업 호이스트 메이커: 전기·수동 체인블록, 로프 호이스트, 크레인·주변기기, 줄걸이",
+   "segment": "기타",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://www.kito.co.jp/",
+   "evidence_refs": [],
+   "note": "홈페이지에 자동창고·AGV·로봇 제품 없음. LTT2026 출전 내용은 못 찾음"
+  },
+  {
+   "gid": "G17-032",
+   "name": "ギークプラス",
+   "verdict": "이미 있음(다른 이름)",
+   "what": "물류 로봇 메이커 Geek+의 일본 표기",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "Geek+",
+   "url": "https://www.logis-tech-tokyo.gr.jp/ltt/img/etc/LTT2026_map.pdf",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G17-033",
+   "name": "ナ・デックス",
+   "verdict": "범위 안",
+   "what": "약 70개 AGV 메이커 중에서 반송 로봇을 제안하고 AGV 상부 모듈(승강·컨베이어·연결 금구)을 설계·제조, WMS 연동",
+   "segment": "3",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://www.ipros.com/en/product/detail/2000837022/",
+   "evidence_refs": [
+    "e23"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G17-034",
+   "name": "ハクオウロボティクス",
+   "verdict": "범위 안",
+   "what": "워키형 자동 지게차 AutoFork(Lite 590만엔 세별)를 만드는 회사",
+   "segment": "2",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://www.logi-today.com/841950",
+   "evidence_refs": [
+    "e24"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G17-036",
+   "name": "ムーブリスタ",
+   "verdict": "확인 불가",
+   "what": "출처에서 회사 정보를 찾지 못함",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://www.logis-tech-tokyo.gr.jp/ltt/img/etc/LTT2026_map.pdf",
+   "evidence_refs": [],
+   "note": "검색어 \"ムーブリスタ 物流 製品\", \"ムーブリスタ株式会社 AMR ロボット\", \"\\\"ムーブリスタ\\\"\" 결과 없음"
+  },
+  {
+   "gid": "G17-037",
+   "name": "メイキコウ",
+   "verdict": "범위 안",
+   "what": "시저리프트·컨베이어 시스템·로봇 핸들링(자동 하역·팔레타이즈)·트럭 하역 장치 메이커",
+   "segment": "1",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://www.ipros.com/product/detail/2000684862",
+   "evidence_refs": [
+    "e25"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G17-038",
+   "name": "リンクス",
+   "verdict": "범위 안",
+   "what": "iRAYPLE AMR(60~3000kg)·CTR·코드리더·3D 센서를 파는 회사. 컨베이어 위 짐 식별→AMR 수취 반송 시연",
+   "segment": "1",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://www.logi-today.com/995909",
+   "evidence_refs": [
+    "e26"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G17-039",
+   "name": "ロジスネクスト",
+   "verdict": "범위 안",
+   "what": "지게차 메이커로 무인반송차량(레이저 유도 プラッターオート 등)도 만드는 총합 물류기기 메이커",
+   "segment": "2",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://solutions.logisnext.com/lnjp/",
+   "evidence_refs": [
+    "e27"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G17-046",
+   "name": "株式会社ロジスネクスト",
+   "verdict": "범위 안",
+   "what": "지게차 메이커로 무인반송차량(레이저 유도 プラッターオート 등)도 만드는 총합 물류기기 메이커(협회 AGV·AMR 정회원)",
+   "segment": "2",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://solutions.logisnext.com/lnjp/",
+   "evidence_refs": [
+    "e27"
+   ],
+   "note": "G17-039와 같은 회사"
+  },
+  {
+   "gid": "G17-040",
+   "name": "日本マイブルロボットテクノロジー",
+   "verdict": "확인 불가",
+   "what": "출처에서 회사 정보를 찾지 못함",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://www.logis-tech-tokyo.gr.jp/ltt/img/etc/LTT2026_map.pdf",
+   "evidence_refs": [],
+   "note": "검색어 \"日本マイブルロボットテクノロジー\", \"マイブル ロボット 日本法人 物流 搬送\", \"\\\"マイブルロボット\\\"\" 결과 없음"
+  },
+  {
+   "gid": "G17-042",
+   "name": "ワタベ産業株式会社",
+   "verdict": "범위 안",
+   "what": "소하물 전용 승강기(덤웨이터)·간이 리프트·화물 엘리베이터·자동 반송 장치 메이커",
+   "segment": "1",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://www.watabesangyou.co.jp/product/lifpet.html",
+   "evidence_refs": [
+    "e28"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G17-043",
+   "name": "不二輸送機工業株式会社",
+   "verdict": "범위 안",
+   "what": "유궤도 대차·트래버서·수직반송기를 만드는 총합 머티리얼 핸들링 메이커",
+   "segment": "2",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://www.fujiyusoki.com/",
+   "evidence_refs": [
+    "e29",
+    "e22"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G17-044",
+   "name": "中西金属工業株式会社",
+   "verdict": "범위 안",
+   "what": "베어링·컨베이어 메이커로 KOLEC 브랜드 저상 AGV·무인 지게차·무인 견인차·랙 시스템을 만듦",
+   "segment": "2",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://nkc-conveyor.com/product/",
+   "evidence_refs": [
+    "e30"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G17-045",
+   "name": "株式会社ケンコントロールズ",
+   "verdict": "범위 안",
+   "what": "구동 볼식·전방향 AGV, 저가 무인차 らくだ(100~300kg), 자동 충전 장치, 자동 이재기 부착 등 커스텀 무인차 메이커",
+   "segment": "2",
+   "country": "JP",
+   "known_as": "",
+   "url": "http://www.kencontrols.co.jp",
+   "evidence_refs": [
+    "e31"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G17-047",
+   "name": "디하이브",
+   "verdict": "범위 안",
+   "what": "아파트 단지에서 택배를 세대 앞까지 배달하고 방범 순찰하는 자율주행 로봇 회사",
+   "segment": "3",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://news.mtn.co.kr/news-detail/2023102013125277734",
+   "evidence_refs": [
+    "e32"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G17-048",
+   "name": "스튜디오3S코리아",
+   "verdict": "이미 있음(다른 이름)",
+   "what": "삼성창원병원 물품 배송 로봇 관련(입력 표기). 연 기사(영문)는 병원의 대형 물류 이송 로봇 기반 스마트 로봇 물류 시스템만 소개하고 회사명은 없음",
+   "segment": "2",
+   "country": "KR",
+   "known_as": "스튜디오쓰리에스코리아",
+   "url": "https://view.asiae.co.kr/en/article/2024120313082185739",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G17-049",
+   "name": "칼만텍",
+   "verdict": "범위 안",
+   "what": "볼휠 전방향 플랫폼에 다단 적재 구조를 얹은 AMR(8박스·120kg, ±2mm 원샷 도킹) 메이커",
+   "segment": "1",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://m.etnews.com/20260822000024",
+   "evidence_refs": [
+    "e33"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G17-050",
+   "name": "㈜쉐어플랫",
+   "verdict": "범위 안",
+   "what": "과수농가용 자율주행 추종형 운반 로봇 개발사",
+   "segment": "2",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://www.irobotnews.com/pdf/image/irobot_241025.pdf",
+   "evidence_refs": [
+    "e34"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G17-051",
+   "name": "㈜엘라인",
+   "verdict": "범위 안",
+   "what": "맞춤형 물류 로봇(AMR)과 단순화한 AMR 물류 관제 시스템, 로봇용 배터리팩 개발사",
+   "segment": "2",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://www.irobotnews.com/pdf/image/irobot_241025.pdf",
+   "evidence_refs": [
+    "e35"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G17-052",
+   "name": "㈜팀로보틱스",
+   "verdict": "범위 안",
+   "what": "제조공장·물류센터용 자율 로봇 지게차(센서 융합 SLAM) 개발 스타트업",
+   "segment": "2",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://wowtale.net/2024/10/17/231361/",
+   "evidence_refs": [
+    "e36"
+   ],
+   "note": "아이로봇뉴스 PDF 15쪽 \"산업용 모바일 로봇 솔루션\"(원문 확인)"
+  },
+  {
+   "gid": "G17-053",
+   "name": "건솔루션",
+   "verdict": "범위 안",
+   "what": "자재 이송용 모바일 매니퓰레이터 AMMR(GoCart250+H2017)·머신 텐딩 시스템을 내놓는 자율제조 솔루션 회사",
+   "segment": "2",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://www.irobotnews.com/pdf/image/irobot_241025.pdf",
+   "evidence_refs": [
+    "e37"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G17-054",
+   "name": "드라이브텍",
+   "verdict": "범위 안",
+   "what": "고하중 실내외 물류 수송 로봇 페브(1t 적재·5t 견인)와 주행 플랫폼 제조사",
+   "segment": "2",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://www.irobotnews.com/pdf/image/irobot_241025.pdf",
+   "evidence_refs": [
+    "e38"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G17-055",
+   "name": "로보라이프",
+   "verdict": "범위 안",
+   "what": "기존 대차 상판을 쓰는 자율주행 전동카트(150kg, 자동 왕복)와 휠체어 동력 보조 장치 등을 공급",
+   "segment": "2",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://www.irobotnews.com/pdf/image/irobot_241025.pdf",
+   "evidence_refs": [
+    "e39"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G17-056",
+   "name": "어드밴스솔루션",
+   "verdict": "확인 불가",
+   "what": "스스로 \"AMR 및 방역로봇 전문 기업\"이라 소개하나 출처에서 확인된 제품은 방역 로봇 클리보(CLIBO, 자동 배터리·필터 교체 스테이션)뿐, 물품 반송 제품은 확인 못 함",
+   "segment": "불명",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://www.irobotnews.com/pdf/image/irobot_241025.pdf",
+   "evidence_refs": [],
+   "note": "아이로봇뉴스 PDF 12쪽. 검색어 \"어드밴스솔루션 AMR 클리보 로봇\"(thevc.kr 요약: 소독·살균 분야)"
+  },
+  {
+   "gid": "G17-057",
+   "name": "이스턴기어",
+   "verdict": "범위 안",
+   "what": "기어 감속기 메이커로 자사 글로보이드 웜감속기를 쓴 물류로봇 AMR을 출품",
+   "segment": "2",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://www.irobotnews.com/pdf/image/irobot_241025.pdf",
+   "evidence_refs": [
+    "e40"
+   ],
+   "note": "본업은 감속기(부품). 입력 부스번호 E12-2와 달리 PDF 21쪽은 E10-10"
+  },
+  {
+   "gid": "G17-058",
+   "name": "(주)필드로",
+   "verdict": "범위 안",
+   "what": "보관함이 로봇에 물품을 자동으로 실어주는 캐리박스와 반복 운반 로봇 캐리봇 프로, 재고조사 로봇을 만드는 회사",
+   "segment": "1",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://kidd.co.kr/news/248062",
+   "evidence_refs": [
+    "e41",
+    "e42"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G17-059",
+   "name": "A&A Logistik-Equipment GmbH & Co. KG",
+   "verdict": "범위 안",
+   "what": "롤 팔레트·루트 트레인(LiftLiner)·무인반송 시스템을 독일에서 개발·생산. 특허는 그리퍼가 운반 용기를 차량 롤러 컨베이어로 당겨 싣는 AGV",
+   "segment": "1",
+   "country": "DE",
+   "known_as": "",
+   "url": "https://forms.logivations.com/de/pdf/20180126_Presse_Logivations_A&A.pdf",
+   "evidence_refs": [
+    "e43",
+    "e44"
+   ],
+   "note": "특허 현재 권리자 표기 K. Hartwall GmbH(2024 변경)"
+  }
+ ]
+}
