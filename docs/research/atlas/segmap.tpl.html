@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>구간 지도</title>
+<meta name="claude:search" content="원내 배송 자동화를 넣어 둔 곳에서 로봇으로 넘기기, 이동, 두고 돌아오기, 반복의 네 구간으로 나눠 구간마다 쓰이는 기기 유형, 방식(원문 표현), 1개 구매가, B2B 게시가, 인계 사양, 국내 공급을 보여 주는 지도. 네 구간을 한 현장에서 이어서 갖춘 체인 사례(사람 손 횟수, 처리량, 가동률, 실패, 비용)와 조사 끝내는 기준 점검표가 있다. 기기 유형 도감의 짝 페이지.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap">
+<style>
+/* VOICE work: a map to scan fast, not to judge; dense, calm, exact
+   IDEA the same pharmacy label as the device atlas: a four-stop route, each stop a slot holding the device types used there
+   PICTURE stations 1→2→3→4 on an emerald line, then the chain cases that ran all four in one place
+   COLOUR white ground, emerald #00a86b band, pale pink #ffd6e0 band, black ink; night #04140d
+   TYPE Schibsted Grotesk 800 for titles and figures, Noto Sans KR for Hangul text
+   LAYOUT emerald band with title and figures, check list, route of stations, pink filter band, table; phone stacks everything and tables become label rows */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#04140d);--ink:light-dark(#0b0f0d,#e8f3ec);--mut:light-dark(#4b5a53,#9db3a7);--line:light-dark(#d5ded9,#1b3829);--card:light-dark(#ffffff,#08201a);--em:#00a86b;--emk:#04140d;--pk:light-dark(#ffd6e0,#3a1d28);--pkd:#ff8fab;--chip:light-dark(#f1f5f3,#0f2a20)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk","Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding-block:clamp(22px,3vw,44px);padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:var(--em);color:var(--emk)}
+.top .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:end}
+h1{font-size:clamp(34px,4.6vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0 0 12px;font-weight:800}
+.lede{margin:0;max-width:62ch}
+.nav{margin:14px 0 0;font-weight:700}
+.nav a{color:var(--emk)}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--emk);border:2px solid var(--emk)}
+.figs div{background:var(--em);padding:10px 12px}
+.figs b{display:block;font-size:clamp(26px,3vw,36px);line-height:1.05;font-weight:800;font-variant-numeric:tabular-nums}
+.figs span{font-size:13px;line-height:1.3;display:block}
+h2{font-size:24px;line-height:1.15;margin:0 0 12px;font-weight:800}
+.crit{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.crit li{display:grid;grid-template-columns:5.5em minmax(0,16em) minmax(0,1fr);gap:4px 14px;align-items:baseline;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
+.crit .tag{font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;border:1.5px solid var(--ink);text-align:center;white-space:nowrap}
+.crit .tag.ok{background:var(--em);border-color:var(--em);color:var(--emk)}
+.crit .tag.no{border-style:dashed}
+.crit b{font-weight:800}
+.crit .v{font-variant-numeric:tabular-nums}
+.crit .m{grid-column:3;color:var(--mut);font-size:13px}
+.route{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) 1.2fr .9fr;gap:8px;position:relative;margin-top:6px}
+.route::before{content:"";position:absolute;left:0;width:66%;top:50%;height:4px;background:var(--em);border-radius:2px}
+.st{appearance:none;font:inherit;text-align:left;border:2px solid var(--ink);background:var(--card);color:var(--ink);border-radius:10px;padding:8px 10px;cursor:pointer;position:relative;z-index:1;min-height:44px}
+.st .no{font-size:13px;font-weight:700;color:var(--mut)}
+.st .nm{display:block;font-weight:800;font-size:17px;line-height:1.2;word-break:keep-all}
+.st .c{display:block;font-size:13px;color:var(--mut)}
+.st[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.st[aria-pressed=true] .no,.st[aria-pressed=true] .c{color:inherit;opacity:.8}
+.st.zero{border-style:dashed}
+.st:focus-visible,.chip:focus-visible,input:focus-visible{outline:3px solid var(--pkd);outline-offset:2px}
+.fil{background:var(--pk)}
+.fil .wrap{display:grid;gap:10px}
+.row{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center}
+.chip{appearance:none;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);border-radius:999px;padding:6px 12px;font:inherit;font-size:14px;min-height:36px;cursor:pointer;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.chip small{opacity:.7;margin-left:4px}
+#q{flex:1 1 260px;font:inherit;font-size:16px;padding:10px 14px;border:2px solid var(--ink);border-radius:10px;background:var(--bg);color:var(--ink);min-height:44px}
+.status{font-size:14px;margin:0}
+.def{margin:0 0 14px;max-width:80ch}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.45}
+th,td{text-align:left;vertical-align:top;padding:8px;border-bottom:1px solid var(--line)}
+th{font-size:13px;border-bottom:2px solid var(--ink);white-space:nowrap}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+td .ty{font-weight:800}
+td .id,td .m{color:var(--mut);font-size:13px}
+.dc{display:flex;flex-wrap:wrap;gap:3px}
+.dc span{font-size:11px;padding:0 6px;border-radius:999px;border:1.5px solid var(--ink);white-space:nowrap}
+.dc span.on{background:var(--em);border-color:var(--em);color:var(--emk)}
+.dc span.off{border-style:dashed;color:var(--mut)}
+details.un{margin-top:18px;border-top:2px solid var(--ink);padding-top:10px}
+details.un summary{cursor:pointer;font-weight:800;min-height:36px}
+.un ul{margin:6px 0 0;padding-left:18px;display:grid;gap:4px;font-size:14px}
+.un .m{color:var(--mut);font-size:13px}
+.steps{display:grid;gap:3px}
+.steps span{display:grid;grid-template-columns:1.4em minmax(0,1fr);gap:4px}
+.steps b{display:inline-grid;place-items:center;width:1.3em;height:1.3em;border-radius:4px;background:var(--em);color:var(--emk);font-size:12px}
+.steps i{font-style:normal;color:var(--mut)}
+.foot{border-top:2px solid var(--ink);font-size:14px;color:var(--mut)}
+.foot p{margin:0 0 6px;max-width:90ch}
+.empty{padding:30px 0}
+@media(min-width:641px){td.tyc{min-width:15em}td.dcc{min-width:10em}}
+@media(max-width:900px){.top .wrap{grid-template-columns:minmax(0,1fr)}.route{grid-template-columns:repeat(2,minmax(0,1fr))}.route::before{display:none}.crit li{grid-template-columns:5.5em minmax(0,1fr)}.crit .m{grid-column:1/-1}}
+@media(max-width:640px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:8px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mut);font-size:12px}.stack td:empty{display:none}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<header class="band top">
+<div class="wrap">
+<div>
+<h1>구간 지도</h1>
+<p class="lede">사람이 넣어 둔 물건이 로봇에게 넘어가고(1), 로봇이 옮기고(2), 두고 돌아오고(3), 이것이 되풀이되는(4) 네 구간마다 어떤 기기 유형과 방식이 쓰이는지, 값과 인계 사양이 얼마나 모였는지 보여 준다. 네 구간을 한 현장에서 이어서 갖춘 사례(0)도 모았다. 평가나 추천이 아니다.</p>
+<p class="nav"><a href="device-atlas.html">기기 유형 도감으로 가기</a></p>
+</div>
+<div class="figs" id="figs"></div>
+</div>
+</header>
+<section class="band" aria-labelledby="ch">
+<div class="wrap">
+<h2 id="ch">조사를 끝내는 기준 점검</h2>
+<ul class="crit" id="crit"></ul>
+</div>
+</section>
+<section class="band" aria-labelledby="rt" style="padding-top:0">
+<div class="wrap">
+<h2 id="rt">구간</h2>
+<div class="route" id="route"></div>
+</div>
+</section>
+<section class="band fil" aria-label="찾기">
+<div class="wrap">
+<div class="row"><input id="q" type="search" placeholder="유형, 방식, 도입처로 찾기 (예: 롤러, 리프트, 落地, hospital)" autocomplete="off"></div>
+<div class="row" id="ff"></div>
+<p class="status" id="status"></p>
+</div>
+</section>
+<main class="band"><div class="wrap" id="out"></div></main>
+<footer class="band foot">
+<div class="wrap">
+<p>자료: 보충 수집(2026-12-09)의 근거 기록부. 근거마다 수집자가 구간(0~4, 기타)과 방식(원문 표현)을 적었고, 근거의 조사 항목이 도감 유형이면 그 유형에 붙였다. 한 유형이 여러 구간에 나올 수 있다. 근거 수는 보충 근거만 센 것이다(도감 처음 근거는 넣지 않음).</p>
+<p>1개 구매·B2B 게시가·금액 근거 수는 도감의 예상 비용과 같다. B2B 마켓 게시가(1688·알리바바 등)는 협상 전·최저 옵션가일 수 있어 1개 구매가와 따로 적었다. 결정 칸은 단가·사례·사양·국내 공급이 채워졌는지다.</p>
+<p>체인 사례의 칸은 출처에 적힌 그대로다. 비어 있으면 출처에 없는 것이다. 공급사 자료의 처리량·가동률은 대부분 공급사 주장이다.</p>
+<p id="built"></p>
+</div>
+</footer>
+<script type="application/json" id="embedded"></script>
+<script>
+{
+const D=JSON.parse(document.getElementById('embedded').textContent);
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const SEG=[['1','넣어 둔 곳 → 로봇','사람이 품목별로 넣어 둔 물건이 요청에 따라 자동으로 골라져 로봇에게 넘어간다.'],['2','이동','로봇이 자동으로 이동한다(승강기·문 통과 포함).'],['3','두고 돌아오기','로봇이 물건을 자동으로 특정 장소에 두고 돌아온다.'],['4','반복','충전, 빈 용기 회수, 막힘·실패 처리, 여러 대 운용.'],['0','이어서 갖춘 사례','1~4를 한 현장에서 이어서 갖춘 사례(체인 사례).'],['기타','구간 밖','네 구간 어디에도 들지 않는 근거(보관 자체, 표준·인증 등).']];
+const FK=Object.keys(D.fc);
+const RX={'병원':/병원|hospital|약제부|병동|수술|중앙공급/i,'의원·치과·약국':/의원|치과|약국|클리닉|clinic|pharmacy|dental/i,'검사실':/검사실|실험실|lab|검체/i,'호텔·식당·사무실':/호텔|식당|레스토랑|사무|오피스|도서관|hotel|restaurant|office|library/i,'공장':/공장|제조|전자|SMT|반도체|자동차|factory|manufactur/i,'리테일·물류':/리테일|소매|매장|편의점|마트|MFC|풀필먼트|물류|소포|락커|이커머스|retail|store|parcel|warehouse/i};
+let S={seg:'1',q:'',f:''};
+try{const h=decodeURIComponent(location.hash.slice(1));if(SEG.some(s=>s[0]===h))S.seg=h}catch(e){}
+function won(v){if(v==null)return '';const a=Math.abs(v),f=(x,d)=>(+x.toFixed(d)).toLocaleString('ko-KR');return a>=1e8?f(v/1e8,v/1e8>=100?0:v/1e8>=10?1:2)+'억':a>=1e4?f(v/1e4,v/1e4>=100?0:1)+'만':Math.round(v).toLocaleString('ko-KR')}
+const wr=r=>r?((r.lo===r.hi?won(r.lo):won(r.lo)+'~'+won(r.hi))+(/[만억]$/.test(won(r.hi))?' 원':'원')):'';
+const segTypes=k=>D.types.filter(t=>(t.seg[k]||0)>0).sort((a,b)=>(b.seg[k]-a.seg[k])||a.id.localeCompare(b.id));
+function figs(){
+  const it=[[segTypes('1').length,'구간 1 유형'],[segTypes('3').length,'구간 3 유형'],[D.sum.chain,'체인 사례(0)'],[D.sum.ev,'유형에 붙은 보충 근거'],[Math.round(D.sum.fill*100)+'%','결정 칸 채움률'],[D.crit.filter(c=>c.ok).length+'/'+D.crit.length,'끝내는 기준 충족']];
+  $('figs').innerHTML=it.map(([n,l])=>`<div><b>${esc(n)}</b><span>${esc(l)}</span></div>`).join('');
+  $('crit').innerHTML=D.crit.map(c=>`<li><span class="tag ${c.ok?'ok':'no'}">${c.ok?'충족':'아직'}</span><b>${esc(c.k)}</b><span class="v">${esc(c.v)}</span><span class="m">${esc(c.note)}</span></li>`).join('');
+}
+function route(){
+  $('route').innerHTML=SEG.map(([k,n])=>{const c=k==='0'?D.chain.length+' 사례':segTypes(k).length+' 유형';return `<button class="st${k==='기타'?' zero':''}" data-s="${esc(k)}" aria-pressed="${S.seg===k}"><span class="no">${k==='기타'?'기타':'구간 '+esc(k)}</span><span class="nm">${esc(n)}</span><span class="c">${esc(c)}</span></button>`}).join('');
+}
+const dc=f=>`<div class="dc">${Object.entries(f||{}).map(([k,v])=>`<span class="${v?'on':'off'}" title="${esc(v||'자료 없음')}">${esc(k)}</span>`).join('')}</div>`;
+function typesView(k){
+  const q=S.q.toLowerCase();
+  const ts=segTypes(k).filter(t=>!q||[t.id,t.n,t.w,...(t.segm[k]||[])].join(' ').toLowerCase().includes(q));
+  const un=(D.un[k]||[]).filter(x=>!q||x.m.toLowerCase().includes(q));
+  $('ff').innerHTML='';
+  $('status').innerHTML=`구간 ${esc(k)}: 유형 <b>${ts.length}</b>${un.length?` · 유형에 붙지 않은 방식 <b>${un.length}</b>`:''}`;
+  const d=SEG.find(s=>s[0]===k);
+  return `<h2>${k==='기타'?'기타':'구간 '+esc(k)} ${esc(d[1])}</h2><p class="def">${esc(d[2])} 이 구간 근거가 많은 유형부터.</p>
+${ts.length?`<div class="tbl"><table class="stack"><thead><tr><th>유형</th><th>근거</th><th>방식(원문 표현, 이 구간)</th><th>1개 구매</th><th>B2B 게시가</th><th>금액 근거</th><th>인계 사양</th><th>체인 사례</th><th>국내 공급</th><th>결정 칸</th></tr></thead><tbody>
+${ts.map(t=>`<tr><td data-l="유형" class="tyc"><span><a class="ty" href="device-atlas.html#${encodeURIComponent(t.id)}">${esc(t.n)}</a><br><span class="id">${esc(t.id)} · ${esc(t.w)}</span></span></td><td data-l="근거" class="num">${t.seg[k]}</td><td data-l="방식"><span class="m">${esc((t.segm[k]||[]).join(' / '))}</span></td><td data-l="1개 구매" class="num">${esc(wr(t.buy)||(t.rent?'월 '+wr(t.rent):''))}</td><td data-l="B2B" class="num">${esc(wr(t.b2b))}</td><td data-l="금액 근거" class="num">${t.np||''}</td><td data-l="인계 사양" class="num">${t.hs||''}</td><td data-l="체인 사례" class="num">${t.cc||''}</td><td data-l="국내 공급" class="num">${t.ds||''}</td><td data-l="결정 칸" class="dcc">${dc(t.fill)}</td></tr>`).join('')}</tbody></table></div>`:'<p class="empty">맞는 유형이 없다.</p>'}
+${un.length?`<details class="un"><summary>유형에 붙지 않은 방식 ${un.length} (조사 항목이 새 방식이거나 도감 밖)</summary><ul>${un.map(x=>`<li>${esc(x.m)} <span class="m">${x.n}건 · ${esc(x.ev.join(', '))}</span></li>`).join('')}</ul></details>`:''}`;
+}
+function chainView(){
+  const q=S.q.toLowerCase();
+  const cs=D.chain.filter(c=>(!S.f||RX[S.f].test(c.fd+' '+c.w))&&(!q||[c.w,c.fd,c.c,c.s1,c.s2,c.s3,c.s4,c.ht,c.fl,c.cost].join(' ').toLowerCase().includes(q)));
+  $('ff').innerHTML=[['','전체',D.chain.length],...FK.map(k=>[k,k,D.fc[k]])].map(([v,l,n])=>`<button class="chip" data-f="${esc(v)}" aria-pressed="${S.f===v}">${esc(l)}<small>${n}</small></button>`).join('');
+  $('status').innerHTML=`체인 사례 <b>${cs.length}</b> / ${D.chain.length}`;
+  const st=c=>`<div class="steps">${[['1',c.s1],['2',c.s2],['3',c.s3],['4',c.s4]].map(([n,v])=>`<span><b>${n}</b>${v?esc(v):'<i>출처에 없음</i>'}</span>`).join('')}</div>`;
+  return `<h2>구간 0 이어서 갖춘 사례</h2><p class="def">${esc(SEG[4][2])} 분야 칩은 도입처·분야 글로 거른 것이다.</p>
+${cs.length?`<div class="tbl"><table class="stack"><thead><tr><th>도입처</th><th>구간 1~4</th><th>건당 사람 손</th><th>처리량·가동률</th><th>고장·실패</th><th>비용</th><th>근거</th></tr></thead><tbody>
+${cs.map(c=>`<tr><td data-l="도입처"><span><b>${esc(c.w)}</b><br><span class="m">${esc([c.c,c.fd,c.p,c.st].filter(Boolean).join(' · '))}</span></span></td><td data-l="구간">${st(c)}</td><td data-l="사람 손">${esc(c.ht)}</td><td data-l="처리량">${esc([c.tp,c.up].filter(Boolean).join(' / '))}</td><td data-l="실패">${esc(c.fl)}</td><td data-l="비용">${esc(c.cost)}</td><td data-l="근거"><span class="m">${esc(c.id)} · ${esc(c.src.join(', '))}${c.vd?'<br>원문 대조: '+esc(c.vd):''}${c.t.length?'<br>유형: '+c.t.map(i=>`<a href="device-atlas.html#${encodeURIComponent(i)}">${esc(i)}</a>`).join(', '):''}</span></td></tr>`).join('')}</tbody></table></div>`:'<p class="empty">맞는 사례가 없다.</p>'}`;
+}
+function render(){$('out').innerHTML=S.seg==='0'?chainView():typesView(S.seg);route()}
+document.addEventListener('click',e=>{
+  const s=e.target.closest('.st');if(s){S.seg=s.dataset.s;try{history.replaceState(null,'','#'+S.seg)}catch(_){}render();return}
+  const c=e.target.closest('.chip[data-f]');if(c){S.f=S.f===c.dataset.f?'':c.dataset.f;render()}
+});
+let qt;$('q').addEventListener('input',e=>{clearTimeout(qt);qt=setTimeout(()=>{S.q=e.target.value.trim();render()},150)});
+figs();render();
+$('built').textContent=`유형 ${D.sum.types}개 · 체인 사례 ${D.sum.chain}건 · 2026-12-09 보충 수집 기준.`;
+}
+</script>
+</body>
+</html>

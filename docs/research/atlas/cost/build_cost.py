@@ -5,7 +5,7 @@ import json, glob, os, re, sys
 import openpyxl
 
 B = os.path.dirname(os.path.abspath(__file__))
-RES = "/home/user/Business_Jinwon/docs/research"
+RES = os.environ.get("RES_DIR") or os.path.normpath(os.path.join(B, "..", ".."))
 OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(B, "..", "atlas", "cost.json")
 
 HANA = "https://biz.kebhana.com/cont/hanafx/file/Daily261204.pdf"
@@ -25,6 +25,8 @@ FX = {
     "INR": {"rate": round(1319.6 / 92.97, 2), "how": "어림값: 검색 결과 요약의 USD/INR 2026-12-03 종가 92.97로 1,319.6을 나눔(기사 원문은 자동 접근 차단으로 열지 못함)", "src": PRINT},
     "CHF": {"rate": round(1319.6 / 0.85), "how": "어림값: USD/CHF 2026-12-03 오전 약 0.85(0.8500 부근 횡보, 시장 노트)로 1,319.6을 나눔", "src": CHFN},
     "NZD": {"rate": round(0.541 * 1319.6), "how": "어림값: NZD/USD 2026-12-03 약 0.541(0.5410 저점 위 횡보, 시장 노트) × 1,319.6", "src": NZDN},
+    "DKK": {"rate": round(1428.61 / 7.46, 2), "how": "어림값: 덴마크 크로네는 유로에 묶여 있어(유로당 약 7.46) 유로/원 1,428.61을 나눔", "src": HANA},
+    "AED": {"rate": round(1319.6 / 3.6725, 2), "how": "어림값: UAE 디르함은 달러당 3.6725로 고정돼 있어 달러/원 1,319.6을 나눔", "src": HANA},
     "CAD": {"rate": 925, "how": "어림값: USD/CAD 2026-12-03 장중 약 1.4265(시장 노트)로 1,319.6을 나눔", "src": "https://www.fxstreet.com/news/canadian-dollar-loses-ground-as-resilient-us-economic-data-support-greenback-202612031508"},
     "AUD": {"rate": None, "how": "2026-12-03 환율 자료를 찾지 못해 원화로 바꾸지 않음", "src": ""},
 }
@@ -34,7 +36,7 @@ DROP = {("TE-P04", "EV-1500"): "도감 원문 대조: 열리지 않음, 제3자 
 BASES = ["구매", "월 렌탈·구독", "연 구독·라이선스", "설치·공사", "연동·통합", "유지보수(월)", "유지보수(연)",
          "개발·커스텀", "소모품·부품", "이용료(건당)", "사업비·총액", "기타"]
 
-atlas = json.load(open(f"{RES}/atlas/atlas.json", encoding="utf-8"))
+atlas = json.load(open(os.path.join(B, "..", "atlas.json"), encoding="utf-8"))
 AT = {t["id"]: t for t in atlas}
 wb = openpyxl.load_workbook(f"{RES}/evidence-log.xlsx", read_only=True)
 rows = list(wb["근거 기록부"].iter_rows(values_only=True))
@@ -49,6 +51,16 @@ for f in sorted(glob.glob(f"{B}/out/C*.json")):
         if t["id"] in types:
             errs.append(f"중복 유형 {t['id']} ({f})")
         types[t["id"]] = t
+# 보충 수집 가격 점(supp_points.py가 만든 것): 같은 유형의 금액 점 뒤에 붙인다
+SUPPF = os.path.join(B, "out", "supp_points.json")
+if os.path.exists(SUPPF):
+    for st in json.load(open(SUPPF, encoding="utf-8"))["types"]:
+        if st["id"] not in types:
+            errs.append(f"보충 가격의 유형이 비용 묶음에 없음 {st['id']}")
+            continue
+        types[st["id"]] = dict(types[st["id"]])
+        types[st["id"]]["points"] = list(types[st["id"]].get("points") or []) + st["points"]
+        types[st["id"]]["dropped"] = list(types[st["id"]].get("dropped") or []) + st["dropped"]
 missing = [i for i in AT if i not in types]
 extra = [i for i in types if i not in AT]
 if missing:
@@ -108,13 +120,18 @@ for i, t in types.items():
         ev = EV.get(p.get("src")) or {}
         hay = " ".join(str(ev.get(k) or "") for k in ("수치", "단위", "내용 요약", "메모", "원문 대조 메모")) + " " + str(AT[i].get("price") or "")
         hay2 = hay.replace(" ", "")
-        for v in {lo, hi}:
+        for v in ({lo, hi} if not p.get("supp") else set()):
             if not any(s in hay or s in hay2 for s in num_forms(v)):
                 warn.append(f"{i} {p.get('src')} 금액 {v} {cur} 원문 텍스트에서 못 찾음 ({p.get('label')})")
                 cnt["numcheck_fail"] += 1
         q = {"l": p.get("label", ""), "lo": lo, "hi": hi, "c": cur, "b": p.get("basis"), "per": p.get("per", ""),
              "y": p.get("year"), "s": p.get("src"), "f": p.get("field", ""), "u": bool(p.get("is_unit")),
              "n": p.get("note", ""), "klo": won(lo * r) if r else None, "khi": won(hi * r) if r else None}
+        if p.get("b2b_unit"):
+            q["bb"] = 1
+        if p.get("supp"):
+            q["sp"] = 1
+            cnt["supp_points"] = cnt.get("supp_points", 0) + 1
         if r is None:
             cnt["unconv"] += 1
         pts.append(q)
@@ -128,14 +145,18 @@ for i, t in types.items():
                 "src": sorted({q["s"] for q in ps}), "y": sorted({q["y"] for q in ps if q["y"]})}
 
     buy, rent, sub = rng("구매"), rng("월 렌탈·구독"), rng("연 구독·라이선스")
+    bps = [q for q in pts if q.get("bb") and q["b"] == "구매" and q["klo"] is not None]
+    b2b = {"lo": min(q["klo"] for q in bps), "hi": max(q["khi"] for q in bps), "n": len(bps),
+           "src": sorted({q["s"] for q in bps}), "y": sorted({q["y"] for q in bps if q["y"]})} if bps else None
+    cnt["unit_b2b"] = cnt.get("unit_b2b", 0) + bool(b2b)
     cnt["unit_buy"] += bool(buy)
     cnt["unit_rent"] += bool(rent)
     cnt["no_points"] += not pts
     res[i] = {"unit": t.get("unit", ""), "note": t.get("cost_note", ""), "nodata": t.get("no_data", ""),
-              "buy": buy, "rent": rent, "sub": sub, "pts": pts,
+              "buy": buy, "rent": rent, "sub": sub, "b2b": b2b, "pts": pts,
               "drop": [{"t": d.get("text", ""), "w": d.get("why", "")} for d in dropped]}
 
-out = {"fx": FX, "fx_date": "2026-12-03", "built": "2026-12-08", "types": res}
+out = {"fx": FX, "fx_date": "2026-12-03", "built": "2026-12-09" if os.path.exists(SUPPF) else "2026-12-08", "types": res}
 json.dump(out, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 print(json.dumps(cnt, ensure_ascii=False))
 print("유형", len(res), "오류", len(errs), "경고", len(warn))

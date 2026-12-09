@@ -1,4 +1,5 @@
-"""S0 기준 목록 대비 재현도. python3 recall.py <bench_dir> <raw_dir> [out.json]"""
+"""S0 기준 목록 대비 재현도. python3 recall.py <bench_dir> <raw_dir> [out.json]
+'후'는 보충 수집(S1~S5)과, 있으면 빠진 것 메우기(G01~G24) 결과까지 더한 것이다."""
 import json, glob, re, sys, os, unicodedata, collections
 from openpyxl import load_workbook
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
@@ -61,7 +62,7 @@ def walk(o):
 
 def corpus_supp():
     names, text = set(), []
-    for f in sorted(glob.glob(f'{raw_dir}/S[1-5]-*.json')):
+    for f in sorted(glob.glob(f'{raw_dir}/S[1-5]-*.json') + glob.glob(f'{raw_dir}/G[0-9][0-9].json')):
         d = json.load(open(f, encoding='utf-8'))
         for p in d.get('players') or []:
             names |= variants(p.get('name', ''))
