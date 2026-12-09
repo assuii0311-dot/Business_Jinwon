@@ -5784,6 +5784,7 @@
   "PUDU T300 적재량은 출처마다 다르다. 본체 300kg, 컨베이어 층당 80kg, 2단 총 160kg이다. 연속 운전 시간도 리셀러마다 다르게 적었다(검색 요약 기준).",
   "Swisslog 블로그는 본 대학병원 OpenLog 대수를 '5대'와 '3대'로 다르게 적었다.",
   "WebSearch 요약 하나가 Ottonomy를 Relay 로봇 제조사로 적었다. 확인되지 않아 따르지 않았다.",
-  "더 볼 곳: 각 제조사 YouTube 채널의 영상 목록(Nord Modules, ROEQ, Dimalog, Swisslog Healthcare, Panasonic), Bilibili 업로더 페이지(赛特智能, 德国欧泰, 诺亚), 일본 병원 도입 보도 영상(2026년 다수)."
+  "더 볼 곳: 각 제조사 YouTube 채널의 영상 목록(Nord Modules, ROEQ, Dimalog, Swisslog Healthcare, Panasonic), Bilibili 업로더 페이지(赛特智能, 德国欧泰, 诺亚), 일본 병원 도입 보도 영상(2026년 다수).",
+  "미수행: YouTube 영상 페이지의 정확한 업로드 날짜·설명란 전문(사양·가격·도입처)과 장면 직접 확인(봇 확인 페이지로 막혀 우회하지 않음, YouTube 근거는 모두 검색 요약), 제조사 채널 영상 목록(Nord Modules, ROEQ, Dimalog, Swisslog, Panasonic), Bilibili 업로더 페이지(赛特智能, 德国欧泰, 诺亚)."
  ]
 }
