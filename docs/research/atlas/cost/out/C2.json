@@ -1,0 +1,2517 @@
+{
+ "group": "C2",
+ "types": [
+  {
+   "id": "TE-D01",
+   "unit": "캐비닛 1대",
+   "points": [],
+   "cost_note": "가격 게시 근거 없음; 바스켓·캐비닛 단품 판매(EV-1897)",
+   "no_data": "가격 자료 없음",
+   "dropped": []
+  },
+  {
+   "id": "TE-D02",
+   "unit": "수납 유닛 1개(선반·서랍장·루버 패널)",
+   "points": [
+    {
+     "label": "보관용선반(경량랙) 공공 입찰 단가",
+     "low": 365000,
+     "high": 365000,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "개",
+     "year": 2025,
+     "src": "EV-1592",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "공공 입찰 공고 단가(8개 구매), 규격 미기재, VAT 여부 미기재"
+    },
+    {
+     "label": "RS 서랍형 부품 보관함 목록가",
+     "low": 33287,
+     "high": 512244,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "개",
+     "year": 2026,
+     "src": "EV-1595",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "원문 미확인(검색 요약), 팩 단위 표기, VAT 포함 여부 미확인, 표시가와 실제 구매가 다를 수 있음"
+    },
+    {
+     "label": "Akro-Mils 30636 루버 벽 패널 게시가",
+     "low": 77.0,
+     "high": 77.0,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "개",
+     "year": 2026,
+     "src": "EV-1593",
+     "field": "병원",
+     "is_unit": true,
+     "note": "의료 유통사 게시가, 빈 별도, URL에 1박스 4개 표기"
+    },
+    {
+     "label": "AliMed 와이어 루버 패널 카탈로그가",
+     "low": 49.0,
+     "high": 97.72,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "개",
+     "year": null,
+     "src": "EV-1594",
+     "field": "병원",
+     "is_unit": true,
+     "note": "원문 미확인(검색 요약, 카탈로그 페이지 바뀜), 카탈로그 연도 미상"
+    },
+    {
+     "label": "AliMed Quantum Chrome 와이어 루버 패널",
+     "low": 436.56,
+     "high": 513.84,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "개",
+     "year": 2026,
+     "src": "EV-1594",
+     "field": "병원",
+     "is_unit": true,
+     "note": "원문 미확인(카탈로그 원문), 원문 대조 때 찾은 다른 제품 페이지 값"
+    }
+   ],
+   "cost_note": "패널·서랍 유닛 1개 단위 판매, 빈은 별도; 일본 병원 수납은 가격 문의(EV-1596)",
+   "no_data": "",
+   "dropped": []
+  },
+  {
+   "id": "TE-D03",
+   "unit": "카트 1대",
+   "points": [
+    {
+     "label": "Nexel 교환·린넨 트럭 48in형 게시가",
+     "low": 1317.25,
+     "high": 1317.25,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1599",
+     "field": "병원",
+     "is_unit": true,
+     "note": "의료 유통사(AliMed) 게시가, 5단·800lb"
+    },
+    {
+     "label": "Nexel 교환·린넨 트럭 60in형 게시가",
+     "low": 1046.25,
+     "high": 1857.75,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1599",
+     "field": "병원",
+     "is_unit": true,
+     "note": "의료 유통사 게시가, 800lb형 $1,046.25·1,200lb형 $1,857.75"
+    }
+   ],
+   "cost_note": "같은 카트 2대 이상 순환 필요(EV-1598); 시스템 단위 투자액 자료 없음",
+   "no_data": "",
+   "dropped": []
+  },
+  {
+   "id": "TE-D04",
+   "unit": "시스템 1식(보충 구역 1곳)",
+   "points": [],
+   "cost_note": "제품 가격 미게시, 성과 수치만 있음",
+   "no_data": "가격 자료 없음(제품 가격 미게시)",
+   "dropped": [
+    {
+     "text": "$40,000(보관 위치당 평균)",
+     "why": "가격 아님: 칸반 전환 때 회수한 과잉 재고액(EV-0134)"
+    }
+   ]
+  },
+  {
+   "id": "TE-D05",
+   "unit": "캐러셀 1대",
+   "points": [
+    {
+     "label": "멸균 보관 SPD 수직 캐러셀 판매가",
+     "low": 106915.03,
+     "high": 106915.03,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1412",
+     "field": "병원",
+     "is_unit": true,
+     "note": "판매가(정가 표시 $133,421.59), 장비만, 운송·설치 별도, 이미지상 Kardex Megamat 350"
+    },
+    {
+     "label": "수직 캐러셀 초기 투자",
+     "low": 75000,
+     "high": 150000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1415",
+     "field": "공통",
+     "is_unit": true,
+     "note": "포워더 해설 글(근거 출처 미표기), 높이·용량에 따라"
+    },
+    {
+     "label": "수평 캐러셀",
+     "low": 50000,
+     "high": 100000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1415",
+     "field": "공통",
+     "is_unit": true,
+     "note": "포워더 해설 글(근거 출처 미표기), 대당"
+    },
+    {
+     "label": "수직 캐러셀 종류별 가격대(Vidir 판매사)",
+     "low": 15000,
+     "high": 150000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1420",
+     "field": "공통",
+     "is_unit": true,
+     "note": "판매사 안내표, 팬·선반·와이어·타이어형 범위, 상단 '+'(이상), 구성·설치 조건에 따라"
+    },
+    {
+     "label": "VUMC MedCarousel 3대 수용 공사비",
+     "low": 1000000,
+     "high": 1000000,
+     "currency": "USD",
+     "basis": "설치·공사",
+     "per": "프로젝트",
+     "year": 2008,
+     "src": "EV-1413",
+     "field": "병원",
+     "is_unit": false,
+     "note": "약, 3대 설치 공사 전체"
+    }
+   ],
+   "cost_note": "장비가에 운송·설치 별도(EV-1412); 병원 설치 공사비 따로 큼(EV-1413)",
+   "no_data": "",
+   "dropped": [
+    {
+     "text": "60만 달러",
+     "why": "가격 아님: 6개월 재고 감축액(EV-1413)"
+    }
+   ]
+  },
+  {
+   "id": "TE-D06",
+   "unit": "VLM 1대",
+   "points": [
+    {
+     "label": "SSI SCHAEFER LOGIMAT VLM",
+     "low": 40000,
+     "high": 75000,
+     "currency": "GBP",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1419",
+     "field": "공통",
+     "is_unit": true,
+     "note": "설치 포함, 폭·높이·트레이 수·옵션에 따라"
+    },
+    {
+     "label": "VLM 가격대(Vidir 판매사)",
+     "low": 40000,
+     "high": 200000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1420",
+     "field": "공통",
+     "is_unit": true,
+     "note": "판매사 안내표, 상단 '+'(이상), 구성·설치 조건에 따라"
+    },
+    {
+     "label": "Kardex 표준 VLM 기준가",
+     "low": 95000,
+     "high": 95000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2025,
+     "src": "EV-1447",
+     "field": "공통",
+     "is_unit": true,
+     "note": "약, 설치·유지보수 금액 미표기"
+    },
+    {
+     "label": "VLM 수직 1ft당 가격",
+     "low": 6000,
+     "high": 8000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "수직 ft",
+     "year": 2025,
+     "src": "EV-1447",
+     "field": "공통",
+     "is_unit": false,
+     "note": "시작점 기준, 높이에 따라 늚"
+    }
+   ],
+   "cost_note": "높이(수직 ft)에 따라 값이 오름(EV-1447); 영국 LOGIMAT는 설치 포함",
+   "no_data": "",
+   "dropped": [
+    {
+     "text": "€35,000~65,000",
+     "why": "다른 지역판 검색 요약 값(미열람), 같은 제품 £ 가격과 겹침(EV-1419 메모)"
+    },
+    {
+     "text": "약 30만 달러",
+     "why": "고객의 자동화 투자 예시, VLM 1대 값 아님(EV-1447)"
+    }
+   ]
+  },
+  {
+   "id": "TE-D07",
+   "unit": "시스템 1식",
+   "points": [
+    {
+     "label": "소형 AutoStore 시스템(소매점 뒤편)",
+     "low": 1000000,
+     "high": 1000000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "식",
+     "year": 2025,
+     "src": "EV-0301",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "약, 유통사(Kardex) 설명"
+    },
+    {
+     "label": "AutoStore 평균 시스템",
+     "low": 3000000,
+     "high": 6000000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "식",
+     "year": 2025,
+     "src": "EV-0301",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "많은 시스템의 평균 범위, 유통사 설명"
+    },
+    {
+     "label": "다국적 물류센터용 복잡 AutoStore",
+     "low": 50000000,
+     "high": 50000000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "식",
+     "year": 2025,
+     "src": "EV-0301",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "이상(upwards of), 유통사 설명"
+    },
+    {
+     "label": "Pio P100 초기 비용",
+     "low": 85999,
+     "high": 85999,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "식",
+     "year": 2024,
+     "src": "EV-0304",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "'~부터', 월 구독료 별도(금액은 원문에 없음), 보도자료 기반"
+    },
+    {
+     "label": "Pio 월 구독료",
+     "low": 4996,
+     "high": 4996,
+     "currency": "USD",
+     "basis": "월 렌탈·구독",
+     "per": "월",
+     "year": 2025,
+     "src": "EV-0303",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "원문 미확인(페이지 삭제, 대조 메모상 pio.com/faq에 같은 값), '~부터', 로봇·SW·지원 구독, 표준 3년 계약"
+    }
+   ],
+   "cost_note": "Pio는 그리드·빈 일회 구매+로봇·SW 월 구독 구조(EV-0303)",
+   "no_data": "",
+   "dropped": []
+  },
+  {
+   "id": "TE-D08",
+   "unit": "냉장고 1대",
+   "points": [
+    {
+     "label": "백신냉장고 소형(50~150L)",
+     "low": 1500000,
+     "high": 3000000,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0645",
+     "field": "병원",
+     "is_unit": true,
+     "note": "VAT 별도, 판매사 블로그, 개인 의원·약국용"
+    },
+    {
+     "label": "백신냉장고 중형(200~500L)",
+     "low": 3000000,
+     "high": 7000000,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0645",
+     "field": "병원",
+     "is_unit": true,
+     "note": "VAT 별도, 판매사 블로그"
+    },
+    {
+     "label": "백신냉장고 대형(600L 이상)",
+     "low": 8000000,
+     "high": 8000000,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0645",
+     "field": "병원",
+     "is_unit": true,
+     "note": "이상, VAT 별도, 판매사 블로그"
+    },
+    {
+     "label": "백신냉장고 밸리데이션",
+     "low": 300000,
+     "high": 800000,
+     "currency": "KRW",
+     "basis": "기타",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0645",
+     "field": "병원",
+     "is_unit": false,
+     "note": "별도 청구되는 경우가 많음, 판매사 블로그"
+    },
+    {
+     "label": "LK MRS/MRG1000 560L 의약품 냉장고",
+     "low": 7007700,
+     "high": 7205200,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "대",
+     "year": 2023,
+     "src": "EV-0647",
+     "field": "병원",
+     "is_unit": true,
+     "note": "카탈로그 게시가, VAT·배송비 별도, 스테인리스문/유리문"
+    },
+    {
+     "label": "LK MRS/MRG2000 1040L 의약품 냉장고",
+     "low": 10032100,
+     "high": 10341300,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "대",
+     "year": 2023,
+     "src": "EV-0647",
+     "field": "병원",
+     "is_unit": true,
+     "note": "카탈로그 게시가, VAT·배송비 별도, 스테인리스문/유리문"
+    },
+    {
+     "label": "약국냉장고 소형(100~250L)",
+     "low": 1500000,
+     "high": 2500000,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0646",
+     "field": "공통",
+     "is_unit": true,
+     "note": "판매사 블로그, VAT 여부 미기재"
+    },
+    {
+     "label": "약국냉장고 중형(300~600L)",
+     "low": 2000000,
+     "high": 3500000,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0646",
+     "field": "공통",
+     "is_unit": true,
+     "note": "판매사 블로그, VAT 여부 미기재"
+    },
+    {
+     "label": "약국냉장고 대형·수입",
+     "low": 4000000,
+     "high": 4000000,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0646",
+     "field": "공통",
+     "is_unit": true,
+     "note": "이상, 판매사 블로그"
+    },
+    {
+     "label": "인증형 스마트도어 쇼케이스 1도어(약 400L)",
+     "low": 1300000,
+     "high": 2800000,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1906",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "판매사 비교(A사 130만원대·B사 190만원대·자사 280만원대~), 무인 매장용"
+    },
+    {
+     "label": "Summit ARG12PV456(NSF 456) 게시가",
+     "low": 3723.55,
+     "high": 3723.55,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0649",
+     "field": "병원",
+     "is_unit": true,
+     "note": "의료 유통사 게시가, 12 cu ft"
+    },
+    {
+     "label": "NSF 456 의료용 냉장고 리테일 할인가",
+     "low": 1069.45,
+     "high": 2695.0,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0650",
+     "field": "병원",
+     "is_unit": true,
+     "note": "원문 미확인(검색 요약), 여러 모델·리테일 할인가"
+    }
+   ],
+   "cost_note": "밸리데이션 대당 별도 청구 흔함, 로거·알람 유무로 100만원+ 차이(EV-0645)",
+   "no_data": "",
+   "dropped": [
+    {
+     "text": "대당 300만~500만 원(스마트도어 쇼케이스)",
+     "why": "검색 요약 서술, 원문 대응 미확인(EV-1906 메모)"
+    },
+    {
+     "text": "일반 업소용 냉장고 30만~100만원",
+     "why": "비교 대상 일반 냉장고, 이 유형 아님(EV-0646)"
+    },
+    {
+     "text": "$3,622.64",
+     "why": "검색 요약 값, 열어 본 페이지 가격과 다름(EV-0649 메모)"
+    }
+   ]
+  },
+  {
+   "id": "TE-D09",
+   "unit": "보관함 1대",
+   "points": [
+    {
+     "label": "BS-TD750 마약 병원약국금고",
+     "low": 780000,
+     "high": 780000,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0657",
+     "field": "병원",
+     "is_unit": true,
+     "note": "오픈마켓(11번가) 판매가, 내화 이중금고"
+    },
+    {
+     "label": "BS-TD500 이중문 병원 약품 금고",
+     "low": 480000,
+     "high": 480000,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0657",
+     "field": "병원",
+     "is_unit": true,
+     "note": "오픈마켓 판매가(원문 대조 메모로 확인)"
+    },
+    {
+     "label": "미국산 마약류 보관함(국내 업체 비교 대상)",
+     "low": 100000000,
+     "high": 100000000,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "대",
+     "year": 2025,
+     "src": "EV-0474",
+     "field": "병원",
+     "is_unit": true,
+     "note": "'1억 원이 넘는' 하한값, 업체 주장(국산은 그 20~40% 수준이라 함), 제품 미특정"
+    },
+    {
+     "label": "Omnimed 181487 마약 캐비닛",
+     "low": 1239.0,
+     "high": 1239.0,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0658",
+     "field": "병원",
+     "is_unit": true,
+     "note": "판매 게시가, 2027-01 제조사 6% 인상 예고, 감사 SW 별매"
+    },
+    {
+     "label": "Omnimed 감사 소프트웨어 181490",
+     "low": 899.0,
+     "high": 899.0,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "개",
+     "year": 2026,
+     "src": "EV-0658",
+     "field": "병원",
+     "is_unit": false,
+     "note": "캐비닛 별매 SW 패키지"
+    },
+    {
+     "label": "키 잠금 의약품 캐비닛 가격대",
+     "low": 100,
+     "high": 3500,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0659",
+     "field": "병원",
+     "is_unit": true,
+     "note": "판매사 구매 가이드(자사 제품군 판매), 대부분 $250~1,500"
+    },
+    {
+     "label": "전자 키관리 시스템 가격대",
+     "low": 1000,
+     "high": 4500,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0659",
+     "field": "병원",
+     "is_unit": true,
+     "note": "판매사 구매 가이드"
+    },
+    {
+     "label": "디지털 마약 캐비닛 가격대",
+     "low": 4000,
+     "high": 7000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0659",
+     "field": "병원",
+     "is_unit": true,
+     "note": "판매사 구매 가이드(자사 제품군)"
+    },
+    {
+     "label": "Carstens 워크스테이션",
+     "low": 1000,
+     "high": 1000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2019,
+     "src": "EV-0661",
+     "field": "병원",
+     "is_unit": true,
+     "note": "'1,000달러 미만' 상한값, 기사 언급"
+    },
+    {
+     "label": "Harloff NC16C12 중형 마약 캐비닛",
+     "low": 1259.99,
+     "high": 1259.99,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0660",
+     "field": "병원",
+     "is_unit": true,
+     "note": "원문 미확인(검색 요약), 감사 기록 기능 없음"
+    },
+    {
+     "label": "Omnimed 감사 모델 마약 캐비닛",
+     "low": 1136.09,
+     "high": 1270.99,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0660",
+     "field": "병원",
+     "is_unit": true,
+     "note": "원문 미확인(검색 요약), 공급처별"
+    },
+    {
+     "label": "Omnimed Citadel Nex Gen 대형 마약 캐비닛",
+     "low": 2298.99,
+     "high": 2298.99,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0660",
+     "field": "병원",
+     "is_unit": true,
+     "note": "원문 미확인(검색 요약)"
+    },
+    {
+     "label": "기본 전자잠금 레귤레이터 캐비닛",
+     "low": 605.0,
+     "high": 605.0,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0660",
+     "field": "병원",
+     "is_unit": true,
+     "note": "원문 미확인(검색 요약)"
+    }
+   ],
+   "cost_note": "감사 소프트웨어 별매(Omnimed $899, EV-0658)",
+   "no_data": "",
+   "dropped": [
+    {
+     "text": "BS-TD310 420,000원",
+     "why": "같은 페이지 다른 제품, 용도(병원·약품) 미기재(EV-0657 대조 메모)"
+    },
+    {
+     "text": "ADC 5년 기준 대당 $30,000~100,000",
+     "why": "ADC 값이라 TE-E01에서 씀(EV-0659)"
+    }
+   ]
+  },
+  {
+   "id": "TE-D10",
+   "unit": "선반·매트 1개",
+   "points": [],
+   "cost_note": "가격 비공개(문의형)",
+   "no_data": "견적형(가격 문의)",
+   "dropped": [
+    {
+     "text": "월 8,980円·50,000円",
+     "why": "원문 대조 메모: 같은 비교표의 다른 서비스 값(EV-1614)"
+    }
+   ]
+  },
+  {
+   "id": "TE-D11",
+   "unit": "랙 1대",
+   "points": [
+    {
+     "label": "Lyon 중력 흐름 랙",
+     "low": 479.98,
+     "high": 479.98,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1623",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "'~부터' 시작가, 4단·단당 1,000lb, 화물 배송"
+    },
+    {
+     "label": "Unex Flow Cell 이동식 카톤 플로우 랙",
+     "low": 1277.99,
+     "high": 1448.99,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1624",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "원문 미확인(검색 요약), 목록별 가격"
+    },
+    {
+     "label": "Unex Flow Cell 특수 배송비",
+     "low": 130,
+     "high": 130,
+     "currency": "USD",
+     "basis": "기타",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1624",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "원문 미확인(검색 요약), 본체가와 별도"
+    },
+    {
+     "label": "Global Industrial 카톤 플로우 랙",
+     "low": 829,
+     "high": 1469,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1624",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "원문 미확인(검색 요약), '~부터', 3단·5단 스타터"
+    },
+    {
+     "label": "Platforms and Ladders 카톤 플로우 랙(48in 깊이 3단)",
+     "low": 1826,
+     "high": 1826,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1624",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "원문 미확인(검색 요약)"
+    },
+    {
+     "label": "Lyon 고하중 중력 흐름 랙",
+     "low": 822.91,
+     "high": 822.91,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1624",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "원문 미확인(검색 요약), '~부터', 단당 3,000lb"
+    },
+    {
+     "label": "ヨシカワ SUS304 슬라이드 수납 선반",
+     "low": 500000,
+     "high": 1000000,
+     "currency": "JPY",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1625",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "가격대, 컨테이너 별도, 납기 협의"
+    },
+    {
+     "label": "MISUMI 경사 선반 사양 랙",
+     "low": 58308,
+     "high": 132276,
+     "currency": "JPY",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1626",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "원문 미확인(검색 요약), 세별(소비세 별도)"
+    }
+   ],
+   "cost_note": "랙 단위 판매, 화물 배송·특수 배송비 별도(EV-1623, EV-1624)",
+   "no_data": "",
+   "dropped": []
+  },
+  {
+   "id": "TE-E01",
+   "unit": "캐비닛 1대",
+   "points": [
+    {
+     "label": "ADC 대당 비용(5년 기준)",
+     "low": 30000,
+     "high": 100000,
+     "currency": "USD",
+     "basis": "기타",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0659",
+     "field": "병원",
+     "is_unit": true,
+     "note": "판매사 구매 가이드, 5년 기준 대당(구매·리스 구분 미기재)"
+    },
+    {
+     "label": "SFDPH Omnicell 장비 매입·지원 5년 계약 총액",
+     "low": 3334120,
+     "high": 3334120,
+     "currency": "USD",
+     "basis": "사업비·총액",
+     "per": "계약(5년)",
+     "year": 2022,
+     "src": "EV-0667",
+     "field": "병원",
+     "is_unit": false,
+     "note": "리스 장비(캐비닛·포장기·캐러셀) 매입+라이선스·지원, 캐비닛 대수 미기재"
+    },
+    {
+     "label": "ZSFG 리스 장비 일회 매입",
+     "low": 2503134,
+     "high": 2503134,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "계약",
+     "year": 2022,
+     "src": "EV-0667",
+     "field": "병원",
+     "is_unit": false,
+     "note": "캐비닛·포장기·캐러셀 포함, 대수 미기재"
+    },
+    {
+     "label": "LHH 리스 장비 일회 매입",
+     "low": 104748,
+     "high": 104748,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "계약",
+     "year": 2022,
+     "src": "EV-0667",
+     "field": "병원",
+     "is_unit": false,
+     "note": "대수 미기재"
+    },
+    {
+     "label": "ZSFG 연간 지원",
+     "low": 453012,
+     "high": 453012,
+     "currency": "USD",
+     "basis": "유지보수(연)",
+     "per": "연",
+     "year": 2022,
+     "src": "EV-0667",
+     "field": "병원",
+     "is_unit": false,
+     "note": "라이선스·지원 연간"
+    },
+    {
+     "label": "LHH 연간 지원",
+     "low": 44340,
+     "high": 44340,
+     "currency": "USD",
+     "basis": "유지보수(연)",
+     "per": "연",
+     "year": 2022,
+     "src": "EV-0667",
+     "field": "병원",
+     "is_unit": false,
+     "note": "라이선스·지원 연간"
+    },
+    {
+     "label": "SFDPH 이전 리스 계약 최종가",
+     "low": 9881201,
+     "high": 9881201,
+     "currency": "USD",
+     "basis": "사업비·총액",
+     "per": "계약",
+     "year": 2022,
+     "src": "EV-0667",
+     "field": "병원",
+     "is_unit": false,
+     "note": "이전 Omnicell 리스 계약 전체, 기간 미기재"
+    },
+    {
+     "label": "SFDPH 이전 유지보수 계약",
+     "low": 2169510,
+     "high": 2169510,
+     "currency": "USD",
+     "basis": "사업비·총액",
+     "per": "계약",
+     "year": 2022,
+     "src": "EV-0667",
+     "field": "병원",
+     "is_unit": false,
+     "note": "이전 유지보수 계약 전체, 기간 미기재"
+    },
+    {
+     "label": "VA 인디애나폴리스 Omnicell 기존 시스템 부속·서비스 발주",
+     "low": 230972.11,
+     "high": 230972.11,
+     "currency": "USD",
+     "basis": "기타",
+     "per": "건",
+     "year": 2025,
+     "src": "EV-0682",
+     "field": "병원",
+     "is_unit": false,
+     "note": "원문 대조 메모 값, 연방 발주 금액"
+    }
+   ],
+   "cost_note": "메인+보조 조합; SFDPH는 리스 장비 매입+연간 지원 계약(EV-0667)",
+   "no_data": "",
+   "dropped": [
+    {
+     "text": "$358,686.43(머스코지)",
+     "why": "원문 대조 메모: 원문에 없음(EV-0682)"
+    },
+    {
+     "text": "165,000,000원(천안의료원 ADC 투찰)",
+     "why": "근거 ID가 EV가 아님(P-1115), 대수·공급 범위 미상"
+    },
+    {
+     "text": "389,000,000원(서산의료원 공동구매 낙찰)",
+     "why": "근거 ID가 EV가 아님(P-1118), 대수·공급 범위 미상"
+    },
+    {
+     "text": "$655,892(연간 추정)",
+     "why": "계약 연간 추정액, 총액·항목별 값과 겹침(EV-0667)"
+    }
+   ]
+  },
+  {
+   "id": "TE-E02",
+   "unit": "캐비닛 1대",
+   "points": [
+    {
+     "label": "수동 UHF RFID 태그(인레이·라벨)",
+     "low": 0.04,
+     "high": 0.25,
+     "currency": "USD",
+     "basis": "소모품·부품",
+     "per": "개",
+     "year": 2023,
+     "src": "EV-1679",
+     "field": "공통",
+     "is_unit": false,
+     "note": "판매사 가이드 범위, 수량 많을수록 낮아짐"
+    },
+    {
+     "label": "금속 부착용 RFID 태그",
+     "low": 0.75,
+     "high": 5.0,
+     "currency": "USD",
+     "basis": "소모품·부품",
+     "per": "개",
+     "year": 2023,
+     "src": "EV-1679",
+     "field": "공통",
+     "is_unit": false,
+     "note": "판매사 가이드 범위"
+    },
+    {
+     "label": "내구·특수 RFID 태그",
+     "low": 3,
+     "high": 15,
+     "currency": "USD",
+     "basis": "소모품·부품",
+     "per": "개",
+     "year": 2023,
+     "src": "EV-1679",
+     "field": "공통",
+     "is_unit": false,
+     "note": "판매사 가이드 범위"
+    },
+    {
+     "label": "능동 RFID 태그",
+     "low": 15,
+     "high": 50,
+     "currency": "USD",
+     "basis": "소모품·부품",
+     "per": "개",
+     "year": 2023,
+     "src": "EV-1679",
+     "field": "공통",
+     "is_unit": false,
+     "note": "판매사 가이드 범위, 상단 '이상'"
+    }
+   ],
+   "cost_note": "본체 가격 비공개(영업 문의), RFID형은 1회용 태그 비용 별도(EV-0683)",
+   "no_data": "",
+   "dropped": [
+    {
+     "text": "$42,000",
+     "why": "가격 아님: 과금 포착 개선 절감액(EV-0690)"
+    }
+   ]
+  },
+  {
+   "id": "TE-E03",
+   "unit": "캐비닛 1대",
+   "points": [
+    {
+     "label": "수동 UHF RFID 태그(인레이·라벨)",
+     "low": 0.04,
+     "high": 0.25,
+     "currency": "USD",
+     "basis": "소모품·부품",
+     "per": "개",
+     "year": 2023,
+     "src": "EV-1679",
+     "field": "공통",
+     "is_unit": false,
+     "note": "판매사 가이드 범위, 수량 많을수록 낮아짐"
+    },
+    {
+     "label": "금속 부착용 RFID 태그",
+     "low": 0.75,
+     "high": 5.0,
+     "currency": "USD",
+     "basis": "소모품·부품",
+     "per": "개",
+     "year": 2023,
+     "src": "EV-1679",
+     "field": "공통",
+     "is_unit": false,
+     "note": "판매사 가이드 범위"
+    },
+    {
+     "label": "내구·특수 RFID 태그",
+     "low": 3,
+     "high": 15,
+     "currency": "USD",
+     "basis": "소모품·부품",
+     "per": "개",
+     "year": 2023,
+     "src": "EV-1679",
+     "field": "공통",
+     "is_unit": false,
+     "note": "판매사 가이드 범위"
+    },
+    {
+     "label": "능동 RFID 태그",
+     "low": 15,
+     "high": 50,
+     "currency": "USD",
+     "basis": "소모품·부품",
+     "per": "개",
+     "year": 2023,
+     "src": "EV-1679",
+     "field": "공통",
+     "is_unit": false,
+     "note": "판매사 가이드 범위, 상단 '이상'"
+    },
+    {
+     "label": "Trace-ID 저가 금속 부착용 태그(소량)",
+     "low": 0.2,
+     "high": 0.55,
+     "currency": "USD",
+     "basis": "소모품·부품",
+     "per": "개",
+     "year": 2024,
+     "src": "EV-1680",
+     "field": "공통",
+     "is_unit": false,
+     "note": "소량 구매 시 태그당 약 20~55센트"
+    },
+    {
+     "label": "국산 RFID 리더기",
+     "low": 400000,
+     "high": 500000,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "대",
+     "year": 2017,
+     "src": "EV-1169",
+     "field": "병원",
+     "is_unit": false,
+     "note": "원문 미확인(검색 요약), 휴대형 리더로 보임, 캐비닛 아님"
+    },
+    {
+     "label": "중국산 RFID 태그",
+     "low": 60,
+     "high": 60,
+     "currency": "KRW",
+     "basis": "소모품·부품",
+     "per": "개",
+     "year": 2017,
+     "src": "EV-1169",
+     "field": "병원",
+     "is_unit": false,
+     "note": "원문 미확인(검색 요약), 개당 60원 수준"
+    }
+   ],
+   "cost_note": "캐비닛 가격 영업 문의; 태그 비용은 병원이 계속 부담(EV-1676)",
+   "no_data": "",
+   "dropped": [
+    {
+     "text": "병원당 수천만 원(인도네시아 캐비닛형)",
+     "why": "'수천만 원'으로만 서술, 숫자로 옮길 수 없음(EV-1170, 원문 미확인)"
+    },
+    {
+     "text": "$0.52(HID IQ OM 150)",
+     "why": "원문 대조 메모: 이 기사에 없음(다른 출처, EV-1680)"
+    }
+   ]
+  },
+  {
+   "id": "TE-E04",
+   "unit": "캐비닛 1대",
+   "points": [
+    {
+     "label": "GARANT Tool24 Smartline 서랍 캐비닛 시스템",
+     "low": 7124.25,
+     "high": 7124.25,
+     "currency": "EUR",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1684",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "부가세 별도, '~부터', 분할재 포함, 공구용"
+    },
+    {
+     "label": "GARANT 공구 소켓 장착 직립 캐비닛",
+     "low": 16163.25,
+     "high": 16163.25,
+     "currency": "EUR",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1684",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "부가세 별도, '~부터', 공구용"
+    }
+   ],
+   "cost_note": "병원용 제품 가격 자료 없음, 병원 밖 공구 캐비닛 값만 있음",
+   "no_data": "",
+   "dropped": []
+  },
+  {
+   "id": "TE-E05",
+   "unit": "자판기 1대",
+   "points": [
+    {
+     "label": "상업용 나선 자판기 신품(결제·원격 측정)",
+     "low": 3000,
+     "high": 6000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": null,
+     "src": "EV-0206",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "미국 시장 신품 범위, 판매사 설명, 산업용 아님"
+    }
+   ],
+   "cost_note": "상업용 나선 자판기 값만 있음, 산업용 공개 가격 없음",
+   "no_data": "",
+   "dropped": []
+  },
+  {
+   "id": "TE-E06",
+   "unit": "락커 1대",
+   "points": [
+    {
+     "label": "중국 스마트 셀프 락커(Winnsen)",
+     "low": 900,
+     "high": 1800,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": null,
+     "src": "EV-0177",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "원문 대조 메모 값, MOQ 1, FOB 표기 없음, 칸 수 미표시"
+    }
+   ],
+   "cost_note": "중국 리테일 락커 값만 있음, 산업용 락커 자판기 공개 가격 없음",
+   "no_data": "",
+   "dropped": []
+  },
+  {
+   "id": "TE-E07",
+   "unit": "캐비닛 1대",
+   "points": [
+    {
+     "label": "GARANT Tool24 Smartline 서랍 캐비닛 시스템",
+     "low": 7124.25,
+     "high": 7124.25,
+     "currency": "EUR",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1684",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "부가세 별도, '~부터', 분할재 포함, 공구용"
+    },
+    {
+     "label": "GARANT 공구 소켓 장착 직립 캐비닛",
+     "low": 16163.25,
+     "high": 16163.25,
+     "currency": "EUR",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1684",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "부가세 별도, '~부터', 공구용"
+    }
+   ],
+   "cost_note": "병원 밖 공구 캐비닛 값만 있음(부가세 별도, 시작가)",
+   "no_data": "",
+   "dropped": []
+  },
+  {
+   "id": "TE-E08",
+   "unit": "자판기 1대",
+   "points": [
+    {
+     "label": "나선식 자판기",
+     "low": 3500,
+     "high": 6000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": null,
+     "src": "EV-0178",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "약, 엘리베이터 기계 판매사 홍보 자료"
+    },
+    {
+     "label": "엘리베이터식 자판기",
+     "low": 7500,
+     "high": 12000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": null,
+     "src": "EV-0178",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "약, 엘리베이터 기계 판매사 홍보 자료"
+    },
+    {
+     "label": "SNBC XY 로봇팔+엘리베이터 자판기",
+     "low": 4000,
+     "high": 4500,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": null,
+     "src": "EV-0185",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "Alibaba 게시가, 1~12대 $4,500·13대 이상 $4,000, 약국·화장품용"
+    },
+    {
+     "label": "SNBC XY 자판기 샘플 가격",
+     "low": 10000,
+     "high": 10000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": null,
+     "src": "EV-0185",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "원문 대조 메모의 샘플 1대 가격"
+    }
+   ],
+   "cost_note": "배출 방식별 값 차이, 엘리베이터식이 더 비쌈(EV-0178)",
+   "no_data": "",
+   "dropped": [
+    {
+     "text": "약 2천억원(1995 시장 전망)",
+     "why": "가격 아님, 원문 대조: 원문에 없음(EV-0188)"
+    }
+   ]
+  },
+  {
+   "id": "TE-E09",
+   "unit": "로봇 1대",
+   "points": [
+    {
+     "label": "독일 약국 피킹 로봇 입문형",
+     "low": 70000,
+     "high": 70000,
+     "currency": "EUR",
+     "basis": "구매",
+     "per": "대",
+     "year": 2024,
+     "src": "EV-1191",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "약, '~부터', 업계 뉴스레터 인용"
+    },
+    {
+     "label": "독일 약국 피킹 로봇 모듈형",
+     "low": 100000,
+     "high": 100000,
+     "currency": "EUR",
+     "basis": "구매",
+     "per": "대",
+     "year": 2024,
+     "src": "EV-1191",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "초과, 업계 뉴스레터 인용"
+    },
+    {
+     "label": "약국 피킹 로봇 필수 유지보수 계약",
+     "low": 400,
+     "high": 500,
+     "currency": "EUR",
+     "basis": "유지보수(월)",
+     "per": "월",
+     "year": 2024,
+     "src": "EV-1191",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "약, 필수 계약"
+    },
+    {
+     "label": "NHS 트러스트 약국 로봇 투자",
+     "low": 300000,
+     "high": 300000,
+     "currency": "GBP",
+     "basis": "구매",
+     "per": "대",
+     "year": 2023,
+     "src": "EV-1761",
+     "field": "병원",
+     "is_unit": true,
+     "note": "원문 미확인(영상 설명), 투자액(설치 포함 여부 미기재)"
+    },
+    {
+     "label": "계명대 동산의료원 약국 로봇",
+     "low": 1000000000,
+     "high": 1000000000,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "대",
+     "year": 2023,
+     "src": "EV-1761",
+     "field": "병원",
+     "is_unit": true,
+     "note": "원문 미확인, 영상 제목 표기('10억짜리'), 기종 미기재"
+    }
+   ],
+   "cost_note": "필수 유지보수 월 €400~500 별도, 수명 동안 운영비≈구입가(EV-1191)",
+   "no_data": "",
+   "dropped": []
+  },
+  {
+   "id": "TE-E10",
+   "unit": "조제기 1대",
+   "points": [
+    {
+     "label": "ATC 전원부(SMPS) 교체 부품",
+     "low": 165000,
+     "high": 180000,
+     "currency": "KRW",
+     "basis": "소모품·부품",
+     "per": "개",
+     "year": 2023,
+     "src": "EV-1185",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "업체 견적 16.5만원, 온라인 구매 18만원, 약국 사례"
+    }
+   ],
+   "cost_note": "본체 가격 없음; 부품·카세트 교체비, 구독형(월 이용료) 있음(EV-1184)",
+   "no_data": "",
+   "dropped": [
+    {
+     "text": "수만 엔(카세트 신설)",
+     "why": "'수만 엔'으로만 서술, 숫자로 옮길 수 없음(EV-2306)"
+    },
+    {
+     "text": "수백만원대 PC 교환·수십만원대 부품 교체",
+     "why": "범위 서술뿐 숫자 없음(EV-1185)"
+    }
+   ]
+  },
+  {
+   "id": "TE-E11",
+   "unit": "자판기 1대",
+   "points": [],
+   "cost_note": "장비 가격 자료 없음",
+   "no_data": "가격 자료 없음(장비 가격)",
+   "dropped": [
+    {
+     "text": "연 $400,000+",
+     "why": "가격 아님: 미반납 수술복 수수료 절감 기대액(EV-1694)"
+    }
+   ]
+  },
+  {
+   "id": "TE-E12",
+   "unit": "락커 1대",
+   "points": [
+    {
+     "label": "중국 스마트 셀프 락커(Winnsen)",
+     "low": 900,
+     "high": 1800,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": null,
+     "src": "EV-0177",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "원문 대조 메모 값, MOQ 1, FOB 표기 없음, 칸 수 미표시"
+    }
+   ],
+   "cost_note": "공급사가 설치·유지보수 맡는 무투자형 주장(EV-1706); 그 밖은 문의",
+   "no_data": "",
+   "dropped": [
+    {
+     "text": "0(병원 투자비)",
+     "why": "공급사 주장(투자 없이 설치), 가격 점으로 쓰지 않음(EV-1706)"
+    }
+   ]
+  },
+  {
+   "id": "TE-E13",
+   "unit": "소프트웨어 1식",
+   "points": [
+    {
+     "label": "Omnimed 감사 소프트웨어 패키지 181490",
+     "low": 899.0,
+     "high": 899.0,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "개",
+     "year": 2026,
+     "src": "EV-0658",
+     "field": "병원",
+     "is_unit": true,
+     "note": "마약 캐비닛 별매 SW, 판매 게시가"
+    }
+   ],
+   "cost_note": "소프트웨어 단독 가격 대부분 없음; 서버 구독형 있음(EV-0693)",
+   "no_data": "",
+   "dropped": []
+  },
+  {
+   "id": "NEW-G3-01",
+   "unit": "키오스크 1대",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음(기기 가격·이용료 미확인)",
+   "dropped": []
+  },
+  {
+   "id": "NEW-G3-02",
+   "unit": "선반 시스템 1식",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음",
+   "dropped": []
+  },
+  {
+   "id": "NEW-G3-03",
+   "unit": "락커 1개",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음",
+   "dropped": []
+  },
+  {
+   "id": "NEW-G3-04",
+   "unit": "픽업 타워 1대",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음",
+   "dropped": []
+  },
+  {
+   "id": "NEW-G3-05",
+   "unit": "시스템 1식",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음",
+   "dropped": []
+  },
+  {
+   "id": "NEW-G3-07",
+   "unit": "검수기 1대",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음",
+   "dropped": []
+  },
+  {
+   "id": "NEW-G3-08",
+   "unit": "키오스크 1대",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음(근거 기록부에 EV 근거 없음, 수집 메모 P-1895만 있음)",
+   "dropped": [
+    {
+     "text": "월 9만~18만원(3년 약정)",
+     "why": "근거 ID가 EV가 아님(P-1895), 근거 기록부에 없음"
+    }
+   ]
+  },
+  {
+   "id": "TE-F01",
+   "unit": "도구 1식(리스트·카드)",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음",
+   "dropped": []
+  },
+  {
+   "id": "TE-F02",
+   "unit": "단말 1대",
+   "points": [
+    {
+     "label": "산업용 PDA",
+     "low": 1000000,
+     "high": 2000000,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1797",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "업체 블로그 서술('호가'), 스마트폰+링 스캐너 대안 판매사"
+    }
+   ],
+   "cost_note": "스마트폰+링 스캐너로 초기 투자 90%+ 절감 업체 주장(EV-1797)",
+   "no_data": "",
+   "dropped": []
+  },
+  {
+   "id": "TE-F03",
+   "unit": "표시기 1개",
+   "points": [
+    {
+     "label": "Ekko 유선 PTL 모듈",
+     "low": 150,
+     "high": 150,
+     "currency": "EUR",
+     "basis": "구매",
+     "per": "개",
+     "year": 2026,
+     "src": "EV-0214",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "공급사 비용 예시"
+    },
+    {
+     "label": "유선 PTL 칸당 전기 설치비(예시)",
+     "low": 100,
+     "high": 100,
+     "currency": "EUR",
+     "basis": "설치·공사",
+     "per": "칸",
+     "year": 2026,
+     "src": "EV-0214",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "공급사 비용 예시"
+    },
+    {
+     "label": "PTL 제어기·배선 자재",
+     "low": 5000,
+     "high": 5000,
+     "currency": "EUR",
+     "basis": "소모품·부품",
+     "per": "식",
+     "year": 2026,
+     "src": "EV-0214",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "약, 공급사 비용 예시"
+    },
+    {
+     "label": "유선 PTL 200모듈 시스템 총액(예시)",
+     "low": 55000,
+     "high": 55000,
+     "currency": "EUR",
+     "basis": "사업비·총액",
+     "per": "식",
+     "year": 2026,
+     "src": "EV-0214",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "약, 모듈 200개+칸 설치+제어기 합계, 공급사 예시"
+    },
+    {
+     "label": "유선 PTL 빈당 전기 설치비",
+     "low": 25,
+     "high": 150,
+     "currency": "EUR",
+     "basis": "설치·공사",
+     "per": "칸",
+     "year": 2026,
+     "src": "EV-0215",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "선반 배치에 따라, 같은 페이지 본문은 칸당 50~150유로"
+    },
+    {
+     "label": "PTL 램프",
+     "low": 50,
+     "high": 50,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "개",
+     "year": 2009,
+     "src": "EV-0216",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "약, 업계 인사 발언"
+    },
+    {
+     "label": "PTL 램프 모듈(SKU 면당)",
+     "low": 150,
+     "high": 250,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "개",
+     "year": null,
+     "src": "EV-0217",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "SEO형 해설 글, 대량 주문 시 낮아짐"
+    },
+    {
+     "label": "기본 PTL 시스템",
+     "low": 250000,
+     "high": 800000,
+     "currency": "USD",
+     "basis": "사업비·총액",
+     "per": "식",
+     "year": 2026,
+     "src": "EV-0218",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "원문 대조 메모 값(시설 규모·SKU 수에 따라), 3PL 홍보 글"
+    },
+    {
+     "label": "Voodoo 무선 PTL PoC 키트",
+     "low": 5000,
+     "high": 5000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "세트",
+     "year": null,
+     "src": "EV-0219",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "'~부터' 시작가"
+    }
+   ],
+   "cost_note": "유선형은 모듈 외에 칸별 전기 설치비·제어기 별도(EV-0214)",
+   "no_data": "",
+   "dropped": [
+    {
+     "text": "AMR GTP $1M~3M·자동 피킹 $250,000~$5M+",
+     "why": "PTL 값 아님(EV-0218 대조 메모)"
+    }
+   ]
+  },
+  {
+   "id": "TE-F04",
+   "unit": "풋월 1대",
+   "points": [
+    {
+     "label": "Voodoo 무선 표시기 PoC 키트(put-to-light 겸용)",
+     "low": 5000,
+     "high": 5000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "세트",
+     "year": null,
+     "src": "EV-0219",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "'~부터' 시작가, 풋월 전용 값 아님"
+    }
+   ],
+   "cost_note": "풋월 전용 공개 가격 미발견, 표시기 단가는 TE-F03 참고",
+   "no_data": "",
+   "dropped": []
+  },
+  {
+   "id": "TE-F05",
+   "unit": "라벨 1개",
+   "points": [
+    {
+     "label": "ESL 라벨 일반 가격대",
+     "low": 5,
+     "high": 20,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "개",
+     "year": 2026,
+     "src": "EV-1238",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "약, 상단 '이상', FAQ는 $5~12, 소매 POS 블로그"
+    },
+    {
+     "label": "SoluM Newton M3 2.2인치 ESL",
+     "low": 8,
+     "high": 10,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "개",
+     "year": 2026,
+     "src": "EV-1238",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "소매 POS 블로그"
+    },
+    {
+     "label": "EE-153R ESL",
+     "low": 10,
+     "high": 15,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "개",
+     "year": 2026,
+     "src": "EV-1238",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "소매 POS 블로그"
+    },
+    {
+     "label": "Minew 2.9인치 BLE ESL",
+     "low": 5,
+     "high": 13,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "개",
+     "year": 2026,
+     "src": "EV-1238",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "소매 POS 블로그"
+    },
+    {
+     "label": "ESL 게이트웨이",
+     "low": 300,
+     "high": 400,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1238",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "평균, 소매 POS 블로그"
+    },
+    {
+     "label": "ESL 관리 소프트웨어 선불",
+     "low": 500,
+     "high": 500,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "식",
+     "year": 2026,
+     "src": "EV-1238",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "약, 월 SaaS 요금 별도(금액 미기재)"
+    }
+   ],
+   "cost_note": "라벨 외에 게이트웨이·관리 SW 별도, 월 SaaS 요금 있음(EV-1238)",
+   "no_data": "",
+   "dropped": [
+    {
+     "text": "$100 이상(대형 프로모션 태그)",
+     "why": "소매 대형 프로모션 태그, 위치 표시용 아님(EV-1238)"
+    }
+   ]
+  },
+  {
+   "id": "TE-F06",
+   "unit": "스마트글라스 1대",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음(기기 가격 미확인)",
+   "dropped": []
+  },
+  {
+   "id": "TE-F07",
+   "unit": "헤드셋 1대",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음(1인당·헤드셋 가격 미발견)",
+   "dropped": []
+  },
+  {
+   "id": "TE-F08",
+   "unit": "작업대 1대",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음(작업대 단독 가격 미발견)",
+   "dropped": []
+  },
+  {
+   "id": "TE-F09",
+   "unit": "A-프레임 1식",
+   "points": [
+    {
+     "label": "A-프레임 설비 투자비",
+     "low": 500000,
+     "high": 500000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "식",
+     "year": null,
+     "src": "EV-0233",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "원문 미확인(위키 검색 요약), 하한값('50만 달러~수백만 달러')"
+    }
+   ],
+   "cost_note": "전용 바닥 공간 필요한 대형 설비 투자형(EV-0233)",
+   "no_data": "",
+   "dropped": []
+  },
+  {
+   "id": "TE-F10",
+   "unit": "장비 1대",
+   "points": [
+    {
+     "label": "Preferred Pack PP-60D2 계수·포장기",
+     "low": 36040,
+     "high": 36040,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1822",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "판매가(MSRP $34,000 표기), 철물 키트 포장용"
+    },
+    {
+     "label": "PP-60D2 대형 취급비",
+     "low": 150,
+     "high": 150,
+     "currency": "USD",
+     "basis": "기타",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1822",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "판매 페이지 추정 취급비"
+    },
+    {
+     "label": "계명대 동산병원 ADS 월 소모품비",
+     "low": 3000000,
+     "high": 3000000,
+     "currency": "KRW",
+     "basis": "소모품·부품",
+     "per": "월",
+     "year": 2019,
+     "src": "EV-1819",
+     "field": "병원",
+     "is_unit": false,
+     "note": "약, 병원 발표, 초기 구입·설치비 별도(금액 미기재)"
+    }
+   ],
+   "cost_note": "본체 외 월 소모품비·초기 구입·설치비 별도(EV-1819)",
+   "no_data": "",
+   "dropped": []
+  },
+  {
+   "id": "TE-F11",
+   "unit": "로봇 1대",
+   "points": [
+    {
+     "label": "Brightpick Autopicker RaaS 월 요금",
+     "low": 2190,
+     "high": 2190,
+     "currency": "USD",
+     "basis": "월 렌탈·구독",
+     "per": "대(월)",
+     "year": 2026,
+     "src": "EV-1667",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "'~부터', 3년 계약, 로봇·SW·유지보수·원격 지원 포함, 설치 규모·계약 기간에 따라"
+    },
+    {
+     "label": "Brightpick 구현비(로봇당)",
+     "low": 1000,
+     "high": 1000,
+     "currency": "USD",
+     "basis": "설치·공사",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1667",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "선불, 최소 7만 달러"
+    },
+    {
+     "label": "Brightpick 구현비 최소",
+     "low": 70000,
+     "high": 70000,
+     "currency": "USD",
+     "basis": "설치·공사",
+     "per": "식",
+     "year": 2026,
+     "src": "EV-1667",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "설치당 최소, 최소 로봇 15대"
+    },
+    {
+     "label": "Autopicker 2.0 출시가",
+     "low": 1900,
+     "high": 1900,
+     "currency": "USD",
+     "basis": "월 렌탈·구독",
+     "per": "대(월)",
+     "year": 2025,
+     "src": "EV-0305",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "원문 미확인(열리지 않음), 최소 3년 약정, 구매도 가능"
+    },
+    {
+     "label": "피스 피킹 로봇 구매가",
+     "low": 50000,
+     "high": 150000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": null,
+     "src": "EV-1669",
+     "field": "공통",
+     "is_unit": true,
+     "note": "원문 미확인(페이지 삭제), 안내 사이트 추정, 통합 비용 별도"
+    },
+    {
+     "label": "피스 피킹 로봇 RaaS",
+     "low": 2000,
+     "high": 8000,
+     "currency": "USD",
+     "basis": "월 렌탈·구독",
+     "per": "대(월)",
+     "year": null,
+     "src": "EV-1669",
+     "field": "공통",
+     "is_unit": false,
+     "note": "원문 미확인(페이지 삭제), 5년간 구매 대비 30~50% 프리미엄이라 함"
+    }
+   ],
+   "cost_note": "RaaS가 주류: 월 요금+로봇당 구현비, 최소 15대·3년(EV-1667)",
+   "no_data": "",
+   "dropped": [
+    {
+     "text": "월 1,900~2,200달러",
+     "why": "원문 대조 메모: 원문에 없음(EV-0306)"
+    }
+   ]
+  },
+  {
+   "id": "TE-F12",
+   "unit": "셀 1식",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음",
+   "dropped": []
+  },
+  {
+   "id": "TE-F13",
+   "unit": "검수 시스템 1식",
+   "points": [
+    {
+     "label": "리얼패킹 포장·출고 영상 기록 연 투입 비용(한 사례)",
+     "low": 3600000,
+     "high": 3600000,
+     "currency": "KRW",
+     "basis": "연 구독·라이선스",
+     "per": "연",
+     "year": 2026,
+     "src": "EV-1817",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "상한('미만'), 협찬 콘텐츠 사례"
+    }
+   ],
+   "cost_note": "구독형, 2개월 무료 PoC(EV-1817); 다른 방식 가격 미확인",
+   "no_data": "",
+   "dropped": []
+  },
+  {
+   "id": "TE-F14",
+   "unit": "봉인 실·라벨 1매",
+   "points": [
+    {
+     "label": "배달 안심 스티커 40×40mm 1,000매",
+     "low": 12000,
+     "high": 12000,
+     "currency": "KRW",
+     "basis": "소모품·부품",
+     "per": "묶음(1,000매)",
+     "year": 2026,
+     "src": "EV-1807",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "판매가(정가 16,500원, 최대할인가 9,600원), 외식 배달용, 의료용 아님"
+    }
+   ],
+   "cost_note": "1,000매 묶음 판매; 의료용 번호 실 가격 미확인",
+   "no_data": "",
+   "dropped": []
+  },
+  {
+   "id": "TE-F15",
+   "unit": "설비 1식",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음(키트 조립 설비 가격 미확인)",
+   "dropped": [
+    {
+     "text": "175억원",
+     "why": "가격 아님: 수술 보조 로봇 R&D 과제 정부 출연금(EV-1810)"
+    }
+   ]
+  },
+  {
+   "id": "TE-G01",
+   "unit": "컨베이어 1대",
+   "points": [
+    {
+     "label": "소형 PVC 벨트 컨베이어(216×13in)",
+     "low": 2099,
+     "high": 2099,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1830",
+     "field": "공통",
+     "is_unit": true,
+     "note": "원문 미확인(검색 요약), 마켓플레이스 판매자 상품"
+    }
+   ],
+   "cost_note": "국내 판매가 미발견, 미국 마켓플레이스 값만 있음",
+   "no_data": "",
+   "dropped": [
+    {
+     "text": "US$150(1m 주문)~US$4,100(1세트)",
+     "why": "단위가 섞여(1m·1세트) per 정할 수 없음(EV-1830 메모)"
+    }
+   ]
+  },
+  {
+   "id": "TE-G02",
+   "unit": "컨베이어 1대",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음(공개 가격 미발견)",
+   "dropped": [
+    {
+     "text": "$700,000(설비투자)",
+     "why": "가상 대형 프로젝트 예시, 실제 가격 아님(EV-0786)"
+    }
+   ]
+  },
+  {
+   "id": "TE-G03",
+   "unit": "디스태커 1대",
+   "points": [],
+   "cost_note": "견적·문의형(EV-0281)",
+   "no_data": "견적형(가격 문의)",
+   "dropped": []
+  },
+  {
+   "id": "TE-G04",
+   "unit": "버퍼 1식",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음",
+   "dropped": []
+  },
+  {
+   "id": "TE-G05",
+   "unit": "리프트 1대",
+   "points": [
+    {
+     "label": "Qimarox ProRunner MK5 기본형 게시가",
+     "low": 9390,
+     "high": 9390,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-2162",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "기본가, 캐리어 팔·컨베이어·운송·설치·펜스·제어 미포함, 같은 페이지 '$12,869부터'와 불일치"
+    },
+    {
+     "label": "ProRunner MK5 가격 설명란 값",
+     "low": 12869,
+     "high": 12869,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-2162",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "'~부터', 같은 페이지 기본가 $9,390과 불일치"
+    },
+    {
+     "label": "ProRunner MK5 설치 완료 구성",
+     "low": 25000,
+     "high": 35000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-2162",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "설치 완료 구성"
+    }
+   ],
+   "cost_note": "기본가에 캐리어 팔·운송·설치·펜스·제어 미포함(EV-2162)",
+   "no_data": "",
+   "dropped": []
+  },
+  {
+   "id": "TE-G06",
+   "unit": "분기 모듈 1개",
+   "points": [
+    {
+     "label": "90도 컨베이어 시스템",
+     "low": 1400,
+     "high": 2000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "개",
+     "year": 2026,
+     "src": "EV-2228",
+     "field": "공통",
+     "is_unit": true,
+     "note": "FOB, 최소 주문 1, 길이·구성 단위 불명"
+    },
+    {
+     "label": "산업용 8열 컨베이어 분류 시스템",
+     "low": 1700,
+     "high": 2100,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "개",
+     "year": 2026,
+     "src": "EV-2228",
+     "field": "공통",
+     "is_unit": true,
+     "note": "FOB, 최소 주문 1, 구성 단위 불명"
+    },
+    {
+     "label": "컨베이어 턴테이블",
+     "low": 1900,
+     "high": 2900,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "개",
+     "year": 2026,
+     "src": "EV-2228",
+     "field": "공통",
+     "is_unit": true,
+     "note": "최소 주문 1, 구성 단위 불명"
+    },
+    {
+     "label": "24V 전동 롤러 컨베이어",
+     "low": 600,
+     "high": 700,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "개",
+     "year": 2026,
+     "src": "EV-2228",
+     "field": "공통",
+     "is_unit": false,
+     "note": "FOB, 일반 롤러 구간(분기 장치 아님)"
+    }
+   ],
+   "cost_note": "중국 B2B 게시가만 있음, 구성 단위 불명(EV-2228)",
+   "no_data": "",
+   "dropped": []
+  },
+  {
+   "id": "TE-G07",
+   "unit": "스토퍼 1개",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음",
+   "dropped": []
+  },
+  {
+   "id": "TE-H01",
+   "unit": "패스박스 1개",
+   "points": [
+    {
+     "label": "Suzhou SUS304 정적 패스박스",
+     "low": 700,
+     "high": 800,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "개",
+     "year": null,
+     "src": "EV-0701",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "게시가, 1~4개 $800·5개 이상 $700, 인도 조건 미표기"
+    },
+    {
+     "label": "Clean Air Products CAP18W-SST 벽 부착형 패스스루 챔버",
+     "low": 3604,
+     "high": 3604,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": null,
+     "src": "EV-0702",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "게시가, 옆에 다른 SKU 표기가 있어 대응 확인 필요"
+    },
+    {
+     "label": "CleanPro 전용접 스테인리스 패스스루 챔버(12~30in)",
+     "low": 3741.64,
+     "high": 6991.32,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": null,
+     "src": "EV-0703",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "원문 대조 메모 값, 특가(정가 $3,818~7,134), 14in $4,002.32·18in $4,373.74"
+    },
+    {
+     "label": "ASI 10-8154 매립형 검체 패스스루",
+     "low": 359.95,
+     "high": 359.95,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "개",
+     "year": null,
+     "src": "EV-0704",
+     "field": "병원",
+     "is_unit": true,
+     "note": "유통사 게시가, 잠금 없음"
+    },
+    {
+     "label": "Bobrick B-50517 매립형 패스스루 캐비닛",
+     "low": 905.28,
+     "high": 905.28,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "개",
+     "year": null,
+     "src": "EV-0705",
+     "field": "병원",
+     "is_unit": true,
+     "note": "유통사 게시가, 의원 검체 전달용"
+    },
+    {
+     "label": "인도 SS304 클린룸 패스박스",
+     "low": 48000,
+     "high": 48000,
+     "currency": "INR",
+     "basis": "구매",
+     "per": "개",
+     "year": null,
+     "src": "EV-0710",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "B2B 마켓 게시가, 규격 미확인"
+    },
+    {
+     "label": "인도 정적 패스박스",
+     "low": 35000,
+     "high": 35000,
+     "currency": "INR",
+     "basis": "구매",
+     "per": "개",
+     "year": null,
+     "src": "EV-0710",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "원문 대조 메모(같은 페이지 Pass Box Static)"
+    }
+   ],
+   "cost_note": "국내·일본 제품은 가격협의·문의(EV-0708, EV-1911)",
+   "no_data": "",
+   "dropped": [
+    {
+     "text": "$2,900·$4,000·$5,400, 시작가 $3,138",
+     "why": "원문 대조 메모: 원문 값과 다름, 메모 값으로 바꿈(EV-0703)"
+    }
+   ]
+  },
+  {
+   "id": "TE-H02",
+   "unit": "캐비닛 1대(벽체 매립)",
+   "points": [
+    {
+     "label": "ASI 10-8154 매립형 검체 패스스루",
+     "low": 359.95,
+     "high": 359.95,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "개",
+     "year": null,
+     "src": "EV-0704",
+     "field": "병원",
+     "is_unit": true,
+     "note": "유통사 게시가, 소형 검체 패스스루(nurse server 값 아님)"
+    },
+    {
+     "label": "Bobrick B-50517 매립형 패스스루 캐비닛",
+     "low": 905.28,
+     "high": 905.28,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "개",
+     "year": null,
+     "src": "EV-0705",
+     "field": "병원",
+     "is_unit": true,
+     "note": "유통사 게시가, 소형 검체 패스스루(nurse server 값 아님)"
+    }
+   ],
+   "cost_note": "nurse server 가격 없음, 소형 검체 패스스루 값만 있음",
+   "no_data": "",
+   "dropped": []
+  },
+  {
+   "id": "TE-H03",
+   "unit": "캐비닛 1대",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음",
+   "dropped": []
+  },
+  {
+   "id": "TE-H04",
+   "unit": "카트 1대",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음",
+   "dropped": []
+  },
+  {
+   "id": "TE-H05",
+   "unit": "락커 1대",
+   "points": [
+    {
+     "label": "10칸 키오스크형 공동 무인 택배함",
+     "low": 3000000,
+     "high": 3000000,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "대",
+     "year": 2018,
+     "src": "EV-1885",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "약, '3백만원대', 2018 소비자가, 논문 저자 서술"
+    },
+    {
+     "label": "스마트폰 제어 PLC 모듈형 택배함(제안)",
+     "low": 1000000,
+     "high": 1000000,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "대",
+     "year": 2018,
+     "src": "EV-1885",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "약, 논문 제안 방식(기존 대비 약 1/3), 저자 서술"
+    },
+    {
+     "label": "중국 스마트 셀프 락커(Winnsen)",
+     "low": 900,
+     "high": 1800,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": null,
+     "src": "EV-0177",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "원문 대조 메모 값, MOQ 1, FOB 표기 없음, 칸 수 미표시"
+    }
+   ],
+   "cost_note": "구매 외에 월 요금 RaaS 방식도 있음(EV-0604)",
+   "no_data": "",
+   "dropped": []
+  },
+  {
+   "id": "TE-H06",
+   "unit": "수취 확인 장치 1대",
+   "points": [
+    {
+     "label": "인증형 스마트도어 쇼케이스 1도어(약 400L)",
+     "low": 1300000,
+     "high": 2800000,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1906",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "판매사 비교(130만·190만·280만원대~), 카드·QR 인증+카메라·무게 감지, 무인 매장용"
+    }
+   ],
+   "cost_note": "락커·로봇·쇼케이스에 붙여 씀; 단독 장치 값 없음, 쇼케이스 값만 있음",
+   "no_data": "",
+   "dropped": [
+    {
+     "text": "$2.01(요청 1건당 기사 시간)·$46,485(연 절감)",
+     "why": "가격 아님: 인건비 환산·절감 추정(EV-1887)"
+    },
+    {
+     "text": "대당 300만~500만 원",
+     "why": "검색 요약 서술, 원문 대응 미확인(EV-1906 메모)"
+    }
+   ]
+  },
+  {
+   "id": "NEW-G4-01",
+   "unit": "로봇 셀 1식",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음",
+   "dropped": []
+  }
+ ]
+}

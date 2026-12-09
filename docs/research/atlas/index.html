@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>기기 유형 도감</title>
-<meta name="claude:search" content="원내 물류와 소규모 풀필먼트에 쓰이는 기기 유형을 한눈에 훑어보는 도감. 입고부터 반송까지 흐름 단계별로 유형을 약 포장의 알약 칸처럼 보여 주고, 분류·도입 사례·가격 유형·자료 두께로 거르고 검색한다. 카드마다 생김새, 작동 방식, 크기, 가격, 변형, 대표 제품 링크와 이미지·영상 검색 링크가 있다. 장비 카탈로그, 기술 지도, 필드 가이드.">
+<meta name="claude:search" content="원내 물류와 소규모 풀필먼트에 쓰이는 기기 유형을 한눈에 훑어보는 도감. 입고부터 반송까지 흐름 단계별로 유형을 약 포장의 알약 칸처럼 보여 주고, 분류·도입 사례·가격 유형·자료 두께로 거르고 검색한다. 카드마다 생김새, 작동 방식, 크기, 가격, 원화로 바꾼 예상 비용(1개 구매가·월 렌탈가와 금액 근거), 변형, 대표 제품 링크와 이미지·영상 검색 링크가 있다. 장비 카탈로그, 기술 지도, 필드 가이드.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap">
@@ -89,6 +89,19 @@ dl.sp{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 10px;
 dl.sp dt{color:var(--mut);font-weight:700}
 dl.sp dd{margin:0}
 .pt{font-size:12px;border:1px solid var(--line);border-radius:4px;padding:0 5px;margin-left:4px;white-space:nowrap}
+.cost{border-top:1px solid var(--line);padding-top:8px;font-size:14px;line-height:1.45;display:grid;gap:4px}
+.cost h4{margin:0;font-size:14px}
+.cost h4 small{font-weight:400;color:var(--mut);font-size:13px;margin-left:6px}
+.cost .cr{margin:0;display:grid;grid-template-columns:8em minmax(0,1fr);gap:8px}
+.cost .cr b{color:var(--mut)}
+.cost .cr span{font-weight:800;font-variant-numeric:tabular-nums}
+.cost .cr small{color:var(--mut);font-weight:400;font-size:12px;margin-left:6px;white-space:nowrap}
+.cost .cn,.cost .nod{margin:0;color:var(--mut);font-size:13px}
+.cost summary{cursor:pointer;font-weight:700;font-size:13px;min-height:32px;padding-top:4px}
+.cost ul{list-style:none;margin:4px 0 6px;padding:0;display:grid;gap:6px;font-size:13px}
+.cost li{padding-left:8px;border-left:3px solid var(--pkd);overflow-wrap:anywhere}
+.cost li .k{font-weight:700;font-variant-numeric:tabular-nums}
+.cost li .m{color:var(--mut)}
 .use{display:grid;gap:4px;font-size:14px;line-height:1.45;border-top:1px solid var(--line);padding-top:8px}
 .use p{margin:0}
 .use b{margin-right:6px}
@@ -132,7 +145,7 @@ td .nm{appearance:none;background:none;border:0;padding:0;font:inherit;font-weig
 <div class="wrap">
 <div>
 <h1>기기 유형 도감</h1>
-<p class="lede">원내 물류(입고, 보관, 키트 준비, 운반, 수취, 반송)와 소규모 풀필먼트에 쓰이는 기기를 유형별로 모았다. 서비스 형상을 정하기 전에 어떤 기기가 있는지 빨리 알아보기 위한 자료이고, 평가나 추천이 아니다.</p>
+<p class="lede">원내 물류(입고, 보관, 키트 준비, 운반, 수취, 반송)와 소규모 풀필먼트에 쓰이는 기기를 유형별로 모았다. 카드마다 근거에 나온 금액을 원화로 바꾼 예상 비용을 붙였다. 서비스 형상을 정하기 전에 어떤 기기가 있는지 빨리 알아보기 위한 자료이고, 평가나 추천이 아니다.</p>
 </div>
 <div class="figs" id="figs" aria-live="polite"><div><b>…</b><span>불러오는 중</span></div></div>
 </div>
@@ -155,10 +168,11 @@ td .nm{appearance:none;background:none;border:0;padding:0;font:inherit;font-weig
 </section>
 <section class="band fil" aria-label="거르기">
 <div class="wrap">
-<div class="row"><input id="q" type="search" placeholder="이름, 영어 이름, 제품, 회사로 찾기 (예: 패스박스, AMR, Swisslog)" autocomplete="off"><select id="sort" aria-label="정렬"><option value="cls">분류 순</option><option value="name">이름 순</option><option value="lvl">자료 두꺼운 순</option><option value="prod">제품 많은 순</option></select><button class="tg" id="vcard" aria-pressed="true">카드</button><button class="tg" id="vlist" aria-pressed="false">한 줄씩</button></div>
+<div class="row"><input id="q" type="search" placeholder="이름, 영어 이름, 제품, 회사로 찾기 (예: 패스박스, AMR, Swisslog)" autocomplete="off"><select id="sort" aria-label="정렬"><option value="cls">분류 순</option><option value="name">이름 순</option><option value="lvl">자료 두꺼운 순</option><option value="prod">제품 많은 순</option><option value="buylo">1개 구매가 낮은 순</option><option value="buyhi">1개 구매가 높은 순</option></select><button class="tg" id="vcard" aria-pressed="true">카드</button><button class="tg" id="vlist" aria-pressed="false">한 줄씩</button></div>
 <div class="row" id="fcls"><span class="lb">분류</span></div>
 <div class="row" id="ffield"><span class="lb">도입 사례</span></div>
 <div class="row" id="fprice"><span class="lb">가격 자료</span></div>
+<div class="row" id="fcost"><span class="lb">원화 단가</span></div>
 <div class="row" id="flvl"><span class="lb">자료 두께</span></div>
 <div class="row"><p class="status" id="status">불러오는 중</p><button class="clr" id="clr">거르기 모두 풀기</button></div>
 </div>
@@ -170,6 +184,8 @@ td .nm{appearance:none;background:none;border:0;padding:0;font:inherit;font-weig
 <div class="wrap">
 <p>자료: R1 수집의 기술 카드, 근거, 사례, 플레이어 목록. 각 값은 근거 ID(EV), 사례 ID(CA), 플레이어 ID(P)로 거슬러 갈 수 있다. 원문 대조에서 요약과 다르게 나온 근거는 대조 메모의 값을 썼고 카드의 "근거와 원문 대조"에 적었다.</p>
 <p>가격은 근거에 나온 시점·통화 그대로다. 성능 수치는 대부분 공급사 주장이다. 사진은 싣지 않았고, 이미지 검색·영상 검색 링크는 카드의 영어 검색어로 바깥 검색 결과를 연다.</p>
+<p>예상 비용은 카드의 가격 근거에서 금액을 하나씩 뽑아 원화로 바꾼 것이다. "1개 구매"와 "월 렌탈·구독"은 유형의 1개(카드에 적은 단위)를 사거나 빌리는 금액만 모은 최저~최고이고, 설치·연동·유지보수·부품·사업 총액은 "금액 근거"에만 둔다. 물가 보정은 하지 않았고, 시점·조건(부가세, 할인, 해외 판매가, 공급사 주장)은 근거마다 적었다.</p>
+<p>환율(2026-12-03): 달러 1,319.6원, 유로 1,428.61원, 100엔 821.15원, 위안 198.29원 (<a href="https://biz.kebhana.com/cont/hanafx/file/Daily261204.pdf" target="_blank" rel="noopener noreferrer">하나은행 외환 일보</a>), 파운드 약 1,710.85원 (<a href="https://fxnx.com/en/analysis/gbpusd-2026-12-03" target="_blank" rel="noopener noreferrer">GBP/USD 1.29649</a> × 달러), 싱가포르 달러 약 1,020원 (<a href="https://continuumeconomics.com/a/ea8f2e8c/chart-usdsgd-update-extending-gains-room-to-12990-june-high" target="_blank" rel="noopener noreferrer">USD/SGD 약 1.293</a>로 어림), 스위스 프랑 약 1,552원 (<a href="https://continuumeconomics.com/a/8d169921/chart-usdchf-update-fresh-year-high-studies-rising" target="_blank" rel="noopener noreferrer">USD/CHF 약 0.85</a>로 어림), 뉴질랜드 달러 약 714원 (<a href="https://continuumeconomics.com/a/febe76d5/chart-nzdusd-update-consolidating-above-5410-low" target="_blank" rel="noopener noreferrer">NZD/USD 약 0.541</a>로 어림), 인도 루피 약 14.19원 (검색 결과 요약의 USD/INR 종가 92.97로 어림, 기사 원문은 열지 못함). 호주 달러는 환율을 찾지 못해 원래 통화로만 둔다.</p>
 <p id="built"></p>
 </div>
 </footer>
@@ -189,7 +205,7 @@ const gi=q=>'https://www.google.com/search?tbm=isch&q='+encodeURIComponent(q);
 const yt=q=>'https://www.youtube.com/results?search_query='+encodeURIComponent(q);
 const ext=(u,t,c)=>`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer"${c?` class="${c}"`:''}>${esc(t)}</a>`;
 let T=[],CLS={};
-let F={q:'',flow:'',cls:'',field:'',price:'',lvl:'',view:'card',sort:'cls'};
+let F={q:'',flow:'',cls:'',field:'',price:'',cost:'',lvl:'',view:'card',sort:'cls'};
 try{Object.assign(F,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(F))}catch(e){}};
 function prep(list){
@@ -212,6 +228,7 @@ function match(t,skipFlow){
   if(F.field){const f=t._f;if(F.field==='h'&&!(f==='hosp'||f==='both'))return false;if(F.field==='o'&&!(f==='oth'||f==='both'))return false;if(['both','hosp','oth','none'].includes(F.field)&&f!==F.field)return false}
   if(F.price&&(t.price_type||'자료 없음')!==F.price)return false;
   if(F.lvl&&t.data_level!==F.lvl)return false;
+  if(F.cost&&!cOK(t,F.cost))return false;
   return true;
 }
 function figs(){
@@ -233,9 +250,28 @@ function chips(){
   mk($('ffield'),'field',FIELDS.map(([v,l])=>[v,l,v?cnt(t=>fOK(t,v)):T.length]));
   const pts=[...new Set(T.map(t=>t.price_type||'자료 없음'))].sort();
   mk($('fprice'),'price',[['','전체',T.length],...pts.map(p=>[p,p,cnt(t=>(t.price_type||'자료 없음')===p)])]);
+  mk($('fcost'),'cost',COSTS.map(([v,l])=>[v,l,v?cnt(t=>cOK(t,v)):T.length]));
   mk($('flvl'),'lvl',[['','전체',T.length],...['두터움','보통','얇음'].map(l=>[l,l,cnt(t=>t.data_level===l)])]);
 }
+const COSTS=[['','전체'],['buy','1개 구매가 있음'],['rent','월 렌탈가 있음'],['part','단가 없이 금액만'],['none','금액 없음']];
+function cOK(t,v){const c=t.cost||{};const n=(c.pts||[]).length;return v==='buy'?!!c.buy:v==='rent'?!!c.rent:v==='part'?(n>0&&!c.buy&&!c.rent&&!c.sub):v==='none'?n===0:true}
 function fOK(t,v){const f=t._f;return v==='h'?(f==='hosp'||f==='both'):v==='o'?(f==='oth'||f==='both'):f===v}
+function won(v){if(v==null)return '';const a=Math.abs(v),f=(x,d)=>(+x.toFixed(d)).toLocaleString('ko-KR');
+  return a>=1e8?f(v/1e8,v/1e8>=100?0:v/1e8>=10?1:2)+'억':a>=1e4?f(v/1e4,v/1e4>=100?0:1)+'만':Math.round(v).toLocaleString('ko-KR')}
+function wr(lo,hi){const s=lo===hi?won(lo):won(lo)+'~'+won(hi);return /[만억]$/.test(s)?s+' 원':s+'원'}
+function amt(p){const f=x=>Number(x).toLocaleString('en-US',{maximumFractionDigits:2});return (p.lo===p.hi?f(p.lo):f(p.lo)+'~'+f(p.hi))+' '+p.c}
+function costBlock(t){
+  const c=t.cost;if(!c)return '';
+  const pts=c.pts||[],dr=c.drop||[];
+  const yr=r=>r.y&&r.y.length?(r.y[0]===r.y[r.y.length-1]?String(r.y[0]):r.y[0]+'~'+r.y[r.y.length-1]):'';
+  const rows=[['1개 구매',c.buy],['월 렌탈·구독',c.rent],['연 구독·라이선스',c.sub]].filter(x=>x[1]);
+  const li=pts.map(p=>`<li><span class="k">${esc(amt(p))}</span>${p.c!=='KRW'?(p.klo!=null?` <span class="m">≈ ${esc(wr(p.klo,p.khi))}</span>`:' <span class="m">원화 환산 안 함</span>'):''}<br>${esc(p.l)} · ${esc(p.b)}${p.per?' / '+esc(p.per):''}${p.u?'':' · 1개 단가 아님'}<br><span class="m">${esc([p.y,p.f,p.s,p.n].filter(Boolean).join(' · '))}</span></li>`).join('');
+  return `<div class="cost"><h4>예상 비용${c.unit?`<small>1개 = ${esc(c.unit)}</small>`:''}</h4>
+${rows.length?rows.map(([l,r])=>`<p class="cr"><b>${l}</b><span>${esc(wr(r.lo,r.hi))}<small>${r.n}건${yr(r)?' · '+yr(r):''}</small></span></p>`).join(''):`<p class="nod">${pts.length?'1개 단가로 볼 금액이 없다. 아래 금액은 부분·묶음·사업 단위 값이다.':esc(c.nodata||'가격 자료 없음')}</p>`}
+${c.note?`<p class="cn">${esc(c.note)}</p>`:''}
+${pts.length?`<details><summary>금액 근거 ${pts.length}건${dr.length?` · 뺀 금액 ${dr.length}건`:''}</summary><ul>${li}</ul>${dr.length?`<p class="cn">뺀 금액: ${esc(dr.map(d=>d.t+' ('+d.w+')').join('; '))}</p>`:''}</details>`:''}
+</div>`;
+}
 function card(t){
   const c=t.cases||{},ex=(c.examples||[]).join(', ');
   const vs=t._v.map(v=>`<li><b>${esc(v.name)}</b>${v.name_en?` <span class="ex">${esc(v.name_en)}</span>`:''}<br>${esc(v.what||'')}${v.looks?` · ${esc(v.looks)}`:''}${(v.examples||[]).length?`<br><span class="ex">예: ${esc(v.examples.join(', '))}</span>`:''}<br><span class="sl">${v.search_en?ext(gi(v.search_en),'이미지 검색')+ext(yt(v.search_en),'영상 검색'):''}</span></li>`).join('');
@@ -249,6 +285,7 @@ function card(t){
 <p class="what">${esc(t.what)}</p>
 ${t._flow.length?`<div class="fl">${t._flow.map(f=>`<span>${esc(f)}</span>`).join('')}</div>`:''}
 <dl class="sp"><dt>생김새</dt><dd>${esc(t.looks)}</dd><dt>작동</dt><dd>${esc(t.how)}</dd><dt>크기</dt><dd>${esc(t.size)}</dd><dt>용량</dt><dd>${esc(t.capacity)}</dd><dt>가격</dt><dd>${esc(t.price)}${t.price_type&&t.price_type!=='자료 없음'?`<span class="pt">${esc(t.price_type)}</span>`:''}</dd><dt>도입 단위</dt><dd>${esc(t.scale)}</dd></dl>
+${costBlock(t)}
 <div class="use"><p><span class="dot h"></span><b>병원</b>${esc(t.hospital)} <span class="n">사례 ${c.hospital|0}</span></p><p><span class="dot o"></span><b>병원 밖</b>${esc(t.other)} <span class="n">사례 ${c.other|0}</span></p><p><span class="dot k"></span><b>국내</b>${esc(t.korea)}</p>${has(t.watch)?`<p><b>알려진 문제</b>${esc(t.watch)}</p>`:''}${t.why_new?`<p><b>새 유형인 이유</b>${esc(t.why_new)}</p>`:''}</div>
 ${vs?`<div class="var"><h4>변형 ${t._v.length}</h4><ul>${vs}</ul></div>`:''}
 <div class="links">${t.search_en?ext(gi(t.search_en),'이미지 검색')+ext(yt(t.search_en),'영상 검색'):''}${vid}</div>
@@ -259,14 +296,16 @@ ${fl.length?`<h4 style="margin-top:10px">근거와 원문 대조</h4><ul class="
 </details>
 </div></article>`;
 }
+function lcost(t){const c=t.cost||{};return c.buy?'구매 '+wr(c.buy.lo,c.buy.hi):c.rent?'월 '+wr(c.rent.lo,c.rent.hi):c.sub?'연 '+wr(c.sub.lo,c.sub.hi):(c.pts||[]).length?'단가 없음, 금액 '+c.pts.length+'건':(t.price_type||'자료 없음')}
 function list(ts){
-  return `<div class="tbl"><table class="stack"><thead><tr><th>유형</th><th>분류</th><th>무엇</th><th>흐름</th><th>크기</th><th>가격</th><th>도입 사례</th></tr></thead><tbody>${ts.map(t=>`<tr><td data-l="유형"><span><button class="nm" data-go="${esc(t.id)}">${esc(t.name)}</button>${t._v.length?` <span class="pt">변형 ${t._v.length}</span>`:''}</span></td><td data-l="분류">${esc(t._L)}</td><td data-l="무엇">${esc(t.what)}</td><td data-l="흐름">${esc(t._flow.join(', '))}</td><td data-l="크기">${esc(t.size)}</td><td data-l="가격">${esc(t.price_type||'')}</td><td data-l="사례">${{both:'둘 다',hosp:'병원만',oth:'병원 밖만',none:'없음'}[t._f]}</td></tr>`).join('')}</tbody></table></div>`;
+  return `<div class="tbl"><table class="stack"><thead><tr><th>유형</th><th>분류</th><th>무엇</th><th>흐름</th><th>크기</th><th>예상 비용(1개)</th><th>도입 사례</th></tr></thead><tbody>${ts.map(t=>`<tr><td data-l="유형"><span><button class="nm" data-go="${esc(t.id)}">${esc(t.name)}</button>${t._v.length?` <span class="pt">변형 ${t._v.length}</span>`:''}</span></td><td data-l="분류">${esc(t._L)}</td><td data-l="무엇">${esc(t.what)}</td><td data-l="흐름">${esc(t._flow.join(', '))}</td><td data-l="크기">${esc(t.size)}</td><td data-l="비용">${esc(lcost(t))}</td><td data-l="사례">${{both:'둘 다',hosp:'병원만',oth:'병원 밖만',none:'없음'}[t._f]}</td></tr>`).join('')}</tbody></table></div>`;
 }
 function sorted(ts){
   const s=[...ts];
   const byC=(a,b)=>a._L.localeCompare(b._L)||(a._new-b._new)||String(a.id).localeCompare(String(b.id));
   if(F.sort==='name')s.sort((a,b)=>String(a.name).localeCompare(String(b.name),'ko'));
   else if(F.sort==='lvl')s.sort((a,b)=>b._lv-a._lv||byC(a,b));
+  else if(F.sort==='buylo'||F.sort==='buyhi'){const k=F.sort==='buylo'?1:-1,v=t=>t.cost&&t.cost.buy?(k>0?t.cost.buy.lo:t.cost.buy.hi):null;s.sort((a,b)=>{const x=v(a),y=v(b);return x==null&&y==null?byC(a,b):x==null?1:y==null?-1:k*(x-y)||byC(a,b)})}
   else if(F.sort==='prod')s.sort((a,b)=>b._p.length-a._p.length||byC(a,b));
   else s.sort(byC);
   return s;
@@ -274,7 +313,7 @@ function sorted(ts){
 function render(){
   const ts=sorted(T.filter(t=>match(t)));
   $('out').innerHTML=ts.length?(F.view==='list'?list(ts):`<div class="grid">${ts.map(card).join('')}</div>`):'<p class="empty">맞는 유형이 없다. 검색어나 거르기를 풀어 본다.</p>';
-  const parts=[F.flow&&`단계 ${F.flow}`,F.cls&&`분류 ${F.cls}`,F.field&&FIELDS.find(x=>x[0]===F.field)[1],F.price&&`가격 ${F.price}`,F.lvl&&`자료 ${F.lvl}`,F.q&&`"${F.q}"`].filter(Boolean);
+  const parts=[F.flow&&`단계 ${F.flow}`,F.cls&&`분류 ${F.cls}`,F.field&&FIELDS.find(x=>x[0]===F.field)[1],F.price&&`가격 ${F.price}`,F.cost&&COSTS.find(x=>x[0]===F.cost)[1],F.lvl&&`자료 ${F.lvl}`,F.q&&`"${F.q}"`].filter(Boolean);
   $('status').innerHTML=`<b>${ts.length}</b> / ${T.length} 유형 보임, 변형 <b>${ts.reduce((a,t)=>a+t._v.length,0)}</b>${parts.length?' · '+esc(parts.join(' · ')):''}`;
   $('vcard').setAttribute('aria-pressed',F.view!=='list');$('vlist').setAttribute('aria-pressed',F.view==='list');
   $('q').value=F.q;$('sort').value=F.sort;
@@ -282,7 +321,7 @@ function render(){
 }
 function go(id){
   const t=T.find(x=>x.id===id);if(!t)return;
-  if(!match(t)||F.view==='list'){F={...F,q:'',flow:'',cls:'',field:'',price:'',lvl:'',view:'card'};render()}
+  if(!match(t)||F.view==='list'){F={...F,q:'',flow:'',cls:'',field:'',price:'',cost:'',lvl:'',view:'card'};render()}
   const el=document.getElementById(id);if(!el)return;
   el.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
   el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1600);
@@ -298,7 +337,7 @@ $('q').addEventListener('input',e=>{clearTimeout(qt);qt=setTimeout(()=>{F.q=e.ta
 $('sort').addEventListener('change',e=>{F.sort=e.target.value;render()});
 $('vcard').addEventListener('click',()=>{F.view='card';render()});
 $('vlist').addEventListener('click',()=>{F.view='list';render()});
-$('clr').addEventListener('click',()=>{F={...F,q:'',flow:'',cls:'',field:'',price:'',lvl:''};render()});
+$('clr').addEventListener('click',()=>{F={...F,q:'',flow:'',cls:'',field:'',price:'',cost:'',lvl:''};render()});
 addEventListener('hashchange',()=>{const id=decodeURIComponent(location.hash.slice(1));if(id)go(id)});
 function boot(data){
   const arr=Array.isArray(data)?data:[...(data.types||[]),...(data.extra_types||[]).map(t=>({...t,_new:1}))];

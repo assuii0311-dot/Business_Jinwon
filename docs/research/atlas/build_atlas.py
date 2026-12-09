@@ -111,6 +111,14 @@ dup = sorted({i for i in ids if ids.count(i) > 1})
 stats["dup_ids"] = dup
 
 os.makedirs(f"{BASE}/site", exist_ok=True)
+COSTF = f"{BASE}/cost.json"
+CO = json.load(open(COSTF, encoding="utf-8")) if os.path.exists(COSTF) else None
+if CO:
+    for r in recs:
+        r["cost"] = CO["types"].get(r["id"])
+    stats["cost_points"] = sum(len((r.get("cost") or {}).get("pts") or []) for r in recs)
+    stats["cost_unit_buy"] = sum(1 for r in recs if (r.get("cost") or {}).get("buy"))
+    stats["cost_unit_rent"] = sum(1 for r in recs if (r.get("cost") or {}).get("rent"))
 body = "[\n" + ",\n".join(json.dumps(r, ensure_ascii=False) for r in recs) + "\n]\n"
 open(f"{BASE}/site/atlas.json", "w", encoding="utf-8").write(body)
 
@@ -135,7 +143,8 @@ for row in [
     ["원문 대조", "원문 대조 결과가 '일부 다름'·'원문에 없음'인 근거는 대조 메모의 값을 썼고 '원문 대조' 칸에 적었다."],
     ["새 유형", "어느 기술 카드에도 맞지 않아 근거·사례·플레이어에서 새로 뽑은 유형은 ID가 NEW-G#-nn 이다."],
     ["도입 사례", "사례 기록부에 병원 도입 사례가 있으면 병원, 병원 밖 사례가 있으면 병원 밖. 병원·병원 밖 칸의 서술은 사례가 없어도 근거에 나온 쓰임을 적은 것이다."],
-    ["시트", "유형(한 줄에 유형 하나), 변형(유형 안의 형태), 제품(대표 제품과 링크)"],
+    ["시트", "유형(한 줄에 유형 하나), 변형(유형 안의 형태), 제품(대표 제품과 링크), 비용 근거(가격 근거의 금액 하나가 한 줄), 환율"],
+    ["예상 비용", "유형 시트의 '1개 구매'·'월 렌탈' 칸은 비용 근거 시트에서 유형 1개 단가인 금액만 골라 원화 최저~최고를 낸 수식이다. 설치·연동·유지보수·부품·사업 총액은 비용 근거 시트에만 있다. 환율 시트의 노란 칸을 고치면 다시 계산된다. 물가 보정 없음."],
     ["집계", f"카드 유형 {stats['types']} + 새 유형 {stats['extra']} = {stats['types_final']}, 변형 {stats['variants_final']}, 제품 {stats['products_final']} (링크 {stats['linked_final']})"],
     ["겹친 새 유형", "묶음끼리 겹친 새 유형 " + str(len(merged_log)) + "개는 가까운 유형의 변형으로 합쳤다: " + "; ".join(f"{a} {b} → {c}" for a, b, c, d in merged_log)],
 ]:
@@ -168,19 +177,31 @@ def sheet(name, head, rows, widths):
     ws.auto_filter.ref = ws.dimensions
 
 j = lambda x: ", ".join(x) if isinstance(x, list) else (x or "")
+sys.path.insert(0, BASE)
+import costxl
+COSTH = ["1개 단위", "1개 구매 최저(원)", "1개 구매 최고(원)", "월 렌탈 최저(원)", "월 렌탈 최고(원)", "금액 근거 수", "비용 메모"] if CO else []
+COSTW = [16, 14, 14, 14, 14, 8, 40] if CO else []
+def costcols(t, n):
+    if not CO:
+        return []
+    c = t.get("cost") or {}
+    a = f"$A{n}"
+    return [c.get("unit", ""), costxl.unit_formula(a, "구매", "MINIFS"), costxl.unit_formula(a, "구매", "MAXIFS"),
+            costxl.unit_formula(a, "월 렌탈·구독", "MINIFS"), costxl.unit_formula(a, "월 렌탈·구독", "MAXIFS"),
+            costxl.count_formula(a), c.get("note") or c.get("nodata") or ""]
 sheet("유형", ["ID", "분류", "이름", "영어 이름", "새 유형", "무엇", "생김새", "작동", "흐름 단계", "도입 단위",
               "크기", "용량", "가격", "가격 유형", "도입 사례", "병원", "병원 밖", "국내", "병원 사례 수",
               "병원 밖 사례 수", "사례 예", "알려진 문제", "변형 수", "제품 수", "자료 두께", "새 유형인 이유",
-              "이미지 검색", "영상 검색", "근거", "원문 대조"],
+              "이미지 검색", "영상 검색", "근거", "원문 대조"] + COSTH,
       [[t.get("id"), t.get("class"), t.get("name"), t.get("name_en"), "예" if t.get("_new") else "",
         t.get("what"), t.get("looks"), t.get("how"), j(t.get("flow")), t.get("scale"), t.get("size"),
         t.get("capacity"), t.get("price"), t.get("price_type"), field(t), t.get("hospital"), t.get("other"),
         t.get("korea"), (t.get("cases") or {}).get("hospital"), (t.get("cases") or {}).get("other"),
         j((t.get("cases") or {}).get("examples")), t.get("watch"), len(t.get("variants") or []),
         len(t.get("products") or []), t.get("data_level"), t.get("why_new", ""),
-        gi(t.get("search_en")), yt(t.get("search_en")), j(t.get("evidence")), " / ".join(t.get("flags") or [])]
-       for t in recs],
-      [11, 16, 22, 22, 6, 36, 40, 40, 16, 24, 24, 24, 30, 10, 10, 36, 36, 30, 8, 8, 16, 30, 6, 6, 8, 30, 30, 30, 30, 40])
+        gi(t.get("search_en")), yt(t.get("search_en")), j(t.get("evidence")), " / ".join(t.get("flags") or [])] + costcols(t, n)
+       for n, t in enumerate(recs, 2)],
+      [11, 16, 22, 22, 6, 36, 40, 40, 16, 24, 24, 24, 30, 10, 10, 36, 36, 30, 8, 8, 16, 30, 6, 6, 8, 30, 30, 30, 30, 40] + COSTW)
 sheet("변형", ["유형 ID", "유형 이름", "변형", "영어 이름", "무엇", "생김새", "제품 예", "검색어", "이미지 검색", "영상 검색"],
       [[t.get("id"), t.get("name"), v.get("name"), v.get("name_en"), v.get("what"), v.get("looks"),
         j(v.get("examples")), v.get("search_en"), gi(v.get("search_en")), yt(v.get("search_en"))]
@@ -191,6 +212,14 @@ sheet("제품", ["유형 ID", "유형 이름", "제품", "회사", "국가", "�
         p.get("url"), p.get("url_note"), p.get("src")]
        for t in recs for p in (t.get("products") or [])],
       [11, 22, 26, 20, 10, 10, 50, 24, 12])
+if CO:
+    wsT = wb["유형"]
+    for row in wsT.iter_rows(min_row=2):
+        for c in row[-6:-2]:
+            c.number_format = costxl.WON
+    costxl.add_points_sheet(wb, [(t["id"], t["name"], t.get("cost")) for t in recs])
+    costxl.add_fx_sheet(wb, CO)
+    wb.calculation.fullCalcOnLoad = True
 wb.save(f"{BASE}/site/device-atlas.xlsx")
 
 if REPO:
@@ -200,6 +229,9 @@ if REPO:
     os.makedirs(f"{REPO}/atlas", exist_ok=True)
     shutil.copy(f"{BASE}/site/atlas.json", f"{REPO}/atlas/atlas.json")
     shutil.copy(f"{BASE}/ATLAS_RULES.md", f"{REPO}/atlas/ATLAS_RULES.md")
+    if CO:
+        shutil.copy(f"{BASE}/costxl.py", f"{REPO}/atlas/costxl.py")
+        shutil.copy(COSTF, f"{REPO}/atlas/cost.json")
 
 print(json.dumps({k: (v if not isinstance(v, list) else (len(v), v[:12])) for k, v in stats.items()},
                  ensure_ascii=False, indent=1))

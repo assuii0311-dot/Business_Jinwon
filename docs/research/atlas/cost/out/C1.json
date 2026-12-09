@@ -1,0 +1,2511 @@
+{
+ "group": "C1",
+ "types": [
+  {
+   "id": "TE-A01",
+   "unit": "로봇 1대",
+   "points": [
+    {
+     "label": "Pudu FlashBot 판매가(해외 리셀러)",
+     "low": 20000,
+     "high": 28000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": null,
+     "src": "EV-0081",
+     "field": "공통",
+     "is_unit": true,
+     "note": "리셀러 게시가, 한 페이지에 $20,000(사양 표)·$28,000(비교 표·FAQ) 두 값, 원문 대조 메모 값"
+    },
+    {
+     "label": "KEENON W3 판매가(해외 리셀러)",
+     "low": 29600,
+     "high": 29600,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": null,
+     "src": "EV-0080",
+     "field": "공통",
+     "is_unit": true,
+     "note": "리셀러 게시가 '~부터'(Starting at), 원문 대조 메모에서 확인한 값"
+    },
+    {
+     "label": "KT AI실내배송로봇 판매가(일시불)",
+     "low": 45250000,
+     "high": 45250000,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "대",
+     "year": 2024,
+     "src": "EV-1536",
+     "field": "병원",
+     "is_unit": true,
+     "note": "통신사 약관 공시가, 판매형만 있음, VAT 별도 여부 미기재"
+    },
+    {
+     "label": "KT 실내배송로봇 서비스 이용료(관제플랫폼·로보케어앱)",
+     "low": 50000,
+     "high": 50000,
+     "currency": "KRW",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2024,
+     "src": "EV-1536",
+     "field": "병원",
+     "is_unit": false,
+     "note": "판매형에 월 단위로 붙음, KT 무선상품 별도 가입 필요"
+    },
+    {
+     "label": "KT 실내배송로봇 로봇설치비",
+     "low": 4500000,
+     "high": 4500000,
+     "currency": "KRW",
+     "basis": "설치·공사",
+     "per": "대",
+     "year": 2024,
+     "src": "EV-1536",
+     "field": "병원",
+     "is_unit": false,
+     "note": "약관 '450만원/대'"
+    },
+    {
+     "label": "KT 실내배송로봇 엘리베이터 연동비",
+     "low": 5000000,
+     "high": 5000000,
+     "currency": "KRW",
+     "basis": "연동·통합",
+     "per": "대",
+     "year": 2024,
+     "src": "EV-1536",
+     "field": "병원",
+     "is_unit": false,
+     "note": "약관 '500만원/대', 환경에 따라 추가"
+    },
+    {
+     "label": "KT 자동문·스피드게이트 연동비(1~3대 기본)",
+     "low": 1800000,
+     "high": 1800000,
+     "currency": "KRW",
+     "basis": "연동·통합",
+     "per": "식",
+     "year": 2024,
+     "src": "EV-1536",
+     "field": "병원",
+     "is_unit": false,
+     "note": "자동문·게이트 1~3대 기본 요금"
+    },
+    {
+     "label": "KT 자동문·스피드게이트 추가 연동비",
+     "low": 600000,
+     "high": 600000,
+     "currency": "KRW",
+     "basis": "연동·통합",
+     "per": "대",
+     "year": 2024,
+     "src": "EV-1536",
+     "field": "병원",
+     "is_unit": false,
+     "note": "기본 1~3대 외 추가 1대당"
+    },
+    {
+     "label": "KT 실내배송로봇 AS 출동비",
+     "low": 30000,
+     "high": 30000,
+     "currency": "KRW",
+     "basis": "기타",
+     "per": "건",
+     "year": 2024,
+     "src": "EV-1536",
+     "field": "병원",
+     "is_unit": false,
+     "note": "AS 출동 1건당"
+    },
+    {
+     "label": "KT 실내배송로봇 이전 설치비",
+     "low": 4500000,
+     "high": 4500000,
+     "currency": "KRW",
+     "basis": "설치·공사",
+     "per": "건",
+     "year": 2024,
+     "src": "EV-1536",
+     "field": "병원",
+     "is_unit": false,
+     "note": "로봇 이전 설치 시"
+    },
+    {
+     "label": "KT 주문서비스 부가 이용료",
+     "low": 65000,
+     "high": 65000,
+     "currency": "KRW",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2024,
+     "src": "EV-1536",
+     "field": "병원",
+     "is_unit": false,
+     "note": "주문서비스를 더할 때"
+    },
+    {
+     "label": "병원 사용량 기반 RaaS 기본료(빅웨이브로보틱스)",
+     "low": 1000000,
+     "high": 1000000,
+     "currency": "KRW",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2024,
+     "src": "EV-0098",
+     "field": "병원",
+     "is_unit": true,
+     "note": "로봇 1대당 '100여만원' 기본료, 원문 대조 메모 값, 인용문에 기간 표기 없어 월 요금으로 봄(가격 기준표 KRW/대/월)"
+    },
+    {
+     "label": "병원 사용량 기반 RaaS 최대 요금",
+     "low": 1500000,
+     "high": 2000000,
+     "currency": "KRW",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2024,
+     "src": "EV-0098",
+     "field": "병원",
+     "is_unit": true,
+     "note": "사용량에 따른 최대 '150만~200만원', 원문 대조 메모 값, 기간 표기 없음(월로 봄)"
+    },
+    {
+     "label": "승강기 API 연동비(승강기 뱅크당)",
+     "low": 15000,
+     "high": 30000,
+     "currency": "USD",
+     "basis": "연동·통합",
+     "per": "승강기 뱅크",
+     "year": null,
+     "src": "EV-0068",
+     "field": "병원",
+     "is_unit": false,
+     "note": "제3자 가이드 추정, 근거 미표기, 원문 미확인(페이지 삭제)"
+    },
+    {
+     "label": "승강기 연동비(국내 업계 보도)",
+     "low": 10000000,
+     "high": 10000000,
+     "currency": "KRW",
+     "basis": "연동·통합",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0107",
+     "field": "공통",
+     "is_unit": false,
+     "note": "로봇기업 건의 보도(주장), 승강기 제조사마다 통신 방식이 달라 '대당 1천만원'"
+    }
+   ],
+   "cost_note": "본체 외 설치비·승강기·자동문 연동비가 붙고 병원 RaaS 월 요금도 있다(EV-1536, EV-0098)",
+   "no_data": "",
+   "dropped": [
+    {
+     "text": "할부 월 393만·205만·141.5만 원(총 4,711만·4,897만·5,092만 원)",
+     "why": "일시불 4,525만 원과 같은 구매의 할부 납입액·할부 총액이라 중복(EV-1536)"
+    },
+    {
+     "text": "렌털 연 약 1억 2,600만 원 절감",
+     "why": "절감액이라 가격 아님, 본문에서 확인 못함(EV-2003)"
+    }
+   ]
+  },
+  {
+   "id": "TE-A02",
+   "unit": "로봇 1대",
+   "points": [
+    {
+     "label": "KT AI서빙로봇 판매가(일시불)",
+     "low": 20000000,
+     "high": 20000000,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "대",
+     "year": 2024,
+     "src": "EV-1534",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "통신사 약관 공시가, 판매형 VAT 별도 여부 미기재"
+    },
+    {
+     "label": "KT 서빙로봇 임대형 월 이용료(신규)",
+     "low": 600000,
+     "high": 900000,
+     "currency": "KRW",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2024,
+     "src": "EV-1534",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "약정 36·24·12개월 월 60만·80만·90만 원, 단말 임대료·관제·AI 서비스 포함, VAT 별도"
+    },
+    {
+     "label": "KT 서빙로봇 임대형 재약정 월 이용료",
+     "low": 300000,
+     "high": 450000,
+     "currency": "KRW",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2024,
+     "src": "EV-1534",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "재약정 요금제(재약정 적용 12개월), VAT 별도"
+    },
+    {
+     "label": "KT 서빙로봇 유예형 월 이용료",
+     "low": 440000,
+     "high": 440000,
+     "currency": "KRW",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2024,
+     "src": "EV-1534",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "36개월, 서비스 이용료 월 5만 원 별도"
+    },
+    {
+     "label": "KT 서빙로봇 유예형 종료 후 유예대금",
+     "low": 3000000,
+     "high": 3000000,
+     "currency": "KRW",
+     "basis": "기타",
+     "per": "대",
+     "year": 2024,
+     "src": "EV-1534",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "유예형 36개월 종료 후 내는 유예대금"
+    },
+    {
+     "label": "KT 서빙로봇 서비스 이용료(판매형·유예형)",
+     "low": 50000,
+     "high": 50000,
+     "currency": "KRW",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2024,
+     "src": "EV-1534",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "판매형·유예형에 월 단위로 붙음"
+    }
+   ],
+   "cost_note": "판매(일시불)·임대(월)·유예형 요금이 있고 판매형엔 월 서비스 이용료가 붙는다(EV-1534)",
+   "no_data": "",
+   "dropped": [
+    {
+     "text": "할부 월 171만·87만·60만 원",
+     "why": "일시불 2,000만 원과 같은 구매의 할부 납입액이라 중복(EV-1534)"
+    },
+    {
+     "text": "도입 비용 포함 월 약 8만 엔 비용 절감",
+     "why": "절감액이라 가격 아님, 원문 미확인(EV-0402)"
+    }
+   ]
+  },
+  {
+   "id": "TE-A03",
+   "unit": "로봇 1대",
+   "points": [
+    {
+     "label": "Pudu FlashBot 판매가(해외 리셀러)",
+     "low": 20000,
+     "high": 28000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": null,
+     "src": "EV-0081",
+     "field": "공통",
+     "is_unit": true,
+     "note": "리셀러 게시가, 한 페이지에 $20,000(사양 표)·$28,000(비교 표·FAQ) 두 값, 원문 대조 메모 값"
+    },
+    {
+     "label": "KT AI실내배송로봇 판매가(일시불)",
+     "low": 45250000,
+     "high": 45250000,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "대",
+     "year": 2024,
+     "src": "EV-1536",
+     "field": "병원",
+     "is_unit": true,
+     "note": "통신사 약관 공시가, 판매형만 있음, VAT 별도 여부 미기재"
+    },
+    {
+     "label": "KT 실내배송로봇 서비스 이용료(관제플랫폼·로보케어앱)",
+     "low": 50000,
+     "high": 50000,
+     "currency": "KRW",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2024,
+     "src": "EV-1536",
+     "field": "병원",
+     "is_unit": false,
+     "note": "판매형에 월 단위로 붙음, KT 무선상품 별도 가입 필요"
+    },
+    {
+     "label": "KT 실내배송로봇 로봇설치비",
+     "low": 4500000,
+     "high": 4500000,
+     "currency": "KRW",
+     "basis": "설치·공사",
+     "per": "대",
+     "year": 2024,
+     "src": "EV-1536",
+     "field": "병원",
+     "is_unit": false,
+     "note": "약관 '450만원/대'"
+    },
+    {
+     "label": "KT 실내배송로봇 엘리베이터 연동비",
+     "low": 5000000,
+     "high": 5000000,
+     "currency": "KRW",
+     "basis": "연동·통합",
+     "per": "대",
+     "year": 2024,
+     "src": "EV-1536",
+     "field": "병원",
+     "is_unit": false,
+     "note": "약관 '500만원/대', 환경에 따라 추가"
+    },
+    {
+     "label": "KT 자동문·스피드게이트 연동비(1~3대 기본)",
+     "low": 1800000,
+     "high": 1800000,
+     "currency": "KRW",
+     "basis": "연동·통합",
+     "per": "식",
+     "year": 2024,
+     "src": "EV-1536",
+     "field": "병원",
+     "is_unit": false,
+     "note": "자동문·게이트 1~3대 기본 요금"
+    },
+    {
+     "label": "KT 자동문·스피드게이트 추가 연동비",
+     "low": 600000,
+     "high": 600000,
+     "currency": "KRW",
+     "basis": "연동·통합",
+     "per": "대",
+     "year": 2024,
+     "src": "EV-1536",
+     "field": "병원",
+     "is_unit": false,
+     "note": "기본 1~3대 외 추가 1대당"
+    },
+    {
+     "label": "KT 실내배송로봇 AS 출동비",
+     "low": 30000,
+     "high": 30000,
+     "currency": "KRW",
+     "basis": "기타",
+     "per": "건",
+     "year": 2024,
+     "src": "EV-1536",
+     "field": "병원",
+     "is_unit": false,
+     "note": "AS 출동 1건당"
+    },
+    {
+     "label": "KT 실내배송로봇 이전 설치비",
+     "low": 4500000,
+     "high": 4500000,
+     "currency": "KRW",
+     "basis": "설치·공사",
+     "per": "건",
+     "year": 2024,
+     "src": "EV-1536",
+     "field": "병원",
+     "is_unit": false,
+     "note": "로봇 이전 설치 시"
+    },
+    {
+     "label": "KT 주문서비스 부가 이용료",
+     "low": 65000,
+     "high": 65000,
+     "currency": "KRW",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2024,
+     "src": "EV-1536",
+     "field": "병원",
+     "is_unit": false,
+     "note": "주문서비스를 더할 때"
+    }
+   ],
+   "cost_note": "Relay는 구매 불가(리스·구독), 국내 약관은 판매가에 설치·연동비 별도(EV-1566, EV-1536)",
+   "no_data": "",
+   "dropped": [
+    {
+     "text": "할부 월 393만·205만·141.5만 원(총 4,711만·4,897만·5,092만 원)",
+     "why": "일시불 4,525만 원과 같은 구매의 할부 납입액·할부 총액이라 중복(EV-1536)"
+    }
+   ]
+  },
+  {
+   "id": "TE-A04",
+   "unit": "로봇 1대",
+   "points": [
+    {
+     "label": "MiR250 미국 유통 판매가",
+     "low": 59440,
+     "high": 64790,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0003",
+     "field": "공통",
+     "is_unit": true,
+     "note": "미국 유통 판매가, 상부 모듈 별도"
+    },
+    {
+     "label": "AMR 평균 가격",
+     "low": 20000,
+     "high": 20000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2021,
+     "src": "EV-0396",
+     "field": "공통",
+     "is_unit": true,
+     "note": "업계 기사의 평균가 추정('약')"
+    },
+    {
+     "label": "유진로봇 고카트 공급가",
+     "low": 50000000,
+     "high": 50000000,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "대",
+     "year": 2018,
+     "src": "EV-0103",
+     "field": "병원",
+     "is_unit": true,
+     "note": "을지대병원 2대 공급 계약 보도, 1대당 '약 5000만원'(원문 대조 메모)"
+    },
+    {
+     "label": "Locus 로봇 RaaS 월 요금(추정)",
+     "low": 2000,
+     "high": 2000,
+     "currency": "USD",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1522",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "애널리스트 추정(공시가 아님), 하드웨어·SW·유지보수·지원 포함"
+    },
+    {
+     "label": "트위니 나르고 오더피킹 구독형 렌탈",
+     "low": 1000000,
+     "high": 1000000,
+     "currency": "KRW",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1528",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "'월 100만 원 수준', 계약 기간·포함 범위·최소 대수는 기사에 없음"
+    }
+   ],
+   "cost_note": "구매 외 로봇당 월 RaaS 요금이 있고 MiR250은 상부 모듈이 별도다(EV-0003, EV-1522)",
+   "no_data": "",
+   "dropped": [
+    {
+     "text": "AGV 평균 약 $75,000",
+     "why": "AGV 가격이라 이 유형 아님(TE-A07에 씀, EV-0396)"
+    },
+    {
+     "text": "소형 분류용 AMR $4,000",
+     "why": "소형 분류용 AMR은 다른 기종(EV-0396)"
+    },
+    {
+     "text": "ARR 약 $180M",
+     "why": "회사 매출 추정이라 가격 아님(EV-1522)"
+    }
+   ]
+  },
+  {
+   "id": "TE-A05",
+   "unit": "로봇 1대",
+   "points": [
+    {
+     "label": "MiR250 Hook 판매가",
+     "low": 42000,
+     "high": 42000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1357",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "제3자 집계 사이트(MSRP·현재가 같음), 가격 출처 미표기"
+    },
+    {
+     "label": "MiR250 Hook 리스",
+     "low": 1167,
+     "high": 1167,
+     "currency": "USD",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1357",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "제3자 사이트의 통상 리스 월액"
+    },
+    {
+     "label": "MiR250 Hook 연 유지보수(추정)",
+     "low": 3360,
+     "high": 5040,
+     "currency": "USD",
+     "basis": "유지보수(연)",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1357",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "구매가의 8~12%(업계 평균 기준) 추정"
+    },
+    {
+     "label": "MiR250 Hook 중고 매물",
+     "low": 13000,
+     "high": 13000,
+     "currency": "EUR",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1357",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "이탈리아 중고 매물, 부가세 별도, 메모의 검색 요약 값(원문 미확인)"
+    },
+    {
+     "label": "MiR Care 점검 플랜(MiR250 Hook/Shelf)",
+     "low": 4499,
+     "high": 4499,
+     "currency": "USD",
+     "basis": "유지보수(연)",
+     "per": "대",
+     "year": null,
+     "src": "EV-1358",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "재판매사 전단, 연 2회 방문 점검(상부 모듈 점검 포함), 플랜 기간 표기 없음, 10대 이상 10%·15대 이상 15% 할인"
+    },
+    {
+     "label": "MiR Care 점검 플랜 추가 로봇",
+     "low": 2599,
+     "high": 2599,
+     "currency": "USD",
+     "basis": "유지보수(연)",
+     "per": "대",
+     "year": null,
+     "src": "EV-1358",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "추가 로봇 1대당, 재판매사 전단, 연 2회 방문 점검(상부 모듈 점검 포함), 플랜 기간 표기 없음"
+    }
+   ],
+   "cost_note": "구매 외 연 유지보수·케어 플랜이 따로 붙고 월 리스도 있다(EV-1357, EV-1358)",
+   "no_data": "",
+   "dropped": [
+    {
+     "text": "5년 TCO $58,800",
+     "why": "구매·유지비를 합친 5년 총액이라 다른 점과 겹침, 메모의 검색 요약(EV-1357)"
+    },
+    {
+     "text": "MiR 500/600 $5,299·MiR 1000/1350 $5,999",
+     "why": "다른 기종(대형 MiR) 점검 플랜이라 이 유형 금액 아님(EV-1358)"
+    }
+   ]
+  },
+  {
+   "id": "TE-A06",
+   "unit": "로봇 1대",
+   "points": [
+    {
+     "label": "Aethon TUG 판매가(제3자 사이트)",
+     "low": 100000,
+     "high": 100000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0386",
+     "field": "병원",
+     "is_unit": true,
+     "note": "제조사 공식가 아님(제3자 사이트 제시가)"
+    },
+    {
+     "label": "Aethon TUG RaaS",
+     "low": 3500,
+     "high": 3500,
+     "currency": "USD",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0386",
+     "field": "병원",
+     "is_unit": true,
+     "note": "제3자 사이트 제시가"
+    },
+    {
+     "label": "Aethon TUG 연 유지보수(추정)",
+     "low": 15000,
+     "high": 20000,
+     "currency": "USD",
+     "basis": "유지보수(연)",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0386",
+     "field": "병원",
+     "is_unit": false,
+     "note": "구매가의 15~20%(업계 평균 기준) 추정"
+    },
+    {
+     "label": "Aethon TUG 판매가(같은 사이트 다른 글)",
+     "low": 120000,
+     "high": 160000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0386",
+     "field": "병원",
+     "is_unit": true,
+     "note": "같은 사이트 2026-03 다른 글 값, 이 주소에서 대조 안 됨(원문 미확인)"
+    },
+    {
+     "label": "Aethon TUG RaaS(같은 사이트 다른 글)",
+     "low": 3000,
+     "high": 5000,
+     "currency": "USD",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0386",
+     "field": "병원",
+     "is_unit": true,
+     "note": "같은 사이트 2026-03 다른 글 값, 이 주소에서 대조 안 됨(원문 미확인)"
+    },
+    {
+     "label": "UCSF TUG 27대 도입 총비용",
+     "low": 6000000,
+     "high": 6000000,
+     "currency": "USD",
+     "basis": "사업비·총액",
+     "per": "병원",
+     "year": 2016,
+     "src": "EV-1176",
+     "field": "병원",
+     "is_unit": false,
+     "note": "TUG 27대·병원 인프라 변경 포함 '약 600만 달러'"
+    }
+   ],
+   "cost_note": "구매 외 연 유지보수(구매가 15~20%)와 RaaS 월 요금 선택지가 있다(EV-0386)",
+   "no_data": "",
+   "dropped": []
+  },
+  {
+   "id": "TE-A07",
+   "unit": "AGV 1대",
+   "points": [
+    {
+     "label": "병원 AGV 단가",
+     "low": 90000,
+     "high": 90000,
+     "currency": "EUR",
+     "basis": "구매",
+     "per": "대",
+     "year": 2017,
+     "src": "EV-1253",
+     "field": "병원",
+     "is_unit": true,
+     "note": "'€90,000 이상'(하한값), 논문 결론 서술"
+    },
+    {
+     "label": "AGV 평균 가격",
+     "low": 75000,
+     "high": 75000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2021,
+     "src": "EV-0396",
+     "field": "공통",
+     "is_unit": true,
+     "note": "업계 기사의 평균가 추정('약')"
+    },
+    {
+     "label": "카메라 유도 AGV(리코인더스트리)",
+     "low": 1500000,
+     "high": 1500000,
+     "currency": "JPY",
+     "basis": "구매",
+     "per": "대",
+     "year": 2017,
+     "src": "EV-2148",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "전시회 출품가 '약 150만 엔'"
+    },
+    {
+     "label": "자기 테이프(주행 라인)",
+     "low": 1000,
+     "high": 1000,
+     "currency": "JPY",
+     "basis": "소모품·부품",
+     "per": "m",
+     "year": 2017,
+     "src": "EV-2148",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "'1m에 1,000엔 정도'"
+    },
+    {
+     "label": "병원용 자기 유도 가이드 센서(MACOME GS)",
+     "low": 10000,
+     "high": 100000,
+     "currency": "JPY",
+     "basis": "소모품·부품",
+     "per": "개",
+     "year": 2026,
+     "src": "EV-2149",
+     "field": "병원",
+     "is_unit": false,
+     "note": "센서 부품 가격대(차량 전체 아님), 납기는 수량별 상담"
+    }
+   ],
+   "cost_note": "차량 외 바닥 자기 테이프(m당)·유도 센서 등 경로 부설 비용이 든다(EV-2148, EV-2149)",
+   "no_data": "",
+   "dropped": [
+    {
+     "text": "AMR 평균 약 $20,000",
+     "why": "AMR 가격이라 이 유형 아님(EV-0396)"
+    },
+    {
+     "text": "소형 분류용 AMR $4,000",
+     "why": "AMR 가격이라 이 유형 아님(EV-0396)"
+    }
+   ]
+  },
+  {
+   "id": "TE-A08",
+   "unit": "카트 로봇 1대",
+   "points": [
+    {
+     "label": "Burro 판매가(2018 보도)",
+     "low": 9000,
+     "high": 10000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2018,
+     "src": "EV-2210",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "농업용, 2018년 보도"
+    },
+    {
+     "label": "Burro Generation 8.2 할인가",
+     "low": 24500,
+     "high": 24500,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": null,
+     "src": "EV-2211",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "할인가, 배송비 별도, 원문 미확인(페이지 삭제)"
+    },
+    {
+     "label": "Burro 구형 1/4톤 모델",
+     "low": 10000,
+     "high": 10000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": null,
+     "src": "EV-2211",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "미국 농기계 포럼 글(의견), 원문 미확인"
+    },
+    {
+     "label": "Burro 미국 본토 배송비",
+     "low": 500,
+     "high": 500,
+     "currency": "USD",
+     "basis": "기타",
+     "per": "대",
+     "year": null,
+     "src": "EV-2211",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "포럼 글(의견), 원문 미확인"
+    },
+    {
+     "label": "Burro 소프트웨어 업데이트 구독",
+     "low": 500,
+     "high": 500,
+     "currency": "USD",
+     "basis": "연 구독·라이선스",
+     "per": "대",
+     "year": null,
+     "src": "EV-2211",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "포럼 글(의견), 원문 미확인"
+    },
+    {
+     "label": "Locus 로봇 RaaS 월 요금(추정)",
+     "low": 2000,
+     "high": 2000,
+     "currency": "USD",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1522",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "애널리스트 추정(공시가 아님), 하드웨어·SW·유지보수·지원 포함"
+    },
+    {
+     "label": "트위니 나르고 오더피킹 구독형 렌탈",
+     "low": 1000000,
+     "high": 1000000,
+     "currency": "KRW",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1528",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "'월 100만 원 수준', 계약 기간·포함 범위·최소 대수는 기사에 없음"
+    }
+   ],
+   "cost_note": "구매형과 로봇당 월·연 구독형이 있고 사이트마다 일회성 설치비가 붙기도 한다(EV-1521)",
+   "no_data": "",
+   "dropped": [
+    {
+     "text": "ARR 약 $180M",
+     "why": "회사 매출 추정이라 가격 아님(EV-1522)"
+    },
+    {
+     "text": "6 River Systems Chuck 'Starts at $400,000'",
+     "why": "대당인지 시스템 전체인지 적용 단위 미기재(EV-1771 메모)"
+    }
+   ]
+  },
+  {
+   "id": "TE-A09",
+   "unit": "시스템 1식",
+   "points": [],
+   "cost_note": "건물 레일망 공사 단위 견적이고 유지비는 총공사비의 3~5%로 추정(EV-2145)",
+   "no_data": "견적형(공개 단가 없음)",
+   "dropped": [
+    {
+     "text": "1,000병상 기준 연 약 224만 위안 절감",
+     "why": "절감액 추정이라 가격 아님(EV-2145)"
+    },
+    {
+     "text": "병원 물류 자동 전송 시스템 시장 32.15억→59.23억 달러",
+     "why": "시장 규모라 가격 아님(EV-1993)"
+    }
+   ]
+  },
+  {
+   "id": "TE-A10",
+   "unit": "시스템 1식",
+   "points": [],
+   "cost_note": "건축·배관·전기·데이터 공종 결합 견적, LCCA로 경제성 정당화 요구(EV-2134, EV-2136)",
+   "no_data": "견적형(공개 단가 없음)",
+   "dropped": [
+    {
+     "text": "병원 물류 자동 전송 시스템 시장 32.15억→59.23억 달러",
+     "why": "시장 규모라 가격 아님(EV-1993)"
+    },
+    {
+     "text": "의료용 기송관 시장 10.5억→17.8억 달러",
+     "why": "시장 규모라 가격 아님(EV-1994)"
+    }
+   ]
+  },
+  {
+   "id": "TE-A11",
+   "unit": "덤웨이터 1대",
+   "points": [],
+   "cost_note": "승강로 공사가 필요하나 일체형 콤팩트형은 공사가 필요 없다(EV-2152)",
+   "no_data": "공개 단가 없음(가격 '기타'로 미게재)",
+   "dropped": []
+  },
+  {
+   "id": "TE-A12",
+   "unit": "장비 1대",
+   "points": [
+    {
+     "label": "서랍형 카트 2004B(병원 카트)",
+     "low": 194730,
+     "high": 199730,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1985",
+     "field": "병원",
+     "is_unit": true,
+     "note": "온라인 할인가 199,730원·카드 할인 시 194,730원, 원문 미확인"
+    },
+    {
+     "label": "PVC 다용도 드레싱카 2004G",
+     "low": 282270,
+     "high": 282270,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1986",
+     "field": "병원",
+     "is_unit": true,
+     "note": "가격비교 최저가, 원문 미확인"
+    },
+    {
+     "label": "열린 드레싱카(Y300A·Y401C·Y801C)",
+     "low": 79200,
+     "high": 189000,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1986",
+     "field": "병원",
+     "is_unit": true,
+     "note": "같은 검색 결과의 11번가 가격, 상품 URL 대응 미확인, 원문 미확인"
+    },
+    {
+     "label": "병원 카트(11번가)",
+     "low": 291700,
+     "high": 291700,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1986",
+     "field": "병원",
+     "is_unit": true,
+     "note": "'~부터', 같은 검색 결과, 원문 미확인"
+    },
+    {
+     "label": "접이식 롤테이너(삼성금형)",
+     "low": 249000,
+     "high": 372000,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1987",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "온라인 판매가(일반·2문·4문형, 소형·대형)"
+    },
+    {
+     "label": "롤테이너 추가 선반",
+     "low": 109000,
+     "high": 118000,
+     "currency": "KRW",
+     "basis": "소모품·부품",
+     "per": "개",
+     "year": 2026,
+     "src": "EV-1987",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "온라인 판매가"
+    },
+    {
+     "label": "Vestil E-TUG-10·20 전동 견인기",
+     "low": 3269,
+     "high": 3639,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1989",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "온라인 판매가(1,000lb·2,000lb)"
+    },
+    {
+     "label": "Lakeside 8162 PlusPower 전동 터그",
+     "low": 6035.5,
+     "high": 6035.5,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1989",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "정가(로그인 시 가격 표시)"
+    },
+    {
+     "label": "Magliner 1,000lb 전동 핸드트럭",
+     "low": 4849,
+     "high": 5699,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1989",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "온라인 판매가"
+    },
+    {
+     "label": "Magliner 1,100lb 전동 듀어 카트",
+     "low": 9579,
+     "high": 9579,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1989",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "온라인 판매가"
+    },
+    {
+     "label": "Lakeside 전동 3단 유틸리티 카트",
+     "low": 5225,
+     "high": 5225,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1989",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "정가(로그인 시 가격 표시)"
+    },
+    {
+     "label": "전동 터그용 히치",
+     "low": 212.5,
+     "high": 500,
+     "currency": "USD",
+     "basis": "소모품·부품",
+     "per": "개",
+     "year": 2026,
+     "src": "EV-1989",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "온라인 판매가"
+    },
+    {
+     "label": "Mobile Industries TUG15 전동 견인기",
+     "low": 10931.1,
+     "high": 10931.1,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1988",
+     "field": "공통",
+     "is_unit": true,
+     "note": "의료기관용 조달 사이트 'Your price', 신품"
+    },
+    {
+     "label": "전동 터그 시세(호주)",
+     "low": 10000,
+     "high": 30000,
+     "currency": "AUD",
+     "basis": "구매",
+     "per": "대",
+     "year": null,
+     "src": "EV-1991",
+     "field": "병원",
+     "is_unit": true,
+     "note": "평균 $20,000, 원문 대조 메모 값, 원문 통화는 '$'만 표기(호주 사이트라 AUD)"
+    }
+   ],
+   "cost_note": "1대 단위 구매가 주류이고 전동 터그는 히치를 따로 산다(EV-1989)",
+   "no_data": "",
+   "dropped": [
+    {
+     "text": "전동 터그 5,000~20,000·평균 12,500(AUD)",
+     "why": "원문 대조 메모: 원문은 $10,000~30,000·평균 $20,000(EV-1991)"
+    },
+    {
+     "text": "TUG15 10,716.60달러",
+     "why": "검색 요약 값, 열어 본 페이지는 10,931.10달러(EV-1988)"
+    },
+    {
+     "text": "G마켓 무소음 플라스틱 롤테이너 310,000원",
+     "why": "메모: 페이지에서 가격 확인 못함(EV-1987)"
+    },
+    {
+     "text": "호텔 청소카트 139,600원~",
+     "why": "메모: 페이지에서 가격 확인 못함, 판매 중 아님(EV-1987)"
+    }
+   ]
+  },
+  {
+   "id": "TE-A13",
+   "unit": "현장 1식",
+   "points": [
+    {
+     "label": "자기 테이프(자기 테이프 주행 방식)",
+     "low": 1000,
+     "high": 1000,
+     "currency": "JPY",
+     "basis": "소모품·부품",
+     "per": "m",
+     "year": 2017,
+     "src": "EV-2148",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "'1m에 1,000엔 정도'"
+    }
+   ],
+   "cost_note": "상대 비용은 자기 테이프 저·매설선 고·QR 중·레이저 SLAM 비교적 높음(EV-1576)",
+   "no_data": "",
+   "dropped": [
+    {
+     "text": "카메라 유도 AGV 1대 약 150만 엔",
+     "why": "AGV 차량 가격이라 주행 방식 비용 아님(TE-A07에 씀, EV-2148)"
+    }
+   ]
+  },
+  {
+   "id": "TE-A14",
+   "unit": "충전 도크 1개",
+   "points": [],
+   "cost_note": "충전 파일은 별매이고 충전기가 많으면 전기 증설·인허가가 필요하다(EV-0638, EV-1587)",
+   "no_data": "가격 자료 없음",
+   "dropped": []
+  },
+  {
+   "id": "TE-A15",
+   "unit": "소프트웨어 1식",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음",
+   "dropped": [
+    {
+     "text": "KINEXON 연 €29,000부터",
+     "why": "입력 근거(EV)에 없는 카드 값(D1:e40~e42)"
+    }
+   ]
+  },
+  {
+   "id": "TE-A16",
+   "unit": "로봇 1대",
+   "points": [
+    {
+     "label": "KT AI서빙로봇 판매가(일시불)",
+     "low": 20000000,
+     "high": 20000000,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "대",
+     "year": 2024,
+     "src": "EV-1534",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "통신사 약관 공시가, 판매형 VAT 별도 여부 미기재"
+    },
+    {
+     "label": "KT 서빙로봇 임대형 월 이용료(신규)",
+     "low": 600000,
+     "high": 900000,
+     "currency": "KRW",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2024,
+     "src": "EV-1534",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "약정 36·24·12개월 월 60만·80만·90만 원, 단말 임대료·관제·AI 서비스 포함, VAT 별도"
+    },
+    {
+     "label": "KT 서빙로봇 임대형 재약정 월 이용료",
+     "low": 300000,
+     "high": 450000,
+     "currency": "KRW",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2024,
+     "src": "EV-1534",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "재약정 요금제(재약정 적용 12개월), VAT 별도"
+    },
+    {
+     "label": "KT 서빙로봇 유예형 월 이용료",
+     "low": 440000,
+     "high": 440000,
+     "currency": "KRW",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2024,
+     "src": "EV-1534",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "36개월, 서비스 이용료 월 5만 원 별도"
+    },
+    {
+     "label": "KT 서빙로봇 유예형 종료 후 유예대금",
+     "low": 3000000,
+     "high": 3000000,
+     "currency": "KRW",
+     "basis": "기타",
+     "per": "대",
+     "year": 2024,
+     "src": "EV-1534",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "유예형 36개월 종료 후 내는 유예대금"
+    },
+    {
+     "label": "KT 서빙로봇 서비스 이용료(판매형·유예형)",
+     "low": 50000,
+     "high": 50000,
+     "currency": "KRW",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2024,
+     "src": "EV-1534",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "판매형·유예형에 월 단위로 붙음"
+    },
+    {
+     "label": "KT 서빙로봇 임대 설치비",
+     "low": 500000,
+     "high": 500000,
+     "currency": "KRW",
+     "basis": "설치·공사",
+     "per": "건",
+     "year": 2024,
+     "src": "EV-1535",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "660㎡ 초과 시 66㎡당 1만 원 추가"
+    },
+    {
+     "label": "KT 서빙로봇 설치 면적 추가 요금",
+     "low": 10000,
+     "high": 10000,
+     "currency": "KRW",
+     "basis": "설치·공사",
+     "per": "66㎡",
+     "year": 2024,
+     "src": "EV-1535",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "660㎡ 초과분"
+    },
+    {
+     "label": "KT 서빙로봇 중도 해지 철거비",
+     "low": 500000,
+     "high": 500000,
+     "currency": "KRW",
+     "basis": "기타",
+     "per": "건",
+     "year": 2024,
+     "src": "EV-1535",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "임대형 고객 사유 중도 해지 시 위약금에 더해짐"
+    },
+    {
+     "label": "KT 서빙로봇 AS 출동비",
+     "low": 30000,
+     "high": 30000,
+     "currency": "KRW",
+     "basis": "기타",
+     "per": "건",
+     "year": 2024,
+     "src": "EV-1535",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "고객 사유 출동"
+    },
+    {
+     "label": "KT 서빙로봇 이전 설치비",
+     "low": 500000,
+     "high": 500000,
+     "currency": "KRW",
+     "basis": "설치·공사",
+     "per": "건",
+     "year": 2024,
+     "src": "EV-1535",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": ""
+    },
+    {
+     "label": "KT AI실내배송로봇 판매가(일시불)",
+     "low": 45250000,
+     "high": 45250000,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "대",
+     "year": 2024,
+     "src": "EV-1536",
+     "field": "병원",
+     "is_unit": true,
+     "note": "판매형만 있음(임대형 없음), VAT 별도 여부 미기재"
+    },
+    {
+     "label": "KT 실내배송로봇 서비스 이용료",
+     "low": 50000,
+     "high": 50000,
+     "currency": "KRW",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2024,
+     "src": "EV-1536",
+     "field": "병원",
+     "is_unit": false,
+     "note": "판매형에 월 단위로 붙음"
+    },
+    {
+     "label": "비로보틱스 서빙로봇 299 상품",
+     "low": 299000,
+     "high": 299000,
+     "currency": "KRW",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2024,
+     "src": "EV-0376",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "36개월 약정, 영업배상책임보험(안심케어) 포함"
+    },
+    {
+     "label": "LG 클로이 서브봇 구독",
+     "low": 660000,
+     "high": 660000,
+     "currency": "KRW",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2024,
+     "src": "EV-0381",
+     "field": "공통",
+     "is_unit": true,
+     "note": "3년 계약, 원문 대조 메모 값(금액은 원문과 같음)"
+    },
+    {
+     "label": "일본 서빙로봇 렌탈 시세",
+     "low": 50000,
+     "high": 200000,
+     "currency": "JPY",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0391",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "기종·기능·기간에 따라 다름, 원문 대조 메모 값(원문 2026-01)"
+    },
+    {
+     "label": "Aethon TUG 판매가(2008)",
+     "low": 105000,
+     "high": 105000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2008,
+     "src": "EV-0387",
+     "field": "병원",
+     "is_unit": true,
+     "note": "2008년 기사, 원문 대조 메모 값"
+    },
+    {
+     "label": "Aethon TUG 리스(2008)",
+     "low": 1500,
+     "high": 1500,
+     "currency": "USD",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2008,
+     "src": "EV-0387",
+     "field": "병원",
+     "is_unit": true,
+     "note": "2008년 기사, 원문 대조 메모 값"
+    },
+    {
+     "label": "Aethon TUG 판매가(제3자 사이트)",
+     "low": 100000,
+     "high": 100000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0386",
+     "field": "병원",
+     "is_unit": true,
+     "note": "제조사 공식가 아님(제3자 사이트 제시가)"
+    },
+    {
+     "label": "Aethon TUG RaaS",
+     "low": 3500,
+     "high": 3500,
+     "currency": "USD",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0386",
+     "field": "병원",
+     "is_unit": true,
+     "note": "제3자 사이트 제시가"
+    },
+    {
+     "label": "Aethon TUG 연 유지보수(추정)",
+     "low": 15000,
+     "high": 20000,
+     "currency": "USD",
+     "basis": "유지보수(연)",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0386",
+     "field": "병원",
+     "is_unit": false,
+     "note": "구매가의 15~20%(업계 평균 기준) 추정"
+    },
+    {
+     "label": "Aethon TUG 판매가(같은 사이트 다른 글)",
+     "low": 120000,
+     "high": 160000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0386",
+     "field": "병원",
+     "is_unit": true,
+     "note": "같은 사이트 2026-03 다른 글 값, 이 주소에서 대조 안 됨(원문 미확인)"
+    },
+    {
+     "label": "Aethon TUG RaaS(같은 사이트 다른 글)",
+     "low": 3000,
+     "high": 5000,
+     "currency": "USD",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0386",
+     "field": "병원",
+     "is_unit": true,
+     "note": "같은 사이트 2026-03 다른 글 값, 이 주소에서 대조 안 됨(원문 미확인)"
+    },
+    {
+     "label": "병원 사용량 기반 RaaS 기본료(빅웨이브로보틱스)",
+     "low": 1000000,
+     "high": 1000000,
+     "currency": "KRW",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2024,
+     "src": "EV-0098",
+     "field": "병원",
+     "is_unit": true,
+     "note": "로봇 1대당 '100여만원' 기본료, 원문 대조 메모 값, 인용문에 기간 표기 없어 월 요금으로 봄(가격 기준표 KRW/대/월)"
+    },
+    {
+     "label": "병원 사용량 기반 RaaS 최대 요금",
+     "low": 1500000,
+     "high": 2000000,
+     "currency": "KRW",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2024,
+     "src": "EV-0098",
+     "field": "병원",
+     "is_unit": true,
+     "note": "사용량에 따른 최대 '150만~200만원', 원문 대조 메모 값, 기간 표기 없음(월로 봄)"
+    },
+    {
+     "label": "Pitney Bowes–Ambi Robotics RaaS 확장 계약",
+     "low": 23000000,
+     "high": 23000000,
+     "currency": "USD",
+     "basis": "사업비·총액",
+     "per": "프로젝트",
+     "year": 2022,
+     "src": "EV-1523",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "4년 계약 총액(택배 분류 로봇)"
+    }
+   ],
+   "cost_note": "판매+월 이용료·임대·유예형·RaaS가 있고 설치·철거비가 따로 붙는다(EV-1534, EV-1535)",
+   "no_data": "",
+   "dropped": [
+    {
+     "text": "할부 월 171만·87만·60만 원",
+     "why": "일시불 2,000만 원과 같은 구매의 할부 납입액이라 중복(EV-1534)"
+    },
+    {
+     "text": "할부 월 393만·205만·141.5만 원(총 4,711만·4,897만·5,092만 원)",
+     "why": "일시불 4,525만 원과 같은 구매의 할부 납입액·할부 총액이라 중복(EV-1536)"
+    },
+    {
+     "text": "실내배송로봇 설치비 450만·엘리베이터 연동비 500만·자동문 연동비 등",
+     "why": "렌탈 조건이 아닌 설치·연동 항목이라 TE-A01·TE-A03에 기록(EV-1536)"
+    },
+    {
+     "text": "LG 튀봇 월 140만 원",
+     "why": "튀봇은 조리 로봇이라 운반·서빙 로봇 아님, 유형 가격 서술에도 없음(EV-0381)"
+    },
+    {
+     "text": "일본 서빙로봇 월 3만~5만·5만~7만·8만~10만 엔",
+     "why": "원문 대조 메모: 등급별 수치는 원문에 없음(EV-0391)"
+    },
+    {
+     "text": "TUG 서비스 포함 리스 월 $1,800",
+     "why": "원문 대조 메모: 원문에 없음(EV-0387)"
+    },
+    {
+     "text": "UCSF 프로그램 약 600만 달러",
+     "why": "원문 대조 메모: 이 기사(EV-0387)에 없음"
+    },
+    {
+     "text": "서빙로봇 구독·렌털 월 30만~60만 원",
+     "why": "원문 대조 메모: 이 기사에 없음(EV-0380)"
+    },
+    {
+     "text": "KT 방역로봇 임대 월 60만~95만 원·케어서비스 월 5만·10만 원·방문케어 15만 원 등",
+     "why": "방역로봇 요금이라 운반·서빙 로봇 아님(EV-1537)"
+    },
+    {
+     "text": "중국 로봇 렌탈 시장 10억 위안(2026년 100억 위안 전망)",
+     "why": "시장 규모라 가격 아님(EV-1541)"
+    },
+    {
+     "text": "베이징 렌탈비 보조 기업당 연 300만 위안 한도",
+     "why": "보조금 한도라 가격 아님(EV-1541)"
+    }
+   ]
+  },
+  {
+   "id": "TE-A17",
+   "unit": "로봇 1대",
+   "points": [
+    {
+     "label": "로보티즈 일개미 단가",
+     "low": 25000000,
+     "high": 30000000,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "대",
+     "year": 2025,
+     "src": "EV-0399",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "옵션별, 같은 기사에 '대당 3000만원 수준'도 있음"
+    },
+    {
+     "label": "충남대병원 서비스로봇 실증사업 규모",
+     "low": 130000000,
+     "high": 130000000,
+     "currency": "KRW",
+     "basis": "사업비·총액",
+     "per": "프로젝트",
+     "year": 2026,
+     "src": "EV-1216",
+     "field": "병원",
+     "is_unit": false,
+     "note": "한국로봇산업진흥원 실증사업 예산(약 400m 실외 구간)"
+    }
+   ],
+   "cost_note": "본체 구매 외 운행안전인증과 보험 가입이 필요하다(EV-2214)",
+   "no_data": "",
+   "dropped": [
+    {
+     "text": "과태료 3만원",
+     "why": "안전운행 의무 위반 과태료라 가격 아님(EV-2214)"
+    }
+   ]
+  },
+  {
+   "id": "NEW-G1-06",
+   "unit": "로봇 1대",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음(렌탈 단가는 근거 ID 없음)",
+   "dropped": [
+    {
+     "text": "로봇 렌탈 하루 약 3,500위안부터(AGIBOT Sharebot)",
+     "why": "근거 ID(EV) 없음(P-2059), 휴머노이드 단가인지 명시 없음"
+    }
+   ]
+  },
+  {
+   "id": "NEW-G1-07",
+   "unit": "셔틀 1대",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음",
+   "dropped": []
+  },
+  {
+   "id": "TE-B01",
+   "unit": "모듈 1개",
+   "points": [],
+   "cost_note": "AMR 1대+상부 모듈에 상대편 고정 컨베이어·스테이션이 따로 필요(EV-0591, EV-0592)",
+   "no_data": "견적형(ROEQ TR125 가격은 딜러 문의)",
+   "dropped": []
+  },
+  {
+   "id": "TE-B02",
+   "unit": "모듈 1개",
+   "points": [
+    {
+     "label": "MiR Care 점검 플랜(MiR250 Hook/Shelf)",
+     "low": 4499,
+     "high": 4499,
+     "currency": "USD",
+     "basis": "유지보수(연)",
+     "per": "대",
+     "year": null,
+     "src": "EV-1358",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "재판매사 전단, 연 2회 방문 점검(상부 모듈 점검 포함), 플랜 기간 표기 없음, 10대 이상 10%·15대 이상 15% 할인"
+    },
+    {
+     "label": "MiR Care 점검 플랜 추가 로봇",
+     "low": 2599,
+     "high": 2599,
+     "currency": "USD",
+     "basis": "유지보수(연)",
+     "per": "대",
+     "year": null,
+     "src": "EV-1358",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "추가 로봇 1대당, 재판매사 전단, 연 2회 방문 점검(상부 모듈 점검 포함), 플랜 기간 표기 없음"
+    },
+    {
+     "label": "MiR Care 점검 플랜(MiR 500/600)",
+     "low": 5299,
+     "high": 5299,
+     "currency": "USD",
+     "basis": "유지보수(연)",
+     "per": "대",
+     "year": null,
+     "src": "EV-1358",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "재판매사 전단, 연 2회 방문 점검(상부 모듈 점검 포함), 플랜 기간 표기 없음, Shelf Lift는 MiR600·1350용(EV-1359)"
+    },
+    {
+     "label": "MiR Care 점검 플랜(MiR 1000/1350)",
+     "low": 5999,
+     "high": 5999,
+     "currency": "USD",
+     "basis": "유지보수(연)",
+     "per": "대",
+     "year": null,
+     "src": "EV-1358",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "재판매사 전단, 연 2회 방문 점검(상부 모듈 점검 포함), 플랜 기간 표기 없음, Shelf Lift는 MiR600·1350용(EV-1359)"
+    }
+   ],
+   "cost_note": "모듈 단가 자료 없음, 재판매사 점검 플랜 가격만 있다(EV-1358)",
+   "no_data": "",
+   "dropped": []
+  },
+  {
+   "id": "TE-B03",
+   "unit": "로봇+결합부 1대",
+   "points": [
+    {
+     "label": "MiR250 Hook 판매가",
+     "low": 42000,
+     "high": 42000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1357",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "제3자 집계 사이트(MSRP·현재가 같음), 가격 출처 미표기"
+    },
+    {
+     "label": "MiR250 Hook 리스",
+     "low": 1167,
+     "high": 1167,
+     "currency": "USD",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1357",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "제3자 사이트의 통상 리스 월액"
+    },
+    {
+     "label": "MiR250 Hook 연 유지보수(추정)",
+     "low": 3360,
+     "high": 5040,
+     "currency": "USD",
+     "basis": "유지보수(연)",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1357",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "구매가의 8~12%(업계 평균 기준) 추정"
+    },
+    {
+     "label": "MiR250 Hook 중고 매물",
+     "low": 13000,
+     "high": 13000,
+     "currency": "EUR",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1357",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "이탈리아 중고 매물, 부가세 별도, 메모의 검색 요약 값(원문 미확인)"
+    }
+   ],
+   "cost_note": "카트마다 결합판·태그·지그를 따로 달아야 하고 SHARP는 가격 문의(EV-1326, EV-1336)",
+   "no_data": "",
+   "dropped": [
+    {
+     "text": "5년 TCO $58,800",
+     "why": "구매·유지비를 합친 5년 총액이라 다른 점과 겹침, 메모의 검색 요약(EV-1357)"
+    }
+   ]
+  },
+  {
+   "id": "TE-B04",
+   "unit": "로봇 1대",
+   "points": [
+    {
+     "label": "Pudu FlashBot 판매가(해외 리셀러)",
+     "low": 20000,
+     "high": 28000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": null,
+     "src": "EV-0081",
+     "field": "공통",
+     "is_unit": true,
+     "note": "리셀러 게시가, 한 페이지에 $20,000(사양 표)·$28,000(비교 표·FAQ) 두 값, 원문 대조 메모 값"
+    },
+    {
+     "label": "KEENON W3 판매가(해외 리셀러)",
+     "low": 29600,
+     "high": 29600,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": null,
+     "src": "EV-0080",
+     "field": "공통",
+     "is_unit": true,
+     "note": "리셀러 게시가 '~부터'(Starting at), 원문 대조 메모에서 확인한 값"
+    }
+   ],
+   "cost_note": "uLog는 개별 산정(구매·월 RaaS)이고 승강기·자동문 연동 모듈은 별도(EV-0604, EV-0601)",
+   "no_data": "",
+   "dropped": [
+    {
+     "text": "병원 로봇 대당 평균 수억 원",
+     "why": "'수억 원' 기사 서술이라 금액을 특정할 수 없음(EV-1895)"
+    }
+   ]
+  },
+  {
+   "id": "TE-B05",
+   "unit": "로봇 1대",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음",
+   "dropped": []
+  },
+  {
+   "id": "TE-B06",
+   "unit": "스테이션 1곳",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음",
+   "dropped": []
+  },
+  {
+   "id": "TE-B07",
+   "unit": "인증 장치 1식",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음",
+   "dropped": [
+    {
+     "text": "FlashBot $20,000/$28,000",
+     "why": "로봇 본체 가격이라 이 유형(부속 기능) 단가 아님(EV-0081)"
+    }
+   ]
+  },
+  {
+   "id": "TE-B08",
+   "unit": "센서 1식",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음",
+   "dropped": [
+    {
+     "text": "FlashBot $20,000/$28,000",
+     "why": "로봇 본체 가격이라 이 유형(부속 기능) 단가 아님(EV-0081)"
+    }
+   ]
+  },
+  {
+   "id": "TE-B09",
+   "unit": "해당 없음(기기 아님)",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음(유형 정리 카드)",
+   "dropped": []
+  },
+  {
+   "id": "TE-C01",
+   "unit": "자동문 1짝",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음",
+   "dropped": []
+  },
+  {
+   "id": "TE-C02",
+   "unit": "문 1곳 연동",
+   "points": [],
+   "cost_note": "부수적인 연동 작업과 비용이 필요하다는 서술만 있다(EV-0620)",
+   "no_data": "자동문 연동 비용 수치 자료 없음",
+   "dropped": [
+    {
+     "text": "대당 1천만 원 연동비",
+     "why": "승강기 연동비라 자동문 연동 금액 아님(TE-C03에 씀, EV-0107)"
+    },
+    {
+     "text": "2030년 배송로봇 시장 약 50조원",
+     "why": "시장 전망이라 가격 아님(EV-1968 메모)"
+    }
+   ]
+  },
+  {
+   "id": "TE-C03",
+   "unit": "승강기 연동 1건",
+   "points": [
+    {
+     "label": "승강기 연동비(국내 업계 보도)",
+     "low": 10000000,
+     "high": 10000000,
+     "currency": "KRW",
+     "basis": "연동·통합",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0107",
+     "field": "공통",
+     "is_unit": true,
+     "note": "로봇기업 건의 보도(주장), 승강기 제조사마다 통신 방식이 달라 '대당 1천만원'"
+    },
+    {
+     "label": "승강기 API 연동비(승강기 뱅크당)",
+     "low": 15000,
+     "high": 30000,
+     "currency": "USD",
+     "basis": "연동·통합",
+     "per": "승강기 뱅크",
+     "year": null,
+     "src": "EV-0068",
+     "field": "병원",
+     "is_unit": true,
+     "note": "제3자 가이드 추정, 근거 미표기, 원문 미확인(페이지 삭제)"
+    },
+    {
+     "label": "KT 약관 엘리베이터 연동비",
+     "low": 5000000,
+     "high": 5000000,
+     "currency": "KRW",
+     "basis": "연동·통합",
+     "per": "대",
+     "year": 2024,
+     "src": "EV-1536",
+     "field": "병원",
+     "is_unit": true,
+     "note": "실내배송로봇 약관 '500만원/대', 환경에 따라 추가"
+    }
+   ],
+   "cost_note": "방식별로 제어반 옵션·개조비+설치비·이용료가 들고 구독형 계약도 있다(EV-1972, EV-1970)",
+   "no_data": "",
+   "dropped": [
+    {
+     "text": "실내배송로봇 판매가 4,525만·설치비 450만·자동문 연동비 등",
+     "why": "승강기 연동비가 아닌 항목(TE-A01에 기록, EV-1536)"
+    },
+    {
+     "text": "Octa Robotics 매출 128백만 엔·자본금 3백만 엔(2,960,785엔)",
+     "why": "회사 매출·자본금이라 가격 아님(EV-0934)"
+    },
+    {
+     "text": "2030년 배송로봇 시장 약 50조원",
+     "why": "시장 전망이라 가격 아님(EV-1968 메모)"
+    }
+   ]
+  },
+  {
+   "id": "TE-C04",
+   "unit": "출입통제 시스템 1식",
+   "points": [
+    {
+     "label": "BioStar 2 v2.0 Basic(1~20 Door)",
+     "low": 2323000,
+     "high": 2323000,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "식",
+     "year": 2026,
+     "src": "EV-1955",
+     "field": "공통",
+     "is_unit": true,
+     "note": "출입통제 SW, 조달 3자단가, VAT 포함"
+    },
+    {
+     "label": "BioStar 2 v2.0 Standard(1~50 Door)",
+     "low": 4065000,
+     "high": 4065000,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "식",
+     "year": 2026,
+     "src": "EV-1955",
+     "field": "공통",
+     "is_unit": true,
+     "note": "출입통제 SW, 조달 3자단가, VAT 포함"
+    },
+    {
+     "label": "BioStar 2 v2.0 Advance(1~100 Door)",
+     "low": 5808000,
+     "high": 5808000,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "식",
+     "year": 2026,
+     "src": "EV-1955",
+     "field": "공통",
+     "is_unit": true,
+     "note": "출입통제 SW, 조달 3자단가, VAT 포함"
+    },
+    {
+     "label": "BioStar 2 v2.0 Professional(1~300 Door)",
+     "low": 8712000,
+     "high": 8712000,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "식",
+     "year": 2026,
+     "src": "EV-1955",
+     "field": "공통",
+     "is_unit": true,
+     "note": "출입통제 SW, 조달 3자단가, VAT 포함"
+    },
+    {
+     "label": "BioStar 2 v2.0 Enterprise(1~1000 Door)",
+     "low": 15488000,
+     "high": 15488000,
+     "currency": "KRW",
+     "basis": "구매",
+     "per": "식",
+     "year": 2026,
+     "src": "EV-1955",
+     "field": "공통",
+     "is_unit": true,
+     "note": "출입통제 SW, 조달 3자단가, VAT 포함"
+    },
+    {
+     "label": "BioStar 2 유지관리 A Type(Basic)",
+     "low": 325000,
+     "high": 325000,
+     "currency": "KRW",
+     "basis": "기타",
+     "per": "식",
+     "year": 2026,
+     "src": "EV-1955",
+     "field": "공통",
+     "is_unit": false,
+     "note": "유지관리 기간(월·연) 표기 없음, VAT 포함 3자단가"
+    },
+    {
+     "label": "BioStar 2 유지관리 A Type(Standard)",
+     "low": 569000,
+     "high": 569000,
+     "currency": "KRW",
+     "basis": "기타",
+     "per": "식",
+     "year": 2026,
+     "src": "EV-1955",
+     "field": "공통",
+     "is_unit": false,
+     "note": "유지관리 기간(월·연) 표기 없음, VAT 포함 3자단가"
+    },
+    {
+     "label": "커스터마이징 시스템SW개발자 노임",
+     "low": 238780,
+     "high": 238780,
+     "currency": "KRW",
+     "basis": "개발·커스텀",
+     "per": "인·일",
+     "year": 2026,
+     "src": "EV-1955",
+     "field": "공통",
+     "is_unit": false,
+     "note": "개발자 1인·1일, VAT 포함 3자단가"
+    }
+   ],
+   "cost_note": "SW는 문 수 등급별 라이선스, 유지관리·커스터마이징 별도, 단말기 단가 미확인(EV-1955)",
+   "no_data": "",
+   "dropped": []
+  },
+  {
+   "id": "TE-C05",
+   "unit": "현장 1식",
+   "points": [
+    {
+     "label": "상용망 로봇 통신비(가정 사례)",
+     "low": 10000000,
+     "high": 20000000,
+     "currency": "KRW",
+     "basis": "기타",
+     "per": "대·월",
+     "year": 2026,
+     "src": "EV-1981",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "로봇 1대가 월 약 2TB를 쓴다는 가정(실측 아님), 매체 소개 주장"
+    }
+   ],
+   "cost_note": "이음5G 구축비 금액 자료 없음, Locus는 사이트 Wi-Fi 설계를 설치비에 포함(EV-1521)",
+   "no_data": "",
+   "dropped": []
+  },
+  {
+   "id": "TE-C06",
+   "unit": "해당 없음(조건 항목)",
+   "points": [],
+   "cost_note": "",
+   "no_data": "해당 없음(조건 항목)",
+   "dropped": []
+  },
+  {
+   "id": "TE-C07",
+   "unit": "현장 1곳",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음",
+   "dropped": []
+  },
+  {
+   "id": "TE-O01",
+   "unit": "캐리어 1개",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음",
+   "dropped": []
+  },
+  {
+   "id": "TE-O02",
+   "unit": "로봇 1대",
+   "points": [
+    {
+     "label": "Aethon TUG 판매가(제3자 사이트)",
+     "low": 100000,
+     "high": 100000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0386",
+     "field": "병원",
+     "is_unit": true,
+     "note": "제조사 공식가 아님(제3자 사이트 제시가)"
+    },
+    {
+     "label": "Aethon TUG RaaS",
+     "low": 3500,
+     "high": 3500,
+     "currency": "USD",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0386",
+     "field": "병원",
+     "is_unit": true,
+     "note": "제3자 사이트 제시가"
+    },
+    {
+     "label": "Aethon TUG 연 유지보수(추정)",
+     "low": 15000,
+     "high": 20000,
+     "currency": "USD",
+     "basis": "유지보수(연)",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0386",
+     "field": "병원",
+     "is_unit": false,
+     "note": "구매가의 15~20%(업계 평균 기준) 추정"
+    },
+    {
+     "label": "Aethon TUG 판매가(같은 사이트 다른 글)",
+     "low": 120000,
+     "high": 160000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0386",
+     "field": "병원",
+     "is_unit": true,
+     "note": "같은 사이트 2026-03 다른 글 값, 이 주소에서 대조 안 됨(원문 미확인)"
+    },
+    {
+     "label": "Aethon TUG RaaS(같은 사이트 다른 글)",
+     "low": 3000,
+     "high": 5000,
+     "currency": "USD",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-0386",
+     "field": "병원",
+     "is_unit": true,
+     "note": "같은 사이트 2026-03 다른 글 값, 이 주소에서 대조 안 됨(원문 미확인)"
+    },
+    {
+     "label": "MiR250 Hook 판매가",
+     "low": 42000,
+     "high": 42000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1357",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "제3자 집계 사이트(MSRP·현재가 같음), 가격 출처 미표기"
+    },
+    {
+     "label": "MiR250 Hook 리스",
+     "low": 1167,
+     "high": 1167,
+     "currency": "USD",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1357",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "제3자 사이트의 통상 리스 월액"
+    },
+    {
+     "label": "MiR250 Hook 연 유지보수(추정)",
+     "low": 3360,
+     "high": 5040,
+     "currency": "USD",
+     "basis": "유지보수(연)",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1357",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "구매가의 8~12%(업계 평균 기준) 추정"
+    },
+    {
+     "label": "MiR250 Hook 중고 매물",
+     "low": 13000,
+     "high": 13000,
+     "currency": "EUR",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1357",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "이탈리아 중고 매물, 부가세 별도, 메모의 검색 요약 값(원문 미확인)"
+    },
+    {
+     "label": "MiR Care 점검 플랜(MiR250 Hook/Shelf)",
+     "low": 4499,
+     "high": 4499,
+     "currency": "USD",
+     "basis": "유지보수(연)",
+     "per": "대",
+     "year": null,
+     "src": "EV-1358",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "재판매사 전단, 연 2회 방문 점검(상부 모듈 점검 포함), 플랜 기간 표기 없음, 10대 이상 10%·15대 이상 15% 할인"
+    },
+    {
+     "label": "MiR Care 점검 플랜 추가 로봇",
+     "low": 2599,
+     "high": 2599,
+     "currency": "USD",
+     "basis": "유지보수(연)",
+     "per": "대",
+     "year": null,
+     "src": "EV-1358",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "추가 로봇 1대당, 재판매사 전단, 연 2회 방문 점검(상부 모듈 점검 포함), 플랜 기간 표기 없음"
+    },
+    {
+     "label": "MiR Care 점검 플랜(MiR 500/600)",
+     "low": 5299,
+     "high": 5299,
+     "currency": "USD",
+     "basis": "유지보수(연)",
+     "per": "대",
+     "year": null,
+     "src": "EV-1358",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "재판매사 전단, 연 2회 방문 점검(상부 모듈 점검 포함), 플랜 기간 표기 없음, Shelf Lift는 MiR600·1350용(EV-1359)"
+    },
+    {
+     "label": "MiR Care 점검 플랜(MiR 1000/1350)",
+     "low": 5999,
+     "high": 5999,
+     "currency": "USD",
+     "basis": "유지보수(연)",
+     "per": "대",
+     "year": null,
+     "src": "EV-1358",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "재판매사 전단, 연 2회 방문 점검(상부 모듈 점검 포함), 플랜 기간 표기 없음, Shelf Lift는 MiR600·1350용(EV-1359)"
+    }
+   ],
+   "cost_note": "구매 외 RaaS·리스, 연 유지보수·케어 플랜이 붙는다(EV-0386, EV-1357, EV-1358)",
+   "no_data": "",
+   "dropped": [
+    {
+     "text": "5년 TCO $58,800",
+     "why": "구매·유지비를 합친 5년 총액이라 다른 점과 겹침, 메모의 검색 요약(EV-1357)"
+    }
+   ]
+  },
+  {
+   "id": "TE-O03",
+   "unit": "회수 루프 1식",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음",
+   "dropped": []
+  },
+  {
+   "id": "TE-O04",
+   "unit": "교환 카트 1세트",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음",
+   "dropped": []
+  },
+  {
+   "id": "TE-O05",
+   "unit": "순회 노선 1식",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음",
+   "dropped": []
+  },
+  {
+   "id": "TE-O06",
+   "unit": "대기 구역 1곳",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음",
+   "dropped": []
+  },
+  {
+   "id": "TE-O07",
+   "unit": "로봇 1대",
+   "points": [
+    {
+     "label": "HAIPICK A42T 판매가",
+     "low": 60000,
+     "high": 60000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-1405",
+     "field": "공통",
+     "is_unit": true,
+     "note": "'From $60K per unit'(~부터), 가격 출처 미표기, 현재가는 RFQ"
+    },
+    {
+     "label": "Hai Robotics 파일럿 시스템 총액",
+     "low": 250000,
+     "high": 250000,
+     "currency": "USD",
+     "basis": "사업비·총액",
+     "per": "식",
+     "year": 2023,
+     "src": "EV-1404",
+     "field": "공통",
+     "is_unit": false,
+     "note": "'25만 달러 미만'(상한), 로봇 1~2대·랙·토트·작업대 1개 구성"
+    },
+    {
+     "label": "Brightpick Autopicker RaaS",
+     "low": 2190,
+     "high": 2190,
+     "currency": "USD",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2025,
+     "src": "EV-0306",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "로봇당, 최소 3년, 로봇·SW·원격 지원·현장 서비스·예방정비 포함, 원문 대조 메모 값"
+    },
+    {
+     "label": "Brightpick 선불금",
+     "low": 1000,
+     "high": 1000,
+     "currency": "USD",
+     "basis": "기타",
+     "per": "대",
+     "year": 2025,
+     "src": "EV-0306",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "로봇당 선불금(최소 $70,000), 원문 대조 메모 값"
+    },
+    {
+     "label": "Brightpick Autopicker 2.0 출시 요금",
+     "low": 1900,
+     "high": 1900,
+     "currency": "USD",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2025,
+     "src": "EV-0305",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "출시 시점 게시가, 최소 3년 약정, 원문 미확인"
+    }
+   ],
+   "cost_note": "구매 외 로봇당 월 RaaS(최소 3년)+선불금, 파일럿은 랙·토트 포함(EV-0306, EV-1404)",
+   "no_data": "",
+   "dropped": [
+    {
+     "text": "로봇당 월 1,900~2,200달러",
+     "why": "원문 대조 메모: 원문에 없음(EV-0306)"
+    },
+    {
+     "text": "RaaS 로봇당 월 2,190달러부터(의료 페이지)",
+     "why": "EV-0306과 같은 금액이라 한 번만 씀(EV-1443)"
+    },
+    {
+     "text": "Next Gen Skypod 출시 전 수주 4억 달러 이상",
+     "why": "여러 프로젝트 누적 수주액이라 단가·사업비 아님(EV-0308)"
+    }
+   ]
+  },
+  {
+   "id": "TE-O08",
+   "unit": "로봇 1대",
+   "points": [
+    {
+     "label": "AMR 기반 GTP 시스템(중규모 시설)",
+     "low": 1000000,
+     "high": 3000000,
+     "currency": "USD",
+     "basis": "사업비·총액",
+     "per": "식",
+     "year": 2026,
+     "src": "EV-0218",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "3PL 업체 블로그 추정, 원문 대조 메모 값"
+    }
+   ],
+   "cost_note": "개별 로봇 단가 자료 없음, 중규모 시설 시스템 총액 추정만 있다(EV-0218)",
+   "no_data": "",
+   "dropped": [
+    {
+     "text": "PTL 시스템 $250,000~800,000",
+     "why": "PTL 가격이라 이 유형 아님(EV-0218)"
+    },
+    {
+     "text": "기본 자동 피킹 $250,000~$5M 이상",
+     "why": "기본 시스템~전면 로봇 도입 범위라 이 유형 금액 아님(EV-0218)"
+    }
+   ]
+  },
+  {
+   "id": "TE-O09",
+   "unit": "시스템 1식",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음",
+   "dropped": [
+    {
+     "text": "수술기구 1개 약 €100·세트 €10,000",
+     "why": "수술기구 가격이라 캐리어 추적 비용 아님(EV-1366)"
+    }
+   ]
+  },
+  {
+   "id": "TE-O10",
+   "unit": "해당 없음(운영 예외)",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음",
+   "dropped": []
+  },
+  {
+   "id": "NEW-G2-01",
+   "unit": "충전 스테이션 1개",
+   "points": [],
+   "cost_note": "로봇 종류마다 전용 충전기가 필요하고 충전 파일은 별매(EV-1329, EV-0638)",
+   "no_data": "가격 자료 없음",
+   "dropped": []
+  },
+  {
+   "id": "NEW-G2-02",
+   "unit": "세척기 1대",
+   "points": [],
+   "cost_note": "",
+   "no_data": "가격 자료 없음",
+   "dropped": []
+  }
+ ]
+}
