@@ -12,14 +12,15 @@
 6. `2026-12-05-automation-build-plan.md` 자동화 구축 계획: 소규모 풀필먼트 구조(S0 기준, S1A 인프라, S1B 장비 Make/Buy/Adapt, S2 WMS, S3 WCS, S4 로봇, S5 통합), 과업별 투자(재무·인적)와 리스크 RB
 7. `2026-12-04-service-success-requirements.md` (대체됨) 서비스 측면 성공 요건. 6번 문서로 대체
 8. `2026-12-07-background-research-plan.md` 배경자료 조사 계획: 수집은 제약 없이, 분석은 중립적으로. 가설과 평가 기준은 수집 뒤(R2)에 자료에서 도출해 평가 전에 고정. 10개 영역 290개 항목(자동화 기술·장비 17개 분류 143개, 캐리어 순환과 소규모 풀필먼트 포함), 플레이어 28개 카테고리, 진행 단계 R0~R4
-9. `2026-12-09-low-cost-design.md` 2억 미만 자동 배송안: 주문 제작 장치·WCS를 빼고 전자라벨 피킹 + 롤러 상부 로봇 1대 + 복도 쪽 무동력 수취대로 꾸린 묶음 3개(LC-1~3), 항목별 근거 가격, 로봇 후보 10개, 포기하는 것과 위험. 계산 엑셀 `2026-12-09-low-cost-design.xlsx`(수식), 만드는 스크립트와 자료 `lowcost/`
+9. `2026-12-09-low-cost-design.md` 2억 미만 자동 배송안(2판): 사람 개입 최소화 기준으로 장비·기능을 뺐다. 기준은 ① 사람이 둔 물건이 시스템 요청에 따라 자동으로 로봇에 넘어가고 로봇이 자동으로 이동 ② 로봇이 정해진 곳에 자동으로 두고 돌아옴 ③ 반복. 묶음 3개(P1 롤러 인계형, P2 롤러 인계 + 자동 회수, P3 선반 운반형), 배송 1건당 사람 손 횟수, 뺀 것과 이유, 항목별 근거 가격, 로봇 후보 11개(롤러 8, 선반 3). 내부 소프트웨어 개발은 합계 밖 별도로, 외부 시스템 연동·시험·교육은 합계 안에 둔다. 계산 엑셀 `2026-12-09-low-cost-design.xlsx`(수식), 만드는 스크립트와 자료 `lowcost/`
+10. `research/2026-12-09-research-gap-and-plan.md` 조사 공백 판단과 보충 조사 계획: 이름은 대부분 잡혔지만 결정에 쓸 깊이(가격·사례·인계 사양)가 얇다는 판단과 근거, 물건이 놓이는 곳부터 로봇이 두고 돌아오는 곳까지 구간별로 짠 수집 묶음 40개 + 검증 4개, 멈춤 기준
 
 ## 공유용 페이지(HTML)
 
 - `html/proposal/index.html` 추진 제안(결정 안내 + 시나리오 + 계획 + 역할·조건을 한 자료로). 공유 링크: https://claude.ai/artifact/CcfXcnrm9phAnPYsCJPGe8
 - `html/execution-plan/index.html` 추진 계획 전문. 공유 링크: https://claude.ai/artifact/AKEv4SpQa2TdHk1z2PgEpy
 - `html/build-plan/index.html` 자동화 구축 계획 도식판(단계 의존도, 창고 기능 흐름, 장비 판정 트리, 커스텀 개발 게이트, 소프트웨어 계층도, 투자 범위, 리스크 격자). 공유 링크: https://claude.ai/artifact/R8DyHkCVhHGTmDcaz5VD4x
-- `html/low-cost-design/index.html` 2억 미만 자동 배송안(결론, 계획 대비 막대, 계산표, 로봇 후보×묶음 합계). 공유 링크: https://claude.ai/artifact/6vQiWqeN4z65eWi8Q7mAUW
+- `html/low-cost-design/index.html` 2억 미만 자동 배송안 2판(결론, 기준과 사람 손 횟수, 계획 대비 막대, 계산표, 뺀 것, 로봇 후보×묶음 합계). 공유 링크: https://claude.ai/artifact/6vQiWqeN4z65eWi8Q7mAUW
 - `html/service-requirements/index.html` (대체됨) 2026-12-04 서비스 측면 요건 페이지. 위 링크는 이제 구축 계획을 보여준다
 
 ## 착수용 선작업 (`prework/`)
@@ -42,6 +43,7 @@
 - `tech-cards.xlsx` 기술 카드(TE 143개 항목, 공통 15개 속성). R1에서 초안을 채운다
 - `case-log.xlsx` 사례 기록(도입처, 내용, 시점, 현재 상태, 근거 ID)
 - `R1-progress.md` R1 개방 수집 진행 기록(모은 양, 항목 상태, 제약, 다음 수집)
+- `2026-12-09-research-gap-and-plan.md` 조사 공백 판단(컨베이어 탑재 AGV/AMR 누락을 계기로 점검)과 보충 조사 계획(S0~S6, 멈춤 기준)
 - `R2-summary.md` R2 정리·도출 결과: 주제를 가로지르는 패턴, 가설 40개, 기존 전제 21개 대조, 평가 기준(가중치 고정), R3 심화 대상 27개
 - `device-atlas.html`·`device-atlas.xlsx` 기기 유형 도감: 유형 155개, 변형 654개, 대표 제품 1,242개. 흐름 단계(입고~반송·회수)별 유형 지도, 분류·도입 사례·가격 자료·자료 두께 거르기, 유형마다 생김새·작동·크기·가격·쓰임·변형·제품 링크·이미지/영상 검색 링크, 원화 예상 비용(1개 구매가·월 렌탈가, 금액 근거 511건). 평가가 아니라 알아보기용. 만드는 방법은 `atlas/`
 - `r2/` 주제별 정리 10개, 종합, 전제 대조 원문
