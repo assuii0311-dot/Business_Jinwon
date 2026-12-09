@@ -1,0 +1,921 @@
+{
+ "batch": "G25",
+ "searches_used": 34,
+ "site_searches_used": 0,
+ "evidence": [
+  {
+   "item": "TE-A04",
+   "segment": "2",
+   "method": "智能仓储系统iWS / 智能仓储机器人iWR500 / 智能充电桩iCS",
+   "summary": "艾瑞思机器人(Aresbots)는 전자상거래 창고용 智能仓储系统iWS를 개발했으며, iWS는 로봇 관리 시스템 iRMS, 창고 로봇 iWR500, 무선 통신망 iWCN, 피킹 워크스테이션 iPS, 충전 스테이션 iCS로 구성된다. 2016-03-30 베이징 설립. (분야: 전자상거래 창고)",
+   "field": "전자상거래 창고",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "36氪 pitchhub 艾瑞思机器人 프로젝트 페이지",
+   "source_type": "기업 자료",
+   "url": "https://pitchhub.36kr.com/project/2163584040939270",
+   "location": "프로젝트 소개",
+   "source_date": "",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "페이지 공상 정보 칸에는 北京旷视机器人技术有限公司로 적혀 있음",
+   "ref": "e1"
+  },
+  {
+   "item": "TE-Z03",
+   "segment": "기타",
+   "method": "智能机器人(物流仓储、智能工厂)",
+   "summary": "2018-04-09 기사: 旷视科技(Face++)가 艾瑞思机器人을 전액 인수했다. 艾瑞思는 2016년 3월 설립, 물류창고·스마트공장 고객에게 제품과 솔루션을 제공한다고 적힘. (분야: 물류창고·공장)",
+   "field": "물류창고·공장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "投资界(pedaily)",
+   "source_type": "언론",
+   "url": "https://news.pedaily.cn/201804/429757.shtml",
+   "location": "본문",
+   "source_date": "2018-04",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "",
+   "ref": "e2"
+  },
+  {
+   "item": "TE-A06",
+   "segment": "2",
+   "method": "潜伏顶升AGV / 顶升背负AGV / 潜伏牵引AGV / 背驼式AGV / 辊道式AGV / 背负式AGV / 背负辊道AGV / 工艺型AGV",
+   "summary": "宁波舜宇贝尔机器人有限公司 홈페이지: 공정형 AGV(총조립·용접·프레스)와 물류형 AGV(잠입 리프트, 리프트 탑재, 잠입 견인, 롤러형, 탑재 롤러 등), 산업용 청소 로봇을 제품으로 나열. 사례로 자재 랙 이송 AGV, 자동차 조립·용접·프레스 라인 AGV, 신에너지 배터리 합장 AGV 등을 듦. 하중 수치는 없음. (분야: 자동차·부품·중공업 공장)",
+   "field": "자동차·부품 공장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "宁波舜宇贝尔机器人 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.sunny-baer.com",
+   "location": "제품·솔루션·사례 메뉴",
+   "source_date": "2026",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "CeMAT ASIA 2018 목록 표기는 宁波舜宇贝尔自动化有限公司(NINGBO SUNNY BAER AUTOMATION). 홈페이지 회사명은 宁波舜宇贝尔机器人有限公司",
+   "ref": "e3"
+  },
+  {
+   "item": "TE-A04",
+   "segment": "2",
+   "method": "AGV / automation integration",
+   "summary": "검색 결과 요약: Ningbo Sunny Baer Automation은 2017년 4월 위야오(닝보)에 세워진 중독 합작사로 BÄR Automation GmbH의 기술을 바탕으로 AGV 연구·설계·제조와 AGV 기반 자동화 통합을 한다고 적힘. (분야: 공장)",
+   "field": "공장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Automate show exhibitor listing (검색 결과)",
+   "source_type": "전시회",
+   "url": "https://www.automateshow.com/exhibitors/ningbo-sunny-baer-automation-co-ltd",
+   "location": "exhibitor profile",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "WebFetch 403",
+   "ref": "e4"
+  },
+  {
+   "item": "TE-A04",
+   "segment": "2",
+   "method": "搬运机器人 / 自动化仓储及输送系统 / 仓储物流控制软件",
+   "summary": "검색 결과 요약: 上海音锋机器人股份有限公司(Shanghai Enfon Robotics, 전 上海音锋工业设备)은 운반 로봇, 자동화 창고·컨베이어 시스템, 창고 물류 제어 소프트웨어를 생산기업과 물류센터 창고에 공급한다고 적힘. 2003년 설립, 상하이 본사, 동관·싱가포르 사무소, 홈페이지 enfon.com.cn. (분야: 공장·물류센터)",
+   "field": "공장·물류센터",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "craft.co Shanghai Enfon Robotics 프로필(검색 결과)",
+   "source_type": "기업 자료",
+   "url": "https://craft.co/shanghai-enfon-robotics",
+   "location": "company profile",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "craft.co 403, enfon.com.cn 503으로 원문 못 엶",
+   "ref": "e5"
+  },
+  {
+   "item": "TE-D07",
+   "segment": "1",
+   "method": "AS/RS system / Radio Shuttle Racking / stacking machine / shuttle car / conveyor",
+   "summary": "NOVA(Nova Intelligent) 홈페이지: 주요 제품은 AS/RS system, medium duty shelving, heavy duty pallet racking이며 racking, stacking machine, conveyor, shuttle car, warehouse control and management를 사업으로 적음. 사례로 Taishan Fiberglass AS/RS, Samgak FMC/PT Tiga Pilar 셔틀 랙 등을 듦. (분야: 제조·전자상거래 물류센터)",
+   "field": "제조·물류센터",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "NOVA 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.novaracking.com",
+   "location": "첫 화면·프로젝트",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "CeMAT ASIA 2018 목록의 江苏六维智能物流装备股份有限公司 영문 표기가 Jiangsu Nova Intelligent Logistics Equipment Co.,Ltd.",
+   "ref": "e6"
+  },
+  {
+   "item": "TE-D07",
+   "segment": "1",
+   "method": "ASRS System / Shuttle Racking",
+   "summary": "검색 결과 요약: Jiangsu Nova Intelligent Logistics Equipment(Nova Intelligent, 난징)는 1997년부터 랙 제조와 지능형 보관 시스템을 해 왔고 Pallet Racking, Drive in Racking, Shuttle Racking, ASRS System, Mezzanine을 주요 제품으로 들며 LogiMAT 2026(2026-03-24~26)에 출품. 설립 연도는 출처마다 다름(1997/2002). (분야: 창고)",
+   "field": "창고",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "barchart(보도자료) 등 검색 결과",
+   "source_type": "언론",
+   "url": "https://www.barchart.com/story/news/850974/nova-intelligent-presents-onestop-warehouse-automation-solutions-for-modern-logistics-at-logimat-2026",
+   "location": "",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "",
+   "ref": "e7"
+  },
+  {
+   "item": "TE-G06",
+   "segment": "기타",
+   "method": "NC交叉带分拣机 / 直线窄带分拣机",
+   "summary": "康奋威科技가 2026년 6월 LET-a CeMAT ASIA(광저우)에 NC 크로스벨트 분류기와 직선 협대 분류기를 출품. 크로스벨트 분류기 단일 구역 9000件/小时 이상, 회전 반경 1m 미만으로 중소 택배 거점·전자상거래 소형 창고용이라 함. 직선 협대 분류기는 최소 피치 200mm, 최대 1300×1100×1100mm·50kg, 자동 공급 시 10000件/小时 이상. (분야: 택배·전자상거래 창고)",
+   "field": "택배·전자상거래 창고",
+   "figure": "9000",
+   "unit": "件/小时",
+   "evidence_type": "주장",
+   "source_name": "世展网(shifair)",
+   "source_type": "언론",
+   "url": "https://www.shifair.com/informationDetails/395724.html",
+   "location": "본문",
+   "source_date": "2026-09",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "기사에는 정식 회사명(杭州康奋威科技股份有限公司)이 없고 '康奋威科技'만 있음",
+   "ref": "e8"
+  },
+  {
+   "item": "TE-G01",
+   "segment": "1",
+   "method": "电动滚筒 / 输送机 / 输送线 / 升降平台",
+   "summary": "검색 결과 요약: Jiangsu Leev(江苏力维智能滚筒) 알리바바 회사 페이지는 롤러·컨베이어·컨베이어 라인·승강 플랫폼 전문 제조사로, 각종 전동 롤러·아연도금·스테인리스·테이퍼·홈·V벨트·PU·PVC 롤러를 만들며 공장 건축면적 40000㎡, 물류·자동 컨베이어·목공·포장·신에너지에 공급한다고 적힘. (분야: 물류·제조)",
+   "field": "물류·제조",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Alibaba Leev company profile(검색 결과)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://leev.m.en.alibaba.com/company_profile.html",
+   "location": "company profile",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "WebFetch 결과 본문 비어 있음",
+   "ref": "e9"
+  },
+  {
+   "item": "TE-A04",
+   "segment": "2",
+   "method": "Berrybot / pa-amr / fixed storage robots / Manual Loading Mobile Robots",
+   "summary": "Django Robotics는 2019년 설립, 상하이 본사의 이동 로봇 제조사로 창고·물류에 집중. Berrybot pro 400kg·200kg, Berrybot Plus 100kg 모두 최고 속도 1.4 m/s. pa-amr와 고정 수납 로봇도 언급. (분야: 창고·제조)",
+   "field": "창고·제조",
+   "figure": "100/200/400",
+   "unit": "kg",
+   "evidence_type": "주장",
+   "source_name": "mobile-robots.com Django Robotics 제조사 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.mobile-robots.com/manufacturer/django-robotics/",
+   "location": "manufacturer page·product list",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "중문명 上海姜歌机器人有限公司은 페이지가 LinkedIn URL에서 풀어낸 것이라 적음(미확인). 홈페이지 djangorobotics.com",
+   "ref": "e10"
+  },
+  {
+   "item": "TE-D07",
+   "segment": "0",
+   "method": "stacking machines / AGV / WMS·WCS",
+   "summary": "2022-01-11 상하이: Eoslift가 브랜드를 Enotek으로 바꿈. 스태커 크레인(stacking machines)·AGV 등 장비, 창고 관리·제어 소프트웨어, 시스템·플랫폼 서비스를 제공. 고객으로 Whirlpool, Ford, Tongkun, Xinfengming, JD.com, 2012년 캘리포니아 자회사(Eoslift USA). (분야: 화섬·유리섬유·전자상거래·가전·신에너지 공장 물류)",
+   "field": "제조·전자상거래 물류",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "PR Newswire",
+   "source_type": "언론",
+   "url": "https://prnewswire.com/news-releases/enotek-upgrades-the-brand-with-a-new-vision-to-innovate-smart-logistics-for-manufacturing-301458984.html",
+   "location": "본문",
+   "source_date": "2022-01",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "",
+   "ref": "e11"
+  },
+  {
+   "item": "TE-D07",
+   "segment": "1",
+   "method": "multi-shuttle / flexshuttle / conveyor",
+   "summary": "검색 결과 요약: CeMAT South East Asia의 Guangzhou Smartorobot 출품사 페이지에 'Phoebus focus on the Internet of Things shuttle robot design, research and development, manufacturing'으로 multi-shuttle, flexshuttle, conveyor 제품군이 적힘. (분야: 창고)",
+   "field": "창고",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "CeMAT South East Asia exhibitor: Guangzhou Smartorobot Co.(검색 결과)",
+   "source_type": "전시회",
+   "url": "https://cematseasia.com/exhibitors/guangzhou-smartorobot-co",
+   "location": "exhibitor profile",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "WebFetch 404",
+   "ref": "e12"
+  },
+  {
+   "item": "TE-N01",
+   "segment": "기타",
+   "method": "工业3D相机 / 3D视觉软件",
+   "summary": "埃尔森智能科技(河南埃尔森智能科技有限公司) 홈페이지: '领先的机器人3D视觉方案提供商'. 06A·A·C·B 시리즈 3D 카메라·3D 라인 프로파일러, 방폭 3D 카메라와 3D 비전 소프트웨어. 응용: 上下料·无序分拣·装配·拆码垛·路径规划. 이동 로봇·운반 장비 제품은 보이지 않음. (분야: 공장)",
+   "field": "공장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "ALSONTECH 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.alsontech.com",
+   "location": "첫 화면",
+   "source_date": "2026",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "",
+   "ref": "e13"
+  }
+ ],
+ "prices": [],
+ "handoff_specs": [
+  {
+   "ref": "e8",
+   "existing_ev": "",
+   "product": "直线窄带分拣机",
+   "maker": "康奋威科技",
+   "handoff": "直线窄带分拣(자동 공급)",
+   "height_mm": "",
+   "precision_mm": "",
+   "max_kg": "50",
+   "max_size": "1300×1100×1100mm",
+   "cycle_s": "",
+   "signal": "",
+   "safety": "",
+   "note": "최소 피치 200mm, 이론 10000件/小时 이상(자동 공급)"
+  },
+  {
+   "ref": "e10",
+   "existing_ev": "",
+   "product": "Berrybot pro 400kg / pro 200kg / Plus",
+   "maker": "Django Robotics",
+   "handoff": "",
+   "height_mm": "",
+   "precision_mm": "",
+   "max_kg": "400 / 200 / 100",
+   "max_size": "",
+   "cycle_s": "",
+   "signal": "",
+   "safety": "",
+   "note": "최고 속도 1.4 m/s"
+  }
+ ],
+ "chain_cases": [],
+ "domestic_supply": [],
+ "players": [
+  {
+   "name": "艾瑞思机器人 Aresbots (北京艾瑞思机器人技术有限公司; 2018 旷视科技 인수)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV / PC17 WCS·WES·플릿 관리·연동 미들웨어",
+   "product": "智能仓储系统iWS(iWR500 창고 로봇, iRMS, iPS 피킹 워크스테이션, iCS 충전 스테이션)",
+   "url": "https://pitchhub.36kr.com/project/2163584040939270",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "2018-04 旷视科技(Face++) 전액 인수. 홈페이지 확인 못함",
+   "evidence_refs": [
+    "e1",
+    "e2"
+   ]
+  },
+  {
+   "name": "宁波舜宇贝尔机器人有限公司 / 宁波舜宇贝尔自动化有限公司 (Ningbo Sunny Baer Automation)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "물류형 AGV(潜伏顶升·牵引·辊道式·背负式 등), 공정형 AGV, 산업용 청소 로봇",
+   "url": "https://www.sunny-baer.com",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "BÄR Automation GmbH와 중독 합작(검색 요약)",
+   "evidence_refs": [
+    "e3",
+    "e4"
+   ]
+  },
+  {
+   "name": "上海音锋机器人股份有限公司 (Shanghai Enfon Robotics)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV / PC14 컨베이어·트레이 핸들링·버퍼 / PC11 소형 AS/RS·VLM",
+   "product": "搬运机器人, 自动化仓储及输送系统, 仓储物流控制软件",
+   "url": "http://www.enfon.com.cn/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "홈페이지 503으로 못 엶. 검색 요약 근거",
+   "evidence_refs": [
+    "e5"
+   ]
+  },
+  {
+   "name": "江苏六维智能物流装备股份有限公司 (Jiangsu Nova Intelligent Logistics Equipment, NOVA / Nova Intelligent)",
+   "country": "CN",
+   "category": "PC11 소형 AS/RS·VLM / PC20 물류·병원 자동화 SI·컨설팅",
+   "product": "AS/RS system, Radio Shuttle Racking, stacking machine, shuttle car, conveyor, pallet racking",
+   "url": "https://www.novaracking.com",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "난징. 중문명과 영문명 연결은 CeMAT ASIA 2018 목록 PDF 기준",
+   "evidence_refs": [
+    "e6",
+    "e7"
+   ]
+  },
+  {
+   "name": "康奋威科技 (杭州康奋威科技股份有限公司, Hangzhou ConfirmWare Technology)",
+   "country": "CN",
+   "category": "PC14 컨베이어·트레이 핸들링·버퍼",
+   "product": "NC交叉带分拣机, 直线窄带分拣机",
+   "url": "https://www.shifair.com/informationDetails/395724.html",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "홈페이지 확인 못함",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "name": "江苏力维智能滚筒有限公司 (Jiangsu Leev intelligent roller)",
+   "country": "CN",
+   "category": "PC14 컨베이어·트레이 핸들링·버퍼",
+   "product": "전동 롤러 등 각종 롤러, 컨베이어, 컨베이어 라인, 승강 플랫폼",
+   "url": "https://leev.m.en.alibaba.com/company_profile.html",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "검색 요약 근거",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "name": "Django Robotics (上海姜歌机器人有限公司로 표기된 출처 있음, 미확인)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "Berrybot pro 400kg/200kg, Berrybot Plus 100kg, pa-amr, fixed storage robots",
+   "url": "https://www.djangorobotics.com/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "홈페이지 주소는 mobile-robots.com 페이지에서 얻음(직접 열지 않음)",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "name": "Enotek (구 Eoslift)",
+   "country": "CN",
+   "category": "PC11 소형 AS/RS·VLM / PC02 산업용 AMR·AGV / PC16 WMS·재고관리 / PC17 WCS·WES·플릿 관리·연동 미들웨어",
+   "product": "stacking machines(스태커 크레인), AGV, WMS·WCS, 디지털 트윈",
+   "url": "https://prnewswire.com/news-releases/enotek-upgrades-the-brand-with-a-new-vision-to-innovate-smart-logistics-for-manufacturing-301458984.html",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "미국 자회사 Eoslift USA(2012, 캘리포니아)",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "name": "Phoebus (Guangzhou Smartorobot Co., Ltd. 출품사 페이지의 브랜드)",
+   "country": "CN",
+   "category": "PC11 소형 AS/RS·VLM / PC14 컨베이어·트레이 핸들링·버퍼",
+   "product": "multi-shuttle, flexshuttle, conveyor",
+   "url": "https://cematseasia.com/exhibitors/guangzhou-smartorobot-co",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "검색 요약 근거, 원문 404",
+   "evidence_refs": [
+    "e12"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "TE-D07",
+   "where": "Taishan Fiberglass Inc(중국, 유리섬유 제조)",
+   "what": "AS/RS",
+   "period": "",
+   "status": "불명",
+   "detail": "NOVA 홈페이지 프로젝트 목록 'AS/RS Projects for Taishan Fiberglass Inc', 수치 없음",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "item": "TE-A06",
+   "where": "자동차·부품 공장(고객명 없음, 중국)",
+   "what": "자재 랙 이송 AGV, 용접·조립·프레스 라인 AGV, 배터리 합장 AGV",
+   "period": "",
+   "status": "불명",
+   "detail": "舜宇贝尔 홈페이지 사례 제목만 있음",
+   "evidence_refs": [
+    "e3"
+   ]
+  },
+  {
+   "item": "TE-D07",
+   "where": "Whirlpool, Ford, Tongkun, Xinfengming, JD.com 등(Enotek 고객)",
+   "what": "스태커 크레인·AGV·WMS/WCS",
+   "period": "",
+   "status": "불명",
+   "detail": "보도자료의 고객 이름 나열, 수치 없음",
+   "evidence_refs": [
+    "e11"
+   ]
+  }
+ ],
+ "tech_cards": [],
+ "not_found": [
+  {
+   "item": "G25 확인 불가 행",
+   "queries": [
+    "凌鸟 苏州 智能系统 AGV",
+    "凌鸟智能 搬运机器人 Lingniao robot",
+    "太仓长臂猿机器人 AGV 叉车",
+    "江苏小黄蜂智能科技 AGV",
+    "易控自动化设备(昆山)有限公司 产品",
+    "柯尼科 厦门 智能科技 AGV",
+    "\"Coninco\" Xiamen intelligence technology",
+    "桂林风得控科技 产品",
+    "横骏机器人科技 上海",
+    "上海同毅自动化技术有限公司",
+    "上海道仁输送机械 输送机",
+    "上海同普电力技术 充电",
+    "Foshan Fengdong casters wheels AGV",
+    "佛山 丰东脚轮 AGV脚轮",
+    "GaoKowl 高科 warehouse logistics",
+    "GANGYU intelligent logistics equipment China AS/RS",
+    "Li Gong AGV robot CeMAT ASIA 2023 力工"
+   ],
+   "note": "회사 자료가 검색 결과에 나오지 않음"
+  }
+ ],
+ "collection_notes": [
+  "CeMAT ASIA 2023 브로슈어(1680491861.pdf)는 영문 약칭만 있고 출품사 상세 페이지가 없음. cemat-asia.com 첫 화면에서도 출품사 목록 링크를 찾지 못함",
+  "Dinghu, Jingyuan, Mongolian, Shanghong, Shitong, Yayi는 검색 예산 소진으로 미시도",
+  "宁波舜宇贝尔: 2018 목록 회사명(…自动化有限公司)과 현재 홈페이지 회사명(…机器人有限公司)이 다름",
+  "艾瑞思(Aresbots)는 2018년 旷视科技에 인수됨. 36氪 페이지 공상 정보 칸은 北京旷视机器人技术有限公司",
+  "Jiangsu Nova 설립 연도가 출처마다 다름(1997/2002)"
+ ],
+ "scope": [
+  {
+   "gid": "G07-009",
+   "name": "Foshan Fengdong Casters and Wheels Co., Ltd.",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://cnmra.com/list-of-2015-2025-china-mobile-robot-decade-of-glory-award-winners/",
+   "evidence_refs": [],
+   "note": "CMRA 페이지에는 이름과 '공급망 협동 혁신' 수상 부문만 있고 설명 없음. 검색('Foshan Fengdong casters wheels AGV', '佛山 丰东脚轮 AGV脚轮')에서 회사 자료를 찾지 못함. 이름에 Casters and Wheels가 있으나 출처로 확인 못함"
+  },
+  {
+   "gid": "G07-018",
+   "name": "上海同普电力技术有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.cemat-asia.com/upload/file/1542157559.pdf",
+   "evidence_refs": [],
+   "note": "검색 '上海同普电力技术 充电'에서 회사 자료 없음. 영문 Shanghai Tongpu Electronics(2018 목록)"
+  },
+  {
+   "gid": "G07-019",
+   "name": "上海同毅自动化技术有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.cemat-asia.com/upload/file/1542157559.pdf",
+   "evidence_refs": [],
+   "note": "검색 '上海同毅自动化技术有限公司'에서 상하이 회사 자료 없음. 비슷한 이름의 苏州同毅自动化(서보·컨트롤러)가 나왔으나 같은 회사인지 확인 못함"
+  },
+  {
+   "gid": "G07-021",
+   "name": "上海道仁输送机械有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.cemat-asia.com/upload/file/1542157559.pdf",
+   "evidence_refs": [],
+   "note": "검색 '上海道仁输送机械 输送机'에서 회사 자료 없음"
+  },
+  {
+   "gid": "G07-022",
+   "name": "上海音锋机器人股份有限公司",
+   "verdict": "범위 안",
+   "what": "운반 로봇(搬运机器人), 자동화 창고·컨베이어 시스템과 창고 물류 제어 소프트웨어를 공급(검색 요약)",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://craft.co/shanghai-enfon-robotics",
+   "evidence_refs": [
+    "e5"
+   ],
+   "note": "Shanghai Enfon Robotics. 원문(craft.co 403, enfon.com.cn 503) 못 엶"
+  },
+  {
+   "gid": "G07-025",
+   "name": "凌鸟（苏州）智能系统有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.cemat-asia.com/upload/file/1542157559.pdf",
+   "evidence_refs": [],
+   "note": "검색 '凌鸟 苏州 智能系统 AGV', '凌鸟智能 搬运机器人 Lingniao robot'에서 회사 자료 없음. 영문 Lingniao(Suzhou)Intelligent System"
+  },
+  {
+   "gid": "G07-029",
+   "name": "北京艾瑞思机器人技术有限公司",
+   "verdict": "범위 안",
+   "what": "전자상거래 창고용 智能仓储系统iWS(창고 로봇 iWR500, 피킹 워크스테이션, 충전 스테이션, 로봇 관리 시스템) 개발",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://pitchhub.36kr.com/project/2163584040939270",
+   "evidence_refs": [
+    "e1",
+    "e2"
+   ],
+   "note": "2018-04 旷视科技(Face++)가 전액 인수(e2). 현재 운영 상태 확인 못함"
+  },
+  {
+   "gid": "G07-035",
+   "name": "太仓长臂猿机器人科技有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.cemat-asia.com/upload/file/1542157559.pdf",
+   "evidence_refs": [],
+   "note": "검색 '太仓长臂猿机器人 AGV 叉车'에서 회사 자료 없음"
+  },
+  {
+   "gid": "G07-036",
+   "name": "宁波舜宇贝尔自动化有限公司",
+   "verdict": "범위 안",
+   "what": "물류형 AGV(潜伏顶升·潜伏牵引·辊道式·背负式 등)와 공정형 AGV를 만듦",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.sunny-baer.com",
+   "evidence_refs": [
+    "e3",
+    "e4"
+   ],
+   "note": "홈페이지 회사명은 宁波舜宇贝尔机器人有限公司"
+  },
+  {
+   "gid": "G07-042",
+   "name": "易控自动化设备（昆山）有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.cemat-asia.com/upload/file/1542157559.pdf",
+   "evidence_refs": [],
+   "note": "검색 '易控自动化设备(昆山)有限公司 产品'에서 회사 자료 없음(쑤저우의 다른 회사만 나옴). 영문 E-CON Automation (Kunshan)"
+  },
+  {
+   "gid": "G07-043",
+   "name": "杭州康奋威科技股份有限公司",
+   "verdict": "범위 안",
+   "what": "NC交叉带分拣机와 直线窄带分拣机(분류 컨베이어)를 출품",
+   "segment": "기타",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.shifair.com/informationDetails/395724.html",
+   "evidence_refs": [
+    "e8"
+   ],
+   "note": "기사에는 '康奋威科技'로만 적힘"
+  },
+  {
+   "gid": "G07-046",
+   "name": "柯尼科（厦门）智能科技有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.cemat-asia.com/upload/file/1542157559.pdf",
+   "evidence_refs": [],
+   "note": "검색 '柯尼科 厦门 智能科技 AGV', '\"Coninco\" Xiamen intelligence technology'에서 회사 자료 없음"
+  },
+  {
+   "gid": "G07-047",
+   "name": "桂林风得控科技有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.cemat-asia.com/upload/file/1542157559.pdf",
+   "evidence_refs": [],
+   "note": "검색 '桂林风得控科技 产品'에서 회사 자료 없음. 영문 Guilin windcom"
+  },
+  {
+   "gid": "G07-048",
+   "name": "横骏机器人科技（上海）有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.cemat-asia.com/upload/file/1542157559.pdf",
+   "evidence_refs": [],
+   "note": "검색 '横骏机器人科技 上海'에서 회사 자료 없음"
+  },
+  {
+   "gid": "G07-049",
+   "name": "江苏六维智能物流装备股份有限公司",
+   "verdict": "범위 안",
+   "what": "AS/RS system, 셔틀 랙(Radio Shuttle Racking), 스태커, 셔틀카, 컨베이어와 랙을 만들고 창고 프로젝트를 일괄 공급",
+   "segment": "1",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.novaracking.com",
+   "evidence_refs": [
+    "e6",
+    "e7"
+   ],
+   "note": "영문 Jiangsu Nova Intelligent Logistics Equipment(NOVA), 난징"
+  },
+  {
+   "gid": "G07-050",
+   "name": "江苏力维智能滚筒有限公司",
+   "verdict": "범위 안",
+   "what": "롤러(전동 롤러 포함)·컨베이어·컨베이어 라인·승강 플랫폼 제조(검색 요약)",
+   "segment": "1",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://leev.m.en.alibaba.com/company_profile.html",
+   "evidence_refs": [
+    "e9"
+   ],
+   "note": "Jiangsu Leev intelligent roller. 원문 본문 비어 있어 검색 요약"
+  },
+  {
+   "gid": "G07-051",
+   "name": "江苏小黄蜂智能科技有限公司",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.cemat-asia.com/upload/file/1542157559.pdf",
+   "evidence_refs": [],
+   "note": "검색 '江苏小黄蜂智能科技 AGV'에서 회사 자료 없음. 영문 Smart Wasp Intelligent Technology(Suzhou)"
+  },
+  {
+   "gid": "G07-052",
+   "name": "江苏福瑞士电池科技有限公司",
+   "verdict": "부품·소재",
+   "what": "리튬전지·LiFePO4 전지·태양광 축전지 제조(검색 요약, 알리바바 회사 페이지). 지게차·AGV용 제품은 출처에 없음",
+   "segment": "4",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://frey.en.alibaba.com",
+   "evidence_refs": [],
+   "note": "Jiangsu Frey Battery Technology, 2010년 설립(검색 요약). 원문 본문 비어 있음"
+  },
+  {
+   "gid": "G07-053",
+   "name": "河南埃尔森智能科技有限公司",
+   "verdict": "부품·소재",
+   "what": "로봇 3D 비전 카메라·3D 비전 소프트웨어 공급('领先的机器人3D视觉方案提供商'). 이동 로봇·운반 장비 제품은 홈페이지에 없음",
+   "segment": "기타",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.alsontech.com",
+   "evidence_refs": [
+    "e13"
+   ],
+   "note": "ALSONTECH, 정저우"
+  },
+  {
+   "gid": "G08-024",
+   "name": "Dinghu",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cemat-asia.com/static/file/1680491861.pdf",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 소진. 브로슈어에 영문 약칭 Dinghu만 있고 출품사 상세 페이지 없음"
+  },
+  {
+   "gid": "G08-025",
+   "name": "Django",
+   "verdict": "범위 안",
+   "what": "창고·제조용 이동 로봇(Berrybot 100/200/400kg AMR, pa-amr, 고정 수납 로봇) 제조",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.mobile-robots.com/manufacturer/django-robotics/",
+   "evidence_refs": [
+    "e10"
+   ],
+   "note": "브로슈어 'Django'(Warehouse Robots and AGV 부문)와 Django Robotics(상하이)를 이름으로 연결함"
+  },
+  {
+   "gid": "G08-026",
+   "name": "Enotek",
+   "verdict": "범위 안",
+   "what": "스태커 크레인·AGV 등 장비와 WMS·WCS, 시스템·플랫폼 서비스 제공(구 Eoslift)",
+   "segment": "0",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://prnewswire.com/news-releases/enotek-upgrades-the-brand-with-a-new-vision-to-innovate-smart-logistics-for-manufacturing-301458984.html",
+   "evidence_refs": [
+    "e11"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G08-029",
+   "name": "GANGYU",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cemat-asia.com/static/file/1680491861.pdf",
+   "evidence_refs": [],
+   "note": "검색 'GANGYU intelligent logistics equipment China AS/RS'에서 회사 자료 없음. 브로슈어 영문 약칭만 있음"
+  },
+  {
+   "gid": "G08-030",
+   "name": "GaoKowl",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cemat-asia.com/static/file/1680491861.pdf",
+   "evidence_refs": [],
+   "note": "검색 'GaoKowl 高科 warehouse logistics'에서 회사 자료 없음"
+  },
+  {
+   "gid": "G08-037",
+   "name": "Jingxing",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://cematseasia.com/exhibitors/shanghai-jingxing-storage-equipment-engineering-co",
+   "evidence_refs": [],
+   "note": "후보: CeMAT SEA 출품사 페이지의 Jingxing(上海, 1989년 설립)은 'industrial bolted rack and ASRS racking systems' 제조사로 적힘(원문 확인). 브로슈어 약칭 'Jingxing'과 같은 회사인지는 이름 외 근거 없음. 랙 외 AS/RS 장비 여부도 페이지에 없음"
+  },
+  {
+   "gid": "G08-038",
+   "name": "Jingyuan",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cemat-asia.com/static/file/1680491861.pdf",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 소진. 브로슈어에 영문 약칭 Jingyuan만 있음"
+  },
+  {
+   "gid": "G08-042",
+   "name": "Li Gong",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cemat-asia.com/static/file/1680491861.pdf",
+   "evidence_refs": [],
+   "note": "검색 'Li Gong AGV robot CeMAT ASIA 2023 力工'에서 회사 자료 없음"
+  },
+  {
+   "gid": "G08-043",
+   "name": "Lingniao",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cemat-asia.com/static/file/1680491861.pdf",
+   "evidence_refs": [],
+   "note": "G07-025(凌鸟（苏州）智能系统)과 같은 이름으로 보이나 두 검색 모두 회사 자료 없음"
+  },
+  {
+   "gid": "G08-045",
+   "name": "Liuwei",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://cemat-asia.com/static/file/1680491861.pdf",
+   "evidence_refs": [],
+   "note": "약칭 Liuwei는 江苏六维(G07-049, NOVA, 범위 안)의 병음과 같으나 같은 회사임을 출처로 확인하지 못함. 같은 회사라면 e6·e7 참고"
+  },
+  {
+   "gid": "G08-048",
+   "name": "Mongolian",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cemat-asia.com/static/file/1680491861.pdf",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 소진. 브로슈어에 영문 약칭 Mongolian만 있음"
+  },
+  {
+   "gid": "G08-055",
+   "name": "Phoebus",
+   "verdict": "범위 안",
+   "what": "IoT 셔틀 로봇(multi-shuttle, flexshuttle)과 컨베이어를 설계·제조(검색 요약)",
+   "segment": "1",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://cematseasia.com/exhibitors/guangzhou-smartorobot-co",
+   "evidence_refs": [
+    "e12"
+   ],
+   "note": "Guangzhou Smartorobot Co. 출품사 페이지의 브랜드 Phoebus와 브로슈어 약칭 Phoebus를 이름으로 연결. 원문 404"
+  },
+  {
+   "gid": "G08-059",
+   "name": "Shanghong",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cemat-asia.com/static/file/1680491861.pdf",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 소진. 브로슈어에 영문 약칭 Shanghong만 있음"
+  },
+  {
+   "gid": "G09-001",
+   "name": "Shitong",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cemat-asia.com/static/file/1680491861.pdf",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 소진. 브로슈어에 영문 약칭 Shitong만 있음"
+  },
+  {
+   "gid": "G09-006",
+   "name": "Yayi",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cemat-asia.com/static/file/1680491861.pdf",
+   "evidence_refs": [],
+   "note": "미시도: 검색 예산(34회) 소진. 브로슈어에 영문 약칭 Yayi만 있음"
+  }
+ ]
+}
