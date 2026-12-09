@@ -41,11 +41,11 @@ RECL = {a["ev"]: a["to"] for a in json.load(open(RC, encoding="utf-8"))["assign"
 
 
 def item(e):
-    """근거의 조사 항목. NEW로 적힌 것은 도감 유형 나누기 결과(기존 유형·NS-)를 쓴다."""
+    """근거의 조사 항목. 도감 유형 나누기(reclass)에 있는 근거는 그 결과(기존 유형·NS-)를 쓴다(NEW로 적힌 것과 G24에서 옮긴 것)."""
     if e not in ev:
         return ""
     i = s(ev[e]["조사 항목 ID"])
-    return RECL.get(e, i) if i.startswith("NEW") and RECL.get(e) in AT else i
+    return RECL[e] if RECL.get(e) in AT else i
 ids = lambda v: re.findall(r"EV-\d{4}", s(v))
 
 

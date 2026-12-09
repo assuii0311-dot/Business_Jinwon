@@ -97,7 +97,7 @@ types = collections.defaultdict(lambda: {"points": [], "dropped": []})
 cnt = collections.Counter()
 for r in prow[1:]:
     item, src = g(r, "조사 항목 ID"), g(r, "근거 ID")
-    if item.startswith("NEW") and RECL.get(src) in atlas:
+    if RECL.get(src) in atlas:
         item = RECL[src]
     if item not in atlas:
         cnt["도감 유형 아님:" + (item.split("-")[0] if "-" in item else item)] += 1
