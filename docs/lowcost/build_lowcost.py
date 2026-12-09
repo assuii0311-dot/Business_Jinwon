@@ -167,6 +167,33 @@ def build_xlsx(path, links):
                     if lab in ("합계", "합계(억)"):
                         c.fill = SUMF
                         c.font = Font(bold=True)
+    # 로봇 후보 x 묶음 합계(현재 설정값으로, 로봇 단가만 후보값으로 바꿔 넣음)
+    base = 8
+    for p, pk in enumerate(D["packages"]):
+        for z, side in enumerate(("하한", "상한")):
+            r.cell(1, base + p * 2 + z, f"{pk['id']} 합계 {side}")
+    r.cell(1, base + 2 * len(D["packages"]), "상한이 목표 미만인 묶음")
+    for i, x in enumerate(RB, 2):
+        fits = []
+        for p, pk in enumerate(D["packages"]):
+            for z, (pc, sc) in enumerate((("C", "B8"), ("D", "B9"))):
+                L = get_column_letter(4 + p * 2 + z)
+                col = base + p * 2 + z
+                if x.get("pk_ok", [1] * 3)[p]:
+                    f = f"=비용표!{L}{t + 5}+비용표!{L}{t + 7}*({pc}{i}-설정!${sc[0]}${sc[1:]})*(1+설정!$B$4)"
+                    r.cell(i, col, f).number_format = MAN
+                else:
+                    r.cell(i, col, "해당 없음")
+            hc = get_column_letter(base + p * 2 + 1)
+            if x.get("pk_ok", [1] * 3)[p]:
+                fits.append(f'IF({hc}{i}<설정!$B$10,"{pk["id"]} ","")')
+        r.cell(i, base + 2 * len(D["packages"]), "=TRIM(" + "&".join(fits) + ")" if fits else "")
+    for j in range(base, base + 2 * len(D["packages"]) + 1):
+        r.cell(1, j).font = Font(bold=True)
+        r.cell(1, j).fill = HEAD
+        r.cell(1, j).alignment = WRAP
+        r.column_dimensions[get_column_letter(j)].width = 12 if j < base + 2 * len(D["packages"]) else 16
+    r.cell(len(RB) + 3, 1, "합계 칸은 '설정'의 시술실 수·일단가·예비비와 '비용표'의 묶음 구성을 따르고, 로봇 단가만 그 행의 후보값으로 바꾼 값이다. '해당 없음'은 롤러가 없어 출발 롤러 스테이션과 맞지 않는 후보.")
     w.cell(t + 2 + len(labels) + 1, 3, "LC 칸(1/0)과 수량은 고칠 수 있다. 로봇 단가는 '설정' 시트에서. 내부 인건비는 발주자 개발 공수를 일단가로 바꾼 값이다.")
     style(w, [6, 14, 44, 8, 6, 11, 11, 12, 12, 6, 6, 6, 6, 10, 16, 60, 6], "D2")
 
@@ -211,6 +238,8 @@ def page_data(links):
             "plan": D["plan"], "swap": D.get("swap", []), "annual": D["annual"],
             "flow": D["flow"], "tradeoffs": D["tradeoffs"], "risks": D["risks"], "checks": D["checks"],
             "throughput_note": D["throughput_note"],
+            "summary": [fill(x)[2:] for x in D.get("summary_md", []) if x.startswith("- ")],
+            "robot_notes": [x[2:] for x in D.get("robot_md", []) if x.startswith("- ")],
             "links": {k: {"src": v["src"], "url": v["url"], "when": v["when"]} for k, v in links.items()}}
 
 
@@ -257,6 +286,44 @@ def totals(pi, rp):
     return {"ext": ext, "int": inn, "cont": cont, "t": tot, "rob": rob, "ceil": ceil}
 
 
+def fits(pi):
+    out = []
+    for x in RB:
+        if x.get("pk_ok", [1] * 3)[pi] and totals(pi, (x["lo"], x["hi"]))["t"][1] < 20000:
+            out.append(x.get("short", x["name"]))
+    return out
+
+
+def fill(s):
+    rp = robot_price()
+    rd = next((x for x in RB if x["id"] == RDEF), None)
+    ix = {p["id"]: i for i, p in enumerate(D["packages"])}
+    T = {k: totals(i, rp) for k, i in ix.items()}
+    PL = {x["id"]: x for x in D["plan"]}
+
+    def sub(m):
+        k, a = m.group(1), m.group(2)
+        if k == "t":
+            return rng(*T[a]["t"])
+        if k == "ceil":
+            c = T[a]["ceil"]
+            return man(int(c)) if c and c > 0 else "없음"
+        if k == "fit":
+            f = fits(ix[a])
+            return ", ".join(f) if f else "해당 후보 없음"
+        if k == "robot":
+            return rd["name"] if rd else "-"
+        if k == "rp":
+            return rng(*rp)
+        if k == "plan":
+            return rng(PL[a]["lo"], PL[a]["hi"])
+        if k == "intshare":
+            t = T[a]
+            return f"{round(t['int'][0] / t['t'][0] * 100)}~{round(t['int'][1] / t['t'][1] * 100)}%"
+        raise KeyError(m.group(0))
+    return re.sub(r"\{(t|ceil|fit|robot|rp|plan|intshare):?([^}]*)\}", sub, s)
+
+
 def build_md(path, links):
     rp = robot_price()
     rd = next((x for x in RB if x["id"] == RDEF), None)
@@ -266,13 +333,13 @@ def build_md(path, links):
          f"작성 {D['date']}. 단위 만원. 시술실 {P['rooms']['v']}실, 1개 층, 준비실 1곳 가정(수치 기준서로 확정). "
          "같은 내용의 계산 엑셀은 `2026-12-09-low-cost-design.xlsx`(노란 칸을 고치면 합계가 바뀜), "
          "공유용 페이지는 `html/low-cost-design/index.html`. 만드는 스크립트와 자료는 `lowcost/`.", ""]
-    o += D.get("summary_md", [])
+    o += [fill(x) for x in D.get("summary_md", [])]
     o += ["", "## 묶음별 초기 투자", "",
           f"로봇 단가는 후보 '{rd['name'] if rd else '-'}'({rng(*rp)}/대) 기준. 다른 후보나 견적값은 엑셀 '설정' 시트와 페이지 계산표에서 바꾼다.", "",
           "| 묶음 | 구성 | 외부 지출 | 내부 인건비 | 예비비 | 합계 | 상한을 2억 미만에 두는 로봇 1대 최고가 |",
           "| --- | --- | --- | --- | --- | --- | --- |"]
     for p, t in zip(D["packages"], T):
-        ce = "-" if t["ceil"] is None else (man(t["ceil"]) if t["ceil"] > 0 else "없음(로봇 값과 무관하게 넘음)")
+        ce = "-" if t["ceil"] is None else (man(int(t["ceil"])) if t["ceil"] > 0 else "없음(로봇 값과 무관하게 넘음)")
         o.append(f"| {p['id']} {p['name']} | {p['line']} | {rng(*t['ext'])} | {rng(*t['int'])} | {rng(*t['cont'])} | **{rng(*t['t'])}** | {ce} |")
     o += ["", "비교: " + ", ".join(f"{x['name']} {rng(x['lo'], x['hi'])}" for x in D["plan"]) + " (2026-12-05 자동화 구축 계획 3.3).", ""]
     o += ["## 흐름", "", "| 단계 | 장비가 하는 일 | 사람 몫 |", "| --- | --- | --- |"]
@@ -294,8 +361,19 @@ def build_md(path, links):
     o += ["## 구축 계획 A에서 어디가 줄었나", "", "| A 항목 | A | 이 안 | 이 안 금액 | 줄어든 금액 | 남는 사람 일 |", "| --- | --- | --- | --- | --- | --- |"]
     for x in D.get("swap", []):
         o.append(f"| {x['plan']} | {rng(x['plo'], x['phi'])} | {x['now']} | {rng(x['lo'], x['hi'])} | {rng(x['plo'] - x['lo'], x['phi'] - x['hi'])} | {x['left']} |")
-    o += ["", "## 롤러 상부 로봇 후보", "", "| ID | 후보 | 종류 | 1대 가격 | 근거 | 메모 |", "| --- | --- | --- | --- | --- | --- |"]
+    o += ["", "## 로봇 후보", "", "| ID | 후보 | 종류 | 1대 가격 | 근거 | 메모 |", "| --- | --- | --- | --- | --- | --- |"]
     o += [f"| {r['id']} | {r['name']} | {r['kind']} | {rng(r['lo'], r['hi'])} | {', '.join(r.get('ev', []))} | {r.get('src', '')} |" for r in RB]
+    o += ["", "후보마다 로봇 단가만 바꿔 넣은 묶음별 합계(나머지는 위 기본값). 굵은 값은 상한이 2억 미만.", "",
+          "| 후보 | " + " | ".join(p["id"] for p in D["packages"]) + " |", "| --- |" + " --- |" * len(D["packages"])]
+    for x in RB:
+        cells = []
+        for pi in range(len(D["packages"])):
+            if not x.get("pk_ok", [1] * 3)[pi]:
+                cells.append("해당 없음")
+                continue
+            tt = totals(pi, (x["lo"], x["hi"]))["t"]
+            cells.append(f"**{rng(*tt)}**" if tt[1] < 20000 else rng(*tt))
+        o.append(f"| {x['id']} {x['name']} | " + " | ".join(cells) + " |")
     o += D.get("robot_md", [])
     o += ["", "## 포기하는 것", ""] + [f"- {t}" for t in D["tradeoffs"]]
     o += ["", "## 처리량", "", D["throughput_note"]]

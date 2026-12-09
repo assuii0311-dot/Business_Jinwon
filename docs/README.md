@@ -12,12 +12,14 @@
 6. `2026-12-05-automation-build-plan.md` 자동화 구축 계획: 소규모 풀필먼트 구조(S0 기준, S1A 인프라, S1B 장비 Make/Buy/Adapt, S2 WMS, S3 WCS, S4 로봇, S5 통합), 과업별 투자(재무·인적)와 리스크 RB
 7. `2026-12-04-service-success-requirements.md` (대체됨) 서비스 측면 성공 요건. 6번 문서로 대체
 8. `2026-12-07-background-research-plan.md` 배경자료 조사 계획: 수집은 제약 없이, 분석은 중립적으로. 가설과 평가 기준은 수집 뒤(R2)에 자료에서 도출해 평가 전에 고정. 10개 영역 290개 항목(자동화 기술·장비 17개 분류 143개, 캐리어 순환과 소규모 풀필먼트 포함), 플레이어 28개 카테고리, 진행 단계 R0~R4
+9. `2026-12-09-low-cost-design.md` 2억 미만 자동 배송안: 주문 제작 장치·WCS를 빼고 전자라벨 피킹 + 롤러 상부 로봇 1대 + 복도 쪽 무동력 수취대로 꾸린 묶음 3개(LC-1~3), 항목별 근거 가격, 로봇 후보 10개, 포기하는 것과 위험. 계산 엑셀 `2026-12-09-low-cost-design.xlsx`(수식), 만드는 스크립트와 자료 `lowcost/`
 
 ## 공유용 페이지(HTML)
 
 - `html/proposal/index.html` 추진 제안(결정 안내 + 시나리오 + 계획 + 역할·조건을 한 자료로). 공유 링크: https://claude.ai/artifact/CcfXcnrm9phAnPYsCJPGe8
 - `html/execution-plan/index.html` 추진 계획 전문. 공유 링크: https://claude.ai/artifact/AKEv4SpQa2TdHk1z2PgEpy
 - `html/build-plan/index.html` 자동화 구축 계획 도식판(단계 의존도, 창고 기능 흐름, 장비 판정 트리, 커스텀 개발 게이트, 소프트웨어 계층도, 투자 범위, 리스크 격자). 공유 링크: https://claude.ai/artifact/R8DyHkCVhHGTmDcaz5VD4x
+- `html/low-cost-design/index.html` 2억 미만 자동 배송안(결론, 계획 대비 막대, 계산표, 로봇 후보×묶음 합계). 공유 링크: https://claude.ai/artifact/6vQiWqeN4z65eWi8Q7mAUW
 - `html/service-requirements/index.html` (대체됨) 2026-12-04 서비스 측면 요건 페이지. 위 링크는 이제 구축 계획을 보여준다
 
 ## 착수용 선작업 (`prework/`)
