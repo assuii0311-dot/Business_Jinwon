@@ -1,0 +1,1700 @@
+{
+ "version": "2026-12-09",
+ "note": "보충 수집 묶음 정의. 세션마다 묶음을 동시에 돌린다. 검색 예산은 세션 하나가 쓸 수 있는 웹 검색 한도(약 200회)를 묶음 수로 나눈 값이다.",
+ "sessions": {
+  "A": {
+   "batches": [
+    "S0-01",
+    "S0-02",
+    "S0-03",
+    "S0-04"
+   ]
+  },
+  "B": {
+   "batches": [
+    "S1-01",
+    "S1-02",
+    "S1-03",
+    "S1-04"
+   ]
+  },
+  "C": {
+   "batches": [
+    "S1-05",
+    "S1-06",
+    "S1-07",
+    "S1-08"
+   ]
+  },
+  "D": {
+   "batches": [
+    "S1-09",
+    "S1-10",
+    "S1-11"
+   ]
+  },
+  "E": {
+   "batches": [
+    "S2-01",
+    "S2-02",
+    "S2-03",
+    "S2-04"
+   ]
+  },
+  "F": {
+   "batches": [
+    "S2-05",
+    "S2-06",
+    "S2-07"
+   ]
+  },
+  "G": {
+   "batches": [
+    "S3-01",
+    "S3-02",
+    "S3-03",
+    "S3-04"
+   ]
+  },
+  "H": {
+   "batches": [
+    "S3-05",
+    "S3-06",
+    "S3-07",
+    "S3-08"
+   ]
+  },
+  "I": {
+   "batches": [
+    "S4-01",
+    "S4-02",
+    "S4-03"
+   ]
+  },
+  "J": {
+   "batches": [
+    "S4-04",
+    "S4-05",
+    "S4-06"
+   ]
+  },
+  "K": {
+   "batches": [
+    "S5-01",
+    "S5-02",
+    "S5-03",
+    "S5-04"
+   ]
+  }
+ },
+ "batches": [
+  {
+   "id": "S0-01",
+   "session": "A",
+   "wave": "S0",
+   "title": "기준 목록: 미국·유럽 전시회 출품 목록",
+   "rules": "BENCH_RULES.md",
+   "segments": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "scope": [
+    "ProMat·MODEX(미국) 출품사 목록에서 AMR·AGV, 컨베이어·이송, 로봇 적재·인계, 소형 자동창고, 배차 소프트웨어 분야",
+    "LogiMAT·CeMAT(독일)·Automatica 출품사 목록에서 FTS/AGV, Fördertechnik, Übergabe·Lastaufnahme 분야",
+    "MEDICA·COMPAMED, 병원 물류·병원 자동화 전시(유럽·중동) 출품사 중 병원 내 운반·인계 장치",
+    "Intralogistics·물류 자동화 업계지의 AMR/AGV 공급사 지도·연간 목록(미국·유럽)"
+   ],
+   "lang": [
+    "en",
+    "de"
+   ],
+   "sources": [
+    "전시회 출품사 검색",
+    "업계지 공급사 지도"
+   ],
+   "related_items": [],
+   "target": {
+    "bench": "200 이상",
+    "search_terms": "언어마다 15 이상"
+   },
+   "out": "docs/research/supp/raw/S0-01.json",
+   "search_budget": 42
+  },
+  {
+   "id": "S0-02",
+   "session": "A",
+   "wave": "S0",
+   "title": "기준 목록: 중국 전시·협회·순위 목록",
+   "rules": "BENCH_RULES.md",
+   "segments": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "scope": [
+    "CeMAT Asia(上海) 출품사 목록: 移动机器人·AGV/AMR·输送·对接",
+    "CMEF(中国国际医疗器械博览会)·医院建设 전시의 医院物流 출품사",
+    "中国移动机器人(AGV/AMR)产业联盟 회원·순위, 新战略移动机器人·高工机器人(GGII) 등 업계 순위·지도",
+    "医院物流机器人·智慧医院物流 공급사 목록(업계 보고서·협회 자료)"
+   ],
+   "lang": [
+    "zh",
+    "en"
+   ],
+   "sources": [
+    "전시회 출품사 검색",
+    "협회 회원 목록",
+    "업계 순위"
+   ],
+   "related_items": [],
+   "target": {
+    "bench": "200 이상",
+    "search_terms": "언어마다 15 이상"
+   },
+   "out": "docs/research/supp/raw/S0-02.json",
+   "search_budget": 42
+  },
+  {
+   "id": "S0-03",
+   "session": "A",
+   "wave": "S0",
+   "title": "기준 목록: 일본·한국 전시·협회 목록",
+   "rules": "BENCH_RULES.md",
+   "segments": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "scope": [
+    "国際物流総合展(LOGIS-TECH TOKYO)·iREX·HOSPEX Japan 출품사 중 搬送ロボット·AGV/AMR·自動移載·院内物流",
+    "日本ロボット工業会·日本物流システム機器協会 회원 목록 중 搬送·移載",
+    "한국: KIMES, 코리아 스마트팩토리·오토메이션 전(AW), 국제물류산업대전(KOREA MAT), 로보월드 참가사 중 운반 로봇·AGV/AMR·인계 장치",
+    "한국로봇산업협회 회원사, 한국로봇산업진흥원 보급·실증 사업 공급기업 목록"
+   ],
+   "lang": [
+    "ja",
+    "ko"
+   ],
+   "sources": [
+    "전시회 참가사 검색",
+    "협회 회원 목록",
+    "보급사업 공고"
+   ],
+   "related_items": [],
+   "target": {
+    "bench": "200 이상",
+    "search_terms": "언어마다 15 이상"
+   },
+   "out": "docs/research/supp/raw/S0-03.json",
+   "search_budget": 42
+  },
+  {
+   "id": "S0-04",
+   "session": "A",
+   "wave": "S0",
+   "title": "기준 목록: 특허 분류로 본 인계 기구",
+   "rules": "BENCH_RULES.md",
+   "segments": [
+    "1",
+    "3"
+   ],
+   "scope": [
+    "CPC B60P 1/52(컨베이어를 단 차량), B65G 47(물품 이송·인계), B65G 1/137, B66F 9/063(자동 승강 운반차), B25J 5/007(이동 로봇팔), A61G 12/001(병원 운반), G05D 1/02 계열에서 실내 운반 로봇과 고정 장치 사이 물건 주고받기 특허",
+    "출원인(회사·대학)과 기구 이름(특허에 쓰인 말 그대로), 출원 국가·연도",
+    "KIPRIS, Espacenet, J-PlatPat, CNIPA·Google Patents 등 사이트 내부 검색으로 목록을 받는다"
+   ],
+   "lang": [
+    "en",
+    "zh",
+    "ja",
+    "ko",
+    "de"
+   ],
+   "sources": [
+    "특허 DB 사이트 내부 검색"
+   ],
+   "related_items": [],
+   "target": {
+    "bench": "200 이상(출원인·기구)",
+    "search_terms": "언어마다 10 이상"
+   },
+   "out": "docs/research/supp/raw/S0-04.json",
+   "search_budget": 42
+  },
+  {
+   "id": "S1-01",
+   "session": "B",
+   "wave": "S1",
+   "title": "출발 쪽 컨베이어 스테이션·로드 포트",
+   "rules": "COLLECT_RULES.md",
+   "segments": [
+    "1"
+   ],
+   "scope": [
+    "로봇에 물건을 밀어 주는 고정 스테이션: 동력·무동력·승강형, 높이 조절, 롤러·벨트·체인",
+    "다열·다단 출발 버퍼(시술실·목적지별 칸, 여러 개 대기)",
+    "스테이션과 로봇이 주고받는 신호: I/O, 광통신(PIO), 무선, API, 표준(SEMI E84 등)",
+    "제작사·SI·가격(스테이션 1대, 1식), 병원·공장·리테일 사례"
+   ],
+   "lang": [
+    "en",
+    "zh",
+    "de",
+    "ja",
+    "ko"
+   ],
+   "sources": [
+    "제조사 사양서",
+    "B2B 마켓",
+    "조달 문서",
+    "작동 영상"
+   ],
+   "related_items": [
+    "TE-B06",
+    "TE-B01",
+    "TE-G04",
+    "TE-O06",
+    "TE-O02",
+    "TE-G01",
+    "TE-G02"
+   ],
+   "target": {
+    "evidence": "80 이상",
+    "prices": "20 이상",
+    "handoff_specs": "15 이상",
+    "chain_cases": "가능한 만큼",
+    "domestic_supply": "가능한 만큼"
+   },
+   "out": "docs/research/supp/raw/S1-01.json",
+   "search_budget": 42
+  },
+  {
+   "id": "S1-02",
+   "session": "B",
+   "wave": "S1",
+   "title": "보관 장치 → 로봇 포트",
+   "rules": "COLLECT_RULES.md",
+   "segments": [
+    "1"
+   ],
+   "scope": [
+    "VLM·캐러셀·토트 스토커·수직 버퍼·소형 AS/RS·스마트 타워(SMT 자재 타워 포함)에서 로봇이 바로 받아 가는 포트",
+    "보관 장치와 AMR·AGV를 잇는 자동 출고·인계 구성과 사례",
+    "약국·병원 약제부 자동화 장치 출구에서 운반 로봇으로 넘기는 구성",
+    "가격(포트·연동 포함), 처리량, 국내 공급"
+   ],
+   "lang": [
+    "en",
+    "zh",
+    "ja",
+    "de",
+    "ko"
+   ],
+   "sources": [
+    "제조사 사례",
+    "작동 영상",
+    "전시회 자료"
+   ],
+   "related_items": [
+    "TE-D05",
+    "TE-D06",
+    "TE-D07",
+    "TE-E09",
+    "TE-O02",
+    "TE-B06"
+   ],
+   "target": {
+    "evidence": "80 이상",
+    "prices": "20 이상",
+    "handoff_specs": "15 이상",
+    "chain_cases": "가능한 만큼",
+    "domestic_supply": "가능한 만큼"
+   },
+   "out": "docs/research/supp/raw/S1-02.json",
+   "search_budget": 42
+  },
+  {
+   "id": "S1-03",
+   "session": "B",
+   "wave": "S1",
+   "title": "캐비닛·락커·자판기 → 로봇",
+   "rules": "COLLECT_RULES.md",
+   "segments": [
+    "1",
+    "3"
+   ],
+   "scope": [
+    "로봇이 받아 가는 락커·캐비닛·자판기(로봇 전용 투입·배출구, 로봇 연동 스마트 락커)",
+    "로봇식 픽업 타워·자동 보관 픽업 장치와 배송 로봇 연결",
+    "약국·병원 자동 분배 장치 → 배송 로봇 자동 적재 사례",
+    "사무실·호텔·캠퍼스의 로봇 수령 락커, 가격·사례"
+   ],
+   "lang": [
+    "en",
+    "zh",
+    "ja",
+    "ko"
+   ],
+   "sources": [
+    "제조사 자료",
+    "언론",
+    "작동 영상"
+   ],
+   "related_items": [
+    "TE-E12",
+    "TE-E01",
+    "TE-E05",
+    "TE-E06",
+    "TE-E07",
+    "TE-B04",
+    "TE-B06"
+   ],
+   "target": {
+    "evidence": "80 이상",
+    "prices": "20 이상",
+    "handoff_specs": "15 이상",
+    "chain_cases": "가능한 만큼",
+    "domestic_supply": "가능한 만큼"
+   },
+   "out": "docs/research/supp/raw/S1-03.json",
+   "search_budget": 42
+  },
+  {
+   "id": "S1-04",
+   "session": "B",
+   "wave": "S1",
+   "title": "선반·카트 집기(재킹·도킹·결합)",
+   "rules": "COLLECT_RULES.md",
+   "segments": [
+    "1",
+    "3"
+   ],
+   "scope": [
+    "재킹 AMR(선반 밑으로 들어가 들어 올림), 선반 도킹 소형 로봇, 카트 자동 결합(후크·견인·잠금)",
+    "만차·공차 교환, 선반·카트 자리 표식, 선반 규격과 무게",
+    "중저가 제품 가격을 중점으로(1대 3천만원 이하 포함), 중국·일본·국내 제조사",
+    "병원·호텔·공장·리테일 사례"
+   ],
+   "lang": [
+    "zh",
+    "ja",
+    "en",
+    "ko"
+   ],
+   "sources": [
+    "B2B 마켓",
+    "제조사 가격표",
+    "작동 영상"
+   ],
+   "related_items": [
+    "TE-A06",
+    "TE-A05",
+    "TE-B03",
+    "TE-O04",
+    "TE-H04",
+    "TE-D03"
+   ],
+   "target": {
+    "evidence": "80 이상",
+    "prices": "20 이상",
+    "handoff_specs": "15 이상",
+    "chain_cases": "가능한 만큼",
+    "domestic_supply": "가능한 만큼"
+   },
+   "out": "docs/research/supp/raw/S1-04.json",
+   "search_budget": 42
+  },
+  {
+   "id": "S1-05",
+   "session": "C",
+   "wave": "S1",
+   "title": "로봇팔로 싣기·내리기",
+   "rules": "COLLECT_RULES.md",
+   "segments": [
+    "1",
+    "3"
+   ],
+   "scope": [
+    "모바일 매니퓰레이터(AMR + 로봇팔)가 선반·스테이션에서 물건을 집어 싣고 내리는 방식",
+    "고정 로봇팔 + AMR 셀(팔이 로봇에 싣거나 내림)",
+    "사이클 타임, 성공률, 다룰 수 있는 물건, 가격",
+    "병원 약제부·검사실, 반도체·전자, 실험실 사례"
+   ],
+   "lang": [
+    "en",
+    "zh",
+    "de",
+    "ja"
+   ],
+   "sources": [
+    "제조사 사례",
+    "논문",
+    "작동 영상"
+   ],
+   "related_items": [
+    "TE-B05",
+    "TE-F11",
+    "TE-F12",
+    "TE-O02"
+   ],
+   "target": {
+    "evidence": "80 이상",
+    "prices": "20 이상",
+    "handoff_specs": "15 이상",
+    "chain_cases": "가능한 만큼",
+    "domestic_supply": "가능한 만큼"
+   },
+   "out": "docs/research/supp/raw/S1-05.json",
+   "search_budget": 42
+  },
+  {
+   "id": "S1-06",
+   "session": "C",
+   "wave": "S1",
+   "title": "로봇 쪽 적재 장치",
+   "rules": "COLLECT_RULES.md",
+   "segments": [
+    "1",
+    "3"
+   ],
+   "scope": [
+    "로봇 위 롤러·벨트·체인·리프트·푸셔·자동 서랍·틸트 트레이·회전 테이블",
+    "AMR·AGV용 상부 모듈(따로 파는 것)과 처음부터 달고 나오는 일체형 차량",
+    "단수·칸수, 높이 조절, 양방향, 적재 무게, 전원·제어 방식",
+    "모듈 가격과 차량 가격"
+   ],
+   "lang": [
+    "en",
+    "zh",
+    "de",
+    "ja",
+    "ko"
+   ],
+   "sources": [
+    "제조사 사양서",
+    "B2B 마켓",
+    "리셀러"
+   ],
+   "related_items": [
+    "TE-B01",
+    "TE-B02",
+    "TE-B04",
+    "TE-H03",
+    "TE-A04",
+    "TE-A07"
+   ],
+   "target": {
+    "evidence": "80 이상",
+    "prices": "20 이상",
+    "handoff_specs": "15 이상",
+    "chain_cases": "가능한 만큼",
+    "domestic_supply": "가능한 만큼"
+   },
+   "out": "docs/research/supp/raw/S1-06.json",
+   "search_budget": 42
+  },
+  {
+   "id": "S1-07",
+   "session": "C",
+   "wave": "S1",
+   "title": "목적지 수취 장치",
+   "rules": "COLLECT_RULES.md",
+   "segments": [
+    "3"
+   ],
+   "scope": [
+    "로봇이 굴려 넣는 무동력·동력 수취 스테이션, 경사 수취대",
+    "벽체 매립·패스스루 수납에 로봇이 넣는 방식, 로봇이 넣는 락커",
+    "찬 칸 감지, 도착 감지, 수취 확인",
+    "가격, 병원·호텔·사무실·공장 사례"
+   ],
+   "lang": [
+    "en",
+    "ja",
+    "zh",
+    "de",
+    "ko"
+   ],
+   "sources": [
+    "제조사 자료",
+    "작동 영상",
+    "조달 문서"
+   ],
+   "related_items": [
+    "TE-H05",
+    "TE-H02",
+    "TE-H01",
+    "TE-H06",
+    "TE-B06",
+    "TE-B08"
+   ],
+   "target": {
+    "evidence": "80 이상",
+    "prices": "20 이상",
+    "handoff_specs": "15 이상",
+    "chain_cases": "가능한 만큼",
+    "domestic_supply": "가능한 만큼"
+   },
+   "out": "docs/research/supp/raw/S1-07.json",
+   "search_budget": 42
+  },
+  {
+   "id": "S1-08",
+   "session": "C",
+   "wave": "S1",
+   "title": "목적지 선반·카트 자리",
+   "rules": "COLLECT_RULES.md",
+   "segments": [
+    "3"
+   ],
+   "scope": [
+    "로봇이 선반·카트를 내려놓는 자리: 도킹 표식, 가이드, 벽 감입, 바닥 마커",
+    "교체 카트 방식(꽉 찬 카트 두고 빈 카트 가져가기)",
+    "자리 하나에 드는 비용, 설치 조건",
+    "병원·호텔·공장 사례"
+   ],
+   "lang": [
+    "en",
+    "ja",
+    "zh",
+    "ko"
+   ],
+   "sources": [
+    "제조사 자료",
+    "설치 가이드",
+    "작동 영상"
+   ],
+   "related_items": [
+    "TE-H04",
+    "TE-O04",
+    "TE-D03",
+    "TE-A06",
+    "TE-B03"
+   ],
+   "target": {
+    "evidence": "80 이상",
+    "prices": "20 이상",
+    "handoff_specs": "15 이상",
+    "chain_cases": "가능한 만큼",
+    "domestic_supply": "가능한 만큼"
+   },
+   "out": "docs/research/supp/raw/S1-08.json",
+   "search_budget": 42
+  },
+  {
+   "id": "S1-09",
+   "session": "D",
+   "wave": "S1",
+   "title": "인계 정밀도·실패·복구",
+   "rules": "COLLECT_RULES.md",
+   "segments": [
+    "1",
+    "3"
+   ],
+   "scope": [
+    "로봇과 고정 장치 사이 인계의 반복 정밀도(정지 위치 오차, 높이 오차) 사양과 실측",
+    "인계 성공률, 실패 유형(걸림, 떨어짐, 위치 어긋남, 신호 끊김), 복구 방법(자동 재시도, 사람 호출)",
+    "위치 맞춤 보조: 기계식 가이드, 2차 정렬, 비전·QR 보정",
+    "사양서·논문·사례·사용 후기"
+   ],
+   "lang": [
+    "en",
+    "zh",
+    "ja",
+    "de"
+   ],
+   "sources": [
+    "논문",
+    "사양서",
+    "커뮤니티"
+   ],
+   "related_items": [
+    "TE-B09",
+    "TE-B08",
+    "TE-G07",
+    "TE-O10",
+    "TE-A13"
+   ],
+   "target": {
+    "evidence": "80 이상",
+    "prices": "20 이상",
+    "handoff_specs": "15 이상",
+    "chain_cases": "가능한 만큼",
+    "domestic_supply": "가능한 만큼"
+   },
+   "out": "docs/research/supp/raw/S1-09.json",
+   "search_budget": 55
+  },
+  {
+   "id": "S1-10",
+   "session": "D",
+   "wave": "S1",
+   "title": "소형·저가 차량 전수",
+   "rules": "COLLECT_RULES.md",
+   "segments": [
+    "2"
+   ],
+   "scope": [
+    "1대 3천만원(약 2만 달러) 이하로 물건을 싣고 자동으로 주고받을 수 있는 차량 전수: 롤러·컨베이어 탑, 재킹, 선반 도킹, 견인, 리프트",
+    "중국·국내·일본·대만·유럽의 소형 제품, 교육·연구용을 개조한 사례 포함",
+    "본체 가격과 상부 모듈·충전기·소프트웨어 포함 여부",
+    "적재 무게, 운행·충전 시간, 판매 국가, 한국 판매 여부"
+   ],
+   "lang": [
+    "zh",
+    "ko",
+    "ja",
+    "en"
+   ],
+   "sources": [
+    "B2B 마켓",
+    "리셀러",
+    "제조사 가격표"
+   ],
+   "related_items": [
+    "TE-A04",
+    "TE-A06",
+    "TE-A07",
+    "TE-B01",
+    "TE-B02",
+    "TE-A05",
+    "TE-A02"
+   ],
+   "target": {
+    "evidence": "80 이상",
+    "prices": "40 이상",
+    "handoff_specs": "15 이상"
+   },
+   "out": "docs/research/supp/raw/S1-10.json",
+   "search_budget": 55
+  },
+  {
+   "id": "S1-11",
+   "session": "D",
+   "wave": "S1",
+   "title": "국내 공급",
+   "rules": "COLLECT_RULES.md",
+   "segments": [
+    "1",
+    "2",
+    "3"
+   ],
+   "scope": [
+    "S1 범위(출발 스테이션, 보관 장치 포트, 로봇 쪽 적재, 수취 장치, 선반·카트 운반)의 국내 제조사·수입사·유통사·SI",
+    "AS 거점·방식, KC·전파 인증, 국내 도입처",
+    "국내 판매가·렌탈가, 나라장터·조달청 등록 여부",
+    "국내 기사·블로그·카페 후기"
+   ],
+   "lang": [
+    "ko"
+   ],
+   "sources": [
+    "국내 기업 자료",
+    "조달",
+    "언론",
+    "커뮤니티"
+   ],
+   "related_items": [
+    "TE-B01",
+    "TE-B06",
+    "TE-A04",
+    "TE-A06",
+    "TE-H05"
+   ],
+   "target": {
+    "evidence": "80 이상",
+    "domestic_supply": "30 이상",
+    "prices": "15 이상"
+   },
+   "out": "docs/research/supp/raw/S1-11.json",
+   "search_budget": 55
+  },
+  {
+   "id": "S2-01",
+   "session": "E",
+   "wave": "S2",
+   "title": "자동 충전·운용 시간",
+   "rules": "COLLECT_RULES.md",
+   "segments": [
+    "4"
+   ],
+   "scope": [
+    "접점식·무선 충전 스테이션, 배터리 자동 교체, 기회 충전",
+    "운행 시간과 충전 시간 비율, 가동률 실측, 충전기 가격",
+    "여러 대가 충전을 나눠 쓰는 방식",
+    "병원·공장·호텔 운영 자료"
+   ],
+   "lang": [
+    "en",
+    "zh",
+    "ja",
+    "de",
+    "ko"
+   ],
+   "sources": [
+    "사양서",
+    "논문",
+    "사례"
+   ],
+   "related_items": [
+    "TE-A14",
+    "TE-A15"
+   ],
+   "target": {
+    "evidence": "80 이상",
+    "prices": "20 이상",
+    "handoff_specs": "15 이상",
+    "chain_cases": "가능한 만큼",
+    "domestic_supply": "가능한 만큼"
+   },
+   "out": "docs/research/supp/raw/S2-01.json",
+   "search_budget": 42
+  },
+  {
+   "id": "S2-02",
+   "session": "E",
+   "wave": "S2",
+   "title": "배차·연동 표준과 비용",
+   "rules": "COLLECT_RULES.md",
+   "segments": [
+    "4"
+   ],
+   "scope": [
+    "VDA 5050, MassRobotics 상호운용 표준, OPC UA, 문·승강기 연동 API",
+    "상위 시스템(병원 정보시스템·WMS)에서 로봇을 부르는 연동 방식과 공수·비용 사례",
+    "여러 제조사 로봇을 한 배차 소프트웨어로 쓰는 사례, 소프트웨어 라이선스 가격",
+    "연동 실패·지연 사례"
+   ],
+   "lang": [
+    "en",
+    "de",
+    "zh",
+    "ko"
+   ],
+   "sources": [
+    "표준 문서",
+    "제조사 개발자 문서",
+    "사례"
+   ],
+   "related_items": [
+    "TE-A15",
+    "TE-C02",
+    "TE-C03",
+    "TE-L01"
+   ],
+   "target": {
+    "evidence": "80 이상",
+    "prices": "15 이상"
+   },
+   "out": "docs/research/supp/raw/S2-02.json",
+   "search_budget": 42
+  },
+  {
+   "id": "S2-03",
+   "session": "E",
+   "wave": "S2",
+   "title": "빈 용기 회수·예외 처리",
+   "rules": "COLLECT_RULES.md",
+   "segments": [
+    "4"
+   ],
+   "scope": [
+    "빈 트레이·토트·카트를 자동으로 되돌리는 방식(로봇이 돌아오며 가져오기, 회수 칸, 공차 교환)",
+    "막힘·찬 칸·인계 실패·장애물 때 처리, 사람 호출 빈도",
+    "예외 처리 운영 규칙과 실제 운영 기록",
+    "병원·공장·리테일 사례"
+   ],
+   "lang": [
+    "en",
+    "ja",
+    "zh",
+    "de",
+    "ko"
+   ],
+   "sources": [
+    "사례",
+    "논문",
+    "운영 보고"
+   ],
+   "related_items": [
+    "TE-O03",
+    "TE-O10",
+    "TE-O04",
+    "TE-B09"
+   ],
+   "target": {
+    "evidence": "80 이상",
+    "prices": "20 이상",
+    "handoff_specs": "15 이상",
+    "chain_cases": "가능한 만큼",
+    "domestic_supply": "가능한 만큼"
+   },
+   "out": "docs/research/supp/raw/S2-03.json",
+   "search_budget": 42
+  },
+  {
+   "id": "S2-04",
+   "session": "E",
+   "wave": "S2",
+   "title": "체인 사례: 병원",
+   "rules": "COLLECT_RULES.md",
+   "segments": [
+    "0"
+   ],
+   "scope": [
+    "중국·일본·한국·미국·유럽 병원에서 넣어 둔 곳 → 자동 인계 → 운반 → 자동 하역 → 복귀를 갖춘 사례",
+    "레일·박스 이송(TVS), 롤러 탑 AMR, 카트 운반 로봇, 약제부 자동화 연계",
+    "건당 사람 손, 처리량, 가동률, 실패, 비용, 도입 시기와 현재 상태",
+    "병원 보도자료·학회 발표·논문·입찰 문서"
+   ],
+   "lang": [
+    "zh",
+    "ja",
+    "en",
+    "de",
+    "ko"
+   ],
+   "sources": [
+    "병원 보도자료",
+    "논문",
+    "입찰 문서",
+    "작동 영상"
+   ],
+   "related_items": [
+    "TE-M02",
+    "TE-A01",
+    "TE-A06",
+    "TE-A09",
+    "TE-B01"
+   ],
+   "target": {
+    "evidence": "80 이상",
+    "chain_cases": "20 이상"
+   },
+   "out": "docs/research/supp/raw/S2-04.json",
+   "search_budget": 42
+  },
+  {
+   "id": "S2-05",
+   "session": "F",
+   "wave": "S2",
+   "title": "체인 사례: 의원·치과·약국·검사실",
+   "rules": "COLLECT_RULES.md",
+   "segments": [
+    "0"
+   ],
+   "scope": [
+    "작은 규모(의원, 치과, 약국, 검사실·실험실)에서 자동 인계와 운반을 이어 쓴 사례",
+    "약국 자동화 장치 → 운반 로봇, 검체 접수 → 운반 로봇 → 분석기 투입",
+    "건당 사람 손, 처리량, 비용",
+    "국가 가리지 않음"
+   ],
+   "lang": [
+    "en",
+    "ja",
+    "zh",
+    "ko",
+    "de"
+   ],
+   "sources": [
+    "사례",
+    "논문",
+    "언론"
+   ],
+   "related_items": [
+    "TE-M03",
+    "TE-M05",
+    "TE-E09",
+    "TE-A04"
+   ],
+   "target": {
+    "evidence": "80 이상",
+    "chain_cases": "15 이상"
+   },
+   "out": "docs/research/supp/raw/S2-05.json",
+   "search_budget": 55
+  },
+  {
+   "id": "S2-06",
+   "session": "F",
+   "wave": "S2",
+   "title": "체인 사례: 호텔·식당·사무실·도서관",
+   "rules": "COLLECT_RULES.md",
+   "segments": [
+    "0"
+   ],
+   "scope": [
+    "호텔 객실 배송, 식당 주방 → 테이블, 사무실 우편·물품, 도서관 반납·배가에서 넣어 둔 곳 → 자동 인계 → 운반 → 자동 하역을 갖춘 사례",
+    "로봇 수령 락커·자동 적재 스테이션과 엮은 사례",
+    "건당 사람 손, 처리량, 비용",
+    "국가 가리지 않음"
+   ],
+   "lang": [
+    "en",
+    "zh",
+    "ja",
+    "ko"
+   ],
+   "sources": [
+    "사례",
+    "언론",
+    "작동 영상"
+   ],
+   "related_items": [
+    "TE-A02",
+    "TE-A03",
+    "TE-E12",
+    "TE-B06"
+   ],
+   "target": {
+    "evidence": "80 이상",
+    "chain_cases": "15 이상"
+   },
+   "out": "docs/research/supp/raw/S2-06.json",
+   "search_budget": 55
+  },
+  {
+   "id": "S2-07",
+   "session": "F",
+   "wave": "S2",
+   "title": "체인 사례: 공장·전자·리테일·소포",
+   "rules": "COLLECT_RULES.md",
+   "segments": [
+    "0"
+   ],
+   "scope": [
+    "공장 라인 공급(milk run), 전자 SMT 자재(자재 타워 ↔ AMR ↔ 라인), 클린룸 웨이퍼·자재",
+    "리테일 MFC·다크스토어, 소포 락커·캠퍼스 배송",
+    "건당 사람 손, 처리량, 가동률, 비용",
+    "국가 가리지 않음"
+   ],
+   "lang": [
+    "en",
+    "zh",
+    "de",
+    "ja",
+    "ko"
+   ],
+   "sources": [
+    "사례",
+    "언론",
+    "논문"
+   ],
+   "related_items": [
+    "TE-P05",
+    "TE-P06",
+    "TE-O05",
+    "TE-B01",
+    "TE-D07"
+   ],
+   "target": {
+    "evidence": "80 이상",
+    "chain_cases": "20 이상"
+   },
+   "out": "docs/research/supp/raw/S2-07.json",
+   "search_budget": 55
+  },
+  {
+   "id": "S3-01",
+   "session": "G",
+   "wave": "S3",
+   "title": "중국 병원 물류 로봇",
+   "rules": "COLLECT_RULES.md",
+   "segments": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "scope": [
+    "医院物流机器人·智慧医院物流·箱式物流(轨道小车)·气动物流 공급사와 제품",
+    "병원 도입 사례(医院 名称·규모·대수·시기)와 입찰·중标 금액",
+    "자동 적재·하역 방식(对接、自动装卸), 약제부·검사실·수술실 연계",
+    "국가 조달·지방 병원 입찰 공고"
+   ],
+   "lang": [
+    "zh"
+   ],
+   "sources": [
+    "중국 정부 조달·병원 입찰",
+    "제조사 자료",
+    "언론"
+   ],
+   "related_items": [
+    "TE-M02",
+    "TE-A01",
+    "TE-A09",
+    "TE-A10",
+    "TE-B06"
+   ],
+   "target": {
+    "evidence": "90 이상",
+    "prices": "20 이상",
+    "chain_cases": "10 이상"
+   },
+   "out": "docs/research/supp/raw/S3-01.json",
+   "search_budget": 42
+  },
+  {
+   "id": "S3-02",
+   "session": "G",
+   "wave": "S3",
+   "title": "중국 AMR·AGV(롤러·재킹·도킹)",
+   "rules": "COLLECT_RULES.md",
+   "segments": [
+    "1",
+    "2",
+    "3"
+   ],
+   "scope": [
+    "辊筒AGV/AMR、潜伏顶升AMR、料箱机器人、对接站、移载 제품 전수",
+    "제조사: 海康机器人, 极智嘉, 快仓, 斯坦德, 仙工智能, 优艾智合, 灵动科技, 未来机器人, 马路创新 등과 중소 제조사",
+    "사양(적재, 높이, 정밀도, 속도, 배터리), 가격",
+    "해외 판매·한국 판매 여부"
+   ],
+   "lang": [
+    "zh",
+    "en"
+   ],
+   "sources": [
+    "제조사 사양서",
+    "B2B 마켓",
+    "전시회 자료"
+   ],
+   "related_items": [
+    "TE-A04",
+    "TE-A06",
+    "TE-A07",
+    "TE-B01",
+    "TE-B02",
+    "TE-B06"
+   ],
+   "target": {
+    "evidence": "90 이상",
+    "prices": "25 이상",
+    "handoff_specs": "20 이상"
+   },
+   "out": "docs/research/supp/raw/S3-02.json",
+   "search_budget": 42
+  },
+  {
+   "id": "S3-03",
+   "session": "G",
+   "wave": "S3",
+   "title": "중국 B2B 가격 전수",
+   "rules": "COLLECT_RULES.md",
+   "segments": [
+    "1",
+    "2",
+    "3"
+   ],
+   "scope": [
+    "Alibaba·Made-in-China·Global Sources·1688(열리는 범위)에서 롤러 탑·재킹·도킹·견인 AMR/AGV, 인계 스테이션, 롤러 컨베이어 모듈, 병원 물류 로봇 게시가",
+    "구성(본체만인지, 모듈·충전기·소프트웨어 포함인지), 최소 주문 수량, 시점",
+    "중국 정부 조달·입찰 낙찰가",
+    "같은 제품의 리셀러가와 비교되는 자료"
+   ],
+   "lang": [
+    "zh",
+    "en"
+   ],
+   "sources": [
+    "B2B 마켓",
+    "조달"
+   ],
+   "related_items": [
+    "TE-A04",
+    "TE-A06",
+    "TE-A07",
+    "TE-B01",
+    "TE-B06",
+    "TE-G01"
+   ],
+   "target": {
+    "evidence": "60 이상",
+    "prices": "80 이상"
+   },
+   "out": "docs/research/supp/raw/S3-03.json",
+   "search_budget": 42
+  },
+  {
+   "id": "S3-04",
+   "session": "G",
+   "wave": "S3",
+   "title": "일본 院内搬送·自動移載",
+   "rules": "COLLECT_RULES.md",
+   "segments": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "scope": [
+    "院内搬送ロボット、自動移載、コンベヤ付きAGV/AMR、棚搬送、カゴ台車牽引 제품과 사례",
+    "제조사: パナソニック, 豊田自動織機, オムロン, 村田機械, ダイフク, ZMP, Preferred Robotics(カチャカ) 등",
+    "官公需·病院 入札 금액, 모노타로 등 게시가",
+    "일본 병원 도입 사례와 운영 결과"
+   ],
+   "lang": [
+    "ja"
+   ],
+   "sources": [
+    "조달",
+    "제조사 자료",
+    "언론"
+   ],
+   "related_items": [
+    "TE-A01",
+    "TE-A06",
+    "TE-B01",
+    "TE-B03",
+    "TE-M02"
+   ],
+   "target": {
+    "evidence": "90 이상",
+    "prices": "20 이상",
+    "chain_cases": "10 이상"
+   },
+   "out": "docs/research/supp/raw/S3-04.json",
+   "search_budget": 42
+  },
+  {
+   "id": "S3-05",
+   "session": "H",
+   "wave": "S3",
+   "title": "독일·유럽 FTS 인계 스테이션",
+   "rules": "COLLECT_RULES.md",
+   "segments": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "scope": [
+    "Übergabestation, Rollenbahn-Übergabe, Lastübergabe, Transferstation, FTS mit Rollenförderer",
+    "제조사·SI: DS Automotion, SAFELOG, Jungheinrich, STILL, Linde, KUKA, ek robotics, Grenzebach, Bär Automation, Agilox 등",
+    "병원: Swisslog TransCar, ek robotics 병원, 유럽 병원 AGV 사례",
+    "가격(유로), 입찰(EU TED)"
+   ],
+   "lang": [
+    "de",
+    "en"
+   ],
+   "sources": [
+    "제조사 자료",
+    "EU TED 입찰",
+    "전시회 자료"
+   ],
+   "related_items": [
+    "TE-B06",
+    "TE-B01",
+    "TE-A07",
+    "TE-A09",
+    "TE-M02"
+   ],
+   "target": {
+    "evidence": "90 이상",
+    "prices": "20 이상",
+    "chain_cases": "10 이상"
+   },
+   "out": "docs/research/supp/raw/S3-05.json",
+   "search_budget": 42
+  },
+  {
+   "id": "S3-06",
+   "session": "H",
+   "wave": "S3",
+   "title": "이탈리아·네덜란드·북유럽·프랑스 AGV·AMR",
+   "rules": "COLLECT_RULES.md",
+   "segments": [
+    "1",
+    "2",
+    "3"
+   ],
+   "scope": [
+    "이탈리아(Elettric80, System Logistics 등), 네덜란드(Vanderlande, Smart Robotics, Lowpad 등), 덴마크·스웨덴·핀란드(MiR, Nord Modules, ROEQ, Blue Ocean Robotics, Rocla 등), 프랑스(Balyo, Exotec, Scallog 등)",
+    "상부 모듈·인계 장치·병원 제품과 사례",
+    "가격, 유통 국가, 한국 판매",
+    "현지어 자료(it·nl·fr·da·sv)"
+   ],
+   "lang": [
+    "it",
+    "nl",
+    "fr",
+    "en"
+   ],
+   "sources": [
+    "제조사 자료",
+    "현지 언론",
+    "EU TED 입찰"
+   ],
+   "related_items": [
+    "TE-A04",
+    "TE-A06",
+    "TE-B01",
+    "TE-B02",
+    "TE-B03"
+   ],
+   "target": {
+    "evidence": "90 이상",
+    "prices": "15 이상"
+   },
+   "out": "docs/research/supp/raw/S3-06.json",
+   "search_budget": 42
+  },
+  {
+   "id": "S3-07",
+   "session": "H",
+   "wave": "S3",
+   "title": "국내 AMR·AGV 제조사 전수",
+   "rules": "COLLECT_RULES.md",
+   "segments": [
+    "1",
+    "2",
+    "3"
+   ],
+   "scope": [
+    "국내 운반 로봇·AGV·AMR 제조사 전수(대기업·중소·스타트업), 상부 모듈·인계 장치 제작사",
+    "제품, 적재 방식(롤러·리프트·견인·서랍), 가격, 도입처",
+    "병원·공장·물류센터 국내 사례",
+    "투자·인증·조달 등록"
+   ],
+   "lang": [
+    "ko"
+   ],
+   "sources": [
+    "국내 기업 자료",
+    "언론",
+    "조달",
+    "전시회 자료"
+   ],
+   "related_items": [
+    "TE-A04",
+    "TE-A06",
+    "TE-A07",
+    "TE-A01",
+    "TE-B01"
+   ],
+   "target": {
+    "evidence": "90 이상",
+    "domestic_supply": "30 이상",
+    "prices": "15 이상"
+   },
+   "out": "docs/research/supp/raw/S3-07.json",
+   "search_budget": 42
+  },
+  {
+   "id": "S3-08",
+   "session": "H",
+   "wave": "S3",
+   "title": "국내 조달·보급사업 단가",
+   "rules": "COLLECT_RULES.md",
+   "segments": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "scope": [
+    "나라장터·조달청 혁신제품·우수제품의 운반 로봇·AGV/AMR·컨베이어·배송 로봇 단가와 계약",
+    "한국로봇산업진흥원 등 보급·실증 사업의 지원 단가, 공급기업, 도입처",
+    "공공기관·병원 입찰 공고의 사양과 금액",
+    "지자체 스마트공장·병원 실증 사업"
+   ],
+   "lang": [
+    "ko"
+   ],
+   "sources": [
+    "조달",
+    "공공 공고"
+   ],
+   "related_items": [
+    "TE-A01",
+    "TE-A04",
+    "TE-A06",
+    "TE-A16",
+    "TE-B01"
+   ],
+   "target": {
+    "evidence": "80 이상",
+    "prices": "40 이상"
+   },
+   "out": "docs/research/supp/raw/S3-08.json",
+   "search_budget": 42
+  },
+  {
+   "id": "S4-01",
+   "session": "I",
+   "wave": "S4",
+   "title": "가격 공백: A·B·C·O 분류",
+   "rules": "COLLECT_RULES.md",
+   "segments": [],
+   "scope": [
+    "docs/research/supp/inputs/price_gaps.tsv의 해당 분류 행(1개 단가가 없는 도감 유형): A 이동·운반, B 인계·도킹, C 문·층간·설치 환경, O 캐리어 순환",
+    "유형마다 대표 제품 1개 이상의 1대(1식) 가격, 없으면 '비공개'와 그 이유",
+    "게시가·리셀러가·조달 낙찰가·보도 금액",
+    "구성(본체만인지, 설치 포함인지)"
+   ],
+   "lang": [
+    "en",
+    "zh",
+    "ja",
+    "ko",
+    "de"
+   ],
+   "sources": [
+    "가격표",
+    "B2B 마켓",
+    "조달"
+   ],
+   "related_items": [],
+   "target": {
+    "evidence": "60 이상",
+    "prices": "60 이상"
+   },
+   "out": "docs/research/supp/raw/S4-01.json",
+   "search_budget": 55
+  },
+  {
+   "id": "S4-02",
+   "session": "I",
+   "wave": "S4",
+   "title": "가격 공백: D·E 분류",
+   "rules": "COLLECT_RULES.md",
+   "segments": [],
+   "scope": [
+    "docs/research/supp/inputs/price_gaps.tsv의 해당 분류 행(1개 단가가 없는 도감 유형): D 보관, E 출고 통제·디스펜싱",
+    "유형마다 대표 제품 1개 이상의 1대(1식) 가격, 없으면 '비공개'와 그 이유",
+    "게시가·리셀러가·조달 낙찰가·보도 금액",
+    "구성"
+   ],
+   "lang": [
+    "en",
+    "zh",
+    "ja",
+    "ko",
+    "de"
+   ],
+   "sources": [
+    "가격표",
+    "B2B 마켓",
+    "조달"
+   ],
+   "related_items": [],
+   "target": {
+    "evidence": "60 이상",
+    "prices": "60 이상"
+   },
+   "out": "docs/research/supp/raw/S4-02.json",
+   "search_budget": 55
+  },
+  {
+   "id": "S4-03",
+   "session": "I",
+   "wave": "S4",
+   "title": "가격 공백: F·G·H 분류",
+   "rules": "COLLECT_RULES.md",
+   "segments": [],
+   "scope": [
+    "docs/research/supp/inputs/price_gaps.tsv의 해당 분류 행(1개 단가가 없는 도감 유형): F 피킹·키팅, G 반송·트레이 핸들링, H 수취·전달",
+    "유형마다 대표 제품 1개 이상의 1대(1식) 가격, 없으면 '비공개'와 그 이유",
+    "게시가·리셀러가·조달 낙찰가·보도 금액",
+    "구성"
+   ],
+   "lang": [
+    "en",
+    "zh",
+    "ja",
+    "ko",
+    "de"
+   ],
+   "sources": [
+    "가격표",
+    "B2B 마켓",
+    "조달"
+   ],
+   "related_items": [],
+   "target": {
+    "evidence": "60 이상",
+    "prices": "60 이상"
+   },
+   "out": "docs/research/supp/raw/S4-03.json",
+   "search_budget": 55
+  },
+  {
+   "id": "S4-04",
+   "session": "J",
+   "wave": "S4",
+   "title": "가격 공백: I~P 분류",
+   "rules": "COLLECT_RULES.md",
+   "segments": [],
+   "scope": [
+    "docs/research/supp/inputs/price_gaps.tsv의 해당 분류 행(1개 단가가 없는 도감 유형): I 식별·추적, J 용기, K 위생, L 제어·안전, M 통합 시스템, N 요소기술, P 소규모 풀필먼트",
+    "유형마다 대표 제품 1개 이상의 1대(1식) 가격, 없으면 '비공개'와 그 이유",
+    "게시가·리셀러가·조달 낙찰가·보도 금액",
+    "구성"
+   ],
+   "lang": [
+    "en",
+    "zh",
+    "ja",
+    "ko",
+    "de"
+   ],
+   "sources": [
+    "가격표",
+    "B2B 마켓",
+    "조달"
+   ],
+   "related_items": [],
+   "target": {
+    "evidence": "60 이상",
+    "prices": "60 이상"
+   },
+   "out": "docs/research/supp/raw/S4-04.json",
+   "search_budget": 55
+  },
+  {
+   "id": "S4-05",
+   "session": "J",
+   "wave": "S4",
+   "title": "렌탈·RaaS 전수",
+   "rules": "COLLECT_RULES.md",
+   "segments": [],
+   "scope": [
+    "운반 로봇·AMR·AGV·배송 로봇·상부 모듈의 월 렌탈·구독(RaaS) 요금 전수: 국내·미국·유럽·일본·중국",
+    "포함 범위(유지보수, 소프트웨어, 교체), 계약 기간, 최소 대수",
+    "병원·호텔·공장 렌탈 사례",
+    "리스·할부 조건"
+   ],
+   "lang": [
+    "ko",
+    "en",
+    "ja",
+    "zh",
+    "de"
+   ],
+   "sources": [
+    "렌탈 업체",
+    "제조사 요금표",
+    "언론"
+   ],
+   "related_items": [
+    "TE-A16",
+    "TE-P07"
+   ],
+   "target": {
+    "evidence": "60 이상",
+    "prices": "50 이상"
+   },
+   "out": "docs/research/supp/raw/S4-05.json",
+   "search_budget": 55
+  },
+  {
+   "id": "S4-06",
+   "session": "J",
+   "wave": "S4",
+   "title": "설치·연동비",
+   "rules": "COLLECT_RULES.md",
+   "segments": [],
+   "scope": [
+    "운반 로봇·AGV 도입 때 설치·시운전·지도 작성·교육 비용",
+    "자동문·승강기·출입 통제 연동비, 상위 시스템(WMS·병원 정보시스템) 연동 공수와 금액",
+    "인계 스테이션·상부 모듈 설치비, 유지보수 연간 비용",
+    "조달 계약서·입찰 내역서·사업 보고서의 항목별 금액"
+   ],
+   "lang": [
+    "ko",
+    "en",
+    "ja",
+    "zh",
+    "de"
+   ],
+   "sources": [
+    "조달 내역서",
+    "사업 보고서",
+    "제조사 요금표"
+   ],
+   "related_items": [
+    "TE-C02",
+    "TE-C03",
+    "TE-A15",
+    "TE-A16"
+   ],
+   "target": {
+    "evidence": "60 이상",
+    "prices": "50 이상"
+   },
+   "out": "docs/research/supp/raw/S4-06.json",
+   "search_budget": 55
+  },
+  {
+   "id": "S5-01",
+   "session": "K",
+   "wave": "S5",
+   "title": "특허: 인계 기구",
+   "rules": "COLLECT_RULES.md",
+   "segments": [
+    "1",
+    "3"
+   ],
+   "scope": [
+    "실내 운반 로봇과 고정 장치(스테이션, 선반, 락커, 수취대) 사이 물건 주고받기 기구 특허",
+    "기구 구조, 위치 맞춤, 신호 방식, 실패 대응이 적힌 청구항·도면 설명",
+    "출원인, 국가, 연도, 등록 여부",
+    "KIPRIS, Espacenet, J-PlatPat, CNIPA, Google Patents 사이트 내부 검색"
+   ],
+   "lang": [
+    "ko",
+    "en",
+    "zh",
+    "ja",
+    "de"
+   ],
+   "sources": [
+    "특허 DB"
+   ],
+   "related_items": [
+    "TE-B06",
+    "TE-B01",
+    "TE-B02",
+    "TE-B03",
+    "TE-B09"
+   ],
+   "target": {
+    "evidence": "80 이상",
+    "handoff_specs": "20 이상"
+   },
+   "out": "docs/research/supp/raw/S5-01.json",
+   "search_budget": 42
+  },
+  {
+   "id": "S5-02",
+   "session": "K",
+   "wave": "S5",
+   "title": "표준·상호운용",
+   "rules": "COLLECT_RULES.md",
+   "segments": [
+    "1",
+    "3",
+    "4"
+   ],
+   "scope": [
+    "VDA 5050, MassRobotics Interoperability Standard, ISO 3691-4, ANSI/A3 R15.08, GB/T AGV 표준, JIS, KS",
+    "인계(load handling)와 스테이션 연동에 관한 조항, 표준을 지원하는 제품",
+    "병원 안전·전파 인증 요건",
+    "표준 문서·해설·적합 제품 목록"
+   ],
+   "lang": [
+    "en",
+    "de",
+    "zh",
+    "ja",
+    "ko"
+   ],
+   "sources": [
+    "표준 문서",
+    "표준 단체 자료"
+   ],
+   "related_items": [
+    "TE-A15",
+    "TE-L02",
+    "TE-B06"
+   ],
+   "target": {
+    "evidence": "60 이상"
+   },
+   "out": "docs/research/supp/raw/S5-02.json",
+   "search_budget": 42
+  },
+  {
+   "id": "S5-03",
+   "session": "K",
+   "wave": "S5",
+   "title": "실측 논문",
+   "rules": "COLLECT_RULES.md",
+   "segments": [
+    "0",
+    "1",
+    "3",
+    "4"
+   ],
+   "scope": [
+    "로봇과 고정 장치 사이 인계 정밀도·성공률·사이클 타임 실측 논문·학위논문",
+    "병원·공장 운반 로봇 운영 실측(가동률, 고장, 사람 개입 빈도, 처리량)",
+    "시뮬레이션이 아닌 실측을 우선, 시뮬레이션은 표시",
+    "국내 학위논문(RISS)·KCI, 중국 CNKI 공개 초록, 일본 J-STAGE 포함"
+   ],
+   "lang": [
+    "en",
+    "ko",
+    "zh",
+    "ja",
+    "de"
+   ],
+   "sources": [
+    "학술 DB"
+   ],
+   "related_items": [
+    "TE-B09",
+    "TE-A14",
+    "TE-O10",
+    "TE-M02"
+   ],
+   "target": {
+    "evidence": "80 이상",
+    "handoff_specs": "15 이상",
+    "chain_cases": "10 이상"
+   },
+   "out": "docs/research/supp/raw/S5-03.json",
+   "search_budget": 42
+  },
+  {
+   "id": "S5-04",
+   "session": "K",
+   "wave": "S5",
+   "title": "작동 영상",
+   "rules": "COLLECT_RULES.md",
+   "segments": [
+    "1",
+    "2",
+    "3"
+   ],
+   "scope": [
+    "로봇이 고정 장치에서 물건을 받고, 이동하고, 두고 돌아오는 장면이 나오는 영상(YouTube, Bilibili, 제조사 사이트)",
+    "영상마다 장면(받기·두기·복귀), 제품, 장소, 분야, 시점",
+    "영상 설명에 나온 사양·가격·도입처",
+    "사람이 손대는 장면이 있으면 그 내용"
+   ],
+   "lang": [
+    "en",
+    "zh",
+    "ja",
+    "ko",
+    "de"
+   ],
+   "sources": [
+    "영상 사이트 내부 검색",
+    "제조사 영상"
+   ],
+   "related_items": [
+    "TE-B01",
+    "TE-B06",
+    "TE-A06",
+    "TE-H05"
+   ],
+   "target": {
+    "evidence": "100 이상(영상 1개 = 근거 1건)"
+   },
+   "out": "docs/research/supp/raw/S5-04.json",
+   "search_budget": 42
+  }
+ ]
+}

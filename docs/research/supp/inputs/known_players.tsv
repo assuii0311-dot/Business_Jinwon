@@ -1,0 +1,2138 @@
+ID	이름	국가	카테고리
+P-001	유진로봇	KR	PC01 배송 로봇(서비스형) / PC02 산업용 AMR·AGV
+P-002	LG전자	KR	PC01 배송 로봇(서비스형) / PC02 산업용 AMR·AGV
+P-003	트위니	KR	PC01 배송 로봇(서비스형) / PC02 산업용 AMR·AGV / PC28 토트·랙 이송 로봇(ACR·GTP)
+P-004	폴라리스쓰리디	KR	PC01 배송 로봇(서비스형)
+P-005	베어로보틱스	KR/US	PC01 배송 로봇(서비스형)
+P-006	브이디컴퍼니	KR	PC01 배송 로봇(서비스형)
+P-007	비로보틱스	KR	PC01 배송 로봇(서비스형)
+P-008	로보티즈	KR	PC01 배송 로봇(서비스형)
+P-009	Aethon(ST Engineering)	US	PC01 배송 로봇(서비스형)
+P-010	Diligent Robotics	US	PC01 배송 로봇(서비스형)
+P-011	Pudu Robotics	CN	PC01 배송 로봇(서비스형) / PC02 산업용 AMR·AGV
+P-012	Keenon Robotics	CN	PC01 배송 로봇(서비스형)
+P-013	Yunji Technology	CN	PC01 배송 로봇(서비스형)
+P-014	Relay Robotics	US	PC01 배송 로봇(서비스형)
+P-015	Panasonic	JP	PC01 배송 로봇(서비스형) / PC12 PTL·전자라벨·피킹 지원
+P-016	MiR(Teradyne)	DK	PC02 산업용 AMR·AGV
+P-017	OMRON	JP	PC02 산업용 AMR·AGV / PC17 WCS·WES·플릿 관리·연동 미들웨어 / PC13 식별
+P-018	Locus Robotics	US	PC02 산업용 AMR·AGV / PC28 토트·랙 이송 로봇(ACR·GTP)
+P-019	Geek+	CN	PC02 산업용 AMR·AGV / PC28 토트·랙 이송 로봇(ACR·GTP)
+P-020	Swisslog Healthcare	CH	PC02 산업용 AMR·AGV / PC20 물류·병원 자동화 SI·컨설팅 / PC06 약국·조제 자동화 / PC14 컨베이어·트레이 핸들링·버퍼
+P-021	ROEQ	DK	PC03 AMR 상부 모듈·인계 장치
+P-022	Interroll	CH	PC03 AMR 상부 모듈·인계 장치 / PC14 컨베이어·트레이 핸들링·버퍼
+P-023	BD	US	PC05 물품·약품 캐비닛 / PC06 약국·조제 자동화 / PC19 병원 물류 SPD·구매대행·의료 유통
+P-024	Omnicell	US	PC05 물품·약품 캐비닛 / PC06 약국·조제 자동화
+P-025	JVM	KR	PC05 물품·약품 캐비닛 / PC06 약국·조제 자동화
+P-026	대일테크	KR	PC05 물품·약품 캐비닛
+P-027	Terso Solutions	US	PC05 물품·약품 캐비닛
+P-028	Cardinal Health	US	PC05 물품·약품 캐비닛 / PC19 병원 물류 SPD·구매대행·의료 유통 / PC01 배송 로봇(서비스형)
+P-029	LogiTag	IL	PC05 물품·약품 캐비닛
+P-030	Mobile Aspects	US	PC05 물품·약품 캐비닛
+P-031	BD Rowa	DE	PC06 약국·조제 자동화
+P-032	크레템	KR	PC06 약국·조제 자동화
+P-033	Fastenal	US	PC07 산업용·공구 자판기
+P-034	AutoCrib	US	PC07 산업용·공구 자판기
+P-035	Apex Industrial Technologies	US	PC07 산업용·공구 자판기
+P-036	CribMaster(Stanley Black & Decker)	US	PC07 산업용·공구 자판기
+P-037	한성쇼케이스	KR	PC08 상업용 자판기·쇼케이스·키오스크 제작 / PC05 물품·약품 캐비닛 / PC15 트레이·토트·수납 가구·패스박스
+P-038	Covariant	US	PC09 피스 피킹·로봇팔 키팅
+P-039	RightHand Robotics	US	PC09 피스 피킹·로봇팔 키팅
+P-040	Mujin	JP	PC09 피스 피킹·로봇팔 키팅
+P-041	Nomagic	PL	PC09 피스 피킹·로봇팔 키팅
+P-042	OSARO	US	PC09 피스 피킹·로봇팔 키팅
+P-043	Berkshire Grey	US	PC09 피스 피킹·로봇팔 키팅
+P-044	두산로보틱스	KR	PC10 협동로봇
+P-045	레인보우로보틱스	KR	PC10 협동로봇 / PC02 산업용 AMR·AGV
+P-046	뉴로메카	KR	PC10 협동로봇
+P-047	Universal Robots	DK	PC10 협동로봇
+P-048	Kardex	CH	PC11 소형 AS/RS·VLM
+P-049	Modula	IT	PC11 소형 AS/RS·VLM
+P-050	Hänel	DE	PC11 소형 AS/RS·VLM
+P-051	AutoStore	NO	PC11 소형 AS/RS·VLM
+P-052	Exotec	FR	PC11 소형 AS/RS·VLM / PC28 토트·랙 이송 로봇(ACR·GTP)
+P-053	Brightpick	US	PC11 소형 AS/RS·VLM / PC09 피스 피킹·로봇팔 키팅 / PC28 토트·랙 이송 로봇(ACR·GTP)
+P-054	Attabotics	CA	PC11 소형 AS/RS·VLM
+P-055	솔루엠	KR	PC12 PTL·전자라벨·피킹 지원
+P-056	VusionGroup	FR	PC12 PTL·전자라벨·피킹 지원
+P-057	Hanshow	CN	PC12 PTL·전자라벨·피킹 지원
+P-058	Ekko	DE	PC12 PTL·전자라벨·피킹 지원
+P-059	Zebra Technologies	US	PC13 식별 / PC02 산업용 AMR·AGV / PC12 PTL·전자라벨·피킹 지원 / PC25 RTLS·호출·알림
+P-060	Honeywell	US	PC13 식별 / PC20 물류·병원 자동화 SI·컨설팅 / PC25 RTLS·호출·알림 / PC17 WCS·WES·플릿 관리·연동 미들웨어 / PC12 PTL·전자라벨·피킹 지원
+P-061	OpenBoxes	오픈소스	PC16 WMS·재고관리
+P-062	Odoo	BE	PC16 WMS·재고관리
+P-063	SAP	DE	PC16 WMS·재고관리
+P-064	Manhattan Associates	US	PC16 WMS·재고관리
+P-065	Körber	DE	PC16 WMS·재고관리
+P-066	Open-RMF	오픈소스	PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-067	CHART(Changi General Hospital)	SG	PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-068	VDA 5050	표준	PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-069	MassRobotics	표준	PC17 WCS·WES·플릿 관리·연동 미들웨어 / PC24 공공·지원·인증 기관, 협회, 표준
+P-070	클로봇	KR	PC17 WCS·WES·플릿 관리·연동 미들웨어 / PC01 배송 로봇(서비스형) / PC02 산업용 AMR·AGV
+P-071	유비케어	KR	PC18 의원 EMR·병원 운영 SaaS
+P-072	비브로스	KR	PC18 의원 EMR·병원 운영 SaaS
+P-073	케어캠프	KR	PC19 병원 물류 SPD·구매대행·의료 유통
+P-074	이지메디컴	KR	PC19 병원 물류 SPD·구매대행·의료 유통
+P-075	Medline	US	PC19 병원 물류 SPD·구매대행·의료 유통
+P-076	Owens & Minor	US	PC19 병원 물류 SPD·구매대행·의료 유통
+P-077	현대무벡스	KR	PC20 물류·병원 자동화 SI·컨설팅 / PC02 산업용 AMR·AGV / PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-078	LG CNS	KR	PC20 물류·병원 자동화 SI·컨설팅 / PC17 WCS·WES·플릿 관리·연동 미들웨어 / PC28 토트·랙 이송 로봇(ACR·GTP)
+P-079	캐파(CAPA)	KR	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-080	한국생산기술연구원	KR	PC21 기구·제어 설계·시제품 제작·제조 매칭 / PC22 대학·연구소
+P-081	한국로봇산업진흥원	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-082	한국로봇산업협회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-083	한국한의약진흥원	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-084	건강보험심사평가원	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-085	식품의약품안전처	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-086	국립전파연구원	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-087	국가기술표준원	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-088	조달청	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-089	한국승강기안전공단	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-090	질병관리청	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-091	GS1 Korea	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-092	IFR(국제로봇연맹)	DE	PC24 공공·지원·인증 기관, 협회, 표준
+P-093	쓰리알코리아	KR	PC26 인접 사례 사업자 / PC08 상업용 자판기·쇼케이스·키오스크 제작
+P-094	라운지랩	KR	PC26 인접 사례 사업자
+P-095	Takeoff Technologies	US	PC26 인접 사례 사업자 / PC11 소형 AS/RS·VLM
+P-096	법제처(국가법령정보센터·국민참여입법센터)	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-097	보건복지부	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-098	의료기관평가인증원	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-099	한국병원약사회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-100	마약류통합정보관리센터(NIMS)	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-101	구리시보건소	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-102	군산시(보건소)	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-103	대한한의학방제학회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-104	medinterior.com(병원 인테리어 블로그 운영사)	KR	PC20 물류·병원 자동화 SI·컨설팅
+P-105	한국보건사회연구원	KR	PC22 대학·연구소
+P-106	닥터나우	KR	PC26 인접 사례 사업자
+P-107	my-doctor.io	KR	PC26 인접 사례 사업자
+P-108	강남언니(힐링페이퍼)	KR	PC26 인접 사례 사업자
+P-109	모두닥	KR	PC26 인접 사례 사업자
+P-110	대한한의사협회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-111	대한개원의협의회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-112	厚生労働省(일본 후생노동성)	JP	PC24 공공·지원·인증 기관, 협회, 표준
+P-113	Geisinger(연구진)	US	PC22 대학·연구소 / PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-114	The Center for Health Design	US	PC24 공공·지원·인증 기관, 협회, 표준 / PC22 대학·연구소
+P-115	Infor	US	PC16 WMS·재고관리
+P-116	Huron Consulting Group	US	PC20 물류·병원 자동화 SI·컨설팅
+P-117	Canon Business Process Services	US	PC19 병원 물류 SPD·구매대행·의료 유통
+P-118	University of Liège (Paquay 연구진)	BE	PC22 대학·연구소
+P-119	Macquarie University (Westbrook 연구진)	AU	PC22 대학·연구소
+P-120	Panasonic Production Engineering (Panasonic)	JP	PC01 배송 로봇(서비스형)
+P-121	OTSAW	SG	PC01 배송 로봇(서비스형) / PC02 산업용 AMR·AGV
+P-122	LG유플러스	KR	PC01 배송 로봇(서비스형) / PC26 인접 사례 사업자
+P-123	RobotLAB	US	PC20 물류·병원 자동화 SI·컨설팅 / PC23 렌탈·리스·보험
+P-124	RobotShop		PC20 물류·병원 자동화 SI·컨설팅 / PC26 인접 사례 사업자
+P-125	Deus Robotics		PC20 물류·병원 자동화 SI·컨설팅
+P-126	도구공간	KR	PC01 배송 로봇(서비스형)
+P-127	빅웨이브로보틱스(마로솔)	KR	PC17 WCS·WES·플릿 관리·연동 미들웨어 / PC23 렌탈·리스·보험
+P-128	스튜디오쓰리에스코리아	KR	PC20 물류·병원 자동화 SI·컨설팅
+P-129	유엔에스네트윅스	KR	PC20 물류·병원 자동화 SI·컨설팅
+P-130	KT	KR	PC20 물류·병원 자동화 SI·컨설팅 / PC23 렌탈·리스·보험 / PC01 배송 로봇(서비스형) / PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-131	리드앤	KR	PC20 물류·병원 자동화 SI·컨설팅
+P-132	TK Elevator	DE	PC04 자동문·출입·승강기 연동
+P-133	KONE	FI	PC04 자동문·출입·승강기 연동
+P-134	OTIS	US	PC04 자동문·출입·승강기 연동
+P-135	행정안전부	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-136	과학기술정보통신부	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-137	Yamaha Motor (로봇 사업부)	JP	PC26 인접 사례 사업자
+P-138	Robotomated		PC26 인접 사례 사업자
+P-139	ScanModul International Holding BV	DK	PC15 트레이·토트·수납 가구·패스박스
+P-140	ZARGES	DE	PC15 트레이·토트·수납 가구·패스박스
+P-141	Hupfer	DE	PC15 트레이·토트·수납 가구·패스박스
+P-142	LISTA	CH	PC15 트레이·토트·수납 가구·패스박스
+P-143	Pegasus Medical Concepts		PC15 트레이·토트·수납 가구·패스박스
+P-144	InterMetro Industries (Metro)	US	PC15 트레이·토트·수납 가구·패스박스
+P-145	Herman Miller	US	PC15 트레이·토트·수납 가구·패스박스
+P-146	Capsa Healthcare	US	PC05 물품·약품 캐비닛 / PC06 약국·조제 자동화
+P-147	Conf Industries		PC15 트레이·토트·수납 가구·패스박스
+P-148	Belintra		PC15 트레이·토트·수납 가구·패스박스
+P-149	Villard Medical		PC15 트레이·토트·수납 가구·패스박스
+P-150	Topmodul (Tongde Medical Technology, Ganzhou)	CN	PC15 트레이·토트·수납 가구·패스박스
+P-151	Fangge Medical		PC15 트레이·토트·수납 가구·패스박스
+P-152	Mdose		PC15 트레이·토트·수납 가구·패스박스
+P-153	Hammerlit		PC15 트레이·토트·수납 가구·패스박스
+P-154	Dongguan Raytarget	CN	PC15 트레이·토트·수납 가구·패스박스
+P-155	Viviam Med		PC15 트레이·토트·수납 가구·패스박스
+P-156	Mattteo		PC15 트레이·토트·수납 가구·패스박스
+P-157	Praticdose		PC15 트레이·토트·수납 가구·패스박스
+P-158	Wiegand		PC15 트레이·토트·수납 가구·패스박스
+P-159	Medical Modular System S.A. (MMS)		PC15 트레이·토트·수납 가구·패스박스 / PC12 PTL·전자라벨·피킹 지원
+P-160	FF Co., Ltd.		PC15 트레이·토트·수납 가구·패스박스
+P-161	Forster	AT	PC15 트레이·토트·수납 가구·패스박스
+P-162	Southwest Solutions Group	US	PC15 트레이·토트·수납 가구·패스박스 / PC20 물류·병원 자동화 SI·컨설팅
+P-163	Reda		PC15 트레이·토트·수납 가구·패스박스
+P-164	Hidemar		PC15 트레이·토트·수납 가구·패스박스
+P-165	CJ올리브네트웍스	KR	PC20 물류·병원 자동화 SI·컨설팅
+P-166	Tecsys		PC16 WMS·재고관리
+P-167	Oracle		PC16 WMS·재고관리
+P-168	Avery Dennison (RFID)		PC13 식별
+P-169	Bluesight		PC13 식별
+P-170	STERIS		PC15 트레이·토트·수납 가구·패스박스 / PC16 WMS·재고관리 / PC14 컨베이어·트레이 핸들링·버퍼 / PC19 병원 물류 SPD·구매대행·의료 유통
+P-171	Innerspace		PC15 트레이·토트·수납 가구·패스박스
+P-172	CME Corp		PC19 병원 물류 SPD·구매대행·의료 유통
+P-173	Harloff		PC05 물품·약품 캐비닛
+P-174	ISO (International Organization for Standardization)		PC24 공공·지원·인증 기관, 협회, 표준
+P-175	University of Michigan Tauber Institute	US	PC22 대학·연구소
+P-176	University of Cincinnati	US	PC22 대학·연구소
+P-177	NC State Supply Chain Resource Cooperative	US	PC22 대학·연구소
+P-178	Apex Supply Chain Technologies(Apex Industrial Technologies)	US	PC07 산업용·공구 자판기
+P-179	SupplyPro	US	PC07 산업용·공구 자판기
+P-180	Kyocera Unimerco	DK	PC07 산업용·공구 자판기
+P-181	Hoffmann Group	DE	PC07 산업용·공구 자판기
+P-182	웰킵스인텔리벤	KR	PC07 산업용·공구 자판기
+P-183	MSC Industrial Supply	US	PC07 산업용·공구 자판기
+P-184	Hilti	LI	PC07 산업용·공구 자판기
+P-185	SecuraStock	US	PC07 산업용·공구 자판기
+P-186	Würth Industry	US	PC07 산업용·공구 자판기
+P-187	Optimas Solutions	US	PC07 산업용·공구 자판기
+P-188	RS Components	GB	PC07 산업용·공구 자판기 / PC13 식별 / PC26 인접 사례 사업자
+P-189	Penn Care / VendNovation	US	PC07 산업용·공구 자판기
+P-190	Sandvik Coromant	SE	PC16 WMS·재고관리
+P-191	하이머코리아(HAIMER)	KR	PC07 산업용·공구 자판기
+P-192	Tenaquip	CA	PC07 산업용·공구 자판기
+P-193	DGI Supply	CA	PC07 산업용·공구 자판기
+P-194	Source Atlantic	CA	PC07 산업용·공구 자판기
+P-195	Hisco / Southern Carlson / Caulfield Industrial / Van Meter	US	PC07 산업용·공구 자판기
+P-196	SupplyPoint	US	PC07 산업용·공구 자판기
+P-197	Crane Payment Innovations(Crane Merchandising)	US	PC08 상업용 자판기·쇼케이스·키오스크 제작
+P-198	VMFS USA	US	PC08 상업용 자판기·쇼케이스·키오스크 제작
+P-199	Selectivend	US	PC08 상업용 자판기·쇼케이스·키오스크 제작
+P-200	Evoke(엘리베이터 자판기) / Vital Vending Sales	US	PC08 상업용 자판기·쇼케이스·키오스크 제작
+P-201	AMS(Automatic Merchandising Systems)	US	PC08 상업용 자판기·쇼케이스·키오스크 제작
+P-202	Fuji Electric	JP	PC08 상업용 자판기·쇼케이스·키오스크 제작
+P-203	SNBC(新北洋)	CN	PC08 상업용 자판기·쇼케이스·키오스크 제작
+P-204	igus	DE	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-205	동서테크	KR	PC08 상업용 자판기·쇼케이스·키오스크 제작
+P-206	롯데기공	KR	PC08 상업용 자판기·쇼케이스·키오스크 제작
+P-207	삼성전자·LG산전·합동정밀·두산기계·해태전자·만도기계	KR	PC08 상업용 자판기·쇼케이스·키오스크 제작
+P-208	Selecta	CH	PC08 상업용 자판기·쇼케이스·키오스크 제작
+P-209	Pitney Bowes	US	PC05 물품·약품 캐비닛 / PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-210	Meridian Kiosks	US	PC08 상업용 자판기·쇼케이스·키오스크 제작
+P-211	Vendnet USA	US	PC13 식별
+P-212	Sensor Partners	BE	PC13 식별
+P-213	Fawn Engineering	US	PC08 상업용 자판기·쇼케이스·키오스크 제작
+P-214	Mettler Toledo	CH	PC13 식별
+P-215	Suzohapp	US	PC08 상업용 자판기·쇼케이스·키오스크 제작
+P-216	숨고	KR	PC26 인접 사례 사업자 / PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-217	미소(miso.kr)	KR	PC26 인접 사례 사업자
+P-218	Made-in-China.com / Alibaba	CN	PC26 인접 사례 사업자
+P-219	일본 국립과학박물관(国立科学博物館)	JP	PC24 공공·지원·인증 기관, 협회, 표준
+P-220	An-Najah National University	PS	PC22 대학·연구소
+P-221	Voodoo Robotics	US	PC12 PTL·전자라벨·피킹 지원
+P-222	BITO		PC12 PTL·전자라벨·피킹 지원
+P-223	아이오이시스템(アイオイ・システム, Aioi System)	JP	PC12 PTL·전자라벨·피킹 지원
+P-224	샤프(SHARP)	JP	PC12 PTL·전자라벨·피킹 지원 / PC11 소형 AS/RS·VLM
+P-225	Banner Engineering		PC12 PTL·전자라벨·피킹 지원 / PC13 식별 / PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-226	United Medco	US	PC19 병원 물류 SPD·구매대행·의료 유통
+P-227	Buske Logistics		PC20 물류·병원 자동화 SI·컨설팅
+P-228	동원아이팜	KR	PC19 병원 물류 SPD·구매대행·의료 유통 / PC26 인접 사례 사업자
+P-229	피코이노베이션	KR	PC19 병원 물류 SPD·구매대행·의료 유통 / PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-230	지오영	KR	PC19 병원 물류 SPD·구매대행·의료 유통
+P-231	SSI SCHAEFER		PC20 물류·병원 자동화 SI·컨설팅 / PC15 트레이·토트·수납 가구·패스박스 / PC11 소형 AS/RS·VLM
+P-232	Conveyco		PC20 물류·병원 자동화 SI·컨설팅
+P-233	SI Systems		PC09 피스 피킹·로봇팔 키팅
+P-234	KNAPP		PC20 물류·병원 자동화 SI·컨설팅
+P-235	Alliance Healthcare	GB	PC19 병원 물류 SPD·구매대행·의료 유통
+P-236	Minebea Intec		PC13 식별
+P-237	Roboflow		PC13 식별
+P-238	PRF Licensing (licensing.prf.org)		PC22 대학·연구소
+P-239	Getinge		PC16 WMS·재고관리 / PC14 컨베이어·트레이 핸들링·버퍼 / PC15 트레이·토트·수납 가구·패스박스
+P-240	Censis Technologies		PC16 WMS·재고관리
+P-241	Ecolab (Healthcare NZ)	NZ	PC19 병원 물류 SPD·구매대행·의료 유통
+P-242	RRD		PC20 물류·병원 자동화 SI·컨설팅 / PC26 인접 사례 사업자
+P-243	호기메디칼(HOGY MEDICAL)	JP	PC19 병원 물류 SPD·구매대행·의료 유통
+P-244	Medtronic (Integrated Health Solutions)		PC20 물류·병원 자동화 SI·컨설팅
+P-245	케이엠헬스케어(DOWOO)	KR	PC19 병원 물류 SPD·구매대행·의료 유통
+P-246	Brentwood Industries		PC15 트레이·토트·수납 가구·패스박스
+P-247	Apator	PL	PC14 컨베이어·트레이 핸들링·버퍼
+P-248	QUPAQ		PC14 컨베이어·트레이 핸들링·버퍼
+P-249	Liad Engineering		PC14 컨베이어·트레이 핸들링·버퍼
+P-250	Hirata	US	PC14 컨베이어·트레이 핸들링·버퍼
+P-251	Huron Technology Corp.		PC14 컨베이어·트레이 핸들링·버퍼
+P-252	Pack Air		PC14 컨베이어·트레이 핸들링·버퍼
+P-253	Körber Supply Chain		PC14 컨베이어·트레이 핸들링·버퍼 / PC16 WMS·재고관리
+P-254	L.A.C.		PC14 컨베이어·트레이 핸들링·버퍼
+P-255	TGW		PC14 컨베이어·트레이 핸들링·버퍼
+P-256	다이키산업(大喜産業)	JP	PC14 컨베이어·트레이 핸들링·버퍼
+P-257	NKE		PC14 컨베이어·트레이 핸들링·버퍼
+P-258	サンナイス(Sun Nice)	JP	PC14 컨베이어·트레이 핸들링·버퍼
+P-259	JUKI	JP	PC14 컨베이어·트레이 핸들링·버퍼
+P-260	정진에프에이에스(Jeongjin F.A.S)	KR	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-261	Xerafy		PC13 식별
+P-262	atlasRFIDstore		PC13 식별
+P-263	AeroScout		PC25 RTLS·호출·알림
+P-264	FOBA Laser Marking		PC13 식별
+P-265	Add'n Solutions		PC13 식별
+P-266	KEYENCE	JP	PC13 식별
+P-267	Trotec		PC13 식별
+P-268	Fabric (구 CommonSense Robotics)	IL	PC11 소형 AS/RS·VLM
+P-269	LaFayette Systems (Lafayette Engineering)	US	PC20 물류·병원 자동화 SI·컨설팅
+P-270	Alert Innovation (Walmart Advanced Systems and Robotics)	US	PC11 소형 AS/RS·VLM / PC28 토트·랙 이송 로봇(ACR·GTP)
+P-271	Symbotic	US	PC11 소형 AS/RS·VLM
+P-272	Walmart	US	PC26 인접 사례 사업자 / PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-273	Dematic	US	PC20 물류·병원 자동화 SI·컨설팅
+P-274	Pio (AutoStore)	NO	PC11 소형 AS/RS·VLM
+P-275	Element Logic	NO	PC20 물류·병원 자동화 SI·컨설팅
+P-276	Dexter	ES	PC20 물류·병원 자동화 SI·컨설팅
+P-277	Ocado	GB	PC11 소형 AS/RS·VLM
+P-278	Kroger	US	PC26 인접 사례 사업자
+P-279	Woolworths	AU	PC26 인접 사례 사업자
+P-280	CJ올리브영	KR	PC26 인접 사례 사업자 / PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-281	ST Engineering Aethon	US	PC01 배송 로봇(서비스형)
+P-282	ARxIUM	US	PC06 약국·조제 자동화
+P-283	日本シューター (Nihon Shooter)	JP	PC14 컨베이어·트레이 핸들링·버퍼
+P-284	日本ロボット工業会 (JARA)	JP	PC24 공공·지원·인증 기관, 협회, 표준
+P-285	瑞华康源 (Rivamed)	CN	PC14 컨베이어·트레이 핸들링·버퍼
+P-286	沃伦韦尔	CN	PC14 컨베이어·트레이 핸들링·버퍼
+P-287	深圳辉熙智能	CN	PC14 컨베이어·트레이 핸들링·버퍼
+P-288	德列孚	CN	PC14 컨베이어·트레이 핸들링·버퍼
+P-289	新正源医疗	CN	PC01 배송 로봇(서비스형)
+P-290	上海格灵 (Gwell) MRobot	CN	PC01 배송 로봇(서비스형)
+P-291	Siemens	DE	PC14 컨베이어·트레이 핸들링·버퍼 / PC04 자동문·출입·승강기 연동 / PC17 WCS·WES·플릿 관리·연동 미들웨어 / PC13 식별 / PC21 기구·제어 설계·시제품 제작·제조 매칭 / PC25 RTLS·호출·알림
+P-292	KUKA	DE	PC10 협동로봇 / PC02 산업용 AMR·AGV
+P-293	Savioke	US	PC01 배송 로봇(서비스형)
+P-294	지엠에스	KR	PC01 배송 로봇(서비스형)
+P-295	케이로보컴퍼니	KR	PC01 배송 로봇(서비스형)
+P-296	세아인포텍	KR	PC20 물류·병원 자동화 SI·컨설팅
+P-297	크림봇	KR	PC20 물류·병원 자동화 SI·컨설팅 / PC01 배송 로봇(서비스형)
+P-298	뉴빌리티	KR	PC01 배송 로봇(서비스형)
+P-299	Zimbis	US	PC05 물품·약품 캐비닛
+P-300	Open Dental	US	PC18 의원 EMR·병원 운영 SaaS
+P-301	Ivoclar	LI	PC13 식별
+P-302	Basiq Dental / SQUARE Concepts		PC13 식별
+P-303	Cubex	US	PC05 물품·약품 캐비닛
+P-304	Covetrus	US	PC19 병원 물류 SPD·구매대행·의료 유통
+P-305	ezyVet (IDEXX)	NZ	PC18 의원 EMR·병원 운영 SaaS
+P-306	Veterinary Study Group	US	PC24 공공·지원·인증 기관, 협회, 표준
+P-307	Henry Schein	US	PC19 병원 물류 SPD·구매대행·의료 유통
+P-308	McKesson Medical-Surgical	US	PC19 병원 물류 SPD·구매대행·의료 유통
+P-309	Medtronic (Covidien) Custom Procedure Kits	IE	PC19 병원 물류 SPD·구매대행·의료 유통
+P-310	Aero Healthcare		PC05 물품·약품 캐비닛
+P-311	Zeeno Robotics		PC09 피스 피킹·로봇팔 키팅
+P-312	Robota	IT	PC09 피스 피킹·로봇팔 키팅
+P-313	スマートショッピング (Smart Shopping)	JP	PC16 WMS·재고관리
+P-314	SHELF (치과용 재고관리 앱)	JP	PC16 WMS·재고관리
+P-315	온키오스크	KR	PC08 상업용 자판기·쇼케이스·키오스크 제작
+P-316	Advantech	TW	PC05 물품·약품 캐비닛 / PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-317	베텍코리아	KR	PC19 병원 물류 SPD·구매대행·의료 유통
+P-318	DFA Robotics	JP	PC01 배송 로봇(서비스형)
+P-319	Bear Robotics (베어로보틱스)	US	PC01 배송 로봇(서비스형) / PC02 산업용 AMR·AGV
+P-320	National Pharmacy Association	GB	PC24 공공·지원·인증 기관, 협회, 표준
+P-321	Airpuria	US	PC23 렌탈·리스·보험
+P-322	Knoxlabs	US	PC26 인접 사례 사업자
+P-323	Serve Robotics	US	PC01 배송 로봇(서비스형)
+P-324	소프트뱅크로보틱스	JP	PC01 배송 로봇(서비스형)
+P-325	아이리스오야마(Iris Ohyama) 로보틱스	JP	PC01 배송 로봇(서비스형)
+P-326	미츠모아(meetsmore)	JP	PC26 인접 사례 사업자
+P-327	파나소닉(Panasonic)	JP	PC01 배송 로봇(서비스형) / PC04 자동문·출입·승강기 연동
+P-328	나인봇(九号机器人)	CN	PC01 배송 로봇(서비스형)
+P-329	Interact Analysis		PC24 공공·지원·인증 기관, 협회, 표준 / PC20 물류·병원 자동화 SI·컨설팅
+P-330	가와사키중공업	JP	PC01 배송 로봇(서비스형)
+P-331	카카오모빌리티	KR	PC26 인접 사례 사업자 / PC01 배송 로봇(서비스형)
+P-332	땡겨요(배달 플랫폼)	KR	PC26 인접 사례 사업자
+P-333	나비아로보틱스(Navia Robotics)	KR	PC01 배송 로봇(서비스형)
+P-334	의관가(医管家)	CN	PC19 병원 물류 SPD·구매대행·의료 유통
+P-335	신츠커지(芯驰科技, SemiDrive)	CN	PC26 인접 사례 사업자
+P-336	Standard Bots	US	PC10 협동로봇
+P-337	The Robot Warehouse		PC26 인접 사례 사업자
+P-338	PB Tech	NZ	PC26 인접 사례 사업자
+P-339	Grabarobot		PC26 인접 사례 사업자
+P-340	Origin of Bots		PC26 인접 사례 사업자
+P-341	Hangzhou AMY Robot Co., Ltd.	CN	PC01 배송 로봇(서비스형)
+P-342	MedicalExpo / DirectIndustry		PC26 인접 사례 사업자
+P-343	로엔서지컬	KR	PC26 인접 사례 사업자
+P-344	산군(sankun)	KR	PC26 인접 사례 사업자 / PC24 공공·지원·인증 기관, 협회, 표준
+P-345	부천대학교 산학협력단	KR	PC22 대학·연구소
+P-346	인제대학교 산학협력단	KR	PC22 대학·연구소
+P-347	식품의약품안전처 마약정책과	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-348	법제처 국가법령정보센터	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-349	한국제품안전관리원	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-350	한국산업기술시험원(KTL)	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-351	한국기계전기전자시험연구원(KTC)	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-352	유엘코리아(UL Korea)	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-353	엘레멘트코리아(Element Materials Technology)	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-354	넴코코리아(Nemko Korea)	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-355	한국화학융합시험연구원(KTR)	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-356	한국전파진흥협회(RAPA)	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-357	크몽(kmong)	KR	PC26 인접 사례 사업자 / PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-358	식품의약품안전처 의료기기정책과	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-359	BD(Becton Dickinson) / CareFusion 303	US	PC05 물품·약품 캐비닛
+P-360	보라매병원	KR	PC26 인접 사례 사업자
+P-361	양산부산대병원	KR	PC26 인접 사례 사업자
+P-362	U.S. FDA CDRH	US	PC24 공공·지원·인증 기관, 협회, 표준
+P-363	제이브이엠(JVM)	KR	PC05 물품·약품 캐비닛 / PC06 약국·조제 자동화
+P-364	엔케이어드밴스	KR	PC05 물품·약품 캐비닛
+P-365	대구동산병원	KR	PC26 인접 사례 사업자
+P-366	한국건설생활환경시험연구원(KCL)	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-367	한국의약품안전관리원	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-368	강남구청 의약과	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-369	KOS(의원용 진료 소프트웨어)	KR	PC18 의원 EMR·병원 운영 SaaS
+P-370	건강보험심사평가원 의약품관리종합정보센터	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-371	한국의료기기안전정보원	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-372	대웅제약	KR	PC26 인접 사례 사업자
+P-373	한국애브비	KR	PC26 인접 사례 사업자
+P-374	멀츠(Merz)	DE	PC26 인접 사례 사업자
+P-375	Galderma	CH	PC26 인접 사례 사업자
+P-376	헌법재판소	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-377	대법원	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-378	국민건강보험공단	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-379	유디치과(㈜유디)	KR	PC26 인접 사례 사업자
+P-380	서울서부지검 사무장병원 합동수사팀	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-381	법무법인 대청	KR	PC20 물류·병원 자동화 SI·컨설팅
+P-382	대한의사협회 한방특별대책위원회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-383	메디스트림 원외탕전실	KR	PC19 병원 물류 SPD·구매대행·의료 유통
+P-384	인티그레이션	KR	PC26 인접 사례 사업자
+P-385	대한약침학회	KR	PC19 병원 물류 SPD·구매대행·의료 유통
+P-386	대한면역약침학회	KR	PC19 병원 물류 SPD·구매대행·의료 유통
+P-387	자생한방병원 원외탕전실	KR	PC19 병원 물류 SPD·구매대행·의료 유통
+P-388	동서비교한의학회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-389	한국갤럽조사연구소	KR	PC20 물류·병원 자동화 SI·컨설팅
+P-390	NTNU 기계·산업공학과(Fragapane 등)	NO	PC22 대학·연구소
+P-391	University of Brescia(Marmaglio 등)	IT	PC22 대학·연구소
+P-392	SUNY Binghamton(Babalola 등)	US	PC22 대학·연구소
+P-393	Nanjing University of Chinese Medicine 간호대학(Song 등)	CN	PC22 대학·연구소
+P-394	Rasmussen·Schneider-Kamp·Hyrup·Godono 연구진		PC22 대학·연구소
+P-395	Mir·Nishwa·Lee 연구진		PC22 대학·연구소
+P-396	Baykal·Çiçek·Ak·Tanrıver 연구진	TR	PC22 대학·연구소
+P-397	Vera Cruz·Oliveira·Correia 연구진(ISCTE)	PT	PC22 대학·연구소
+P-398	호남대 간호학과·조선대 의대(김선희·조용진)	KR	PC22 대학·연구소
+P-399	Catholic University of the Sacred Heart(Bisogni)	IT	PC22 대학·연구소
+P-400	Robotnik	ES	PC02 산업용 AMR·AGV
+P-401	Eastern Currents Distributing (Acufast)	CA	PC19 병원 물류 SPD·구매대행·의료 유통
+P-402	Hwato(蘇州医療用品廠)	CN	PC19 병원 물류 SPD·구매대행·의료 유통
+P-403	Lhasa OMS	US	PC19 병원 물류 SPD·구매대행·의료 유통
+P-404	SEIRIN	JP	PC19 병원 물류 SPD·구매대행·의료 유통
+P-405	AmerCareRoyal	US	PC19 병원 물류 SPD·구매대행·의료 유통
+P-406	Nice-Pak (PDI)	US	PC19 병원 물류 SPD·구매대행·의료 유통
+P-407	수성위생재료공업사	KR	PC19 병원 물류 SPD·구매대행·의료 유통
+P-408	태명헬스케어	KR	PC19 병원 물류 SPD·구매대행·의료 유통
+P-409	SKINFOOD	KR	PC26 인접 사례 사업자
+P-410	바로팜	KR	PC19 병원 물류 SPD·구매대행·의료 유통
+P-411	플라이닥터(FlyDoctor Solution)	KR	PC16 WMS·재고관리
+P-412	플랜닥스	KR	PC19 병원 물류 SPD·구매대행·의료 유통
+P-413	메디굿파트너스	KR	PC19 병원 물류 SPD·구매대행·의료 유통
+P-414	DALI株式会社	JP	PC19 병원 물류 SPD·구매대행·의료 유통
+P-415	エム・シー・ヘルスケア	JP	PC19 병원 물류 SPD·구매대행·의료 유통
+P-416	スズケン	JP	PC19 병원 물류 SPD·구매대행·의료 유통
+P-417	ムトウ	JP	PC19 병원 물류 SPD·구매대행·의료 유통
+P-418	メディアスソリューション	JP	PC19 병원 물류 SPD·구매대행·의료 유통
+P-419	辻本メディカル	JP	PC19 병원 물류 SPD·구매대행·의료 유통
+P-420	エア・ウォーター・メディエイチ	JP	PC19 병원 물류 SPD·구매대행·의료 유통
+P-421	ティーエスアルフレッサ	JP	PC19 병원 물류 SPD·구매대행·의료 유통
+P-422	鴻池メディカル	JP	PC19 병원 물류 SPD·구매대행·의료 유통
+P-423	日本ステリ	JP	PC19 병원 물류 SPD·구매대행·의료 유통
+P-424	メディセオ	JP	PC19 병원 물류 SPD·구매대행·의료 유통
+P-425	エフエスユニマネジメント(F&S UNI MANAGEMENT)	JP	PC19 병원 물류 SPD·구매대행·의료 유통
+P-426	キシヤ	JP	PC19 병원 물류 SPD·구매대행·의료 유통
+P-427	プラス カーゴサービス(プラス ロジスティクス)	JP	PC19 병원 물류 SPD·구매대행·의료 유통
+P-428	サクラヘルスケアサポート	JP	PC19 병원 물류 SPD·구매대행·의료 유통
+P-429	メディテイク	JP	PC19 병원 물류 SPD·구매대행·의료 유통
+P-430	マック	JP	PC19 병원 물류 SPD·구매대행·의료 유통
+P-431	エヌジェイアイ	JP	PC19 병원 물류 SPD·구매대행·의료 유통
+P-432	石黒メディカルシステム	JP	PC19 병원 물류 SPD·구매대행·의료 유통
+P-433	ソクナ	JP	PC19 병원 물류 SPD·구매대행·의료 유통
+P-434	エスコム	JP	PC19 병원 물류 SPD·구매대행·의료 유통
+P-435	東邦薬品	JP	PC19 병원 물류 SPD·구매대행·의료 유통
+P-436	システムアーツ(Mr.SPD)	JP	PC16 WMS·재고관리
+P-437	ゼロシステム(ZERO Supply)	JP	PC16 WMS·재고관리
+P-438	サザンウィッシュ(Mediboard)	JP	PC16 WMS·재고관리
+P-439	ホスネット・ジャパン(Medilia)	JP	PC16 WMS·재고관리
+P-440	Mölnlycke Health Care	SE	PC19 병원 물류 SPD·구매대행·의료 유통
+P-441	Dimalog	FI	PC03 AMR 상부 모듈·인계 장치
+P-442	Mobile Industrial Robots (MiR)	DK	PC02 산업용 AMR·AGV / PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-443	Black Controls		PC20 물류·병원 자동화 SI·컨설팅
+P-444	코보시스(Kobosys)	KR	PC10 협동로봇
+P-445	로봇뱅크(ロボットバンク)	JP	PC03 AMR 상부 모듈·인계 장치
+P-446	SEER (Shanghai Seer Intelligent Technology)	CN	PC02 산업용 AMR·AGV / PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-447	MSI	TW	PC02 산업용 AMR·AGV
+P-448	IKI		PC20 물류·병원 자동화 SI·컨설팅
+P-449	Pepperl+Fuchs	DE	PC13 식별 / PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-450	Meskernel		PC13 식별
+P-451	Industrial Monitor Direct		PC26 인접 사례 사업자 / PC20 물류·병원 자동화 SI·컨설팅
+P-452	ADLINK	TW	PC02 산업용 AMR·AGV
+P-453	현대위아	KR	PC02 산업용 AMR·AGV
+P-454	Hikrobot(海康机器人)	CN	PC02 산업용 AMR·AGV / PC28 토트·랙 이송 로봇(ACR·GTP)
+P-455	QYResearch	CN	PC26 인접 사례 사업자
+P-456	OrionStar	CN	PC01 배송 로봇(서비스형)
+P-457	United Robotics Group	DE	PC01 배송 로봇(서비스형) / PC23 렌탈·리스·보험 / PC10 협동로봇
+P-458	Richtech Robotics	US	PC01 배송 로봇(서비스형)
+P-459	Robotise	DE	PC01 배송 로봇(서비스형)
+P-460	dormakaba	CH	PC04 자동문·출입·승강기 연동
+P-461	S4A		PC04 자동문·출입·승강기 연동
+P-462	ASSA ABLOY Entrance Systems	SE	PC04 자동문·출입·승강기 연동
+P-463	Portalp	FR	PC04 자동문·출입·승강기 연동
+P-464	NABCO Entrances / Nabtesco	US/JP	PC04 자동문·출입·승강기 연동
+P-465	PLiBOT	JP	PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-466	오바야시구미(大林組)	JP	PC26 인접 사례 사업자
+P-467	Verkada	US	PC04 자동문·출입·승강기 연동
+P-468	RITS-N		PC04 자동문·출입·승강기 연동
+P-469	텔렉스(Telecs)	KR	PC04 자동문·출입·승강기 연동
+P-470	hana autodoor		PC04 자동문·출입·승강기 연동
+P-471	Sudima Hotels	NZ	PC26 인접 사례 사업자
+P-472	U.S. Department of Veterans Affairs	US	PC24 공공·지원·인증 기관, 협회, 표준
+P-473	연세대학교 도시공학과	KR	PC22 대학·연구소
+P-474	KT에스테이트	KR	PC26 인접 사례 사업자
+P-475	Ateago		PC01 배송 로봇(서비스형)
+P-476	Omnex Robotics		PC20 물류·병원 자동화 SI·컨설팅
+P-477	Dorner	US	PC14 컨베이어·트레이 핸들링·버퍼
+P-478	우아한형제들	KR	PC01 배송 로봇(서비스형) / PC26 인접 사례 사업자 / PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-479	모빈(현대차그룹 사내벤처)	KR	PC01 배송 로봇(서비스형)
+P-480	커넥터스	KR	PC26 인접 사례 사업자
+P-481	대한민국의학한림원	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-482	LK Labkorea(랩코리아)	KR	PC05 물품·약품 캐비닛
+P-483	Summit Appliance (Accucold)	US	PC05 물품·약품 캐비닛
+P-484	Thermo Fisher Scientific	US	PC05 물품·약품 캐비닛 / PC14 컨베이어·트레이 핸들링·버퍼
+P-485	부일금고(추정)	KR	PC05 물품·약품 캐비닛
+P-486	한미IT	KR	PC05 물품·약품 캐비닛 / PC13 식별
+P-487	Omnimed	US	PC05 물품·약품 캐비닛
+P-488	CompX	US	PC05 물품·약품 캐비닛
+P-489	MedServe (CareDirect Solutions)	US	PC05 물품·약품 캐비닛
+P-490	Carstens	US	PC05 물품·약품 캐비닛
+P-491	Metro (InterMetro)	US	PC15 트레이·토트·수납 가구·패스박스
+P-492	DSI	US	PC15 트레이·토트·수납 가구·패스박스
+P-493	QC Storage	US	PC15 트레이·토트·수납 가구·패스박스
+P-494	Vizient	US	PC19 병원 물류 SPD·구매대행·의료 유통
+P-495	PHC (PHCbi)	JP	PC06 약국·조제 자동화
+P-496	ECRI / ISMP	US	PC24 공공·지원·인증 기관, 협회, 표준
+P-497	Pennsylvania Patient Safety Authority	US	PC24 공공·지원·인증 기관, 협회, 표준
+P-498	VA Office of Inspector General	US	PC24 공공·지원·인증 기관, 협회, 표준
+P-499	Macquarie University AIHI / UCL School of Pharmacy / University of Leeds	AU	PC22 대학·연구소
+P-500	ARX		PC20 물류·병원 자동화 SI·컨설팅
+P-501	Airtech Japan(株式会社エアーテック)	JP	PC15 트레이·토트·수납 가구·패스박스
+P-502	三建設備工業(Sanken Setsubi Kogyo)	JP	PC15 트레이·토트·수납 가구·패스박스
+P-503	Suzhou Pharma Machinery Co., Ltd.	CN	PC15 트레이·토트·수납 가구·패스박스
+P-504	Clean Air Products	US	PC15 트레이·토트·수납 가구·패스박스
+P-505	CleanPro(판매: gotopac.com)	US	PC15 트레이·토트·수납 가구·패스박스
+P-506	Terra Universal	US	PC15 트레이·토트·수납 가구·패스박스
+P-507	American Specialties, Inc.(ASI)	US	PC15 트레이·토트·수납 가구·패스박스
+P-508	Bobrick	US	PC15 트레이·토트·수납 가구·패스박스
+P-509	Global Industrial	US	PC15 트레이·토트·수납 가구·패스박스
+P-510	WebstaurantStore	US	PC15 트레이·토트·수납 가구·패스박스
+P-511	Vietnam Cleanroom(VCR)	VN	PC20 물류·병원 자동화 SI·컨설팅
+P-512	KLC International		PC15 트레이·토트·수납 가구·패스박스
+P-513	웅비티에스(주)	KR	PC15 트레이·토트·수납 가구·패스박스
+P-514	다아라	KR	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-515	Map Filters India Private Limited	IN	PC15 트레이·토트·수납 가구·패스박스
+P-516	ConductScience	US	PC15 트레이·토트·수납 가구·패스박스
+P-517	AMCAREMED Technology		PC15 트레이·토트·수납 가구·패스박스
+P-518	American Hospital Association(AHA)	US	PC24 공공·지원·인증 기관, 협회, 표준
+P-519	株式会社くろがね工作所	JP	PC15 트레이·토트·수납 가구·패스박스
+P-520	Ensinger	DE	PC15 트레이·토트·수납 가구·패스박스
+P-521	Solvay Specialty Polymers / Syensqo	BE	PC15 트레이·토트·수납 가구·패스박스
+P-522	Röchling	DE	PC15 트레이·토트·수납 가구·패스박스
+P-523	Legacy Medical Solutions	US	PC15 트레이·토트·수납 가구·패스박스
+P-524	World Precision Instruments(WPI)	US	PC15 트레이·토트·수납 가구·패스박스
+P-525	SBH Surgical(Strategic Business Holdings, Inc.)	US	PC15 트레이·토트·수납 가구·패스박스
+P-526	TARSONS	IN	PC15 트레이·토트·수납 가구·패스박스
+P-527	AS ONE(アズワン)	JP	PC15 트레이·토트·수납 가구·패스박스 / PC02 산업용 AMR·AGV
+P-528	MonotaRO	JP	PC15 트레이·토트·수납 가구·패스박스 / PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-529	Kaunet(カウネット)	JP	PC15 트레이·토트·수납 가구·패스박스
+P-530	UNFPA Global Supply		PC24 공공·지원·인증 기관, 협회, 표준
+P-531	UNICEF Supply Division		PC24 공공·지원·인증 기관, 협회, 표준
+P-532	SID GLOBAL SDN. BHD.	MY	PC13 식별
+P-533	HID Global	US	PC13 식별
+P-534	Murata(村田製作所)	JP	PC13 식별
+P-535	Kiloway		PC13 식별
+P-536	House of Lloyd	US	PC26 인접 사례 사업자
+P-537	Dexterity Inc	US	PC09 피스 피킹·로봇팔 키팅
+P-538	ScriptPro	US	PC06 약국·조제 자동화
+P-539	Parata Systems	US	PC06 약국·조제 자동화
+P-540	Komachine	KR	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-541	McKesson Canada / McKesson	CA	PC06 약국·조제 자동화
+P-542	Ellenby Technologies, Inc.	US	PC08 상업용 자판기·쇼케이스·키오스크 제작
+P-543	Nuvai Medical Technologies		PC13 식별
+P-544	HIS Hotel Holdings(変なホテル)	JP	PC26 인접 사례 사업자
+P-545	유진투자증권	KR	PC26 인접 사례 사업자
+P-546	한국공정거래조정원(약관분쟁조정협의회)	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-547	알바천국	KR	PC26 인접 사례 사업자
+P-548	엠브레인 트렌드모니터	KR	PC26 인접 사례 사업자
+P-549	통계청	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-550	University of Washington Human-Centered Robotics Lab	US	PC22 대학·연구소
+P-551	조선호텔앤리조트(웨스틴 조선 서울)	KR	PC26 인접 사례 사업자
+P-552	Bossa Nova Robotics	US	PC26 인접 사례 사업자
+P-553	대한제작소	KR	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-554	유진화학공업	KR	PC26 인접 사례 사업자
+P-555	한진	KR	PC26 인접 사례 사업자
+P-556	삼성물산	KR	PC26 인접 사례 사업자
+P-557	산업통상부(구 산업통상자원부)	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-558	용인특례시	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-559	한림대학교 성심병원	KR	PC26 인접 사례 사업자
+P-560	성균관대학교 삼성창원병원	KR	PC26 인접 사례 사업자
+P-561	Matrix Technologies	US	PC20 물류·병원 자동화 SI·컨설팅
+P-562	Vention	CA	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-563	The Automation Navigator(Sean Dotson)	US	PC20 물류·병원 자동화 SI·컨설팅
+P-564	ロジ(小田淳)	JP	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-565	중소기업중앙회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-566	중소벤처기업부	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-567	한국지능정보사회진흥원	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-568	소상공인연합회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-569	(주)샘물정보통신	KR	PC08 상업용 자판기·쇼케이스·키오스크 제작
+P-570	주식회사 케이에스비	KR	PC08 상업용 자판기·쇼케이스·키오스크 제작
+P-571	경기도 성남시 수정구	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-572	고양도시관리공사	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-573	부산광역시남구시설관리공단	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-574	프레시고	KR	PC08 상업용 자판기·쇼케이스·키오스크 제작
+P-575	준비운동	KR	PC08 상업용 자판기·쇼케이스·키오스크 제작
+P-576	サイゼリヤ	JP	PC26 인접 사례 사업자
+P-577	ソフトバンクロボティクス	JP	PC01 배송 로봇(서비스형)
+P-578	物語コーポレーション	JP	PC26 인접 사례 사업자
+P-579	とんでんホールディングス	JP	PC26 인접 사례 사업자
+P-580	IDEATECH	JP	PC26 인접 사례 사업자
+P-581	すかいらーくグループ	JP	PC26 인접 사례 사업자
+P-582	愛媛大学 農学部 アグリビジネス研究室	JP	PC22 대학·연구소
+P-583	Roundyedge	JP	PC01 배송 로봇(서비스형)
+P-584	(주)교은테크	KR	PC10 협동로봇
+P-585	주식회사 멘토티앤씨	KR	PC10 협동로봇
+P-586	(주)반도하이텍	KR	PC02 산업용 AMR·AGV
+P-587	슈말츠(주)	KR	PC09 피스 피킹·로봇팔 키팅
+P-588	스토브리코리아 주식회사	KR	PC10 협동로봇
+P-589	(주)아스토	KR	PC10 협동로봇
+P-590	(주)아이뎀	KR	PC10 협동로봇
+P-591	(주)아이에이코리아	KR	PC10 협동로봇
+P-592	주식회사 에이딘로보틱스	KR	PC10 협동로봇
+P-593	(주)엑소	KR	PC10 협동로봇
+P-594	크리버코리아	KR	PC10 협동로봇
+P-595	테크맨로봇	TW	PC10 협동로봇
+P-596	토요로보틱스 코리아 주식회사	KR	PC10 협동로봇
+P-597	투테크주식회사	KR	PC02 산업용 AMR·AGV
+P-598	한국엡손(주)	KR	PC10 협동로봇
+P-599	(주)흥진에이티	KR	PC02 산업용 AMR·AGV
+P-600	TERADYNE ROBOTICS	US	PC10 협동로봇
+P-601	대신정보통신(주)	KR	PC02 산업용 AMR·AGV
+P-602	(주)독미엔지니어링	KR	PC10 협동로봇
+P-603	주식회사 비파워	KR	PC10 협동로봇
+P-604	(주)알파테크	KR	PC02 산업용 AMR·AGV
+P-605	주식회사 와이피시스템	KR	PC10 협동로봇
+P-606	(주)큐인탑	KR	PC02 산업용 AMR·AGV
+P-607	한버트 감속기 코리아	KR	PC10 협동로봇
+P-608	(주)랩투마켓	KR	PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-609	주식회사 맥파이온	KR	PC02 산업용 AMR·AGV
+P-610	주식회사 미르	KR	PC02 산업용 AMR·AGV
+P-611	(주)미켈로로보틱스	KR	PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-612	브라토주식회사	KR	PC10 협동로봇
+P-613	서림산업에스알아이 주식회사	KR	PC02 산업용 AMR·AGV
+P-614	세이프틱스	KR	PC10 협동로봇
+P-615	씨메스로보틱스 주식회사	KR	PC09 피스 피킹·로봇팔 키팅
+P-616	아미쿠스 (AMICUS)	KR	PC10 협동로봇
+P-617	암바플렉스 코리아	KR	PC14 컨베이어·트레이 핸들링·버퍼
+P-618	(주)에이치알티로보틱스	KR	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-619	(주)원익로보틱스	KR	PC10 협동로봇
+P-620	위드로봇(주)	KR	PC10 협동로봇
+P-621	(주)제이이엔지	KR	PC02 산업용 AMR·AGV
+P-622	케이씨인더스트리얼	KR	PC02 산업용 AMR·AGV
+P-623	클레로보틱스	KR	PC10 협동로봇
+P-624	주식회사타보스	KR	PC09 피스 피킹·로봇팔 키팅
+P-625	트로악스세이프티시스템즈 주식회사	KR	PC20 물류·병원 자동화 SI·컨설팅
+P-626	주식회사 트윔	KR	PC10 협동로봇
+P-627	(주)티로보틱스	KR	PC10 협동로봇
+P-628	주식회사 티엑스알로보틱스	KR	PC02 산업용 AMR·AGV
+P-629	(주)푸른로보틱스	KR	PC10 협동로봇
+P-630	주식회사 프리모 로보틱스(PREMO ROBOTICS Inc.)	KR	PC02 산업용 AMR·AGV
+P-631	(주)피아이	KR	PC10 협동로봇
+P-632	한국야스카와전기(주)	KR	PC10 협동로봇
+P-633	한국화낙주식회사	KR	PC10 협동로봇
+P-634	DEGSON TECHNOLOGY CO.,LTD.	CN	PC10 협동로봇
+P-635	Geekplus	CN	PC02 산업용 AMR·AGV / PC28 토트·랙 이송 로봇(ACR·GTP)
+P-636	Hangzhou Hikrobot Intelligent Technology Co., Ltd.	CN	PC02 산업용 AMR·AGV
+P-637	JAKA ROBOTICS CO.LTD	CN	PC10 협동로봇
+P-638	Mech-Mind Robotics Technologies Ltd.	CN	PC09 피스 피킹·로봇팔 키팅
+P-639	Multiway Robotics Korea Co., Ltd.	KR	PC02 산업용 AMR·AGV
+P-640	Standard Robots Co.,Ltd	CN	PC02 산업용 AMR·AGV
+P-641	Suzhou Jodell Robotics Co., Ltd.	CN	PC09 피스 피킹·로봇팔 키팅
+P-642	VisionNav Robotics (Shenzhen) Co., Ltd.	CN	PC02 산업용 AMR·AGV
+P-643	Winroller	CN	PC14 컨베이어·트레이 핸들링·버퍼
+P-644	ZHEJIANG MAIRUI ROBOT CO.,LTD	CN	PC10 협동로봇
+P-645	쓰리디시스템즈코리아	KR	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-646	주식회사 스피드플로어	KR	PC03 AMR 상부 모듈·인계 장치
+P-647	오우만오토메이션코리아	KR	PC02 산업용 AMR·AGV
+P-648	Nord Modules	DK	PC03 AMR 상부 모듈·인계 장치
+P-649	Enabled Robotics	DK	PC03 AMR 상부 모듈·인계 장치
+P-650	item	DE	PC15 트레이·토트·수납 가구·패스박스 / PC16 WMS·재고관리
+P-651	Palomat		PC03 AMR 상부 모듈·인계 장치
+P-652	Hyperion		PC03 AMR 상부 모듈·인계 장치
+P-653	Link Devices		PC03 AMR 상부 모듈·인계 장치
+P-654	cts		PC03 AMR 상부 모듈·인계 장치 / PC14 컨베이어·트레이 핸들링·버퍼
+P-655	Mossman Tebbs	GB	PC15 트레이·토트·수납 가구·패스박스
+P-656	NovaticLab		PC03 AMR 상부 모듈·인계 장치
+P-657	EsyPro		PC15 트레이·토트·수납 가구·패스박스
+P-658	MTS		PC03 AMR 상부 모듈·인계 장치
+P-659	Noll	DE	PC03 AMR 상부 모듈·인계 장치
+P-660	OliRobot		PC03 AMR 상부 모듈·인계 장치
+P-661	TruPhysics	DE	PC03 AMR 상부 모듈·인계 장치
+P-662	IDEC	JP	PC03 AMR 상부 모듈·인계 장치
+P-663	KK-tech		PC03 AMR 상부 모듈·인계 장치
+P-664	Autotec		PC03 AMR 상부 모듈·인계 장치
+P-665	Melton Machine	US	PC03 AMR 상부 모듈·인계 장치
+P-666	Robotic Innovation		PC03 AMR 상부 모듈·인계 장치
+P-667	SOCO		PC03 AMR 상부 모듈·인계 장치
+P-668	Automated Motion		PC03 AMR 상부 모듈·인계 장치
+P-669	NONEAD		PC03 AMR 상부 모듈·인계 장치
+P-670	Element Innovation		PC03 AMR 상부 모듈·인계 장치
+P-671	Black Controls Company	US	PC03 AMR 상부 모듈·인계 장치
+P-672	Omni		PC03 AMR 상부 모듈·인계 장치
+P-673	Fine Robot Modules		PC03 AMR 상부 모듈·인계 장치
+P-674	Astech Projects	GB	PC09 피스 피킹·로봇팔 키팅
+P-675	Gibas		PC03 AMR 상부 모듈·인계 장치
+P-676	Ai Automation		PC04 자동문·출입·승강기 연동
+P-677	RoboConnect		PC04 자동문·출입·승강기 연동
+P-678	DYNAMOTION		PC25 RTLS·호출·알림
+P-679	Sorion		PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-680	Meili Robots	DK	PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-681	InOrbit	US	PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-682	Konica Minolta	JP	PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-683	Locixx		PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-684	Intelligent Systems		PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-685	Flexware		PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-686	SVT		PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-687	Trio Mobil	TR	PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-688	Alfa Test		PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-689	현대엘리베이터	KR	PC04 자동문·출입·승강기 연동
+P-690	SK텔레콤	KR	PC01 배송 로봇(서비스형)
+P-691	네이버	KR	PC26 인접 사례 사업자 / PC18 의원 EMR·병원 운영 SaaS
+P-692	에어키	KR	PC25 RTLS·호출·알림
+P-693	ジーコム(G-COM)	JP	PC25 RTLS·호출·알림
+P-694	パシフィック湘南	JP	PC25 RTLS·호출·알림
+P-695	エクセルエンジニアリング	JP	PC25 RTLS·호출·알림
+P-696	平和テクノシステム	JP	PC25 RTLS·호출·알림
+P-697	名電通	JP	PC25 RTLS·호출·알림
+P-698	テクノスジャパン	JP	PC25 RTLS·호출·알림
+P-699	ヤマダデンキ 법인사업부	JP	PC25 RTLS·호출·알림
+P-700	CARECOM(ケアコム)	JP	PC25 RTLS·호출·알림
+P-701	DB손해보험	KR	PC23 렌탈·리스·보험
+P-702	현대해상	KR	PC23 렌탈·리스·보험
+P-703	SK인텔릭스	KR	PC23 렌탈·리스·보험
+P-704	코웨이	KR	PC23 렌탈·리스·보험
+P-705	쿠쿠홈시스	KR	PC23 렌탈·리스·보험
+P-706	윌로그	KR	PC23 렌탈·리스·보험 / PC25 RTLS·호출·알림
+P-707	니어솔루션	KR	PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-708	딥파인	KR	PC12 PTL·전자라벨·피킹 지원
+P-709	코그넥스 코리아	KR	PC13 식별
+P-710	쿠팡	KR	PC26 인접 사례 사업자 / PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-711	CJ대한통운	KR	PC26 인접 사례 사업자 / PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-712	위밋모빌리티	KR	PC26 인접 사례 사업자
+P-713	고박스	KR	PC26 인접 사례 사업자
+P-714	XYZ로보틱스코리아	KR	PC09 피스 피킹·로봇팔 키팅
+P-715	Xometry	US	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-716	Protolabs	US	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-717	Hubs(Protolabs Network)	NL	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-718	3D로봇(크몽 판매자)	KR	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-719	Wikifactory	GB	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-720	Geomiq	GB	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-721	Stratasys	US	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-722	Weerg	IT	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-723	MFG	US	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-724	Shapeways	US	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-725	Proto&Go	ES	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-726	모노스케일	KR	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-727	마포 3D-FAB(3D프린팅혁신성장센터)	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-728	쓰리디프린팅연구조합	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-729	정보통신산업진흥원(NIPA)	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-730	창업진흥원	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-731	메이크올(makeall)	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-732	한국디자인진흥원	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-733	MHI	US	PC24 공공·지원·인증 기관, 협회, 표준
+P-734	Messe Düsseldorf GmbH	DE	PC24 공공·지원·인증 기관, 협회, 표준
+P-735	Messe München GmbH	DE	PC24 공공·지원·인증 기관, 협회, 표준
+P-736	EUROEXPO	DE	PC24 공공·지원·인증 기관, 협회, 표준
+P-737	Messe Stuttgart	DE	PC24 공공·지원·인증 기관, 협회, 표준
+P-738	国药励展展览有限责任公司(Reed Sinopharm)	CN	PC24 공공·지원·인증 기관, 협회, 표준
+P-739	한국이앤엑스	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-740	한국의료기기협동조합	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-741	한국의료기기산업협회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-742	코엑스(COEX)	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-743	(주)케이와이엑스포(KY EXPOSITION)	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-744	경연전람	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-745	한국통합물류협회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-746	대한병원협회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-747	메쎄이상	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-748	한국AI·로봇산업협회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-749	제어·로봇·시스템학회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-750	퀄컴코리아	KR	PC26 인접 사례 사업자
+P-751	DN솔루션즈	KR	PC26 인접 사례 사업자
+P-752	브릴스	KR	PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-753	엔비디아	US	PC26 인접 사례 사업자
+P-754	에이로봇	KR	PC10 협동로봇
+P-755	현대자동차	KR	PC26 인접 사례 사업자 / PC01 배송 로봇(서비스형)
+P-756	Booster Robotics(부스터로보틱스)	CN	PC10 협동로봇
+P-757	Pasini(파시니)	CN	PC10 협동로봇
+P-758	Unitree(유니트리)	CN	PC10 협동로봇
+P-759	이지케어텍	KR	PC18 의원 EMR·병원 운영 SaaS
+P-760	레몬헬스케어	KR	PC18 의원 EMR·병원 운영 SaaS
+P-761	휴로틱스	KR	PC26 인접 사례 사업자
+P-762	뷰웍스	KR	PC26 인접 사례 사업자
+P-763	한국로슈진단	KR	PC18 의원 EMR·병원 운영 SaaS
+P-764	주식회사 테크타카	KR	PC26 인접 사례 사업자 / PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-765	주식회사 파인허브로지스	KR	PC26 인접 사례 사업자
+P-766	주식회사 콜로세움코퍼레이션	KR	PC26 인접 사례 사업자 / PC20 물류·병원 자동화 SI·컨설팅
+P-767	주식회사 파스토로보틱스	KR	PC02 산업용 AMR·AGV
+P-768	주식회사 시스윈로보틱스	KR	PC02 산업용 AMR·AGV
+P-769	(주)동은전지	KR	PC26 인접 사례 사업자
+P-770	타타대우모빌리티 주식회사	KR	PC26 인접 사례 사업자
+P-771	다이렉티드코리아 유한책임회사	KR	PC26 인접 사례 사업자
+P-772	(주)비지피웍스	KR	PC16 WMS·재고관리
+P-773	이카운트	KR	PC16 WMS·재고관리
+P-774	(주)셀메이트	KR	PC16 WMS·재고관리
+P-775	스페이스리버	KR	PC16 WMS·재고관리
+P-776	팀프레시	KR	PC26 인접 사례 사업자 / PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-777	주식회사 팀플랫(TeamPlat Inc)	KR	PC16 WMS·재고관리
+P-778	PRIO(프리오)	KR	PC16 WMS·재고관리
+P-779	Partners In Health	US	PC26 인접 사례 사업자
+P-780	Medline Industries	US	PC19 병원 물류 SPD·구매대행·의료 유통
+P-781	메디세이프코리아	KR	PC16 WMS·재고관리
+P-782	MedRestock	US	PC16 WMS·재고관리
+P-783	MedSupply		PC16 WMS·재고관리
+P-784	E-MedicalManager		PC16 WMS·재고관리
+P-785	Pabau	GB	PC18 의원 EMR·병원 운영 SaaS
+P-786	Medesk	GB	PC18 의원 EMR·병원 운영 SaaS
+P-787	Sortly	US	PC16 WMS·재고관리
+P-788	Zoho Inventory	IN	PC16 WMS·재고관리
+P-789	inFlow Inventory	CA	PC16 WMS·재고관리
+P-790	Fishbowl Inventory	US	PC16 WMS·재고관리
+P-791	Cin7	NZ	PC16 WMS·재고관리
+P-792	STAR LINE INFORMATION TECHNOLOGY ESTABLISHMENT		PC16 WMS·재고관리
+P-793	励齿医疗	CN	PC19 병원 물류 SPD·구매대행·의료 유통
+P-794	睿美云(纽睿科技)	CN	PC18 의원 EMR·병원 운영 SaaS
+P-795	Hy-Tek Intralogistics	US	PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-796	Softeon	US	PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-797	enVista	US	PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-798	XYZ로보틱스		PC09 피스 피킹·로봇팔 키팅
+P-799	토르드라이브	KR	PC02 산업용 AMR·AGV
+P-800	SGシステム	JP	PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-801	シーネット	JP	PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-802	エイシン	JP	PC26 인접 사례 사업자
+P-803	YEデジタル	JP	PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-804	カインズ	JP	PC26 인접 사례 사업자
+P-805	ブライセン	JP	PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-806	Open Robotics	US	PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-807	MHP	DE	PC20 물류·병원 자동화 SI·컨설팅
+P-808	SYNAOS	DE	PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-809	KINEXON	DE	PC17 WCS·WES·플릿 관리·연동 미들웨어 / PC25 RTLS·호출·알림
+P-810	MotionMiners	DE	PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-811	OTTO Motors	CA	PC02 산업용 AMR·AGV
+P-812	Idealworks	DE	PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-813	NAiSE	DE	PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-814	3Laws	US	PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-815	Made4net	US	PC16 WMS·재고관리
+P-816	SKU Nexus	US	PC16 WMS·재고관리
+P-817	ロジザード	JP	PC16 WMS·재고관리
+P-818	クラウドトーマス	JP	PC16 WMS·재고관리
+P-819	SLIMS	JP	PC16 WMS·재고관리
+P-820	W3 mimosa	JP	PC16 WMS·재고관리
+P-821	Air Logi	JP	PC16 WMS·재고관리
+P-822	AnyLogi	JP	PC16 WMS·재고관리
+P-823	mylogi	JP	PC16 WMS·재고관리
+P-824	logiec	JP	PC16 WMS·재고관리
+P-825	GoQSystem	JP	PC16 WMS·재고관리
+P-826	ShipHub	JP	PC16 WMS·재고관리
+P-827	タナヨミ	JP	PC16 WMS·재고관리
+P-828	ONEsLOGI	JP	PC16 WMS·재고관리
+P-829	(재)경남로봇랜드재단	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-830	(주)아세테크	KR	PC20 물류·병원 자동화 SI·컨설팅
+P-831	GC메디아이(구 유비케어)	KR	PC18 의원 EMR·병원 운영 SaaS / PC06 약국·조제 자동화
+P-832	이지스헬스케어	KR	PC18 의원 EMR·병원 운영 SaaS
+P-833	포인트닉스	KR	PC18 의원 EMR·병원 운영 SaaS
+P-834	비트컴퓨터	KR	PC18 의원 EMR·병원 운영 SaaS
+P-835	전능아이티	KR	PC18 의원 EMR·병원 운영 SaaS
+P-836	위버케어(구 메디블록)	KR	PC18 의원 EMR·병원 운영 SaaS
+P-837	TNH	KR	PC18 의원 EMR·병원 운영 SaaS
+P-838	세나클(세나클소프트)	KR	PC18 의원 EMR·병원 운영 SaaS
+P-839	네오소프트뱅크	KR	PC18 의원 EMR·병원 운영 SaaS
+P-840	씨젠의료재단	KR	PC18 의원 EMR·병원 운영 SaaS
+P-841	에이치디정션	KR	PC18 의원 EMR·병원 운영 SaaS
+P-842	다솜메디케어	KR	PC18 의원 EMR·병원 운영 SaaS
+P-843	헥톤프로젝트	KR	PC18 의원 EMR·병원 운영 SaaS
+P-844	셀바스AI	KR	PC18 의원 EMR·병원 운영 SaaS
+P-845	퍼즐에이아이	KR	PC18 의원 EMR·병원 운영 SaaS
+P-846	금융위원회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-847	ModMed	US	PC18 의원 EMR·병원 운영 SaaS
+P-848	한국한의학연구원	KR	PC22 대학·연구소
+P-849	한의맥	KR	PC18 의원 EMR·병원 운영 SaaS
+P-850	동의보감(한의차트)	KR	PC18 의원 EMR·병원 운영 SaaS
+P-851	한의사랑	KR	PC18 의원 EMR·병원 운영 SaaS
+P-852	ok원클릭차트(Okchart)	KR	PC18 의원 EMR·병원 운영 SaaS
+P-853	한의차트	KR	PC18 의원 EMR·병원 운영 SaaS
+P-854	한방친구	KR	PC18 의원 EMR·병원 운영 SaaS
+P-855	Open Source Robotics Foundation(OSRF)·Open Robotics	US	PC24 공공·지원·인증 기관, 협회, 표준
+P-856	Open Source Robotics Alliance(OSRA)	US	PC24 공공·지원·인증 기관, 협회, 표준
+P-857	Intrinsic	US	PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-858	Clearpath Robotics	CA	PC02 산업용 AMR·AGV
+P-859	Gaussian Robotics	CN	PC26 인접 사례 사업자
+P-860	A*STAR Institute for Infocomm Research(I2R)	SG	PC22 대학·연구소
+P-861	LionsBot	SG	PC26 인접 사례 사업자
+P-862	QuikSync(quikbot)		PC04 자동문·출입·승강기 연동
+P-863	Senserbot		PC01 배송 로봇(서비스형)
+P-864	temi		PC01 배송 로봇(서비스형)
+P-865	Kabam Robotics	SG	PC01 배송 로봇(서비스형)
+P-866	Ekumen	AR	PC20 물류·병원 자동화 SI·컨설팅
+P-867	Robotis	KR	PC22 대학·연구소
+P-868	Ubiquity Robotics	US	PC22 대학·연구소
+P-869	Plynth		PC04 자동문·출입·승강기 연동
+P-870	MEGAZO Technologies	SG	PC04 자동문·출입·승강기 연동
+P-871	C-kell Technology		PC13 식별
+P-872	VDA(독일자동차산업협회)	DE	PC24 공공·지원·인증 기관, 협회, 표준
+P-873	VDMA 물류·인트라로지스틱스 협회	DE	PC24 공공·지원·인증 기관, 협회, 표준
+P-874	KIT 물류·자재취급연구소(IFL)	DE	PC22 대학·연구소
+P-875	BMW Group	DE	PC26 인접 사례 사업자
+P-876	Schaeffler	DE	PC26 인접 사례 사업자
+P-877	BlueBotics	CH	PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-878	A3(Association for Advancing Automation)	US	PC24 공공·지원·인증 기관, 협회, 표준
+P-879	FedEx	US	PC26 인접 사례 사업자
+P-880	Vecna Robotics	US	PC02 산업용 AMR·AGV
+P-881	Changi General Hospital CHART	SG	PC24 공공·지원·인증 기관, 협회, 표준
+P-882	싱가포르 보건부(MOH)	SG	PC24 공공·지원·인증 기관, 협회, 표준
+P-883	IHiS(현 Synapxe)	SG	PC24 공공·지원·인증 기관, 협회, 표준
+P-884	HOPE Technik	SG	PC20 물류·병원 자동화 SI·컨설팅
+P-885	AutoveX Pte Ltd	SG	PC20 물류·병원 자동화 SI·컨설팅
+P-886	싱가포르 국가로봇프로그램(NRP)	SG	PC24 공공·지원·인증 기관, 협회, 표준
+P-887	싱가포르표준위원회(Singapore Standards Council)·Enterprise Singapore	SG	PC24 공공·지원·인증 기관, 협회, 표준
+P-888	A*STAR ARTC	SG	PC22 대학·연구소
+P-889	싱가포르 건설청(BCA)	SG	PC24 공공·지원·인증 기관, 협회, 표준
+P-890	Black Sesame Technologies	CN	PC26 인접 사례 사업자
+P-891	Delta Electronics	TW	PC26 인접 사례 사업자
+P-892	SIMPPLE	SG	PC26 인접 사례 사업자
+P-893	SGInnovate	SG	PC24 공공·지원·인증 기관, 협회, 표준
+P-894	RRI(로봇혁명·산업IoT 이니셔티브 협의회)	JP	PC24 공공·지원·인증 기관, 협회, 표준
+P-895	경제산업성(METI)	JP	PC24 공공·지원·인증 기관, 협회, 표준
+P-896	로봇프렌들리시설추진기구(RFA)	JP	PC24 공공·지원·인증 기관, 협회, 표준
+P-897	일본로봇공업회(JARA)	JP	PC24 공공·지원·인증 기관, 협회, 표준
+P-898	Octa Robotics	JP	PC04 자동문·출입·승강기 연동
+P-899	히타치빌딩시스템	JP	PC04 자동문·출입·승강기 연동
+P-900	도시바엘리베이터	JP	PC04 자동문·출입·승강기 연동
+P-901	미쓰비시전기빌딩솔루션즈(미쓰비시전기)	JP	PC04 자동문·출입·승강기 연동
+P-902	후지텍	JP	PC04 자동문·출입·승강기 연동
+P-903	일본오티스	JP	PC04 자동문·출입·승강기 연동
+P-904	나브코도어(나브테스코)	JP	PC04 자동문·출입·승강기 연동
+P-905	데라오카오토도어시스템	JP	PC04 자동문·출입·승강기 연동
+P-906	구마히라	JP	PC04 자동문·출입·승강기 연동
+P-907	세콤	JP	PC04 자동문·출입·승강기 연동
+P-908	ALSOK(종합경비보장)	JP	PC04 자동문·출입·승강기 연동
+P-909	다이와라이프넥스트	JP	PC26 인접 사례 사업자
+P-910	JQA(일본품질보증기구)	JP	PC24 공공·지원·인증 기관, 협회, 표준
+P-911	다이도대학	JP	PC22 대학·연구소
+P-912	산업기술종합연구소(AIST)	JP	PC22 대학·연구소
+P-913	JR동일본	JP	PC26 인접 사례 사업자
+P-914	Preferred Networks	JP	PC26 인접 사례 사업자
+P-915	선전 둬아오 스마트카드 시스템(深圳多奥)	CN	PC04 자동문·출입·승강기 연동
+P-916	한국승강기공업협동조합	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-917	산업통상자원부	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-918	한국전자통신연구원(ETRI)	KR	PC22 대학·연구소
+P-919	한국정보통신기술협회(TTA)	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-920	ITU-T SG20		PC24 공공·지원·인증 기관, 협회, 표준
+P-921	스마트도시협회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-922	연세대학교	KR	PC22 대학·연구소
+P-923	건축공간연구원	KR	PC22 대학·연구소
+P-924	OPC Foundation	US	PC24 공공·지원·인증 기관, 협회, 표준
+P-925	Allied Automation	US	PC20 물류·병원 자동화 SI·컨설팅
+P-926	Amway	US	PC26 인접 사례 사업자
+P-927	Seegrid	US	PC02 산업용 AMR·AGV
+P-928	개인정보보호위원회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-929	한국인터넷진흥원(KISA)	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-930	한국소비자원	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-931	나르왈(Narwal)	CN	PC26 인접 사례 사업자
+P-932	드리미(Dreame)	CN	PC26 인접 사례 사업자
+P-933	에코백스(Ecovacs)	CN	PC26 인접 사례 사업자
+P-934	삼성전자	KR	PC26 인접 사례 사업자
+P-935	Cynerio		PC24 공공·지원·인증 기관, 협회, 표준 / PC26 인접 사례 사업자
+P-936	미국 CISA	US	PC24 공공·지원·인증 기관, 협회, 표준
+P-937	HMS Networks(Ixxat)	SE	PC24 공공·지원·인증 기관, 협회, 표준
+P-938	ABB	CH	PC26 인접 사례 사업자 / PC10 협동로봇
+P-939	Rockwell Automation	US	PC20 물류·병원 자동화 SI·컨설팅 / PC02 산업용 AMR·AGV
+P-940	한국보건의료정보원	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-941	방송미디어통신위원회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-942	기후에너지환경부	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-943	한국환경공단	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-944	서울특별시 강남구청 환경과	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-945	대한중소병원협회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-946	일본 환경성(環境省)	JP	PC24 공공·지원·인증 기관, 협회, 표준
+P-947	일본 후생노동성(厚生労働省)	JP	PC24 공공·지원·인증 기관, 협회, 표준
+P-948	세타가야구 청소·리사이클추진과(世田谷区)	JP	PC24 공공·지원·인증 기관, 협회, 표준
+P-949	미국 CDC	US	PC24 공공·지원·인증 기관, 협회, 표준
+P-950	스테리케어	KR	PC26 인접 사례 사업자
+P-951	효성티앤씨	KR	PC26 인접 사례 사업자
+P-952	포티투닷	KR	PC26 인접 사례 사업자
+P-953	오토노머스에이투지	KR	PC26 인접 사례 사업자
+P-954	라이드플럭스	KR	PC26 인접 사례 사업자
+P-955	과학기술정보통신부·대한상공회의소(ICT 규제샌드박스 심의위원회)	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-956	연세대 용인세브란스병원 디지털의료산업센터	KR	PC22 대학·연구소
+P-957	한국보건산업진흥원	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-958	Medical University of Lodz	PL	PC22 대학·연구소
+P-959	Scuola Superiore Sant’Anna BioRobotics Institute	IT	PC22 대학·연구소
+P-960	Robotnik Automation	ES	PC02 산업용 AMR·AGV
+P-961	B. Braun	DE	PC26 인접 사례 사업자
+P-962	Oxy’Pharm	FR	PC26 인접 사례 사업자
+P-963	법무법인 율촌	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-964	AFNOR	FR	PC24 공공·지원·인증 기관, 협회, 표준
+P-965	CEN (유럽표준화위원회)	EU	PC24 공공·지원·인증 기관, 협회, 표준
+P-966	iTeh Standards	SI	PC24 공공·지원·인증 기관, 협회, 표준
+P-967	Institute for Standardization of Serbia (ISS)	RS	PC24 공공·지원·인증 기관, 협회, 표준
+P-968	Association for Advancing Automation (A3)	US	PC24 공공·지원·인증 기관, 협회, 표준
+P-969	ANSI (미국국가표준협회)	US	PC24 공공·지원·인증 기관, 협회, 표준
+P-970	한국산업기술시험원(KTL) 로봇시험인증센터	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-971	DNV	NO	PC24 공공·지원·인증 기관, 협회, 표준
+P-972	Kiwa Korea	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-973	전기안전환경연구소(JET)	JP	PC24 공공·지원·인증 기관, 협회, 표준
+P-974	일본품질보증기구(JQA)	JP	PC24 공공·지원·인증 기관, 협회, 표준
+P-975	고용노동부	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-976	한국산업안전보건공단(KOSHA)	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-977	국토교통부	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-978	한국건설기술연구원	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-979	소방청	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-980	한국소방안전원	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-981	한국로봇융합연구원(KIRO)	KR	PC22 대학·연구소
+P-982	소상공인시장진흥공단	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-983	중소기업기술정보진흥원(TIPA) 스마트제조혁신추진단	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-984	神奈川県(가나가와현)	JP	PC24 공공·지원·인증 기관, 협회, 표준
+P-985	ANYbotics	CH	PC26 인접 사례 사업자
+P-986	カンタム・ウシカタ株式会社	JP	PC20 물류·병원 자동화 SI·컨설팅
+P-987	공공데이터포털(행정안전부·한국지능정보사회진흥원)	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-988	국가데이터처(KOSIS 국가통계포털)	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-989	국세청	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-990	최저임금위원회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-991	대한간호조무사협회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-992	널스게이트	KR	PC26 인접 사례 사업자
+P-993	대한피부과학회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-994	보험연구원(KIRI)	KR	PC22 대학·연구소
+P-995	KDI 경제교육·정보센터	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-996	한국고용정보원(고용24)	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-997	알바몬(웍스피어)	KR	PC26 인접 사례 사업자
+P-998	사람인	KR	PC26 인접 사례 사업자
+P-999	로톡	KR	PC26 인접 사례 사업자
+P-1000	조선대학교 의과대학 예방의학교실	KR	PC22 대학·연구소
+P-1001	프론트데스크	KR	PC26 인접 사례 사업자
+P-1002	坪井建築設計事務所	JP	PC26 인접 사례 사업자
+P-1003	American Med Spa Association(AmSpa)	US	PC24 공공·지원·인증 기관, 협회, 표준
+P-1004	Simour Design	US	PC26 인접 사례 사업자
+P-1005	Zenoti	US	PC18 의원 EMR·병원 운영 SaaS
+P-1006	OptiMantra	US	PC18 의원 EMR·병원 운영 SaaS
+P-1007	Boulevard	US	PC18 의원 EMR·병원 운영 SaaS
+P-1008	Vagaro	US	PC18 의원 EMR·병원 운영 SaaS
+P-1009	ShapeScale	US	PC26 인접 사례 사업자
+P-1010	ウィーメックス株式会社(旧PHC株式会社)	JP	PC18 의원 EMR·병원 운영 SaaS
+P-1011	株式会社G.C FACTORY	JP	PC20 물류·병원 자동화 SI·컨설팅
+P-1012	Brigham and Women's Hospital 피부과 / Northeastern University 연구진	US	PC22 대학·연구소
+P-1013	Penn State(인간공학 연구진)	US	PC22 대학·연구소
+P-1014	Port Said University 간호대학 연구진	EG	PC22 대학·연구소
+P-1015	필립스(필립스코리아)	NL	PC26 인접 사례 사업자
+P-1016	NTTドコモ	JP	PC20 물류·병원 자동화 SI·컨설팅
+P-1017	쿠키뉴스	KR	PC26 인접 사례 사업자
+P-1018	メディアス(Medyus2)	JP	PC16 WMS·재고관리
+P-1019	スパイラル(Joypla)	JP	PC16 WMS·재고관리
+P-1020	サン・システム(Medical Stream Next)	JP	PC16 WMS·재고관리
+P-1021	東亜システム	JP	PC16 WMS·재고관리
+P-1022	メハーゲングループ(SAVE-HP)	JP	PC16 WMS·재고관리
+P-1023	덴트웹(DentWeb)	KR	PC18 의원 EMR·병원 운영 SaaS
+P-1024	한의맥·동의보감·OK차트(한의원 전산프로그램)	KR	PC18 의원 EMR·병원 운영 SaaS
+P-1025	블루엠텍(블루팜코리아)	KR	PC19 병원 물류 SPD·구매대행·의료 유통
+P-1026	메디레이(MEDILEI)	KR	PC19 병원 물류 SPD·구매대행·의료 유통
+P-1027	一創(issoh)	JP	PC20 물류·병원 자동화 SI·컨설팅
+P-1028	みずほ情報総研	JP	PC20 물류·병원 자동화 SI·컨설팅
+P-1029	국민건강보험공단 건강보험연구원	KR	PC22 대학·연구소
+P-1030	金沢大学·松山大学·一橋大学(阪口博政 외)	JP	PC22 대학·연구소
+P-1031	대한상공회의소 유통물류진흥원(GS1 Korea)	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-1032	HIBCC(Health Industry Business Communications Council)	US	PC24 공공·지원·인증 기관, 협회, 표준
+P-1033	ICCBBA	US	PC24 공공·지원·인증 기관, 협회, 표준
+P-1034	대한의사협회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-1035	성남시의사회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-1036	대한내과의사회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-1037	日本医療製品物流管理協議会(日本SPD協議会)	JP	PC24 공공·지원·인증 기관, 협회, 표준
+P-1038	ASPIC(日本クラウド産業協会)	JP	PC24 공공·지원·인증 기관, 협회, 표준
+P-1039	American Association of Bovine Practitioners(AABP)	US	PC24 공공·지원·인증 기관, 협회, 표준
+P-1040	PMDA(医薬品医療機器総合機構)	JP	PC24 공공·지원·인증 기관, 협회, 표준
+P-1041	국민건강보험공단 일산병원	KR	PC26 인접 사례 사업자
+P-1042	JA 도리데협동종합병원(取手協同総合病院)	JP	PC26 인접 사례 사업자
+P-1043	야마나시 적십자병원(山梨赤十字病院)	JP	PC26 인접 사례 사업자
+P-1044	요코하마시립대학 부속 시민종합의료센터	JP	PC26 인접 사례 사업자
+P-1045	Dairy Doctors Veterinary Services	US	PC26 인접 사례 사업자
+P-1046	고려대학교 안산병원	KR	PC26 인접 사례 사업자
+P-1047	국립중앙의료원	KR	PC26 인접 사례 사업자
+P-1048	중앙대학교병원	KR	PC26 인접 사례 사업자
+P-1049	大森赤十字病院	JP	PC26 인접 사례 사업자
+P-1050	서울아산병원	KR	PC26 인접 사례 사업자
+P-1051	삼성서울병원	KR	PC26 인접 사례 사업자
+P-1052	한국병원약사회 표준화위원회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-1053	보스톤사이언티픽코리아	KR	PC19 병원 물류 SPD·구매대행·의료 유통
+P-1054	쿡메디칼코리아	KR	PC19 병원 물류 SPD·구매대행·의료 유통
+P-1055	건국대학교병원	KR	PC26 인접 사례 사업자
+P-1056	국민건강보험 일산병원	KR	PC26 인접 사례 사업자
+P-1057	Mercy(Mercy Hospital Jefferson)	US	PC26 인접 사례 사업자
+P-1058	UNC Hospitals	US	PC26 인접 사례 사업자
+P-1059	UCSF Health(Mission Bay)	US	PC26 인접 사례 사업자
+P-1060	MultiCare Health System	US	PC26 인접 사례 사업자
+P-1061	Trinity Health(MacNeal Hospital, Oakland Hospital)	US	PC26 인접 사례 사업자
+P-1062	Baptist Health(잭슨빌)	US	PC26 인접 사례 사업자
+P-1063	Duke Health	US	PC26 인접 사례 사업자
+P-1064	ChristianaCare	US	PC26 인접 사례 사업자
+P-1065	Washington State Nurses Association	US	PC24 공공·지원·인증 기관, 협회, 표준
+P-1066	Ramboll	DK	PC20 물류·병원 자동화 SI·컨설팅
+P-1067	Klinikum Bremen-Mitte	DE	PC26 인접 사례 사업자
+P-1068	광혜당약국	KR	PC26 인접 사례 사업자
+P-1069	울산 중구약사회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-1070	약사의미래를준비하는모임(약준모)	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-1071	경기도약사회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-1072	ユヤマ(湯山製作所)	JP	PC06 약국·조제 자동화
+P-1073	メディリンク(アリス薬局)	JP	PC26 인접 사례 사업자
+P-1074	相模原市 産業支援・雇用対策課	JP	PC24 공공·지원·인증 기관, 협회, 표준
+P-1075	新生堂薬局	JP	PC26 인접 사례 사업자
+P-1076	矢野経済研究所	JP	PC20 물류·병원 자동화 SI·컨설팅
+P-1077	Treuhand Hannover	DE	PC20 물류·병원 자동화 SI·컨설팅
+P-1078	XYZ(엑스와이지) / 라운지엑스	KR	PC26 인접 사례 사업자
+P-1079	비트(b;eat) 로봇카페 운영사	KR	PC26 인접 사례 사업자
+P-1080	Cafe X	US	PC26 인접 사례 사업자
+P-1081	Zume	US	PC26 인접 사례 사업자
+P-1082	Creator	US	PC26 인접 사례 사업자
+P-1083	Sweetgreen(Spyce, Infinite Kitchen)	US	PC26 인접 사례 사업자
+P-1084	Brightloom(구 Eatsa)	US	PC26 인접 사례 사업자
+P-1085	Chowbotics(DoorDash)	US	PC26 인접 사례 사업자
+P-1086	Miso Robotics	US	PC26 인접 사례 사업자
+P-1087	Chef Robotics	US	PC09 피스 피킹·로봇팔 키팅
+P-1088	Aniai	US	PC26 인접 사례 사업자
+P-1089	Ocado Group	GB	PC11 소형 AS/RS·VLM
+P-1090	Pine Street Advisors(Ken Fenyo)	US	PC20 물류·병원 자동화 SI·컨설팅
+P-1091	Ahold Delhaize USA	US	PC26 인접 사례 사업자
+P-1092	The GIANT Company	US	PC26 인접 사례 사업자
+P-1093	Giant Food	US	PC26 인접 사례 사업자
+P-1094	Stop & Shop	US	PC26 인접 사례 사업자
+P-1095	Swisslog	CH	PC20 물류·병원 자동화 SI·컨설팅 / PC06 약국·조제 자동화
+P-1096	Peapod Digital Labs	US	PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-1097	MWPVL International(Marc Wulfraat)	CA	PC20 물류·병원 자동화 SI·컨설팅
+P-1098	Brick Meets Click(Bill Bishop)	US	PC20 물류·병원 자동화 SI·컨설팅
+P-1099	Instacart	US	PC26 인접 사례 사업자
+P-1100	DoorDash	US	PC26 인접 사례 사업자
+P-1101	쿠팡이츠	KR	PC26 인접 사례 사업자
+P-1102	롯데슈퍼	KR	PC26 인접 사례 사업자
+P-1103	이마트	KR	PC26 인접 사례 사업자
+P-1104	GS리테일	KR	PC26 인접 사례 사업자
+P-1105	홈플러스	KR	PC26 인접 사례 사업자
+P-1106	경기도경제과학진흥원	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-1107	충남대학교병원	KR	PC26 인접 사례 사업자
+P-1108	湘南鎌倉総合病院	JP	PC26 인접 사례 사업자
+P-1109	カンタム・ウシカタ	JP	PC20 물류·병원 자동화 SI·컨설팅
+P-1110	日本精工(NSK)	JP	PC02 산업용 AMR·AGV
+P-1111	농촌진흥청	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-1112	한국인공지능·소프트웨어산업협회(구 한국소프트웨어산업협회, KOSA)	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-1113	한국엔지니어링협회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-1114	충청남도 천안의료원	KR	PC26 인접 사례 사업자
+P-1115	파우스	KR	PC05 물품·약품 캐비닛
+P-1116	충청남도 서산의료원	KR	PC26 인접 사례 사업자
+P-1117	(사)전국지방의료원연합회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-1118	메디노바	KR	PC05 물품·약품 캐비닛
+P-1119	上海交通大学医学院附属瑞金医院(루이진병원)	CN	PC26 인접 사례 사업자
+P-1120	上海东松医疗科技股份有限公司	CN	PC20 물류·병원 자동화 SI·컨설팅
+P-1121	REUZEit Inc.	US	PC19 병원 물류 SPD·구매대행·의료 유통
+P-1122	DOTmed		PC19 병원 물류 SPD·구매대행·의료 유통
+P-1123	Surplus Record / Fram Fram LLC		PC19 병원 물류 SPD·구매대행·의료 유통
+P-1124	CareFusion Solutions(BD Pyxis)	US	PC05 물품·약품 캐비닛
+P-1125	MedIndexer		PC26 인접 사례 사업자
+P-1126	KORONA POS		PC26 인접 사례 사업자
+P-1127	Minew		PC12 PTL·전자라벨·피킹 지원
+P-1128	MD Buyline		PC20 물류·병원 자동화 SI·컨설팅
+P-1129	Advanced Ultrasound Solutions		PC26 인접 사례 사업자
+P-1130	Mordor Intelligence / GII 코리아		PC26 인접 사례 사업자
+P-1131	Avidbots(Avidbots Korea)	CA	PC26 인접 사례 사업자
+P-1132	National Yang Ming Chiao Tung University	TW	PC22 대학·연구소
+P-1133	Taipei Veterans General Hospital	TW	PC26 인접 사례 사업자
+P-1134	University of Arkansas(Manuel Rossetti)	US	PC22 대학·연구소
+P-1135	University of Virginia Health Sciences Center	US	PC26 인접 사례 사업자
+P-1136	厚生労働科学研究 ICT・ロボット コスト・効果 연구반(一橋大学 荒井 耕 대표, 金沢大学 阪口 博政 등)	JP	PC22 대학·연구소
+P-1137	京都大学医学部附属病院	JP	PC26 인접 사례 사업자
+P-1138	Universidad Nacional de Educación a Distancia(UNED)	ES	PC22 대학·연구소
+P-1139	Hospital Universitario Río Hortega(바야돌리드)	ES	PC26 인접 사례 사업자
+P-1140	Fraunhofer IMW	DE	PC22 대학·연구소
+P-1141	그르노블 대학병원(Hôpital Michallon)	FR	PC26 인접 사례 사업자
+P-1142	Hospital Sírio-Libanês	BR	PC26 인접 사례 사업자
+P-1143	연세대학교 보건행정학부·원주세브란스기독병원 연구진	KR	PC22 대학·연구소
+P-1144	复旦大学附属金山医院	CN	PC26 인접 사례 사업자
+P-1145	上海财瑞建设管理有限公司	CN	PC20 물류·병원 자동화 SI·컨설팅
+P-1146	Anhui Provincial Hospital	CN	PC26 인접 사례 사업자
+P-1147	仙台市立病院	JP	PC26 인접 사례 사업자
+P-1148	トリオシステムプランズ	JP	PC16 WMS·재고관리
+P-1149	Balgrist University Hospital(Uniklinik Balgrist)	CH	PC26 인접 사례 사업자
+P-1150	Indiana University Health	US	PC26 인접 사례 사업자
+P-1151	University of Padova / ARSS Veneto	IT	PC22 대학·연구소
+P-1152	DE-PACK	DE	PC15 트레이·토트·수납 가구·패스박스
+P-1153	Georg Utz AG (Utz Group)	CH	PC15 트레이·토트·수납 가구·패스박스
+P-1154	Electrodrive	AU	PC02 산업용 AMR·AGV
+P-1155	モノリス(Monolith)	JP	PC03 AMR 상부 모듈·인계 장치
+P-1156	ロボットバンク(Robot Bank)	JP	PC02 산업용 AMR·AGV
+P-1157	日本AIセンターホールディングス	JP	PC02 산업용 AMR·AGV
+P-1158	しあわせもの工房	JP	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-1159	シャープ(Sharp)	JP	PC02 산업용 AMR·AGV
+P-1160	トラスコ中山(TRUSCO Nakayama)	JP	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1161	EasyMile	FR	PC02 산업용 AMR·AGV
+P-1162	Technical University of Munich (TUM)	DE	PC22 대학·연구소
+P-1163	Fabrico		PC26 인접 사례 사업자
+P-1164	OST Ostschweizer Fachhochschule	CH	PC22 대학·연구소
+P-1165	Sengkang General Hospital	SG	PC26 인접 사례 사업자
+P-1166	Fraunhofer IPA	DE	PC22 대학·연구소
+P-1167	가우리기술	KR	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-1168	부경대학교 산학협력단	KR	PC22 대학·연구소
+P-1169	화신	KR	PC26 인접 사례 사업자
+P-1170	Waytek	US	PC27 풀필먼트 서비스·3PL·다크스토어 운영 / PC26 인접 사례 사업자
+P-1171	Walmart Apollo LLC	US	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1172	NextShift Robotics	US	PC28 토트·랙 이송 로봇(ACR·GTP)
+P-1173	Agility Robotics	US	PC10 협동로봇 / PC26 인접 사례 사업자
+P-1174	California HCAI (옛 OSHPD)	US	PC24 공공·지원·인증 기관, 협회, 표준
+P-1175	CRB Group	US	PC20 물류·병원 자동화 SI·컨설팅
+P-1176	kaiserkraft (KAISER+KRAFT)	DE	PC15 트레이·토트·수납 가구·패스박스
+P-1177	RS Components Korea	KR	PC15 트레이·토트·수납 가구·패스박스
+P-1178	BITO-Lagertechnik	DE	PC15 트레이·토트·수납 가구·패스박스
+P-1179	ORBIS Corporation	US	PC15 트레이·토트·수납 가구·패스박스
+P-1180	Schoeller Allibert	NL	PC15 트레이·토트·수납 가구·패스박스
+P-1181	Racklify		PC26 인접 사례 사업자
+P-1182	Boxic24	DE	PC15 트레이·토트·수납 가구·패스박스
+P-1183	FMC Technologies (AGV)	US	PC02 산업용 AMR·AGV
+P-1184	Prisma Health (Greenville Memorial Hospital)	US	PC26 인접 사례 사업자
+P-1185	Clemson University Department of Industrial Engineering	US	PC22 대학·연구소
+P-1186	ABB Robotics	CH	PC02 산업용 AMR·AGV / PC09 피스 피킹·로봇팔 키팅
+P-1187	Prime Therapeutics	US	PC26 인접 사례 사업자
+P-1188	Die Post (Swiss Post) Gesundheitslogistik	CH	PC19 병원 물류 SPD·구매대행·의료 유통
+P-1189	モレーンコーポレーション(Moraine Corporation)	JP	PC01 배송 로봇(서비스형) / PC19 병원 물류 SPD·구매대행·의료 유통
+P-1190	パナソニック(Panasonic)	JP	PC01 배송 로봇(서비스형)
+P-1191	양산부산대학교병원	KR	PC26 인접 사례 사업자
+P-1192	삼성SDS 첼로스퀘어	KR	PC27 풀필먼트 서비스·3PL·다크스토어 운영 / PC20 물류·병원 자동화 SI·컨설팅
+P-1193	AliMed	US	PC15 트레이·토트·수납 가구·패스박스 / PC19 병원 물류 SPD·구매대행·의료 유통
+P-1194	Quantum Storage Systems	US	PC15 트레이·토트·수납 가구·패스박스
+P-1195	Health Care Logistics	US	PC15 트레이·토트·수납 가구·패스박스
+P-1196	アイシン(Aisin)	JP	PC26 인접 사례 사업자
+P-1197	ヤンマーアグリ(Yanmar Agri)	JP	PC26 인접 사례 사업자
+P-1198	NEDO(新エネルギー・産業技術総合開発機構)	JP	PC24 공공·지원·인증 기관, 협회, 표준
+P-1199	パナソニック 生産エンジニアリング(Panasonic Production Engineering)	JP	PC01 배송 로봇(서비스형)
+P-1200	IDEC ファクトリーソリューションズ(IDEC Factory Solutions)	JP	PC20 물류·병원 자동화 SI·컨설팅
+P-1201	Konica Minolta Australia	AU	PC20 물류·병원 자동화 SI·컨설팅
+P-1202	Robotics Automation	AU	PC20 물류·병원 자동화 SI·컨설팅
+P-1203	Singapore University of Technology and Design(SUTD)	SG	PC22 대학·연구소
+P-1204	四恩システム(Shion System)	JP	PC02 산업용 AMR·AGV
+P-1205	椿本チエイン(Tsubakimoto Chain)	JP	PC03 AMR 상부 모듈·인계 장치 / PC14 컨베이어·트레이 핸들링·버퍼
+P-1206	SHARP	JP	PC02 산업용 AMR·AGV
+P-1207	NECネッツエスアイ(NEC Networks & System Integration)	JP	PC20 물류·병원 자동화 SI·컨설팅
+P-1208	신한은행 땡겨요	KR	PC26 인접 사례 사업자
+P-1209	ZMP	JP	PC01 배송 로봇(서비스형)
+P-1210	ローソン(Lawson)	JP	PC26 인접 사례 사업자
+P-1211	Lifelines(제조사명 미기재)		PC03 AMR 상부 모듈·인계 장치
+P-1212	CAEN RFID	IT	PC13 식별
+P-1213	Festool	DE	PC15 트레이·토트·수납 가구·패스박스
+P-1214	MYSPHERA	ES	PC25 RTLS·호출·알림
+P-1215	ODIN 컨소시엄 HOSBOT 연구진(공개 저장소 Università Campus Bio-Medico di Roma)	IT	PC22 대학·연구소
+P-1216	新正源(Xinzhengyuan) 医院物流机器人	CN	PC01 배송 로봇(서비스형)
+P-1217	Hai Robotics	CN	PC28 토트·랙 이송 로봇(ACR·GTP)
+P-1218	Savoye	FR	PC20 물류·병원 자동화 SI·컨설팅
+P-1219	Cisco-Eagle	US	PC20 물류·병원 자동화 SI·컨설팅
+P-1220	GCG(gogcg.com)	US	PC20 물류·병원 자동화 SI·컨설팅
+P-1221	Phoenix Mecano	CH	PC20 물류·병원 자동화 SI·컨설팅
+P-1222	Vestfrost Solutions	DK	PC26 인접 사례 사업자
+P-1223	Florisa		PC26 인접 사례 사업자
+P-1224	Aalborg University	DK	PC22 대학·연구소
+P-1225	maxon	CH	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-1226	Erasmus University Rotterdam (Erasmus School of Economics)	NL	PC22 대학·연구소
+P-1227	University of St. Gallen	CH	PC22 대학·연구소
+P-1228	Awarepoint	US	PC25 RTLS·호출·알림
+P-1229	Patient Care Technology Systems (PCTS)	US	PC25 RTLS·호출·알림
+P-1230	Lyngsoe Systems	DK	PC13 식별
+P-1231	Midmark RTLS	US	PC25 RTLS·호출·알림
+P-1232	紀文産業	JP	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1233	NTTデータ	JP	PC16 WMS·재고관리
+P-1234	名古屋大学医学部附属病院 メディカルITセンター	JP	PC22 대학·연구소
+P-1235	大成建設	JP	PC20 물류·병원 자동화 SI·컨설팅
+P-1236	モノプラス	JP	PC20 물류·병원 자동화 SI·컨설팅
+P-1237	한림대성심병원	KR	PC26 인접 사례 사업자
+P-1238	블루로빈	KR	PC01 배송 로봇(서비스형) / PC26 인접 사례 사업자
+P-1239	경남직업능력개발원	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-1240	Magazino	DE	PC02 산업용 AMR·AGV
+P-1241	University of Tartu, Intelligent Materials and Systems Lab	EE	PC22 대학·연구소
+P-1242	PAL Robotics	ES	PC01 배송 로봇(서비스형)
+P-1243	Kinova	CA	PC10 협동로봇
+P-1244	Robotiq	CA	PC10 협동로봇
+P-1245	Fetch Robotics	US	PC02 산업용 AMR·AGV
+P-1246	Carnegie Mellon University Robotics Institute	US	PC22 대학·연구소
+P-1247	首都医科大学附属北京安贞医院(통저우 원구)	CN	PC26 인접 사례 사업자
+P-1248	FANUC America	US	PC10 협동로봇
+P-1249	Capriol	US	PC20 물류·병원 자동화 SI·컨설팅
+P-1250	Anton Paar	AT	PC26 인접 사례 사업자
+P-1251	Bluewhale Robot	CN	PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-1252	重庆市机器人学会	CN	PC24 공공·지원·인증 기관, 협회, 표준
+P-1253	Hitachi(日立製作所) 물류 솔루션	JP	PC28 토트·랙 이송 로봇(ACR·GTP)
+P-1254	Sharp(シャープ) AGV	JP	PC28 토트·랙 이송 로봇(ACR·GTP)
+P-1255	Quicktron(快仓, Wuxi Quicktron Intelligent Technology)	CN	PC28 토트·랙 이송 로봇(ACR·GTP)
+P-1256	Mushiny(木蚁机器人)	CN	PC28 토트·랙 이송 로봇(ACR·GTP)
+P-1257	플로틱(Floatic)	KR	PC28 토트·랙 이송 로봇(ACR·GTP) / PC02 산업용 AMR·AGV
+P-1258	Addverb	IN	PC28 토트·랙 이송 로봇(ACR·GTP)
+P-1259	Vanderlande	NL	PC28 토트·랙 이송 로봇(ACR·GTP)
+P-1260	Honeywell Intelligrated	US	PC20 물류·병원 자동화 SI·컨설팅 / PC12 PTL·전자라벨·피킹 지원
+P-1261	Equipment Depot	US	PC20 물류·병원 자동화 SI·컨설팅
+P-1262	Rapyuta Robotics(ラピュタロボティクス)	JP	PC11 소형 AS/RS·VLM
+P-1263	Bradford Systems	US	PC20 물류·병원 자동화 SI·컨설팅
+P-1264	MH-USA(Vidir Vertical Storage 판매)	US	PC11 소형 AS/RS·VLM
+P-1265	StoreMoreStore	US	PC11 소형 AS/RS·VLM
+P-1266	Mecalux	ES	PC14 컨베이어·트레이 핸들링·버퍼 / PC20 물류·병원 자동화 SI·컨설팅
+P-1267	오카무라(Okamura)	JP	PC11 소형 AS/RS·VLM
+P-1268	포스코DX	KR	PC20 물류·병원 자동화 SI·컨설팅
+P-1269	DocShipper	FR	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1270	Zuellig Pharma Korea	KR	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1271	JC Healthcare	KR	PC19 병원 물류 SPD·구매대행·의료 유통
+P-1272	Sinopharm Logistics(国药物流)	CN	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1273	小西医療器(코니시의료기)	JP	PC19 병원 물류 SPD·구매대행·의료 유통
+P-1274	Osaki Medical(オオサキメディカル)	JP	PC19 병원 물류 SPD·구매대행·의료 유통
+P-1275	Jointown Pharmaceutical(九州通)·Yifeng Pharma(益丰)	CN	PC19 병원 물류 SPD·구매대행·의료 유통
+P-1276	Dr. Max(Viapharma)	CZ	PC26 인접 사례 사업자
+P-1277	MedicAir	IT	PC26 인접 사례 사업자
+P-1278	Greendonkey	DE	PC26 인접 사례 사업자
+P-1279	South West Healthcare	AU	PC26 인접 사례 사업자
+P-1280	St. Luke's(미국 의료 시스템)	US	PC26 인접 사례 사업자
+P-1281	현대모비스	KR	PC26 인접 사례 사업자
+P-1282	우한아동병원(武汉儿童医院)	CN	PC26 인접 사례 사업자
+P-1283	Vanderbilt University Medical Center 중앙약국	US	PC26 인접 사례 사업자
+P-1284	Cohen Children's Medical Center(Northwell Health)	US	PC26 인접 사례 사업자
+P-1285	第二大阪けいさつ病院	JP	PC26 인접 사례 사업자
+P-1286	Karlstad Hospital	SE	PC26 인접 사례 사업자
+P-1287	鍋清グローリー	JP	PC26 인접 사례 사업자
+P-1288	Aster Pharmacy·SK Pharma Logistics·The Stevens Company·Apotea	AE/DE/CA/SE	PC19 병원 물류 SPD·구매대행·의료 유통
+P-1289	每日优鲜(Missfresh)	CN	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1290	叮咚买菜(Dingdong Maicai)	CN	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1291	Blinkit(Eternal)	IN	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1292	Swiggy Instamart	IN	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1293	Zepto	IN	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1294	Flipkart Minutes	IN	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1295	BigBasket	IN	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1296	Amazon Now(인도)	IN	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1297	JioMart	IN	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1298	Walgreens	US	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1299	파스토(FASSTO)·파스토로보틱스	KR	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1300	두핸즈(품고)	KR	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1301	아이엠박스	KR	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1302	교원스타트원	KR	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1303	위킵	KR	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1304	네이버 풀필먼트 연합(NFA)	KR	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1305	쉐어그라운드(셀업)	KR	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1306	딜리셔스(신상마켓, 딜리버드)	KR	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1307	브랜디(셀피)	KR	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1308	링크샵스(고집배송)	KR	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1309	로지스올	KR	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1310	SHIP8 Inc.	US	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1311	ShipBob	US	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1312	ShipMonk	US	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1313	STOCKCREW	JP	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1314	地区宅便	JP	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1315	OniGO	JP	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1316	Uber Eats Market(Uber Japan)	JP	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1317	アスクル(Yahoo!マート)	JP	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1318	Wolt Japan(Wolt Market)	JP	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1319	Getir	TR	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1320	Gorillas	DE	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1321	Flink	DE	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1322	Jokr	US	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1323	Gopuff	US	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1324	1520	US	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1325	Buyk	US	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1326	Fridge No More	US	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1327	Zapp	GB	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1328	Tesco	GB	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1329	Farmaenlace	EC	PC19 병원 물류 SPD·구매대행·의료 유통
+P-1330	Santé Service	FR	PC26 인접 사례 사업자
+P-1331	Lehigh Valley Health Network(Cedar Crest)	US	PC26 인접 사례 사업자
+P-1332	イトーヨーカドー(アリオ橋本店)	JP	PC26 인접 사례 사업자
+P-1333	ファミリーマート	JP	PC26 인접 사례 사업자
+P-1334	セブン-イレブン・ジャパン	JP	PC26 인접 사례 사업자
+P-1335	Telexistence	JP	PC09 피스 피킹·로봇팔 키팅
+P-1336	シーオス(Logiler Move)	JP	PC02 산업용 AMR·AGV
+P-1337	海柔创新(Hai Robotics)	CN	PC28 토트·랙 이송 로봇(ACR·GTP)
+P-1338	ROMS	JP	PC28 토트·랙 이송 로봇(ACR·GTP)
+P-1339	AMR랩	KR	PC02 산업용 AMR·AGV
+P-1340	Bastian Solutions(Toyota Automated Logistics)	US	PC20 물류·병원 자동화 SI·컨설팅
+P-1341	Hänel Storage Systems	DE	PC11 소형 AS/RS·VLM
+P-1342	Reynolds Business Systems	US	PC20 물류·병원 자동화 SI·컨설팅
+P-1343	BlueSkye Automation	US	PC20 물류·병원 자동화 SI·컨설팅
+P-1344	Oneiro Technologies	US	PC20 물류·병원 자동화 SI·컨설팅
+P-1345	Caljan	DK	PC14 컨베이어·트레이 핸들링·버퍼
+P-1346	Panther(print & apply)	US	PC13 식별
+P-1347	Plasticband	US	PC14 컨베이어·트레이 핸들링·버퍼
+P-1348	QKS Group	IN	PC26 인접 사례 사업자
+P-1349	JLL코리아	KR	PC26 인접 사례 사업자
+P-1350	WERC(Warehousing Education and Research Council)	US	PC24 공공·지원·인증 기관, 협회, 표준
+P-1351	Hyster-Yale Materials Handling(Yale)	US	PC26 인접 사례 사업자
+P-1352	The Fulfillment Advisor(구 Warehousing and Fulfillment)	US	PC20 물류·병원 자동화 SI·컨설팅
+P-1353	Fulfill.com	US	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1354	Red Stag Fulfillment	US	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1355	inVia Robotics	US	PC28 토트·랙 이송 로봇(ACR·GTP)
+P-1356	Tompkins Robotics	US	PC28 토트·랙 이송 로봇(ACR·GTP)
+P-1357	Ambi Robotics	US	PC09 피스 피킹·로봇팔 키팅
+P-1358	Rakuten Super Logistics	US	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1359	SICK(미네소타 사업장)	US	PC13 식별 / PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-1360	BayCare Health System	US	PC19 병원 물류 SPD·구매대행·의료 유통
+P-1361	UPS Healthcare	US	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1362	DHL Supply Chain	DE	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1363	파스토(파스토로보틱스)	KR	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1364	시리우스재팬(Sirius Japan)	JP	PC28 토트·랙 이송 로봇(ACR·GTP)
+P-1365	미쓰비시상사(三菱商事)	JP	PC23 렌탈·리스·보험
+P-1366	GreyOrange	US	PC28 토트·랙 이송 로봇(ACR·GTP)
+P-1367	플러스오토메이션(+Automation)	JP	PC23 렌탈·리스·보험
+P-1368	グルメエックス(Gourmet X)	JP	PC23 렌탈·리스·보험
+P-1369	SoftBank Robotics	JP	PC01 배송 로봇(서비스형)
+P-1370	Ascentium Capital	US	PC23 렌탈·리스·보험
+P-1371	Autobot Rentals	NO	PC23 렌탈·리스·보험
+P-1372	Futuring Robot	CN	PC23 렌탈·리스·보험
+P-1373	Shopify	CA	PC26 인접 사례 사업자 / PC16 WMS·재고관리
+P-1374	NHN커머스(고도몰)	KR	PC26 인접 사례 사업자
+P-1375	카페24(창업센터)	KR	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1376	Ola	IN	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1377	알지티(RGT)	KR	PC01 배송 로봇(서비스형)
+P-1378	KB골든라이프케어	KR	PC26 인접 사례 사업자
+P-1379	Sodexo	FR	PC26 인접 사례 사업자
+P-1380	株式会社エリアカザン	JP	PC20 물류·병원 자동화 SI·컨설팅
+P-1381	가나가와현	JP	PC24 공공·지원·인증 기관, 협회, 표준
+P-1382	Scripps Health	US	PC26 인접 사례 사업자
+P-1383	윈지커지(云迹科技, Yunji Technology)	CN	PC01 배송 로봇(서비스형)
+P-1384	淘宝闪购(Taobao Shangou)	CN	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1385	타워피엠씨	KR	PC26 인접 사례 사업자
+P-1386	현대건설	KR	PC26 인접 사례 사업자
+P-1387	HS오퍼레이션	KR	PC26 인접 사례 사업자
+P-1388	深圳市日金精科技(RJJ)	CN	PC02 산업용 AMR·AGV
+P-1389	熙慧科技	CN	PC02 산업용 AMR·AGV
+P-1390	Carnegie Mellon University	US	PC22 대학·연구소
+P-1391	新正源机器人(苏州)有限公司	CN	PC01 배송 로봇(서비스형)
+P-1392	HOJ Innovations	US	PC20 물류·병원 자동화 SI·컨설팅
+P-1393	앤로보틱스	KR	PC02 산업용 AMR·AGV
+P-1394	瑞金医院(루이진병원)	CN	PC26 인접 사례 사업자
+P-1395	한국농어촌공사 안전진단본부	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-1396	Akro-Mils	US	PC15 트레이·토트·수납 가구·패스박스
+P-1397	Nexel Industries	US	PC15 트레이·토트·수납 가구·패스박스
+P-1398	Treston	FI	PC15 트레이·토트·수납 가구·패스박스
+P-1399	Raaco	DK	PC15 트레이·토트·수납 가구·패스박스
+P-1400	タイホー株式会社(旧 大豊鋼器)	JP	PC15 트레이·토트·수납 가구·패스박스
+P-1401	株式会社ケルン	JP	PC15 트레이·토트·수납 가구·패스박스
+P-1402	サカセ化学工業株式会社	JP	PC15 트레이·토트·수납 가구·패스박스
+P-1403	Lean Enterprise Institute	US	PC20 물류·병원 자동화 SI·컨설팅
+P-1404	Creform	US	PC02 산업용 AMR·AGV
+P-1405	Topper Industrial	US	PC15 트레이·토트·수납 가구·패스박스
+P-1406	Hamilton Caster	US	PC15 트레이·토트·수납 가구·패스박스
+P-1407	PAR Excellence Systems	US	PC13 식별
+P-1408	FUTEK Advanced Sensor Technology	US	PC13 식별
+P-1409	株式会社エスマット(S-Mat)	JP	PC13 식별
+P-1410	キヤノンマーケティングジャパン	JP	PC16 WMS·재고관리
+P-1411	Focal Systems	US	PC13 식별
+P-1412	Simbe Robotics	US	PC13 식별
+P-1413	Würth Industrie Service	DE	PC13 식별
+P-1414	Bossard	CH	PC13 식별
+P-1415	서울시립대학교 산업공학과	KR	PC22 대학·연구소
+P-1416	Lyon Workspace Products	US	PC15 트레이·토트·수납 가구·패스박스
+P-1417	Shelving.com	US	PC15 트레이·토트·수납 가구·패스박스
+P-1418	Unex Manufacturing	US	PC15 트레이·토트·수납 가구·패스박스
+P-1419	Zoro	US	PC15 트레이·토트·수납 가구·패스박스
+P-1420	Platforms and Ladders	US	PC15 트레이·토트·수납 가구·패스박스
+P-1421	株式会社ヨシカワ 実現屋事業部	JP	PC15 트레이·토트·수납 가구·패스박스
+P-1422	ミスミ(MISUMI)	JP	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-1423	Specialty Equipment Inc.	US	PC15 트레이·토트·수납 가구·패스박스
+P-1424	미스미그룹 본사(MISUMI)	JP	PC26 인접 사례 사업자
+P-1425	다이후쿠(Daifuku)	JP	PC20 물류·병원 자동화 SI·컨설팅
+P-1426	히타치(Hitachi)	JP	PC20 물류·병원 자동화 SI·컨설팅 / PC28 토트·랙 이송 로봇(ACR·GTP)
+P-1427	Texas Children's Hospital	US	PC26 인접 사례 사업자
+P-1428	The Christ Hospital	US	PC26 인접 사례 사업자
+P-1429	上海市第七人民医院(상하이 제7인민병원)	CN	PC26 인접 사례 사업자
+P-1430	apo.com Group	DE	PC26 인접 사례 사업자
+P-1431	Apotea	SE	PC26 인접 사례 사업자
+P-1432	Mordor Intelligence	IN	PC26 인접 사례 사업자
+P-1433	Nexera		PC09 피스 피킹·로봇팔 키팅
+P-1434	银河通用(Galbot)	CN	PC09 피스 피킹·로봇팔 키팅
+P-1435	老百姓大药房(라오바이싱다야오팡)	CN	PC26 인접 사례 사업자
+P-1436	일본 벡톤디킨슨(日本ベクトン・ディッキンソン)	JP	PC06 약국·조제 자동화
+P-1437	Rethink Robotics	US	PC10 협동로봇
+P-1438	HAHN Group	DE	PC20 물류·병원 자동화 SI·컨설팅
+P-1439	뮌헨공대 MIRMI(TUM)	DE	PC22 대학·연구소
+P-1440	Gentofte Hospital(코펜하겐대학병원 겐토프테)	DK	PC26 인접 사례 사업자
+P-1441	Chalmers University of Technology	SE	PC22 대학·연구소
+P-1442	University of Padua	IT	PC22 대학·연구소
+P-1443	Danfoss	DK	PC26 인접 사례 사업자
+P-1444	Roboception	DE	PC13 식별
+P-1445	Omron Robotics	JP	PC10 협동로봇
+P-1446	Whirlpool	US	PC26 인접 사례 사업자
+P-1447	GECOM Corp	US	PC26 인접 사례 사업자
+P-1448	Sumitomo(기사상 명칭)		PC26 인접 사례 사업자
+P-1449	SK AX	KR	PC20 물류·병원 자동화 SI·컨설팅
+P-1450	얀마아그리(ヤンマーアグリ)	JP	PC26 인접 사례 사업자
+P-1451	무토(ムトウ)	JP	PC26 인접 사례 사업자
+P-1452	Toyota(켄터키 공장)	US	PC26 인접 사례 사업자
+P-1453	新智物连(New Intelliconnect)	CN	PC05 물품·약품 캐비닛
+P-1454	斯科信息(Cykeo)	CN	PC05 물품·약품 캐비닛
+P-1455	RedBeam	US	PC13 식별
+P-1456	Trace-ID	US	PC13 식별
+P-1457	Kennametal / WIDIA (ToolBOSS)	US	PC07 산업용·공구 자판기
+P-1458	Seco Tools	SE	PC07 산업용·공구 자판기
+P-1459	트리콤솔루션(TricomSolution)	KR	PC06 약국·조제 자동화
+P-1460	苏州艾隆科技(Iron Tech)	CN	PC06 약국·조제 자동화
+P-1461	海尔生物医疗(Haier Biomedical)	CN	PC06 약국·조제 자동화
+P-1462	scrubEX (수술복 배출기 브랜드)	US	PC08 상업용 자판기·쇼케이스·키오스크 제작
+P-1463	R.W. Martin	US	PC08 상업용 자판기·쇼케이스·키오스크 제작
+P-1464	ABG Systems		PC08 상업용 자판기·쇼케이스·키오스크 제작
+P-1465	e-Tradeway	GB	PC08 상업용 자판기·쇼케이스·키오스크 제작
+P-1466	Cintas	US	PC07 산업용·공구 자판기 / PC23 렌탈·리스·보험
+P-1467	MIT IS&T	US	PC26 인접 사례 사업자
+P-1468	Parcel Pending by Quadient	US	PC08 상업용 자판기·쇼케이스·키오스크 제작
+P-1469	Pitney Bowes Japan	JP	PC05 물품·약품 캐비닛
+P-1470	カナデン(Kanaden)	JP	PC08 상업용 자판기·쇼케이스·키오스크 제작
+P-1471	インタセクト・コミュニケーションズ	JP	PC08 상업용 자판기·쇼케이스·키오스크 제작
+P-1472	Synapxe	SG	PC24 공공·지원·인증 기관, 협회, 표준
+P-1473	Boots (Guy's Hospital 외래약국)	GB	PC26 인접 사례 사업자
+P-1474	1sourcevend	US	PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-1475	University of Illinois Veterinary Teaching Hospital	US	PC22 대학·연구소
+P-1476	BD(CareFusion) Pyxis	US	PC05 물품·약품 캐비닛
+P-1477	KLAS Research	US	PC24 공공·지원·인증 기관, 협회, 표준
+P-1478	한국과학기술연구원(KIST)	KR	PC22 대학·연구소
+P-1479	국립한국해양대학교산학협력단	KR	PC22 대학·연구소
+P-1480	(주)에이티솔루션	KR	PC26 인접 사례 사업자
+P-1481	씨제이대한통운	KR	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1482	노블로지스 주식회사	KR	PC02 산업용 AMR·AGV
+P-1483	주식회사 케이에이치팜	KR	PC19 병원 물류 SPD·구매대행·의료 유통
+P-1484	티에스엠텍 주식회사	KR	PC08 상업용 자판기·쇼케이스·키오스크 제작
+P-1485	유야마 세이사쿠쇼(湯山製作所)	JP	PC06 약국·조제 자동화
+P-1486	주식회사 유림텍	KR	PC06 약국·조제 자동화
+P-1487	(주)듀켐바이오	KR	PC26 인접 사례 사업자
+P-1488	江苏振邦医用智能装备有限公司	CN	PC01 배송 로봇(서비스형)
+P-1489	广州赛特智能科技有限公司	CN	PC01 배송 로봇(서비스형)
+P-1490	UVA Licensing and Ventures Group(University of Virginia Patent Foundation)	US	PC22 대학·연구소
+P-1491	Fresenius Medical Care	US	PC26 인접 사례 사업자
+P-1492	KUKA Deutschland GmbH	DE	PC10 협동로봇
+P-1493	Ocado Innovation	GB	PC28 토트·랙 이송 로봇(ACR·GTP)
+P-1494	浙江国自机器人技术股份有限公司(Guozi Robotics)	CN	PC02 산업용 AMR·AGV
+P-1495	上海木木机器人技术有限公司	CN	PC01 배송 로봇(서비스형)
+P-1496	Vecna Technologies	US	PC02 산업용 AMR·AGV
+P-1497	UBTech Robotics(深圳市优必选科技)	CN	PC01 배송 로봇(서비스형)
+P-1498	河南工学院	CN	PC22 대학·연구소
+P-1499	한국산업기술기획평가원	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-1500	후지타의과대학(藤田医科大学)	JP	PC22 대학·연구소
+P-1501	마로솔(빅웨이브로보틱스)	KR	PC20 물류·병원 자동화 SI·컨설팅
+P-1502	Arvato	DE	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1503	AMR Labs Inc.	KR	PC02 산업용 AMR·AGV
+P-1504	파이브레인(PyBrain)	KR	PC02 산업용 AMR·AGV
+P-1505	GXO Logistics	US	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1506	에보텍(EVOTEC)	불명	PC06 약국·조제 자동화
+P-1507	Pentalym	불명	PC05 물품·약품 캐비닛
+P-1508	IDENTI Medical Data Sensing	불명	PC05 물품·약품 캐비닛
+P-1509	日本RFID研究所(JRI)	JP	PC05 물품·약품 캐비닛
+P-1510	그루핑	KR	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1511	참물류	KR	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1512	6 River Systems	US	PC02 산업용 AMR·AGV
+P-1513	SoluM(솔루엠)	KR	PC12 PTL·전자라벨·피킹 지원
+P-1514	DAU D&D		PC26 인접 사례 사업자
+P-1515	Delfi Technologies	DK	PC12 PTL·전자라벨·피킹 지원
+P-1516	아이닉스(AINIX)	JP	PC13 식별
+P-1517	Bluetooth SIG	US	PC24 공공·지원·인증 기관, 협회, 표준
+P-1518	VueMed	US	PC16 WMS·재고관리
+P-1519	eTurns	US	PC16 WMS·재고관리
+P-1520	TeamViewer	DE	PC12 PTL·전자라벨·피킹 지원
+P-1521	Schnellecke	DE	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1522	Microsoft	US	PC13 식별
+P-1523	TUM 대학병원·뮌헨공대(TUM) 연구진	DE	PC22 대학·연구소
+P-1524	Fraunhofer	DE	PC22 대학·연구소
+P-1525	SEUIC	CN	PC13 식별
+P-1526	클로브AI	KR	PC16 WMS·재고관리
+P-1527	박스히어로(BoxHero)	KR	PC16 WMS·재고관리
+P-1528	포인트모바일	KR	PC13 식별
+P-1529	Unitech	TW	PC13 식별
+P-1530	TamperTech(Tamper Technologies, Ryleon 계열)	GB	PC15 트레이·토트·수납 가구·패스박스
+P-1531	American Casting & Manufacturing(AC&M)	US	PC15 트레이·토트·수납 가구·패스박스
+P-1532	팩스토리	KR	PC15 트레이·토트·수납 가구·패스박스
+P-1533	SUNABACO	JP	PC20 물류·병원 자동화 SI·컨설팅
+P-1534	Arcamed, LLC	US	PC15 트레이·토트·수납 가구·패스박스
+P-1535	리얼패킹	KR	PC13 식별
+P-1536	Autobag	US	PC09 피스 피킹·로봇팔 키팅
+P-1537	Preferred Pack(OEMS 판매)	US	PC09 피스 피킹·로봇팔 키팅
+P-1538	한익스프레스	KR	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1539	IPC	US	PC24 공공·지원·인증 기관, 협회, 표준
+P-1540	MISUMI	JP	PC14 컨베이어·트레이 핸들링·버퍼
+P-1541	Alibaba.com(마켓플레이스)	CN	PC26 인접 사례 사업자
+P-1542	Singapore General Hospital	SG	PC26 인접 사례 사업자
+P-1543	GC녹십자의료재단	KR	PC26 인접 사례 사업자
+P-1544	Inpeco	CH	PC14 컨베이어·트레이 핸들링·버퍼
+P-1545	Roche Diagnostics	CH	PC14 컨베이어·트레이 핸들링·버퍼
+P-1546	Abbott	US	PC26 인접 사례 사업자 / PC14 컨베이어·트레이 핸들링·버퍼
+P-1547	Bosch Rexroth	DE	PC14 컨베이어·트레이 핸들링·버퍼
+P-1548	Dorner Conveyors(CMCO)	US	PC14 컨베이어·트레이 핸들링·버퍼
+P-1549	서울물류시스템	KR	PC14 컨베이어·트레이 핸들링·버퍼
+P-1550	구미에프에이(주)	KR	PC14 컨베이어·트레이 핸들링·버퍼
+P-1551	Shanghai SK Automation Technology	CN	PC14 컨베이어·트레이 핸들링·버퍼
+P-1552	Chongqing Langle Aluminum	CN	PC14 컨베이어·트레이 핸들링·버퍼
+P-1553	Belimed	CH	PC14 컨베이어·트레이 핸들링·버퍼
+P-1554	MMM Group(Ecolab 호주 소개)	DE	PC14 컨베이어·트레이 핸들링·버퍼
+P-1555	Ecolab Healthcare(호주)	AU	PC20 물류·병원 자동화 SI·컨설팅
+P-1556	EVST(EVS Robotics)	CN	PC10 협동로봇
+P-1557	Lockheed Martin	US	PC26 인접 사례 사업자
+P-1558	Festo	DE	PC14 컨베이어·트레이 핸들링·버퍼 / PC10 협동로봇
+P-1559	서울특별시	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-1560	잇그린	KR	PC26 인접 사례 사업자
+P-1561	딜리버리히어로 코리아(요기요)	KR	PC26 인접 사례 사업자
+P-1562	한국프랜차이즈산업협회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-1563	환경부	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-1564	CJ ENM	KR	PC26 인접 사례 사업자
+P-1565	컬리	KR	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1566	UCLA Health	US	PC26 인접 사례 사업자
+P-1567	Kaiser Permanente	US	PC26 인접 사례 사업자
+P-1568	Fairview Health Services	US	PC26 인접 사례 사업자
+P-1569	Hennepin County	US	PC24 공공·지원·인증 기관, 협회, 표준
+P-1570	Novation	US	PC19 병원 물류 SPD·구매대행·의료 유통
+P-1571	Stericycle	US	PC26 인접 사례 사업자
+P-1572	Ohio State University Wexner Medical Center	US	PC26 인접 사례 사업자
+P-1573	Amazon Technologies	US	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1574	McKesson	US	PC06 약국·조제 자동화 / PC19 병원 물류 SPD·구매대행·의료 유통
+P-1575	Tongde Medical Technology(Topmodul)	CN	PC15 트레이·토트·수납 가구·패스박스
+P-1576	LUSINI	DE	PC15 트레이·토트·수납 가구·패스박스
+P-1577	GPI Group(GPI Britannia)	GB	PC06 약국·조제 자동화
+P-1578	RIEDL(Phasys)		PC06 약국·조제 자동화
+P-1579	Mid Cheshire Hospitals NHS Foundation Trust(Leighton Hospital)	GB	PC26 인접 사례 사업자
+P-1580	CareFusion 303(BD, 최초 양수인 Lionville Systems)	US	PC05 물품·약품 캐비닛
+P-1581	S&S X-Ray Products	US	PC05 물품·약품 캐비닛
+P-1582	Julius Blum(Blum)	AT	PC15 트레이·토트·수납 가구·패스박스
+P-1583	Spacesaver Corporation	US	PC15 트레이·토트·수납 가구·패스박스
+P-1584	명세CMK	KR	PC02 산업용 AMR·AGV
+P-1585	Gate Gourmet(gategroup)	CH	PC26 인접 사례 사업자
+P-1586	TUI	DE	PC26 인접 사례 사업자
+P-1587	Unifi Aviation	US	PC26 인접 사례 사업자
+P-1588	Kinetic-ID	GB	PC05 물품·약품 캐비닛
+P-1589	NHS Grampian	GB	PC24 공공·지원·인증 기관, 협회, 표준
+P-1590	Parcel Pending(Quadient)	US	PC05 물품·약품 캐비닛
+P-1591	서울교통공사	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-1592	아주자동차대학·경동대학교(김근식·김종훈)	KR	PC22 대학·연구소
+P-1593	PharmTrac.PD 공급사(미확인)	US	PC13 식별
+P-1594	현대자동차·기아	KR	PC01 배송 로봇(서비스형)
+P-1595	Smartsheet	US	PC16 WMS·재고관리
+P-1596	Injectco	US	PC26 인접 사례 사업자
+P-1597	2 Hounds Design	US	PC26 인접 사례 사업자
+P-1598	TPSynergy	US	PC16 WMS·재고관리
+P-1599	뉴신팜	KR	PC19 병원 물류 SPD·구매대행·의료 유통
+P-1600	UC San Diego(EHS)	US	PC22 대학·연구소
+P-1601	UCLA EHS	US	PC22 대학·연구소
+P-1602	USPS(미국 우정청)	US	PC24 공공·지원·인증 기관, 협회, 표준
+P-1603	日本エアーテック(Airtech Japan)	JP	PC15 트레이·토트·수납 가구·패스박스
+P-1604	ニットー冷熱製作所	JP	PC15 트레이·토트·수납 가구·패스박스
+P-1605	360iResearch(판매: グローバルインフォメーション)	US	PC20 물류·병원 자동화 SI·컨설팅
+P-1606	Onfleet	US	PC16 WMS·재고관리
+P-1607	Phoebe Putney Memorial Hospital	US	PC26 인접 사례 사업자
+P-1608	Datalogic	IT	PC13 식별
+P-1609	Uni Sistemi S.p.A.	IT	PC20 물류·병원 자동화 SI·컨설팅
+P-1610	ACME Drugs	IT	PC26 인접 사례 사업자
+P-1611	AmerisourceBergen	US	PC19 병원 물류 SPD·구매대행·의료 유통
+P-1612	GS1 US	US	PC24 공공·지원·인증 기관, 협회, 표준
+P-1613	Dynamsoft	CA	PC13 식별
+P-1614	Metalcraft	US	PC13 식별
+P-1615	Impinj	US	PC13 식별
+P-1616	inotec	DE	PC13 식별
+P-1617	European Plant Tray(EPT) 협동조합		PC24 공공·지원·인증 기관, 협회, 표준
+P-1618	Reusable Packaging Association	US	PC24 공공·지원·인증 기관, 협회, 표준
+P-1619	Reynolds Catering Supplies	GB	PC26 인접 사례 사업자
+P-1620	IHI물류산업시스템(IHI Logistics and Machinery)	JP	PC20 물류·병원 자동화 SI·컨설팅
+P-1621	Neurala	US	PC13 식별
+P-1622	Teledyne FLIR	US	PC13 식별
+P-1623	Mitsubishi Electric	JP	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-1624	University of Louisville	US	PC22 대학·연구소
+P-1625	University of Massachusetts	US	PC22 대학·연구소
+P-1626	Stäubli	CH	PC09 피스 피킹·로봇팔 키팅
+P-1627	Purdue Research Foundation	US	PC22 대학·연구소
+P-1628	University of Waterloo	CA	PC22 대학·연구소
+P-1629	Lumidigm	US	PC13 식별
+P-1630	슈프리마	KR	PC04 자동문·출입·승강기 연동
+P-1631	카티스	KR	PC04 자동문·출입·승강기 연동
+P-1632	오송생명과학단지지원센터	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-1633	Johnson Controls / Tyco Fire & Security	US	PC04 자동문·출입·승강기 연동
+P-1634	LEGIC Identsystems	CH	PC04 자동문·출입·승강기 연동
+P-1635	Ottonomy	US	PC01 배송 로봇(서비스형)
+P-1636	University of Tartu	EE	PC22 대학·연구소
+P-1637	CISA(미국 사이버보안·인프라보안청)	US	PC24 공공·지원·인증 기관, 협회, 표준
+P-1638	GE Vernova	US	PC26 인접 사례 사업자
+P-1639	오티스엘리베이터코리아 / Otis Worldwide	US	PC04 자동문·출입·승강기 연동
+P-1640	AIM Technologies(エイムテクノロジーズ)	JP	PC04 자동문·출입·승강기 연동
+P-1641	コムシス情報システム	JP	PC20 물류·병원 자동화 SI·컨설팅
+P-1642	三菱電機(미쓰비시전기)	JP	PC04 자동문·출입·승강기 연동
+P-1643	フジテック(후지테크)	JP	PC04 자동문·출입·승강기 연동
+P-1644	深圳多奥智能一卡通(Duoao)	CN	PC04 자동문·출입·승강기 연동
+P-1645	Ericsson	SE	PC20 물류·병원 자동화 SI·컨설팅
+P-1646	한국방송통신전파진흥원(KCA)	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-1647	Synaptics	US	PC13 식별
+P-1648	Antaira Technologies	US	PC13 식별
+P-1649	대경전자	KR	PC15 트레이·토트·수납 가구·패스박스
+P-1650	삼성금형	KR	PC15 트레이·토트·수납 가구·패스박스
+P-1651	Mobile Industries Inc.	US	PC15 트레이·토트·수납 가구·패스박스
+P-1652	PartsSource	US	PC19 병원 물류 SPD·구매대행·의료 유통
+P-1653	Magliner	US	PC15 트레이·토트·수납 가구·패스박스
+P-1654	Vestil Manufacturing	US	PC15 트레이·토트·수납 가구·패스박스
+P-1655	Lakeside Manufacturing	US	PC15 트레이·토트·수납 가구·패스박스
+P-1656	MasterMover	GB	PC15 트레이·토트·수납 가구·패스박스
+P-1657	Aerocom	DE	PC14 컨베이어·트레이 핸들링·버퍼
+P-1658	Pevco	US	PC14 컨베이어·트레이 핸들링·버퍼
+P-1659	Telelift	DE	PC14 컨베이어·트레이 핸들링·버퍼 / PC20 물류·병원 자동화 SI·컨설팅
+P-1660	Sumetzberger	AT	PC14 컨베이어·트레이 핸들링·버퍼
+P-1661	Air-Log International	DE	PC14 컨베이어·트레이 핸들링·버퍼
+P-1662	Eagle Pneumatic	US	PC14 컨베이어·트레이 핸들링·버퍼
+P-1663	Adanac Air Tube Systems	CA	PC14 컨베이어·트레이 핸들링·버퍼
+P-1664	HÖRTIG Rohrpost / KURO Kunststoffe / PTS tec / Lamson Concepts / Kelly Systems / Quirepace / Pilotsmith / Sitratec	DE	PC14 컨베이어·트레이 핸들링·버퍼
+P-1665	Beijing Sunway Hero Science & Technology / Xiamen Saimo / ESSENIOT	CN	PC14 컨베이어·트레이 핸들링·버퍼
+P-1666	Meticulous Research / P Market Research / Intel Market Research / Lucintel / Global Growth Insights / Global Market Insights / Mordor Intelligence	US	PC24 공공·지원·인증 기관, 협회, 표준
+P-1667	TMiRob(钛米机器人) / Techmetics Robotics / Oppent / Milvus Robotics / Blue Ocean Robotics / Relay Robotics	CN	PC01 배송 로봇(서비스형)
+P-1668	메디노드(Medinode)	KR	PC06 약국·조제 자동화
+P-1669	메딜리티 / 파마로보틱스 / 엑시온랩스	KR	PC06 약국·조제 자동화
+P-1670	한화호텔앤드리조트	KR	PC26 인접 사례 사업자
+P-1671	롯데호텔앤리조트	KR	PC26 인접 사례 사업자
+P-1672	연세대학교 도시공학과 연구진	KR	PC22 대학·연구소
+P-1673	RENATUS ROBOTICS	JP	PC11 소형 AS/RS·VLM
+P-1674	四川大学华西医院 设备物资部	CN	PC22 대학·연구소
+P-1675	江苏省肿瘤医院 医学装备部	CN	PC22 대학·연구소
+P-1676	Eastman Chemical Company	US	PC26 인접 사례 사업자
+P-1677	Clorox Healthcare	US	PC26 인접 사례 사업자
+P-1678	ISSA (Healthcare Division) / Healthcare Surfaces Institute	US	PC24 공공·지원·인증 기관, 협회, 표준
+P-1679	iAutomation (CAS, Complete Automation Solutions)	US	PC20 물류·병원 자동화 SI·컨설팅
+P-1680	FANUC (FANUC America)	JP	PC09 피스 피킹·로봇팔 키팅
+P-1681	Shanghai Benyoud (Beyond) Machinery Group	CN	PC14 컨베이어·트레이 핸들링·버퍼
+P-1682	Elpress	NL	PC14 컨베이어·트레이 핸들링·버퍼
+P-1683	주식회사 엠케이티	KR	PC19 병원 물류 SPD·구매대행·의료 유통
+P-1684	(주)다산메디코리아	KR	PC19 병원 물류 SPD·구매대행·의료 유통
+P-1685	경기도 양주소방서	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-1686	전남대학교병원	KR	PC26 인접 사례 사업자
+P-1687	강동경희대학교병원	KR	PC26 인접 사례 사업자
+P-1688	코리아랩테크	KR	PC26 인접 사례 사업자
+P-1689	다엘시스템	KR	PC26 인접 사례 사업자
+P-1690	충청남도 부여군 농업기술센터	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-1691	울산과학대학	KR	PC26 인접 사례 사업자
+P-1692	엠투클라우드	KR	PC25 RTLS·호출·알림
+P-1693	Moderna(모더나)	US	PC26 인접 사례 사업자
+P-1694	질병관리청 코로나19 예방접종대응추진단	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-1695	한국스마트헬스케어협회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-1696	심플랫폼㈜	KR	PC25 RTLS·호출·알림
+P-1697	초이스테크놀로지	KR	PC25 RTLS·호출·알림
+P-1698	와이즈맥스(라디오노드)	KR	PC25 RTLS·호출·알림
+P-1699	GlacierGrid	US	PC25 RTLS·호출·알림
+P-1700	Monnit	US	PC25 RTLS·호출·알림
+P-1701	SafetyCulture	AU	PC25 RTLS·호출·알림
+P-1702	Dragino	CN	PC25 RTLS·호출·알림
+P-1703	Inauro		PC25 RTLS·호출·알림
+P-1704	myDevices	US	PC25 RTLS·호출·알림
+P-1705	Lascar Electronics	GB	PC25 RTLS·호출·알림
+P-1706	DwyerOmega (Omega Engineering)	US	PC25 RTLS·호출·알림
+P-1707	element14 / Farnell	GB	PC26 인접 사례 사업자
+P-1708	SK텔레시스	KR	PC25 RTLS·호출·알림
+P-1709	LS Electric	KR	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-1710	AutomationDirect	US	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-1711	KUNBUS (Revolution Pi)	DE	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-1712	NewIcon	FI	PC06 약국·조제 자동화
+P-1713	Beckhoff Automation	DE	PC21 기구·제어 설계·시제품 제작·제조 매칭 / PC14 컨베이어·트레이 핸들링·버퍼
+P-1714	Pilz	DE	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-1715	Leuze electronic	DE	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-1716	Rockwell Automation / TURCK / KEYENCE / Omron		PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-1717	Formant	US	PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-1718	Canvas / Blue River Technologies / Burro	US	PC26 인접 사례 사업자
+P-1719	SoftwareFinder		PC26 인접 사례 사업자
+P-1720	Schmalz	DE	PC10 협동로봇
+P-1721	Made-in-China 등록 장쑤성 무역회사(co_egroeco)	CN	PC10 협동로봇
+P-1722	Made-in-China 등록 상하이 진공 그리퍼 제조사(co_zeyourobot)	CN	PC10 협동로봇
+P-1723	Amazon Robotics	US	PC09 피스 피킹·로봇팔 키팅
+P-1724	파나소닉 헬스케어(Panasonic Healthcare, 현 PHC)	JP	PC06 약국·조제 자동화
+P-1725	한국미스미	KR	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-1726	RCDrone		PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-1727	Tavoron(옛 JH Foster)	US	PC20 물류·병원 자동화 SI·컨설팅
+P-1728	80/20 Inc.	US	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-1729	JLC3DP	CN	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-1730	Materialise	BE	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-1731	Formlabs	US	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-1732	김포대학 IT학부	KR	PC22 대학·연구소
+P-1733	Oxmaint		PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-1734	에스비비테크(SBBTECH)	KR	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-1735	한국전자기술연구원(KETI) 신뢰성	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-1736	Australian Centre for Robotic Vision(QUT)	AU	PC22 대학·연구소
+P-1737	NimbRo(University of Bonn)	DE	PC22 대학·연구소
+P-1738	Nanyang Technological University	SG	PC22 대학·연구소
+P-1739	MIT-Princeton 팀	US	PC22 대학·연구소
+P-1740	Coinadrink	GB	PC08 상업용 자판기·쇼케이스·키오스크 제작
+P-1741	삼익THK	KR	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-1742	123-3D	GB	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-1743	Accio	CN	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-1744	AJ네트웍스	KR	PC23 렌탈·리스·보험
+P-1745	FARobot	TW	PC02 산업용 AMR·AGV
+P-1746	TÜV Rheinland	DE	PC24 공공·지원·인증 기관, 협회, 표준
+P-1747	TÜV SÜD	DE	PC24 공공·지원·인증 기관, 협회, 표준
+P-1748	SGS(SGS Taiwan)	CH	PC24 공공·지원·인증 기관, 협회, 표준
+P-1749	DIN(DIN Media)	DE	PC24 공공·지원·인증 기관, 협회, 표준
+P-1750	주식회사 로봇앤모어	KR	PC20 물류·병원 자동화 SI·컨설팅
+P-1751	인하대학교	KR	PC22 대학·연구소
+P-1752	충북대학교산학협력단	KR	PC22 대학·연구소
+P-1753	Université d'Orléans	FR	PC22 대학·연구소
+P-1754	Hochschule Bonn-Rhein-Sieg	DE	PC22 대학·연구소
+P-1755	SMF Ketels·Locomotec 합작(KELO Drive)	DE	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-1756	AGAPLESION Markus Krankenhaus	DE	PC26 인접 사례 사업자
+P-1757	Enchanted Tools	FR	PC01 배송 로봇(서비스형)
+P-1758	Starship Technologies		PC01 배송 로봇(서비스형)
+P-1759	한림대학교의료원	KR	PC26 인접 사례 사업자
+P-1760	기아	KR	PC01 배송 로봇(서비스형)
+P-1761	University Hospitals Birmingham NHS Foundation Trust	GB	PC26 인접 사례 사업자
+P-1762	SWL Healthcare Limited	GB	PC20 물류·병원 자동화 SI·컨설팅
+P-1763	두산로지스틱스솔루션(DLS)	KR	PC20 물류·병원 자동화 SI·컨설팅
+P-1764	KN(케이엔)	KR	PC02 산업용 AMR·AGV
+P-1765	로아스(ROAS)	KR	PC20 물류·병원 자동화 SI·컨설팅
+P-1766	계명대학교 동산병원	KR	PC26 인접 사례 사업자
+P-1767	한국IR협의회 기업리서치센터	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-1768	THE VC	KR	PC26 인접 사례 사업자
+P-1769	유니콘팩토리 데이터랩	KR	PC26 인접 사례 사업자
+P-1770	아토인베스트먼트	KR	PC26 인접 사례 사업자
+P-1771	DS자산운용	KR	PC26 인접 사례 사업자
+P-1772	Air Log Rohrpost GmbH	DE	PC20 물류·병원 자동화 SI·컨설팅
+P-1773	Quirepace Ltd	GB	PC20 물류·병원 자동화 SI·컨설팅
+P-1774	Telelift Korea	KR	PC20 물류·병원 자동화 SI·컨설팅
+P-1775	Diebold Nixdorf	US	PC26 인접 사례 사업자
+P-1776	マコメ研究所(MACOME)	JP	PC02 산업용 AMR·AGV
+P-1777	リコーインダストリー(Ricoh Industry)	JP	PC02 산업용 AMR·AGV
+P-1778	경상국립대학교 융합전자공학부·안동과학대학교 전기자동화과	KR	PC22 대학·연구소
+P-1779	アイニチ(Ainichi)	JP	PC14 컨베이어·트레이 핸들링·버퍼
+P-1780	Savaria(D.A. Matot 덤웨이터·자재 리프트 자산 인수)	CA	PC14 컨베이어·트레이 핸들링·버퍼
+P-1781	Shorts Lifts	GB	PC14 컨베이어·트레이 핸들링·버퍼
+P-1782	PFlow Industries	US	PC14 컨베이어·트레이 핸들링·버퍼
+P-1783	Craft Equipment of Tampa	US	PC20 물류·병원 자동화 SI·컨설팅
+P-1784	Arco Construction	US	PC20 물류·병원 자동화 SI·컨설팅
+P-1785	Qimarox	NL	PC14 컨베이어·트레이 핸들링·버퍼
+P-1786	Ultimation Industries	US	PC14 컨베이어·트레이 핸들링·버퍼
+P-1787	다이후쿠(Daifuku)·Daifuku America	JP	PC11 소형 AS/RS·VLM
+P-1788	Preferred Robotics	JP	PC02 산업용 AMR·AGV
+P-1789	한양대학교 대학원 건축학과·강원대학교(1995 병원 수직운송설비 연구진)	KR	PC22 대학·연구소
+P-1790	深圳市普渡科技有限公司(Pudu Robotics)	CN	PC01 배송 로봇(서비스형)
+P-1791	上海擎朗智能科技有限公司(Keenon Robotics)	CN	PC01 배송 로봇(서비스형)
+P-1792	TransLogic Corporation	US	PC20 물류·병원 자동화 SI·컨설팅
+P-1793	Fraunhofer IML	DE	PC20 물류·병원 자동화 SI·컨설팅
+P-1794	Buro Happold		PC20 물류·병원 자동화 SI·컨설팅
+P-1795	WSP		PC20 물류·병원 자동화 SI·컨설팅
+P-1796	清水建設(Shimizu Corporation)	JP	PC20 물류·병원 자동화 SI·컨설팅
+P-1797	Siemens 디지털 물류 컨설팅	DE	PC20 물류·병원 자동화 SI·컨설팅
+P-1798	한국생산성본부(KPC)	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-1799	曼彻彼斯智慧科技(广州)有限公司	CN	PC20 물류·병원 자동화 SI·컨설팅
+P-1800	참약사	KR	PC26 인접 사례 사업자
+P-1801	ZKONG(Hangzhou Zkong Networks)	CN	PC12 PTL·전자라벨·피킹 지원
+P-1802	텔리카(Tellica)	KR	PC12 PTL·전자라벨·피킹 지원
+P-1803	메가팩토리	KR	PC26 인접 사례 사업자
+P-1804	Polytex		PC05 물품·약품 캐비닛
+P-1805	IRG Systems		PC05 물품·약품 캐비닛
+P-1806	Pozi Technologies(PoziTech)		PC16 WMS·재고관리
+P-1807	Keonn		PC13 식별
+P-1808	에타일렉트로닉스	KR	PC03 AMR 상부 모듈·인계 장치
+P-1809	숭실대학교 산업정보시스템공학과	KR	PC22 대학·연구소
+P-1810	Doog(株式会社Doog)	JP	PC02 산업용 AMR·AGV
+P-1811	Burro(구 Augean Robotics)	US	PC02 산업용 AMR·AGV
+P-1812	히타치물류(日立物流)	JP	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1813	PAL(株式会社PAL)	JP	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1814	한국자동차연구원	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-1815	대구기계부품연구원	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-1816	静岡県警察	JP	PC24 공공·지원·인증 기관, 협회, 표준
+P-1817	Arrive AI	US	PC01 배송 로봇(서비스형)
+P-1818	Avride	US	PC01 배송 로봇(서비스형)
+P-1819	Kiwibot	US	PC01 배송 로봇(서비스형)
+P-1820	Amazon(Scout)	US	PC01 배송 로봇(서비스형)
+P-1821	Voxware	US	PC12 PTL·전자라벨·피킹 지원
+P-1822	케이아이에스에스(株式会社ケイ・アイ・エス・エス, KISS)	JP	PC20 물류·병원 자동화 SI·컨설팅
+P-1823	미쓰이창고(三井倉庫)	JP	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1824	Hytrol Conveyor	US	PC14 컨베이어·트레이 핸들링·버퍼
+P-1825	쓰바키모토체인(椿本チエイン)	JP	PC14 컨베이어·트레이 핸들링·버퍼
+P-1826	Zhejiang Rigor Logistics Technology	CN	PC14 컨베이어·트레이 핸들링·버퍼
+P-1827	Siemens Healthcare Diagnostics(구 Bayer Corp 특허 승계)	US	PC14 컨베이어·트레이 핸들링·버퍼
+P-1828	Shanghai Louda Logistics Technology Center	CN	PC14 컨베이어·트레이 핸들링·버퍼
+P-1829	曼彻彼斯智慧科技(广州)	CN	PC20 물류·병원 자동화 SI·컨설팅
+P-1830	Adafruit Industries	US	PC13 식별
+P-1831	Vulcan RFID	US	PC13 식별
+P-1832	NXP Semiconductors	NL	PC13 식별
+P-1833	Avery Dennison Smartrac	US	PC13 식별
+P-1834	フェニックス(Phoenix)	JP	PC13 식별
+P-1835	Brigham and Women's Hospital 연구팀	US	PC22 대학·연구소
+P-1836	University College Cork 연구팀	IE	PC22 대학·연구소
+P-1837	LG경제연구원	KR	PC22 대학·연구소
+P-1838	Qorvo	US	PC25 RTLS·호출·알림
+P-1839	University of Parma 공학·건축학과	IT	PC22 대학·연구소
+P-1840	분당서울대학교병원	KR	PC22 대학·연구소
+P-1841	Emanate Wireless	US	PC25 RTLS·호출·알림
+P-1842	Silicon Labs	US	PC25 RTLS·호출·알림
+P-1843	아이모브(IMOB)	KR	PC25 RTLS·호출·알림
+P-1844	쥴릭파마코리아	KR	PC19 병원 물류 SPD·구매대행·의료 유통
+P-1845	지오플랜	KR	PC25 RTLS·호출·알림
+P-1846	웨어비	KR	PC25 RTLS·호출·알림
+P-1847	비엠솔루션	KR	PC25 RTLS·호출·알림
+P-1848	Clean Room Solutions		PC26 인접 사례 사업자
+P-1849	Medical University of Vienna·Vienna General Hospital 연구팀	AT	PC22 대학·연구소
+P-1850	Penn Medicine(Hospital of the University of Pennsylvania)	US	PC22 대학·연구소
+P-1851	포항공과대학교(POSTECH)	KR	PC22 대학·연구소
+P-1852	케이스랩	KR	PC26 인접 사례 사업자
+P-1853	동행퓨어	KR	PC23 렌탈·리스·보험
+P-1854	Asmech Systems	GB	PC14 컨베이어·트레이 핸들링·버퍼
+P-1855	UV Technology Limited	GB	PC14 컨베이어·트레이 핸들링·버퍼
+P-1856	Dinies Technologies	DE	PC14 컨베이어·트레이 핸들링·버퍼
+P-1857	씨스콜(Syscall)	KR	PC25 RTLS·호출·알림
+P-1858	컴퓨존	KR	PC25 RTLS·호출·알림
+P-1859	케어마인더	KR	PC25 RTLS·호출·알림
+P-1860	Theatro	US	PC25 RTLS·호출·알림
+P-1861	Motorola Solutions	US	PC25 RTLS·호출·알림
+P-1862	The Container Store	US	PC26 인접 사례 사업자
+P-1863	Schneider Electric(APC)	FR	PC26 인접 사례 사업자
+P-1864	다나와	KR	PC26 인접 사례 사업자
+P-1865	CyberPower Systems	TW	PC26 인접 사례 사업자
+P-1866	Tripp Lite(Eaton)	US	PC26 인접 사례 사업자
+P-1867	Dell Technologies	US	PC20 물류·병원 자동화 SI·컨설팅
+P-1868	Raspberry Pi Ltd	GB	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-1869	Bio Business	EG	PC26 인접 사례 사업자
+P-1870	Fast Medical Devices	IT	PC26 인접 사례 사업자
+P-1871	Espressif Systems	CN	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-1872	엘레파츠	KR	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-1873	디바이스마트	KR	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-1874	Arduino	IT	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-1875	Finder	IT	PC21 기구·제어 설계·시제품 제작·제조 매칭
+P-1876	Emblation	GB	PC26 인접 사례 사업자
+P-1877	과학기술정보통신부 ICT 규제샌드박스 심의위원회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-1878	국무조정실(신산업 규제혁신위원회)	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-1879	대한약사회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-1880	대한한약사회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-1881	大正製薬(다이쇼제약)	JP	PC26 인접 사례 사업자
+P-1882	厚生労働省(후생노동성) 医薬局	JP	PC24 공공·지원·인증 기관, 협회, 표준
+P-1883	内閣官房(新技術等実証制度)	JP	PC24 공공·지원·인증 기관, 협회, 표준
+P-1884	MedAvail Holdings	US	PC06 약국·조제 자동화
+P-1885	Express Scripts	US	PC26 인접 사례 사업자
+P-1886	CVS Pharmacy	US	PC26 인접 사례 사업자
+P-1887	国家药品监督管理局(NMPA)	CN	PC24 공공·지원·인증 기관, 협회, 표준
+P-1888	南京市市场监督管理局	CN	PC24 공공·지원·인증 기관, 협회, 표준
+P-1889	북경시(北京市) 약품 감독 당국	CN	PC24 공공·지원·인증 기관, 협회, 표준
+P-1890	京东健康(JD Health)·京东大药房/秒送大药房	CN	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1891	DocMorris	NL	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1892	Bundesgerichtshof(독일 연방대법원)	DE	PC24 공공·지원·인증 기관, 협회, 표준
+P-1893	iA (Innovation Associates)	US	PC06 약국·조제 자동화
+P-1894	미국 보훈부(VA) CMOP	US	PC24 공공·지원·인증 기관, 협회, 표준
+P-1895	온라인팜	KR	PC08 상업용 자판기·쇼케이스·키오스크 제작
+P-1896	SK브로드밴드	KR	PC08 상업용 자판기·쇼케이스·키오스크 제작
+P-1897	이마트24	KR	PC26 인접 사례 사업자
+P-1898	BGF리테일(CU)	KR	PC26 인접 사례 사업자
+P-1899	Amazon Just Walk Out	US	PC13 식별
+P-1900	CBORD	US	PC26 인접 사례 사업자
+P-1901	Cleveron	EE	PC11 소형 AS/RS·VLM
+P-1902	Bell & Howell	US	PC20 물류·병원 자동화 SI·컨설팅
+P-1903	Migros	CH	PC26 인접 사례 사업자
+P-1904	ICA	SE	PC26 인접 사례 사업자
+P-1905	Matkahuolto	FI	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1906	Beckman Coulter	US	PC14 컨베이어·트레이 핸들링·버퍼
+P-1907	Siemens Healthineers	DE	PC14 컨베이어·트레이 핸들링·버퍼
+P-1908	Hitachi High-Tech	JP	PC14 컨베이어·트레이 핸들링·버퍼
+P-1909	A&T Corporation	JP	PC14 컨베이어·트레이 핸들링·버퍼
+P-1910	迈瑞医疗(Mindray)	CN	PC14 컨베이어·트레이 핸들링·버퍼
+P-1911	安图生物(Autobio)	CN	PC14 컨베이어·트레이 핸들링·버퍼
+P-1912	亚辉龙(YHLO)	CN	PC14 컨베이어·트레이 핸들링·버퍼
+P-1913	迈克生物(Maccura)	CN	PC14 컨베이어·트레이 핸들링·버퍼
+P-1914	Biosero	US	PC20 물류·병원 자동화 SI·컨설팅
+P-1915	Sarstedt	DE	PC14 컨베이어·트레이 핸들링·버퍼
+P-1916	국토교통부·항공안전기술원(드론실증도시 구축사업)	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-1917	태경전자	KR	PC26 인접 사례 사업자
+P-1918	KAIST	KR	PC22 대학·연구소
+P-1919	Matternet	US	PC26 인접 사례 사업자
+P-1920	Swiss Post	CH	PC26 인접 사례 사업자
+P-1921	美团无人机(Meituan Drone)	CN	PC26 인접 사례 사업자
+P-1922	济南低空经济发展集团	CN	PC26 인접 사례 사업자
+P-1923	川崎重工業(Kawasaki Heavy Industries)	JP	PC01 배송 로봇(서비스형)
+P-1924	アーストレックロボティクス	JP	PC01 배송 로봇(서비스형)
+P-1925	大阪商工会議所	JP	PC24 공공·지원·인증 기관, 협회, 표준
+P-1926	新正源机器人(苏州)	CN	PC01 배송 로봇(서비스형)
+P-1927	California Computer Research	US	PC14 컨베이어·트레이 핸들링·버퍼
+P-1928	Ceterio Oy	FI	PC01 배송 로봇(서비스형)
+P-1929	Tuomi Logistiikka Oy	FI	PC19 병원 물류 SPD·구매대행·의료 유통
+P-1930	Tampere University(AI Hub Tampere)	FI	PC22 대학·연구소
+P-1931	Aalborg University 계획학과	DK	PC22 대학·연구소
+P-1932	三菱電機 先端技術総合研究所	JP	PC04 자동문·출입·승강기 연동
+P-1933	云迹科技(YUNJI Technology)	CN	PC01 배송 로봇(서비스형)
+P-1934	서강대학교 전자공학과	KR	PC22 대학·연구소
+P-1935	NIOSH(미국 국립산업안전보건연구원) 안전연구부	US	PC24 공공·지원·인증 기관, 협회, 표준
+P-1936	한국노동연구원	KR	PC22 대학·연구소
+P-1937	Hasselt University	BE	PC22 대학·연구소
+P-1938	Odoo S.A.	BE	PC16 WMS·재고관리
+P-1939	Frappe Technologies	IN	PC16 WMS·재고관리
+P-1940	Earthians(Marley Health 관리)		PC18 의원 EMR·병원 운영 SaaS
+P-1941	ECOSIRE		PC20 물류·병원 자동화 SI·컨설팅
+P-1942	Agile Infoways		PC20 물류·병원 자동화 SI·컨설팅
+P-1943	Monos Pharma Trade		PC19 병원 물류 SPD·구매대행·의료 유통
+P-1944	Cerevantix		PC16 WMS·재고관리
+P-1945	HL7 International (Orders and Observations WG)	US	PC24 공공·지원·인증 기관, 협회, 표준
+P-1946	IHE Pharmacy Technical Committee		PC24 공공·지원·인증 기관, 협회, 표준
+P-1947	비주얼터미놀로지	KR	PC18 의원 EMR·병원 운영 SaaS
+P-1948	아이알엠	KR	PC18 의원 EMR·병원 운영 SaaS
+P-1949	카카오헬스케어	KR	PC18 의원 EMR·병원 운영 SaaS
+P-1950	평화이즈	KR	PC18 의원 EMR·병원 운영 SaaS
+P-1951	헬스올	KR	PC18 의원 EMR·병원 운영 SaaS
+P-1952	헬스허브	KR	PC18 의원 EMR·병원 운영 SaaS
+P-1953	분당서울대병원	KR	PC26 인접 사례 사업자
+P-1954	GS1	BE	PC24 공공·지원·인증 기관, 협회, 표준
+P-1955	AnyLogic	US	PC20 물류·병원 자동화 SI·컨설팅
+P-1956	FlexSim(Autodesk FlexSim)	US	PC20 물류·병원 자동화 SI·컨설팅
+P-1957	Simio	US	PC20 물류·병원 자동화 SI·컨설팅
+P-1958	ProModel	US	PC20 물류·병원 자동화 SI·컨설팅
+P-1959	SIMUL8		PC20 물류·병원 자동화 SI·컨설팅
+P-1960	NVIDIA	US	PC20 물류·병원 자동화 SI·컨설팅
+P-1961	Cyberbotics	CH	PC20 물류·병원 자동화 SI·컨설팅
+P-1962	Gazebo 프로젝트(Intrinsic 유지관리 연락처)		PC20 물류·병원 자동화 SI·컨설팅
+P-1963	Amazon Web Services(AWS RoboMaker)	US	PC20 물류·병원 자동화 SI·컨설팅
+P-1964	University of Arkansas / Clemson 연구진(Bhosekar·Eksioglu·Isik)	US	PC22 대학·연구소
+P-1965	University of Virginia(병원 배송 로봇 시뮬레이션 연구)	US	PC22 대학·연구소
+P-1966	Politecnico di Torino	IT	PC22 대학·연구소
+P-1967	MOSIMTEC	US	PC20 물류·병원 자동화 SI·컨설팅
+P-1968	Decision Lab		PC20 물류·병원 자동화 SI·컨설팅
+P-1969	Migros Online	CH	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-1970	이노쏘비	KR	PC20 물류·병원 자동화 SI·컨설팅
+P-1971	서울산업대학교(현 서울과학기술대) 연구진	KR	PC22 대학·연구소
+P-1972	University Health Network(UHN)	CA	PC26 인접 사례 사업자
+P-1973	Alberta Health Services	CA	PC26 인접 사례 사업자
+P-1974	MEDITECH	US	PC18 의원 EMR·병원 운영 SaaS
+P-1975	Materials Management Microsystems(현 Steris 권리)	US	PC19 병원 물류 SPD·구매대행·의료 유통
+P-1976	MRPeasy	EE	PC16 WMS·재고관리
+P-1977	Prediko		PC16 WMS·재고관리
+P-1978	케어랩스(굿닥)	KR	PC18 의원 EMR·병원 운영 SaaS
+P-1979	레이어드허브	KR	PC18 의원 EMR·병원 운영 SaaS
+P-1980	애프터닥	KR	PC18 의원 EMR·병원 운영 SaaS
+P-1981	리비짓(모션랩스)	KR	PC18 의원 EMR·병원 운영 SaaS
+P-1982	NexHealth	US	PC18 의원 EMR·병원 운영 SaaS
+P-1983	Zocdoc	US	PC18 의원 EMR·병원 운영 SaaS
+P-1984	Cortico	CA	PC18 의원 EMR·병원 운영 SaaS
+P-1985	GMOリザーブプラス	JP	PC18 의원 EMR·병원 운영 SaaS
+P-1986	リクルート(Airリザーブ)	JP	PC18 의원 EMR·병원 운영 SaaS
+P-1987	Botlogy	JP	PC18 의원 EMR·병원 운영 SaaS
+P-1988	ヨヤクル	JP	PC18 의원 EMR·병원 운영 SaaS
+P-1989	アイアコス	JP	PC18 의원 EMR·병원 운영 SaaS
+P-1990	メドピア	JP	PC18 의원 EMR·병원 운영 SaaS
+P-1991	peerNIST	JP	PC18 의원 EMR·병원 운영 SaaS
+P-1992	メディ・ウェブ	JP	PC18 의원 EMR·병원 운영 SaaS
+P-1993	ABC诊所管家	CN	PC18 의원 EMR·병원 운영 SaaS
+P-1994	春播万象(北京)科技	CN	PC18 의원 EMR·병원 운영 SaaS
+P-1995	미래에셋증권 리서치센터	KR	PC20 물류·병원 자동화 SI·컨설팅
+P-1996	삼일PwC경영연구원	KR	PC20 물류·병원 자동화 SI·컨설팅
+P-1997	Grand View Research	US	PC20 물류·병원 자동화 SI·컨설팅
+P-1998	IMARC Group	IN	PC20 물류·병원 자동화 SI·컨설팅
+P-1999	클래시스	KR	PC26 인접 사례 사업자
+P-2000	제이시스메디칼	KR	PC26 인접 사례 사업자
+P-2001	InMode	IL	PC26 인접 사례 사업자
+P-2002	휴젤	KR	PC26 인접 사례 사업자
+P-2003	파마리서치	KR	PC26 인접 사례 사업자
+P-2004	Guidepoint Qsight	US	PC20 물류·병원 자동화 SI·컨설팅
+P-2005	Skytale Group	US	PC20 물류·병원 자동화 SI·컨설팅
+P-2006	서울시 민생사법경찰국	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-2007	Unitree Robotics	CN	PC26 인접 사례 사업자
+P-2008	Qiq	JP	PC26 인접 사례 사업자
+P-2009	Zils	JP	PC26 인접 사례 사업자
+P-2010	法政大学 地域研究センター	JP	PC22 대학·연구소
+P-2011	LogisticsIQ	IN	PC20 물류·병원 자동화 SI·컨설팅
+P-2012	GII(Global Information Inc.)	JP	PC20 물류·병원 자동화 SI·컨설팅
+P-2013	日本ロジスティクスシステム協会(JILS)	JP	PC24 공공·지원·인증 기관, 협회, 표준
+P-2014	日本物流システム機器協会	JP	PC24 공공·지원·인증 기관, 협회, 표준
+P-2015	村田機械	JP	PC11 소형 AS/RS·VLM
+P-2016	IHI物流産業システム	JP	PC11 소형 AS/RS·VLM
+P-2017	オークラ輸送機	JP	PC14 컨베이어·트레이 핸들링·버퍼
+P-2018	オカムラ	JP	PC11 소형 AS/RS·VLM
+P-2019	三機工業	JP	PC20 물류·병원 자동화 SI·컨설팅
+P-2020	住友重機械搬送システム	JP	PC14 컨베이어·트레이 핸들링·버퍼
+P-2021	西部電機	JP	PC11 소형 AS/RS·VLM
+P-2022	第一工業	JP	PC14 컨베이어·트레이 핸들링·버퍼
+P-2023	ダイフク	JP	PC11 소형 AS/RS·VLM
+P-2024	タクテック	JP	PC14 컨베이어·트레이 핸들링·버퍼
+P-2025	トーヨーカネツ	JP	PC14 컨베이어·트레이 핸들링·버퍼
+P-2026	豊田自動織機	JP	PC02 산업용 AMR·AGV
+P-2027	高工机器人产业研究所(GGII)	CN	PC20 물류·병원 자동화 SI·컨설팅
+P-2028	前瞻产业研究院	CN	PC20 물류·병원 자동화 SI·컨설팅
+P-2029	极智嘉(Geek+)	CN	PC28 토트·랙 이송 로봇(ACR·GTP)
+P-2030	凯乐士	CN	PC28 토트·랙 이송 로봇(ACR·GTP)
+P-2031	翼菲科技	CN	PC09 피스 피킹·로봇팔 키팅
+P-2032	仙工智能	CN	PC17 WCS·WES·플릿 관리·연동 미들웨어
+P-2033	斯坦德	CN	PC02 산업용 AMR·AGV
+P-2034	优艾智合	CN	PC02 산업용 AMR·AGV
+P-2035	诺力股份	CN	PC02 산업용 AMR·AGV
+P-2036	海康机器人	CN	PC02 산업용 AMR·AGV
+P-2037	机科股份	CN	PC02 산업용 AMR·AGV
+P-2038	International Federation of Robotics(IFR)	DE	PC24 공공·지원·인증 기관, 협회, 표준
+P-2039	Deloitte	US	PC20 물류·병원 자동화 SI·컨설팅
+P-2040	Peerless Research Group	US	PC20 물류·병원 자동화 SI·컨설팅
+P-2041	The Robotics Group	US	PC20 물류·병원 자동화 SI·컨설팅
+P-2042	KOTRA Invest Korea	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-2043	정보통신정책연구원(KISDI)	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-2044	KB손해보험	KR	PC23 렌탈·리스·보험
+P-2045	삼성화재	KR	PC23 렌탈·리스·보험
+P-2046	롯데손해보험	KR	PC23 렌탈·리스·보험
+P-2047	로보와이드	KR	PC23 렌탈·리스·보험
+P-2048	한국무역보험공사	KR	PC23 렌탈·리스·보험
+P-2049	자본재공제조합	KR	PC23 렌탈·리스·보험
+P-2050	KDB캐피탈	KR	PC23 렌탈·리스·보험
+P-2051	東京海上日動火災保険(도쿄해상일동화재보험)	JP	PC23 렌탈·리스·보험
+P-2052	あいおいニッセイ同和損害保険(아이오이닛세이도와손보)	JP	PC23 렌탈·리스·보험
+P-2053	オリックス・レンテック(오릭스·렌텍)	JP	PC23 렌탈·리스·보험
+P-2054	Koop Technologies	US	PC23 렌탈·리스·보험
+P-2055	CJ Coleman	GB	PC23 렌탈·리스·보험
+P-2056	Axis Insurance	US	PC23 렌탈·리스·보험
+P-2057	中国太平洋保险(CPIC, 중국태평양보험)	CN	PC23 렌탈·리스·보험
+P-2058	中国人民保险(PICC, 중국인민보험)	CN	PC23 렌탈·리스·보험
+P-2059	AGIBOT / Sharebot	CN	PC23 렌탈·리스·보험
+P-2060	한국보건의료연구원(NECA)	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-2061	대한의사협회·대한치과의사협회·대한한의사협회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-2062	AHPRA(Australian Health Practitioner Regulation Agency)	AU	PC24 공공·지원·인증 기관, 협회, 표준
+P-2063	K-Future Tech(가온그룹 자회사)	KR	PC01 배송 로봇(서비스형)
+P-2064	Segway(세그웨이)	CN	PC01 배송 로봇(서비스형)
+P-2065	Uber	US	PC26 인접 사례 사업자
+P-2066	MotionTech	GB	PC20 물류·병원 자동화 SI·컨설팅
+P-2067	Asda	GB	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-2068	Next	GB	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-2069	현대로보틱스	KR	PC10 협동로봇
+P-2070	富士フイルム(후지필름)	JP	PC19 병원 물류 SPD·구매대행·의료 유통
+P-2071	Università degli Studi Roma Tre(공학과) / Università dell'Aquila(산업·정보·경제공학과)	IT	PC22 대학·연구소
+P-2072	TU Wien(Professional MBA Automotive Industry)	AT	PC22 대학·연구소
+P-2073	Chalmers University of Technology 기술경영·경제학과	SE	PC22 대학·연구소
+P-2074	Duke University(수술기구 RFID 측정 연구진)	US	PC22 대학·연구소
+P-2075	Auburn University RFID Lab	US	PC22 대학·연구소
+P-2076	Mojix	US	PC13 식별
+P-2077	FUJI	JP	PC09 피스 피킹·로봇팔 키팅
+P-2078	一汽物流有限公司(FAW Logistics)	CN	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-2079	奥特能搬运设备	CN	PC02 산업용 AMR·AGV
+P-2080	Lerch Bates	US	PC20 물류·병원 자동화 SI·컨설팅
+P-2081	Porsche Consulting	DE	PC20 물류·병원 자동화 SI·컨설팅
+P-2082	Hellmann Worldwide Logistics	US	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-2083	노태린앤어소시에이츠(매거진HD)	KR	PC20 물류·병원 자동화 SI·컨설팅
+P-2084	한국의료복지건축학회	KR	PC24 공공·지원·인증 기관, 협회, 표준
+P-2085	성균관대학교 기계공학부 Robotics Innovatory	KR	PC22 대학·연구소
+P-2086	KAIST 항공우주공학과 ARML(Aerospace Robotics and Mechanisms Laboratory)	KR	PC22 대학·연구소
+P-2087	한국과학기술연구원(KIST) 지능로봇연구단	KR	PC22 대학·연구소
+P-2088	한양대학교 ERICA 융합로봇공학과·스마트융합공학부	KR	PC22 대학·연구소
+P-2089	Western Norway University of Applied Sciences(HVL)	NO	PC22 대학·연구소
+P-2090	Robotic Systems and Technologies(PenelopeCS)	US	PC09 피스 피킹·로봇팔 키팅
+P-2091	Columbia University(의과대학)	US	PC22 대학·연구소
+P-2092	서울대학교 DYROS(로보틱스 연구실)	KR	PC22 대학·연구소
+P-2093	서울대학교·부산대학교(로봇산업기술개발사업 참여기관)	KR	PC22 대학·연구소
+P-2094	Shenzhen Wellwit Robotics	CN	PC02 산업용 AMR·AGV
+P-2095	Zhongjiang Robot (Guangdong)	CN	PC02 산업용 AMR·AGV
+P-2096	Zhejiang IPLUSMOBOT Technology	CN	PC02 산업용 AMR·AGV
+P-2097	GALAXIS(凯乐士)	CN	PC02 산업용 AMR·AGV
+P-2098	Hyperion Automation	US	PC03 AMR 상부 모듈·인계 장치
+P-2099	Inser Robótica		PC20 물류·병원 자동화 SI·컨설팅
+P-2100	YOUIBOT(优艾智合)	CN	PC02 산업용 AMR·AGV
+P-2101	Signode	US	PC02 산업용 AMR·AGV
+P-2102	SIASUN(新松)	CN	PC02 산업용 AMR·AGV
+P-2103	RobotsAsia		PC20 물류·병원 자동화 SI·컨설팅
+P-2104	Industry Alpha	JP	PC02 산업용 AMR·AGV
+P-2105	롯데글로벌로지스	KR	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-2106	BarcodesInc(Bastian Solutions 계열)	US	PC20 물류·병원 자동화 SI·컨설팅
+P-2107	NorthShore Care Supply	US	PC27 풀필먼트 서비스·3PL·다크스토어 운영
+P-2108	ARUP Laboratories	US	PC26 인접 사례 사업자
+P-2109	Reeman(锐曼)	CN	PC02 산업용 AMR·AGV
+P-2110	三共精機(Sankyo Seiki)	JP	PC20 물류·병원 자동화 SI·컨설팅
+P-2111	シナノケンシ(Shinano Kenshi)	JP	PC02 산업용 AMR·AGV
+P-2112	REALIZE(FIG 그룹)	JP	PC01 배송 로봇(서비스형)
+P-2113	FlexQube	SE	PC02 산업용 AMR·AGV
+P-2114	Hunan Cizon Robot Co., Ltd.	CN	PC02 산업용 AMR·AGV
+P-2115	Dalian Jialin Machine Manufacture Co., Ltd.	CN	PC02 산업용 AMR·AGV
+P-2116	Guangzhou Nerch Intelligent Technology Co., Ltd.	CN	PC02 산업용 AMR·AGV
+P-2117	Anwha (Shanghai) Automation Engineering Co., Ltd.	CN	PC02 산업용 AMR·AGV
+P-2118	Tuling Robotics (Dongguan) Co., Ltd.	CN	PC02 산업용 AMR·AGV
+P-2119	(주)이노텍	KR	PC02 산업용 AMR·AGV
+P-2120	東京機械製作所/KKS	JP	PC02 산업용 AMR·AGV
+P-2121	마코메연구소(MACOME)	JP	PC02 산업용 AMR·AGV
+P-2122	Naviq		PC02 산업용 AMR·AGV
+P-2123	LabFriend	AU	PC02 산업용 AMR·AGV
+P-2124	SAFELOG	DE	PC02 산업용 AMR·AGV
+P-2125	Wuxi Xinje Electric Co., Ltd.(信捷電気)	CN	PC02 산업용 AMR·AGV
+P-2126	(주)오토라트	KR	PC02 산업용 AMR·AGV
+P-2127	한국생산기술연구원(KITECH) 정밀가공제어그룹	KR	PC22 대학·연구소
+P-2128	Novus Hi-Tech		PC02 산업용 AMR·AGV
+P-2129	EK Robotics(Neura Mobile Robots)	DE	PC02 산업용 AMR·AGV
+P-2130	SSI SCHÄFER	DE	PC02 산업용 AMR·AGV
+P-2131	Zhejiang Tongzhu Technology Co., Ltd.(TZBOT)	CN	PC02 산업용 AMR·AGV
+P-2132	메이덴샤(明電舎)	JP	PC02 산업용 AMR·AGV
+P-2133	소프트뱅크(SoftBank Corp.)	JP	PC20 물류·병원 자동화 SI·컨설팅
+P-2134	헤즈(株式会社ヘッズ)	JP	PC02 산업용 AMR·AGV
+P-2135	삼미정공	KR	PC02 산업용 AMR·AGV
+P-2136	스마트루프코리아	KR	PC02 산업용 AMR·AGV
+P-2137	수도의과대학 부속 베이징 지수이탄병원(北京积水潭医院)	CN	PC26 인접 사례 사업자
