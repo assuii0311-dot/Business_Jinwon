@@ -56,11 +56,17 @@ SUPPF = os.path.join(B, "out", "supp_points.json")
 if os.path.exists(SUPPF):
     for st in json.load(open(SUPPF, encoding="utf-8"))["types"]:
         if st["id"] not in types:
-            errs.append(f"보충 가격의 유형이 비용 묶음에 없음 {st['id']}")
-            continue
+            if st["id"] in AT and not st["id"].startswith("TE-"):
+                types[st["id"]] = {"id": st["id"], "unit": "", "points": [], "dropped": []}
+            else:
+                errs.append(f"보충 가격의 유형이 비용 묶음에 없음 {st['id']}")
+                continue
         types[st["id"]] = dict(types[st["id"]])
         types[st["id"]]["points"] = list(types[st["id"]].get("points") or []) + st["points"]
         types[st["id"]]["dropped"] = list(types[st["id"]].get("dropped") or []) + st["dropped"]
+for i in AT:  # 보충에서 새로 생긴 유형(NS-)은 비용 묶음이 없어 빈 값으로 둔다
+    if i.startswith("NS-") and i not in types:
+        types[i] = {"id": i, "unit": "", "points": [], "dropped": [], "no_data": "보충 수집에서 새로 나온 유형, 가격 자료 없음"}
 missing = [i for i in AT if i not in types]
 extra = [i for i in types if i not in AT]
 if missing:

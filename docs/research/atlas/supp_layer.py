@@ -36,7 +36,16 @@ def sheet(book, name):
 
 ev = {r["근거 ID"]: r for r in sheet("evidence-log.xlsx", "근거 기록부")}
 SUPP_EV = {k for k, r in ev.items() if s(r.get("수집 차수")).startswith("보충")}
-item = lambda e: s(ev[e]["조사 항목 ID"]) if e in ev else ""
+RC = os.path.join(B, "reclass", "reclass.json")
+RECL = {a["ev"]: a["to"] for a in json.load(open(RC, encoding="utf-8"))["assign"]} if os.path.exists(RC) else {}
+
+
+def item(e):
+    """근거의 조사 항목. NEW로 적힌 것은 도감 유형 나누기 결과(기존 유형·NS-)를 쓴다."""
+    if e not in ev:
+        return ""
+    i = s(ev[e]["조사 항목 ID"])
+    return RECL.get(e, i) if i.startswith("NEW") and RECL.get(e) in AT else i
 ids = lambda v: re.findall(r"EV-\d{4}", s(v))
 
 

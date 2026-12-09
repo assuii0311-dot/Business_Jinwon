@@ -114,7 +114,8 @@ def label(batch):
 
 # ---------------- 원자료 ----------------
 batches = []
-for f in sorted(glob.glob(os.path.join(B, "raw", "*.json"))):
+# 수집 순서(보충 S1~S5 → 메우기 G01~)대로 근거 ID를 매겨, 뒤에 묶음이 더해져도 앞 ID가 바뀌지 않게 한다
+for f in sorted(glob.glob(os.path.join(B, "raw", "*.json")), key=lambda p: (os.path.basename(p).startswith("G"), os.path.basename(p))):
     stem = os.path.splitext(os.path.basename(f))[0]
     if not re.match(r"^(S[1-5]-\d\d|G\d\d)$", stem):
         continue

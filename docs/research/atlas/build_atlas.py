@@ -110,6 +110,23 @@ ids = [r["id"] for r in recs]
 dup = sorted({i for i in ids if ids.count(i) > 1})
 stats["dup_ids"] = dup
 
+# 보충 수집에서 나온 새 유형(reclass/reclass.json의 new_types, ID NS-nn): 도감 칸을 입력 자료만으로 채운다
+RCF = f"{BASE}/reclass/reclass.json"
+RC = json.load(open(RCF, encoding="utf-8")) if os.path.exists(RCF) else None
+if RC:
+    for n in RC.get("new_types", []):
+        items = [a for a in RC.get("assign", []) if a.get("to") == n["id"]]
+        cards = [c["nc"] for c in RC.get("cards", []) if c.get("to") == n["id"]]
+        recs.append({"id": n["id"], "class": n.get("class", ""), "name": n.get("name", ""), "name_en": n.get("name_en", ""),
+                     "what": n.get("what", ""), "looks": n.get("looks", "자료 없음"), "how": n.get("how", ""), "flow": n.get("flow") or [],
+                     "scale": "자료 없음", "size": "자료 없음", "capacity": "자료 없음", "price": "자료 없음", "price_type": "자료 없음",
+                     "hospital": "자료 없음", "other": "자료 없음", "korea": "자료 없음", "cases": {"hospital": 0, "other": 0, "examples": []},
+                     "watch": "", "variants": [], "products": [{"name": e, "maker": "", "country": "", "field": "", "url": "", "src": ""} for e in n.get("examples") or []],
+                     "videos": [], "search_en": n.get("search_en", ""), "evidence": n.get("evidence") or [a["ev"] for a in items],
+                     "flags": [f"보충 수집 근거 {len(items)}건" + (f", 새 방식 카드 {', '.join(cards)}" if cards else "") + "에서 새로 뽑은 유형(reclass)"],
+                     "data_level": "얇음", "why_new": n.get("why_new", ""), "_grp": "보충", "_new": 1})
+    stats["supp_new_types"] = len(RC.get("new_types", []))
+    stats["types_final"] = len(recs)
 os.makedirs(f"{BASE}/site", exist_ok=True)
 COSTF = f"{BASE}/cost.json"
 CO = json.load(open(COSTF, encoding="utf-8")) if os.path.exists(COSTF) else None
@@ -149,7 +166,7 @@ for row in [[
     ["목적", "서비스 형상을 정하기 전에 기기 유형을 최대한 많이, 빨리 알아보기 위한 자료. 평가·추천이 아니다. 점수는 형상이 정해진 뒤 같은 유형 안에서만 매긴다."],
     ["자료", "R1 기술 카드·근거·사례·플레이어 목록만 옮겼다. 각 값은 근거 ID(EV), 사례 ID(CA), 플레이어 ID(P)로 거슬러 간다."],
     ["원문 대조", "원문 대조 결과가 '일부 다름'·'원문에 없음'인 근거는 대조 메모의 값을 썼고 '원문 대조' 칸에 적었다."],
-    ["새 유형", "어느 기술 카드에도 맞지 않아 근거·사례·플레이어에서 새로 뽑은 유형은 ID가 NEW-G#-nn 이다."],
+    ["새 유형", "어느 기술 카드에도 맞지 않아 근거·사례·플레이어에서 새로 뽑은 유형은 ID가 NEW-G#-nn 이다." + (" 보충 수집에서 수집자가 'NEW'로 적은 근거와 새 방식 카드를 기존 유형과 대조해 새로 뽑은 유형은 NS-nn 이다(reclass/reclass.json, 근거만 있고 크기·가격 칸은 비어 있다)." if RC else "")],
     ["도입 사례", "사례 기록부에 병원 도입 사례가 있으면 병원, 병원 밖 사례가 있으면 병원 밖. 병원·병원 밖 칸의 서술은 사례가 없어도 근거에 나온 쓰임을 적은 것이다."],
     ["시트", "유형(한 줄에 유형 하나), 변형(유형 안의 형태), 제품(대표 제품과 링크), 비용 근거(가격 근거의 금액 하나가 한 줄), 환율"],
     ["예상 비용", "유형 시트의 '1개 구매'·'월 렌탈' 칸은 비용 근거 시트에서 유형 1개 단가인 금액만 골라 원화 최저~최고를 낸 수식이다. 설치·연동·유지보수·부품·사업 총액은 비용 근거 시트에만 있다. 환율 시트의 노란 칸을 고치면 다시 계산된다. 물가 보정 없음."],
@@ -266,6 +283,7 @@ if REPO:
         shutil.copy(COSTF, f"{REPO}/atlas/cost.json")
     if SU:
         shutil.copy(SUPPF, f"{REPO}/atlas/supp.json")
+
 
 print(json.dumps({k: (v if not isinstance(v, list) else (len(v), v[:12])) for k, v in stats.items()},
                  ensure_ascii=False, indent=1))

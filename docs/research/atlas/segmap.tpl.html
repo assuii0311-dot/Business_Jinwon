@@ -92,7 +92,7 @@ details.un summary{cursor:pointer;font-weight:800;min-height:36px}
 <div>
 <h1>구간 지도</h1>
 <p class="lede">사람이 넣어 둔 물건이 로봇에게 넘어가고(1), 로봇이 옮기고(2), 두고 돌아오고(3), 이것이 되풀이되는(4) 네 구간마다 어떤 기기 유형과 방식이 쓰이는지, 값과 인계 사양이 얼마나 모였는지 보여 준다. 네 구간을 한 현장에서 이어서 갖춘 사례(0)도 모았다. 평가나 추천이 아니다.</p>
-<p class="nav"><a href="device-atlas.html">기기 유형 도감으로 가기</a></p>
+<p class="nav"><a href="%%ATLAS%%">기기 유형 도감으로 가기</a></p>
 </div>
 <div class="figs" id="figs"></div>
 </div>
@@ -157,7 +157,7 @@ function typesView(k){
   const d=SEG.find(s=>s[0]===k);
   return `<h2>${k==='기타'?'기타':'구간 '+esc(k)} ${esc(d[1])}</h2><p class="def">${esc(d[2])} 이 구간 근거가 많은 유형부터.</p>
 ${ts.length?`<div class="tbl"><table class="stack"><thead><tr><th>유형</th><th>근거</th><th>방식(원문 표현, 이 구간)</th><th>1개 구매</th><th>B2B 게시가</th><th>금액 근거</th><th>인계 사양</th><th>체인 사례</th><th>국내 공급</th><th>결정 칸</th></tr></thead><tbody>
-${ts.map(t=>`<tr><td data-l="유형" class="tyc"><span><a class="ty" href="device-atlas.html#${encodeURIComponent(t.id)}">${esc(t.n)}</a><br><span class="id">${esc(t.id)} · ${esc(t.w)}</span></span></td><td data-l="근거" class="num">${t.seg[k]}</td><td data-l="방식"><span class="m">${esc((t.segm[k]||[]).join(' / '))}</span></td><td data-l="1개 구매" class="num">${esc(wr(t.buy)||(t.rent?'월 '+wr(t.rent):''))}</td><td data-l="B2B" class="num">${esc(wr(t.b2b))}</td><td data-l="금액 근거" class="num">${t.np||''}</td><td data-l="인계 사양" class="num">${t.hs||''}</td><td data-l="체인 사례" class="num">${t.cc||''}</td><td data-l="국내 공급" class="num">${t.ds||''}</td><td data-l="결정 칸" class="dcc">${dc(t.fill)}</td></tr>`).join('')}</tbody></table></div>`:'<p class="empty">맞는 유형이 없다.</p>'}
+${ts.map(t=>`<tr><td data-l="유형" class="tyc"><span><a class="ty" href="%%ATLAS%%#${encodeURIComponent(t.id)}">${esc(t.n)}</a><br><span class="id">${esc(t.id)} · ${esc(t.w)}</span></span></td><td data-l="근거" class="num">${t.seg[k]}</td><td data-l="방식"><span class="m">${esc((t.segm[k]||[]).join(' / '))}</span></td><td data-l="1개 구매" class="num">${esc(wr(t.buy)||(t.rent?'월 '+wr(t.rent):''))}</td><td data-l="B2B" class="num">${esc(wr(t.b2b))}</td><td data-l="금액 근거" class="num">${t.np||''}</td><td data-l="인계 사양" class="num">${t.hs||''}</td><td data-l="체인 사례" class="num">${t.cc||''}</td><td data-l="국내 공급" class="num">${t.ds||''}</td><td data-l="결정 칸" class="dcc">${dc(t.fill)}</td></tr>`).join('')}</tbody></table></div>`:'<p class="empty">맞는 유형이 없다.</p>'}
 ${un.length?`<details class="un"><summary>유형에 붙지 않은 방식 ${un.length} (조사 항목이 새 방식이거나 도감 밖)</summary><ul>${un.map(x=>`<li>${esc(x.m)} <span class="m">${x.n}건 · ${esc(x.ev.join(', '))}</span></li>`).join('')}</ul></details>`:''}`;
 }
 function chainView(){
@@ -168,7 +168,7 @@ function chainView(){
   const st=c=>`<div class="steps">${[['1',c.s1],['2',c.s2],['3',c.s3],['4',c.s4]].map(([n,v])=>`<span><b>${n}</b>${v?esc(v):'<i>출처에 없음</i>'}</span>`).join('')}</div>`;
   return `<h2>구간 0 이어서 갖춘 사례</h2><p class="def">${esc(SEG[4][2])} 분야 칩은 도입처·분야 글로 거른 것이다.</p>
 ${cs.length?`<div class="tbl"><table class="stack"><thead><tr><th>도입처</th><th>구간 1~4</th><th>건당 사람 손</th><th>처리량·가동률</th><th>고장·실패</th><th>비용</th><th>근거</th></tr></thead><tbody>
-${cs.map(c=>`<tr><td data-l="도입처"><span><b>${esc(c.w)}</b><br><span class="m">${esc([c.c,c.fd,c.p,c.st].filter(Boolean).join(' · '))}</span></span></td><td data-l="구간">${st(c)}</td><td data-l="사람 손">${esc(c.ht)}</td><td data-l="처리량">${esc([c.tp,c.up].filter(Boolean).join(' / '))}</td><td data-l="실패">${esc(c.fl)}</td><td data-l="비용">${esc(c.cost)}</td><td data-l="근거"><span class="m">${esc(c.id)} · ${esc(c.src.join(', '))}${c.vd?'<br>원문 대조: '+esc(c.vd):''}${c.t.length?'<br>유형: '+c.t.map(i=>`<a href="device-atlas.html#${encodeURIComponent(i)}">${esc(i)}</a>`).join(', '):''}</span></td></tr>`).join('')}</tbody></table></div>`:'<p class="empty">맞는 사례가 없다.</p>'}`;
+${cs.map(c=>`<tr><td data-l="도입처"><span><b>${esc(c.w)}</b><br><span class="m">${esc([c.c,c.fd,c.p,c.st].filter(Boolean).join(' · '))}</span></span></td><td data-l="구간">${st(c)}</td><td data-l="사람 손">${esc(c.ht)}</td><td data-l="처리량">${esc([c.tp,c.up].filter(Boolean).join(' / '))}</td><td data-l="실패">${esc(c.fl)}</td><td data-l="비용">${esc(c.cost)}</td><td data-l="근거"><span class="m">${esc(c.id)} · ${esc(c.src.join(', '))}${c.vd?'<br>원문 대조: '+esc(c.vd):''}${c.t.length?'<br>유형: '+c.t.map(i=>`<a href="%%ATLAS%%#${encodeURIComponent(i)}">${esc(i)}</a>`).join(', '):''}</span></td></tr>`).join('')}</tbody></table></div>`:'<p class="empty">맞는 사례가 없다.</p>'}`;
 }
 function render(){$('out').innerHTML=S.seg==='0'?chainView():typesView(S.seg);route()}
 document.addEventListener('click',e=>{

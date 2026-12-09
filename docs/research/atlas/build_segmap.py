@@ -57,7 +57,9 @@ page = open(f"{BASE}/segmap.tpl.html", encoding="utf-8").read()
 emb = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
 out = page.replace('<script type="application/json" id="embedded"></script>', '<script type="application/json" id="embedded">' + emb + "</script>")
 assert out != page
-open(f"{BASE}/site/segment-map.html", "w", encoding="utf-8").write(out)
+# 저장소에서는 도감이 device-atlas.html, 게시본(아티팩트)에서는 index.html이다
+open(f"{BASE}/site/segment-map.html", "w", encoding="utf-8").write(out.replace("%%ATLAS%%", "device-atlas.html"))
+open(f"{BASE}/site/segment-map.artifact.html", "w", encoding="utf-8").write(out.replace("%%ATLAS%%", "index.html"))
 if REPO:
     shutil.copy(f"{BASE}/site/segment-map.html", f"{REPO}/segment-map.html")
     shutil.copy(f"{BASE}/segmap.tpl.html", f"{REPO}/atlas/segmap.tpl.html")
