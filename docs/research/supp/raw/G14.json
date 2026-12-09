@@ -1,0 +1,1616 @@
+{
+ "batch": "G14",
+ "searches_used": 27,
+ "site_searches_used": 39,
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "TE-B05",
+   "segment": "2",
+   "method": "unmanned autonomous mobile robot / cobot unattended system",
+   "summary": "Universal Robots 고객 소개 페이지에 Guangzhou Li Gong Industry(广州里工, 1985년 설립)가 AIoT 기계를 연구·제조하며 cobot unattended system, unmanned autonomous mobile robot, edge computing equipment를 만든다고 적힘. UR 협동로봇을 쓴 적재·하역 플랫폼 CoSi를 소개. (분야: 제조)",
+   "field": "제조",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Universal Robots 고객 사례 페이지 Guangzhou Li Gong Industry",
+   "source_type": "기업 자료",
+   "url": "https://video.universal-robots.com/guangzhou-li-gong-industry-co-ltd",
+   "location": "회사 소개 문단",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e2",
+   "item": "TE-B05",
+   "segment": "2",
+   "method": "高寻(复合移动机器人)·高擎(智能搬运机器人)",
+   "summary": "里工 2025-06 제품 수첩(WRC 게시 PDF)에 高寻(复合移动机器人), 高擎(智能搬运机器人)과 WMS·MES가 실려 있다고 검색 결과에 요약됨. (분야: 제조)",
+   "field": "제조",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "里工产品手册 LG20250610 V2.6.9 (세계로봇대회 사이트 게시)",
+   "source_type": "기업 자료",
+   "url": "https://www.worldrobotconference.com/profile/robot/download/2025/06/26/里工产品手册LG20250610-V2.6.9_20250626141902A161.pdf",
+   "location": "",
+   "source_date": "2025-06",
+   "lang": "zh",
+   "source_check": "검색 요약",
+   "note": ""
+  },
+  {
+   "ref": "e3",
+   "item": "TE-A07",
+   "segment": "2",
+   "method": "실외 특화 무인 지게차·자율이동로봇(AMR) 솔루션",
+   "summary": "에이알247(AR24.7)은 대형 공장 동 간 물류용 자율주행 소프트웨어를 개발하며, AME 2026에서 헬리(HELI) 구동 플랫폼에 자체 센서 브래킷·전장·자율주행 SW를 통합한 실외 무인 지게차를 공개. 카메라 4, 3D 라이다 4, 2D 세이프티 라이다 3 융합. 여러 제조사 하드웨어와 SW를 연동하는 방식으로 확장 계획. (분야: 제조 공장 동 간 물류)",
+   "field": "제조",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "산업일보 2026-08-28 AME 2026 기사",
+   "source_type": "언론",
+   "url": "https://kidd.co.kr/news/247213",
+   "location": "본문",
+   "source_date": "2026-08",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e4",
+   "item": "TE-A01",
+   "segment": "2",
+   "method": "BellaBot Pro(物品搬送 서비스 로봇)",
+   "summary": "アイテックス(j-itecs.co.jp)가 HOSPEX Japan 2026(사비스로봇 구역, W2-W11)에 KLEENBOT C30·PUDU CC1 청소 로봇과 BellaBot Pro를 출품. BellaBot Pro는 의료기관 물품 반송용으로 최대 40kg 4단 트레이, LiDAR·카메라·RGBD, 최소 통과폭 65cm, 18.5인치 디스플레이라고 소개. (분야: 병원·클리닉·개호시설)",
+   "field": "병원",
+   "figure": "40",
+   "unit": "kg(최대 적재)",
+   "evidence_type": "주장",
+   "source_name": "HOSPEX Japan 2026 Webガイド 출품자 상세(アイテックス)",
+   "source_type": "전시회",
+   "url": "https://www.event-cross.com/autumn/webguide_jp_hx/company.php?no=386",
+   "location": "출품 제품 BellaBot Pro",
+   "source_date": "2026-11",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e5",
+   "item": "TE-A14",
+   "segment": "4",
+   "method": "중량 화물용 AMR, 협업형 피킹 로봇, 자동충전 도킹 시스템",
+   "summary": "XGEN ROBOT은 유럽·중동·동남아 중심으로 사업해 온 AMR 전문 기업으로 Korea Mat 2025에서 중량 화물용 AMR·협업형 피킹 로봇·자동충전 도킹 시스템을 전시. WMS·ERP 실시간 연동, 클라우드 중앙 관제(다거점·예측 유지보수), 국내 물류기업·유통 스타트업과 PoC 진행 중이라고 함. (분야: 물류창고)",
+   "field": "물류창고",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "산업일보 2025-04-24 [ICPI WEEK 2025] XGEN ROBOT 기사",
+   "source_type": "언론",
+   "url": "https://kidd.co.kr/news/241333",
+   "location": "본문",
+   "source_date": "2025-04",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e6",
+   "item": "TE-A04",
+   "segment": "2",
+   "method": "오더피킹 시스템, 구분 분류기, 제품 이송용 AMR",
+   "summary": "시선AI의 로봇 자회사 유온로보틱스가 KOREA MAT 2025에 오더피킹 시스템(피킹·빈 패킹 자동화, 비정형 객체 특화), 구분 분류기, 제품 이송용 AMR을 출품. 성주월항농협 APC와 AI 로봇 자동 포장 시스템 PoC를 진행해 파일럿 가동 시작. (분야: 물류창고·농산물 산지유통)",
+   "field": "물류창고·농산물 APC",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "벤처스퀘어 2025-04-23 기사",
+   "source_type": "언론",
+   "url": "https://venturesquare.net/966312",
+   "location": "본문",
+   "source_date": "2025-04",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e7",
+   "item": "TE-D07",
+   "segment": "1",
+   "method": "Telescopic Fork, Stacker Crane (AS/RS)",
+   "summary": "MIAS는 Telescopic Fork·Stacker Crane 등 INTRALOGISTICS SOLUTION을 제공. 텔레스코픽 포크는 스태커 크레인·AGV·리프터와의 통합 운용에 최적화 설계, 스태커 크레인은 경량~50톤, 최대 50미터 높이, AS/RS·스마트 생산라인용. (분야: 자동차·자동창고·냉동창고·2차전지)",
+   "field": "제조·창고",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "KOREA MAT 2026 참가업체 상세보기 ((주) MIAS)",
+   "source_type": "전시회",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=946BC4E8-DCA9-438D-80B7-1EC8DE53120A",
+   "location": "회사 소개·제품 소개",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e8",
+   "item": "TE-G01",
+   "segment": "1",
+   "method": "컨베이어, 자동 분류 시스템, 수직 반송기, 자동창고 시스템",
+   "summary": "㈜대광스테버는 공장·물류 자동화 SI 기업으로 컨설팅·설계·제작·설치·유지보수를 제공하며 컨베이어, 자동 분류 시스템, 수직 반송기, 자동창고 보관설비를 다룬다. (분야: 물류센터·제조)",
+   "field": "물류센터·제조",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "KOREA MAT 2026 참가업체 상세보기 ((주) 대광스테버)",
+   "source_type": "전시회",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=94F74B0E-D5FB-4668-BA26-F207CC4FF0EF",
+   "location": "회사 소개·제품 소개",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e9",
+   "item": "TE-G06",
+   "segment": "1",
+   "method": "롤러, 파워몰러, 컨베이어, 소터(웨이브 휠 소터), DPS/DAS",
+   "summary": "(주)에스알파트너는 롤러·파워몰러 부품부터 컨베이어·소터 단품·시스템, DPS/DAS 소프트웨어까지 제공. 웨이브 휠 소터는 모듈식 휠 회전으로 화물을 분류·이송. (분야: 물류센터)",
+   "field": "물류센터",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "KOREA MAT 2026 참가업체 상세보기 ((주) 에스알파트너)",
+   "source_type": "전시회",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=7109DFEF-B05C-455F-A9E9-5E6F355273D1",
+   "location": "회사 소개·제품 소개",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e10",
+   "item": "TE-D06",
+   "segment": "1",
+   "method": "수직 리프트형 자동 창고 시스템(Kardex Remastar)",
+   "summary": "에스엠디코리아는 독일 Kardex Remastar의 한국 공식 파트너로 설계·제작·설치·유지관리를 맡는다. 수직 리프트 방식으로 트레이를 자동 이동, 적재물 높이·부피 인식, 트레이당 최대 1톤, 과하중 감지. (분야: 스페어 부품 보관·물류)",
+   "field": "창고·제조",
+   "figure": "1",
+   "unit": "톤/트레이",
+   "evidence_type": "주장",
+   "source_name": "KOREA MAT 2026 참가업체 상세보기 ((주) 에스엠디 코리아)",
+   "source_type": "전시회",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=15924174-4137-42B4-B58A-35964B94F1D3",
+   "location": "회사 소개·제품 소개",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e11",
+   "item": "TE-G01",
+   "segment": "1",
+   "method": "POWER MOLLER(MDR, Motor-Driven Roller), 직각 분기 모듈 유니트(F-RAT 등)",
+   "summary": "㈜은현산업은 Itoh Denki 한국 대리점으로 MDR 기반 CONVEYOR MODULE·동력전달 부품을 제조·판매. 파워 몰러 24는 DC 24V 브러시리스 모터 내장 롤러로 각 롤러를 독립 제어, 직각 분기 모듈(F-RAT S300, NX75, Pop-up, M-RAT, MABS) 출품. (분야: 공장·물류 자동화)",
+   "field": "공장·물류",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "KOREA MAT 2026 참가업체 상세보기 ((주) 은현산업)",
+   "source_type": "전시회",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=023B9CA7-BDA5-45E2-A2E3-2493DC3A3E32",
+   "location": "회사 소개·제품 소개",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e12",
+   "item": "TE-D07",
+   "segment": "1",
+   "method": "셔틀자동화창고(AUTOSATMOVER, SUPERCAP), Pallet Rack, 전동모빌랙",
+   "summary": "(주)코파스는 Pallet Rack·전동모빌랙을 공급해 왔고 ITALY AUTOMHA사와의 기술제휴로 셔틀자동화창고(셔틀로 Multi Deep 적재)를 국내에 보급. 출품은 AUTOSATMOVER와 SUPERCAP. (분야: 창고)",
+   "field": "창고",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "KOREA MAT 2026 참가업체 상세보기 ((주) 코파스)",
+   "source_type": "전시회",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=A533B2A6-28A6-480E-BDC0-852B9CC3CCB5",
+   "location": "회사 소개·제품 소개",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e13",
+   "item": "TE-A07",
+   "segment": "2",
+   "method": "무인지게차(AMR) 토탈 솔루션",
+   "summary": "TOVICA(1999 설립)는 무인지게차(AMR)를 핵심으로 전동지게차·파렛트트럭·리치스태커·오더피커·토우트랙터 등 50여 종 운반장비를 개발. 무인지게차는 EPS 조향 시스템 기반, AMR 운용에 맞춘 프레임·마스트·센서 구조 설계와 현장 맞춤 제작. (분야: 물류·제조)",
+   "field": "물류·제조",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "KOREA MAT 2026 참가업체 상세보기 ((주) 토비카)",
+   "source_type": "전시회",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=5659E938-46E9-4C02-923E-3B07A02F3C7E",
+   "location": "회사 소개·제품 소개",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e14",
+   "item": "TE-A07",
+   "segment": "2",
+   "method": "Autonomous Material Handling Robots, ADAS for forklifts, T-Box Telematics",
+   "summary": "Hangzhou Ougan Technology(SuperAnt, superantforklift.com)는 point-to-point pallet transport용 Material Handling Robots, 기존 지게차용 ADAS, T-Box 텔레매틱스, Intelligent Warehouse를 제공한다고 소개. (분야: 물류창고)",
+   "field": "물류창고",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "KOREA MAT 2026 참가업체 상세보기 (Hangzhou Ougan Techology Co., Ltd.)",
+   "source_type": "전시회",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=9BB6B234-2F1E-47A3-8D08-1D301923AC26",
+   "location": "회사 소개·제품 소개",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e15",
+   "item": "TE-A07",
+   "segment": "2",
+   "method": "나르마 카운티(카운터밸런스형 자율주행 로봇 AMR)",
+   "summary": "수성(1973 유압잭으로 출발)은 전동지게차·스태커·핸드 팔레트 트럭 등 제조사로 AGV/AMR 사업에 진출. 나르마 카운티는 자사 지게차 플랫폼 기반 카운터밸런스형 AMR로 자동·수동 전환 하이브리드 운용, 마스트·인상 높이 커스터마이징. 전국 42개 대리점·본사 A/S 센터. (분야: 물류)",
+   "field": "물류·제조",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "KOREA MAT 2026 참가업체 상세보기 (IR수성 주식회사)",
+   "source_type": "전시회",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=5DA362CD-48F1-4D03-B798-509BECCF74D5",
+   "location": "회사 소개·제품 소개",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e16",
+   "item": "TE-A07",
+   "segment": "2",
+   "method": "APR(Autonomous Pallet-handling Robot) TUSKROBOTS E10·T10·FL10",
+   "summary": "TUSKROBOTS는 지지대 없이 지면 파렛트를 직접 운송하는 APR 로봇 제조사(중국)로 500여 고객사 납품을 주장. E10 최대 1.5T, T10(2025 출시) 양면형 파렛트(KPP·AJ) 최대 800kg, FL10 다단적재 모델. 스크린에이치디코리아가 KOREA MAT 2026에 출품. (분야: 자동차·제약·화학·전자·무역)",
+   "field": "제조·물류",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "KOREA MAT 2026 참가업체 상세보기 (TUSKROBOTS(스크린에이치디코리아))",
+   "source_type": "전시회",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=F487CFBD-733D-4E76-8494-084534A1A2C3",
+   "location": "회사 소개·제품 소개",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e17",
+   "item": "TE-A08",
+   "segment": "2",
+   "method": "지능형 추종 로봇(추종 카트)",
+   "summary": "Wuxi Fuping Logistics Equipment(2015, 장쑤 우시)는 물류·창고·취급 장비 제조사로, 지능형 추종 카트는 사용자가 휴대 장치를 착용하면 1~7m 범위에서 따라가고 1m 이내에서 정지, 장애물 감지·회피. 팔레트 케이지·롤 케이지도 출품. (분야: 물류·제조)",
+   "field": "물류·제조",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "KOREA MAT 2026 참가업체 상세보기 (Wuxi Fuping Logistics Equipment Co., Ltd.)",
+   "source_type": "전시회",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=FEEB28AC-A3AF-46C9-9BCA-AE0151251FE7",
+   "location": "회사 소개·제품 소개",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e18",
+   "item": "TE-A04",
+   "segment": "2",
+   "method": "BNW300 (AMR, 300Kg)",
+   "summary": "씨컨트롤이 KOREA MAT 2026에 AMR BNW300(300kg)을 출품. 상세 페이지 설명은 \"AMR, 300kg\"뿐. (분야: 물류)",
+   "field": "물류",
+   "figure": "300",
+   "unit": "kg",
+   "evidence_type": "주장",
+   "source_name": "KOREA MAT 2026 참가업체 상세보기 (씨컨트롤)",
+   "source_type": "전시회",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=9B27AD6F-533A-461B-A2DB-77ABFDC21860",
+   "location": "회사 소개·제품 소개",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e19",
+   "item": "TE-A04",
+   "segment": "2",
+   "method": "MiR1350 자율주행 로봇(로보트릭스)",
+   "summary": "주식회사 일렉트릭스(부산)의 로봇사업본부 로보트릭스는 UNIVERSAL ROBOTS 협동로봇, MiR 자율주행로봇, ROBOTIQ 엔드이펙터 기반 맞춤 자동화 솔루션을 제공. MiR1350은 페이로드 1,350kg, 리프트·컨베이어 등 탑모듈, 기존 설비 연동·다수 AMR 동시 운영. (분야: 제조·물류센터·서비스)",
+   "field": "제조·물류",
+   "figure": "1350",
+   "unit": "kg",
+   "evidence_type": "주장",
+   "source_name": "KOREA MAT 2026 참가업체 상세보기 (주식회사 일렉트릭스)",
+   "source_type": "전시회",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=B79F69C3-2F86-4496-9574-515E8D28FCEA",
+   "location": "회사 소개·제품 소개",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e20",
+   "item": "TE-G05",
+   "segment": "1",
+   "method": "스파이럴 컨베이어",
+   "summary": "한스타기술(주)은 1993년부터 벨트·컨베이어 시스템을 제작 공급. 스파이럴 컨베이어는 제한된 공간에서 물품을 수직(위/아래)으로 이동시키는 나선형 이송 시스템. (분야: 물류)",
+   "field": "물류·제조",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "KOREA MAT 2026 참가업체 상세보기 (한스타기술 (주))",
+   "source_type": "전시회",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=0A1EEFA6-1929-4387-8E8A-DD9215EC40FD",
+   "location": "회사 소개·제품 소개",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e21",
+   "item": "TE-D07",
+   "segment": "1",
+   "method": "셔틀랙(무선 제어 셔틀 로봇)",
+   "summary": "한양기업(주)는 1993년부터 물류 보관랙을 생산. 셔틀랙은 드라이브인랙에 무선 제어 셔틀(Shuttle) 로봇이 레일을 타고 파렛트를 지정 위치로 자동 운반하는 반자동 고밀도 보관 시스템. 파렛트랙·경량랙·중량랙·중이층랙도 출품. (분야: 물류창고)",
+   "field": "물류창고",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "KOREA MAT 2026 참가업체 상세보기 (한양기업 (주))",
+   "source_type": "전시회",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=259EDC96-C208-4DFC-BC8E-4F64FA34D46D",
+   "location": "회사 소개·제품 소개",
+   "source_date": "2026",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  }
+ ],
+ "prices": [],
+ "handoff_specs": [
+  {
+   "ref": "e4",
+   "existing_ev": "",
+   "product": "BellaBot Pro",
+   "maker": "Pudu Robotics",
+   "handoff": "4段トレー(사람이 싣고 내림, 자동 인계 기구 언급 없음)",
+   "height_mm": "",
+   "precision_mm": "",
+   "max_kg": "40",
+   "max_size": "最小通過幅65cm",
+   "cycle_s": "",
+   "signal": "",
+   "safety": "LiDAR·複数カメラ·RGBDセンサーで障害物回避",
+   "note": "HOSPEX 2026 출품 설명"
+  },
+  {
+   "ref": "e7",
+   "existing_ev": "",
+   "product": "MIAS 텔레스코픽 포크",
+   "maker": "MIAS",
+   "handoff": "Telescopic Fork(스태커 크레인·AGV·리프터와의 통합 운용)",
+   "height_mm": "",
+   "precision_mm": "",
+   "max_kg": "",
+   "max_size": "팔레트·코일·장척물·특수 형상 화물 맞춤",
+   "cycle_s": "",
+   "signal": "",
+   "safety": "",
+   "note": "스태커 크레인 최대 50톤·50m"
+  },
+  {
+   "ref": "e11",
+   "existing_ev": "",
+   "product": "POWER MOLLER 24 (MDR)",
+   "maker": "Itoh Denki",
+   "handoff": "Motor-Driven Roller 컨베이어 모듈",
+   "height_mm": "",
+   "precision_mm": "",
+   "max_kg": "",
+   "max_size": "",
+   "cycle_s": "",
+   "signal": "DC 24V, 제어 보드로 시동·정지·속도·방향 변경, 오류 신호 출력",
+   "safety": "",
+   "note": ""
+  },
+  {
+   "ref": "e16",
+   "existing_ev": "",
+   "product": "TUSKROBOTS E10 / T10",
+   "maker": "TUSKROBOTS",
+   "handoff": "지면 파렛트 직접 취급(지지대 불필요) APR",
+   "height_mm": "",
+   "precision_mm": "",
+   "max_kg": "1500 (E10) / 800 (T10)",
+   "max_size": "일반·비규격 파렛트, 롤테이너; T10은 양면형(KPP·AJ)",
+   "cycle_s": "",
+   "signal": "",
+   "safety": "",
+   "note": ""
+  }
+ ],
+ "chain_cases": [],
+ "domestic_supply": [
+  {
+   "refs": [
+    "e10"
+   ],
+   "product": "수직 리프트형 자동창고(VLM)",
+   "maker": "Kardex Remstar",
+   "importer": "에스엠디코리아(SMD KOREA)",
+   "si": "에스엠디코리아",
+   "service": "설계·제작·설치·유지관리",
+   "cert": "",
+   "domestic_sites": "",
+   "note": "상세 페이지 표기 Kardex Remastar"
+  },
+  {
+   "refs": [
+    "e11"
+   ],
+   "product": "MDR 컨베이어 모듈·직각 분기 모듈",
+   "maker": "Itoh Denki",
+   "importer": "은현산업",
+   "si": "",
+   "service": "",
+   "cert": "",
+   "domestic_sites": "",
+   "note": "한국 대리점"
+  },
+  {
+   "refs": [
+    "e12"
+   ],
+   "product": "셔틀자동화창고(AUTOSATMOVER, SUPERCAP)",
+   "maker": "Automha(이탈리아) 기술제휴",
+   "importer": "코파스",
+   "si": "코파스",
+   "service": "",
+   "cert": "",
+   "domestic_sites": "",
+   "note": ""
+  },
+  {
+   "refs": [
+    "e16"
+   ],
+   "product": "TUSKROBOTS APR 로봇",
+   "maker": "TUSKROBOTS(중국)",
+   "importer": "스크린에이치디코리아",
+   "si": "",
+   "service": "",
+   "cert": "",
+   "domestic_sites": "",
+   "note": "KOREA MAT 2026 출품명 TUSKROBOTS(스크린에이치디코리아)"
+  },
+  {
+   "refs": [
+    "e19"
+   ],
+   "product": "MiR 자율주행로봇, UR 협동로봇, Robotiq PAL Ready",
+   "maker": "MiR / Universal Robots / Robotiq",
+   "importer": "일렉트릭스(로보트릭스)",
+   "si": "일렉트릭스(로보트릭스)",
+   "service": "",
+   "cert": "",
+   "domestic_sites": "",
+   "note": "부산 소재"
+  }
+ ],
+ "players": [
+  {
+   "name": "里工 / 广州里工实业 (Guangzhou Li Gong Industry Co., Ltd.)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV / PC09 피스 피킹·로봇팔 키팅",
+   "product": "unmanned autonomous mobile robot, 复合移动机器人 高寻, 智能搬运机器人 高擎, CoSi unattended cobot 적재·하역 플랫폼",
+   "url": "https://video.universal-robots.com/guangzhou-li-gong-industry-co-ltd",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "li-gong.com은 WebFetch에서 본문이 비어 열람 못함",
+   "evidence_refs": [
+    "e1",
+    "e2"
+   ]
+  },
+  {
+   "name": "에이알247 (AR24.7)",
+   "country": "KR",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "실외 특화 무인 지게차·AMR(HELI 구동 플랫폼 + 자체 자율주행 SW), 대형 공장 동 간 물류용 자율주행 소프트웨어",
+   "url": "https://kidd.co.kr/news/247213",
+   "medical_reference": "",
+   "api": "",
+   "korea": "국내 기업",
+   "note": "",
+   "evidence_refs": [
+    "e3"
+   ]
+  },
+  {
+   "name": "アイテックス (ITECS)",
+   "country": "JP",
+   "category": "PC01 배송 로봇(서비스형)",
+   "product": "HOSPEX 2026 출품: Pudu BellaBot Pro(물품 반송), PUDU CC1·KLEENBOT C30(청소 로봇)",
+   "url": "https://www.j-itecs.co.jp/",
+   "medical_reference": "의료기관용으로 출품(구체 도입 병원은 출처에 없음)",
+   "api": "",
+   "korea": "",
+   "note": "Pudu 제품 취급(유통 관계 형태는 출처에 없음)",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "name": "XGEN ROBOT (엑스젠로봇)",
+   "country": "KR",
+   "category": "PC02 산업용 AMR·AGV / PC17 WCS·WES·플릿 관리·연동 미들웨어",
+   "product": "중량 화물용 AMR, 협업형 피킹 로봇, 자동충전 도킹 시스템, 클라우드 중앙 관제",
+   "url": "https://kidd.co.kr/news/241333",
+   "medical_reference": "",
+   "api": "WMS·ERP 실시간 연동(기사)",
+   "korea": "국내 물류기업·유통 스타트업과 PoC 진행(2025-04 기사)",
+   "note": "국가는 Korea Mat 참가 보도 기준 KR로 둠(본사 소재 출처 미확인)",
+   "evidence_refs": [
+    "e5"
+   ]
+  },
+  {
+   "name": "유온로보틱스",
+   "country": "KR",
+   "category": "PC02 산업용 AMR·AGV / PC09 피스 피킹·로봇팔 키팅",
+   "product": "오더피킹 시스템(피킹·빈 패킹), 구분 분류기, 제품 이송용 AMR",
+   "url": "https://venturesquare.net/966312",
+   "medical_reference": "",
+   "api": "",
+   "korea": "국내 기업(시선AI 자회사)",
+   "note": "",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "name": "MIAS (미아스코리아)",
+   "country": "KR",
+   "category": "PC11 소형 AS/RS·VLM / PC03 AMR 상부 모듈·인계 장치",
+   "product": "Telescopic Fork, Stacker Crane(AS/RS)",
+   "url": "http://www.miaskorea.com",
+   "medical_reference": "",
+   "api": "",
+   "korea": "한국 법인(KOREA MAT 2026 참가, 국가 대한민국 표기)",
+   "note": "독일 기술(1947~) 언급",
+   "evidence_refs": [
+    "e7"
+   ]
+  },
+  {
+   "name": "대광스테버",
+   "country": "KR",
+   "category": "PC14 컨베이어·트레이 핸들링·버퍼 / PC20 물류·병원 자동화 SI·컨설팅",
+   "product": "컨베이어 및 제어 시스템, 자동 분류, 수직 반송기, 자동창고 시스템 SI",
+   "url": "https://www.dkstoeber.co.kr/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "국내 SI",
+   "note": "",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "name": "에스알파트너",
+   "country": "KR",
+   "category": "PC14 컨베이어·트레이 핸들링·버퍼 / PC12 PTL·전자라벨·피킹 지원",
+   "product": "롤러·파워몰러, 컨베이어, 웨이브 휠 소터, DPS/DAS",
+   "url": "",
+   "medical_reference": "",
+   "api": "",
+   "korea": "국내 기업",
+   "note": "홈페이지 표기 없음",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "name": "에스엠디코리아 (SMD KOREA)",
+   "country": "KR",
+   "category": "PC11 소형 AS/RS·VLM / PC20 물류·병원 자동화 SI·컨설팅",
+   "product": "Kardex Remstar VLM 한국 공식 파트너(설계·설치·유지관리)",
+   "url": "http://www.smdkorea.co.kr",
+   "medical_reference": "",
+   "api": "",
+   "korea": "Kardex 국내 파트너",
+   "note": "",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "name": "은현산업",
+   "country": "KR",
+   "category": "PC14 컨베이어·트레이 핸들링·버퍼",
+   "product": "Itoh Denki MDR(파워몰러) 대리점, CONVEYOR MODULE·직각 분기 모듈 제조·판매",
+   "url": "http://www.eunhyunind.co.kr/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "Itoh Denki 한국 대리점",
+   "note": "",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "name": "코파스 (KOFAS)",
+   "country": "KR",
+   "category": "PC11 소형 AS/RS·VLM",
+   "product": "셔틀자동화창고(Automha 기술제휴), Pallet Rack, 전동모빌랙",
+   "url": "http://www.kofas.co.kr",
+   "medical_reference": "",
+   "api": "",
+   "korea": "국내 기업",
+   "note": "",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "토비카 (TOVICA)",
+   "country": "KR",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "무인지게차(AMR) 토탈 솔루션, 전동지게차 등 운반장비 50여 종",
+   "url": "http://www.tovica.co.kr",
+   "medical_reference": "",
+   "api": "",
+   "korea": "국내 제조사",
+   "note": "",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "Hangzhou Ougan Technology Co., Ltd. (SuperAnt)",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "Autonomous Material Handling Robots(팔레트 운반), 지게차 ADAS, T-Box 텔레매틱스, 전동 지게차",
+   "url": "http://www.superantforklift.com",
+   "medical_reference": "",
+   "api": "",
+   "korea": "KOREA MAT 2026 참가(국내 유통사 표기 없음)",
+   "note": "",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "IR수성 (수성, soosung)",
+   "country": "KR",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "카운터밸런스형 AMR 나르마 카운티, 전동지게차·스태커 등",
+   "url": "http://soosung.com",
+   "medical_reference": "",
+   "api": "",
+   "korea": "전국 42개 대리점과 본사 A/S 센터(상세 페이지)",
+   "note": "",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "name": "TUSKROBOTS / 스크린에이치디코리아",
+   "country": "CN/KR",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "APR 파렛트 운반 로봇 E10·T10·FL10",
+   "url": "http://www.screen-korea.com",
+   "medical_reference": "",
+   "api": "",
+   "korea": "스크린에이치디코리아가 국내 출품·유통",
+   "note": "",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "Wuxi Fuping Logistics Equipment Co., Ltd.",
+   "country": "CN",
+   "category": "PC02 산업용 AMR·AGV / PC15 트레이·토트·수납 가구·패스박스",
+   "product": "지능형 추종 카트, 팔레트 케이지, 물류 롤 케이지",
+   "url": "http://en.fu-ping.com",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "name": "씨컨트롤",
+   "country": "KR",
+   "category": "PC02 산업용 AMR·AGV",
+   "product": "AMR BNW300(300kg)",
+   "url": "http://www.sicontrol.co.kr",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "name": "일렉트릭스 (로보트릭스)",
+   "country": "KR",
+   "category": "PC20 물류·병원 자동화 SI·컨설팅 / PC02 산업용 AMR·AGV",
+   "product": "MiR AMR·UR 협동로봇·Robotiq 기반 자동화 SI, 전기·전자 기자재 유통",
+   "url": "http://electrix.co.kr",
+   "medical_reference": "",
+   "api": "",
+   "korea": "국내 유통·SI(부산)",
+   "note": "",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "한스타기술",
+   "country": "KR",
+   "category": "PC14 컨베이어·트레이 핸들링·버퍼",
+   "product": "벨트·컨베이어 시스템, 스파이럴 컨베이어",
+   "url": "http://www.hanstar.co.kr",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "name": "한양기업",
+   "country": "KR",
+   "category": "PC11 소형 AS/RS·VLM / PC15 트레이·토트·수납 가구·패스박스",
+   "product": "물류 보관랙, 셔틀랙(반자동 고밀도 보관), 중이층랙",
+   "url": "http://www.hanyangent.com",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e21"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "NEW",
+   "where": "성주월항농협산지유통센터(APC), 한국, 농산물 포장",
+   "what": "AI 로봇 자동 포장 시스템(참외 후속 포장 공정) PoC",
+   "period": "2025~",
+   "status": "불명",
+   "detail": "시스템 구축 완료 후 파일럿 가동 시작(2025-04 기사). AMR 사용 여부는 기사에 없음",
+   "evidence_refs": [
+    "e6"
+   ]
+  }
+ ],
+ "tech_cards": [],
+ "not_found": [
+  {
+   "item": "G14 확인 불가 회사",
+   "queries": [
+    "道克科技 DOUCH 充电 AGV",
+    "\"DOUCH POWER\" charger",
+    "酷马奇迹 机器人 公司",
+    "金陵智造研究院 机器人",
+    "金鹰科技 AGV 防爆",
+    "镭眸 激光雷达 LEIMOU",
+    "镭眸科技 激光雷达 移动机器人",
+    "阿路比 alubi 机器人 公司",
+    "领域科技 LEAD-WIN AGV",
+    "领域科技 AGV 舵轮 驱动",
+    "鲁浦能源 AGV 电池",
+    "鹏翔汽车 无人 物流车",
+    "鹏翔汽车 PX 无人驾驶 AGV 牵引车",
+    "大和(青岛)医疗科技 物流传输",
+    "大和医疗 青岛 气动物流 轨道物流 医院"
+   ],
+   "note": "회사 자료를 찾지 못하거나 원문이 막힘(EtherCAT 403, dhooray.com 503)"
+  }
+ ],
+ "scope": [
+  {
+   "gid": "G14-001",
+   "name": "道克科技 DOUCH POWER",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "검색 2회('道克科技 DOUCH 充电 AGV', '\"DOUCH POWER\" charger')로 이 회사 자료를 찾지 못함"
+  },
+  {
+   "gid": "G14-002",
+   "name": "酷马奇迹",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "검색 1회('酷马奇迹 机器人 公司')로 이 회사 자료를 찾지 못함"
+  },
+  {
+   "gid": "G14-003",
+   "name": "里工 LI-Gong",
+   "verdict": "범위 안",
+   "what": "AIoT 기계 제조사로 cobot unattended system과 unmanned autonomous mobile robot을 만들며, 제품 수첩에 复合移动机器人 高寻·智能搬运机器人 高擎이 있음",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://video.universal-robots.com/guangzhou-li-gong-industry-co-ltd",
+   "evidence_refs": [
+    "e1",
+    "e2"
+   ],
+   "note": "로고의 里工을 广州里工으로 이름 대응"
+  },
+  {
+   "gid": "G14-004",
+   "name": "金源环宇 JINYUANHUANYU",
+   "verdict": "부품·소재",
+   "what": "AGV 로봇 리튬전지 맞춤 제조사로 소개됨(1~15度电 방안, 방폭·저온형; 소주 연구개발·하남 신향 생산)",
+   "segment": "4",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://t.cj.sina.com.cn/articles/view/3789574860/e1e052cc00101skpy",
+   "evidence_refs": [],
+   "note": "검색 요약만(원문 503). 출처는 홍보성 순위 기사"
+  },
+  {
+   "gid": "G14-005",
+   "name": "金陵智造研究院",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "검색 1회('金陵智造研究院 机器人')로 이 기관 자료를 찾지 못함"
+  },
+  {
+   "gid": "G14-006",
+   "name": "金鹰科技Ex",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "검색 1회('金鹰科技 AGV 防爆')로 이 회사 자료를 찾지 못함"
+  },
+  {
+   "gid": "G14-007",
+   "name": "链昇科技 LINKINSENSE",
+   "verdict": "부품·소재",
+   "what": "先进平面磁驱智能装备: \"磁动力矩阵\"으로 搭载(캐리어)를 구동·구속해 고정밀 운동을 내는 평면 자기 구동 장비로, \"构建新型物流设备、高端制造产线的关键装备\"이라고 소개됨",
+   "segment": "기타",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.36kr.com/p/3551274594629512",
+   "evidence_refs": [],
+   "note": "원문 확인(36kr 2025-11). 영문 LINKINSENSE와 같은 회사인지는 출처로 확인 못함. 물류 장비를 만드는 데 쓰는 핵심 장비라는 설명에 따라 부품·소재로 둠"
+  },
+  {
+   "gid": "G14-008",
+   "name": "镭眸 LEIMOU",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "검색 2회('镭眸 激光雷达 LEIMOU', '镭眸科技 激光雷达 移动机器人')로 이 회사 자료를 찾지 못함"
+  },
+  {
+   "gid": "G14-009",
+   "name": "镭神智能",
+   "verdict": "부품·소재",
+   "what": "深圳市镭神智能系统: 全场景激光雷达(광섬유·하이브리드 고체·기계식 다선·단선), 激光测距传感器, 3D SLAM无人叉车/AMR控制器, AGV/叉车防撞预警系统, 无人叉车3D SLAM导航系统",
+   "segment": "기타",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.leishen-lidar.com",
+   "evidence_refs": [],
+   "note": "원문 확인(홈페이지). 무인 지게차 차체 판매는 홈페이지에서 확인 못함(내비게이션·컨트롤러만)"
+  },
+  {
+   "gid": "G14-010",
+   "name": "阿普奇 APQ",
+   "verdict": "부품·소재",
+   "what": "APQ(苏州, 2009): Industrial All-In-One Machine, Embedded Industrial Computer, IPC, Industrial Motherboard, Compact robot controller, Robot Brain & Cerebellum Controller",
+   "segment": "기타",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://apuqi.net",
+   "evidence_refs": [],
+   "note": "원문 확인(홈페이지). 로봇 본체 판매 표시 없음"
+  },
+  {
+   "gid": "G14-011",
+   "name": "阿路比科技 alubi",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "검색 1회('阿路比 alubi 机器人 公司')로 이 회사 자료를 찾지 못함(이름이 비슷한 Suzhou Alpha Robotics와의 관계 미확인)"
+  },
+  {
+   "gid": "G14-012",
+   "name": "雷赛智能 Leadshine",
+   "verdict": "부품·소재",
+   "what": "Leadshine: Fieldbus Products, Integrated Motors, Stepper·Closed Loop Steppers, Servo Products, Controls, Robot Components(Frameless Motors, Integrated Actuators, Dexterous Hands); 물류 자동화용 부품 솔루션 소개",
+   "segment": "기타",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.leadshine.com",
+   "evidence_refs": [],
+   "note": "원문 확인(홈페이지). AGV·AMR 전용 제품명은 홈페이지 첫 화면에 없음"
+  },
+  {
+   "gid": "G14-013",
+   "name": "领域科技 LEAD-WIN",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "검색 2회('领域科技 LEAD-WIN AGV', '领域科技 AGV 舵轮 驱动')에서 '领域科技' 자료 없음. 결과의 LEAD(leadintelligent.com, 先导)는 이름 대응이 확인되지 않으며 G11에서 따로 다룸"
+  },
+  {
+   "gid": "G14-014",
+   "name": "风得控 WINDCON",
+   "verdict": "부품·소재",
+   "what": "GUILIN WINDCON(桂林, 2009): 저전압 서보 드라이브·모터, AC 비동기 드라이브와 신에너지 전기차 솔루션",
+   "segment": "기타",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://ethercat.org/it/members/members_7EB84291C37B4A72BC7FFC7A1C531C6F.htm",
+   "evidence_refs": [],
+   "note": "검색 요약만(EtherCAT 회원 페이지 403)"
+  },
+  {
+   "gid": "G14-015",
+   "name": "鲁浦能源",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "검색 1회('鲁浦能源 AGV 电池')로 이 회사 자료를 찾지 못함"
+  },
+  {
+   "gid": "G14-016",
+   "name": "鹏翔汽车 PX AUTOMOBILE",
+   "verdict": "확인 불가",
+   "what": "",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://cnmra.com/about-us/member-unites/",
+   "evidence_refs": [],
+   "note": "검색 2회('鹏翔汽车 无人 物流车', '鹏翔汽车 PX 无人驾驶 AGV 牵引车')로 이 회사 자료를 찾지 못함(PIX Moving과의 대응은 출처 없음)"
+  },
+  {
+   "gid": "G14-017",
+   "name": "大和(青岛)医疗科技",
+   "verdict": "확인 불가",
+   "what": "医疗物流传输系统의 연구개발·생산·판매·서비스 기업(2018년 청도 설립)이라고 EtherCAT 회원 페이지 검색 결과에 요약됨",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.ethercat.org/en/members/members_E1EE6449DABD49C1A8F865CC2AAEDE08.htm",
+   "evidence_refs": [],
+   "note": "검색 2회. EtherCAT 페이지 403, 홈페이지(dhooray.com) 503. 전송 방식(气动·轨道·箱式·AGV 등)을 확인하지 못해 범위 판정 보류"
+  },
+  {
+   "gid": "G14-018",
+   "name": "에이알247(AR24.7)",
+   "verdict": "범위 안",
+   "what": "대형 공장 동 간 물류용 자율주행 소프트웨어 개발사로, HELI 구동 플랫폼에 자체 센서·전장·SW를 통합한 실외 무인 지게차·AMR을 전시",
+   "segment": "2",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://kidd.co.kr/news/247213",
+   "evidence_refs": [
+    "e3"
+   ],
+   "note": "입력 url(kidd 243858)에는 이 회사 내용 없음. '배로미' 제품명은 확인 못함"
+  },
+  {
+   "gid": "G14-019",
+   "name": "アイテックス",
+   "verdict": "범위 안",
+   "what": "HOSPEX Japan 2026에 의료기관 물품 반송용 서비스 로봇 BellaBot Pro(최대 40kg 4단 트레이)와 청소 로봇 2종을 출품",
+   "segment": "2",
+   "country": "JP",
+   "known_as": "",
+   "url": "https://www.event-cross.com/autumn/webguide_jp_hx/company.php?no=386",
+   "evidence_refs": [
+    "e4"
+   ],
+   "note": "Pudu Robotics(known P-011) 제품 취급사"
+  },
+  {
+   "gid": "G14-020",
+   "name": "XGEN ROBOT",
+   "verdict": "범위 안",
+   "what": "AMR 전문 기업으로 중량 화물용 AMR, 협업형 피킹 로봇, 자동충전 도킹 시스템을 전시하고 WMS·ERP 연동과 클라우드 관제를 제공한다고 함",
+   "segment": "4",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://kidd.co.kr/news/241333",
+   "evidence_refs": [
+    "e5"
+   ],
+   "note": "입력 url(헬로티 태그 목록)에는 해당 기사 없음"
+  },
+  {
+   "gid": "G14-021",
+   "name": "유온로보틱스",
+   "verdict": "범위 안",
+   "what": "오더피킹 시스템, 구분 분류기와 제품 이송용 AMR을 KOREA MAT 2025에 출품",
+   "segment": "2",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://venturesquare.net/966312",
+   "evidence_refs": [
+    "e6"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G14-022",
+   "name": "(주) MIAS",
+   "verdict": "범위 안",
+   "what": "Telescopic Fork와 Stacker Crane(AS/RS)을 공급하며 포크는 스태커 크레인·AGV·리프터와 통합 운용하도록 설계됨",
+   "segment": "1",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=946BC4E8-DCA9-438D-80B7-1EC8DE53120A",
+   "evidence_refs": [
+    "e7"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G14-023",
+   "name": "(주) 대광스테버",
+   "verdict": "범위 안",
+   "what": "공장·물류 자동화 SI 기업으로 컨베이어·자동 분류·수직 반송기·자동창고를 설계·제작·설치·유지보수",
+   "segment": "1",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=94F74B0E-D5FB-4668-BA26-F207CC4FF0EF",
+   "evidence_refs": [
+    "e8"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G14-024",
+   "name": "(주) 삼송캐스터",
+   "verdict": "범위 밖",
+   "what": "국내 CASTER 전문기업. 출품은 모두글라이드(근력 증강 웨어러블 로봇 기술의 운반 카트)와 로봇청소기",
+   "segment": "기타",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=5C638ABE-A0DF-48F1-94E2-A22B40C6C998",
+   "evidence_refs": [],
+   "note": "캐스터가 AGV용이라는 언급은 상세 페이지에 없음"
+  },
+  {
+   "gid": "G14-025",
+   "name": "(주) 아이나비시스템즈",
+   "verdict": "범위 밖",
+   "what": "정밀 지도 데이터·경로 최적화, Geotab 차량 텔레매틱스, 로봇 배송을 위한 정밀 지도 구축 기술",
+   "segment": "기타",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=21747231-F2F3-4AA2-A724-2B18E08F76B1",
+   "evidence_refs": [],
+   "note": "차량 관제·지도 데이터. 로봇 플릿 관리 제품은 표시 없음"
+  },
+  {
+   "gid": "G14-026",
+   "name": "(주) 에스알파트너",
+   "verdict": "범위 안",
+   "what": "롤러·파워몰러, 컨베이어·소터 단품과 시스템, DPS/DAS 소프트웨어를 제공",
+   "segment": "1",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=7109DFEF-B05C-455F-A9E9-5E6F355273D1",
+   "evidence_refs": [
+    "e9"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G14-027",
+   "name": "(주) 에스엠디 코리아",
+   "verdict": "범위 안",
+   "what": "독일 Kardex Remastar 한국 공식 파트너로 수직 리프트형 자동창고(트레이당 최대 1톤)를 설계·설치·유지관리",
+   "segment": "1",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=15924174-4137-42B4-B58A-35964B94F1D3",
+   "evidence_refs": [
+    "e10"
+   ],
+   "note": "Kardex는 known_players P-048(Kardex)에 있으나 에스엠디코리아는 별도 유통사"
+  },
+  {
+   "gid": "G14-028",
+   "name": "(주) 은현산업",
+   "verdict": "범위 안",
+   "what": "Itoh Denki 한국 대리점으로 MDR(파워몰러) 기반 컨베이어 모듈·직각 분기 모듈을 제조·판매",
+   "segment": "1",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=023B9CA7-BDA5-45E2-A2E3-2493DC3A3E32",
+   "evidence_refs": [
+    "e11"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G14-029",
+   "name": "(주) 케이씨씨",
+   "verdict": "범위 밖",
+   "what": "KCC Smart Flooring System(AGV·AMR 운용 물류센터용 바닥재), 수평면 자동 도장 로봇, 안전 코팅",
+   "segment": "기타",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=0C345127-3A0E-4794-AC8C-0F9BB9D3C923",
+   "evidence_refs": [],
+   "note": "바닥 시공·도장 로봇"
+  },
+  {
+   "gid": "G14-030",
+   "name": "(주) 케이이씨",
+   "verdict": "범위 밖",
+   "what": "풀필먼트 설비 물류이송라인 슈트 전용 슬라이드 패드 제작·설치",
+   "segment": "기타",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=6B982EED-52C3-43CA-A322-C1D1CFA7C910",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G14-031",
+   "name": "(주) 코파스",
+   "verdict": "범위 안",
+   "what": "Pallet Rack·전동모빌랙 공급사로 ITALY AUTOMHA 기술제휴 셔틀자동화창고(AUTOSATMOVER, SUPERCAP)를 국내 보급",
+   "segment": "1",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=A533B2A6-28A6-480E-BDC0-852B9CC3CCB5",
+   "evidence_refs": [
+    "e12"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G14-032",
+   "name": "(주) 토비카",
+   "verdict": "범위 안",
+   "what": "무인지게차(AMR)를 핵심으로 전동지게차 등 50여 종 운반장비를 개발하고 현장 맞춤 무인지게차 시스템을 구축",
+   "segment": "2",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=5659E938-46E9-4C02-923E-3B07A02F3C7E",
+   "evidence_refs": [
+    "e13"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G14-033",
+   "name": "Hangzhou Ougan Techology Co., Ltd.",
+   "verdict": "범위 안",
+   "what": "팔레트 point-to-point 운반용 Autonomous Material Handling Robots, 지게차 ADAS, T-Box 텔레매틱스와 전동 지게차를 제공",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=9BB6B234-2F1E-47A3-8D08-1D301923AC26",
+   "evidence_refs": [
+    "e14"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G14-034",
+   "name": "IR수성 주식회사",
+   "verdict": "범위 안",
+   "what": "전동 물류기기 제조사로 AGV/AMR 사업에 진출해 카운터밸런스형 자율주행 지게차 AMR 나르마 카운티를 출품",
+   "segment": "2",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=5DA362CD-48F1-4D03-B798-509BECCF74D5",
+   "evidence_refs": [
+    "e15"
+   ],
+   "note": "known_players의 수성위생재료공업사(P-407)와는 다른 회사"
+  },
+  {
+   "gid": "G14-035",
+   "name": "TUSKROBOTS(스크린에이치디코리아)",
+   "verdict": "범위 안",
+   "what": "지지대 없이 지면 파렛트를 직접 운송하는 APR 로봇(E10 1.5T, T10 800kg, FL10 다단적재)을 스크린에이치디코리아가 출품",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=F487CFBD-733D-4E76-8494-084534A1A2C3",
+   "evidence_refs": [
+    "e16"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G14-036",
+   "name": "Wuxi Fuping Logistics Equipment Co., Ltd.",
+   "verdict": "범위 안",
+   "what": "물류·창고 장비 제조사로 사용자를 1~7m 거리에서 따라가는 지능형 추종 카트와 팔레트·롤 케이지를 출품",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=FEEB28AC-A3AF-46C9-9BCA-AE0151251FE7",
+   "evidence_refs": [
+    "e17"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G14-037",
+   "name": "석림세이프티",
+   "verdict": "범위 밖",
+   "what": "asecos·Justrite 등 안전 제품 총판. 리튬이온 배터리 충전·보관 안전 캐비닛(EN 14470-1 내화 90분), 배터리 운송·보관 박스",
+   "segment": "기타",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=368B931B-E165-43CD-A14A-B52C6DA4A4B5",
+   "evidence_refs": [],
+   "note": "물류 로봇·드론 배터리 안전 관리를 주제로 출품. 로봇 충전기 자체는 아님"
+  },
+  {
+   "gid": "G14-038",
+   "name": "신키코리아",
+   "verdict": "범위 밖",
+   "what": "물류자동화 풀필먼트 현장 상품분류용 소팅모듈",
+   "segment": "기타",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=B47FBC17-BEAC-43B3-9881-928307920EB6",
+   "evidence_refs": [],
+   "note": "상세 페이지에 회사 소개 한 줄뿐. 로봇·컨베이어 연계 언급 없음"
+  },
+  {
+   "gid": "G14-039",
+   "name": "씨컨트롤",
+   "verdict": "범위 안",
+   "what": "AMR BNW300(300kg)을 출품",
+   "segment": "2",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=9B27AD6F-533A-461B-A2DB-77ABFDC21860",
+   "evidence_refs": [
+    "e18"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G14-040",
+   "name": "어드밴텍케이알 (주)",
+   "verdict": "이미 있음(다른 이름)",
+   "what": "어드밴텍 한국 법인. 원스톱 물류 솔루션(AI 비전 카메라 ICAM, 산업용 태블릿, 엣지 AI TREK-60N, RTLS)과 AMR/MMR 컨트롤러 MIC-760",
+   "segment": "기타",
+   "country": "KR",
+   "known_as": "Advantech",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=BC7CE9AD-4D33-4AA1-8360-5FB5A273370C",
+   "evidence_refs": [],
+   "note": "known_players P-316 Advantech"
+  },
+  {
+   "gid": "G14-041",
+   "name": "에어젠 (주)",
+   "verdict": "범위 밖",
+   "what": "에어쿠션 완충재·종이완충재 등 물류 포장재",
+   "segment": "기타",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=8D2F6C9D-D321-49E0-80FB-8FA9B277E888",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G14-042",
+   "name": "엑트엔지니어링 (주)",
+   "verdict": "범위 밖",
+   "what": "박스 개봉 자동화 장비 박스커팅기 ABC-1000과 산업용 로봇 기반 자동화",
+   "segment": "기타",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=25C5D9D3-6836-4E79-9927-D5E2726D8D12",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G14-043",
+   "name": "용리코리아 주식회사",
+   "verdict": "부품·소재",
+   "what": "컨베이어 벨트, 지능형 전동 드럼 모터(AGV 도킹 시스템·분류 라인 적용 가능, 최대 1,500kg), 벨트 조인 머신",
+   "segment": "기타",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=D9EB70A0-E7A1-4679-B0ED-FE435DDDF127",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G14-044",
+   "name": "유모스원",
+   "verdict": "이미 있음(다른 이름)",
+   "what": "현대자동차그룹 포티투닷(42dot) 자회사로 여객 서비스 TAP!, 차량 관제 Pleos Fleet, AI 기반 TMS/WMS Capora를 운영",
+   "segment": "기타",
+   "country": "KR",
+   "known_as": "포티투닷",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=7ED45156-A348-4D86-A88B-004EDE53C48A",
+   "evidence_refs": [],
+   "note": "known_players P-952 포티투닷의 자회사. 제품은 운송·창고 관리 소프트웨어"
+  },
+  {
+   "gid": "G14-045",
+   "name": "주식회사 모터라이즈",
+   "verdict": "부품·소재",
+   "what": "NSF 위생 설계 산업용 캐스터와 AGV/AMR 전용 캐스터 MDWC 시리즈, 레벨링 캐스터",
+   "segment": "기타",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=C85F38AA-C645-456C-85F2-FBB5882385C7",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G14-046",
+   "name": "주식회사 삼인이엔지",
+   "verdict": "범위 밖",
+   "what": "진공흡착 플렉스리프트, 에어발란스, 전동파레트트럭 타입 등 사람이 조작하는 운반·리프팅 보조 장비",
+   "segment": "기타",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=8A99FD90-7CC2-4948-977C-E5AAB9BD8905",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G14-047",
+   "name": "주식회사 와따에이아이",
+   "verdict": "범위 밖",
+   "what": "지게차·로봇에 탈부착하는 AI Vision Kit 기반 공간 관제·창고물류 관리 플랫폼(WMS, 재고실사)",
+   "segment": "기타",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=11F90E1C-9D1B-45F2-A1E8-AFBA5824DC38",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G14-048",
+   "name": "주식회사 이터니티솔루션",
+   "verdict": "범위 밖",
+   "what": "유통 물류의 무인 자동 검수 시스템(Barcode, RFID)",
+   "segment": "기타",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=44D3D39C-D86D-4B8E-BD76-9B4BBBDBCB58",
+   "evidence_refs": [],
+   "note": "상세 페이지에 한 줄 소개뿐"
+  },
+  {
+   "gid": "G14-049",
+   "name": "주식회사 일렉트릭스",
+   "verdict": "범위 안",
+   "what": "로봇사업본부 로보트릭스가 MiR 자율주행로봇·UR 협동로봇·Robotiq 기반 맞춤 자동화를 제공(MiR1350 출품)",
+   "segment": "2",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=B79F69C3-2F86-4496-9574-515E8D28FCEA",
+   "evidence_refs": [
+    "e19"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G14-050",
+   "name": "주식회사 코펙스코리아",
+   "verdict": "부품·소재",
+   "what": "독일 Blickle 휠·캐스터 국내 공식 공급사. 구동형 휠&캐스터(적용분야에 Smart물류, AGV, AMR 표기)",
+   "segment": "기타",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=A11A15C3-6E5A-40ED-9649-474D2D01CA7E",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G14-051",
+   "name": "토탈엔지니어링 주식회사",
+   "verdict": "부품·소재",
+   "what": "다이렉트 모터/서보 드라이브 롤러, 타이밍 벨트 드라이브 헤드, 맥남 휠 분기 모듈 등 컨베이어·소터용 부품(TILT SORTING SYSTEM 개발 이력)",
+   "segment": "기타",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=2FF66743-F7C1-4AD3-86E2-057F60D4314E",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G14-052",
+   "name": "하이로보틱스코리아",
+   "verdict": "이미 있음(다른 이름)",
+   "what": "하이로보틱스(2016 설립)의 한국 조직: 자율 케이스 핸들링 모바일 로봇(ACR), 모듈형 AS/RS 하이픽 시스템",
+   "segment": "2",
+   "country": "KR",
+   "known_as": "海柔创新(Hai Robotics)",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=9DB24274-204F-4B04-845B-D14F84F4A5E1",
+   "evidence_refs": [],
+   "note": "known_players P-1337"
+  },
+  {
+   "gid": "G14-053",
+   "name": "한스타기술 (주)",
+   "verdict": "범위 안",
+   "what": "벨트·컨베이어 시스템 제작사로 물품을 수직 이동시키는 스파이럴 컨베이어를 출품",
+   "segment": "1",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=0A1EEFA6-1929-4387-8E8A-DD9215EC40FD",
+   "evidence_refs": [
+    "e20"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G14-054",
+   "name": "한양기업 (주)",
+   "verdict": "범위 안",
+   "what": "물류 보관랙 제조사로 무선 제어 셔틀 로봇이 레일 위로 파렛트를 운반하는 셔틀랙(반자동)을 포함해 출품",
+   "segment": "1",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=259EDC96-C208-4DFC-BC8E-4F64FA34D46D",
+   "evidence_refs": [
+    "e21"
+   ],
+   "note": "주력은 랙. 셔틀랙 때문에 범위 안으로 둠"
+  },
+  {
+   "gid": "G14-055",
+   "name": "(주) 대호이엠이",
+   "verdict": "범위 밖",
+   "what": "HACH KOREA 대리점으로 수질 LAB·ON-LINE 분석기기 공급",
+   "segment": "기타",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=7861801A-82E6-4414-AE70-C36A5A6EE876",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G14-056",
+   "name": "(주) 디씨팩",
+   "verdict": "범위 밖",
+   "what": "음료·식품 충전·포장 자동화 설비 제작·설치",
+   "segment": "기타",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=E73C256E-B136-4B95-97C2-52F50D2D9274",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G14-057",
+   "name": "(주) 디에스아이",
+   "verdict": "범위 밖",
+   "what": "렌트팩: 포장 기계 렌탈, 로봇 팔렛타이저 ROBOPAL, 자동 박스 제함기, 파렛트 랩핑기",
+   "segment": "기타",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=3A9762A8-A42D-4A77-A75E-12349234E049",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G14-058",
+   "name": "(주) 라온로보틱스",
+   "verdict": "범위 밖",
+   "what": "반도체·디스플레이용 진공 웨이퍼 이송 로봇, EFEM, 검사 자동화 장비",
+   "segment": "기타",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=04B97044-1FAA-4E35-84F9-722EBE8AEEC2",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G14-059",
+   "name": "(주) 마텍무역",
+   "verdict": "범위 밖",
+   "what": "이화학 분석·연구 장비 공급(반응기, 원심분리기 Hettich SBS 300 Robotic 등)",
+   "segment": "기타",
+   "country": "KR",
+   "known_as": "",
+   "url": "https://koreamat.org/kor/about/company_detail.asp?api_key=AB7A5A2C-A87E-49A4-AD6C-58FAF4CAD14E",
+   "evidence_refs": [],
+   "note": ""
+  }
+ ],
+ "collection_notes": [
+  "KOREA MAT 2026 참가업체 상세 페이지(company_detail.asp)는 사이트 내부 검색(company_list_Ajax.asp)으로 찾아 열었다. 회사 소개·제품 분류 표기는 참가업체가 입력한 것이다.",
+  "석림세이프티 검색은 석림랩텍(KOREA LAB) 상세도 함께 나옴. 에어젠 검색은 레코(ESG PACK) 상세도 함께 나옴. 각각 해당 회사 상세만 판정에 씀.",
+  "입력 url 두 곳(kidd 243858, 헬로티 KOREAMAT2025 태그)에는 해당 회사 내용이 없어 같은 매체의 다른 기사(kidd 247213, 241333)로 확인함.",
+  "镭神智能 홈페이지는 无人叉车 3D SLAM 导航系统·AMR控制器를 내세우나 무인 지게차 완제품 판매 여부는 확인 못함.",
+  "链昇科技(평면 자기 구동 장비)와 로고의 영문 LINKINSENSE의 대응은 출처로 확인 못함.",
+  "大和(青岛)医疗科技의 전송 방식(气动·轨道 등)은 출처를 열지 못해 확인 못함; 홈페이지 dhooray.com이 503."
+ ]
+}
