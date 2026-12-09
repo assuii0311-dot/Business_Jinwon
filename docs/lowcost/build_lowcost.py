@@ -1,9 +1,10 @@
-"""2억 미만 자동 배송안(3판): lowcost.json -> xlsx(수식), md, 페이지.
+"""2억 미만 자동 배송안(4판, 1억 검토 포함): lowcost.json -> xlsx(수식), md, 페이지.
 Usage: python3 build_lowcost.py [outdir]   (기본 docs/. xlsx, md, html/low-cost-design/index.html을 쓴다)
 
 모형
 - 후보는 두 종류다: 롤러 상부 로봇(roller), 자동 출고 장치(disp). 후보 행(cand=종류)의 단가는 그 종류에서 고른 값이다.
-- 묶음(P1·P2·P3)마다 쓰는 후보 종류(types)가 있다. 로봇은 세 묶음 모두, 출고 장치는 P1·P2.
+- 묶음(P1~P4)마다 쓰는 후보 종류(types)가 있다. 롤러 로봇은 P1~P3, 출고 장치는 P1·P2·P4. P4의 선반 견인 로봇은 고정 항목이다.
+- 1억 검토(under1): 구성마다 합계와, 나머지를 상한에 둔 채 1억 아래에 두는 연동 공수·개조비 한도를 계산한다.
 - 수량은 숫자, 'rooms'(시술실 수), 'units'(출고 장치 대수), 이것들을 '+'로 이은 식, [하한MD, 상한MD]다.
 - 지출 구분: 외부(외부 지출), 연동(외부 시스템 연동·시험·교육 내부 인건비, 합계 포함), 별도(내부 SW 개발, 합계 밖).
 - 선택 추가(opt)는 해당 묶음(pk)이면서 선택을 켰을 때만 합계에 들어간다.
@@ -24,6 +25,7 @@ SUMF = PatternFill("solid", fgColor="FFD6E0")
 MAN = '#,##0"만"'
 WRAP = Alignment(wrap_text=True, vertical="top")
 TARGET = 20000
+TARGET1 = 10000
 
 GN = {g["id"]: g["name"] for g in D["groups"]}
 P = D["params"]
@@ -118,11 +120,11 @@ def inc(it, pi, opts):
     return bool(it["pk"][pi]) and (not it.get("opt") or it["opt"] in opts)
 
 
-def totals(pi, cp=None, opts=(), units=None):
+def totals(pi, cp=None, opts=(), units=None, skip=()):
     cp = cp or cprice()
     r = {"ext": [0, 0], "link": [0, 0], "sep": [0, 0], "base": [0, 0], "cnt": {t: 0 for t in TYPES}, "groups": {}}
     for it in D["items"]:
-        if not inc(it, pi, opts):
+        if not inc(it, pi, opts) or it["id"] in skip:
             continue
         a, b = line(it, cp, units)
         k = {"외부": "ext", "연동": "link", "별도": "sep"}[it["pay"]]
@@ -173,6 +175,8 @@ def fill(s):
         if k == "tux":
             pk, n = a.split(":")
             return rng(*totals(ix[pk], units=float(n))["core"])
+        if k == "tv3":  # 3판 처음 후보로 돌린 합계
+            return rng(*totals(ix[a], cprice(D["cand_v3"]))["t"])
         if k == "tw":  # tw:P2:D1 -> 그 후보로 바꾼 합계
             pk, cid = a.split(":")
             return rng(*with_cand(ix[pk], cand(cid))["t"])
@@ -192,7 +196,49 @@ def fill(s):
         if k == "planx":
             return rng(PL[a]["xlo"], PL[a]["xhi"])
         raise KeyError(m.group(0))
-    return re.sub(r"\{(tux|tu|tw|tx|t|ceil|cand|cp|units|sep|planx|plan):([^}]*)\}", sub, s)
+    return re.sub(r"\{(tux|tu|tv3|tw|tx|t|ceil|cand|cp|units|sep|planx|plan):([^}]*)\}", sub, s)
+
+
+def under1_rows():
+    """1억 검토 구성마다 합계, 공통·인프라 제외, 1억 아래 조건(연동 공수·개조비 한도)"""
+    ix = {p["id"]: i for i, p in enumerate(PK)}
+    o2 = next(i for i in D["items"] if i["id"] == "o2")
+    out = []
+    for s in D.get("under1", []):
+        pi = ix[s["pk"]]
+        sel = dict(CDEF, **s.get("sel", {}))
+        cp = cprice(sel)
+        skip = tuple(s.get("drop", []))
+        t = totals(pi, cp, (), s.get("units"), skip)
+        c = P["cont"]["v"]
+        lmd = sum(i["q"][1] for i in D["items"] if i["pay"] == "연동" and inc(i, pi, ()) and i["id"] not in skip)
+        md_max = (TARGET1 - (t["core"][1] - t["link"][1])) / P["md"]["v"]
+        n_o2 = qty(o2["q"], s.get("units")) if o2["pk"][pi] and "o2" not in skip else 0
+        o2_max = (TARGET1 - (t["core"][1] - n_o2 * o2["hi"] * (1 + c))) / (n_o2 * (1 + c)) if n_o2 else None
+        out.append(dict(s, sel=sel, t=t["t"], core=t["core"], link=t["link"], lmd=lmd, md_max=md_max, o2_hi=o2["hi"], o2_max=o2_max,
+                        names={k: cand(v)["name"] for k, v in sel.items() if k in PK[pi]["types"] and any(i.get("cand") == k and inc(i, pi, ()) and i["id"] not in skip for i in D["items"])}))
+        if not out[-1]["names"]:
+            out[-1]["names"] = {"none": "출고 장치 없음"}
+    return out
+
+
+def u1_cond(x):
+    """1억 아래 조건 글(공통·인프라 제외 상한 기준)"""
+    if x["core"][1] < TARGET1:
+        return "공통·인프라를 빼면 상한까지 1억 미만"
+    ok, no = [], []
+    if x["md_max"] > 0:
+        ok.append(f"연동·시험·교육을 {x['lmd']}MD에서 {int(x['md_max'])}MD 이하로")
+    else:
+        no.append("연동 공수만으로는 안 됨")
+    if x["o2_max"] is not None:
+        if x["o2_max"] > 0:
+            ok.append(f"출고 장치 개조비를 대당 {num(x['o2_hi'])}만에서 {num(int(x['o2_max']))}만 이하로")
+        else:
+            no.append("개조비만으로는 안 됨")
+    if ok:
+        return "공통·인프라를 빼고 " + " 줄이거나, ".join(ok) + " 줄이면 1억 미만" + (f"({', '.join(no)})" if no else "")
+    return "공통·인프라를 빼도 연동 공수와 개조비 중 하나만 줄여서는 1억 아래가 안 됨(둘 다 줄여야 함)"
 
 
 def swap_rows():
@@ -232,17 +278,18 @@ def build_xlsx(path, links):
         ("출고 장치 1대 하한(쓰이는 값)", "=IF(B12<>\"\",B12,IFERROR(VLOOKUP(B11,'후보'!$A:$E,4,FALSE),0))", "수식"),  # B14
         ("출고 장치 1대 상한(쓰이는 값)", "=IF(B13<>\"\",B13,IFERROR(VLOOKUP(B11,'후보'!$A:$E,5,FALSE),0))", "수식"),  # B15
         ("목표 상한(만원)", TARGET, "2억"),                                                    # B16
+        ("검토 상한(만원)", TARGET1, "1억 검토"),                                              # B17
     ]
-    for o in OPTS:                                                                            # B17~
+    for o in OPTS:                                                                            # B18~
         rows.append((f"선택 추가: {o['name']}(1=넣음, 0=뺌)", 0, o["note"]))
     for r in rows:
         s.append(list(r))
-    OPTROW = {o["id"]: 17 + i for i, o in enumerate(OPTS)}
+    OPTROW = {o["id"]: 18 + i for i, o in enumerate(OPTS)}
     EFF = {"roller": ("$B$9", "$B$10"), "disp": ("$B$14", "$B$15")}
-    for r in (2, 3, 4, 5, 6, 7, 8, 11, 12, 13, 16, *OPTROW.values()):
+    for r in (2, 3, 4, 5, 6, 7, 8, 11, 12, 13, 16, 17, *OPTROW.values()):
         s.cell(r, 2).fill = INP
     s["B4"].number_format = "0%"
-    for r in (7, 8, 9, 10, 12, 13, 14, 15, 16):
+    for r in (7, 8, 9, 10, 12, 13, 14, 15, 16, 17):
         s.cell(r, 2).number_format = MAN
     n = s.max_row + 2
     s.cell(n, 1, "노란 칸을 고치면 '비용표'의 합계와 1대 최고가, '후보'의 묶음별 합계가 다시 계산된다. 단위는 만원, 부가세 여부는 근거마다 다르다('비용표' 출처·메모).")
@@ -316,8 +363,8 @@ def build_xlsx(path, links):
         for z, side in enumerate(("하한", "상한")):
             c = w.cell(t + 1, 4 + p * 2 + z, f"{pk['id']} {side}")
             c.font = Font(bold=True); c.fill = HEAD
-    labels = ["외부 지출", "연동·시험·교육(내부 인건비)", "예비비(외부 지출 × 비율)", "합계", "합계(억)", "상한이 목표 미만인가",
-              "공통 기반·인프라 외부 지출(합계에 포함)", "공통·인프라를 뺀 합계",
+    labels = ["외부 지출", "연동·시험·교육(내부 인건비)", "예비비(외부 지출 × 비율)", "합계", "합계(억)", "상한이 목표 미만인가", "상한이 검토 상한(1억) 미만인가",
+              "공통 기반·인프라 외부 지출(합계에 포함)", "공통·인프라를 뺀 합계", "공통·인프라를 뺀 상한이 1억 미만인가",
               "로봇 대수", "로봇 본체 합(상한)", "상한을 목표 미만에 두는 로봇 1대 최고가",
               "출고 장치 대수", "출고 장치 본체 합(상한)", "상한을 목표 미만에 두는 출고 장치 1대 최고가",
               "별도: 내부 소프트웨어 개발(합계 밖)"]
@@ -344,6 +391,10 @@ def build_xlsx(path, links):
                     f = f"={L}{T['합계']}/10000"
                 elif lab == "상한이 목표 미만인가" and sc == "I":
                     f = f'=IF({L}{T["합계"]}<설정!$B$16,"예","아니오")'
+                elif lab == "상한이 검토 상한(1억) 미만인가" and sc == "I":
+                    f = f'=IF({L}{T["합계"]}<설정!$B$17,"예","아니오")'
+                elif lab == "공통·인프라를 뺀 상한이 1억 미만인가" and sc == "I":
+                    f = f'=IF({L}{T["공통·인프라를 뺀 합계"]}<설정!$B$17,"예","아니오")'
                 elif lab.startswith("공통 기반"):
                     f = (f'=SUMPRODUCT((({R("B")}="{GN["common"]}")+({R("B")}="{GN["infra"]}"))*({R(cM)}="외부")*{R(pc)}*{R(sc)})')
                 elif lab == "공통·인프라를 뺀 합계":
@@ -445,6 +496,23 @@ def build_xlsx(path, links):
     c.cell(i + 1, 1, "'이 안' 값은 처음 설정값에서 그 항목이 있는 묶음 중 가장 낮은 하한~가장 높은 상한이다.")
     style(c, [36, 12, 12, 44, 12, 12, 12, 12, 40])
 
+    u = wb.create_sheet("1억 검토")
+    u.append(["ID", "구성", "묶음", "출고 장치 대수", "고른 후보", "합계 하한", "합계 상한", "공통·인프라 제외 하한", "공통·인프라 제외 상한",
+              "연동·시험·교육(MD 상한)", "1억 아래 조건(공통·인프라 제외 상한 기준)", "메모"])
+    for x in under1_rows():
+        u.append([x["id"], x["label"], x["pk"], x.get("units"), " / ".join(x["names"].values()), round(x["t"][0]), round(x["t"][1]),
+                  round(x["core"][0]), round(x["core"][1]), x["lmd"], u1_cond(x), x.get("note", "")])
+    for row in u.iter_rows(min_row=2):
+        for cc in row:
+            cc.alignment = WRAP
+        for kk in (5, 6, 7, 8):
+            row[kk].number_format = MAN
+    n = u.max_row + 2
+    u.cell(n, 1, "처음 설정값(내부 일단가, 예비비, 시술실 수)으로 계산한 고정값이다. '설정'을 바꿔도 이 시트는 바뀌지 않는다. 조건은 나머지를 상한에 둔 채 그 값 하나만 줄일 때의 한도다.")
+    for i, t in enumerate(D.get("under1_notes", []), 1):
+        u.cell(n + i, 1, t)
+    style(u, [6, 40, 6, 8, 30, 11, 11, 11, 11, 10, 50, 36])
+
     a = wb.create_sheet("연간 비용")
     a.append(["항목", "하한(만원)", "상한(만원)", "산정", "출처"])
     for x in D["annual"]:
@@ -482,7 +550,7 @@ def build_md(path, links):
          f"작성 {D['date']}. 단위 만원. 시술실 {P['rooms']['v']}실, 1개 층, 준비실 1곳, 출고 장치 {P['units']['v']:g}대 가정(수치 기준서·품목 목록으로 확정). "
          "같은 내용의 계산 엑셀은 `2026-12-09-low-cost-design.xlsx`(노란 칸을 고치면 합계가 바뀜), "
          "공유용 페이지는 `html/low-cost-design/index.html`. 만드는 스크립트와 자료는 `lowcost/`. "
-         "1판·2판은 저장소 기록에 남아 있다.", ""]
+         "1~3판은 저장소 기록에 남아 있다.", ""]
     o += ["## 설계 기준", ""] + [f"{i}. {t}" for i, t in enumerate(D["criteria_text"], 1)] + [""]
     o += [f"- {t}" for t in D["rules"]] + [""]
     o += [fill(x) for x in D["summary_md"]]
@@ -519,6 +587,14 @@ def build_md(path, links):
         o.append(f"| {op['name']} ({op['note']}) | " + " | ".join(cells) + " |")
     o += ["", "비교: " + ", ".join(f"{x['name']} {rng(x['lo'], x['hi'])}(내부 SW 개발 제외 {rng(x['xlo'], x['xhi'])})" for x in D["plan"]) +
           ". 구축 계획 값은 2026-12-05 자동화 구축 계획 3.3, 제외 값은 3.2 표에서 WMS·WCS 커스텀 개발 행을 뺀 값.", ""]
+    o += ["## 1억 미만 검토", "",
+          "처음 설정값으로 계산했다. '1억 아래 조건'은 공통·인프라를 뺀 상한 기준이며, 나머지를 상한에 둔 채 그 값 하나만 줄일 때의 한도다.", "",
+          "| ID | 구성 | 후보 | 합계 | 공통·인프라 제외 | 1억 아래 조건 | 메모 |", "| --- | --- | --- | --- | --- | --- | --- |"]
+    for x in under1_rows():
+        core = rng(*x["core"])
+        o.append(f"| {x['id']} | {x['label']} | {' / '.join(x['names'].values())} | {rng(*x['t'])} | "
+                 f"{'**' + core + '**' if x['core'][1] < TARGET1 else core} | {u1_cond(x)} | {x.get('note', '')} |")
+    o += [""] + [f"- {t}" for t in D.get("under1_notes", [])] + [""]
     o += ["## 뺀 것과 이유", "", "| 장비·기능 | 기준 구간의 사람 손에 미치는 영향 | 처리 |", "| --- | --- | --- |"]
     o += [f"| {x['what']} | {x['why']} | {x['now']} |" for x in D["cuts"]]
     o += ["", "## 항목", "", "| 구분 | 항목 | 수량 | 단가 | " + " | ".join(p["id"] for p in PK) + " | 지출 | 자료 | 근거 | 출처·메모 |",
@@ -570,10 +646,12 @@ def build_md(path, links):
 # ---------- 페이지 ----------
 def page_data(links):
     keys = ("criteria_text", "rules", "packages", "opts", "groups", "items", "cands", "cand_default", "tnames", "plan",
-            "touch_cols", "touches", "touch_note", "crit", "cuts", "annual", "tradeoffs", "risks", "checks", "throughput_note")
+            "touch_cols", "touches", "touch_note", "crit", "cuts", "annual", "tradeoffs", "risks", "checks", "throughput_note", "cand_v3", "under1_notes")
     d = {k: D[k] for k in keys}
     d.update({"meta": {k: D[k] for k in ("title", "version", "date", "unit")}, "params": P,
-              "swap": swap_rows(),
+              "swap": swap_rows(), "target1": TARGET1,
+              "under1": [dict(id=x["id"], label=x["label"], pk=x["pk"], units=x.get("units"), names=list(x["names"].values()),
+                              t=x["t"], core=x["core"], cond=u1_cond(x), note=x.get("note", "")) for x in under1_rows()],
               "summary": [fill(x)[2:] for x in D["summary_md"] if x.startswith("- ")],
               "robot_notes": [x[2:] for x in D.get("robot_md", []) if x.startswith("- ")],
               "links": {k: {"src": v["src"], "url": v["url"], "when": v["when"]} for k, v in links.items()}})
@@ -604,6 +682,8 @@ if __name__ == "__main__":
         for n in (1, 2, 3):
             print("units", n, [[round(x) for x in totals(i, units=n)["t"]] for i in range(len(PK))],
                   "core", [[round(x) for x in totals(i, units=n)["core"]] for i in range(len(PK))])
+        for x in under1_rows():
+            print(x["id"], [round(v) for v in x["t"]], "core", [round(v) for v in x["core"]], u1_cond(x))
         for x in CA:
             print(x["id"], [[round(v) for v in with_cand(i, x)["t"]] if x["type"] in PK[i]["types"] else None for i in range(len(PK))])
         sys.exit()
