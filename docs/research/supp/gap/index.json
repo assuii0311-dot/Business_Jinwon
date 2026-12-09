@@ -1,0 +1,238 @@
+{
+ "sessions": {
+  "GA": [
+   "G01",
+   "G02",
+   "G03",
+   "G04",
+   "G05"
+  ],
+  "GB": [
+   "G06",
+   "G07",
+   "G08",
+   "G09",
+   "G10"
+  ],
+  "GC": [
+   "G11",
+   "G12",
+   "G13",
+   "G14",
+   "G15"
+  ],
+  "GD": [
+   "G16",
+   "G17",
+   "G18",
+   "G19",
+   "G23"
+  ],
+  "GE": [
+   "G20",
+   "G21",
+   "G22",
+   "G24"
+  ]
+ },
+ "chunks": [
+  {
+   "chunk": "G01",
+   "kind": "회사",
+   "rows": 60,
+   "search_budget": 34,
+   "input": "docs/research/supp/gap/in/G01.json",
+   "out": "docs/research/supp/raw/G01.json"
+  },
+  {
+   "chunk": "G02",
+   "kind": "회사",
+   "rows": 60,
+   "search_budget": 34,
+   "input": "docs/research/supp/gap/in/G02.json",
+   "out": "docs/research/supp/raw/G02.json"
+  },
+  {
+   "chunk": "G03",
+   "kind": "회사",
+   "rows": 60,
+   "search_budget": 34,
+   "input": "docs/research/supp/gap/in/G03.json",
+   "out": "docs/research/supp/raw/G03.json"
+  },
+  {
+   "chunk": "G04",
+   "kind": "회사",
+   "rows": 60,
+   "search_budget": 34,
+   "input": "docs/research/supp/gap/in/G04.json",
+   "out": "docs/research/supp/raw/G04.json"
+  },
+  {
+   "chunk": "G05",
+   "kind": "회사",
+   "rows": 60,
+   "search_budget": 34,
+   "input": "docs/research/supp/gap/in/G05.json",
+   "out": "docs/research/supp/raw/G05.json"
+  },
+  {
+   "chunk": "G06",
+   "kind": "회사",
+   "rows": 60,
+   "search_budget": 34,
+   "input": "docs/research/supp/gap/in/G06.json",
+   "out": "docs/research/supp/raw/G06.json"
+  },
+  {
+   "chunk": "G07",
+   "kind": "회사",
+   "rows": 60,
+   "search_budget": 34,
+   "input": "docs/research/supp/gap/in/G07.json",
+   "out": "docs/research/supp/raw/G07.json"
+  },
+  {
+   "chunk": "G08",
+   "kind": "회사",
+   "rows": 60,
+   "search_budget": 34,
+   "input": "docs/research/supp/gap/in/G08.json",
+   "out": "docs/research/supp/raw/G08.json"
+  },
+  {
+   "chunk": "G09",
+   "kind": "회사",
+   "rows": 60,
+   "search_budget": 34,
+   "input": "docs/research/supp/gap/in/G09.json",
+   "out": "docs/research/supp/raw/G09.json"
+  },
+  {
+   "chunk": "G10",
+   "kind": "회사",
+   "rows": 59,
+   "search_budget": 34,
+   "input": "docs/research/supp/gap/in/G10.json",
+   "out": "docs/research/supp/raw/G10.json"
+  },
+  {
+   "chunk": "G11",
+   "kind": "회사",
+   "rows": 59,
+   "search_budget": 34,
+   "input": "docs/research/supp/gap/in/G11.json",
+   "out": "docs/research/supp/raw/G11.json"
+  },
+  {
+   "chunk": "G12",
+   "kind": "회사",
+   "rows": 59,
+   "search_budget": 34,
+   "input": "docs/research/supp/gap/in/G12.json",
+   "out": "docs/research/supp/raw/G12.json"
+  },
+  {
+   "chunk": "G13",
+   "kind": "회사",
+   "rows": 59,
+   "search_budget": 34,
+   "input": "docs/research/supp/gap/in/G13.json",
+   "out": "docs/research/supp/raw/G13.json"
+  },
+  {
+   "chunk": "G14",
+   "kind": "회사",
+   "rows": 59,
+   "search_budget": 34,
+   "input": "docs/research/supp/gap/in/G14.json",
+   "out": "docs/research/supp/raw/G14.json"
+  },
+  {
+   "chunk": "G15",
+   "kind": "회사",
+   "rows": 59,
+   "search_budget": 34,
+   "input": "docs/research/supp/gap/in/G15.json",
+   "out": "docs/research/supp/raw/G15.json"
+  },
+  {
+   "chunk": "G16",
+   "kind": "회사",
+   "rows": 59,
+   "search_budget": 34,
+   "input": "docs/research/supp/gap/in/G16.json",
+   "out": "docs/research/supp/raw/G16.json"
+  },
+  {
+   "chunk": "G17",
+   "kind": "회사",
+   "rows": 59,
+   "search_budget": 34,
+   "input": "docs/research/supp/gap/in/G17.json",
+   "out": "docs/research/supp/raw/G17.json"
+  },
+  {
+   "chunk": "G18",
+   "kind": "회사",
+   "rows": 59,
+   "search_budget": 34,
+   "input": "docs/research/supp/gap/in/G18.json",
+   "out": "docs/research/supp/raw/G18.json"
+  },
+  {
+   "chunk": "G19",
+   "kind": "회사",
+   "rows": 59,
+   "search_budget": 34,
+   "input": "docs/research/supp/gap/in/G19.json",
+   "out": "docs/research/supp/raw/G19.json"
+  },
+  {
+   "chunk": "G20",
+   "kind": "제품",
+   "rows": 55,
+   "search_budget": 34,
+   "input": "docs/research/supp/gap/in/G20.json",
+   "out": "docs/research/supp/raw/G20.json"
+  },
+  {
+   "chunk": "G21",
+   "kind": "제품",
+   "rows": 55,
+   "search_budget": 34,
+   "input": "docs/research/supp/gap/in/G21.json",
+   "out": "docs/research/supp/raw/G21.json"
+  },
+  {
+   "chunk": "G22",
+   "kind": "제품",
+   "rows": 55,
+   "search_budget": 34,
+   "input": "docs/research/supp/gap/in/G22.json",
+   "out": "docs/research/supp/raw/G22.json"
+  },
+  {
+   "chunk": "G23",
+   "kind": "방식",
+   "rows": 71,
+   "search_budget": 10,
+   "input": "docs/research/supp/gap/in/G23.json",
+   "out": "docs/research/supp/raw/G23.json"
+  },
+  {
+   "chunk": "G24",
+   "kind": "유형",
+   "rows": 3,
+   "search_budget": 45,
+   "input": "docs/research/supp/gap/in/G24.json",
+   "out": "docs/research/supp/raw/G24.json"
+  }
+ ],
+ "counts": {
+  "회사": 1130,
+  "제품": 165,
+  "방식(판단 불가)": 71,
+  "새 유형": 3
+ }
+}

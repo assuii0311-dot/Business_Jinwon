@@ -86,6 +86,26 @@ def check(path):
             if str(v) not in refs and ":" not in str(v) and not EVID.match(str(v)):
                 warn.append(f"cases[{i}] 없는 ref {v}")
     n = {k: len(d.get(k, [])) for k in ("evidence", "prices", "handoff_specs", "chain_cases", "domestic_supply", "players", "cases", "tech_cards", "not_found")}
+    if re.match(r"^G\d\d$", stem):  # 빠진 것 메우기 묶음: 입력 행이 모두 scope에 있어야 한다
+        VER = {"범위 안", "부품·소재", "범위 밖", "이미 있음(다른 이름)", "확인 불가"}
+        inp = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "gap", "in", stem + ".json"), encoding="utf-8"))
+        if inp["kind"] != "유형":
+            want = {r["gid"] for r in inp["rows"]}
+            got = [str(x.get("gid", "")) for x in d.get("scope", [])]
+            for g in sorted(want - set(got)):
+                err.append(f"scope 빠진 행: {g}")
+            for g in sorted(set(got) - want):
+                err.append(f"scope 입력에 없는 행: {g}")
+            for x in d.get("scope", []):
+                if x.get("verdict") not in VER:
+                    err.append(f"scope {x.get('gid')} verdict={x.get('verdict')}")
+                if x.get("verdict") == "이미 있음(다른 이름)" and not str(x.get("known_as", "")).strip():
+                    warn.append(f"scope {x.get('gid')} known_as 비어 있음")
+                for v in x.get("evidence_refs", []) or []:
+                    if str(v) not in refs:
+                        warn.append(f"scope {x.get('gid')} 없는 ref {v}")
+            import collections
+            n["scope"] = dict(collections.Counter(x.get("verdict") for x in d.get("scope", [])))
     return err, warn, n
 
 

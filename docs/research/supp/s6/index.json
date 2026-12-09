@@ -1,0 +1,378 @@
+{
+ "sessions": {
+  "VA": [
+   "V01",
+   "V02",
+   "V03",
+   "V04",
+   "V27",
+   "V28"
+  ],
+  "VB": [
+   "V05",
+   "V06",
+   "V07",
+   "V08",
+   "V29",
+   "V30"
+  ],
+  "VC": [
+   "V09",
+   "V10",
+   "V11",
+   "V12",
+   "V31",
+   "V32"
+  ],
+  "VD": [
+   "V13",
+   "V14",
+   "V15",
+   "V16",
+   "V33",
+   "V34"
+  ],
+  "VE": [
+   "V17",
+   "V18",
+   "V19",
+   "V20",
+   "V35",
+   "V36"
+  ],
+  "VF": [
+   "V21",
+   "V22",
+   "V23",
+   "V24",
+   "V37",
+   "V38"
+  ],
+  "VG": [
+   "V25",
+   "V26",
+   "V39"
+  ]
+ },
+ "chunks": [
+  {
+   "chunk": "V01",
+   "kind": "대조",
+   "rows": 48,
+   "search_budget": 12,
+   "input": "docs/research/supp/s6/in/V01.json",
+   "out": "docs/research/supp/s6/out/V01.json"
+  },
+  {
+   "chunk": "V02",
+   "kind": "대조",
+   "rows": 49,
+   "search_budget": 12,
+   "input": "docs/research/supp/s6/in/V02.json",
+   "out": "docs/research/supp/s6/out/V02.json"
+  },
+  {
+   "chunk": "V03",
+   "kind": "대조",
+   "rows": 48,
+   "search_budget": 12,
+   "input": "docs/research/supp/s6/in/V03.json",
+   "out": "docs/research/supp/s6/out/V03.json"
+  },
+  {
+   "chunk": "V04",
+   "kind": "대조",
+   "rows": 49,
+   "search_budget": 12,
+   "input": "docs/research/supp/s6/in/V04.json",
+   "out": "docs/research/supp/s6/out/V04.json"
+  },
+  {
+   "chunk": "V05",
+   "kind": "대조",
+   "rows": 49,
+   "search_budget": 12,
+   "input": "docs/research/supp/s6/in/V05.json",
+   "out": "docs/research/supp/s6/out/V05.json"
+  },
+  {
+   "chunk": "V06",
+   "kind": "대조",
+   "rows": 49,
+   "search_budget": 12,
+   "input": "docs/research/supp/s6/in/V06.json",
+   "out": "docs/research/supp/s6/out/V06.json"
+  },
+  {
+   "chunk": "V07",
+   "kind": "대조",
+   "rows": 49,
+   "search_budget": 12,
+   "input": "docs/research/supp/s6/in/V07.json",
+   "out": "docs/research/supp/s6/out/V07.json"
+  },
+  {
+   "chunk": "V08",
+   "kind": "대조",
+   "rows": 52,
+   "search_budget": 12,
+   "input": "docs/research/supp/s6/in/V08.json",
+   "out": "docs/research/supp/s6/out/V08.json"
+  },
+  {
+   "chunk": "V09",
+   "kind": "대조",
+   "rows": 52,
+   "search_budget": 12,
+   "input": "docs/research/supp/s6/in/V09.json",
+   "out": "docs/research/supp/s6/out/V09.json"
+  },
+  {
+   "chunk": "V10",
+   "kind": "대조",
+   "rows": 51,
+   "search_budget": 12,
+   "input": "docs/research/supp/s6/in/V10.json",
+   "out": "docs/research/supp/s6/out/V10.json"
+  },
+  {
+   "chunk": "V11",
+   "kind": "대조",
+   "rows": 51,
+   "search_budget": 12,
+   "input": "docs/research/supp/s6/in/V11.json",
+   "out": "docs/research/supp/s6/out/V11.json"
+  },
+  {
+   "chunk": "V12",
+   "kind": "대조",
+   "rows": 48,
+   "search_budget": 12,
+   "input": "docs/research/supp/s6/in/V12.json",
+   "out": "docs/research/supp/s6/out/V12.json"
+  },
+  {
+   "chunk": "V13",
+   "kind": "대조",
+   "rows": 50,
+   "search_budget": 12,
+   "input": "docs/research/supp/s6/in/V13.json",
+   "out": "docs/research/supp/s6/out/V13.json"
+  },
+  {
+   "chunk": "V14",
+   "kind": "대조",
+   "rows": 49,
+   "search_budget": 12,
+   "input": "docs/research/supp/s6/in/V14.json",
+   "out": "docs/research/supp/s6/out/V14.json"
+  },
+  {
+   "chunk": "V15",
+   "kind": "대조",
+   "rows": 49,
+   "search_budget": 12,
+   "input": "docs/research/supp/s6/in/V15.json",
+   "out": "docs/research/supp/s6/out/V15.json"
+  },
+  {
+   "chunk": "V16",
+   "kind": "대조",
+   "rows": 50,
+   "search_budget": 12,
+   "input": "docs/research/supp/s6/in/V16.json",
+   "out": "docs/research/supp/s6/out/V16.json"
+  },
+  {
+   "chunk": "V17",
+   "kind": "대조",
+   "rows": 52,
+   "search_budget": 12,
+   "input": "docs/research/supp/s6/in/V17.json",
+   "out": "docs/research/supp/s6/out/V17.json"
+  },
+  {
+   "chunk": "V18",
+   "kind": "대조",
+   "rows": 50,
+   "search_budget": 12,
+   "input": "docs/research/supp/s6/in/V18.json",
+   "out": "docs/research/supp/s6/out/V18.json"
+  },
+  {
+   "chunk": "V19",
+   "kind": "대조",
+   "rows": 50,
+   "search_budget": 12,
+   "input": "docs/research/supp/s6/in/V19.json",
+   "out": "docs/research/supp/s6/out/V19.json"
+  },
+  {
+   "chunk": "V20",
+   "kind": "대조",
+   "rows": 51,
+   "search_budget": 12,
+   "input": "docs/research/supp/s6/in/V20.json",
+   "out": "docs/research/supp/s6/out/V20.json"
+  },
+  {
+   "chunk": "V21",
+   "kind": "대조",
+   "rows": 52,
+   "search_budget": 12,
+   "input": "docs/research/supp/s6/in/V21.json",
+   "out": "docs/research/supp/s6/out/V21.json"
+  },
+  {
+   "chunk": "V22",
+   "kind": "대조",
+   "rows": 50,
+   "search_budget": 12,
+   "input": "docs/research/supp/s6/in/V22.json",
+   "out": "docs/research/supp/s6/out/V22.json"
+  },
+  {
+   "chunk": "V23",
+   "kind": "대조",
+   "rows": 52,
+   "search_budget": 12,
+   "input": "docs/research/supp/s6/in/V23.json",
+   "out": "docs/research/supp/s6/out/V23.json"
+  },
+  {
+   "chunk": "V24",
+   "kind": "대조",
+   "rows": 48,
+   "search_budget": 12,
+   "input": "docs/research/supp/s6/in/V24.json",
+   "out": "docs/research/supp/s6/out/V24.json"
+  },
+  {
+   "chunk": "V25",
+   "kind": "대조",
+   "rows": 49,
+   "search_budget": 12,
+   "input": "docs/research/supp/s6/in/V25.json",
+   "out": "docs/research/supp/s6/out/V25.json"
+  },
+  {
+   "chunk": "V26",
+   "kind": "대조",
+   "rows": 52,
+   "search_budget": 12,
+   "input": "docs/research/supp/s6/in/V26.json",
+   "out": "docs/research/supp/s6/out/V26.json"
+  },
+  {
+   "chunk": "V27",
+   "kind": "다른 원문 찾기",
+   "rows": 46,
+   "search_budget": 40,
+   "input": "docs/research/supp/s6/in/V27.json",
+   "out": "docs/research/supp/s6/out/V27.json"
+  },
+  {
+   "chunk": "V28",
+   "kind": "다른 원문 찾기",
+   "rows": 34,
+   "search_budget": 40,
+   "input": "docs/research/supp/s6/in/V28.json",
+   "out": "docs/research/supp/s6/out/V28.json"
+  },
+  {
+   "chunk": "V29",
+   "kind": "다른 원문 찾기",
+   "rows": 35,
+   "search_budget": 40,
+   "input": "docs/research/supp/s6/in/V29.json",
+   "out": "docs/research/supp/s6/out/V29.json"
+  },
+  {
+   "chunk": "V30",
+   "kind": "다른 원문 찾기",
+   "rows": 34,
+   "search_budget": 40,
+   "input": "docs/research/supp/s6/in/V30.json",
+   "out": "docs/research/supp/s6/out/V30.json"
+  },
+  {
+   "chunk": "V31",
+   "kind": "다른 원문 찾기",
+   "rows": 34,
+   "search_budget": 40,
+   "input": "docs/research/supp/s6/in/V31.json",
+   "out": "docs/research/supp/s6/out/V31.json"
+  },
+  {
+   "chunk": "V32",
+   "kind": "다른 원문 찾기",
+   "rows": 35,
+   "search_budget": 40,
+   "input": "docs/research/supp/s6/in/V32.json",
+   "out": "docs/research/supp/s6/out/V32.json"
+  },
+  {
+   "chunk": "V33",
+   "kind": "다른 원문 찾기",
+   "rows": 34,
+   "search_budget": 40,
+   "input": "docs/research/supp/s6/in/V33.json",
+   "out": "docs/research/supp/s6/out/V33.json"
+  },
+  {
+   "chunk": "V34",
+   "kind": "다른 원문 찾기",
+   "rows": 36,
+   "search_budget": 40,
+   "input": "docs/research/supp/s6/in/V34.json",
+   "out": "docs/research/supp/s6/out/V34.json"
+  },
+  {
+   "chunk": "V35",
+   "kind": "다른 원문 찾기",
+   "rows": 34,
+   "search_budget": 40,
+   "input": "docs/research/supp/s6/in/V35.json",
+   "out": "docs/research/supp/s6/out/V35.json"
+  },
+  {
+   "chunk": "V36",
+   "kind": "다른 원문 찾기",
+   "rows": 34,
+   "search_budget": 40,
+   "input": "docs/research/supp/s6/in/V36.json",
+   "out": "docs/research/supp/s6/out/V36.json"
+  },
+  {
+   "chunk": "V37",
+   "kind": "재확인 표본",
+   "rows": 41,
+   "search_budget": 8,
+   "input": "docs/research/supp/s6/in/V37.json",
+   "out": "docs/research/supp/s6/out/V37.json"
+  },
+  {
+   "chunk": "V38",
+   "kind": "재확인 표본",
+   "rows": 40,
+   "search_budget": 8,
+   "input": "docs/research/supp/s6/in/V38.json",
+   "out": "docs/research/supp/s6/out/V38.json"
+  },
+  {
+   "chunk": "V39",
+   "kind": "모순",
+   "rows": 34,
+   "search_budget": 40,
+   "input": "docs/research/supp/s6/in/V39.json",
+   "out": "docs/research/supp/s6/out/V39.json"
+  }
+ ],
+ "counts": {
+  "새 검색 요약": 1299,
+  "기존 검색 요약": 356,
+  "가격·사례 근거(원문 확인)": 812,
+  "표본": 81,
+  "모순": 34
+ }
+}
