@@ -21,6 +21,7 @@
 - `html/execution-plan/index.html` 추진 계획 전문. 공유 링크: https://claude.ai/artifact/AKEv4SpQa2TdHk1z2PgEpy
 - `html/build-plan/index.html` 자동화 구축 계획 도식판(단계 의존도, 창고 기능 흐름, 장비 판정 트리, 커스텀 개발 게이트, 소프트웨어 계층도, 투자 범위, 리스크 격자). 공유 링크: https://claude.ai/artifact/R8DyHkCVhHGTmDcaz5VD4x
 - `html/low-cost-design/index.html` 2억 미만 자동 배송안 3판(결론, 기준과 사람 손 횟수, 계획 대비 막대, 계산표(출고 장치 대수·후보 선택), 뺀 것, 출고 장치·로봇 후보×묶음 합계). 공유 링크: https://claude.ai/artifact/6vQiWqeN4z65eWi8Q7mAUW
+- `html/vending-dispense/index.html` 자판기 배출 방식 9가지(나선·벨트·엘리베이터·XY 집기·칼럼·서랍·락커·드럼·약국 박스 피커)를 단면도로 설명하고, 떨어짐·사람 손·가격·칸 수, 의료 품목에 맞는지 첫 판단(시험 전), 제조사에 물을 것을 정리. 만드는 스크립트 `vending/`. 공유 링크: https://claude.ai/artifact/MLqVPJhc3yer7cdEsxy4Ud
 - `html/service-requirements/index.html` (대체됨) 2026-12-04 서비스 측면 요건 페이지. 위 링크는 이제 구축 계획을 보여준다
 
 ## 착수용 선작업 (`prework/`)
