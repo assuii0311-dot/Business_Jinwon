@@ -25,6 +25,7 @@ FX = {
     "INR": {"rate": round(1319.6 / 92.97, 2), "how": "어림값: 검색 결과 요약의 USD/INR 2026-12-03 종가 92.97로 1,319.6을 나눔(기사 원문은 자동 접근 차단으로 열지 못함)", "src": PRINT},
     "CHF": {"rate": round(1319.6 / 0.85), "how": "어림값: USD/CHF 2026-12-03 오전 약 0.85(0.8500 부근 횡보, 시장 노트)로 1,319.6을 나눔", "src": CHFN},
     "NZD": {"rate": round(0.541 * 1319.6), "how": "어림값: NZD/USD 2026-12-03 약 0.541(0.5410 저점 위 횡보, 시장 노트) × 1,319.6", "src": NZDN},
+    "CAD": {"rate": 925, "how": "어림값: USD/CAD 2026-12-03 장중 약 1.4265(시장 노트)로 1,319.6을 나눔", "src": "https://www.fxstreet.com/news/canadian-dollar-loses-ground-as-resilient-us-economic-data-support-greenback-202612031508"},
     "AUD": {"rate": None, "how": "2026-12-03 환율 자료를 찾지 못해 원화로 바꾸지 않음", "src": ""},
 }
 # 도감 원문 대조에서 가격에 쓰지 않기로 한 근거는 뺀다

@@ -1,0 +1,1513 @@
+{
+ "batch": "H1",
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "TE-B01",
+   "summary": "제3자 로봇 가격 집계 사이트 Robotomated의 Geek+ C200M 페이지: 롤러 컨베이어 상부 일체형 AMR(토트·케이스 운반, 작업대·컨베이어 라인 자동 도킹), 적재 200kg, SLAM+QR 내비게이션, 배터리 8시간, 1.8m/s. 가격 $38,000(MSRP와 현재가 같은 값, 'Updated Apr 2026'). 가격 출처는 명시하지 않음. (분야: 풀필먼트·물류)",
+   "figure": "38,000",
+   "unit": "USD/대",
+   "evidence_type": "사실",
+   "source_name": "Robotomated (Geek+ C200M)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://robotomated.com/explore/warehouse/geekplus-c200m",
+   "location": "가격·사양 표",
+   "source_date": "2026-04",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "집계 사이트 게시가, 구성(충전기·소프트웨어 포함 여부) 미기재. 도킹 정밀도·치수 미기재. 같은 사이트 MiR250 Hook $42,000은 E2:e40"
+  },
+  {
+   "ref": "e2",
+   "item": "TE-B01",
+   "summary": "중국 Shenzhen Wellwit Robotics(2015년 설립, ODM/OEM)가 Made-in-China에 올린 '100kg Roller-Top Tugger AMR' 게시가 US$19,500/Unit(MOQ 1, FOB·EXW, 가격은 구성에 따라 협의). 적재 100kg, 1235×1000×942mm(다른 칸 1200×1000×942mm), 자중 120kg, LiDAR SLAM+QR, 반복 위치 ±10mm·±1°, Wi-Fi 802.11a/b/g/n/ac·이더넷, 48V 30Ah LFP 8시간, IP20. 이송 방식은 'jacking and rotation'으로 적혀 제목의 롤러 탑과 어긋남. 롤러 높이·스테이션 신호 연동 미기재. (분야: 제조 라인 공급)",
+   "figure": "19,500",
+   "unit": "USD/대(FOB)",
+   "evidence_type": "사실",
+   "source_name": "Made-in-China (Shenzhen Wellwit Robotics)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://wellwit.en.made-in-china.com/product/grXpoutDYdVm/China-100kg-Roller-Top-Tugger-AMR-Qr-Lidar-Dual-Mode-Compact-Production-Line-Material-Transfer.html",
+   "location": "상품 페이지 가격·사양 표",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "B2B 마켓 게시가(협상 전). 페이지 안에서 치수 두 값, 이송 방식 서술이 제목과 다름"
+  },
+  {
+   "ref": "e3",
+   "item": "TE-B01",
+   "summary": "중국 Zhongjiang Robot(광둥, 제조·무역)의 Made-in-China 게시 'Roller AMR Automatic Connection Line Qr Code Navigation': 10~99대 US$10,000/대, 100대 이상 US$9,000/대(가격 단계가 10대부터 시작, 회사 프로필은 최소 1세트). 적재 300kg, QR 코드 내비게이션(경로 변경 시 코드 재부착). 롤러 높이·이송 방식·정밀도·라인 통신 미기재. (분야: 제조·물류)",
+   "figure": "9,000~10,000",
+   "unit": "USD/대",
+   "evidence_type": "사실",
+   "source_name": "Made-in-China (Zhongjiang Robot (Guangdong))",
+   "source_type": "조달·가격 데이터",
+   "url": "https://zjrobots.en.made-in-china.com/product/SQdrNCmVkKRw/China-Roller-AMR-Automatic-Connection-Line-Qr-Code-Navigation.html",
+   "location": "상품 페이지 가격 단계",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "B2B 마켓 게시가(협상 전). 인코텀즈 미표기. 치수 150×120×50cm는 포장 치수일 수 있음. SLAM이 아닌 QR 방식"
+  },
+  {
+   "ref": "e4",
+   "item": "TE-B01",
+   "summary": "Made-in-China 사이트 내부 검색 'Roller Amr' 결과 페이지: Wellwit '3t Heavy-Duty Roller-Top Autonomous Tugger AMR, Lidar Slam' US$41,000/Unit(MOQ 1), 'Ultra-Heavy-Duty Roller-Top Autonomous Tugger AMR' US$41,000, '100kg Roller-Top Tugger AMR' US$19,500, Zhongjiang 'Roller AMR'·'Certified Roller Agv Systems' US$9,000~10,000(MOQ 10), Wellwit 롤러 AGV 3건은 'Negotiable'. 롤러 탑 AMR 게시가가 하중에 따라 약 9천~4.1만 달러로 퍼져 있음. (분야: 제조·물류)",
+   "figure": "9,000~41,000",
+   "unit": "USD/대",
+   "evidence_type": "사실",
+   "source_name": "Made-in-China 사이트 검색 결과",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.made-in-china.com/products-search/hot-china-products/Roller_Amr.html",
+   "location": "검색 결과 목록",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "B2B 마켓 게시가(협상 전). 제목으로만 롤러형 식별, 일부는 모듈만일 수 있음. 사이트 내부 검색 1회"
+  },
+  {
+   "ref": "e5",
+   "item": "TE-B01",
+   "summary": "중국 Zhejiang IPLUSMOBOT(저장성 위환시) SMT/PCBA AMR: 내장 조절식 롤러로 랙·매거진을 이송, 적재 100kg, 1,350×650×1,455mm, 승강 스트로크 200~1,100mm(라인 높이에 맞춤), 도킹 정밀도 ±2mm/0.5°, 위치 정밀도 ±10mm/1°, 2D 레이저 SLAM+비전+IMU, 0~1.2m/s, 10시간 이상 운전·3시간 이하 충전, 경사 2° 이하. 가격은 표시 없음(구조화 데이터 0.00 USD). 스테이션 인터페이스 미기재. (분야: 제조 전자 SMT)",
+   "figure": "±2",
+   "unit": "mm(도킹)",
+   "evidence_type": "주장",
+   "source_name": "IPLUSMOBOT 제품 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.iplusmobot.com/products/ldt-lithium-battery-industry-amr/",
+   "location": "SMT/PCBA AMR 사양",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "URL은 리튬전지 AMR 페이지이며 같은 페이지 안에 SMT/PCBA 모델 사양이 함께 있음"
+  },
+  {
+   "ref": "e6",
+   "item": "TE-B01",
+   "summary": "GrabaRobot 제품 카탈로그의 중국 GALAXIS(凯乐士) FR100QS: 롤러 이송(滚筒移载) 소형 AMR, 정격 적재 '50'(단위 표기 없음), 도킹 정밀도 ±5mm, SLAM/QR, 최고 2.2m/s, 12시간, 회전 직경 840mm, 등판 3%, 차동 구동·양방향 주행. 가격은 '견적 요청'. 데이터는 galaxis-tech.com 제조사 페이지 기준이며 2026-11-15 확인, GrabaRobot은 실물 시험하지 않았다고 표기. 롤러 높이·치수 미기재. (분야: 물류·제조)",
+   "figure": "±5",
+   "unit": "mm(도킹)",
+   "evidence_type": "주장",
+   "source_name": "GrabaRobot (GALAXIS FR100QS)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.grabarobot.com/robots/autonomous-mobile-robot/products/galaxis-fr100qs/",
+   "location": "사양 표",
+   "source_date": "2026-11",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "제3자 집계 페이지. 정격 하중 단위 미표기(모델명 100과 표의 50이 다름)"
+  },
+  {
+   "ref": "e7",
+   "item": "TE-B01",
+   "summary": "Vention 커뮤니티 설계 'Conveyor Module for Mobile Industrial Robots (MiR)'(MH-AM-13221 v12, AGV Top Modules 분류): 부품 목록 기준 가격 $1,125.44, 951×643×354mm, 23.45kg, 벨트 구동 홈 롤러 9개, 조립 시간 03:28. 가격에 조립 포함 여부·적재 하중·모터 미기재. 검색 결과 요약에는 같은 설계가 $1,021.70로 나와 시점에 따라 값이 바뀜. (분야: 공통)",
+   "figure": "1,125.44",
+   "unit": "USD/모듈(부품)",
+   "evidence_type": "사실",
+   "source_name": "Vention 설계 페이지",
+   "source_type": "조달·가격 데이터",
+   "url": "https://vention.com/designs/13221",
+   "location": "설계 상세(가격·BOM)",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "사용자 설계 BOM 합계. 구동 모터·제어기 포함 여부 불명"
+  },
+  {
+   "ref": "e8",
+   "item": "TE-B01",
+   "summary": "Vention 커뮤니티 설계 'MiR500 In-line Conveyor'(MH-CV-28879 v8): MiR500 위에 얹는 전동 벨트 구동 롤러 컨베이어, NEMA 34 스테퍼 모터 1개+MachineMotion 제어기 1개, 687×1589×473mm, 79.11kg, 가격 $5,669.27(BOM 기준). 적재 하중 미기재. 검색 결과 요약에는 $5,591.63. (분야: 공통)",
+   "figure": "5,669.27",
+   "unit": "USD/모듈(부품)",
+   "evidence_type": "사실",
+   "source_name": "Vention 설계 페이지",
+   "source_type": "조달·가격 데이터",
+   "url": "https://vention.com/designs/28879",
+   "location": "설계 상세(가격·BOM)",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "사용자 설계 BOM 합계, 조립·통합비 별도 여부 불명"
+  },
+  {
+   "ref": "e9",
+   "item": "TE-B01",
+   "summary": "MiR Go 파트너 제품 'MTS roll conveyor': MiR100·MiR200·MiR250용 롤 컨베이어, 최대 50kg, 롤 컨베이어에서 롤 컨베이어로 옮겨 픽업·배송. 크기·높이·센서·통신은 데이터시트 참조, 가격은 딜러 문의. MiR는 딜러 제공 정보라고 명시. (분야: 공통)",
+   "figure": "50",
+   "unit": "kg",
+   "evidence_type": "주장",
+   "source_name": "MiR Go (MTS roll conveyor)",
+   "source_type": "기업 자료",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/mts-roll-conveyor",
+   "location": "제품 페이지",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "소형 하중(50kg) 롤러 탑. 제조사 국가 미기재"
+  },
+  {
+   "ref": "e10",
+   "item": "TE-B01",
+   "summary": "MiR Go 파트너 제품 Hyperion Automation(미국 미시간 홀랜드) 'Roller conveyor for MiR250': 롤러 면적은 용도별 맞춤, 롤러 간격 2.5~5인치, 롤러 높이 16인치 이상, 다품목용 추가 구동 롤러·팝업 안전 스톱 옵션, 앞·옆 적재, MiR250 보조 포트에 동봉 케이블로 연결(plug-and-play), 시험용 수동 버튼. 하중·가격 미기재. (분야: 공통)",
+   "figure": "16",
+   "unit": "inch 이상(롤러 높이)",
+   "evidence_type": "주장",
+   "source_name": "MiR Go (Hyperion Automation)",
+   "source_type": "기업 자료",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/hyperion-roller-conveyor-for-mir250",
+   "location": "제품 페이지",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "딜러 제공 정보"
+  },
+  {
+   "ref": "e11",
+   "item": "TE-B01",
+   "summary": "헬로티 AW 2024 참가사 인터뷰(2023-11-04): 트위니는 공장용 저상 자율주행 이송 로봇 '나르고 팩토리'(구동부 베이스 플랫폼, 현재 300kg급)를 2023년 말 출시 예정이며 리프트·컨베이어·로봇팔 같은 액세서리와 통합할 수 있다고 함. '나르고 오더피킹'은 2023-08 기준 물류 관련 4개 사에 공급, 10여 곳 도입 협의. 컨베이어 탑 사양은 없음. (분야: 제조·물류)",
+   "figure": "300",
+   "unit": "kg",
+   "evidence_type": "주장",
+   "source_name": "헬로티",
+   "source_type": "언론",
+   "url": "https://www.hellot.net/news/article.html?no=83674",
+   "location": "기사 본문",
+   "source_date": "2023-11",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "국내 제조사 컨베이어 결합 '계획' 언급만, 제품 사양 미확인"
+  },
+  {
+   "ref": "e12",
+   "item": "TE-A04",
+   "summary": "Preferred Robotics 카차카 법인 사이트: '100만 엔 이하 자율 반송 로봇', 대부분 AMR이 1대 100만 엔을 넘는다며 업계 최저 수준 가격(2024-02 자사 조사)이라고 주장. 카차카 프로 본체 240×387×124mm·12.2kg, 최대 0.8m/s, 견인(전용 선반 포함) 30kg(카펫 20kg), 최소 통로 550mm(베이스)·650mm(시ェルフ), 단차 5mm·경사 2°, 연속 2시간·충전 2시간, Wi-Fi, LiDAR 12m·ToF, API 공개, 자동 충전. 전용 선반과 자동 도킹해 운반. 일괄 구매 또는 48개월 리스. (분야: 공통·의원·음식점)",
+   "figure": "100만 엔 이하",
+   "unit": "JPY/대",
+   "evidence_type": "주장",
+   "source_name": "카차카 법인 사이트(Preferred Robotics)",
+   "source_type": "기업 자료",
+   "url": "https://kachaka.life/",
+   "location": "주요 사양·구매 안내 섹션",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "정확한 가격은 미게시('100만 엔 이하'). 선반 위 물품은 사람이 싣고 꺼냄(선반 단위 자동 도킹·분리). Evo 사양은 G1:e35"
+  },
+  {
+   "ref": "e13",
+   "item": "TE-A04",
+   "summary": "카차카 의료용 페이지: 클리닉·조제약국·치과·병원 도입 실적이 많다고 하고, 용도로 검체·약제 반송, 진찰·치료 기구 반송, 서류 반송을 듦. 사례로 치과 치료 기구 운반·정리, 이비인후과 반송, 내과 카르테 운반, 약국 납품 약제 반송을 소개. 법인은 월 구독을 일괄 구매할 수 있고 주문 후 2영업일 안에 출하, 무료 체험(렌털) 신청 가능. (분야: 의원·약국)",
+   "figure": "2",
+   "unit": "영업일(출하)",
+   "evidence_type": "주장",
+   "source_name": "카차카 의료용 페이지",
+   "source_type": "기업 자료",
+   "url": "https://kachaka.life/medical/",
+   "location": "활용 방법·사례·도입 흐름",
+   "source_date": "2026",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "가격 수치 없음. 월 구독 금액 미게시"
+  },
+  {
+   "ref": "e14",
+   "item": "TE-A04",
+   "summary": "카차카 도입 사례(내과·혈액내과 의원, 지바현 이치하라): 2023-07부터 카차카가 접수→진찰실·처치실, 처치실→진찰실, 진찰실→접수로 종이 카르테 파일을 운반. 현장 운영 변경이 거의 없었고 의사·직원 이동 감소, 접수 직원 작업 중단 감소, 고령 환자가 카르테를 들고 다니다 넘어질 위험 감소를 들었다. (분야: 의원)",
+   "figure": "2023-07",
+   "unit": "도입 시점",
+   "evidence_type": "주장",
+   "source_name": "카차카 도입 사례 페이지",
+   "source_type": "기업 자료",
+   "url": "https://kachaka.life/posts/usecase-kkclinic-ichihara/",
+   "location": "본문",
+   "source_date": "2023",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "고객 인터뷰(회사 게시). 하루 운반 횟수 수치 없음"
+  },
+  {
+   "ref": "e15",
+   "item": "TE-A04",
+   "summary": "카차카 치과 도입 사례(후쿠오카 치과·교정치과): 파티션으로 나눈 각 치료 부스에 카차카가 치료 기구를 배달하고, 카차카 시ェルフ에 플라스틱 케이스와 높이 있는 치료 기구를 넣어 씀. 서빙 로봇은 선반 형태 때문에 카르테 운반 외에는 쓰기 어렵다고 보고 도입하지 않았다고 함. 자동 정산기·청소 로봇도 함께 도입. (분야: 의원·치과)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "카차카 도입 사례 페이지",
+   "source_type": "기업 자료",
+   "url": "https://kachaka.life/posts/usecase-hakata-takano-shika/",
+   "location": "본문",
+   "source_date": "2024",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "도입 시점 본문에서 미확인"
+  },
+  {
+   "ref": "e16",
+   "item": "TE-B01",
+   "summary": "캐나다 RobotShop 검색 결과 요약: 'PUDU Conveyor (Single Layer) for T300'(Pudu T300용 단층 컨베이어 모듈) 할인가 $7,142.86(배송비 별도), 이송 길이 최대 650mm, 폭 120~540mm 조절, 작업 높이 305~1,100mm 조절, 단층 적재 최대 80kg. 서비스형 운반 로봇 위에 얹는 롤러·컨베이어 상부 모듈 가격. (분야: 공통·제조)",
+   "figure": "7,142.86",
+   "unit": "CAD 추정/모듈",
+   "evidence_type": "사실",
+   "source_name": "RobotShop Canada (PUDU Conveyor Single Layer for T300)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://ca.robotshop.com/products/pudu-conveyor-single-layer-t300",
+   "location": "상품 페이지(검색 결과)",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "WebFetch 404(페이지 내려감). 통화는 캐나다 사이트라 CAD로 보이나 원문 미확인. 자동 하역 동작 여부 원문 미확인"
+  },
+  {
+   "ref": "e17",
+   "item": "TE-A04",
+   "summary": "미국 RobotLAB의 Pudu T300(산업용 운반 AMR) 판매 페이지: 구매가 사양 표 $21,000, 개요·FAQ $20,990(같은 페이지 두 값), RaaS 월 $589부터, 리스 가능(금액 미기재). 최대 적재 300kg, 835×500×1,350mm, 자중 65kg, VSLAM+LiDAR SLAM, 승강기 연동. 상부 옵션(리프트·컨베이어) 가격과 도킹 정밀도는 페이지에 없음. (분야: 공통·제조)",
+   "figure": "20,990~21,000",
+   "unit": "USD/대",
+   "evidence_type": "사실",
+   "source_name": "RobotLAB (Pudu T300)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.robotlab.com/store/pudu-t300/",
+   "location": "가격·사양 표, FAQ",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "리셀러 게시가. 같은 페이지 가격 두 값. 검색 요약에는 뉴질랜드 PB Tech 표준형 NZ$29,900(GST 별도)·NZ$34,385(GST 포함), 품절로 나왔으나 PB Tech 페이지 403"
+  },
+  {
+   "ref": "e18",
+   "item": "TE-B01",
+   "summary": "Interroll 자체 사례(MiR 사례 페이지): 스위스 티치노의 Interroll 사출 성형 부품 공장에서 Interroll LCP AMR 상부 모듈(컨베이어 탑)을 단 MiR250이 생산과 물류 구역 사이를 여러 층에 걸쳐 승강기로 오가며 생산 라인과 연결. MiR Insights 도입 이후 하루 평균 22.3시간 운전, 공장 안 누적 106km. 비용 절감·ROI 수치는 없음. (분야: 제조)",
+   "figure": "22.3",
+   "unit": "시간/일",
+   "evidence_type": "주장",
+   "source_name": "MiR 사례(Interroll)",
+   "source_type": "기업 자료",
+   "url": "https://mobile-industrial-robots.com/cases/interroll",
+   "location": "사례 본문",
+   "source_date": "2023",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "대수 명시 없음(1대로 읽힘). 시작 시점 미기재. The Robot Report 2023-10 출시 기사(https://www.therobotreport.com/interroll-launches-new-conveyor-module-for-mir-250-amr/)는 검색 결과로만 봄"
+  },
+  {
+   "ref": "e19",
+   "item": "TE-B01",
+   "summary": "OMRON 사례(Normagrup, 조명 제조사, 2022-01-05 게시): OMRON LD-90 AMR 4대에 Inser Robótica가 설계한 컨베이어 모듈·결합 장치를 달고, 맞춤 자동 적재·하역 스테이션과 정렬해 사람 손 없이 물품을 주고받음. 생산 구역 3곳·조립 구역·자동 창고 사이를 운반하고 MQTT로 WMS·ERP와 실시간 통신. 정량 효과 수치 없음. (분야: 제조)",
+   "figure": "4",
+   "unit": "대",
+   "evidence_type": "주장",
+   "source_name": "OMRON 사례 연구(Normagrup)",
+   "source_type": "기업 자료",
+   "url": "https://robotics.omron.com/case-studies/automated-mobile-robots-normagrup-case-study/",
+   "location": "사례 본문",
+   "source_date": "2022-01",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "국가 미기재(Normagrup·Inser Robótica는 스페인어권 회사로 보이나 페이지에서 확인 못함). 롤러인지 벨트인지 미기재"
+  },
+  {
+   "ref": "e20",
+   "item": "TE-B01",
+   "summary": "Pepperl+Fuchs 응용 페이지: AMR과 이송 스테이션 사이 광학 신호 전달에 BB10-P-F1/F2 투과형 센서 2쌍을 써서 2비트 신호(1비트 '위치 결정 완료', 2비트 '적재 또는 하역 시작')를 주고받음. 두 주파수로 나란한 스테이션 간 혼선을 막고, 감지 거리 0~3m, 3m에서 광점 지름 350mm로 정지 중 흔들림·바닥 요철에 따른 어긋남을 흡수, IP67. 무선 통신과 달리 금속 영향을 받지 않는다고 설명. (분야: 제조·물류)",
+   "figure": "350",
+   "unit": "mm(3m 거리 광점 지름)",
+   "evidence_type": "주장",
+   "source_name": "Pepperl+Fuchs 응용 사례 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.pepperl-fuchs.com/usa/en/47660.htm",
+   "location": "본문",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "스테이션 측 핸드셰이크 하드웨어 예시. 가격 미기재. 같은 회사 safePGV는 C4:e14"
+  },
+  {
+   "ref": "e21",
+   "item": "TE-B01",
+   "summary": "Packaging World 기사 검색 요약(ROEQ 센서 장착 AMR): ROEQ GuardCom은 AMR 상부 롤러와 고정 컨베이어 스테이션이 Wi-Fi 없이 직접 통신해, AMR이 도착하면 스테이션에 '로봇 정위치·이송 준비'를 알리고 같은 신호를 로봇에도 주며, 이송이 끝나면 양쪽에 '출발 안전' 신호를 줌. 고정 설비와는 유선 몇 가닥으로만 통합된다고 함. (분야: 제조·포장)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Packaging World",
+   "source_type": "언론",
+   "url": "https://www.packworld.com/secondary-packaging/robotics/article/21196163/roeq-sensorequipped-amrs-for-conveyor-transfer",
+   "location": "기사 본문(검색 결과)",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "WebFetch 403. GuardCom 기본 설명은 C4:e5, C4:e7"
+  },
+  {
+   "ref": "e22",
+   "item": "TE-B01",
+   "summary": "ARUP Laboratories(미국 유타의 대학 연계 검사기관) 소식지 Magnify 2026년 여름호: 확대된 AMR 플릿이 용도에 따라 정해진 온도가 필요한 검체, 소모품, 큰 토트를 운반하며, 장차 연구단지 안 9개 건물 사이 이동도 검토. 대수·제조사·컨베이어 자동 이재 여부는 언급 없음. (분야: 검사실·병원 밖 임상검사)",
+   "figure": "9",
+   "unit": "개 건물(향후 범위)",
+   "evidence_type": "주장",
+   "source_name": "ARUP Laboratories Magnify",
+   "source_type": "기업 자료",
+   "url": "https://www.aruplab.com/magnify26/human-centered-automation-systems-built-our-people-patients-and-clients",
+   "location": "AMR 단락",
+   "source_date": "2026-07",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "컨베이어 탑 여부 미확인, 토트 운반 사례로만 기록"
+  },
+  {
+   "ref": "e23",
+   "item": "TE-B01",
+   "summary": "MiR 사례 'Swedish hospitals' 검색 요약: 스웨덴 병원에서 상부 모듈과 UR 로봇팔을 단 MiR250이 환자 검체를 다루고 승강기로 층을 옮겨 검사실까지 간다고 소개됨. (분야: 병원 검사실)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "MiR 사례(Swedish hospitals)",
+   "source_type": "기업 자료",
+   "url": "https://mobile-industrial-robots.com/cases/swedish-hospitals",
+   "location": "사례 페이지(검색 결과)",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "WebFetch 404. 병원명·대수·상부 모듈 종류(롤러인지) 미확인"
+  },
+  {
+   "ref": "e24",
+   "item": "TE-B01",
+   "summary": "베어로보틱스 카티 시리즈 공개 보도자료(뉴스와이어·다음 게재 2024-10-25, 원 Businesswire 2024-10-24): 카티 100은 최대 220파운드(약 100kg), 조절식 선반·'스마트 컨베이어 벨트'·조명을 고를 수 있고, 컨베이어 작업 때 로봇이 트레이를 컨베이어에 맞춰 정렬해 이송하며 중앙 제어 시스템(ACS)이 적재·하역을 관리한다고 함. 공장·창고 대상, 고객명·가격 없음. (분야: 제조·물류)",
+   "figure": "100",
+   "unit": "kg",
+   "evidence_type": "주장",
+   "source_name": "베어로보틱스 보도자료(다음 뉴스)",
+   "source_type": "기업 자료",
+   "url": "https://v.daum.net/v/20241025142705191",
+   "location": "보도자료 본문",
+   "source_date": "2024-10",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "컨베이어 적재부 2개·각 15kg은 C4:e8(SCM FAIR 2026 기사)"
+  },
+  {
+   "ref": "e25",
+   "item": "TE-B01",
+   "summary": "베어로보틱스 카티 100 공식 페이지: 53.7×57×150.7cm, 자중 55kg, 적재 100kg, 선반 3단(추가 구매로 확장), 배터리 8~11시간, 자동 충전 또는 유선 충전. 구성 옵션으로 컨베이어 벨트·신호등·선반 높이, 승강기·충전 스테이션·호출 버튼·대시보드 연동, ACS로 WMS·스마트 기기 연동. 컨베이어 벨트 높이·이송 신호 방식·가격은 미기재. (분야: 제조·물류)",
+   "figure": "53.7×57×150.7",
+   "unit": "cm",
+   "evidence_type": "주장",
+   "source_name": "Bear Robotics Carti 100 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.bearrobotics.ai/carti100",
+   "location": "Specification·Custom configurations",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "상판 면적이 약 54×57cm인 소형 컨베이어형. 국내 판매 가격은 11번가 페이지가 봇 확인 화면이라 확인 못함"
+  },
+  {
+   "ref": "e26",
+   "item": "TE-B01",
+   "summary": "중국 YOUIBOT(优艾智合) 'Roller Conveyor Series' 페이지: C101(단일 스테이션 롤러 로봇, 780×653×932mm, 상부에 벨트·랙 등 모듈 통합, 적응형 클램핑·안전 바)과 C300(상하 2단 동기 롤러, 854×686×1487mm, 상·하단 캐리어 동시 적재·하역). 운전 8시간, 연동 인터페이스 'I/O, Ethernet, WLAN, Power', 주문 생산(made-to-order). 롤러·벨트 컨베이어로 생산 라인과 접속하고 상·하류 설비 도킹, MES/WMS 연동. 상부 모듈은 롤러·벨트·동기 벨트·랙. 적재 하중·도킹 정밀도·가격은 페이지에 없음. 범용 베이스 B300도 롤러 등 상부 모듈 통합 가능. (분야: 제조·반도체·3C)",
+   "figure": "780×653×932",
+   "unit": "mm(C101)",
+   "evidence_type": "주장",
+   "source_name": "YOUIBOT 제품 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.youibot.com/products-category/roller-conveyor-series.html",
+   "location": "Roller Conveyor Series 제품 카드·설명",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "적재 하중 미기재. 접속 시 '안전 검측' 안내 문구가 먼저 나왔으나 본문이 내려받아짐"
+  },
+  {
+   "ref": "e27",
+   "item": "TE-B01",
+   "summary": "IFR 사례(2022-03-22): 중국 Standard Robots(斯坦德)가 이름을 밝히지 않은 중국 태양광 회사 공장 전체에 Oasis 600C AMR 63대와 자동 충전기 여러 대·수동 충전기 1대를 공급. 2단 구동 선반(1450×880×1300mm, 400kg)에 원료(플라워 바스켓)를 싣고, 각 설비 스테이션의 무동력 벨트(powerless drive belt)와 직접 도킹해 다음 공정으로 넘김. 스테이션 일부 비콘으로 도킹 정밀도 보조, 항법 정밀도 ±5mm. 실리콘 웨이퍼 낙하 파손 감소를 효과로 듦. (분야: 제조 태양광)",
+   "figure": "63",
+   "unit": "대",
+   "evidence_type": "주장",
+   "source_name": "IFR Case Studies",
+   "source_type": "업계 보고서",
+   "url": "https://ifr.org/case-studies/standard-robots-delivered-63-amrs-to-a-photovoltaic-company",
+   "location": "사례 본문",
+   "source_date": "2022-03",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "로봇 쪽이 구동하고 스테이션은 무동력인 구성 사례. 도킹 허용 오차 수치는 항법 ±5mm만"
+  },
+  {
+   "ref": "e28",
+   "item": "TE-B01",
+   "summary": "텐센트 클라우드 개발자 커뮤니티 게재 기사(2023-07-07, 원문 新战略机器人全媒体): 仙工智能(SEER)의 SMT 창고·배송 일체 솔루션은 SMT 릴(料盘) 로봇, 빈(料箱) 로봇, PCB 회전 상자 운반 전용기, 체인식 회전 상자 전용기, 리프트식 회전 상자 전용기와 MWMS로 구성되고, 체인식 전용기는 SMT 라인 끝 로더·언로더와 자동 도킹해 회전 상자를 주고받는다고 소개. 원료 취급 수작업 90% 이상 감소(회사 주장). 고객명·대수·정밀도 없음. (분야: 제조 전자 SMT)",
+   "figure": "90",
+   "unit": "% 이상(수작업 감소, 주장)",
+   "evidence_type": "주장",
+   "source_name": "腾讯云开发者社区(新战略机器人全媒体)",
+   "source_type": "언론",
+   "url": "https://cloud.tencent.com/developer/news/1125479",
+   "location": "기사 본문",
+   "source_date": "2023-07",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "롤러가 아닌 체인 컨베이어 탑 예시"
+  },
+  {
+   "ref": "e29",
+   "item": "TE-B01",
+   "summary": "Dimalog의 OMRON LD-250용 길이방향 롤러 컨베이어 탑 LD-250-RC-LW 데이터시트(E05 2022): 최대 적재 200kg, 컨베이어 높이 주문 시 500~1,100mm 선택, 레인 폭 310~810mm(±10mm) 10개 표준형, 모듈 길이 1,000/1,250mm(1,200mm 일부), 24VDC 롤러 드라이브(지름 54mm, PVC 코팅, Poly-V 벨트 구동, 속도 조절), 양끝 광센서, 조절식 사이드 가이드, LED 경고등, 제어 LD user IO(옵션 PLC/remote IO), CE 마킹·보증 12개월. 옵션: 전후 스토퍼·전동 스토퍼, 2존 이상 분할(별도 모터), 전동 높이 조절. (분야: 공통)",
+   "figure": "200",
+   "unit": "kg",
+   "evidence_type": "주장",
+   "source_name": "OMRON(Dimalog) 데이터시트",
+   "source_type": "기업 자료",
+   "url": "https://files.omron.eu/downloads/latest/datasheet/en/roller_conveyor_top_module_ld-250-rc-lw_datasheet_en.pdf",
+   "location": "1쪽 Product details·표",
+   "source_date": "2022",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "LD-60/90용은 C4:e1(70kg)"
+  },
+  {
+   "ref": "e30",
+   "item": "TE-B01",
+   "summary": "독일 CTS(group-cts.de)의 OMRON 배포 데이터시트 'AMR-Peripherie low payload Transfer stations': ① 전동 롤러 분절형(민감한 물품용, 양쪽 접근 가능, 소형 버퍼, 적재 50~1,000kg, PLC+이더넷으로 AIV 프레임워크 등과 연결, RFID·QR 판독기 옵션), ② 중력 롤러 분절형(순수 기계식, 한쪽 접근, 출발용 또는 도착용, 25kg, 센서·액추에이터는 이더넷 I/O 박스로 연결하는 자동화 옵션), ③ 2단 중력 롤러(빈 용기 자동 회송, 출발·도착 겸용, 25kg). 전송 높이·길이·배치는 선택. 가격 미기재. (분야: 제조·공통)",
+   "figure": "25",
+   "unit": "kg(중력형)",
+   "evidence_type": "주장",
+   "source_name": "OMRON 배포 CTS Transfer stations 데이터시트",
+   "source_type": "기업 자료",
+   "url": "https://files.omron.eu/downloads/latest/datasheet/en/transfer_stations_-_low_payload_datasheet_en.pdf",
+   "location": "1~3쪽",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "무전원 중력 스테이션과 빈 용기 회송(캐리어 순환) 구성 예. 문서 날짜 미표기"
+  },
+  {
+   "ref": "e31",
+   "item": "TE-B01",
+   "summary": "1688 '滚筒输送机批发采购' 목록 첫 쪽 게시가: 동력 롤러 라인 ¥50~200/m(최소 1~2m), 동력 롤러 라인 ¥900/대, 무동력 롤러 라인 ¥50~189/m, 무동력 스테인리스 롤러 컨베이어 ¥200/대, 무동력 롤러 라인 ¥100/대(최소 2대). 치수는 제목에 없음. AMR 인계 스테이션 전용 품목은 아님(고정 측 롤러 컨베이어 단가 참고). (분야: 공통)",
+   "figure": "50~900",
+   "unit": "CNY/m 또는 대",
+   "evidence_type": "사실",
+   "source_name": "1688 검색 목록(滚筒输送机)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.1688.com/market/-B9F6CDB2CAE4CBCDBBFA.html",
+   "location": "목록 1쪽",
+   "source_date": "2026-12",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "B2B 마켓 게시가(협상 전). 대표가(최저가)일 가능성, 사양·길이 미상"
+  },
+  {
+   "ref": "e32",
+   "item": "TE-B01",
+   "summary": "Signode(미국) 'Universal Material Transfer AMR': 이송 컨베이어 일체형 AMR, 표준은 지름 1.9인치 롤러 컨베이어(다른 구성 가능), 단일·이중 적재 구역, 최대 136kg(300lb), 이송 센서로 적재·하역 시 감지·정렬, 라인 끝 컨베이어·작업대에 도킹해 자동 이송, 자동 충전 스테이션, WMS 등과 통신. 트레이·토트·팔레트·박스의 고빈도 저중량 이동용. 가격은 견적 요청. (분야: 제조·물류)",
+   "figure": "136",
+   "unit": "kg",
+   "evidence_type": "주장",
+   "source_name": "Signode 제품 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.signode.com/productslist/universal-material-transfer-amr/",
+   "location": "제품 설명",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "롤러 높이·크기·도킹 정밀도·인터페이스 방식 미기재"
+  },
+  {
+   "ref": "e33",
+   "item": "TE-B01",
+   "summary": "RobotsAsia의 SIASUN(新松) 'Roller Conveyor Mobile Robot' 페이지: 롤러·체인 컨베이어 탑(단일·2열·4열 롤러, 체인), 정격 최대 15,000kg, SLAM 또는 자기 테이프, 위치 정밀도 ±10mm/±1°, 도킹 정밀도 ±5mm, 바닥 컨베이어와 도킹해 팔레트 처리. 리튬전지·자동차·3C·의약·식품·태양광 용도. 가격은 견적형이며 'Availability: FOR OPPORTUNITIES OVER 1 MILLION USD' 표기, 보증 12개월. (분야: 제조)",
+   "figure": "±5",
+   "unit": "mm(도킹)",
+   "evidence_type": "주장",
+   "source_name": "RobotsAsia (SIASUN)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.robotsasia.com/SIASUN-Roller-Conveyor-Mobile-Robot.htm",
+   "location": "사양 표",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "제3자 판매 페이지. 대형 하중 위주, 소형 토트용 아님"
+  },
+  {
+   "ref": "e34",
+   "item": "TE-B01",
+   "summary": "LOGISTICS TODAY(2026-04-16): 일본 Industry Alpha가 다목적 AMR 'Mikoshi'(적재 300kg) 예약을 시작. 상부 유닛을 반송 선반·컨베이어·로봇팔 등으로 바꿔 끼우는 모듈식이며 자사 Alpha-FMS와 연동, 승강기·컨베이어 등 주변 설비와 연결해 층간·공정 간 반송, 고정 컨베이어 대체를 용도로 듦. 1대부터 시작해 늘리는 도입을 상정. 컨베이어가 롤러형인지, 가격·크기는 미기재. (분야: 제조)",
+   "figure": "300",
+   "unit": "kg",
+   "evidence_type": "주장",
+   "source_name": "LOGISTICS TODAY",
+   "source_type": "언론",
+   "url": "https://www.logi-today.com/939933",
+   "location": "기사 본문",
+   "source_date": "2026-04",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e35",
+   "item": "TE-B01",
+   "summary": "뉴데일리(2023-05-12): 롯데글로벌로지스 이천 물류센터에서 국내 첫 상용화 스태커형 AMR 29대가 DPS 구역에서 출고 지시 때 보관 랙의 박스를 집어 컨베이어에 올리고, 디팔레타이저 2대(최대 30kg, 시간당 합계 650박스)가 박스를 컨베이어로 옮김. 규격 외 상품은 토트로 이송. 2021-03~12 김포 시험, 2022-01 착공, 2022-08 안정화. 인력 40% 감소, 오피킹률 0%. 안전 보완으로 AGV·AMR 충돌 방지 센서를 더하고 끼임을 줄이려 컨베이어 롤러 간격을 조정. 자체 WCS를 WMS와 연동. (분야: 풀필먼트·유통 물류)",
+   "figure": "29",
+   "unit": "대(스태커형 AMR)",
+   "evidence_type": "주장",
+   "source_name": "뉴데일리경제",
+   "source_type": "언론",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2023/05/12/2023051200039.html",
+   "location": "기사 본문",
+   "source_date": "2023-05",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "컨베이어 탑이 아니라 박스를 집어 컨베이어에 놓는 ACR형 자동 인계 사례(참고). 로봇 제조사 미기재"
+  },
+  {
+   "ref": "e36",
+   "item": "TE-B01",
+   "summary": "BarcodesInc(Bastian 계열) 전자 제조사 사례 검색 요약: Fetch RollerTop(현 Zebra 롤러 AMR)이 기존 컨베이어 벨트 시스템과 연동되었고 안전·효율·생산량 목표를 6개월 안에 달성했다고 함. 같은 회사 식품 유통사 사례 검색 요약: 10명을 채용·교육·관리하는 대신 RollerTop AMR 1대를 시설에 배치했다고 함. (분야: 제조 전자·식품 유통)",
+   "figure": "1",
+   "unit": "대(RollerTop, 식품 유통사)",
+   "evidence_type": "주장",
+   "source_name": "BarcodesInc 사례 PDF",
+   "source_type": "기업 자료",
+   "url": "https://www.barcodesinc.com/solutions/wp-content/uploads/2023/09/BarcodesInc_Electronics_Manufacturer_Robotics_CaseStudy.pdf",
+   "location": "사례 본문(검색 결과)",
+   "source_date": "2023-09",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "두 PDF 모두 WebFetch 403. 식품 유통사 PDF: https://www.barcodesinc.com/solutions/wp-content/uploads/2023/09/BarcodesInc_Food_Distributor_Robotics_Case_Study.pdf . 고객명 미확인"
+  },
+  {
+   "ref": "e37",
+   "item": "TE-B01",
+   "summary": "SupplyChainBrain 기사 검색 요약('Robots boost automation capacity by 15%'): 한 유통사가 하류 자동화 설비를 굶기던 컨베이어 대기열에서 로봇이 토트를 가져가게 해 기존 시설 처리 능력을 15% 늘렸다고 보도됨. (분야: 유통 물류)",
+   "figure": "15",
+   "unit": "%(처리 능력 증가)",
+   "evidence_type": "주장",
+   "source_name": "SupplyChainBrain",
+   "source_type": "언론",
+   "url": "https://supplychainbrain.com/articles/30997-robots-boost-automation-capacity-by-15",
+   "location": "기사(검색 결과)",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "WebFetch 403. 로봇 제조사·상부 방식(롤러 탑인지) 미확인"
+  },
+  {
+   "ref": "e38",
+   "item": "TE-A04",
+   "summary": "KUKA 사례(2026-03): 미국 시카고 지역 의료용품 온라인 소매사 NorthShore Care Supply가 KUKA KMP 600P(리프트 일체형) AMR 5대로 기존 6대를 대체, 1,000lb 피킹 카트를 최대 11개 포장 스테이션(포장·출고 컨베이어 옆)으로 운반하고 컨베이어·택배 분류기 앞에 카트를 자동으로 내려놓는 설계. 시간당 300개 이상 피킹, 피크일 교대당 2,500건 이상, 하루 최대 10,000피킹, 적재 40% 증가, 20개월 주문량 30% 증가. 컨베이어 탑이 아닌 카트 리프트 방식. (분야: 의료용품 이커머스 풀필먼트)",
+   "figure": "5",
+   "unit": "대",
+   "evidence_type": "주장",
+   "source_name": "KUKA 솔루션 데이터베이스",
+   "source_type": "기업 자료",
+   "url": "https://www.kuka.com/en-ca/industries/solutions-database/2026/03/online-medical-retailer-supports-rapid-growth-with-mobile-robots",
+   "location": "사례 본문",
+   "source_date": "2026-03",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "가동 시작 시점 미기재(2020년 18만 sq ft 신축 이전만 언급)"
+  },
+  {
+   "ref": "e39",
+   "item": "TE-B01",
+   "summary": "DirectIndustry의 Hikrobot(海康机器人) 'Handling AMR CHU1-50' 검색 요약: 적재 50kg, 롤러·벨트·체인 구동으로 AMR과 도킹해 물류 이송을 지원. 도킹 정밀도·롤러 높이는 검색 결과에 없음. (분야: 제조·물류)",
+   "figure": "50",
+   "unit": "kg",
+   "evidence_type": "주장",
+   "source_name": "DirectIndustry (Hikrobot CHU1-50)",
+   "source_type": "기업 자료",
+   "url": "https://directindustry.com/prod/hikrobot/product-242099-2551396.html",
+   "location": "제품 페이지(검색 결과)",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "DirectIndustry WebFetch 403(같은 사이트 C3-200LB2 페이지에서 확인). Hikrobot 공식 페이지는 시리즈(LMR·FMR·CMR·CTU)만 보이고 모델 사양은 스크립트로 그려져 확인 못함"
+  },
+  {
+   "ref": "e40",
+   "item": "TE-B01",
+   "summary": "DirectIndustry의 Hikrobot 'Handling AMR C3-200LB2' 검색 요약: 레이저 내비게이션 AMR, 적재 200kg, 공작기계·컨베이어 라인·지그와 도킹하고 롤러·벨트·체인 구동으로 종이 상자·팔레트 등 캐리어에 맞춘다고 함. (분야: 제조)",
+   "figure": "200",
+   "unit": "kg",
+   "evidence_type": "주장",
+   "source_name": "DirectIndustry (Hikrobot C3-200LB2)",
+   "source_type": "기업 자료",
+   "url": "https://directindustry.com/prod/hikrobot/product-242099-2551353.html",
+   "location": "제품 페이지(검색 결과)",
+   "source_date": "",
+   "lang": "zh",
+   "source_check": "검색 요약",
+   "note": "WebFetch 403. 검색 요약이 중국어로 생성됨"
+  }
+ ],
+ "not_found": [
+  {
+   "item": "TE-B01",
+   "queries": [
+    "医院 检验科 物流机器人 滚筒 自动对接 流水线 标本箱 自动卸载 案例",
+    "hospital laboratory OR pharmacy autonomous mobile robot conveyor top tote automatic transfer docking station specimens case study",
+    "病院 搬送ロボット コンベヤ 自動移載 検体 薬剤部 AMR 連携 導入",
+    "진단검사의학과 검체 자동화 라인 자율주행 로봇 연결 검체 자동 투입 국내 병원"
+   ],
+   "note": "병원 쪽 미발견(부분): 병원·검사실에서 롤러·컨베이어 탑 AMR이 고정 스테이션과 자동 인계하는 구체 사례는 MiR 스웨덴 병원(검색 요약, 원문 404) 외 미발견. 중국 결과는 기존 수집 URL과 겹침. 국내는 검체 운반 로봇(을지대 고카트, 기존)과 검사실 TLA(길병원·국제성모병원)가 따로 있을 뿐 둘을 잇는 사례 없음"
+  },
+  {
+   "item": "TE-B01",
+   "queries": [
+    "컨베이어형 AMR 자율주행 물류로봇 롤러 상부 박스 자동 이재 출시",
+    "롤러 컨베이어 AMR 국산 제품 유진로봇 OR 트위니 OR 티라로보틱스 OR 마로로봇 OR 에스피시스템스 컨베이어 탑재",
+    "AMR 라인업 컨베이어형 롤러형 리프트형 국내 제조사 출시 적재 kg 도킹 정밀도 ±mm",
+    "롤러형 AMR 컨베이어 연동 도입 사례 공장 라인 공급 자동 이재 국내 2025"
+   ],
+   "note": "국내 제조사의 롤러·컨베이어 탑 AMR 정식 사양(하중·롤러 높이·도킹 정밀도)과 국내 도입 사례 미발견. 트위니 나르고 팩토리 '컨베이어 결합 예정' 언급(e11), 베어로보틱스 카티 100(e24, e25)만 확인"
+  },
+  {
+   "item": "TE-B01",
+   "queries": [
+    "자율주행 이송로봇 컨베이어형 구매 입찰 공고 롤러 AMR 대당 가격",
+    "滚筒AGV 中标 单价 万元 采购 台 激光导航 滚筒机器人 中标公告",
+    "1688 滚筒AGV 激光导航 滚筒对接 小车 价格 起批量 料箱",
+    "滚筒AMR 价格 激光SLAM 滚筒移载机器人 料箱 对接输送线 元/台"
+   ],
+   "note": "조달·입찰 낙찰가 미발견: 국내 검색은 교육용 자율주행 플랫폼 공고만 나옴(인제대 추정가 9,880만 원, 부천대 21대 단가 620만 원, 롤러 탑 아님). 중국 정부조달 사이트 내부 검색은 접속 빈도 제한 화면. 1688에서 롤러 AMR 완제품 게시가 미발견(일반 롤러 컨베이어만 e31)"
+  },
+  {
+   "item": "TE-B01",
+   "queries": [
+    "\"conveyor top\" OR \"roller top\" module AMR price \"$\" MiR250 OR \"MiR 250\" ROEQ Interroll cost",
+    "베어로보틱스 카티 100 가격 렌탈 월 물류로봇 컨베이어"
+   ],
+   "note": "ROEQ·Interroll·Dimalog 상부 모듈 공개가 미발견(딜러 문의). 카티 100 국내 가격은 11번가 상품 페이지가 봇 확인 화면이라 확인 못함(우회하지 않음)"
+  },
+  {
+   "item": "TE-B01",
+   "queries": [
+    "delivery robot automatic unloading conveyor tray drop-off without staff hotel OR hospital robot \"automatic loading and unloading\" price",
+    "Pudu T300 OR Keenon S300 roller conveyor module automatic unloading delivery robot price"
+   ],
+   "note": "호텔·병원 배송 로봇 중 트레이 자동 배출·자동 하역 기능과 가격을 함께 밝힌 제품 미발견(나온 것은 사람이 싣고 내리는 제품). Keenon S300 컨베이어 모듈 자료 없음"
+  },
+  {
+   "item": "TE-B01",
+   "queries": [
+    "물류로봇 AMR 도입 후 운영 중단 실패 사례 도킹 오류 컨베이어 연동 문제"
+   ],
+   "note": "컨베이어 탑 AMR 운영 중단·실패 사례 미발견(병원 쪽·병원 밖 쪽 모두)"
+  },
+  {
+   "item": "TE-B01",
+   "queries": [
+    "의약품 물류센터 자율주행 로봇 토트 컨베이어 연동 자동 투입 도입 제약 유통",
+    "풀필먼트 물류센터 컨베이어 탑재 로봇 토트 자동 이재 AMR 도입 국내 사례"
+   ],
+   "note": "국내 의약품 유통·풀필먼트에서 컨베이어 탑 AMR 사례 미발견. 나온 기사(동원아이팜, 지오영 등)는 기존 수집 URL"
+  },
+  {
+   "item": "TE-A04",
+   "queries": [
+    "カチャカ 法人 価格 カチャカシェルフ 本体 税込 月額 プロ"
+   ],
+   "note": "카차카 정확한 본체가·월 구독료 미발견(검색 결과 무관). 공식 법인 사이트는 '100만 엔 이하'와 리스·구독 일괄 구매만 표기(e12, e13)"
+  }
+ ],
+ "tech_cards": [
+  {
+   "item": "TE-B01",
+   "기능": "AMR 위 롤러·벨트로 스테이션과 토트·박스를 자동으로 주고받는 상부 모듈(atlas what). AMR 상부에 얹은 롤러·벨트 컨베이어로 고정 컨베이어·작업대·다른 AMR과 화물(토트·박스·팔레트)을 자동으로 주고받음(C4:e1, C4:e2, C4:e4, C4:e7). 병원 CSSD에서는 이동 로봇이 멸균 바스켓·컨테이너·랙·카트를 운반하고 적재·하역(F3:e37). 소형 일체형 '롤러 로봇'(Youibot C101·C300, GALAXIS FR100QS, Geek+ C200M, Signode UMT AMR)과 서비스 로봇용 컨베이어 모듈(Pudu T300 단층 컨베이어, 베어로보틱스 카티 100 컨베이어 벨트)도 있음(e26, e6, e1, e32, e16, e25). 2단 롤러형은 상·하단 캐리어를 동시에 싣고 내림(Youibot C300, e26) [7차 AGV] 유도식 AGV(자기 테이프·QR·광학 라인·레이저) 위에 동력 롤러·벨트·동기 벨트·체인 컨베이어를 얹은 컨베이어 탑 AGV(滚筒AGV·コンベヤ搭載AGV)도 같은 기능으로 고정 컨베이어·생산 라인과 자동 이재(H2:e7, H2:e12, H2:e29, H2:e30)",
+   "작동 원리": "스테이션 앞 정렬·정지→신호 핸드셰이크→롤러 구동으로 밀어내기·받기, 센서·스토퍼로 정지(atlas how). AMR이 스테이션 앞에 정렬·정지한 뒤 상부 롤러/벨트를 구동해 화물을 밀어내거나 받아들임. 전·후방 화물 센서와 후방 스토퍼가 화물 위치를 감지·정지시키고(C4:e1, C4:e4), 위치 센서가 정위치를 확인한 뒤 이송(C4:e5, C4:e6). 일부는 전동 승강으로 스테이션 높이를 맞춤(ROEQ TR1000 Auto 스트로크 240mm, C4:e5; Dimalog 전동 높이 조절 옵션, C4:e1, e29; IPLUSMOBOT SMT AMR 승강 200~1,100mm, e5). 로봇 쪽이 구동하고 스테이션은 무동력 벨트·중력 롤러인 구성도 있음(Standard Robots 태양광 공장 무동력 벨트 도킹 e27, CTS 중력 롤러 스테이션 25kg e30). 반대로 스테이션이 전동이면 PLC로 구동(CTS 전동 롤러 분절형 e30). 광학 2비트 신호(위치 결정 완료·적재/하역 시작)로 핸드셰이크하는 방식(e20) [7차 AGV] [유도식 AGV] 자기 테이프 위 RFID 태그 카드·랜드마크로 정지·분기 지점을 지정하고(H2:e29, H2:e5), 정지 후 고정 컨베이어와 신호로 주고받아 롤러를 구동(KKS, H2:e12) / 고정 측 신호는 광전 센서 쌍(BB10, 주파수 2개)·광 데이터 커플러(DAD15)로 전달 가능(H2:e24) / 리프터 옵션으로 높이가 다른 컨베이어와 이재(H2:e12) / 바닥 비닐 라인을 카메라로 따라가는 롤러 AGV도 있음(FlexQube, H2:e2)",
+   "대표 제품·공급사": "[atlas] ROEQ TR125·TR1000 Auto, Interroll AMR Top Module(LCP), Dimalog LD-60/90-RC-LW(OMRON 판매), Black Controls Conveyor Top Module, SEER AMB-300 롤러 AMR, 베어로보틱스 카티 100 컨베이어형, 로봇뱅크 AMR+컨베이어, Getinge Automatiq Envoy BC·SR-WC, 스피드플로어 AMR 탑재 컨베이어 모듈(P-646). [기존 카드] ROEQ TR500·TR600/TR700(OMRON MD, C4:e7), MSI AMR-AI-Roller(대만, C4:e11), IKI 토퍼(C4:e12). [추가] 상부 모듈: Dimalog LD-250-RC-LW(200kg, e29), MTS roll conveyor(MiR100/200/250, 50kg, e9), Hyperion MiR250 롤러(e10), Vention MiR용 컨베이어 모듈 설계(e7, e8), Pudu T300 단층 컨베이어(80kg, e16). 일체형 롤러 AMR: Geek+ C200M(200kg, e1), YOUIBOT C101·C300(e26), GALAXIS FR100QS(e6), IPLUSMOBOT SMT/PCBA AMR(100kg, e5), Hikrobot CHU1-50(50kg)·C3-200LB2(200kg)(e39, e40), Standard Robots Oasis 600C 구동 선반형(e27), SEER 체인식 회전 상자 전용기(e28), Wellwit 100kg·3t Roller-Top(e2, e4), Zhongjiang 롤러 AMR(QR, e3), SIASUN 롤러·체인(최대 15t, e33), Signode Universal Material Transfer AMR(136kg, e32), Zebra(Fetch) RollerTop(e36). 일본: Industry Alpha Mikoshi(컨베이어 상부 옵션, 300kg, e34). 한국: 베어로보틱스 카티 100(100kg, 컨베이어 벨트 옵션, e24, e25), 트위니 나르고 팩토리(컨베이어 결합 계획, e11). 스테이션 측: CTS 이송 스테이션(e30), Pepperl+Fuchs 광학 신호 센서(e20). 국내 제조사 롤러 탑 정식 사양·KUKA 컨베이어 탑은 확인 못함 [7차 AGV] [유도식 컨베이어 AGV] 중국: Tuling Robotics TL-SMT-1255SX-002(H2:e7), 장쑤산 양방향 롤러 도킹형(공급사명 미표기, H2:e5), Hunan Cizon Roller·Low Roller·Multiple Roller AGV·Dalian Jialin Backpack Roller AGV(H2:e3), Xinje 자기 스트라이프 차동형+롤러 이송(H2:e29) / 일본: 東京機械製作所/KKS 컨베이어 탑재 AGV(H2:e12), 샤프 카고차·컨베이어 2WAY AGV(H2:e30), 메이덴샤 RocoMo-V 롤러 AGV(검색 요약, H2:e33), 헤즈 오더메이드 컨베이어 탑재 AGV(소프트뱅크 취급, H2:e34) / 한국: 이노텍 롤러형 AGV 나르미 V160·V360-DS2(H2:e9, H2:e10), 오토라트 컨베이어용 AGV(H2:e19) / 기타: FlexQube Roller AGV(스웨덴, 카메라 라인, H2:e2) / SLAM형 롤러 차량 Wellwit WR1000DS(H2:e6)",
+   "용량·처리량": "[atlas] 롤러 25kg·벨트 50kg(Interroll)~1,100kg(Black Controls), 속도 0.11~0.30m/s(EV-0582, EV-0585). 소형: Interroll 롤러형 최대 25kg·벨트형 50kg(C4:e2), MTS 50kg(e9), Hikrobot CHU1-50 50kg(e39), GALAXIS FR100QS 정격 '50'(단위 미표기, e6), Dimalog LD-60/90 최대 70kg(C4:e1), Pudu T300 단층 컨베이어 80kg(e16), 카티 100 적재부당 15kg(C4:e8)·로봇 전체 100kg(e25), IPLUSMOBOT 100kg(e5), Wellwit 100kg(e2), 로봇뱅크 100kg(C4:e9), TR125 125kg(C4:e4), Signode 136kg(e32). 중·대형: Dimalog LD-250 200kg(e29), Geek+ C200M 200kg(e1), Hikrobot C3-200LB2 200kg(e40), SEER 300kg(C4:e10), Zhongjiang 300kg(e3), Industry Alpha 300kg(e34), Standard Robots 구동 선반 400kg(e27), OMRON MD+TR600/700 675kg(C4:e7), Black Controls 1100kg(C4:e6), TR1000 Auto 250~1000kg(C4:e5), Wellwit 3t(e4), SIASUN 최대 15t(e33). 속도: Interroll 컨베이어 0.11~0.30m/s(C4:e2), 주행 GALAXIS 2.2m/s(e6)·Geek+ 1.8m/s(e1)·Wellwit 1.5m/s(e2). 가동 시간: Interroll 자사 공장 MiR250 하루 평균 22.3시간(e18), 배터리 8~12시간(e1, e2, e6, e26). 운용 규모: 태양광 공장 63대(e27), Normagrup 4대(e19), 롯데 스태커형 AMR 29대(참고, e35) [7차 AGV] [유도식] Tuling 100kg·주행 0~40m/min·정지 ±10mm(H2:e7), 장쑤산 롤러 도킹형 100kg·10~45m/min(H2:e5), 이노텍 V160 200kg·최대 70m/min, V360-DS2 100kg(H2:e9, H2:e10), Xinje 0~1000kg·0~60m/min·±10mm(H2:e29), FlexQube 1000kg(H2:e2), KKS 사례 기종 1000kg(H2:e12), 오토라트 정지 정확도 ±15mm 이내(H2:e19), Wellwit 1000 또는 1500kg·±10mm(H2:e6)",
+   "크기·설치 조건": "[atlas looks] AMR 상판의 롤러·벨트 면(800×420~1320×1050mm), 면 높이 450~1000mm, 앞뒤 화물 센서. [atlas size] 롤러 면 800×420mm(S)~1320×1050mm, 면 높이 450~1000mm, 전동 승강 545~785mm(EV-0582, EV-0581, EV-0584). [atlas scale] AMR 1대+상부 모듈 1개부터, 상대편 고정 컨베이어·스테이션 필요(EV-0591, EV-0592). 컨베이어 면 높이: Dimalog LD-60/90 450~1000mm(C4:e1), Dimalog LD-250 500~1,100mm 주문 시 선택(e29), Pudu T300 컨베이어 작업 높이 305~1,100mm(e16), Hyperion 16인치 이상(e10), TR125 600~750mm(C4:e4), TR1000 Auto 545~785mm(C4:e5), SEER 680±2mm(C4:e10), Interroll 고정 측 다리 640~800mm(C4:e2). 소형 일체형 외형: YOUIBOT C101 780×653×932mm·C300 854×686×1487mm(e26), 카티 100 53.7×57×150.7cm(e25), Wellwit 100kg 1235×1000×942mm(e2), IPLUSMOBOT 1,350×650×1,455mm(e5), GALAXIS 회전 직경 840mm(e6). 상부 모듈 외형: Vention MiR용 951×643×354mm·23.45kg(e7), MiR500 인라인 687×1589×473mm·79.11kg(e8). Dimalog LD-250 레인 폭 310~810mm·길이 1,000~1,250mm(e29). Pudu 컨베이어 폭 120~540mm 조절·이송 길이 650mm(e16). Interroll 운전 +5~+40°C·IP22, 경사 0°(C4:e2). Wellwit IP20·실내 전용·경사 5% 이하·단차 5mm·틈 30mm(e2). 스테이션: CTS 중력 롤러형은 한쪽 접근만, 전동 분절형은 양쪽 접근 가능, 전송 높이·길이 선택(e30) [7차 AGV] [유도식] Tuling 1075×550×1255mm·도킹 높이 300 또는 1000mm(H2:e7), 이노텍 V160 L1280·W550·H330(H2:e9), Wellwit 도킹 높이 550mm(H2:e6) / 유도식은 바닥 자기 테이프·RFID 카드·QR 부설이 필요(H2:e5, H2:e29)",
+   "다룰 수 있는 품목": "Interroll: VDA 박스·비닐백, 최소 80×80×20mm~최대 600×400×600mm(S)/800×600×600mm(M)(C4:e2). SEER 대상물 900×(650±5)mm(C4:e10). Dimalog는 롤러 피치를 운반물에 맞춤(C4:e1, e29). Getinge Envoy: 멸균 바스켓·컨테이너, 선반 랙·세척 카트(F3:e37). Signode: 트레이·토트·팔레트·박스(e32). Pudu T300 컨베이어: 폭 120~540mm 물품(e16). YOUIBOT: 롤러·벨트·동기 벨트·랙 캐리어(e26). Standard Robots: 플라워 바스켓(e27). SEER: SMT 릴·빈·PCB 회전 상자(e28). IPLUSMOBOT: SMT 랙·매거진(e5). Hikrobot: 종이 상자·팔레트(e40). 참고(카차카): 전용 선반에 플라스틱 케이스·치료 기구·카르테·약제(e13, e15) [7차 AGV] [유도식] SMT 자재(Tuling 2단 동기 벨트형, H2:e7), 완성품·부품(사쿠라크레파스, H2:e30), 와이어·보빈(KKS 사례, H2:e12), 수지 팔레트(메이덴샤, 검색 요약, H2:e33)",
+   "적용 사례": "[병원] CSSD에서 멸균 바스켓·컨테이너·랙을 운반·적재·하역하는 Getinge Automatiq Envoy(Loader·Depot와 짝, 설치 병원명 없음, F3:e37, EV-1864) / 스웨덴 병원에서 MiR250+상부 모듈+UR 로봇팔이 검체를 다루고 승강기로 검사실 이동(검색 요약, e23) / 국내 병원 컨베이어 탑 AMR 사례 미발견, 국내 병원 운반 로봇은 사람이 싣고 내리며 상하차 안전 문제가 지적됨(F3:e38, EV-1865) / 일본 병원 검체 반송 AMR(군마대병원 HACOBO 2026-06~, REALIZE WILL-SR 실증 2026-08)은 적재·하역 방식이 기사에 없음(collection_notes) / [의원·약국(참고, 선반 도킹형)] 카차카가 내과 의원 카르테 운반(2023-07~, e14), 치과 치료 기구 배달(e15), 이비인후과 반송·약국 납품 약제 반송(e13) / [검사기관] ARUP Laboratories AMR 플릿이 검체·소모품·대형 토트 운반, 컨베이어 이재 여부 미확인(e22) / [풀필먼트·유통] Geek+ C200M 롤러 일체형 AMR 작업대·컨베이어 라인 도킹(e1) / 롯데글로벌로지스 이천센터 스태커형 AMR 29대가 박스를 컨베이어에 올림, 인력 40% 감소(참고, e35) / 의료용품 온라인 소매 NorthShore Care Supply KUKA 리프트 AMR 5대가 포장·컨베이어 앞에 카트 자동 하차(참고, e38) / 식품 유통사 RollerTop 1대(e36), 유통사 컨베이어 대기열 토트 회수로 처리 능력 15% 증가(e37) / [제조] 공정 간 반송·작업대 높이 박스 인계(atlas, EV-0588, EV-0587), 팔레트 이송(EV-0585), 기존 2차 자료의 공급사 제품(C4:e1~e12) / Interroll 스위스 공장 MiR250+LCP 탑 다층 반송, 하루 22.3시간(e18) / Normagrup OMRON LD-90 4대+컨베이어 모듈 자동 적재·하역(e19) / 중국 태양광 공장 Standard Robots 63대 무동력 벨트 스테이션 도킹(e27) / 전자 제조사 Fetch RollerTop 컨베이어 연동(e36) / SMT: SEER 체인식 전용기 라인 끝 로더 도킹(e28), IPLUSMOBOT SMT AMR(e5), YOUIBOT C 시리즈(e26) / [서비스·공통] 베어로보틱스 카티 100 컨베이어형(C4:e8, e24, e25), Pudu T300 컨베이어 모듈(e16) [7차 AGV] [제조·물류] 대기업 S사 오토라트 컨베이어용 등 AGV 5대(2019-01~, H2:e19), 사쿠라크레파스 가고시마 공장 컨베이어 탑재 AGV(2022-10~, H2:e30), Japan Fine Steel KKS 컨베이어 AGV(2025-10 발표, H2:e12), 메이덴샤 수지 성형 공장 롤러 AGV 1대(검색 요약, H2:e33) / [전자 제조] Tuling SMT 라인 자동 도킹(제품 소개, H2:e7)",
+   "연동 방식": "Interroll: 고정 LCP 측 IR 모듈이 무선 핸드셰이크, IR 모듈 디지털 I/O 4입력·4출력으로 LCP 컨트롤러와 연결(C4:e3, C4:e2). ROEQ: GuardCom(와이파이 비의존 무선·센서 기반 통신, C4:e5, C4:e7), 도착 시 스테이션·로봇에 '정위치·준비', 이송 후 '출발 안전' 신호, 고정 설비와는 유선 몇 가닥으로 통합(e21, 검색 요약). Black Controls: AMR GPIO+WISE I/O 네트워크 I/O(C4:e6). Dimalog: LD user IO, 옵션 PLC/remote IO(C4:e1, e29). MSI: Modbus 옵션(C4:e11). SEER: MES/WMS 연동 인터페이스(C4:e10), MWMS·ERP·MES(e28). IKI 토퍼: EtherNet/IP·EtherCAT·TCP/IP, 기본 이송 확인은 discrete I/O 핸드셰이크(C4:e12). Hyperion: MiR250 보조 포트에 케이블 직결, 시험용 수동 버튼(e10). YOUIBOT: I/O·Ethernet·WLAN·Power, MES/WMS(e26). Wellwit: Wi-Fi·이더넷, API(e2). Normagrup: MQTT로 WMS·ERP(e19). 베어로보틱스: ACS로 WMS·승강기·호출 버튼(e25). Pepperl+Fuchs: 투과형 광센서 2쌍 2비트(위치 결정 완료·적재/하역 시작), 두 주파수로 혼선 방지, 3m에서 광점 350mm(e20). CTS 스테이션: 전동형은 PLC+이더넷, 중력형은 센서·액추에이터를 이더넷 I/O 박스로 연결(e30). 플릿 표준 VDA 5050 일반 자료는 D1:e27, D2:e5~e8 [7차 AGV] KKS: 기존 고정 컨베이어와 신호 주고받기, 시트 셔터·엘리베이터 연동(H2:e12) / Tuling: WiFi 또는 RF(H2:e7) / Pepperl+Fuchs: BB10 광전 센서 2개(전송 주파수 2개)로 도킹 신호, DAD15 광 데이터 커플러로 이송 중 차량 위치 확인(H2:e24) / Xinje: 경로 위 RFID 태그 카드로 정지·분기 트리거(H2:e29) / 장쑤산 상품: 양방향 롤러 도킹(H2:e5) / 샤프: AOS 중앙 제어로 수직 반송기·컨베이어 연동(H2:e30)",
+   "안전·인증": "Dimalog CE 마킹(C4:e1, e29), Interroll 유럽 표준 충족 설계·롤러형 ESD 인증 없음(C4:e2), ROEQ 손가락 보호 가드·위치 센서(C4:e5), Black Controls 정렬 불량 시 정지 안전 센서·브레이크 롤러(C4:e6). Hyperion 팝업 안전 스톱 옵션(e10). YOUIBOT 레이저 스캐너·광전 센서·충돌 방지·낙하 방지 감지, 전후 감속·정지·비상 구역, 비상정지 2개(e26). Wellwit 안전 레이저 스캐너·범퍼·비상정지, IP20(e2). 롯데 이천센터는 끼임을 줄이려 컨베이어 롤러 간격을 조정하고 AMR·AGV에 충돌 방지 센서 추가(e35). 국내 컨베이어(이송용 롤러 포함) 안전 규정은 D4:e22 [7차 AGV] Pepperl+Fuchs DAD15 차량 위치 안전 확인 PL d, safePGV SIL 3/PL e(H2:e24)",
+   "위생": "",
+   "유지보수": "Dimalog 보증 12개월(C4:e1, e29). SIASUN 보증 12개월(e33). Wellwit 보증 1년, LFP 배터리 2,000회 사이클 후 80% 이상(e2). 참고: 카차카는 품질 불량 고장 시 다음 영업일 교체기 발송(e12) [7차 AGV] 유도식은 바닥 자기 테이프 마모·오염·박리 점검이 필요하다는 자료(H2:e32, TE-A07)와 유사 테이프의 보자력 불안정 주의(H2:e13, TE-A07)가 있음",
+   "가격": "[atlas] 공개 가격 없음, ROEQ TR125는 딜러 문의(EV-0583, C4:e4). [추가] 완제품 롤러 탑 AMR: Geek+ C200M $38,000(제3자 집계, 2026-04, e1), Wellwit 100kg Roller-Top US$19,500/대(FOB·EXW, MOQ 1, e2), Wellwit 3t Roller-Top US$41,000/대(e4), Zhongjiang 롤러 AMR(QR, 300kg) 10~99대 US$10,000·100대 이상 US$9,000(e3), SIASUN은 견적형('100만 달러 이상 건', e33), GALAXIS·YOUIBOT·Signode·Hikrobot은 견적(e6, e26, e32). B2B 마켓 값은 게시가(협상 전). 상부 모듈: Pudu T300 단층 컨베이어 $7,142.86(캐나다 RobotShop 할인가, 검색 요약, e16), Vention MiR용 컨베이어 모듈 BOM $1,125.44(e7)·MiR500 인라인 컨베이어 BOM $5,669.27(e8)(조립·통합비 포함 여부 불명), MTS·Hyperion은 딜러 문의(e9, e10). 베이스: Pudu T300 $20,990~21,000·RaaS 월 $589부터(e17), MiR250 미국 유통 59,440~64,790달러(atlas TE-A04, EV-0003). 고정 측: 1688 롤러 컨베이어 동력 ¥50~200/m·¥900/대, 무동력 ¥50~189/m·¥100~200/대(e31), CTS 스테이션 가격 미기재(e30). 참고(선반 도킹형): 카차카 프로 '100만 엔 이하', 일괄 구매 또는 48개월 리스(e12) [7차 AGV, B2B 게시가(협상 전)] 장쑤산 양방향 롤러 도킹형 100kg FOB 참고가 US$2,500(1세트)·US$2,200(5세트 이상), MOQ 1세트(H2:e5), Tuling TL-SMT US$4,000~70,000(맞춤, H2:e7), Hunan Cizon Roller AGV $25,000·Low Roller $30,000·Multiple Roller $20,000, Dalian Jialin Backpack Roller $25,000(H2:e3) / FlexQube·KKS·Wellwit·헤즈(소프트뱅크)는 견적형(H2:e2, H2:e12, H2:e6, H2:e34) / 고정 측 롤러 컨베이어 1688 게시가 무동력 ¥220/m~, 동력 ¥120/m~(H2:e8) / 참고(AGV 일반): AGC 약 $40,000(FlexQube, H2:e1), 단위 적재형 AGV $25,000~50,000·물리 인프라 $5,000~20,000(Chalmers/Novus, H2:e22)",
+   "리드타임": "YOUIBOT C101·C300 주문 생산(made-to-order, e26). Wellwit·Zhongjiang 리드타임 미기재(e2, e3). 참고: 카차카는 주문 후 2영업일 안에 출하(e13)",
+   "알려진 문제": "[atlas watch] 컨베이어 도킹 중 감속·떨림(EV-0599, C4:e19); 리셀러 페이지 수치 엇갈림(EV-0590, C4:e5, C4:e11); 국내 병원은 상하차를 사람이 해 안전사고 지적(EV-1865, F3:e38). [추가] B2B 게시 페이지 안에서 치수 두 값·이송 방식 서술이 제목(롤러 탑)과 어긋남(Wellwit, e2), 정격 하중 단위 미표기(GALAXIS, e6), 같은 설계 가격이 시점에 따라 바뀜(Vention, e7, e8), 같은 페이지 가격 두 값(RobotLAB T300, e17). 저가 게시품 일부는 SLAM이 아닌 QR 코드 방식(e3). 컨베이어 롤러 간격 끼임 위험을 조정한 사례(e35). 중력 롤러 스테이션은 한쪽 접근만 되고 저하중(25kg)(e30) [7차 AGV] Wellwit 하중 1500/1000kg 엇갈림(H2:e6), B2B 목록 비정상 게시가(H2:e3) / 유도식은 자기 트랙 마모·오염·박리로 정렬 이탈·비상 정지·생산 중단(H2:e32), 배치 변경 때 경로 재부설 비용(H2:e22)",
+   "evidence_refs": [
+    "C4:e1",
+    "C4:e2",
+    "C4:e3",
+    "C4:e4",
+    "C4:e5",
+    "C4:e6",
+    "C4:e7",
+    "C4:e8",
+    "C4:e9",
+    "C4:e10",
+    "C4:e11",
+    "C4:e12",
+    "C4:e19",
+    "F3:e37",
+    "F3:e38",
+    "e1",
+    "e2",
+    "e3",
+    "e4",
+    "e5",
+    "e6",
+    "e7",
+    "e8",
+    "e9",
+    "e10",
+    "e11",
+    "e16",
+    "e18",
+    "e19",
+    "e20",
+    "e21",
+    "e22",
+    "e23",
+    "e24",
+    "e25",
+    "e26",
+    "e27",
+    "e28",
+    "e29",
+    "e30",
+    "e31",
+    "e32",
+    "e33",
+    "e34",
+    "e35",
+    "e36",
+    "e37",
+    "e39",
+    "e40",
+    "e12",
+    "e13",
+    "e14",
+    "e15",
+    "e17",
+    "e38",
+    "H2:e2",
+    "H2:e3",
+    "H2:e5",
+    "H2:e6",
+    "H2:e7",
+    "H2:e8",
+    "H2:e9",
+    "H2:e10",
+    "H2:e12",
+    "H2:e13",
+    "H2:e19",
+    "H2:e22",
+    "H2:e24",
+    "H2:e29",
+    "H2:e30",
+    "H2:e32",
+    "H2:e33",
+    "H2:e34"
+   ]
+  }
+ ],
+ "players": [
+  {
+   "name": "Geek+(极智嘉)",
+   "country": "CN",
+   "category": "PC28",
+   "product": "C200M 롤러 컨베이어 일체형 AMR(200kg)",
+   "url": "https://robotomated.com/explore/warehouse/geekplus-c200m",
+   "medical_reference": "",
+   "api": "",
+   "note": "가격은 제3자 집계 사이트 값",
+   "evidence_refs": [
+    "e1"
+   ]
+  },
+  {
+   "name": "Shenzhen Wellwit Robotics",
+   "country": "CN",
+   "category": "PC02",
+   "product": "100kg·3t Roller-Top Tugger AMR, 롤러 AGV",
+   "url": "https://wellwit.en.made-in-china.com/product/grXpoutDYdVm/China-100kg-Roller-Top-Tugger-AMR-Qr-Lidar-Dual-Mode-Compact-Production-Line-Material-Transfer.html",
+   "medical_reference": "",
+   "api": "Wi-Fi·이더넷, API(세부 미기재)",
+   "note": "2015년 설립 ODM/OEM, 베트남 생산 계획",
+   "evidence_refs": [
+    "e2",
+    "e4"
+   ]
+  },
+  {
+   "name": "Zhongjiang Robot (Guangdong)",
+   "country": "CN",
+   "category": "PC02",
+   "product": "Roller AMR(QR 내비게이션, 300kg)",
+   "url": "https://zjrobots.en.made-in-china.com/product/SQdrNCmVkKRw/China-Roller-AMR-Automatic-Connection-Line-Qr-Code-Navigation.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "제조·무역",
+   "evidence_refs": [
+    "e3",
+    "e4"
+   ]
+  },
+  {
+   "name": "Zhejiang IPLUSMOBOT Technology",
+   "country": "CN",
+   "category": "PC02",
+   "product": "SMT/PCBA AMR(내장 롤러, 100kg, 도킹 ±2mm)",
+   "url": "https://www.iplusmobot.com/products/ldt-lithium-battery-industry-amr/",
+   "medical_reference": "",
+   "api": "",
+   "note": "저장성 위환시",
+   "evidence_refs": [
+    "e5"
+   ]
+  },
+  {
+   "name": "GALAXIS(凯乐士)",
+   "country": "CN",
+   "category": "PC02",
+   "product": "FR100QS 롤러 이송 AMR(도킹 ±5mm)",
+   "url": "https://www.grabarobot.com/robots/autonomous-mobile-robot/products/galaxis-fr100qs/",
+   "medical_reference": "",
+   "api": "",
+   "note": "사양은 제3자 카탈로그 기준",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "name": "Vention",
+   "country": "CA",
+   "category": "PC21",
+   "product": "MiR용 컨베이어 모듈·MiR500 인라인 컨베이어 설계(BOM 가격 공개)",
+   "url": "https://vention.com/designs/13221",
+   "medical_reference": "",
+   "api": "MachineMotion 제어기",
+   "note": "사용자 설계 공유·부품 판매 플랫폼",
+   "evidence_refs": [
+    "e7",
+    "e8"
+   ]
+  },
+  {
+   "name": "MTS(MiR Go 파트너)",
+   "country": "",
+   "category": "PC03",
+   "product": "MTS roll conveyor(MiR100/200/250, 50kg)",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/mts-roll-conveyor",
+   "medical_reference": "",
+   "api": "",
+   "note": "회사 국가 미확인",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "name": "Hyperion Automation",
+   "country": "US",
+   "category": "PC03",
+   "product": "MiR250용 롤러 컨베이어",
+   "url": "https://mobile-industrial-robots.com/products/mir-go/hyperion-roller-conveyor-for-mir250",
+   "medical_reference": "",
+   "api": "MiR250 보조 포트 직결",
+   "note": "미시간 홀랜드",
+   "evidence_refs": [
+    "e10"
+   ]
+  },
+  {
+   "name": "트위니(Twinny)",
+   "country": "KR",
+   "category": "PC02",
+   "product": "나르고 팩토리(저상 베이스, 리프트·컨베이어·로봇팔 결합 예정), 나르고 오더피킹",
+   "url": "https://www.hellot.net/news/article.html?no=83674",
+   "medical_reference": "",
+   "api": "",
+   "note": "컨베이어 결합은 2023-11 시점 계획 언급",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "name": "Preferred Robotics(카차카)",
+   "country": "JP",
+   "category": "PC02",
+   "product": "카차카 프로(전용 선반 자동 도킹, 30kg), 카차카 Evo(100kg 리프트업)",
+   "url": "https://kachaka.life/",
+   "medical_reference": "내과 의원(지바, 2023-07~ 카르테 운반), 치과(후쿠오카, 치료 기구), 이비인후과, 조제약국 납품 약제 반송; 회사 게시 기준 운영 중",
+   "api": "API 공개, Wi-Fi",
+   "note": "'100만 엔 이하', 일괄 구매 또는 48개월 리스, 무료 체험",
+   "evidence_refs": [
+    "e12",
+    "e13",
+    "e14",
+    "e15"
+   ]
+  },
+  {
+   "name": "PUDU Robotics(普渡)",
+   "country": "CN",
+   "category": "PC01",
+   "product": "T300 산업용 운반 로봇(300kg)·T300용 단층 컨베이어 모듈(80kg)",
+   "url": "https://www.robotlab.com/store/pudu-t300/",
+   "medical_reference": "",
+   "api": "승강기 연동",
+   "note": "공식 T300 페이지는 스크립트로 그려져 사양 미확인",
+   "evidence_refs": [
+    "e16",
+    "e17"
+   ]
+  },
+  {
+   "name": "RobotLAB",
+   "country": "US",
+   "category": "PC20",
+   "product": "서비스 로봇 판매·RaaS·통합(Pudu T300 등)",
+   "url": "https://www.robotlab.com/store/pudu-t300/",
+   "medical_reference": "",
+   "api": "",
+   "note": "미국 리셀러·통합사",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "name": "RobotShop",
+   "country": "CA",
+   "category": "PC20",
+   "product": "로봇 온라인 유통(Pudu T300 컨베이어 모듈 게시)",
+   "url": "https://ca.robotshop.com/products/pudu-conveyor-single-layer-t300",
+   "medical_reference": "",
+   "api": "",
+   "note": "해당 상품 페이지 404",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "Interroll",
+   "country": "CH",
+   "category": "PC03",
+   "product": "LCP AMR Top Module(MiR250·OMRON LD), 자사 공장 적용",
+   "url": "https://mobile-industrial-robots.com/cases/interroll",
+   "medical_reference": "",
+   "api": "IR 무선 핸드셰이크·디지털 I/O(C4:e3)",
+   "note": "기존 C4:e2",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "name": "Inser Robótica",
+   "country": "",
+   "category": "PC20",
+   "product": "OMRON LD-90용 컨베이어 모듈·결합 장치 설계(Normagrup)",
+   "url": "https://robotics.omron.com/case-studies/automated-mobile-robots-normagrup-case-study/",
+   "medical_reference": "",
+   "api": "MQTT로 WMS·ERP 연동",
+   "note": "국가 미확인",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "OMRON",
+   "country": "JP",
+   "category": "PC02",
+   "product": "LD-60/90/250 AMR, Dimalog·CTS 상부 모듈·스테이션 데이터시트 배포",
+   "url": "https://robotics.omron.com/case-studies/automated-mobile-robots-normagrup-case-study/",
+   "medical_reference": "",
+   "api": "LD user IO, ARCL",
+   "note": "",
+   "evidence_refs": [
+    "e19",
+    "e29",
+    "e30"
+   ]
+  },
+  {
+   "name": "Dimalog",
+   "country": "FI",
+   "category": "PC03",
+   "product": "LD-250-RC-LW 롤러 컨베이어 탑(200kg, 500~1,100mm)",
+   "url": "https://files.omron.eu/downloads/latest/datasheet/en/roller_conveyor_top_module_ld-250-rc-lw_datasheet_en.pdf",
+   "medical_reference": "",
+   "api": "LD user IO, 옵션 PLC/remote IO",
+   "note": "LD-60/90용은 C4:e1",
+   "evidence_refs": [
+    "e29"
+   ]
+  },
+  {
+   "name": "CTS(group-cts.de)",
+   "country": "DE",
+   "category": "PC14",
+   "product": "AMR 이송 스테이션(전동 롤러 분절형, 중력 롤러, 2단 중력 롤러 빈 용기 회송)",
+   "url": "https://files.omron.eu/downloads/latest/datasheet/en/transfer_stations_-_low_payload_datasheet_en.pdf",
+   "medical_reference": "",
+   "api": "PLC+이더넷, 이더넷 I/O 박스",
+   "note": "",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "name": "Pepperl+Fuchs",
+   "country": "DE",
+   "category": "PC13",
+   "product": "BB10-P-F1/F2 투과형 광센서(AMR–스테이션 2비트 신호)",
+   "url": "https://www.pepperl-fuchs.com/usa/en/47660.htm",
+   "medical_reference": "",
+   "api": "광학 2비트 핸드셰이크",
+   "note": "safePGV는 C4:e14",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "name": "ROEQ",
+   "country": "DK",
+   "category": "PC03",
+   "product": "롤러 탑 TR 시리즈, GuardCom",
+   "url": "https://www.packworld.com/secondary-packaging/robotics/article/21196163/roeq-sensorequipped-amrs-for-conveyor-transfer",
+   "medical_reference": "",
+   "api": "GuardCom(Wi-Fi 비의존, 유선 몇 가닥)",
+   "note": "기존 C4:e4, C4:e5",
+   "evidence_refs": [
+    "e21"
+   ]
+  },
+  {
+   "name": "Bear Robotics(베어로보틱스)",
+   "country": "KR/US",
+   "category": "PC02",
+   "product": "카티 100(100kg, 컨베이어 벨트 옵션), 카티 600",
+   "url": "https://www.bearrobotics.ai/carti100",
+   "medical_reference": "",
+   "api": "ACS, 승강기·호출 버튼 연동",
+   "note": "기존 C4:e8",
+   "evidence_refs": [
+    "e24",
+    "e25"
+   ]
+  },
+  {
+   "name": "YOUIBOT(优艾智合)",
+   "country": "CN",
+   "category": "PC02",
+   "product": "C101·C300 롤러 컨베이어 로봇, B300 베이스",
+   "url": "https://www.youibot.com/products-category/roller-conveyor-series.html",
+   "medical_reference": "",
+   "api": "I/O, Ethernet, WLAN, Power; MES/WMS",
+   "note": "적재 하중 미기재, 주문 생산",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "name": "Standard Robots(斯坦德)",
+   "country": "CN",
+   "category": "PC02",
+   "product": "Oasis 600C(2단 구동 선반, 무동력 벨트 스테이션 도킹)",
+   "url": "https://ifr.org/case-studies/standard-robots-delivered-63-amrs-to-a-photovoltaic-company",
+   "medical_reference": "",
+   "api": "",
+   "note": "공식 사이트는 이 세션에서 열리지 않음",
+   "evidence_refs": [
+    "e27"
+   ]
+  },
+  {
+   "name": "SEER(仙工智能)",
+   "country": "CN",
+   "category": "PC17",
+   "product": "SMT 창고·배송 일체 솔루션(체인식 회전 상자 전용기 등), AMB 베이스",
+   "url": "https://cloud.tencent.com/developer/news/1125479",
+   "medical_reference": "",
+   "api": "MWMS, ERP·MES 연동",
+   "note": "기존 C4:e10(AMB-300 롤러)",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "name": "Signode",
+   "country": "US",
+   "category": "PC02",
+   "product": "Universal Material Transfer AMR(롤러, 136kg), Pallet Transfer AMR",
+   "url": "https://www.signode.com/productslist/universal-material-transfer-amr/",
+   "medical_reference": "",
+   "api": "WMS 연동",
+   "note": "",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "name": "SIASUN(新松)",
+   "country": "CN",
+   "category": "PC02",
+   "product": "Roller Conveyor Mobile Robot(최대 15t, 도킹 ±5mm)",
+   "url": "https://www.robotsasia.com/SIASUN-Roller-Conveyor-Mobile-Robot.htm",
+   "medical_reference": "",
+   "api": "",
+   "note": "대형 하중",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "RobotsAsia",
+   "country": "",
+   "category": "PC20",
+   "product": "아시아 로봇 판매 페이지(SIASUN 등)",
+   "url": "https://www.robotsasia.com/SIASUN-Roller-Conveyor-Mobile-Robot.htm",
+   "medical_reference": "",
+   "api": "",
+   "note": "소재국 미확인",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "Industry Alpha",
+   "country": "JP",
+   "category": "PC02",
+   "product": "다목적 AMR Mikoshi(300kg, 컨베이어 상부 옵션), Alpha-FMS",
+   "url": "https://www.logi-today.com/939933",
+   "medical_reference": "",
+   "api": "Alpha-FMS, 승강기·컨베이어 연동",
+   "note": "도쿄 이타바시",
+   "evidence_refs": [
+    "e34"
+   ]
+  },
+  {
+   "name": "롯데글로벌로지스",
+   "country": "KR",
+   "category": "PC27",
+   "product": "이천 물류센터(스태커형 AMR 29대, 디팔레타이저, 자체 WCS)",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2023/05/12/2023051200039.html",
+   "medical_reference": "",
+   "api": "자체 WCS–WMS 연동",
+   "note": "",
+   "evidence_refs": [
+    "e35"
+   ]
+  },
+  {
+   "name": "Zebra Technologies(Fetch)",
+   "country": "US",
+   "category": "PC02",
+   "product": "RollerTop·Zebra Roller AMR",
+   "url": "https://www.barcodesinc.com/solutions/wp-content/uploads/2023/09/BarcodesInc_Electronics_Manufacturer_Robotics_CaseStudy.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "Zebra Roller 페이지·브로슈어는 406/호스트 차단으로 미확인",
+   "evidence_refs": [
+    "e36"
+   ]
+  },
+  {
+   "name": "BarcodesInc(Bastian Solutions 계열)",
+   "country": "US",
+   "category": "PC20",
+   "product": "Fetch RollerTop 도입 사례 자료",
+   "url": "https://www.barcodesinc.com/solutions/wp-content/uploads/2023/09/BarcodesInc_Food_Distributor_Robotics_Case_Study.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "PDF 403",
+   "evidence_refs": [
+    "e36"
+   ]
+  },
+  {
+   "name": "KUKA",
+   "country": "DE",
+   "category": "PC02",
+   "product": "KMP 600P 리프트 AMR",
+   "url": "https://www.kuka.com/en-ca/industries/solutions-database/2026/03/online-medical-retailer-supports-rapid-growth-with-mobile-robots",
+   "medical_reference": "의료용품 온라인 소매(NorthShore Care Supply) 풀필먼트, 운영 중(2026-03 게시)",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e38"
+   ]
+  },
+  {
+   "name": "NorthShore Care Supply",
+   "country": "US",
+   "category": "PC27",
+   "product": "의료용품(실금 용품 등) 온라인 소매 풀필먼트센터",
+   "url": "https://www.kuka.com/en-ca/industries/solutions-database/2026/03/online-medical-retailer-supports-rapid-growth-with-mobile-robots",
+   "medical_reference": "",
+   "api": "",
+   "note": "KUKA AMR 5대",
+   "evidence_refs": [
+    "e38"
+   ]
+  },
+  {
+   "name": "ARUP Laboratories",
+   "country": "US",
+   "category": "PC26",
+   "product": "대학 연계 임상검사기관, AMR 플릿(검체·소모품·토트)",
+   "url": "https://www.aruplab.com/magnify26/human-centered-automation-systems-built-our-people-patients-and-clients",
+   "medical_reference": "AMR 운영 중(2026-07 게시), 컨베이어 자동 이재 여부 미확인",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "name": "Hikrobot(海康机器人)",
+   "country": "CN",
+   "category": "PC02",
+   "product": "Handling AMR CHU1-50(50kg)·C3-200LB2(200kg) 롤러·벨트·체인 구동",
+   "url": "https://directindustry.com/prod/hikrobot/product-242099-2551396.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "공식 사이트 모델 사양 미확인(스크립트)",
+   "evidence_refs": [
+    "e39",
+    "e40"
+   ]
+  },
+  {
+   "name": "Reeman(锐曼)",
+   "country": "CN",
+   "category": "PC02",
+   "product": "Big Dog AMR(100kg, SMT 공장 보충 배송 사례), 300kg 섀시",
+   "url": "https://www.reemanrobot.com/news/continuous-smt-patch-without-line-stop-logist-85391494.html",
+   "medical_reference": "",
+   "api": "SDK·API, WMS/WES 연동",
+   "note": "롤러 탑 구성 확인 못함. 검색 요약에 'Bigdog AMR with Roller Platform' FOB US$7,960~7,980이 나왔으나 원문 URL 미확인",
+   "evidence_refs": []
+  },
+  {
+   "name": "ロボットバンク(Robotbank)",
+   "country": "JP",
+   "category": "PC02",
+   "product": "Star 시리즈 AMR(StarLift·StarShip 등), 컨베이어 로봇(2024-07 발표)",
+   "url": "https://pr.mono.ipros.com/robotbank/product/detail/2001465390/",
+   "medical_reference": "",
+   "api": "승강기 연동 옵션(기본료 별도)",
+   "note": "IPROS 가격대 '문의'. 같은 페이지에 RISU-BOT 특별가 99만 엔(세별)·청소 로봇 198만 엔(세별) 표기(자동 인계 기능 여부 미확인). 기존 C4:e9",
+   "evidence_refs": []
+  },
+  {
+   "name": "三共精機(Sankyo Seiki)",
+   "country": "JP",
+   "category": "PC20",
+   "product": "Roboware 중량물 반송 AMR 솔루션(최대 1.5t, 렌탈 가능)",
+   "url": "https://pr.mono.ipros.com/en/sankyo-seiki/product/detail/2001647039/",
+   "medical_reference": "",
+   "api": "WMS·ERP·생산관리 연동",
+   "note": "상사, 롤러 탑 여부 미기재",
+   "evidence_refs": []
+  },
+  {
+   "name": "シナノケンシ(Shinano Kenshi)",
+   "country": "JP",
+   "category": "PC02",
+   "product": "AspinaAMR300L(대차 리프트업, 300kg, PLC·API 연동, 2026-09 발매)",
+   "url": "https://www.logi-today.com/997002",
+   "medical_reference": "",
+   "api": "PLC, API",
+   "note": "리프트형 참고, 가격 미기재",
+   "evidence_refs": []
+  },
+  {
+   "name": "REALIZE(FIG 그룹)",
+   "country": "JP",
+   "category": "PC01",
+   "product": "WILL-SR 자율주행 반송 로봇(병원 검체 반송 실증)",
+   "url": "https://www.logi-today.com/1009733",
+   "medical_reference": "후쿠오카 병원 검체 반송 실증 2026-08-03~07, 결과 미공개",
+   "api": "",
+   "note": "적재·하역 방식 미기재",
+   "evidence_refs": []
+  },
+  {
+   "name": "LG전자",
+   "country": "KR",
+   "category": "PC02",
+   "product": "CLOi CarryBot Rolltainer형 LDLAXRO10(40kg, 단종 표기)",
+   "url": "https://solutions.lg.com/us/cloi-carrybots-amr-solutions/lg-ldlaxro10",
+   "medical_reference": "",
+   "api": "MCS 경유 WMS 연동",
+   "note": "롤러 컨베이어 탑 아님, 적재·하역은 작업자",
+   "evidence_refs": []
+  }
+ ],
+ "cases": [
+  {
+   "item": "TE-B01",
+   "where": "[제조] Interroll 사출 성형 부품 공장(스위스 티치노)",
+   "what": "MiR250+Interroll LCP AMR 상부 모듈로 생산–물류 구역 간 반송(여러 층, 승강기)",
+   "period": "불명~",
+   "status": "불명",
+   "detail": "하루 평균 22.3시간 운전, 누적 106km(MiR Insights 도입 이후). 대수·건수·비용 수치 없음. 공급사 자체 공장 사례",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "item": "TE-B01",
+   "where": "[제조] Normagrup(조명 제조사, 국가 미기재)",
+   "what": "OMRON LD-90 4대+Inser Robótica 컨베이어 모듈, 맞춤 자동 적재·하역 스테이션",
+   "period": "2022-01 게시",
+   "status": "불명",
+   "detail": "생산 구역 3곳·조립·자동 창고 사이 무인 이송, MQTT로 WMS·ERP 실시간 통신. 정량 효과 없음",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "item": "TE-B01",
+   "where": "[제조 태양광] 중국 태양광 회사(익명)",
+   "what": "Standard Robots Oasis 600C 63대, 2단 구동 선반으로 설비 측 무동력 벨트와 직접 도킹",
+   "period": "2022-03 게시",
+   "status": "불명",
+   "detail": "플라워 바스켓(400kg 선반) 공정 간 이송, 스테이션 비콘 보조, 웨이퍼 낙하 파손 감소 주장",
+   "evidence_refs": [
+    "e27"
+   ]
+  },
+  {
+   "item": "TE-B01",
+   "where": "[제조 전자] 전자 제조사(익명, 미국 추정)",
+   "what": "Fetch RollerTop을 기존 컨베이어 벨트 시스템과 연동",
+   "period": "2023-09 자료",
+   "status": "불명",
+   "detail": "안전·효율·생산량 목표를 6개월 안에 달성했다고 함(검색 요약, 원문 403)",
+   "evidence_refs": [
+    "e36"
+   ]
+  },
+  {
+   "item": "TE-B01",
+   "where": "[식품 유통] 식품 유통사(익명)",
+   "what": "RollerTop AMR 1대",
+   "period": "2023-09 자료",
+   "status": "불명",
+   "detail": "10명 채용 대신 RollerTop 1대 배치(검색 요약, 원문 403)",
+   "evidence_refs": [
+    "e36"
+   ]
+  },
+  {
+   "item": "TE-B01",
+   "where": "[유통 물류] 유통사(익명)",
+   "what": "로봇이 컨베이어 대기열에서 토트를 가져가 하류 설비로 공급",
+   "period": "불명",
+   "status": "불명",
+   "detail": "기존 시설 처리 능력 15% 증가(검색 요약, 원문 403). 로봇 형식 미확인",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "item": "TE-B01",
+   "where": "[풀필먼트·유통] 롯데글로벌로지스 이천 물류센터(한국)",
+   "what": "스태커형 AMR 29대가 랙 박스를 컨베이어에 올림, 디팔레타이저 2대",
+   "period": "2022-08 안정화~",
+   "status": "불명",
+   "detail": "인력 40% 감소, 오피킹률 0%(보도). 끼임 저감을 위해 컨베이어 롤러 간격 조정, 충돌 방지 센서 추가. 컨베이어 탑이 아닌 집어 놓는 방식의 자동 인계 참고 사례",
+   "evidence_refs": [
+    "e35"
+   ]
+  },
+  {
+   "item": "TE-A04",
+   "where": "[의료용품 이커머스 풀필먼트] NorthShore Care Supply(미국 시카고 지역)",
+   "what": "KUKA KMP 600P 리프트 AMR 5대(기존 6대 대체)로 피킹 카트를 포장 스테이션·컨베이어 앞에 운반·자동 하차",
+   "period": "불명~(2026-03 게시)",
+   "status": "운영 중",
+   "detail": "시간당 300개 이상 피킹, 피크일 교대당 2,500건 이상, 하루 최대 10,000피킹, 적재 40% 증가, 20개월 주문량 30% 증가",
+   "evidence_refs": [
+    "e38"
+   ]
+  },
+  {
+   "item": "TE-B01",
+   "where": "[임상검사기관] ARUP Laboratories(미국 유타)",
+   "what": "AMR 플릿이 온도 관리 검체·소모품·대형 토트 운반",
+   "period": "불명~",
+   "status": "운영 중",
+   "detail": "대수·제조사 미기재, 향후 9개 건물 간 이동 검토. 컨베이어 자동 이재 여부 미확인",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "item": "TE-B01",
+   "where": "[병원 검사실] 스웨덴 병원(이름 미확인)",
+   "what": "MiR250+상부 모듈+UR 로봇팔로 환자 검체 처리, 승강기로 검사실 이동",
+   "period": "불명",
+   "status": "불명",
+   "detail": "MiR 사례 페이지 검색 요약만(원문 404)",
+   "evidence_refs": [
+    "e23"
+   ]
+  },
+  {
+   "item": "TE-A04",
+   "where": "[의원] 내과·혈액내과 의원(일본 지바현 이치하라)",
+   "what": "카차카(전용 선반 도킹)로 접수–진찰실–처치실 사이 종이 카르테 운반",
+   "period": "2023-07~",
+   "status": "운영 중",
+   "detail": "운영 변경 거의 없음, 의사·직원 이동 감소, 접수 업무 중단 감소(회사 게시 인터뷰)",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "item": "TE-A04",
+   "where": "[치과] 치과·교정치과(일본 후쿠오카)",
+   "what": "카차카로 각 치료 부스에 치료 기구 배달, 선반에 플라스틱 케이스 사용",
+   "period": "불명~",
+   "status": "운영 중",
+   "detail": "서빙 로봇은 선반 형태 때문에 도입하지 않음. 자동 정산기·청소 로봇도 사용(회사 게시 인터뷰)",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "item": "TE-A04",
+   "where": "[약국] 지역 약국 그룹의 약국(일본)",
+   "what": "카차카로 납품된 약제 반송",
+   "period": "불명~",
+   "status": "운영 중",
+   "detail": "직원이 중요한 업무에 집중, 부담 경감(회사 게시 요약)",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "item": "TE-A04",
+   "where": "[의원] 이비인후과 의원(일본)",
+   "what": "카차카로 원내 반송 업무 자동화",
+   "period": "불명~",
+   "status": "운영 중",
+   "detail": "처음 반대하던 간호사도 받아들였다고 함(회사 게시 요약)",
+   "evidence_refs": [
+    "e13"
+   ]
+  }
+ ],
+ "collection_notes": [
+  "검색 30회 사용(한국어 11, 영어 9, 중국어 6, 일본어 4). 사이트 내부 검색 2회(Made-in-China 'Roller Amr' 1회 성공, 중국 정부조달 ccgp 1회는 빈도 제한 화면). WebFetch·curl로 공식 페이지 직접 열기는 예산 밖.",
+  "가격 자료가 처음 생김: 완제품 롤러 탑 AMR은 B2B 게시가 US$9,000~41,000(e2~e4), 제3자 집계 $38,000(e1). 상부 모듈은 Pudu T300 컨베이어 $7,142.86(e16, 검색 요약), Vention BOM $1,125~5,669(e7, e8). 고정 측 롤러 컨베이어는 1688 ¥50~900(e31). 모두 구성(충전기·플릿 소프트웨어·통합비) 포함 여부가 표기되지 않음.",
+  "검색 요약 하나에 Reeman 'Bigdog AMR with Roller Platform'(100kg) Made-in-China 게시가 US$7,960~7,980/Set FOB(광둥 무역사)가 나왔으나 원문 URL을 찾지 못해 근거로 기록하지 않음. Reeman 공식 Big Dog 기사(2026-02-28)는 롤러 탑을 언급하지 않음.",
+  "Vention 설계 가격은 검색 요약($1,021.70, $5,591.63)과 열어 본 값($1,125.44, $5,669.27)이 달라 시점에 따라 바뀌는 것으로 보임. RobotLAB Pudu T300은 한 페이지에 $21,000과 $20,990 두 값.",
+  "MiR250 'MTS roll conveyor'(50kg)·Interroll 롤러형(25kg)·Hikrobot CHU1-50(50kg)·GALAXIS FR100QS(50)·Pudu T300 컨베이어(80kg)가 토트·트레이 50kg 안팎의 소형 하중 쪽 제품으로 나옴. YOUIBOT C101은 하중 미기재.",
+  "스테이션 측: 무동력(중력) 롤러 스테이션은 CTS 자료에서 25kg·한쪽 접근·출발 또는 도착 전용으로, 2단 중력형은 빈 용기 자동 회송까지 한다고 함(e30). Standard Robots 사례는 로봇이 구동하고 스테이션 벨트는 무동력(e27). 전동 스테이션은 PLC+이더넷(e30). 핸드셰이크는 IR(Interroll), GuardCom(ROEQ), 디지털 I/O(IKI·Black Controls), 광학 2비트(Pepperl+Fuchs e20), MQTT(Normagrup e19). VDA 5050에서 롤러 이송 액션을 다룬 자료는 이번에 찾지 못함.",
+  "일본 병원 검체 반송 AMR 기사 2건(LOGISTICS TODAY): 군마대병원 HACOBO 2026-06-15 운용 시작(수혈부–검사부, 승강기 자동 탑승, https://www.logi-today.com/964346), REALIZE WILL-SR 후쿠오카 병원 실증 2026-08-03~07(결과 미공개, https://www.logi-today.com/1009733). 두 기사 모두 적재·하역 방식이 없어 컨베이어 탑 근거로 넣지 않음. 검색 요약에는 군마대가 노후화·유지비 증가한 천장 설치형 자주 대차 설비를 바꾼 것으로 나왔으나 열어 본 기사 본문에서는 확인 못함.",
+  "LG CLOi CarryBot Rolltainer형(LDLAXRO10)은 미국 사이트에 '단종' 표기, 롤러 컨베이어가 아니라 롤테이너 선반형이며 적재·하역은 작업자(MODEX 2024 기사).",
+  "열리지 않은 곳: Zebra(zebra.com 406, prod-www.zebra.com 호스트 차단), Standard Robots 공식 사이트(호스트 차단), DirectIndustry(403), Packaging World(403), BarcodesInc PDF(403), SupplyChainBrain(403), PB Tech(403), RobotShop 상품 페이지(404), MiR 스웨덴 병원 사례(404), 11번가(봇 확인 화면), Hikrobot·Pudu 공식 페이지(스크립트로 그려져 본문 없음).",
+  "카차카는 컨베이어가 아니라 전용 선반 밑으로 들어가 도킹·분리하는 방식이라 선반 단위 인계는 자동이지만 선반 위 물품은 사람이 넣고 뺀다. 의료용 페이지가 클리닉·치과·약국 사례를 여럿 소개(e13~e15).",
+  "더 훑을 만한 곳: YOUIBOT·GALAXIS·Hikrobot 제품 매뉴얼 PDF(하중·롤러 높이·도킹 정밀도), Made-in-China 검색 결과 뒷쪽, Robotomated의 다른 컨베이어형 AMR 페이지, OMRON이 배포하는 다른 Dimalog·CTS 데이터시트(벨트형 BC, LD-250 RC-CW), Pudu T300 컨베이어 국내 유통가.",
+  "TE-B01 기술 카드는 H1 카드에 H2 카드의 유도식 컨베이어 AGV 내용을 붙여 하나로 합쳤다(H2 고유 참조는 H2:e#로 표기). H2 원래 카드는 r1-H2.json의 tech_cards_merged_into_H1에 남김(2026-12-09)"
+ ]
+}

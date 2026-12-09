@@ -1,0 +1,1393 @@
+{
+ "batch": "H2",
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "TE-A07",
+   "summary": "FlexQube 블로그 'How much does an AGV cost?'(2022-10-25)는 AGV 전체 비용을 크기·차종·적재 능력·내비게이션에 따라 '$40.000 – $200.000'로 적고, 단위 적재형(AGC)은 '약 $40.000', 자동 견인차는 '$50.000 – $85.000', AGV 지게차는 '$75.000~$200.000'로 제시한다. 비용 대비 효과는 '1년~1년 8개월' 뒤 플러스로 돌아선다고 한다. 소프트웨어·통합 포함 여부와 테이프·QR 등 유도 인프라 비용은 적지 않았다 (분야: 공통)",
+   "figure": "40,000~200,000 / 40,000 / 50,000~85,000 / 75,000~200,000",
+   "unit": "USD 추정(통화 코드 미표기, 마침표가 천 단위 구분)",
+   "evidence_type": "추정",
+   "source_name": "FlexQube(News)",
+   "source_type": "기업 자료",
+   "url": "https://www.flexqube.com/news/how-much-does-an-agv-cost/",
+   "location": "본문 가격 항목",
+   "source_date": "2022-10",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "AGV 제조사 자사 블로그의 범위 추정. EV-0396(AGV 평균 약 $75,000)과 같은 자릿수"
+  },
+  {
+   "ref": "e2",
+   "item": "TE-B01",
+   "summary": "FlexQube 'Roller AGV - 1260 x 1050' 제품 페이지: 상부 구조가 롤러 컨베이어인 AGV로 적재 1000kg(2200lbs)·견인 2000kg, 카메라 기반 라인 추종 내비게이션으로 '자기 테이프·와이파이·인프라 불필요, 경로 변경 쉬움'이라고 소개. 크기와 상부 구조는 선택형, 롤러 높이·이송 속도·정지 정밀도·스테이션 인계 방식은 미기재, 가격은 'Add to quote'(견적형) (분야: 제조)",
+   "figure": "1000 / 2000",
+   "unit": "kg(적재) / kg(견인)",
+   "evidence_type": "주장",
+   "source_name": "FlexQube 제품 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.flexqube.com/product/roller-agv-1260-x-1050/",
+   "location": "제품 사양 표",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "같은 회사 'roller-agv-1610-x-980' 페이지도 검색 결과에 있었으나 열지 않음"
+  },
+  {
+   "ref": "e3",
+   "item": "TE-B01",
+   "summary": "B2B 공급사 목록 사이트 SourceReady의 'AGV manufacturers suppliers' 페이지 게시가: Hunan Cizon Robot(창사) 'Roller AGV' $25000, 'Low Roller AGV' $30000, 'Multiple Roller AGV' $20000, Dalian Jialin 'Backpack Roller AGV transport cart' $25000, 'Heavy-load rail roller transfer AGV' $9500. 적재·내비게이션·MOQ는 표시되지 않음. 같은 페이지에 $675871.58·$318763546 같은 비정상 게시가도 섞여 있음 (분야: 제조)",
+   "figure": "25,000 / 30,000 / 20,000 / 25,000 / 9,500",
+   "unit": "USD(‘$’ 표기)/대, 게시가",
+   "evidence_type": "사실",
+   "source_name": "SourceReady 공급사 목록",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.sourceready.com/supplier/list/agv-manufacturers-suppliers",
+   "location": "Hunan Cizon Robot·Dalian Jialin 상품 목록",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "게시가(협상 전). 구성(충전기·소프트웨어 포함 여부) 미기재. 일부 게시가는 단위 오류로 보이는 수치"
+  },
+  {
+   "ref": "e4",
+   "item": "TE-A07",
+   "summary": "같은 SourceReady 페이지의 자기 테이프 유도 AGV 게시가: Guangzhou Nerch 'AGV50 mini magnetic track(고정 정차)' 50kg $620, '미니 배송 AGV 자기 궤도' 50kg $1110, 'AGV300 자기 스트라이프' 300kg $2400, Anwha(상하이) 자기 테이프 유도 잠입형 AGV $6500, Dalian Jialin 자기 테이프 창고 AGV $20000. MOQ 미표시 (분야: 공통)",
+   "figure": "620 / 1,110 / 2,400 / 6,500 / 20,000",
+   "unit": "USD(‘$’ 표기)/대, 게시가",
+   "evidence_type": "사실",
+   "source_name": "SourceReady 공급사 목록",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.sourceready.com/supplier/list/agv-manufacturers-suppliers",
+   "location": "Guangzhou Nerch·Anwha·Dalian Jialin 상품 목록",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "게시가(협상 전). 50kg 소형 자기 유도 AGV 게시가가 $620~$1,110로 낮음. 상부 모듈 유무 미기재"
+  },
+  {
+   "ref": "e5",
+   "item": "TE-B01",
+   "summary": "BestSuppliers 게시 상품(원산지 장쑤, 공급사명 미표기) 'warehouse multifunctional intelligent logistics automatic transfer trolley AGV': 최대 적재 100kg(맞춤 가능), 자중 150kg, 인계 방식 'Two-way roller docking type'(양방향 롤러 도킹), 지면 유도 '자기 스트립+RFID 랜드마크', 정격 속도 10~45m/min. FOB 참고가 1세트 이상 US$2500, 5세트 이상 US$2200, MOQ 1세트. 정밀도 미기재 (분야: 공통)",
+   "figure": "2,500 / 2,200 / 100 / 10~45",
+   "unit": "USD/세트(FOB 참고가) / kg / m/min",
+   "evidence_type": "사실",
+   "source_name": "BestSuppliers 상품 페이지",
+   "source_type": "조달·가격 데이터",
+   "url": "https://bestsuppliers.com/products/tz8bmppgiw5v/warehouse-multifunctional-intelligent-logistics-automatic-transfer-trolley-navigation-devices-agv",
+   "location": "가격·사양 표",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "게시가(협상 전). 소형(100kg) 롤러 도킹형 자기 유도 AGV의 공개가"
+  },
+  {
+   "ref": "e6",
+   "item": "TE-B01",
+   "summary": "Made-in-China 게시 Shenzhen Wellwit Robotics 'WR1000DS' 롤러 컨베이어 이동 로봇: 하이라이트는 적재 1500kg, 기술표는 1000kg으로 엇갈림. 외형 2694×1932×669mm, 도킹 높이 550mm, 무부하 1.2m/s·만재 1.0m/s, 내비게이션 LiDAR SLAM, 위치 정밀도 ±10mm, 자동 충전. 가격 'Negotiable', MOQ 1대 (분야: 제조)",
+   "figure": "1500(또는 1000) / 550 / ±10",
+   "unit": "kg / mm / mm",
+   "evidence_type": "주장",
+   "source_name": "Made-in-China(Shenzhen Wellwit Robotics)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://wellwit.en.made-in-china.com/product/mQjUoSMPYlkt/China-Wellwit-1500-Payload-Capacity-Heavy-Duty-Roller-Conveyor-Moving-Agv-Robt.html",
+   "location": "상품 속성·기술 사양 표",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "유도식이 아닌 SLAM형 롤러 차량(비교용). 같은 페이지 안 적재 수치 불일치"
+  },
+  {
+   "ref": "e7",
+   "item": "TE-B01",
+   "summary": "Tuling Robotics(둥관) 'TL-SMT-1255SX-002 자동 도킹 컨베이어 AGV'(태국 Eriksen 사이트 게시): 정격 100kg, 1075×550×1255mm, 지면~도킹 높이 300mm 또는 1000mm(맞춤), 상부는 롤러·컨베이어 벨트·동기 벨트 중 선택한 'SMT 동기 벨트 2단 도킹형', 자기 스트라이프 유도(다중 센서 융합 언급), 정지 정밀도 ±10mm, 주행 0~40m/min, 통신 WiFi 또는 RF. 가격 USD 4,000~70,000(비표준 맞춤품, 크기별 확인) (분야: 전자 제조)",
+   "figure": "100 / 300·1000 / ±10 / 4,000~70,000",
+   "unit": "kg / mm / mm / USD",
+   "evidence_type": "주장",
+   "source_name": "Eriksen(Tuling Robotics 제품 페이지)",
+   "source_type": "기업 자료",
+   "url": "https://eriksen.co.th/index/product/detail/id/992.html?lang=en",
+   "location": "제품 사양 표",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "게시가(협상 전), 범위 폭이 넓음. 적외선·I/O 핸드셰이크 언급 없음"
+  },
+  {
+   "ref": "e8",
+   "item": "TE-B01",
+   "summary": "1688 '滚筒输送机' 카테고리 1쪽(약 60개 상품) 게시가: 무동력 롤러 라인 ¥220/m, 무동력 아연도금 롤러 라인 맞춤 ¥260/m, 소형 스테인리스 동력 롤러 라인 ¥120/m, 청두 스테인리스 동력 롤러 ¥150/m, 중량 동력 롤러 ¥350/m, 무동력 중력 롤러 생산 라인 ¥6000/대(MOQ 5), 리프트·턴 유닛 포함 롤러 라인 ¥500/m. AGV 도킹 전용 롤러 라인 상품은 1쪽에 없음 (분야: 공통)",
+   "figure": "120~8,000 / 220 / 6,000",
+   "unit": "CNY/m 또는 CNY/대, 게시가",
+   "evidence_type": "사실",
+   "source_name": "1688 滚筒输送机 목록",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.1688.com/chanpin/-B9F6B5C0CFDF.html",
+   "location": "목록 1쪽",
+   "source_date": "2026-12",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "게시가(협상 전), 대부분 '부터' 가격. 고정 스테이션 쪽 롤러 컨베이어 본체 가격 참고, AGV 연동 센서·통신 불포함"
+  },
+  {
+   "ref": "e9",
+   "item": "TE-B01",
+   "summary": "산업일보(2012-06-29): (주)이노텍이 무인운반차 '나르미'(롤러형AGV-V160)를 소개. L1280·W550·H330, 무게 140kg, 적치중량 200kg, 최대 70m/min, 8시간 이상 운행, 자기유도방식, 교차로 제어·무선 통신·속도 제어·자동 적재 기능. 이재 장치와 결합해 사람 없이 물품·자재를 옮기고 경로 설정이 자유로워 기존 설비 연결·확장이 쉽다고 함 (분야: 제조)",
+   "figure": "200 / 140 / 70",
+   "unit": "kg(적재) / kg(자중) / m/min",
+   "evidence_type": "주장",
+   "source_name": "산업일보(kidd.co.kr)",
+   "source_type": "언론",
+   "url": "https://kidd.co.kr/news/150440",
+   "location": "기사 본문",
+   "source_date": "2012-06",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "국내 롤러형 AGV 제조사 자료(오래된 기사). 현재 판매 여부 미확인"
+  },
+  {
+   "ref": "e10",
+   "item": "TE-B01",
+   "summary": "검색 결과 요약: 코머신(Komachine)의 이노텍 제품 'AGV (Roller Type) AGV-V360-DS2'는 700×1,524×1,000mm, 자체 중량 350kg, 적재 중량 100kg, 2013년 8월 출시로 표기 (분야: 제조)",
+   "figure": "100 / 350",
+   "unit": "kg(적재) / kg(자중)",
+   "evidence_type": "주장",
+   "source_name": "Komachine 이노텍 제품 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.komachine.com/en/companies/innotech-agv/products/15275-agv-(roller-type)-agv-v360-ds2",
+   "location": "제품 사양(검색 요약)",
+   "source_date": "2013-08",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "페이지 본문이 렌더링되지 않아 원문 미확인"
+  },
+  {
+   "ref": "e11",
+   "item": "TE-A07",
+   "summary": "산업일보(2024-10-04) K-HOSPITAL+HEALTH FAIR 2024(코엑스) 기사: 명세CMK가 병원 물류 AGV를 전시. 병원 특화 전용 소프트웨어로 자율 이동하며 운반차(대차)를 옮겨 환자식, 환자·간호 가운, 의료폐기물, 의약품, 의료 소모품을 나른다고 소개. 신축 병원이 개원 때 무인 운반 솔루션을 많이 찾는다고 함. 적재·유도 방식·가격·고객명은 없음 (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "산업일보(kidd.co.kr)",
+   "source_type": "언론",
+   "url": "https://kidd.co.kr/news/238510",
+   "location": "기사 본문",
+   "source_date": "2024-10",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "국내 병원 물류 AGV 공급사 자료(대차 운반형, 롤러 이재 언급 없음). atlas TE-A07 'korea: 병원 도입은 국내 자료 없음' 보완 자료"
+  },
+  {
+   "ref": "e12",
+   "item": "TE-B01",
+   "summary": "東京機械製作所/KKS(TKS 그룹) IPROS 페이지 '자동 이재 가능! 컨베이어 탑재형 무인반송차(AGV)': V1000/V2000 AGV 위에 동력 롤러 또는 체인 컨베이어를 얹고, 옵션 리프터로 높이가 다른 컨베이어와도 이재. 유도는 자기·레이저·자기/레이저 하이브리드 중 선택, 기존 고정 컨베이어와 '신호로 주고받기'로 자동 이재, 시트 셔터·엘리베이터 연동, 리튬이온 전지·비접촉 고속 충전. 가격 미기재(문의) (분야: 제조)",
+   "figure": "1000(사례 기종)",
+   "unit": "kg",
+   "evidence_type": "주장",
+   "source_name": "IPROS(東京機械製作所/KKS)",
+   "source_type": "기업 자료",
+   "url": "https://pr.mono.ipros.com/kks/product/detail/2001549603/",
+   "location": "제품 설명·사례",
+   "source_date": "2025-10",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e13",
+   "item": "TE-A07",
+   "summary": "마코메연구소(MACOME) 가이드 테이프 MGL/MGR 시리즈 IPROS 페이지: 직선 MGL-50L(50×1×1000mm, 접착·라미네이트), 25m 롤 MGL-50D-L25(50×1×25,000mm), 곡선 MGR(반경 300~2000mm), 매립용 MG-611A 봉(6×10×1000mm). 표면 라미네이트가 자석층 마모를 막음. 가격은 문의·수량 할인. '겉보기가 같지만 보자력이 불안정해 오작동하는 유사품이 있고, 과거 전량 교체한 사례가 있다'고 주의 (분야: 공통)",
+   "figure": "50×1×1000 / 50×1×25000",
+   "unit": "mm",
+   "evidence_type": "주장",
+   "source_name": "IPROS(마코메연구소)",
+   "source_type": "기업 자료",
+   "url": "https://pr.mono.ipros.com/macome/product/detail/2000321633/",
+   "location": "제품 라인업·주의 사항",
+   "source_date": "2026-12",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "atlas EV-2149(같은 회사 병원용 가이드 센서)와 연결"
+  },
+  {
+   "ref": "e14",
+   "item": "TE-A07",
+   "summary": "Naviq 'Magnetic Tape 50mm' 판매 페이지: 폭 50mm·롤당 50m(150ft) US$375.00(세금 별도), 상면 N극, 3M 양면 접착(55236)으로 창고·공장 바닥에 영구 설치, 재질 PLASTOFERRITE CM2 두께 1.3mm, 사용 온도 -20~80°C. OEM 할인 문의 (분야: 공통)",
+   "figure": "375 / 50",
+   "unit": "USD/롤(세금 별도) / m",
+   "evidence_type": "사실",
+   "source_name": "Naviq 쇼핑 페이지",
+   "source_type": "조달·가격 데이터",
+   "url": "https://naviq.com/shop/magnetic-tape-50mm",
+   "location": "상품 페이지",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "환산 약 US$7.5/m(계산). 시공비 불포함"
+  },
+  {
+   "ref": "e15",
+   "item": "TE-A07",
+   "summary": "호주 LabFriend 판매 페이지: As One 'ASPURE AGV Induction Magnetic Tape 50mm x 25m'(두께 1mm, 코드 3-7361-01) 1롤 $283.85(GST 포함, 호주 사이트라 AUD로 보임). AGV 경로 표시용, 공장·창고·클린룸 용도, '곧 입고' 표시 (분야: 공통)",
+   "figure": "283.85 / 25",
+   "unit": "AUD/롤(GST 포함) / m",
+   "evidence_type": "사실",
+   "source_name": "LabFriend(As One 제품)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.labfriend.com.au/as-one-aspure-agv-induction-magnetic-tape-50mmx25m",
+   "location": "상품 페이지",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "환산 약 AUD 11.4/m(계산). 통화 기호 '$'만 표기"
+  },
+  {
+   "ref": "e16",
+   "item": "TE-A07",
+   "summary": "검색 결과 요약: 미스미(MISUMI) 일본 사이트에 아즈원 'AGV誘導用磁気テープ(カラータイプ)' 통상가(세별) 23,027엔, 'アズピュアAGV誘導用磁気テープ 50mm×25m' 23,200엔이 게시되고, 빅카메라에 세키스이주시 폭 40mm·25m 황색품이 48,813엔(세포함)으로 게시 (분야: 공통)",
+   "figure": "23,027 / 23,200 / 48,813",
+   "unit": "JPY/롤(세별·세포함 혼재)",
+   "evidence_type": "사실",
+   "source_name": "MISUMI·빅카메라(검색 요약)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://jp.misumi-ec.com/vona2/detail/223012345305/",
+   "location": "상품 목록(검색 요약)",
+   "source_date": "2026-12",
+   "lang": "ja",
+   "source_check": "검색 요약",
+   "note": "MISUMI 403, 빅카메라(https://www.biccamera.com/bc/item/13873800/) 503으로 원문 미확인. atlas EV-2148 '1m 약 1,000엔'(2017)과 비교 가능: 23,200엔/25m≈928엔/m(계산)"
+  },
+  {
+   "ref": "e17",
+   "item": "TE-A07",
+   "summary": "SAFELOG 'mobile transport robots costs' 페이지: SAFELOG S3 기본형 가격은 '€ 20,000부터' 시작하며 보조 배터리·고급 위치추정·내비게이션 시스템 등 옵션은 추가 비용. 프로젝트 비용에는 시운전·기존 공정 통합·계획·구현이 들어가고 '인프라 조정'이 비용 요인이라고 적지만 수치는 없음. 플릿 매니저 IntelliAgent는 표준 포함, 유지보수 패키지 3종은 가격 미기재 (분야: 제조)",
+   "figure": "20,000",
+   "unit": "EUR/대(기본형 시작가)",
+   "evidence_type": "주장",
+   "source_name": "SAFELOG",
+   "source_type": "기업 자료",
+   "url": "https://www.safelog.de/en/mobile-transport-robots-costs/",
+   "location": "본문",
+   "source_date": "2024-05",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "게시 시점은 이미지 경로로 추정(2024-05)"
+  },
+  {
+   "ref": "e18",
+   "item": "TE-A07",
+   "summary": "Xinje(無錫信捷電気) 'AGV QR code navigation' 솔루션 페이지: 바닥에 깐 2차원 코드를 카메라로 읽는 방식, 적재 0~1000kg(경량 화물 위주), 위치 결정 정밀도 ±3mm·각도 ±1° 미만, 주행 정밀도 ±10mm, 상부 리프트+회전. 용도는 라인사이드 창고, 생산 라인 작업장, 자재 박스를 사람에게 가져다주기. QR 라벨 간격·비용은 미기재 (분야: 제조)",
+   "figure": "±3 / ±1 / ±10",
+   "unit": "mm / ° / mm",
+   "evidence_type": "주장",
+   "source_name": "Xinje 솔루션 페이지",
+   "source_type": "기업 자료",
+   "url": "https://en.xinje.com/web/solutionInfo/index?id=60",
+   "location": "솔루션 소개",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e19",
+   "item": "TE-B01",
+   "summary": "한국생산기술연구원 보도자료(2020-01-16): 무인운반차 제조사 (주)오토라트가 생기원 기술 지원으로 정지 정확도를 ±25mm 수준에서 ±15mm 이내로 높였고, 2019년 1월 대기업 S사 사업장에 컨베이어용·리프트용·롤 이송용 3가지 유형 자율주행 무인운반차 5대를 순차 납품, 1년 실제 운행으로 정지 정확도를 검증받아 추가 발주를 요청받았다고 함. 해외 제품 대비 설치비가 싸고 주문 제작·AS가 빠르다는 평가라고 적음 (분야: 제조)",
+   "figure": "±25→±15 / 5",
+   "unit": "mm / 대",
+   "evidence_type": "주장",
+   "source_name": "한국생산기술연구원 보도자료(HWP)",
+   "source_type": "공공·법령",
+   "url": "https://www.kitech.re.kr/api/v1/attachment/fc8ef7d9-ff52-4e4e-ab44-e2a602b06eab/download",
+   "location": "보도자료 본문",
+   "source_date": "2020-01",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "HWP 첨부를 내려받아 본문 텍스트 추출로 확인. 정지 정확도 정의: '정지 신호를 받고 예상된 정지 위치에 정차하는 정도'"
+  },
+  {
+   "ref": "e20",
+   "item": "TE-A07",
+   "summary": "같은 생기원 보도자료: 무인운반차는 유도 원리에 따라 유선·무선으로 나뉘며, 바닥에 전기선을 매설하는 유선 방식에서 레이저 센서 기반 무선 방식으로 보급이 옮겨가는 중. 무선 방식은 선로가 필요 없어 시공비가 싸고 레이아웃 변경에 유연하지만 유선보다 반응이 느리고 위치 인식이 덜 정밀해 정지 정확도가 부족하면 충돌이나 충전 장치 접속 불량이 생길 수 있다고 설명. 무인운반차는 50kg~10t을 옮긴다고 적음 (분야: 제조)",
+   "figure": "50~10,000",
+   "unit": "kg",
+   "evidence_type": "주장",
+   "source_name": "한국생산기술연구원 보도자료(HWP)",
+   "source_type": "공공·법령",
+   "url": "https://www.kitech.re.kr/api/v1/attachment/fc8ef7d9-ff52-4e4e-ab44-e2a602b06eab/download",
+   "location": "보도자료 본문 둘째~셋째 단락",
+   "source_date": "2020-01",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "같은 URL에서 나온 두 번째 근거. 유도 방식 비교 서술"
+  },
+  {
+   "ref": "e21",
+   "item": "TE-A07",
+   "summary": "KUKA 'AGV vs. AMR: Differences, applications, costs & decision support' 페이지: AGV는 '바닥 표시, 자기 와이어, QR 코드, 광학 라인'으로 유도되며, 자기 테이프·와이어 같은 물리 유도 설비가 복잡성과 유지보수 부담을 늘리고, 배치 변경이 어렵고 구조 변경이 필요하다고 서술. AMR은 소프트웨어로 확장·변경 가능하고 인프라 비용이 낮으며 '기술 발전으로 AMR 가격이 AGV와 비슷해졌다'고 주장 (분야: 공통)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "KUKA Knowledge(오스트리아 사이트)",
+   "source_type": "기업 자료",
+   "url": "https://www.kuka.com/en-at/knowledge/agv-vs-amr",
+   "location": "비교 표·본문",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "AMR도 판매하는 제조사의 비교 자료. 게시일 미표기(링크된 사례 2026-01)"
+  },
+  {
+   "ref": "e22",
+   "item": "TE-A07",
+   "summary": "Chalmers 공대 석사논문(Grigolato, 2026, 'From AGVs to AMRs', 스웨덴 대형 상용차 제조사 사례) 부록 표 C.1(공급사 Novus Hi-Tech 2025 시장 분석 인용): 차량가 단위 적재형 AGV $25,000~50,000 대 AMR $20,000~60,000, 물리 인프라(자기 테이프·반사판·바닥 마커) AGV $5,000~20,000 대 AMR 없음, 중규모 배치 변경 AGV $5,000~15,000 대 AMR $0~1,500, 플릿 소프트웨어 1회 라이선스 AGV $5,000~15,000·연 구독 $1,000~2,000 대 AMR $3,000~10,000·$3,000~4,000, 통합비 경량 $2,000~5,000~심화(ERP/MES) $20,000~50,000+(공통), 로봇당 안전 인증 $2,000~5,000 (분야: 제조)",
+   "figure": "25,000~50,000 / 20,000~60,000 / 5,000~20,000 / 5,000~15,000 / 0~1,500",
+   "unit": "USD",
+   "evidence_type": "추정",
+   "source_name": "Chalmers University of Technology 석사논문",
+   "source_type": "학술",
+   "url": "https://odr.chalmers.se/bitstreams/1567bf8e-cae6-4648-bfae-f85ca31d4a55/download",
+   "location": "Appendix C 표 C.1(64쪽), 4.3절(21쪽)",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "PDF를 내려받아 텍스트 추출로 확인. 표 5.1의 5대 가정 TCO 입력값은 AGV $35,000·AMR $45,000, 물리 인프라 $12,000 대 0, 배치 변경 $10,000 대 $750. 통합 깊이에 따라 구현비가 두 배 이상 된다고 서술"
+  },
+  {
+   "ref": "e23",
+   "item": "TE-A07",
+   "summary": "같은 Chalmers 논문 2.2절: 자기 유도 트랙은 금속·자석 띠를 바닥에 붙이고 차체 센서가 중심 이탈을 검출, 광학 유도는 바닥에 칠하거나 붙인 색 라인을 카메라가 에지 검출로 따라가며 라인 옆 바코드·QR 라벨로 위치를 확인하는데 '더럽거나 기름진 바닥에는 맞지 않는다'고 적음. 물리 트랙의 유연성 부족과 높은 설치·유지비를 피하는 기준점(그리드) 유도는 QR·RFID 트랜스폰더·영구자석(바닥에 구멍을 뚫어 고정)을 마커로 쓴다고 설명 (분야: 공통)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "사실",
+   "source_name": "Chalmers University of Technology 석사논문",
+   "source_type": "학술",
+   "url": "https://odr.chalmers.se/bitstreams/1567bf8e-cae6-4648-bfae-f85ca31d4a55/download",
+   "location": "2.2.2절(4~5쪽)",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "Götting KG 그림 인용. 같은 URL 두 번째 근거"
+  },
+  {
+   "ref": "e24",
+   "item": "TE-B01",
+   "summary": "Pepperl+Fuchs 'AGV/AMR 인계 스테이션 도킹' 응용 페이지: 적재·하역 때 이동 로봇이 스테이션에 정확히 도킹해야 하며, 도킹 신호는 BB10 대향형 광전 센서 2개로 '공간을 적게 차지하고 비용 효율적으로' 처리하고 두 전송 주파수를 달리해 주변 금속 구조물이 있어도 간섭 없이 전송한다고 설명. DAD15 광학 데이터 커플러로 적재 캐리어 이송 중 차량 위치가 맞는지 PL d까지 안전 확인, safePGV로 SIL 3/PL e 위치결정. 가격·통신 거리는 미기재 (분야: 공통)",
+   "figure": "PL d / SIL 3·PL e",
+   "unit": "안전 등급",
+   "evidence_type": "주장",
+   "source_name": "Pepperl+Fuchs 응용 페이지",
+   "source_type": "기업 자료",
+   "url": "https://pepperl-fuchs.com/usa/en/49438.htm",
+   "location": "Docking at transfer stations 항목",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "고정 스테이션 측 핸드셰이크 하드웨어(광전·광 데이터 커플러) 예. safePGV 자체는 C4:e14에 있음"
+  },
+  {
+   "ref": "e25",
+   "item": "TE-A07",
+   "summary": "CAN Newsletter 4/2025 기고(EK Robotics, Kretschmer): 병원용 AGV 'Medi Move'는 최대 500kg, 1.7m/s, 리프트 170mm(전동 스핀들, 정밀도 최대 0.1mm), 스테인리스 6륜 차체로 세척 용이. 사례로 덴마크 Herlev 병원 맞춤형 11대(병동↔중앙 입고장), 독일 대학병원 51대(건물 간 터널), 이탈리아 토스카나 44대(1,900병상 공급), 체코 프라하 Motol 병원 38대가 '거의 30년' 운행, 이탈리아 Pistoia 병원(식사·약품·린넨·폐기물)을 든다. 상부는 리프트형이고 롤러 이송 언급은 없음 (분야: 병원)",
+   "figure": "500 / 1.7 / 170 / 11 / 51 / 44 / 38",
+   "unit": "kg / m/s / mm / 대",
+   "evidence_type": "주장",
+   "source_name": "CAN Newsletter(CiA) 4/2025",
+   "source_type": "업계 보고서",
+   "url": "https://can-cia.org/fileadmin/cia/documents/publications/cnlm/december_2025/cnlm_25-4_p14_efficient_hospital_logistics_with_agvs_ronald_kretschmer_ek-robotics.pdf",
+   "location": "14~15쪽",
+   "source_date": "2025-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "PDF 텍스트 추출로 확인. 제조사 직원 기고. 유도 방식은 미기재. EK Robotics는 2025년 Neura Robotics에 인수돼 Neura Mobile Robots로 운영"
+  },
+  {
+   "ref": "e26",
+   "item": "TE-A07",
+   "summary": "같은 기고: 독일 의료기술 회사가 2023년 경쟁사 AGV 시스템 3개를 EK Robotics Heavy Move로 교체해 가스 멸균 챔버 6개의 입출고를 맡기고(포크 4개로 팔레트 2개 동시), 별도로 Vario Move CB 12대가 멸균·후처리(20개 챔버, 챔버당 버퍼 레인 3개)·지하 자동 창고 사이 약 500m 좁은 경로를 24/7 운행하며 배치당 최대 60분 안에 이송, 추가 3대가 창고 이송을 맡는 반자동 시스템이라고 소개 (분야: 의료기기 제조)",
+   "figure": "3 / 6 / 12 / 20 / 500 / 60",
+   "unit": "시스템 / 챔버 / 대 / 챔버 / m / 분",
+   "evidence_type": "주장",
+   "source_name": "CAN Newsletter(CiA) 4/2025",
+   "source_type": "업계 보고서",
+   "url": "https://can-cia.org/fileadmin/cia/documents/publications/cnlm/december_2025/cnlm_25-4_p14_efficient_hospital_logistics_with_agvs_ronald_kretschmer_ek-robotics.pdf",
+   "location": "15쪽 'Example for AGV use in healthcare'",
+   "source_date": "2025-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "기존 AGV 교체(철수·교체) 사례. 같은 URL 두 번째 근거"
+  },
+  {
+   "ref": "e27",
+   "item": "TE-A07",
+   "summary": "SSI SCHÄFER 한국어 'WEASEL Lite' 페이지: 소형 적재 캐리어용 광학 라인 유도 AGV로 대당 최대 35kg, 적재물 최대 600×400×510mm(상자·카톤), 최대 1m/s. 고객이 바닥에 트랙을 붙이고 언제든 경로를 바꿀 수 있으며 경로는 종이나 무료 'WEASEL Lite Designer'로 계획, 설치 약 30분, 주문~시운전 약 1주. 차량끼리 블루투스 LE로 분산 제어(플릿 컨트롤러 없음), 2~50°C·평탄하고 크게 더럽지 않은 실내 바닥 조건. 이송(적재·하역) 기구는 페이지에 미기재 (분야: 제조·물류)",
+   "figure": "35 / 600×400×510 / 1 / 30 / 1",
+   "unit": "kg / mm / m/s / 분(설치) / 주(주문~시운전)",
+   "evidence_type": "주장",
+   "source_name": "SSI SCHÄFER 한국어 제품 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.ssi-schaefer.com/ko-kr/%EC%A0%9C%ED%92%88-%EC%84%B9%EC%85%98/%EC%9A%B4%EB%B0%98-%EC%9A%B4%EC%86%A1/%EC%9E%90%EB%8F%99-%EA%B0%80%EC%9D%B4%EB%93%9C-%EC%B0%A8%EB%9F%89/%EC%83%81%EC%9E%90-%EB%B0%8F-%EC%86%8C%ED%98%95-%ED%99%94%EB%AC%BC-%EC%9A%B4%EB%B0%98-%EC%9E%A5%EB%B9%84%EC%9A%A9-amrs-%EB%B0%8F-agvs/weasel-lite-automatic-goods-transport",
+   "location": "제품 사양·운영 조건",
+   "source_date": "2026-12",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "고객 C+C Krug GmbH 인용('SSI LOGIMAT와 결합해 90% 빠른 가용성'). 가격 미기재"
+  },
+  {
+   "ref": "e28",
+   "item": "TE-A07",
+   "summary": "Made-in-China 게시 Zhejiang Tongzhu Technology(TZBOT, 항저우) 'TZ-50N' AGV 유도용 자기 스트라이프: 폭 50mm, 두께 1.2mm(접착 제외), 롤당 25m(카톤당 2롤), N/S극(기본 N극 상면), 뒷면 양면 접착. 게시가 'US$1.50', MOQ 100m (분야: 공통)",
+   "figure": "1.50 / 100 / 50 / 25",
+   "unit": "USD(m당으로 보임) / m(MOQ) / mm / m(롤)",
+   "evidence_type": "사실",
+   "source_name": "Made-in-China(Zhejiang Tongzhu Technology)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.made-in-china.com/product/North-South-Pole-50mm-Width-Magnetic-Stripe-for-Magnetic-Guided-Agv-TZ-50N-gZrGnuyDbkhb.html",
+   "location": "가격·사양 표",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "게시가(협상 전). 단위가 m당인지 페이지에 명시되지 않았으나 MOQ가 m 단위. 일본·미국 소매가(e14~e16)보다 낮음"
+  },
+  {
+   "ref": "e29",
+   "item": "TE-B01",
+   "summary": "Xinje(無錫信捷電気) '자기 스트라이프 유도 차동형 AGV' 솔루션 페이지: 1톤 이내 화물용(0~1000kg), 잭업 또는 롤러 이송 기구로 화물과 자동 도킹, 위치 결정 ±10mm·주행 ±10mm, 0~60m/min. 주행 경로의 RFID 기능 태그 카드가 분기·제자리 회전·정지 같은 동작을 트리거. 용도는 자동차·3C·제조 생산 라인 반송 (분야: 제조)",
+   "figure": "0~1000 / ±10 / 0~60",
+   "unit": "kg / mm / m/min",
+   "evidence_type": "주장",
+   "source_name": "Xinje 솔루션 페이지",
+   "source_type": "기업 자료",
+   "url": "https://en.xinje.com/web/solutionInfo/index?id=58",
+   "location": "솔루션 소개",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "자기 테이프+RFID 카드 조합으로 정지 지점 지정"
+  },
+  {
+   "ref": "e30",
+   "item": "TE-B01",
+   "summary": "샤프 AGV 도입 사례(사쿠라크레파스 가고시마 공장, 문구 제조): 2022-06 신축 조립 공장(1층 생산 라인·2층 창고)에서 2022-10부터 AGV 7대(팔레트 리프트업형 3대, 카고차·컨베이어 2WAY형 4대)+중앙 제어 AOS가 가동. 컨베이어 탑재 AGV가 생산 라인 컨베이어에서 완성품을 받아 팔레타이징 로봇 컨베이어와 출하 컨베이어로 옮기고, 수직 반송기와 연동해 층간 이동. 팔레트 AGV는 자재 500kg(허용 하중 582kg), 지게차 작업이 없어지고 야간 무인 부품 반송을 한다고 함. 유도 방식 미기재 (분야: 제조)",
+   "figure": "7 / 4 / 500 / 582",
+   "unit": "대 / 대(카고차·컨베이어형) / kg / kg",
+   "evidence_type": "주장",
+   "source_name": "샤프 AGV 도입 사례",
+   "source_type": "기업 자료",
+   "url": "https://jp.sharp/business/case/agv/agv_detail_8.html",
+   "location": "사례 본문",
+   "source_date": "2022-10",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e31",
+   "item": "TE-A07",
+   "summary": "샤프 AGV 도입 사례(다이킨공업 서일본 부품센터, 오사카 프롤로지스파크 내 수리부품 창고): 2019-03 1대 도입, 핸드리프트 견인형 맞춤 AGV(핸드리프트+짐 최대 500kg) 5대와 중앙 제어 AOS. 여름 성수기 등 수요 변동에 맞춰 렌탈로 2~4대를 운용하고, 왕복 약 500m 반송을 태블릿으로 지정, 생산성 15% 향상·2명분 성력화라고 함. 자기 테이프 경로·교차로 제어를 현장에 맞게 조정했다고 적음 (분야: 부품 물류창고)",
+   "figure": "500 / 5 / 2~4 / 500 / 15 / 2",
+   "unit": "kg / 대 / 대(렌탈 운용) / m(왕복) / % / 명",
+   "evidence_type": "주장",
+   "source_name": "샤프 AGV 도입 사례",
+   "source_type": "기업 자료",
+   "url": "https://jp.sharp/business/case/agv/agv_detail_6.html",
+   "location": "사례 본문",
+   "source_date": "2019-11",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "렌탈로 대수를 수요에 맞춘 사례. 렌탈 요금은 미기재"
+  },
+  {
+   "ref": "e32",
+   "item": "TE-A07",
+   "summary": "Botomba 외 'Automatic Fault Detection and Prediction of AGV Magnetic Track Using Machine Learning and Computer Vision'(J. Sensor and Actuator Networks 15(3):43, 2026-05-27): 자기 유도 트랙은 마모·오염·구조 열화·부분 박리·기계적 손상에 취약하고 '이런 결함은 AGV 정렬 이탈, 비상 정지, 생산 중단을 자주 일으킨다'고 서술. 동기 사례로 한 트럭 제조 공장의 5년 누적 정지 7,256시간(미조립 트럭 14,000대 이상, 미실현 매출 21.8억 달러 이상)을 들고, AGV에 단 라즈베리파이 카메라로 트랙 상태(정상·초기 마모·심한 마모)를 분류하는 개념 증명을 제시 (분야: 제조)",
+   "figure": "7,256 / 5 / 14,000 / 2.18",
+   "unit": "시간 / 년 / 대 / 십억 달러",
+   "evidence_type": "사실",
+   "source_name": "MDPI J. Sensor and Actuator Networks",
+   "source_type": "학술",
+   "url": "https://www.mdpi.com/2224-2708/15/3/43",
+   "location": "초록·서론",
+   "source_date": "2026-05",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "정지 7,256시간이 모두 트랙 결함 때문인지는 페이지 요약만으로 불분명(논문은 동기 자료로만 사용). 초록과 본문 사이 수치 불일치(테스트 트랙 30m 대 194.7m, 오탐 0 대 1.7%)"
+  },
+  {
+   "ref": "e33",
+   "item": "TE-B01",
+   "summary": "검색 결과 요약: 메이덴샤(明電舎) 기술지 '明電時報' 통권 378호(2023 No.1) '반송 시스템 제품' 기사에 실도입 예로 수지 팔레트를 싣는 1연 구동 롤러 컨베이어를 탑재한 AGV 1대를 시스템 제어반·자동 충전 장치와 조합한 구성이 소개됨. 내려받은 PDF에서 읽히는 제목은 '1-3 수지 성형군 간 제품 자동 반송에 RocoMo-V 적용' 등 소제목뿐 (분야: 수지 성형 제조)",
+   "figure": "1",
+   "unit": "대",
+   "evidence_type": "주장",
+   "source_name": "明電時報 통권 378호(메이덴샤)",
+   "source_type": "기업 자료",
+   "url": "https://www.meidensha.co.jp/rd/rd_01/rd_01_02/rd_01_02_25/rd_01_02_25_01/pdf/No378_07_web_230105.pdf",
+   "location": "25~26쪽 'Ⅶ. 搬送システム製品' 1-3절",
+   "source_date": "2023-01",
+   "lang": "ja",
+   "source_check": "검색 요약",
+   "note": "PDF 본문 글꼴 매핑이 안 돼 소제목만 추출됨. 롤러 AGV 내용은 검색 요약에 의존"
+  },
+  {
+   "ref": "e34",
+   "item": "TE-B01",
+   "summary": "소프트뱅크 법인용 'AGV(자동 반송 로봇)' 서비스 페이지: 여러 제조사 제품을 취급(아스라텍 RICE, 기크플러스 EVE, 신테크호즈미 NEXT·AISLE·TANGO, ZMP CarriRo, 헤즈(ヘッズ) 오더메이드 AGV). 헤즈 AGV는 자율 주행·컨베이어 탑재·옥외 등 9종 타입에서 골라 맞춤. 가격·요금은 '상담' 표기로 미공개, 용도 목록에 병원은 없음 (분야: 공통)",
+   "figure": "9",
+   "unit": "종(헤즈 AGV 타입)",
+   "evidence_type": "주장",
+   "source_name": "SoftBank AGV 서비스 페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.softbank.jp/biz/services/robot/agv/",
+   "location": "취급 제품 목록",
+   "source_date": "2026-12",
+   "lang": "ja",
+   "source_check": "원문 확인",
+   "note": "일본 통신사의 리셀·서비스 채널. 렌탈 요금 미공개"
+  },
+  {
+   "ref": "e35",
+   "item": "TE-A07",
+   "summary": "Alibaba 상품 'New Design Intelligent QR Code Navigation Material Handling Warehouse Robot AGV'(공급사명 미표기): 1~29대 $15,000, 30대 이상 $14,400. QR 코드 내비게이션. 적재는 제목 250kg·사양표 500kg·모델표 300/450/500kg으로 엇갈림. 상부 모듈·QR 간격·정밀도는 기종 사양으로 미기재 (분야: 물류)",
+   "figure": "15,000 / 14,400",
+   "unit": "USD/대(게시가)",
+   "evidence_type": "사실",
+   "source_name": "Alibaba 상품 페이지",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.alibaba.com/product-introduction/New-Design-Intelligent-QR-Code-Navigation_1600515196559.html",
+   "location": "가격·사양 표",
+   "source_date": "2026-12",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": "게시가(협상 전). 같은 페이지 안 적재 수치 불일치"
+  },
+  {
+   "ref": "e36",
+   "item": "TE-A07",
+   "summary": "검색 결과 요약: MMH 기사(Cleveland Clinic)는 클리블랜드 클리닉이 RFID 기반 AGV 80대로 RFID 카트 1,100대 이상을 식별·배송하고, 약국에는 수평 캐러셀을 쓴다고 전함. 다른 검색 요약은 AGV 81대가 카트를 자동으로 가져가 터널로 분류 지점까지 옮기고, AGV마다 RFID 리더로 맞는 카트인지 확인하고 터널 안 위치를 추적한다고 함 (분야: 병원)",
+   "figure": "80(또는 81) / 1,100+",
+   "unit": "대 / 카트",
+   "evidence_type": "주장",
+   "source_name": "Modern Materials Handling(검색 요약)",
+   "source_type": "언론",
+   "url": "https://www.mmh.com/article/cleveland_clinic/AGVs",
+   "location": "기사 본문(검색 요약)",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": "MMH 403으로 원문 미확인. 두 요약의 대수(80/81)가 다름. 기사 시점 미확인"
+  },
+  {
+   "ref": "e37",
+   "item": "TE-A07",
+   "summary": "郭新宇(수도의과대학 부속 베이징 지수이탄병원) '基于AGV机器人的智能物流系统在医用耗材管理中的应用'(中国医疗器械杂志 48(1):108-110, 2024): 의료 소모품 1급 창고의 출고·입고·재고 작업을 AGV 로봇이 맡아 '사람이 물건으로'에서 '물건이 사람에게(goods to person)' 방식으로 바꿨고 인력·비용 절감, 노동 강도 감소, 창고 이용률·효율 향상을 보고. 초록에는 AGV 형식·유도 방식·대수·수치 없음 (분야: 병원)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "中国医疗器械杂志(NAPSTIC 초록)",
+   "source_type": "학술",
+   "url": "https://search.napstic.cn/literature/periodical/010zgylqxzz202401021",
+   "location": "초록",
+   "source_date": "2024-01",
+   "lang": "zh",
+   "source_check": "원문 확인",
+   "note": "초록만 확인"
+  },
+  {
+   "ref": "e38",
+   "item": "TE-A07",
+   "summary": "SK AX 인사이트 '스마트 팩토리 용어 모음 심화편'(2024-10-22): AGV는 '레이저, 자석, 또는 바닥에 부착된 선을 사용해 경로를 인식'하며 정해진 경로로 자재를 운반하고, AMR은 '실시간으로 환경을 인식하고 장애물을 피하며 최적의 경로를 계산'해 유연한 작업 환경을 만든다고 설명. 레일 유도 RGV는 '레일의 설치가 필요하여 설치 비용 및 경로 변경에 제약'이 있다고 적음. 비용 수치 없음 (분야: 제조)",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "의견",
+   "source_name": "SK AX 인사이트",
+   "source_type": "기업 자료",
+   "url": "https://www.skax.co.kr/insight/trend/2946",
+   "location": "AGV·AMR·RGV 항목",
+   "source_date": "2024-10",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "국내 IT 서비스 기업의 용어 해설"
+  },
+  {
+   "ref": "e39",
+   "item": "TE-A07",
+   "summary": "산업일보(2020-11-02) 로보월드 2020 기사: 삼미정공(1994년 설립, 차체 용접 지그·조립 설비 업체)이 일본 파트너사와 공동 개발한 중량물 AGV(최대 1.5톤)를 전시하고 일부 국산화 중이라고 밝힘. 2019년 초부터 현대자동차 생산·엔진·변속기·조립 라인에 납품했고 키트 부품 공급의 AGV 전환을 기대. 상부 형식·유도 방식·가격은 미기재 (분야: 제조)",
+   "figure": "1.5",
+   "unit": "톤",
+   "evidence_type": "주장",
+   "source_name": "산업일보(kidd.co.kr)",
+   "source_type": "언론",
+   "url": "https://kidd.co.kr/news/219178",
+   "location": "기사 본문",
+   "source_date": "2020-11",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e40",
+   "item": "TE-A07",
+   "summary": "산업일보(2026-04-07) ICPI WEEK 2026(킨텍스) 기사: 스마트루프코리아가 SLAM(동적 지도 생성·위치 추정)과 QR 코드 인식을 결합한 주행 방식의 1톤급 무인 지게차(최대 4.5m 인상)와 화물·카트 밑으로 들어가는 언더라이드 AGV를 전시. 도킹 정밀도·가격·고객은 미기재 (분야: 물류)",
+   "figure": "1 / 4.5",
+   "unit": "톤 / m",
+   "evidence_type": "주장",
+   "source_name": "산업일보(kidd.co.kr)",
+   "source_type": "언론",
+   "url": "https://kidd.co.kr/news/245591",
+   "location": "기사 본문",
+   "source_date": "2026-04",
+   "lang": "ko",
+   "source_check": "원문 확인",
+   "note": "국내 QR 보조 혼합 유도 사례"
+  }
+ ],
+ "not_found": [
+  {
+   "item": "TE-B01",
+   "queries": [
+    "病院 無人搬送車 コンベヤ 自動移載 検体 薬剤 搬送 導入事例",
+    "医院 滚筒AGV 检验科 标本箱 自动对接 物流机器人",
+    "병원 검체 이송 AGV 컨베이어 자동 상하차 진단검사의학과 무인운반",
+    "hospital AGV roller conveyor top tote transfer pharmacy laboratory automated guided vehicle station",
+    "医院 静配中心 AGV 滚筒 对接 周转箱 物流小车 病区 自动输送 案例"
+   ],
+   "note": "병원 쪽 미발견: 한국·일본·중국 병원에서 롤러·컨베이어 탑 AGV로 토트·검체함을 고정 스테이션과 자동으로 주고받는 제품·사례를 찾지 못함. 일본은 자율주행 로봇(HOSPI·RICE·HACOBO), 한국은 검사실 TLA·고카트·명세CMK 대차형 AGV(e11), 중국은 기존 수집 기사(cn-healthcare)만 나옴. 병원 AGV 사례는 리프트·카트형(EK Robotics e25, Cleveland Clinic e36)뿐"
+  },
+  {
+   "item": "TE-B01",
+   "queries": [
+    "무인운반차 AGV 구매 입찰 낙찰 금액 컨베이어 조달청 나라장터"
+   ],
+   "note": "나라장터·조달 낙찰가 미발견. 입찰 집계 사이트(산군) 결과는 전동운반차·전동운반카트·서비스로봇 공고뿐이고 AGV·컨베이어 AGV 낙찰 기록은 없었음"
+  },
+  {
+   "item": "TE-B01",
+   "queries": [
+    "무인운반차 AGV 렌탈 월 임대료 구독 물류로봇 월 요금",
+    "無人搬送車 AGV レンタル 月額 円 磁気テープ 敷設 費用"
+   ],
+   "note": "AGV(컨베이어 탑 포함) 월 렌탈 요금 미발견. 렌탈로 대수를 조절한 사례(다이킨, e31)와 리셀 채널(소프트뱅크, e34)은 있으나 요금 미공개. 한국은 LG CNS·파스토 구독형 기사만 있고 금액 없음(기존 수집과 겹쳐 기록하지 않음)"
+  },
+  {
+   "item": "TE-B01",
+   "queries": [
+    "AGV 광통신 PIO 센서 컨베이어 이재 인터록 신호 가격",
+    "AGV 滚筒对接 光通讯传感器 输送线 红外通讯 阻挡 信号交互 价格",
+    "무동력 롤러 컨베이어 가격 1m 스토퍼 센서 도킹 스테이션 견적"
+   ],
+   "note": "고정 스테이션 쪽 가격(광통신·PIO 모듈, 스토퍼, 센서 포함 도킹 컨베이어) 미발견. 1688 롤러 컨베이어 본체 게시가(e8)만 확보. 국내 보우시스템 무동력 롤러 페이지(코머신)는 본문이 열리지 않았고 RS코리아는 403"
+  },
+  {
+   "item": "TE-B01",
+   "queries": [
+    "컨베이어형 AGV 롤러 이재 자동 도킹 국내 제조사 마그네틱 가이드",
+    "\"롤러 AGV\" OR \"컨베이어 AGV\" 무인운반차 납품 제작",
+    "컨베이어 탑재 AGV 롤러형 국내 출시 적재 kg 자동 이재 반도체 디스플레이 라인 무인운반차 기사",
+    "롤러 컨베이어 AGV 국산 무인운반차 제조업체 자석 유도 QR 적재 100kg 토트 이송 스마트팩토리"
+   ],
+   "note": "국내 소형(50kg 이하) 롤러 탑 AGV 제품 미발견. 국내 자료는 이노텍 롤러형 AGV(200kg·100kg, 2012~2013, e9·e10), 오토라트 컨베이어용 AGV(e19)뿐. 한화로보틱스 이차전지용 릴·롤 AGV는 DirectIndustry 403으로 검색 요약만 봄. 트위니 영문 AGV 페이지는 404"
+  },
+  {
+   "item": "TE-A07",
+   "queries": [
+    "AGV磁条 每米 价格 元 二维码地标 二维码标签 铺设 费用",
+    "AGV 마그네틱 테이프 가격 50mm 롤 자석 가이드 테이프 구매",
+    "AGV用 磁気テープ 価格 モノタロウ 50mm幅 ガイドテープ"
+   ],
+   "note": "QR 코드 라벨·RFID 랜드마크 단가와 테이프 시공비(m당 인건비) 미발견. 테이프 자재 게시가(e14, e15, e16, e28)와 물리 인프라 총액 범위 $5,000~20,000(e22)만 확보. 국내 원화 AGV 전용 테이프 게시가 미발견. 모노타로는 사이트 검색 403"
+  },
+  {
+   "item": "TE-A07",
+   "queries": [
+    "医院 物流 AGV 磁条导航 问题 停用 维护 轨道小车 故障 经验",
+    "AGV 마그네틱 테이프 손상 들뜸 바닥 청소 유지보수 문제 경로 변경 재시공"
+   ],
+   "note": "병원 유도식 AGV의 중단·철수 기록과 병원 바닥 청소에 따른 테이프 손상 사례 미발견. 제조 쪽 트랙 결함 자료(e32)와 의료기기 회사 AGV 교체(e26)만 확보"
+  }
+ ],
+ "players": [
+  {
+   "name": "FlexQube",
+   "country": "SE",
+   "category": "PC02",
+   "product": "Roller AGV 1260×1050(카메라 라인 추종, 적재 1000kg)",
+   "url": "https://www.flexqube.com/product/roller-agv-1260-x-1050/",
+   "medical_reference": "",
+   "api": "",
+   "note": "가격 견적형. 자사 블로그에 AGV 가격 범위 게시",
+   "evidence_refs": [
+    "e1",
+    "e2"
+   ]
+  },
+  {
+   "name": "Hunan Cizon Robot Co., Ltd.",
+   "country": "CN",
+   "category": "PC02",
+   "product": "Roller AGV·Low Roller AGV·Multiple Roller AGV",
+   "url": "https://www.sourceready.com/supplier/list/agv-manufacturers-suppliers",
+   "medical_reference": "",
+   "api": "",
+   "note": "창사 소재, B2B 목록 게시가만 확인",
+   "evidence_refs": [
+    "e3"
+   ]
+  },
+  {
+   "name": "Dalian Jialin Machine Manufacture Co., Ltd.",
+   "country": "CN",
+   "category": "PC02",
+   "product": "Backpack Roller AGV, 레일 롤러 이송 AGV, 자기 테이프 AGV",
+   "url": "https://www.sourceready.com/supplier/list/agv-manufacturers-suppliers",
+   "medical_reference": "",
+   "api": "",
+   "note": "B2B 목록 게시가",
+   "evidence_refs": [
+    "e3",
+    "e4"
+   ]
+  },
+  {
+   "name": "Guangzhou Nerch Intelligent Technology Co., Ltd.",
+   "country": "CN",
+   "category": "PC02",
+   "product": "AGV50 미니 자기 궤도 AGV(50kg), AGV300",
+   "url": "https://www.sourceready.com/supplier/list/agv-manufacturers-suppliers",
+   "medical_reference": "",
+   "api": "",
+   "note": "50kg 자기 유도 AGV 게시가 $620~1,110",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "name": "Anwha (Shanghai) Automation Engineering Co., Ltd.",
+   "country": "CN",
+   "category": "PC02",
+   "product": "자기 테이프 유도 잠입형 AGV",
+   "url": "https://www.sourceready.com/supplier/list/agv-manufacturers-suppliers",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "name": "Shenzhen Wellwit Robotics Co., Ltd.",
+   "country": "CN",
+   "category": "PC02",
+   "product": "WR1000DS 롤러 컨베이어 이동 로봇(LiDAR SLAM)",
+   "url": "https://wellwit.en.made-in-china.com/product/mQjUoSMPYlkt/China-Wellwit-1500-Payload-Capacity-Heavy-Duty-Roller-Conveyor-Moving-Agv-Robt.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "가격 협상",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "name": "Tuling Robotics (Dongguan) Co., Ltd.",
+   "country": "CN",
+   "category": "PC02",
+   "product": "TL-SMT-1255SX-002 자동 도킹 컨베이어 AGV(자기 스트라이프, 100kg)",
+   "url": "https://eriksen.co.th/index/product/detail/id/992.html?lang=en",
+   "medical_reference": "",
+   "api": "WiFi 또는 RF 통신, MES/WMS/ERP 연동 언급(검색 요약)",
+   "note": "제품 페이지는 태국 Eriksen 사이트에 게시",
+   "evidence_refs": [
+    "e7"
+   ]
+  },
+  {
+   "name": "(주)이노텍",
+   "country": "KR",
+   "category": "PC02",
+   "product": "롤러형 AGV '나르미' V160, AGV-V360-DS2",
+   "url": "https://kidd.co.kr/news/150440",
+   "medical_reference": "",
+   "api": "",
+   "note": "자기유도방식. 2012~2013 자료, 현재 판매 여부 미확인",
+   "evidence_refs": [
+    "e9",
+    "e10"
+   ]
+  },
+  {
+   "name": "명세CMK",
+   "country": "KR",
+   "category": "PC02",
+   "product": "병원 물류 AGV(대차 운반)",
+   "url": "https://kidd.co.kr/news/238510",
+   "medical_reference": "K-HOSPITAL+HEALTH FAIR 2024 전시. 납품 병원명 미기재",
+   "api": "",
+   "note": "병원 특화 소프트웨어로 자율 이동한다고 소개",
+   "evidence_refs": [
+    "e11"
+   ]
+  },
+  {
+   "name": "東京機械製作所/KKS",
+   "country": "JP",
+   "category": "PC02",
+   "product": "컨베이어 탑재형 무인반송차(V1000/V2000 기반, 롤러·체인, 리프터 옵션)",
+   "url": "https://pr.mono.ipros.com/kks/product/detail/2001549603/",
+   "medical_reference": "",
+   "api": "기존 컨베이어와 신호 핸드셰이크, 시트 셔터·엘리베이터 연동",
+   "note": "TKS 그룹. 유도 자기·레이저·하이브리드",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "마코메연구소(MACOME)",
+   "country": "JP",
+   "category": "PC02",
+   "product": "AGV 가이드 테이프 MGL/MGR, 가이드 센서",
+   "url": "https://pr.mono.ipros.com/macome/product/detail/2000321633/",
+   "medical_reference": "병원용 자기 유도 가이드 센서 제안(atlas EV-2149)",
+   "api": "",
+   "note": "가격 문의·수량 할인",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "Naviq",
+   "country": "",
+   "category": "PC02",
+   "product": "AGV 유도용 자기 테이프 50mm",
+   "url": "https://naviq.com/shop/magnetic-tape-50mm",
+   "medical_reference": "",
+   "api": "",
+   "note": "국가 미확인",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "As One(아즈원)",
+   "country": "JP",
+   "category": "PC02",
+   "product": "ASPURE AGV 유도용 자기 테이프 50mm×25m",
+   "url": "https://www.labfriend.com.au/as-one-aspure-agv-induction-magnetic-tape-50mmx25m",
+   "medical_reference": "",
+   "api": "",
+   "note": "실험·연구용품 유통사. 호주 LabFriend·일본 MISUMI에서 판매",
+   "evidence_refs": [
+    "e15",
+    "e16"
+   ]
+  },
+  {
+   "name": "LabFriend",
+   "country": "AU",
+   "category": "PC02",
+   "product": "As One AGV 자기 테이프 판매",
+   "url": "https://www.labfriend.com.au/as-one-aspure-agv-induction-magnetic-tape-50mmx25m",
+   "medical_reference": "",
+   "api": "",
+   "note": "리셀러",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "name": "SAFELOG",
+   "country": "DE",
+   "category": "PC02",
+   "product": "SAFELOG S3 AGV, IntelliAgent 플릿 소프트웨어",
+   "url": "https://www.safelog.de/en/mobile-transport-robots-costs/",
+   "medical_reference": "",
+   "api": "",
+   "note": "기본형 €20,000부터",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "name": "Wuxi Xinje Electric Co., Ltd.(信捷電気)",
+   "country": "CN",
+   "category": "PC02",
+   "product": "QR 코드 유도 AGV, 자기 스트라이프 유도 차동형 AGV(롤러 이송 기구)",
+   "url": "https://en.xinje.com/web/solutionInfo/index?id=58",
+   "medical_reference": "",
+   "api": "",
+   "note": "RFID 태그 카드로 정지·분기 지정",
+   "evidence_refs": [
+    "e18",
+    "e29"
+   ]
+  },
+  {
+   "name": "(주)오토라트",
+   "country": "KR",
+   "category": "PC02",
+   "product": "컨베이어용·리프트용·롤 이송용 무인운반차",
+   "url": "https://www.kitech.re.kr/api/v1/attachment/fc8ef7d9-ff52-4e4e-ab44-e2a602b06eab/download",
+   "medical_reference": "",
+   "api": "",
+   "note": "정지 정확도 ±15mm 이내(생기원 지원). 대기업 S사 5대 납품(2019)",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "한국생산기술연구원(KITECH) 정밀가공제어그룹",
+   "country": "KR",
+   "category": "PC22",
+   "product": "무인운반차 정지 정확도 향상 기술 지원",
+   "url": "https://www.kitech.re.kr/api/v1/attachment/fc8ef7d9-ff52-4e4e-ab44-e2a602b06eab/download",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e19",
+    "e20"
+   ]
+  },
+  {
+   "name": "KUKA",
+   "country": "DE",
+   "category": "PC02",
+   "product": "AGV·AMR(비교 자료 게시)",
+   "url": "https://www.kuka.com/en-at/knowledge/agv-vs-amr",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e21"
+   ]
+  },
+  {
+   "name": "Chalmers University of Technology",
+   "country": "SE",
+   "category": "PC22",
+   "product": "AGV→AMR 선택·도입 프레임워크 석사논문(2026)",
+   "url": "https://odr.chalmers.se/bitstreams/1567bf8e-cae6-4648-bfae-f85ca31d4a55/download",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e22",
+    "e23"
+   ]
+  },
+  {
+   "name": "Novus Hi-Tech",
+   "country": "",
+   "category": "PC02",
+   "product": "AGV·AMR 시장 비용 분석(2025, Chalmers 논문 인용)",
+   "url": "https://odr.chalmers.se/bitstreams/1567bf8e-cae6-4648-bfae-f85ca31d4a55/download",
+   "medical_reference": "",
+   "api": "",
+   "note": "논문이 '전문 공급사'로 소개. 국가 미확인",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "name": "Pepperl+Fuchs",
+   "country": "DE",
+   "category": "PC13",
+   "product": "BB10 광전 센서, DAD15 광 데이터 커플러, safePGV",
+   "url": "https://pepperl-fuchs.com/usa/en/49438.htm",
+   "medical_reference": "",
+   "api": "광 데이터 전송(DAD15), 광전 신호(BB10)",
+   "note": "safePGV는 C4:e14",
+   "evidence_refs": [
+    "e24"
+   ]
+  },
+  {
+   "name": "EK Robotics(Neura Mobile Robots)",
+   "country": "DE",
+   "category": "PC02",
+   "product": "Medi Move 병원 AGV, Heavy Move, Vario Move CB",
+   "url": "https://can-cia.org/fileadmin/cia/documents/publications/cnlm/december_2025/cnlm_25-4_p14_efficient_hospital_logistics_with_agvs_ronald_kretschmer_ek-robotics.pdf",
+   "medical_reference": "덴마크 Herlev 병원 11대, 독일 대학병원 51대, 이탈리아 토스카나 44대(1,900병상), 체코 Motol 병원 38대, 이탈리아 Pistoia 병원(2025-12 기고 기준 서술)",
+   "api": "차량 내부 CANopen",
+   "note": "2025년 Neura Robotics가 인수",
+   "evidence_refs": [
+    "e25",
+    "e26"
+   ]
+  },
+  {
+   "name": "SSI SCHÄFER",
+   "country": "DE",
+   "category": "PC02",
+   "product": "WEASEL Lite 광학 라인 유도 소형 AGV(35kg)",
+   "url": "https://www.ssi-schaefer.com/ko-kr/%EC%A0%9C%ED%92%88-%EC%84%B9%EC%85%98/%EC%9A%B4%EB%B0%98-%EC%9A%B4%EC%86%A1/%EC%9E%90%EB%8F%99-%EA%B0%80%EC%9D%B4%EB%93%9C-%EC%B0%A8%EB%9F%89/%EC%83%81%EC%9E%90-%EB%B0%8F-%EC%86%8C%ED%98%95-%ED%99%94%EB%AC%BC-%EC%9A%B4%EB%B0%98-%EC%9E%A5%EB%B9%84%EC%9A%A9-amrs-%EB%B0%8F-agvs/weasel-lite-automatic-goods-transport",
+   "medical_reference": "",
+   "api": "차량 간 블루투스 LE 분산 제어",
+   "note": "",
+   "evidence_refs": [
+    "e27"
+   ]
+  },
+  {
+   "name": "Zhejiang Tongzhu Technology Co., Ltd.(TZBOT)",
+   "country": "CN",
+   "category": "PC02",
+   "product": "TZ-50N AGV 유도용 자기 스트라이프",
+   "url": "https://www.made-in-china.com/product/North-South-Pole-50mm-Width-Magnetic-Stripe-for-Magnetic-Guided-Agv-TZ-50N-gZrGnuyDbkhb.html",
+   "medical_reference": "",
+   "api": "",
+   "note": "항저우",
+   "evidence_refs": [
+    "e28"
+   ]
+  },
+  {
+   "name": "SHARP(샤프)",
+   "country": "JP",
+   "category": "PC02",
+   "product": "카고차·컨베이어 2WAY AGV, 핸드리프트 견인 AGV, 중앙 제어 AOS",
+   "url": "https://jp.sharp/business/case/agv/agv_detail_8.html",
+   "medical_reference": "",
+   "api": "AOS 중앙 제어, 수직 반송기·컨베이어 연동",
+   "note": "기존 수집(G1:e18, E2:e18)에 사례 추가",
+   "evidence_refs": [
+    "e30",
+    "e31"
+   ]
+  },
+  {
+   "name": "메이덴샤(明電舎)",
+   "country": "JP",
+   "category": "PC02",
+   "product": "RocoMo-V 롤러 컨베이어 탑재 AGV, AGV 키트",
+   "url": "https://www.meidensha.co.jp/rd/rd_01/rd_01_02/rd_01_02_25/rd_01_02_25_01/pdf/No378_07_web_230105.pdf",
+   "medical_reference": "",
+   "api": "",
+   "note": "검색 요약 위주",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "name": "소프트뱅크(SoftBank Corp.)",
+   "country": "JP",
+   "category": "PC20",
+   "product": "법인용 AGV 서비스(여러 제조사 AGV 취급)",
+   "url": "https://www.softbank.jp/biz/services/robot/agv/",
+   "medical_reference": "",
+   "api": "",
+   "note": "가격 상담형",
+   "evidence_refs": [
+    "e34"
+   ]
+  },
+  {
+   "name": "헤즈(株式会社ヘッズ)",
+   "country": "JP",
+   "category": "PC02",
+   "product": "오더메이드 AGV(컨베이어 탑재 등 9종 타입)",
+   "url": "https://www.softbank.jp/biz/services/robot/agv/",
+   "medical_reference": "",
+   "api": "",
+   "note": "소프트뱅크 취급 목록에서 확인",
+   "evidence_refs": [
+    "e34"
+   ]
+  },
+  {
+   "name": "삼미정공",
+   "country": "KR",
+   "category": "PC02",
+   "product": "중량물 AGV(최대 1.5톤, 일본 파트너 공동 개발)",
+   "url": "https://kidd.co.kr/news/219178",
+   "medical_reference": "",
+   "api": "",
+   "note": "현대자동차 라인 납품(2019년 초~)",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "name": "스마트루프코리아",
+   "country": "KR",
+   "category": "PC02",
+   "product": "SLAM+QR 무인 지게차·언더라이드 AGV",
+   "url": "https://kidd.co.kr/news/245591",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e40"
+   ]
+  },
+  {
+   "name": "SK AX",
+   "country": "KR",
+   "category": "PC20",
+   "product": "스마트팩토리 IT 서비스(용어 해설 게시)",
+   "url": "https://www.skax.co.kr/insight/trend/2946",
+   "medical_reference": "",
+   "api": "",
+   "note": "",
+   "evidence_refs": [
+    "e38"
+   ]
+  },
+  {
+   "name": "수도의과대학 부속 베이징 지수이탄병원(北京积水潭医院)",
+   "country": "CN",
+   "category": "PC26",
+   "product": "의료 소모품 1급 창고 AGV 스마트 물류 운영(논문)",
+   "url": "https://search.napstic.cn/literature/periodical/010zgylqxzz202401021",
+   "medical_reference": "자체 병원 창고 운영(2024 논문)",
+   "api": "",
+   "note": "AGV 공급사 미기재",
+   "evidence_refs": [
+    "e37"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "TE-B01",
+   "where": "대기업 S사 사업장(한국, 분야: 제조)",
+   "what": "(주)오토라트 컨베이어용·리프트용·롤 이송용 자율주행 무인운반차 5대",
+   "period": "2019-01~",
+   "status": "불명",
+   "detail": "1년 실제 운행으로 정지 정확도(±15mm 이내)를 검증받아 2020-01 보도 시점에 추가 발주 요청을 받았다고 함. 이후 상태는 미확인",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "item": "TE-B01",
+   "where": "Japan Fine Steel(일본, 분야: 제조·선재)",
+   "what": "東京機械製作所/KKS 컨베이어 탑재 AGV V1500-HCV(1000kg) 1대+표준 V1000-H 1대, 와이어·보빈 반송",
+   "period": "2025-10 발표~",
+   "status": "운영 중",
+   "detail": "자기/레이저 하이브리드 유도, 기존 컨베이어와 신호 인터페이스로 자동 이재(2025-10-29 발표 기준 운영)",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "item": "TE-B01",
+   "where": "사쿠라크레파스 가고시마 공장(일본, 분야: 문구 제조)",
+   "what": "샤프 AGV 7대(팔레트 리프트업 3대, 카고차·컨베이어 2WAY 4대)+AOS",
+   "period": "2022-10~",
+   "status": "운영 중",
+   "detail": "컨베이어 탑재 AGV가 생산 라인 컨베이어에서 완성품을 받아 팔레타이징 로봇·출하 컨베이어로 옮기고 수직 반송기와 연동해 층간 이동. 지게차 작업 없어짐, 야간 무인 부품 반송(사례 게시 기준)",
+   "evidence_refs": [
+    "e30"
+   ]
+  },
+  {
+   "item": "TE-B01",
+   "where": "메이덴샤 고객 수지 성형 공장(일본, 분야: 수지 성형 제조)",
+   "what": "RocoMo-V 1연 구동 롤러 컨베이어 탑재 AGV 1대+제어반+자동 충전",
+   "period": "2023-01 기술지 게재",
+   "status": "불명",
+   "detail": "검색 요약 기반. 고객명·규모 미확인",
+   "evidence_refs": [
+    "e33"
+   ]
+  },
+  {
+   "item": "TE-A07",
+   "where": "다이킨공업 서일본 부품센터(일본 오사카, 분야: 수리부품 물류창고)",
+   "what": "샤프 핸드리프트 견인 AGV 5대+AOS, 렌탈로 2~4대 운용",
+   "period": "2019-03~",
+   "status": "불명",
+   "detail": "왕복 약 500m 반송, 생산성 15% 향상·2명분 성력화라고 함. 여름 성수기 수요 변동을 렌탈 대수로 맞춤. 자기 테이프 경로·교차로 제어를 현장에 맞게 조정(2019-11 사례 기준)",
+   "evidence_refs": [
+    "e31"
+   ]
+  },
+  {
+   "item": "TE-A07",
+   "where": "Herlev Hospital(덴마크, 분야: 병원)",
+   "what": "EK Robotics Medi Move 맞춤형 11대(병동↔중앙 입고장)",
+   "period": "",
+   "status": "운영 중",
+   "detail": "제조사 기고(2025-12)에 현재형으로 서술. 리프트형, 롤러 이송 아님",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "item": "TE-A07",
+   "where": "독일 대학병원(병원명 미기재, 분야: 병원)",
+   "what": "EK Robotics 차량 51대, 건물 간 터널 반송",
+   "period": "",
+   "status": "운영 중",
+   "detail": "인프라 3D 측량을 바탕으로 구축했다고 함(2025-12 기고 기준)",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "item": "TE-A07",
+   "where": "이탈리아 토스카나 병원(분야: 병원, Pistoia 병원 사진 포함)",
+   "what": "EK Robotics 차량 44대, 1,900병상 공급(식사·약품·린넨·폐기물)",
+   "period": "",
+   "status": "운영 중",
+   "detail": "기고의 그림 설명은 Pistoia 병원. 토스카나 44대와 같은 시스템인지 기고에서 분명하지 않음",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "item": "TE-A07",
+   "where": "Motol 병원(체코 프라하, 분야: 병원)",
+   "what": "EK Robotics 운반 로봇 38대",
+   "period": "기고(2025-12) 기준 '거의 30년' 전부터",
+   "status": "운영 중",
+   "detail": "정비·현대화로 수십 년 운행한다는 예로 제시(2025-12 기고 기준)",
+   "evidence_refs": [
+    "e25"
+   ]
+  },
+  {
+   "item": "TE-A07",
+   "where": "독일 의료기술 회사(회사명 미기재, 분야: 의료기기 제조·멸균)",
+   "what": "경쟁사 AGV 시스템 3개 → EK Robotics Heavy Move로 교체",
+   "period": "~2023",
+   "status": "중단",
+   "detail": "기존 경쟁사 AGV 3개 시스템이 2023년 교체됨(교체 사유는 '노후 시스템 교체·확장'으로만 서술). 새 Heavy Move가 가스 멸균 챔버 6개 입출고",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "item": "TE-A07",
+   "where": "같은 독일 의료기술 회사(분야: 의료기기 제조·멸균)",
+   "what": "EK Robotics Vario Move CB 12대+추가 3대, 멸균·후처리·지하 자동 창고 연결",
+   "period": "2023 이후",
+   "status": "운영 중",
+   "detail": "약 500m 좁은 경로, 후처리 챔버 20개(챔버당 버퍼 레인 3개), 배치당 최대 60분, 24/7, 2층 운행(2025-12 기고 기준)",
+   "evidence_refs": [
+    "e26"
+   ]
+  },
+  {
+   "item": "TE-A07",
+   "where": "트럭 제조 공장(국가 미기재, 분야: 제조)",
+   "what": "자기 유도 트랙 AGV",
+   "period": "5년간 기록",
+   "status": "불명",
+   "detail": "5년 누적 정지 7,256시간(미조립 트럭 14,000대 이상)을 논문이 동기 자료로 인용. 트랙 마모·오염·박리 결함이 정렬 이탈·비상 정지·생산 중단을 일으킨다고 서술",
+   "evidence_refs": [
+    "e32"
+   ]
+  },
+  {
+   "item": "TE-A07",
+   "where": "Cleveland Clinic(미국, 분야: 병원)",
+   "what": "RFID AGV 80(또는 81)대, RFID 카트 1,100대 이상, 터널 반송",
+   "period": "",
+   "status": "불명",
+   "detail": "검색 요약 기반(MMH 403). 약국 수평 캐러셀 병행",
+   "evidence_refs": [
+    "e36"
+   ]
+  },
+  {
+   "item": "TE-A07",
+   "where": "베이징 지수이탄병원(중국, 분야: 병원 의료 소모품 창고)",
+   "what": "AGV 로봇 기반 스마트 물류(1급 창고 출고·입고·재고, goods to person)",
+   "period": "~2024",
+   "status": "불명",
+   "detail": "인력·비용 절감, 창고 이용률·효율 향상 보고(초록, 수치 없음)",
+   "evidence_refs": [
+    "e37"
+   ]
+  },
+  {
+   "item": "TE-A07",
+   "where": "현대자동차 생산·엔진·변속기·조립 라인(한국, 분야: 제조)",
+   "what": "삼미정공 중량물 AGV(최대 1.5톤)",
+   "period": "2019년 초~",
+   "status": "불명",
+   "detail": "2020-11 기사 기준 납품 중. 대수·유도 방식 미기재",
+   "evidence_refs": [
+    "e39"
+   ]
+  },
+  {
+   "item": "TE-A07",
+   "where": "C+C Krug GmbH(독일, 분야: 미기재)",
+   "what": "SSI SCHÄFER WEASEL Lite+SSI LOGIMAT",
+   "period": "",
+   "status": "불명",
+   "detail": "제조사 페이지 인용 '90% 빠른 가용성'",
+   "evidence_refs": [
+    "e27"
+   ]
+  }
+ ],
+ "collection_notes": [
+  "TE-B01 하위 유형(유도식 AGV 변형) 설명: '유도식 컨베이어 탑 AGV'(滚筒AGV·辊筒AGV·输送线对接AGV / コンベヤ搭載AGV / 컨베이어·롤러 AGV). 자기 테이프·QR·광학 라인·레이저 반사판으로 정해진 경로를 달리는 AGV 위에 동력 롤러·벨트·동기 벨트·체인 컨베이어를 얹어, 정지 지점(테이프 위 RFID 카드·제어 카드, QR)에서 고정 컨베이어·생산 라인과 신호(I/O, 광전 센서, 광 데이터 커플러, WiFi/RF)를 주고받은 뒤 화물을 밀어내거나 받는다. 예: Tuling TL-SMT-1255SX-002(자기 스트라이프·100kg·도킹 높이 300/1000mm·정지 ±10mm, e7), 장쑤산 양방향 롤러 도킹형(자기 스트립+RFID 랜드마크·100kg, e5), Xinje 자기 스트라이프 차동형+롤러 이송(RFID 태그로 정지, e29), KKS 컨베이어 탑재 AGV(자기·레이저·하이브리드, 신호 핸드셰이크·리프터, e12), 샤프 카고차·컨베이어 2WAY AGV(e30), 이노텍 롤러형 AGV(자기유도, e9), FlexQube Roller AGV(카메라 라인, e2). 검색어: zh '滚筒AGV 磁条导航 输送线对接', ja 'コンベヤ搭載型無人搬送車 自動移載', ko '롤러형 AGV 자기유도', en 'roller conveyor AGV magnetic navigation docking'",
+  "B2B 게시가(협상 전) 범위: 롤러 탑 AGV는 US$2,200(100kg, 5세트 이상 FOB 참고가, e5)~US$30,000(Cizon Low Roller, e3), Tuling은 US$4,000~70,000로 폭이 넓음(e7). 서구 자료는 AGC 약 $40,000(FlexQube, e1), 단위 적재형 AGV $25,000~50,000(Chalmers/Novus, e22), SAFELOG S3 €20,000부터(e17). 일본·한국 제조사(KKS, 샤프, 헤즈, 이노텍, 오토라트)는 가격 비공개",
+  "자기 테이프 자재 단가 비교(계산 포함): TZBOT US$1.50(MOQ 100m, e28), Naviq US$375/50m≈US$7.5/m(e14), As One AUD 283.85/25m≈AUD 11.4/m(GST 포함, e15), MISUMI 아즈원 23,200엔/25m≈928엔/m(검색 요약, e16), atlas EV-2148 '1m 약 1,000엔'(2017). 시공비·QR 라벨·RFID 랜드마크 단가는 못 찾음. Chalmers 표는 물리 인프라 전체를 $5,000~20,000, 중규모 배치 변경을 AGV $5,000~15,000 대 AMR $0~1,500로 적음(e22)",
+  "자료끼리 어긋나는 곳: Wellwit WR1000DS 적재 1500kg(하이라이트) 대 1000kg(기술표)(e6), Alibaba QR AGV 적재 250/500/300~500kg(e35), SourceReady 목록 일부 비정상 게시가($318,763,546 등, e3), MDPI 논문 초록과 본문 수치 불일치(e32), Cleveland Clinic AGV 80대 대 81대(검색 요약 두 건, e36). KUKA는 'AMR 가격이 AGV와 비슷해졌다'(e21), Chalmers/Novus 표는 단위 적재형 AGV $25k~50k 대 AMR $20k~60k(e22)로 서로 다른 출처",
+  "병원 쪽: 롤러 탑 유도식 AGV의 병원 제품·사례는 이번에도 못 찾음. 찾은 병원 AGV는 리프트·카트형(EK Robotics Medi Move e25, Cleveland Clinic e36, 명세CMK 대차형 e11)과 창고 GTP(지수이탄 e37). 병원 CSSD의 Getinge Envoy(F3:e37)가 여전히 유일한 병원 측 적재·하역 이동 로봇 자료",
+  "고정 스테이션 쪽: 핸드셰이크 방식은 신호 주고받기(KKS e12), 광전 센서 쌍·광 데이터 커플러(Pepperl+Fuchs BB10·DAD15, e24), WiFi/RF(Tuling e7), RFID 태그 카드로 정지 지점 지정(Xinje e29), 양방향 롤러 도킹(e5). 스테이션 가격은 1688 롤러 컨베이어 본체 게시가(무동력 ¥220/m~, 동력 ¥120/m~, e8)뿐. 기존 C4:e3(Interroll IR 모듈), C4:e12(IKI), C4:e13(OMRON 자기 테이프 정지 ±10mm)와 함께 볼 것",
+  "열리지 않은 곳: DirectIndustry(403, 한화로보틱스·한화기계·Henan Remarkable 롤러 AGV 페이지), MISUMI·모노타로(403, 모노타로는 사이트 내부 검색 1회 시도), 빅카메라(503), Tradewheel(403, 검색 요약상 롤러 AGV FOB US$15,000~100,000·MOQ 1세트·45~60일), MMH(403), BVS(403, 中华医院管理杂志 2018 AGV 의료 물류 설계 논문), RS코리아(403). 코머신 제품 페이지는 본문 미렌더링. 메이덴샤·파나소닉 PDF는 글꼴 문제로 본문 추출 불가",
+  "더 훑을 만한 출처: 1688·Made-in-China의 '滚筒对接AGV' 개별 상품(중국어 사이트 직접), 일본 IPROS 'コンベヤ搭載AGV' 카테고리(제조사 다수), 한국 로보월드·KOREA MAT 참가사 중 롤러형 AGV 출품사, 중국 병원 PIVAS(静配中心)·箱式物流 시스템 공급사 자료, 中华医院管理杂志 2018 AGV 의료 물류 설계 논문 전문",
+  "검색 사용: WebSearch 30회(한국어 13, 중국어 9, 일본어 5, 영어 3). 사이트 내부 검색 페이지 WebFetch 1회(모노타로, 403)"
+ ],
+ "tech_cards_merged_into_H1": [
+  {
+   "item": "TE-B01",
+   "기능": "AMR 상부에 얹은 롤러·벨트 컨베이어로 고정 컨베이어·작업대·다른 AMR과 화물(토트·박스·팔레트)을 자동으로 주고받음(C4:e1, C4:e2, C4:e4, C4:e7). 병원 CSSD에서는 이동 로봇이 멸균 바스켓·컨테이너·랙·카트를 운반하고 적재·하역(F3:e37). 유도식 AGV(자기 테이프·QR·광학 라인·레이저) 위에 동력 롤러·벨트·동기 벨트·체인 컨베이어를 얹은 컨베이어 탑 AGV(滚筒AGV·コンベヤ搭載AGV)도 같은 기능으로 고정 컨베이어·생산 라인과 자동 이재(e7, e12, e29, e30)",
+   "작동 원리": "AMR이 스테이션 앞에 정렬·정지한 뒤 상부 롤러/벨트를 구동해 화물을 밀어내거나 받아들임. 전·후방 화물 센서와 후방 스토퍼가 화물 위치를 감지·정지시키고(C4:e1, C4:e4), 위치 센서가 정위치를 확인한 뒤 이송(C4:e5, C4:e6). 일부는 전동 승강으로 스테이션 높이를 맞춤(ROEQ TR1000 Auto 스트로크 240mm, C4:e5; Dimalog 전동 높이 조절 옵션, C4:e1). [유도식 AGV] 자기 테이프 위 RFID 태그 카드·랜드마크로 정지·분기 지점을 지정하고(e29, e5), 정지 후 고정 컨베이어와 신호로 주고받아 롤러를 구동(KKS, e12). 고정 측 신호는 광전 센서 쌍(BB10, 주파수 2개)·광 데이터 커플러(DAD15)로 전달 가능(e24). 리프터 옵션으로 높이가 다른 컨베이어와 이재(e12). 바닥 비닐 라인을 카메라로 따라가는 롤러 AGV도 있음(FlexQube, e2)",
+   "대표 제품·공급사": "ROEQ(덴마크) TR125·TR500·TR1000 Auto·TR600/TR700(MiR·OMRON MD용, C4:e4, C4:e5, C4:e7), Dimalog LD-60/90·LD-250용 롤러·벨트 탑(OMRON 판매, C4:e1), Interroll LCP AMR Top Module(OMRON LD60/90/250·MiR250, C4:e2), Black Controls Conveyor Top Module(MiR600/1350, C4:e6), SEER AMB-300 기반 롤러 AMR(중국, C4:e10), MSI AMR-AI-Roller(대만, C4:e11), 베어로보틱스 카티 100 컨베이어형(C4:e8), 로봇뱅크 컨베이어 로봇(일본, C4:e9). 병원 CSSD용 Getinge Automatiq Envoy BC·SR-WC(F3:e37). KUKA 제품의 컨베이어 탑 사양은 확인 못함. [유도식 컨베이어 AGV, 7차] 중국: Tuling Robotics TL-SMT-1255SX-002(e7), 장쑤산 양방향 롤러 도킹형(공급사명 미표기, e5), Hunan Cizon Roller·Low Roller·Multiple Roller AGV·Dalian Jialin Backpack Roller AGV(e3), Xinje 자기 스트라이프 차동형+롤러 이송(e29) / 일본: 東京機械製作所/KKS 컨베이어 탑재 AGV(e12), 샤프 카고차·컨베이어 2WAY AGV(e30), 메이덴샤 RocoMo-V 롤러 AGV(검색 요약, e33), 헤즈 오더메이드 컨베이어 탑재 AGV(소프트뱅크 취급, e34) / 한국: 이노텍 롤러형 AGV 나르미 V160·V360-DS2(e9, e10), 오토라트 컨베이어용 AGV(e19) / 기타: FlexQube Roller AGV(스웨덴, 카메라 라인, e2). SLAM형 롤러 차량 Wellwit WR1000DS(e6)",
+   "용량·처리량": "소형: Interroll 롤러형 최대 25kg·벨트형 50kg(C4:e2), Dimalog LD-60/90 최대 70kg(C4:e1), 카티 100 적재부당 15kg(C4:e8), 로봇뱅크 100kg(C4:e9), TR125 125kg(C4:e4). 대형: SEER 300kg(C4:e10), OMRON MD+TR600/700 675kg(C4:e7), Black Controls 1100kg(C4:e6), TR1000 Auto 250~1000kg(같은 페이지 안에서 수치 상이, C4:e5). 컨베이어 속도 Interroll 0.11~0.30m/s(C4:e2). Getinge Envoy 하중 수치 미기재(F3:e37). [유도식] Tuling 100kg·주행 0~40m/min·정지 ±10mm(e7), 장쑤산 롤러 도킹형 100kg·10~45m/min(e5), 이노텍 V160 200kg·최대 70m/min, V360-DS2 100kg(e9, e10), Xinje 0~1000kg·0~60m/min·±10mm(e29), FlexQube 1000kg(e2), KKS 사례 기종 1000kg(e12), 오토라트 정지 정확도 ±15mm 이내(e19), Wellwit 1000 또는 1500kg·±10mm(e6)",
+   "크기·설치 조건": "컨베이어 면 높이: Dimalog 450~1000mm(C4:e1), TR125 600~750mm(C4:e4), TR1000 Auto 545~785mm(C4:e5), SEER 680±2mm(C4:e10), Interroll 고정 측 다리 640~800mm(C4:e2). Interroll 운전 +5~+40°C·IP22, 경사 0°(C4:e2). [유도식] Tuling 1075×550×1255mm·도킹 높이 300 또는 1000mm(e7), 이노텍 V160 L1280·W550·H330(e9), Wellwit 도킹 높이 550mm(e6). 유도식은 바닥 자기 테이프·RFID 카드·QR 부설이 필요(e5, e29)",
+   "다룰 수 있는 품목": "Interroll: VDA 박스·비닐백, 최소 80×80×20mm~최대 600×400×600mm(S)/800×600×600mm(M)(C4:e2). SEER 대상물 900×(650±5)mm(C4:e10). Dimalog는 롤러 피치를 운반물에 맞춤(C4:e1). Getinge Envoy: 멸균 바스켓·컨테이너, 선반 랙·세척 카트(F3:e37). [유도식] SMT 자재(Tuling 2단 동기 벨트형, e7), 완성품·부품(사쿠라크레파스, e30), 와이어·보빈(KKS 사례, e12), 수지 팔레트(메이덴샤, 검색 요약, e33)",
+   "적용 사례": "[제조·물류] 기존 2차 자료의 공급사 제품(C4:e1~e12), 대기업 S사 오토라트 컨베이어용 등 AGV 5대(2019-01~, e19), 사쿠라크레파스 가고시마 공장 컨베이어 탑재 AGV(2022-10~, e30), Japan Fine Steel KKS 컨베이어 AGV(2025-10 발표, e12), 메이덴샤 수지 성형 공장 롤러 AGV 1대(검색 요약, e33) / [전자 제조] Tuling SMT 라인 자동 도킹(제품 소개, e7) / [서비스] 베어로보틱스 카티 100 컨베이어형(C4:e8) / [병원 CSSD] Getinge Automatiq Envoy가 Loader·Depot와 짝을 이뤄 바스켓·컨테이너·랙·카트를 운반·적재·하역(회사 제품 소개, 설치 병원명 없음, F3:e37) / [병원] 국내 병원 컨베이어 탑 AMR 사례는 미발견. 국내 병원 운반 로봇은 사람이 싣고 내리며 상하차 안전 문제가 지적됨(F3:e38). 7차 검색에서도 한국·일본·중국 병원의 롤러 탑 AGV 사례는 미발견(병원 AGV는 리프트·카트형만 확인, H2 not_found)",
+   "연동 방식": "Interroll: 고정 LCP 측 IR 모듈이 무선 핸드셰이크, IR 모듈 디지털 I/O 4입력·4출력으로 LCP 컨트롤러와 연결(C4:e3, C4:e2). ROEQ: GuardCom(와이파이 비의존 무선·센서 기반 통신, C4:e5, C4:e7). Black Controls: AMR GPIO+WISE I/O 네트워크 I/O(C4:e6). Dimalog: LD user IO, 옵션 PLC/remote IO(C4:e1). MSI: Modbus 옵션(C4:e11). SEER: MES/WMS 연동 인터페이스(C4:e10). IKI 토퍼: EtherNet/IP·EtherCAT·TCP/IP, 기본 이송 확인은 discrete I/O 핸드셰이크(C4:e12). [7차] KKS: 기존 고정 컨베이어와 신호 주고받기, 시트 셔터·엘리베이터 연동(e12). Tuling: WiFi 또는 RF(e7). Pepperl+Fuchs: BB10 광전 센서 2개(전송 주파수 2개)로 도킹 신호, DAD15 광 데이터 커플러로 이송 중 차량 위치 확인(e24). Xinje: 경로 위 RFID 태그 카드로 정지·분기 트리거(e29). 장쑤산 상품: 양방향 롤러 도킹(e5). 샤프: AOS 중앙 제어로 수직 반송기·컨베이어 연동(e30)",
+   "안전·인증": "Dimalog CE 마킹(C4:e1), Interroll 유럽 표준 충족 설계·롤러형 ESD 인증 없음(C4:e2), ROEQ 손가락 보호 가드·위치 센서(C4:e5), Black Controls 정렬 불량 시 정지 안전 센서·브레이크 롤러(C4:e6). Pepperl+Fuchs DAD15 차량 위치 안전 확인 PL d, safePGV SIL 3/PL e(e24)",
+   "위생": "",
+   "유지보수": "Dimalog 보증 12개월(C4:e1). 유도식은 바닥 자기 테이프 마모·오염·박리 점검이 필요하다는 자료(e32, TE-A07)와 유사 테이프의 보자력 불안정 주의(e13, TE-A07)가 있음",
+   "가격": "공개 가격 없음. ROEQ TR125는 딜러 문의(C4:e4). [7차, B2B 게시가(협상 전)] 장쑤산 양방향 롤러 도킹형 100kg FOB 참고가 US$2,500(1세트)·US$2,200(5세트 이상), MOQ 1세트(e5), Tuling TL-SMT US$4,000~70,000(맞춤, e7), Hunan Cizon Roller AGV $25,000·Low Roller $30,000·Multiple Roller $20,000, Dalian Jialin Backpack Roller $25,000(e3). FlexQube·KKS·Wellwit·헤즈(소프트뱅크)는 견적형(e2, e12, e6, e34). 고정 측 롤러 컨베이어 1688 게시가 무동력 ¥220/m~, 동력 ¥120/m~(e8). 참고(AGV 일반): AGC 약 $40,000(FlexQube, e1), 단위 적재형 AGV $25,000~50,000·물리 인프라 $5,000~20,000(Chalmers/Novus, e22)",
+   "리드타임": "",
+   "알려진 문제": "롤러 탑 AMR이 컨베이어 도킹 중 느려지고 떨리는 현상(보호 감지 개입, 위치 추정 흔들림, 정렬 불량 등, C4:e19). 제조사·리셀러 페이지 수치가 서로 또는 같은 페이지 안에서 어긋남(C4:e5, C4:e11; Wellwit 1500/1000kg, e6; B2B 목록 비정상 게시가, e3). 국내 병원 운반 로봇 상하차 과정의 안전사고 가능성 지적(F3:e38). 유도식은 자기 트랙 마모·오염·박리로 정렬 이탈·비상 정지·생산 중단(e32), 배치 변경 때 경로 재부설 비용(e22)",
+   "evidence_refs": [
+    "C4:e1",
+    "C4:e2",
+    "C4:e3",
+    "C4:e4",
+    "C4:e5",
+    "C4:e6",
+    "C4:e7",
+    "C4:e8",
+    "C4:e9",
+    "C4:e10",
+    "C4:e11",
+    "C4:e12",
+    "C4:e19",
+    "F3:e37",
+    "F3:e38",
+    "e2",
+    "e3",
+    "e5",
+    "e6",
+    "e7",
+    "e8",
+    "e9",
+    "e10",
+    "e12",
+    "e13",
+    "e19",
+    "e22",
+    "e24",
+    "e29",
+    "e30",
+    "e32",
+    "e33",
+    "e34"
+   ]
+  }
+ ],
+ "tech_cards": []
+}

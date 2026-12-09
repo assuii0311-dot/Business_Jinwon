@@ -522,6 +522,32 @@
      "field": "병원 밖",
      "is_unit": true,
      "note": "'월 100만 원 수준', 계약 기간·포함 범위·최소 대수는 기사에 없음"
+    },
+    {
+     "label": "Pudu T300 판매가(미국 리셀러)",
+     "low": 20990,
+     "high": 21000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-2582",
+     "field": "공통",
+     "is_unit": true,
+     "note": "리셀러 게시가, 같은 페이지 두 값, 상부 리프트·컨베이어 별도"
+    },
+    {
+     "label": "Pudu T300 RaaS",
+     "low": 589,
+     "high": 589,
+     "currency": "USD",
+     "basis": "월 렌탈·구독",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-2582",
+     "field": "공통",
+     "is_unit": true,
+     "note": "'~부터', 리셀러 게시"
     }
    ],
    "cost_note": "구매 외 로봇당 월 RaaS 요금이 있고 MiR250은 상부 모듈이 별도다(EV-0003, EV-1522)",
@@ -538,6 +564,10 @@
     {
      "text": "ARR 약 $180M",
      "why": "회사 매출 추정이라 가격 아님(EV-1522)"
+    },
+    {
+     "text": "카차카 '100만 엔 이하'",
+     "why": "상한만 있고 정확한 가격 미게시(EV-2577)"
     }
    ]
   },
@@ -792,6 +822,97 @@
      "field": "병원",
      "is_unit": false,
      "note": "센서 부품 가격대(차량 전체 아님), 납기는 수량별 상담"
+    },
+    {
+     "label": "자기 유도 AGV 게시가(50~300kg 등)",
+     "low": 620,
+     "high": 20000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-2609",
+     "field": "공통",
+     "is_unit": true,
+     "note": "B2B 목록 게시가(협상 전), 50kg $620·$1,110, 300kg $2,400, 잠입형 $6,500, 창고형 $20,000, MOQ 미표시"
+    },
+    {
+     "label": "QR 내비게이션 AGV 게시가",
+     "low": 14400,
+     "high": 15000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-2640",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "게시가(협상 전), 1~29대 $15,000·30대 이상 $14,400, 같은 페이지 적재 수치 엇갈림"
+    },
+    {
+     "label": "SAFELOG S3 기본형",
+     "low": 20000,
+     "high": 20000,
+     "currency": "EUR",
+     "basis": "구매",
+     "per": "대",
+     "year": 2024,
+     "src": "EV-2622",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "'~부터', 옵션 별도"
+    },
+    {
+     "label": "단위 적재형 AGV 차량가(시장 분석 인용)",
+     "low": 25000,
+     "high": 50000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-2627",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "석사논문이 인용한 공급사 시장 분석"
+    },
+    {
+     "label": "AGV 물리 인프라(테이프·반사판·마커)",
+     "low": 5000,
+     "high": 20000,
+     "currency": "USD",
+     "basis": "설치·공사",
+     "per": "식",
+     "year": 2026,
+     "src": "EV-2627",
+     "field": "병원 밖",
+     "is_unit": false,
+     "note": "석사논문이 인용한 공급사 시장 분석"
+    },
+    {
+     "label": "AGV 자기 테이프 50mm 롤(50m)",
+     "low": 375,
+     "high": 375,
+     "currency": "USD",
+     "basis": "소모품·부품",
+     "per": "롤",
+     "year": 2026,
+     "src": "EV-2619",
+     "field": "공통",
+     "is_unit": false,
+     "note": "세금 별도"
+    },
+    {
+     "label": "AGV 자기 스트립 50mm",
+     "low": 1.5,
+     "high": 1.5,
+     "currency": "USD",
+     "basis": "소모품·부품",
+     "per": "m",
+     "year": 2026,
+     "src": "EV-2633",
+     "field": "공통",
+     "is_unit": false,
+     "note": "B2B 게시가, m당으로 보임, MOQ 100m"
     }
    ],
    "cost_note": "차량 외 바닥 자기 테이프(m당)·유도 센서 등 경로 부설 비용이 든다(EV-2148, EV-2149)",
@@ -1669,11 +1790,173 @@
   },
   {
    "id": "TE-B01",
-   "unit": "모듈 1개",
-   "points": [],
-   "cost_note": "AMR 1대+상부 모듈에 상대편 고정 컨베이어·스테이션이 따로 필요(EV-0591, EV-0592)",
-   "no_data": "견적형(ROEQ TR125 가격은 딜러 문의)",
-   "dropped": []
+   "unit": "롤러 탑 차량 1대(로봇과 상부 롤러 일체)",
+   "points": [
+    {
+     "label": "Geek+ C200M 롤러 일체형 AMR(200kg)",
+     "low": 38000,
+     "high": 38000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-2566",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "제3자 가격 집계 사이트(MSRP·현재가 같음), 가격 출처 미표기, 충전기·SW 포함 여부 미기재"
+    },
+    {
+     "label": "Wellwit 100kg Roller-Top AMR 게시가",
+     "low": 19500,
+     "high": 19500,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-2567",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "B2B 게시가(협상 전), FOB·EXW, MOQ 1, 페이지 안 이송 방식 서술이 제목과 다름"
+    },
+    {
+     "label": "Zhongjiang 롤러 AMR(QR, 300kg) 게시가",
+     "low": 9000,
+     "high": 10000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-2568",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "B2B 게시가(협상 전), 10~99대 $10,000·100대 이상 $9,000, 10대부터"
+    },
+    {
+     "label": "Wellwit 3t 중량형 Roller-Top AMR 게시가",
+     "low": 41000,
+     "high": 41000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-2569",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "B2B 게시가(협상 전), 3t 중량형, MOQ 1"
+    },
+    {
+     "label": "양방향 롤러 도킹 AGV(100kg, 자기 스트립)",
+     "low": 2200,
+     "high": 2500,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "세트",
+     "year": 2026,
+     "src": "EV-2610",
+     "field": "공통",
+     "is_unit": true,
+     "note": "FOB 참고가(협상 전), 1세트 $2,500·5세트 이상 $2,200, MOQ 1, 공급사명 미표기"
+    },
+    {
+     "label": "Roller AGV 게시가(Hunan Cizon 등)",
+     "low": 20000,
+     "high": 30000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-2608",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "B2B 목록 게시가(협상 전), Roller $25,000·Low Roller $30,000·Multiple Roller $20,000, 적재·MOQ 미표시"
+    },
+    {
+     "label": "Tuling 자동 도킹 컨베이어 AGV(100kg)",
+     "low": 4000,
+     "high": 70000,
+     "currency": "USD",
+     "basis": "구매",
+     "per": "대",
+     "year": 2026,
+     "src": "EV-2612",
+     "field": "병원 밖",
+     "is_unit": true,
+     "note": "비표준 맞춤품 게시가 범위(크기별 확인), 범위가 넓음"
+    },
+    {
+     "label": "Pudu T300용 단층 컨베이어 모듈",
+     "low": 7142.86,
+     "high": 7142.86,
+     "currency": "CAD",
+     "basis": "구매",
+     "per": "모듈",
+     "year": 2026,
+     "src": "EV-2581",
+     "field": "공통",
+     "is_unit": false,
+     "note": "검색 요약(페이지 내려감), 캐나다 판매처라 CAD로 보임, 배송비 별도, 본체 별도"
+    },
+    {
+     "label": "MiR용 컨베이어 모듈 사용자 설계 BOM",
+     "low": 1125.44,
+     "high": 1125.44,
+     "currency": "USD",
+     "basis": "소모품·부품",
+     "per": "모듈",
+     "year": 2026,
+     "src": "EV-2572",
+     "field": "공통",
+     "is_unit": false,
+     "note": "부품 목록 합계, 조립·모터 포함 여부 불명"
+    },
+    {
+     "label": "MiR500 인라인 컨베이어 사용자 설계 BOM",
+     "low": 5669.27,
+     "high": 5669.27,
+     "currency": "USD",
+     "basis": "소모품·부품",
+     "per": "모듈",
+     "year": 2026,
+     "src": "EV-2573",
+     "field": "공통",
+     "is_unit": false,
+     "note": "부품 목록 합계, 모터·제어기 포함"
+    },
+    {
+     "label": "고정 측 롤러 컨베이어(동력)",
+     "low": 50,
+     "high": 200,
+     "currency": "CNY",
+     "basis": "소모품·부품",
+     "per": "m",
+     "year": 2026,
+     "src": "EV-2596",
+     "field": "공통",
+     "is_unit": false,
+     "note": "B2B 게시가(협상 전), 최소 1~2m, AMR 스테이션 전용 품목 아님"
+    },
+    {
+     "label": "고정 측 무동력 롤러 라인",
+     "low": 220,
+     "high": 220,
+     "currency": "CNY",
+     "basis": "소모품·부품",
+     "per": "m",
+     "year": 2026,
+     "src": "EV-2613",
+     "field": "공통",
+     "is_unit": false,
+     "note": "B2B 게시가('부터'), AGV 연동 센서·통신 불포함"
+    }
+   ],
+   "cost_note": "완제품 게시가는 충전기·관제 SW·연동 포함 여부를 밝히지 않고, 상대편 스테이션이 따로 든다(EV-2566, EV-0591)",
+   "no_data": "",
+   "dropped": [
+    {
+     "text": "Hunan Cizon 등 목록의 $675871.58·$318763546",
+     "why": "같은 목록의 비정상 게시가(EV-2608)"
+    }
+   ]
   },
   {
    "id": "TE-B02",
