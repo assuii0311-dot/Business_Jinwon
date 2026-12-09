@@ -1,0 +1,1711 @@
+{
+ "batch": "G04",
+ "scope": [
+  {
+   "gid": "G04-001",
+   "name": "Lithium Storage Co., Ltd.",
+   "verdict": "부품·소재",
+   "what": "지게차 등 산업 차량용 리튬 배터리 팩(24V~96V)·셀·모듈·시스템 제조(출품사 설명)",
+   "segment": "4",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://pm2027.mapyourshow.com/8_0/exhibitor/exhibitor-details.cfm?exhid=122418",
+   "evidence_refs": [],
+   "note": "출품사 설명 근거. 출품사 상세 페이지 열람 시 설명 칸 비어 있음"
+  },
+  {
+   "gid": "G04-002",
+   "name": "Lithium Werks",
+   "verdict": "부품·소재",
+   "what": "산업용 리튬이온 배터리(출품사 설명 'Lithium Ion Batteries', 검색 결과 제목 lithiumwerks.com 'INDUSTRIAL LITHIUM ION BATTERIES')",
+   "segment": "4",
+   "country": "",
+   "known_as": "",
+   "url": "https://pm2027.mapyourshow.com/8_0/exhibitor/exhibitor-details.cfm?exhid=38281",
+   "evidence_refs": [],
+   "note": "lithiumwerks.com 503으로 원문 미열람"
+  },
+  {
+   "gid": "G04-003",
+   "name": "Logisnext Americas",
+   "verdict": "범위 안",
+   "what": "Cat·Mitsubishi·Jungheinrich·UniCarriers 지게차와 Jungheinrich AGV, Warehouse & Automation, Connected Fleet 판매",
+   "segment": "2",
+   "country": "US",
+   "known_as": "",
+   "url": "https://www.logisnextamericas.com/",
+   "evidence_refs": [
+    "e1"
+   ],
+   "note": "페이지는 Logisnext Co., Ltd.를 UniCarriers 상표 소유자로 표기"
+  },
+  {
+   "gid": "G04-004",
+   "name": "Metalprogetti S.p.A.",
+   "verdict": "범위 안",
+   "what": "유니폼 자동 창고·전산화 탈의실·자동 반납·24시간 수술복 디스펜서 등 의류·물건 자동 보관·배출 시스템(병원 시장 포함)",
+   "segment": "1",
+   "country": "IT",
+   "known_as": "",
+   "url": "https://www.metalprogetti.it/en/markets/hospitals/",
+   "evidence_refs": [
+    "e2",
+    "e3"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G04-005",
+   "name": "Motrec International Inc.",
+   "verdict": "범위 안",
+   "what": "전동 견인차·버든 캐리어 제조, 자율 차량 MX160·MX340 Autonomous Vehicle (AMR)",
+   "segment": "2",
+   "country": "",
+   "known_as": "",
+   "url": "https://www.motrec.com/",
+   "evidence_refs": [
+    "e4"
+   ],
+   "note": "국가는 페이지에 없음"
+  },
+  {
+   "gid": "G04-006",
+   "name": "Mountain Leverage",
+   "verdict": "범위 안",
+   "what": "WMS/ERP와 현장 장치를 잇는 Ascend 오케스트레이션 플랫폼, 음성 피킹, 'Robotic Coexistence (AMR)'",
+   "segment": "4",
+   "country": "US",
+   "known_as": "",
+   "url": "https://www.mountainleverage.com/",
+   "evidence_refs": [
+    "e5"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G04-007",
+   "name": "Movexx International B.V.",
+   "verdict": "범위 안",
+   "what": "스마트 전동 터그 제조, 'All-on Automatic (AGV/AMR)' 시리즈, 병원 사례",
+   "segment": "2",
+   "country": "NL",
+   "known_as": "",
+   "url": "https://www.movexx.com/",
+   "evidence_refs": [
+    "e6"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G04-008",
+   "name": "NORD DRIVESYSTEMS",
+   "verdict": "부품·소재",
+   "what": "기어 유닛·전동기·전자 제어(인버터) 제조(출품사 설명)",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://pm2027.mapyourshow.com/8_0/exhibitor/exhibitor-details.cfm?exhid=15331",
+   "evidence_refs": [],
+   "note": "nord.com 403. 출품사 설명 근거"
+  },
+  {
+   "gid": "G04-009",
+   "name": "NewCold Metal Construction LLC",
+   "verdict": "범위 밖",
+   "what": "자동 고층 창고의 철골 구조·단열 패널 제작·설치·사업관리(검색 요약). 크레인·자동화 장비 공급은 확인 못함",
+   "segment": "불명",
+   "country": "BA",
+   "known_as": "",
+   "url": "https://newcold.com/ncmc",
+   "evidence_refs": [],
+   "note": "newcold.com 403, 검색 결과 요약 근거. 랙·구조물 공사로 판정"
+  },
+  {
+   "gid": "G04-010",
+   "name": "OCS IntelliTrak, Inc.",
+   "verdict": "범위 안",
+   "what": "마찰 구동 오버헤드·바닥 컨베이어, 수직 강하 리프트, 제어 시스템 턴키 제작",
+   "segment": "기타",
+   "country": "US",
+   "known_as": "",
+   "url": "https://www.intellitrak.com/",
+   "evidence_refs": [
+    "e7"
+   ],
+   "note": "자동차 공장형 오버헤드 반송. 로봇 인계 언급 없음"
+  },
+  {
+   "gid": "G04-011",
+   "name": "ONDERLIFT",
+   "verdict": "범위 밖",
+   "what": "가위식 화물 리프트·화물 승강기·인원 승강기·도크 램프·주차 리프트 제조. AGV·AMR·로봇 연동 언급 없음",
+   "segment": "불명",
+   "country": "TR",
+   "known_as": "",
+   "url": "https://www.onderlift.com/",
+   "evidence_refs": [],
+   "note": "Önder Lift(마니사). 화물 승강기는 있으나 자동 연동 확인 못함"
+  },
+  {
+   "gid": "G04-012",
+   "name": "ONO North America",
+   "verdict": "확인 불가",
+   "what": "출품사 설명 'Automated Storage & Retrieval Systems'만 있음",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://pm2027.mapyourshow.com/8_0/exhibitor/exhibitor-details.cfm?exhid=123571",
+   "evidence_refs": [],
+   "note": "onoautomation.com 503, WebSearch 1회 결과 없음"
+  },
+  {
+   "gid": "G04-013",
+   "name": "Optibelt",
+   "verdict": "부품·소재",
+   "what": "V벨트·리브 벨트·타이밍 벨트 등 동력 전달 벨트(출품사 설명)",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://pm2027.mapyourshow.com/8_0/exhibitor/exhibitor-details.cfm?exhid=121828",
+   "evidence_refs": [],
+   "note": "출품사 설명 근거"
+  },
+  {
+   "gid": "G04-014",
+   "name": "PHD Energy Group Corp",
+   "verdict": "부품·소재",
+   "what": "산업·AGV·AMR·로봇용 리튬 배터리 팩·모듈·에너지 저장 설계·제조(출품사 설명)",
+   "segment": "4",
+   "country": "",
+   "known_as": "",
+   "url": "https://pm2027.mapyourshow.com/8_0/exhibitor/exhibitor-details.cfm?exhid=106430",
+   "evidence_refs": [],
+   "note": "WebSearch 1회 결과 없음. 출품사 설명 근거"
+  },
+  {
+   "gid": "G04-015",
+   "name": "Pesmel North America LLC",
+   "verdict": "범위 안",
+   "what": "중공업(철강·제지·타이어)용 자동 고층 코일·롤 창고, 반송 설비, Material Flow WMS",
+   "segment": "기타",
+   "country": "FI",
+   "known_as": "",
+   "url": "https://www.pesmel.com/",
+   "evidence_refs": [
+    "e8"
+   ],
+   "note": "소형 일반 물품이 아닌 코일·롤 대상"
+  },
+  {
+   "gid": "G04-016",
+   "name": "Pickle Robot Co.",
+   "verdict": "범위 안",
+   "what": "트레일러·컨테이너 비팔레트 화물 하역 로봇(도크 도어용, Dill Autonomy Engine)",
+   "segment": "1",
+   "country": "",
+   "known_as": "",
+   "url": "https://picklerobot.com/",
+   "evidence_refs": [
+    "e9"
+   ],
+   "note": "국가는 페이지에 없음"
+  },
+  {
+   "gid": "G04-017",
+   "name": "PosiCharge",
+   "verdict": "범위 밖",
+   "what": "전동 지게차(eMHE)·공항 GSE용 고속·기회 충전기와 원격 관리(Posilink 등). AGV·AMR 충전 언급 없음. Ampure의 제품 라인",
+   "segment": "4",
+   "country": "",
+   "known_as": "",
+   "url": "https://www.posicharge.com/",
+   "evidence_refs": [],
+   "note": "사람이 모는 지게차용 충전기로 판정. AGV 대응 여부 미확인"
+  },
+  {
+   "gid": "G04-018",
+   "name": "Powercast Corporation",
+   "verdict": "부품·소재",
+   "what": "센서용 무선 전력(RF·자기공명·유도) 모듈, EDGE 허브·노드, 센서 태그. AMR 충전 언급 없음",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://www.powercastco.com/",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G04-019",
+   "name": "Powerfleet",
+   "verdict": "범위 밖",
+   "what": "지게차·현장 차량 텔레매틱스(On-Site IoT), AI 비디오 안전 분석. AGV·자동화 장비 언급 없음",
+   "segment": "불명",
+   "country": "US",
+   "known_as": "",
+   "url": "https://www.powerfleet.com/",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G04-020",
+   "name": "Powerhouse Controls",
+   "verdict": "범위 안",
+   "what": "드라이브·자동화 통합사. NEXIA 오케스트레이션 플랫폼이 여러 제조사 AMR/AGV와 수동 지게차를 배차하고 문·리프트·컨베이어·PLC를 조정",
+   "segment": "4",
+   "country": "CA",
+   "known_as": "",
+   "url": "https://www.powerhouse.ca/nexia/",
+   "evidence_refs": [
+    "e10",
+    "e11"
+   ],
+   "note": "국가는 IntegratorGuide 목록(캐나다 온타리오) 기준"
+  },
+  {
+   "gid": "G04-021",
+   "name": "Quick Cable Corporation",
+   "verdict": "부품·소재",
+   "what": "커넥터·케이블·배터리 액세서리(충전기 분류도 있으나 모델 없음)",
+   "segment": "4",
+   "country": "US",
+   "known_as": "",
+   "url": "https://www.quickcable.com/",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G04-022",
+   "name": "RRC power solutions Inc.",
+   "verdict": "부품·소재",
+   "what": "리튬이온 배터리 팩(POWERBLOQ 1100은 AMR·AGV용), 팩 충전기·전원",
+   "segment": "4",
+   "country": "DE",
+   "known_as": "",
+   "url": "https://www.rrc-ps.com/",
+   "evidence_refs": [],
+   "note": "로봇에 들어가는 배터리 팩 위주"
+  },
+  {
+   "gid": "G04-023",
+   "name": "Regal Rexnord",
+   "verdict": "부품·소재",
+   "what": "컨베이어 체인·모듈 플라스틱 벨트(System Plast)·드럼 모터·베어링·기어 등 반송 설비 구성품(검색 요약). AMR 제품은 확인 못함",
+   "segment": "불명",
+   "country": "US",
+   "known_as": "",
+   "url": "https://og.mhi.org/media/news/49959",
+   "evidence_refs": [],
+   "note": "regalrexnord.com 403, 검색 결과 요약 근거"
+  },
+  {
+   "gid": "G04-024",
+   "name": "Retina Robotics",
+   "verdict": "범위 밖",
+   "what": "기존 지게차·MHE에 다는 재고 추적 비전 장치 WAM. 이동·인계 장치 아님",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://www.retinarobotics.com/",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G04-025",
+   "name": "Rocrich AGV Solutions",
+   "verdict": "범위 안",
+   "what": "Rocla·Jungheinrich 기반 AGV(클램프·컨베이어 데크·리치·스태커·견인·VNA) 북미 판매·적용",
+   "segment": "2",
+   "country": "US",
+   "known_as": "",
+   "url": "https://www.rocrich.com/",
+   "evidence_refs": [
+    "e12"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G04-026",
+   "name": "Rose Batteries",
+   "verdict": "부품·소재",
+   "what": "의료·로봇·산업 OEM용 맞춤 배터리 팩 설계·제조",
+   "segment": "4",
+   "country": "",
+   "known_as": "",
+   "url": "https://rosebatteries.com/",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G04-027",
+   "name": "SK International",
+   "verdict": "범위 안",
+   "what": "SK Robotics(SK International 자동화 부문) AMR 3개 시리즈, 엔지니어링·기계 설계(검색 요약)",
+   "segment": "2",
+   "country": "US",
+   "known_as": "",
+   "url": "https://www.mbtmag.com/operations/product/22954413/sk-international-sk-international-reveals-robotics-company",
+   "evidence_refs": [
+    "e13"
+   ],
+   "note": "원문 403·봇 확인으로 미열람. 수직 보관 장치 미확인. skintl.com은 매물 도메인"
+  },
+  {
+   "gid": "G04-028",
+   "name": "SKILD AI",
+   "verdict": "범위 안",
+   "what": "로봇 파운데이션 모델, 모바일 매니퓰레이션 플랫폼(집기·건네기·주행 API)",
+   "segment": "기타",
+   "country": "",
+   "known_as": "",
+   "url": "https://www.skild.ai/",
+   "evidence_refs": [
+    "e14"
+   ],
+   "note": "자체 하드웨어 여부 미확인. 소프트웨어로 모바일 매니퓰레이터를 운용하는 것으로 범위 안에 둠"
+  },
+  {
+   "gid": "G04-029",
+   "name": "ST Charger",
+   "verdict": "확인 불가",
+   "what": "출품사 설명: 창고용 산업 충전기(온보드·오프보드). 회사 자체를 출처로 찾지 못함",
+   "segment": "4",
+   "country": "",
+   "known_as": "",
+   "url": "https://pm2027.mapyourshow.com/8_0/exhibitor/exhibitor-details.cfm?exhid=122136",
+   "evidence_refs": [],
+   "note": "WebSearch 2회 결과 없음. AGV 대응 여부 모름"
+  },
+  {
+   "gid": "G04-030",
+   "name": "Sitma USA, Inc.",
+   "verdict": "범위 밖",
+   "what": "인쇄 후가공·포장 장비(Sitma Fast Pack Plus 등 이커머스 자동 포장), 고속 분류. AMR 언급 없음",
+   "segment": "기타",
+   "country": "IT",
+   "known_as": "",
+   "url": "https://tecnau.com/",
+   "evidence_refs": [],
+   "note": "sitma.com이 tecnau.com으로 넘어감"
+  },
+  {
+   "gid": "G04-031",
+   "name": "Smart IS International",
+   "verdict": "범위 밖",
+   "what": "Blue Yonder WMS 컨설팅·구현·관리 서비스. AGV·AMR 언급 없음",
+   "segment": "불명",
+   "country": "US",
+   "known_as": "",
+   "url": "https://www.smart-is.com/",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G04-032",
+   "name": "Smart Loop (Zhiqian) Intelligent Engineering Co. Ltd.",
+   "verdict": "범위 안",
+   "what": "다층 토트 로봇·협폭 측면 적재 AGV·리프트업 AGV·IBOX, MES·WMS·RCS",
+   "segment": "2",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.cemat-russia.ru/en/exhibition/catalogue/company/28111/",
+   "evidence_refs": [
+    "e15"
+   ],
+   "note": "S0-01 CeMAT SEA 메모에 'Smart-Loop 기존 항목'이라 적혀 있으나 known_players.tsv에서 찾지 못함"
+  },
+  {
+   "gid": "G04-033",
+   "name": "Stellana US",
+   "verdict": "부품·소재",
+   "what": "폴리우레탄·고무 휠·타이어(HEXPOL 그룹)",
+   "segment": "불명",
+   "country": "SE",
+   "known_as": "",
+   "url": "https://www.stellana.com/",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G04-034",
+   "name": "Stryten Energy",
+   "verdict": "부품·소재",
+   "what": "지게차용 납·리튬이온 배터리, M-Series X-7 충전기, inCOMMAND 배터리 데이터. AGV·AMR 언급 없음",
+   "segment": "4",
+   "country": "US",
+   "known_as": "",
+   "url": "https://www.stryten.com/",
+   "evidence_refs": [],
+   "note": "충전기는 지게차용으로 확인"
+  },
+  {
+   "gid": "G04-035",
+   "name": "Sunlight Batteries USA",
+   "verdict": "부품·소재",
+   "what": "납축·리튬이온 배터리와 충전기·액세서리(출품사 설명)",
+   "segment": "4",
+   "country": "",
+   "known_as": "",
+   "url": "https://pm2027.mapyourshow.com/8_0/exhibitor/exhibitor-details.cfm?exhid=92984",
+   "evidence_refs": [],
+   "note": "sunlightbatteries.com 503. AGV 대응 여부 모름"
+  },
+  {
+   "gid": "G04-036",
+   "name": "Synergy Logistics",
+   "verdict": "범위 안",
+   "what": "SnapFulfil WMS와 AMR·컨베이어·ASRS를 잇는 SnapControl 오케스트레이션, SnapCart AMR",
+   "segment": "4",
+   "country": "",
+   "known_as": "",
+   "url": "https://www.roboticstomorrow.com/news/2023/03/27/synergy-launches-future-of-warehouse-automation-connectivity/20317",
+   "evidence_refs": [
+    "e16"
+   ],
+   "note": "synergylogistics.com DNS 오류"
+  },
+  {
+   "gid": "G04-037",
+   "name": "Synex Robotics Inc.",
+   "verdict": "확인 불가",
+   "what": "출품사 설명 'AGV, AMR'만 있음",
+   "segment": "2",
+   "country": "",
+   "known_as": "",
+   "url": "https://pm2027.mapyourshow.com/8_0/exhibitor/exhibitor-details.cfm?exhid=118014",
+   "evidence_refs": [],
+   "note": "synexrobotics.com은 매물 도메인, WebSearch 1회 결과 없음"
+  },
+  {
+   "gid": "G04-038",
+   "name": "THB Bearings Co., Ltd.",
+   "verdict": "부품·소재",
+   "what": "베어링 제품(출품사 설명)",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://pm2027.mapyourshow.com/8_0/exhibitor/exhibitor-details.cfm?exhid=120075",
+   "evidence_refs": [],
+   "note": "출품사 설명 근거"
+  },
+  {
+   "gid": "G04-039",
+   "name": "TLD Robotics",
+   "verdict": "이미 있음(다른 이름)",
+   "what": "TLD·EasyMile 합작 자율 견인차 EZTow(최대 20톤)",
+   "segment": "2",
+   "country": "FR",
+   "known_as": "EasyMile",
+   "url": "https://www.tld-group.com/technologies/eztow/",
+   "evidence_refs": [
+    "e25"
+   ],
+   "note": "검색 요약: ALVEST가 EasyMile을 인수해 TractEasy와 합쳐 TLD Robotics 구성"
+  },
+  {
+   "gid": "G04-040",
+   "name": "TXR ROBOTICS",
+   "verdict": "이미 있음(다른 이름)",
+   "what": "휠 소터·컨베이어·통합 반송 솔루션(출품사 설명, 한국)",
+   "segment": "불명",
+   "country": "KR",
+   "known_as": "주식회사 티엑스알로보틱스",
+   "url": "https://pm2027.mapyourshow.com/8_0/exhibitor/exhibitor-details.cfm?exhid=120421",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G04-041",
+   "name": "Tecate Group",
+   "verdict": "부품·소재",
+   "what": "울트라커패시터·리튬이온 커패시터·모듈·와이어 하네스",
+   "segment": "4",
+   "country": "US",
+   "known_as": "",
+   "url": "https://www.tecategroup.com/",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G04-042",
+   "name": "Temesist Endüstriyel Depo Ve Raf Sist. San. Dis Tic. A.S.,",
+   "verdict": "범위 밖",
+   "what": "창고 랙 시스템(출품사 설명)",
+   "segment": "불명",
+   "country": "TR",
+   "known_as": "",
+   "url": "https://pm2027.mapyourshow.com/8_0/exhibitor/exhibitor-details.cfm?exhid=86397",
+   "evidence_refs": [],
+   "note": "출품사 설명 근거"
+  },
+  {
+   "gid": "G04-043",
+   "name": "The Raymond Corporation",
+   "verdict": "범위 안",
+   "what": "지게차와 함께 AGV·AS/RS·컨베이어·캐러셀·Raymond Courier 자동 지게차, 리튬이온 배터리",
+   "segment": "2",
+   "country": "US",
+   "known_as": "",
+   "url": "https://www.raymondcorp.com/",
+   "evidence_refs": [
+    "e17"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G04-044",
+   "name": "TiMOTION USA, Inc.",
+   "verdict": "부품·소재",
+   "what": "리니어 액추에이터·리프팅 컬럼·제어 박스",
+   "segment": "불명",
+   "country": "TW",
+   "known_as": "",
+   "url": "https://www.timotion.com/",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G04-045",
+   "name": "Titans Intelligent Power American Inc.",
+   "verdict": "범위 안",
+   "what": "AGV 일체형 충전기·AGV/AMR 충전 접점·무선 충전기·LiFePO4 배터리·지게차 충전기",
+   "segment": "4",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://www.gdtitanspower.com/",
+   "evidence_refs": [
+    "e18"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G04-046",
+   "name": "Top Industries Inc",
+   "verdict": "범위 밖",
+   "what": "팔레트 교체기·인버터(출품사 설명). 검색에서는 미국 플로리다 유통사와 이탈리아 Toppy가 섞여 나옴",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://pm2027.mapyourshow.com/8_0/exhibitor/exhibitor-details.cfm?exhid=115706",
+   "evidence_refs": [],
+   "note": "회사 정체를 출처로 확정 못함. 출품사 설명 기준 판정"
+  },
+  {
+   "gid": "G04-047",
+   "name": "Trelleborg Tires",
+   "verdict": "부품·소재",
+   "what": "운반 장비용 타이어 제조·타이어/휠 장착 서비스(출품사 설명)",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://pm2027.mapyourshow.com/8_0/exhibitor/exhibitor-details.cfm?exhid=17010",
+   "evidence_refs": [],
+   "note": "trelleborg 페이지 404. 출품사 설명 근거"
+  },
+  {
+   "gid": "G04-048",
+   "name": "Trew",
+   "verdict": "범위 안",
+   "what": "컨베이어·분류기 제조·통합, OPEX·Geek+·Brightpick 등 로봇 협력(검색 요약)",
+   "segment": "기타",
+   "country": "US",
+   "known_as": "",
+   "url": "https://www.mmh.com/article/trew_showcases_high_throughput_modular_sortation_trewsort_line_sorter",
+   "evidence_refs": [
+    "e19"
+   ],
+   "note": "trew.com은 다른 사이트로 넘어감"
+  },
+  {
+   "gid": "G04-049",
+   "name": "TruTech Servo Motors & Systems",
+   "verdict": "부품·소재",
+   "what": "브러시리스 DC 서보 모터(자율 차량용 모터 언급)",
+   "segment": "불명",
+   "country": "US",
+   "known_as": "",
+   "url": "https://www.trutechmotors.com/",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G04-050",
+   "name": "U.S. Battery Mfg. Co.",
+   "verdict": "부품·소재",
+   "what": "딥사이클 배터리(납축·AGM·리튬), 고소작업대·바닥 청소기 등. 로봇·AGV 언급 없음",
+   "segment": "4",
+   "country": "US",
+   "known_as": "",
+   "url": "https://usbattery.com/",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G04-051",
+   "name": "US POWER SOLUTION INDUSTRIES INC",
+   "verdict": "확인 불가",
+   "what": "출품사 설명: 궤도 차량, 리튬인산철 배터리, AC/DC 모터·액추에이터",
+   "segment": "불명",
+   "country": "",
+   "known_as": "",
+   "url": "https://pm2027.mapyourshow.com/8_0/exhibitor/exhibitor-details.cfm?exhid=122276",
+   "evidence_refs": [],
+   "note": "WebSearch 1회 결과 없음"
+  },
+  {
+   "gid": "G04-052",
+   "name": "Ulti Robotics",
+   "verdict": "확인 불가",
+   "what": "출품사 설명: AMR, 로봇 피킹 암, 비전 풀필먼트",
+   "segment": "2",
+   "country": "",
+   "known_as": "",
+   "url": "https://pm2027.mapyourshow.com/8_0/exhibitor/exhibitor-details.cfm?exhid=123091",
+   "evidence_refs": [],
+   "note": "ultirobotics.com 503, WebSearch 2회 결과 없음(Ultra Robotics와 다른 회사로 보임)"
+  },
+  {
+   "gid": "G04-053",
+   "name": "Unbox Robotics",
+   "verdict": "범위 안",
+   "what": "로봇 무리 기반 수직 소포 분류 시스템 UnboxSort",
+   "segment": "2",
+   "country": "IN",
+   "known_as": "",
+   "url": "https://unboxrobotics.com/",
+   "evidence_refs": [
+    "e20"
+   ],
+   "note": ""
+  },
+  {
+   "gid": "G04-054",
+   "name": "Valley Craft",
+   "verdict": "범위 밖",
+   "what": "카트·드럼 핸들링·잠금 캐비닛·작업대·선반(수동). VLM·자동 보관 없음",
+   "segment": "불명",
+   "country": "US",
+   "known_as": "",
+   "url": "https://www.valleycraft.com/",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G04-055",
+   "name": "WEIHAI TL POWER CO., LTD",
+   "verdict": "확인 불가",
+   "what": "출품사 설명: 운반 장비용 배터리 충전기",
+   "segment": "4",
+   "country": "",
+   "known_as": "",
+   "url": "https://pm2027.mapyourshow.com/8_0/exhibitor/exhibitor-details.cfm?exhid=106423",
+   "evidence_refs": [],
+   "note": "WebSearch 1회, 관련 페이지(mevolt.joonweb.com) 503. AGV 대응 여부 모름"
+  },
+  {
+   "gid": "G04-056",
+   "name": "WireCrafters, LLC",
+   "verdict": "범위 밖",
+   "what": "철망 칸막이·케이지·기계 가드·수동 락커",
+   "segment": "불명",
+   "country": "US",
+   "known_as": "",
+   "url": "https://www.wirecrafters.com/",
+   "evidence_refs": [],
+   "note": ""
+  },
+  {
+   "gid": "G04-057",
+   "name": "Witron Integrated Logistics",
+   "verdict": "범위 안",
+   "what": "AS/RS·OPM 자동 케이스 피킹·AIO·컨베이어·제어·소프트웨어 설계·구축",
+   "segment": "기타",
+   "country": "DE",
+   "known_as": "",
+   "url": "https://www.mhi.org/members/14010",
+   "evidence_refs": [
+    "e21"
+   ],
+   "note": "witron.de 403. 국가는 본사(독일) 대신 회원 페이지의 미국 법인 주소가 있음"
+  },
+  {
+   "gid": "G04-058",
+   "name": "ZC Rubber",
+   "verdict": "부품·소재",
+   "what": "타이어(Westlake 브랜드) 제조(출품사 설명)",
+   "segment": "불명",
+   "country": "CN",
+   "known_as": "",
+   "url": "https://pm2027.mapyourshow.com/8_0/exhibitor/exhibitor-details.cfm?exhid=117572",
+   "evidence_refs": [],
+   "note": "출품사 설명 근거"
+  },
+  {
+   "gid": "G04-059",
+   "name": "ZOWELL MATERIAL HANDLING EQUIPMENT NORTH AMERICA LLC",
+   "verdict": "범위 안",
+   "what": "협폭 통로 지게차, AGV 운용 VNA 모델 VDA116S(검색 요약)",
+   "segment": "2",
+   "country": "",
+   "known_as": "",
+   "url": "https://www.directindustry.com/prod/zowell/product-4597707-2653669.html",
+   "evidence_refs": [
+    "e22"
+   ],
+   "note": "zowell.com은 매물 도메인, DirectIndustry 403. 'AGV' 표기는 검색 요약에서만 확인"
+  },
+  {
+   "gid": "G04-060",
+   "name": "Zion Solutions Group",
+   "verdict": "범위 안",
+   "what": "창고 로봇·자동 반송 시스템 통합(Locus·Geekplus·Addverb·Agility 협력)",
+   "segment": "기타",
+   "country": "US",
+   "known_as": "",
+   "url": "https://locusrobotics.com/news/zion-solutions-group-joins-forces-with-locus-robotics-to-supercharge-warehouse-productivity",
+   "evidence_refs": [
+    "e23",
+    "e24"
+   ],
+   "note": ""
+  }
+ ],
+ "searches_used": 28,
+ "site_searches_used": 0,
+ "evidence": [
+  {
+   "ref": "e1",
+   "item": "TE-A07",
+   "segment": "2",
+   "method": "Jungheinrich Automated Guided Vehicle / Connected Fleet",
+   "summary": "Logisnext Americas는 Cat Lift Trucks·Mitsubishi Forklift Trucks·Jungheinrich·UniCarriers 네 브랜드 지게차와 함께 Jungheinrich 'Automated Guided Vehicle', 'Warehouse & Automation' 솔루션, 'Connected Fleet' 플릿 관리를 판다고 홈페이지에 적음 (분야: 창고·공장)",
+   "field": "창고·공장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Logisnext Americas 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.logisnextamericas.com/",
+   "location": "홈페이지 제품 메뉴(브랜드별)",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e2",
+   "item": "TE-D01",
+   "segment": "1",
+   "method": "Magazzino Automatizzato / Spogliatoio Informatizzato / Sistemi di Restituzione Automatica",
+   "summary": "Metalprogetti(이탈리아 페루자)는 의류·물건용 자동화 시스템으로 유니폼 창고(Magazzino Divise), 전산화 탈의실(Spogliatoio Informatizzato), 자동 반납 시스템, 자동 창고, 걸린 의류 보관, 피킹·주문 준비, 관리 소프트웨어를 만들고 병원·호텔·세탁소·패션 물류·이커머스를 시장으로 듦 (분야: 병원·호텔·세탁·패션 물류)",
+   "field": "병원·호텔·세탁·패션 물류",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Metalprogetti 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.metalprogetti.it/",
+   "location": "홈페이지 솔루션·시장 목록",
+   "source_date": "2026",
+   "lang": "it",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e3",
+   "item": "TE-E11",
+   "segment": "1",
+   "method": "scrubs dispenser / automatic shirt dispenser 24/7 / Changing Room Management",
+   "summary": "Metalprogetti 병원 페이지는 여러 구성의 'scrubs dispenser'를 소개하며 'The automatic shirt dispenser 24/7, no personnel required', 의복 추적, 공급사·착용 실시간 모니터링, 'Clothing Warehouse Storage'(정적 보관 대안), 'Changing Room Management'(락커 대안)를 듦. 사례는 직원 수·공간에 맞춘 작업복 컨베이어 시제품 제안으로 병원명·국가는 없음 (분야: 병원)",
+   "field": "병원",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Metalprogetti - Hospitals",
+   "source_type": "기업 자료",
+   "url": "https://www.metalprogetti.it/en/markets/hospitals/",
+   "location": "Markets > Hospitals",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e4",
+   "item": "TE-A05",
+   "segment": "2",
+   "method": "MX160 Autonomous Vehicle (AMR) / MX340 Autonomous Vehicle (AMR)",
+   "summary": "Motrec는 전동 견인 트랙터(MT)·버든 캐리어(MC)·스톡 체이서(MS)·맞춤 차량(MX)과 트레일러를 만들며, 자율 차량으로 MX160·MX340 Autonomous Vehicle (AMR)을 올리고 Cyngn과 AI 자율 견인차 협력 소식을 게시. 목표 시장에 'Hospitals & Healthcare Services'가 있으나 세부 없음 (분야: 공장·병원·물류)",
+   "field": "공장·병원·물류",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Motrec 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.motrec.com/",
+   "location": "홈페이지 제품·뉴스",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e5",
+   "item": "TE-A15",
+   "segment": "4",
+   "method": "Work Orchestration / Ascend platform / Robotic Coexistence (AMR)",
+   "summary": "Mountain Leverage(미국 WV Grafton)는 WMS/ERP와 현장 장치를 잇는 'Work Orchestration' 계층인 Ascend 플랫폼과 음성 자동화, 데이터 수집, 'Robotic Coexistence (AMR)', 안전 솔루션을 제공한다고 적음. AMR 브랜드는 밝히지 않음 (분야: 창고)",
+   "field": "창고",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Mountain Leverage 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.mountainleverage.com/",
+   "location": "홈페이지 솔루션 목록",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e6",
+   "item": "TE-A05",
+   "segment": "2",
+   "method": "All-on Automatic (AGV/AMR) / smart electric tugs",
+   "summary": "Movexx International(네덜란드 Veenendaal)는 최대 6톤 견인 전동 터그를 만들며 'All-on Automatic (AGV/AMR)' 시리즈를 목록에 올림(세부 모델·사양은 없음). TT1500-T는 대차·카트·서버랙 총 1,500kg을 옮긴다고 적음. Albert Schweitzer 병원 사례, Amphia 병원 이미지(Healthcare & Laundry) 있음 (분야: 병원·세탁·공장)",
+   "field": "병원·세탁·공장",
+   "figure": "1500",
+   "unit": "kg(TT1500-T 견인 총중량)",
+   "evidence_type": "주장",
+   "source_name": "Movexx 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.movexx.com/",
+   "location": "홈페이지 제품·사례 목록",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e7",
+   "item": "TE-G05",
+   "segment": "기타",
+   "method": "friction-drive overhead conveyor / IntelliLift Vertical Drop Lift / IntelliLogic Control Systems",
+   "summary": "OCS IntelliTrak(미국 오하이오 Fairfield)은 마찰 구동 오버헤드 컨베이어(IntelliTrak 150~5000 시리즈), 바닥 컨베이어, IntelliLift 수직 강하 리프트(VDL), 셔틀, IntelliLogic 제어를 설계·제작하는 턴키 반송 설비 업체라고 적음. AMR·캐러셀 언급 없음 (분야: 공장)",
+   "field": "공장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "IntelliTrak 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.intellitrak.com/",
+   "location": "홈페이지 제품 목록",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e8",
+   "item": "TE-D07",
+   "segment": "기타",
+   "method": "automated high-bay coil storage / Material Flow WMS",
+   "summary": "Pesmel(핀란드 Kauhajoki)은 중공업용 창고 자동화·반송 설비와 'Material Flow WMS'를 만들며 Nucor Steel 자동 고층 코일 창고, Hitachi Energy 슬릿 코일 창고, Mondi Štětí 자동 분류 버퍼 사례를 듦. 분야는 펄프·제지·철강·알루미늄·타이어 (분야: 공장·중공업)",
+   "field": "공장·중공업",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Pesmel 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.pesmel.com/",
+   "location": "홈페이지 프로젝트 목록",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e9",
+   "item": "TE-B05",
+   "segment": "1",
+   "method": "Robots powered by the Dill Autonomy Engine, built for the dock door",
+   "summary": "Pickle Robot은 트레일러·컨테이너의 비팔레트 화물을 내리는 도크 도어용 로봇을 만들며 다중 카메라 비전, 'Dill Autonomy Engine', WMS 연동 없이 며칠 안 설치, 최단 90분 하역을 주장. UPS 추천사, Cintas 로고, Ambi Robotics 협력 소식 있음 (분야: 물류·택배)",
+   "field": "물류·택배",
+   "figure": "90",
+   "unit": "분(하역 소요, 기준 불명)",
+   "evidence_type": "주장",
+   "source_name": "Pickle Robot 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://picklerobot.com/",
+   "location": "홈페이지 제품 소개",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e10",
+   "item": "TE-A15",
+   "segment": "4",
+   "method": "NEXIA orchestration platform",
+   "summary": "Powerhouse Controls의 NEXIA는 사람·차량·설비의 다음 이동을 정하는 현장 설치형 오케스트레이션 플랫폼으로, OTTO·KUKA·VisionNav·BlueBotics AMR/AGV를 각 제조사 고유 인터페이스로 연동하고 수동 지게차·터거도 같은 미션에 배차하며, ERP/MES/WMS와 연결하고 컨베이어·셀·문·리프트·PLC를 조정한다고 적음. VDA 5050은 요구 시 읽고, ISO/FDIS 21423를 채택 중이라 함 (분야: 공장·창고)",
+   "field": "공장·창고",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Powerhouse Controls - NEXIA",
+   "source_type": "기업 자료",
+   "url": "https://www.powerhouse.ca/nexia/",
+   "location": "NEXIA 페이지",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e11",
+   "item": "TE-A15",
+   "segment": "4",
+   "method": "drives and automation systems integrator",
+   "summary": "Powerhouse Controls는 드라이브·자동화 시스템 통합사로 SCADA·PLC·HMI·드라이브·모션 프로그래밍, 가변속 제어기·서보·모터, 통신망·배전, 24시간 지원을 제공(주소 89 Lorne Ave East, 홈페이지 powerhouse.ca) (분야: 공장)",
+   "field": "공장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "IntegratorGuide - Powerhouse Controls",
+   "source_type": "업계 보고서",
+   "url": "https://www.integratorguide.com/corporation/8427",
+   "location": "회사 소개",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e12",
+   "item": "TE-A07",
+   "segment": "2",
+   "method": "Rocrich AGV (Clamp Truck, Conveyor Deck Truck, Reach Truck, Stacker, Tow Tractor, VNA) / pick and place from conveyor",
+   "summary": "Rocrich AGV Solutions는 Rocla와 Jungheinrich 두 회사 경험을 합친 북미 모바일 자동화 팀이라 소개하며 클램프·컨베이어 데크·리치·릴 포크·스태커·견인·운반·VNA AGV와 점대점 운반, 적재, 컨베이어 픽앤플레이스, 견인 응용을 판다고 적음. ROCLA 상표는 Logisnext Europe Oy 소유로 표기 (분야: 창고·공장)",
+   "field": "창고·공장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Rocrich 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.rocrich.com/",
+   "location": "홈페이지 제품·응용 목록, 하단 표기",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e13",
+   "item": "TE-A04",
+   "segment": "2",
+   "method": "SK Robotics (automation arm of SK International) AMR series",
+   "summary": "검색 결과 요약: SK Robotics는 SK International의 자동화 부문으로 엔지니어링·기계 설계 서비스와 함께 AMR 시리즈 3종을 낸다고 업계지(MBT) 기사에 실림. 원문(mbtmag)은 403, skrobotics.us는 봇 확인으로 열지 못함. 수직 보관·회전 테이블 제품은 확인 못함 (분야: 공장)",
+   "field": "공장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "MBT Magazine (검색 요약)",
+   "source_type": "언론",
+   "url": "https://www.mbtmag.com/operations/product/22954413/sk-international-sk-international-reveals-robotics-company",
+   "location": "검색 결과 요약",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": ""
+  },
+  {
+   "ref": "e14",
+   "item": "TE-B05",
+   "segment": "기타",
+   "method": "Mobile Manipulation Platform (grasping, handover, navigation as API calls)",
+   "summary": "Skild AI는 '어떤 로봇이든 어떤 작업이든' 제어하는 로봇 파운데이션 모델(omni-bodied brain)을 만들며 Mobile Manipulation Platform에서 집기·건네기(handover)·주행을 API 호출로 제공하고, 자율 포장 응용을 듦. 자체 하드웨어 제작 여부는 페이지에 없음 (분야: 물류)",
+   "field": "물류",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Skild AI 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.skild.ai/",
+   "location": "홈페이지 플랫폼 소개",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e15",
+   "item": "TE-A06",
+   "segment": "2",
+   "method": "Multi-layer Tote Robots / Narrow Aisle Side-Loading AGVs / Liftup AGVs / IBOX / RCS",
+   "summary": "Ningbo Smart-loop(SmartLoop) Intelligent Engineering은 다층 토트 로봇, 협폭 통로 측면 적재 AGV, 리프트업 AGV, IBOX와 MES·WMS·RCS 소프트웨어를 자체 설계·제작한다고 소개하며 의류·자동차·3C 전자·정밀 제조·신에너지 업종을 듦. 웹사이트 www.smart-loop.com, 중국 닝보 (분야: 공장·창고)",
+   "field": "공장·창고",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "CeMAT Russia 출품사 카탈로그",
+   "source_type": "전시회",
+   "url": "https://www.cemat-russia.ru/en/exhibition/catalogue/company/28111/",
+   "location": "출품사 상세",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e16",
+   "item": "TE-A15",
+   "segment": "4",
+   "method": "SnapControl multi-agent orchestration platform / SnapFulfil WMS",
+   "summary": "Synergy Logistics의 SnapControl(2023-03 발표)은 RF 장치·AMR·컨베이어·팔레타이저·풋월·ASRS를 API·CSV 등으로 잇는 장치 무관 멀티에이전트 오케스트레이션 플랫폼으로 양방향 MQTT로 통신하며 SnapFulfil 또는 기존 WMS·OMS 옆에서 동작한다고 적음. AMR·자동 포장을 갖춘 고객 DC에 몇 주 만에 적용했다고 함 (분야: 창고)",
+   "field": "창고",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Robotics Tomorrow",
+   "source_type": "언론",
+   "url": "https://www.roboticstomorrow.com/news/2023/03/27/synergy-launches-future-of-warehouse-automation-connectivity/20317",
+   "location": "기사 본문",
+   "source_date": "2023-03",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e17",
+   "item": "TE-A07",
+   "segment": "2",
+   "method": "automated guided vehicles (AGVs) / Raymond Courier / automated storage and retrieval systems",
+   "summary": "The Raymond Corporation(미국 NY Greene) 홈페이지는 지게차 라인과 함께 자동화 항목으로 AS/RS, AGV, 컨베이어·캐러셀, 산업용 로봇과 'Raymond Courier', 'Automated Forklifts' 링크, 리튬이온 배터리, 텔레매틱스를 올림 (분야: 창고·공장)",
+   "field": "창고·공장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Raymond 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.raymondcorp.com/",
+   "location": "홈페이지 제품 메뉴",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e18",
+   "item": "TE-A14",
+   "segment": "4",
+   "method": "All-in-one intelligent Agv charger / SAC intelligent charger / Charging contacts for AGV，AMR / Wireless charger TTAC-WPT4850",
+   "summary": "Guangdong Titans Intelligent Power(중국 광둥 주하이)는 AGV용 일체형 지능 충전기, SAC 지능 충전기(텔레스코픽 구조로 보이는 주소명), AGV·AMR 충전 접점, 무선 충전기 TTAC-WPT4850, LiFePO4 배터리, 지게차 충전기(TTHC)를 판다고 적음 (분야: 창고·공장)",
+   "field": "창고·공장",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Titans Intelligent Power 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://www.gdtitanspower.com/",
+   "location": "홈페이지 제품 목록",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e19",
+   "item": "TE-G06",
+   "segment": "기타",
+   "method": "conveyor / sortation / TrewSort; OEM partners OPEX, Berkshire Grey, Geek+, TGW, EuroSort, Brightpick",
+   "summary": "검색 결과 요약: Trew는 미국의 자동 반송 설비 제조·통합사로 컨베이어·분류기·창고 소프트웨어를 만들고 OPEX·Berkshire Grey·Geek+·TGW·EuroSort와 OEM 협력, Brightpick과 로봇 보관·GTP 협력을 발표. Intelligrated·Transnorm을 AIP 아래 같은 소유로 묶는 인수가 발표됨(종결 여부 미확인). trew.com은 다른 사이트로 넘어가 열지 못함 (분야: 물류·리테일)",
+   "field": "물류·리테일",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "MMH / Supply Chain 24/7 (검색 요약)",
+   "source_type": "언론",
+   "url": "https://www.mmh.com/article/trew_showcases_high_throughput_modular_sortation_trewsort_line_sorter",
+   "location": "검색 결과 요약",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": ""
+  },
+  {
+   "ref": "e20",
+   "item": "TE-A04",
+   "segment": "2",
+   "method": "UnboxSort (vertical robotic parcel sortation, swarm intelligence)",
+   "summary": "Unbox Robotics(인도 푸네 본사·공장, 미국 델라웨어, 네덜란드 아인트호벤)는 고속 로봇 무리가 3차원 공간에서 소포를 분류하는 수직 로봇 분류 시스템 UnboxSort를 만들며 DHL·Myntra·Mondial Relay·Inditex·Trendyol 등을 파트너로 듦 (분야: 택배·리테일)",
+   "field": "택배·리테일",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Unbox Robotics 홈페이지",
+   "source_type": "기업 자료",
+   "url": "https://unboxrobotics.com/",
+   "location": "홈페이지 제품·고객",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e21",
+   "item": "TE-D07",
+   "segment": "기타",
+   "method": "Automated storage/retrieval systems; OPM (Order Picking Machinery); AIO (All-In-One)",
+   "summary": "WITRON Integrated Logistics Corp.(미국 IL Arlington Heights, MHI 회원)는 물류·물류 흐름 시스템 설계·구축사로 AS/RS, 피킹·이커머스 풀필먼트, 컨베이어·분류·크레인, 통합 제어, 공급망 실행 소프트웨어 등을 다루며 2,000건 이상 프로젝트를 주장 (분야: 리테일·식품 물류)",
+   "field": "리테일·식품 물류",
+   "figure": "2000",
+   "unit": "건 이상(구현 프로젝트, 주장)",
+   "evidence_type": "주장",
+   "source_name": "MHI 회원 페이지 - Witron",
+   "source_type": "전시회",
+   "url": "https://www.mhi.org/members/14010",
+   "location": "회원 소개·제품 분류",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e22",
+   "item": "TE-A07",
+   "segment": "2",
+   "method": "VDA116S electric AGV-operated narrow-aisle VNA forklift / VDA series trilateral trucks",
+   "summary": "검색 결과 요약: DirectIndustry의 Zowell 제품 목록에 VDA116S(1,600kg, 양정 3~9.5m)가 'AGV' 운용 협폭 통로 지게차로 올라 있고, 맨업 3방향 VNA(1,600kg, 13.5m, 전자기 유도선)도 있음. 원문은 403으로 열지 못함 (분야: 창고)",
+   "field": "창고",
+   "figure": "1600",
+   "unit": "kg(VDA116S 정격)",
+   "evidence_type": "주장",
+   "source_name": "DirectIndustry - Zowell (검색 요약)",
+   "source_type": "조달·가격 데이터",
+   "url": "https://www.directindustry.com/prod/zowell/product-4597707-2653669.html",
+   "location": "검색 결과 요약",
+   "source_date": "",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": ""
+  },
+  {
+   "ref": "e23",
+   "item": "TE-A04",
+   "segment": "기타",
+   "method": "Locus Global Alliance Network partner / material handling integration",
+   "summary": "Zion Solutions Group(미국 KY Covington)은 2024-06-23 Locus Robotics와 Locus Global Alliance Network를 통한 전략 제휴를 발표하고, 자신을 반송 설비 통합·공급망 자문·데이터 분석을 하는 공급망 통합 업체라고 소개 (분야: 창고)",
+   "field": "창고",
+   "figure": "",
+   "unit": "",
+   "evidence_type": "주장",
+   "source_name": "Locus Robotics 뉴스",
+   "source_type": "기업 자료",
+   "url": "https://locusrobotics.com/news/zion-solutions-group-joins-forces-with-locus-robotics-to-supercharge-warehouse-productivity",
+   "location": "보도자료 본문",
+   "source_date": "2024-06",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  },
+  {
+   "ref": "e24",
+   "item": "TE-F08",
+   "segment": "기타",
+   "method": "Geekplus Channel Partner / Addverb goods-to-person / Agility Robotics Digit",
+   "summary": "검색 결과 요약: Zion Solutions Group은 2025-08 Geekplus 공인 채널 파트너가 되어 북미 프로젝트에 Geekplus 로봇을 조달·통합하고, 2023년 Addverb와 845,000 SF DC 설계·시공(GTP 로봇 포함), Agility Robotics와 휴머노이드 제휴를 발표. 2022-03 설립, FF Solutions Group과 합병 (분야: 창고)",
+   "field": "창고",
+   "figure": "845000",
+   "unit": "SF(Addverb 협력 DC)",
+   "evidence_type": "주장",
+   "source_name": "Automation.com / MHEDA (검색 요약)",
+   "source_type": "언론",
+   "url": "https://www.automation.com/en-us/articles/august-2025/zion-solutions-group-and-geekplus-announce-strateg",
+   "location": "검색 결과 요약",
+   "source_date": "2025-08",
+   "lang": "en",
+   "source_check": "검색 요약",
+   "note": ""
+  },
+  {
+   "ref": "e25",
+   "item": "TE-A05",
+   "segment": "2",
+   "method": "EZTow autonomous electric tractor (TLD + EasyMile)",
+   "summary": "TLD 그룹 EZTow는 EasyMile과 합작한 자율 전동 견인차로 최대 20톤 견인, 견인력 2,000 daN, 분리 인프라 없이 혼합 교통 주행, 수동~완전 무인 모드, EasyMile 플릿 관리 시스템과 제3자 연동 API를 제공하며 2018년부터 공항·자동차 공장·물류센터에 배치됐다고 적음 (분야: 공항·공장)",
+   "field": "공항·공장",
+   "figure": "20",
+   "unit": "톤(견인)",
+   "evidence_type": "주장",
+   "source_name": "TLD Group - EZTow",
+   "source_type": "기업 자료",
+   "url": "https://www.tld-group.com/technologies/eztow/",
+   "location": "EZTow 페이지",
+   "source_date": "2026",
+   "lang": "en",
+   "source_check": "원문 확인",
+   "note": ""
+  }
+ ],
+ "prices": [],
+ "handoff_specs": [
+  {
+   "ref": "e25",
+   "existing_ev": "",
+   "product": "EZTow",
+   "maker": "TLD / EasyMile",
+   "handoff": "towing (견인)",
+   "height_mm": "",
+   "precision_mm": "",
+   "max_kg": "20000",
+   "max_size": "",
+   "cycle_s": "",
+   "signal": "플릿 관리 시스템, 제3자 연동 API",
+   "safety": "",
+   "note": "견인력 2,000 daN"
+  },
+  {
+   "ref": "e6",
+   "existing_ev": "",
+   "product": "TT1500-T",
+   "maker": "Movexx",
+   "handoff": "trolleys, carts, server racks 견인",
+   "height_mm": "",
+   "precision_mm": "",
+   "max_kg": "1500",
+   "max_size": "",
+   "cycle_s": "",
+   "signal": "",
+   "safety": "",
+   "note": "수동 조작 모델. 자동 모델 사양은 없음"
+  }
+ ],
+ "chain_cases": [],
+ "domestic_supply": [],
+ "players": [
+  {
+   "name": "Logisnext Americas",
+   "country": "US",
+   "category": "PC02",
+   "product": "Jungheinrich Automated Guided Vehicle, Cat·Mitsubishi·UniCarriers 지게차, Connected Fleet",
+   "url": "https://www.logisnextamericas.com/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "페이지는 Logisnext Co., Ltd.를 UniCarriers 상표 소유자로 표기",
+   "evidence_refs": [
+    "e1"
+   ]
+  },
+  {
+   "name": "Metalprogetti S.p.A.",
+   "country": "IT",
+   "category": "PC05",
+   "product": "유니폼 자동 창고, scrubs dispenser, Changing Room Management, 자동 반납",
+   "url": "https://www.metalprogetti.it/",
+   "medical_reference": "병원 시장 페이지·작업복 컨베이어 시제품 사례(병원명 없음)",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e2",
+    "e3"
+   ]
+  },
+  {
+   "name": "Motrec International Inc.",
+   "country": "",
+   "category": "PC02",
+   "product": "MX160·MX340 Autonomous Vehicle (AMR), 전동 견인차",
+   "url": "https://www.motrec.com/",
+   "medical_reference": "목표 시장에 Hospitals & Healthcare Services(세부 없음)",
+   "api": "",
+   "korea": "",
+   "note": "Cyngn과 자율 견인차 협력",
+   "evidence_refs": [
+    "e4"
+   ]
+  },
+  {
+   "name": "Mountain Leverage",
+   "country": "US",
+   "category": "PC17",
+   "product": "Ascend Work Orchestration, Robotic Coexistence (AMR), 음성 피킹",
+   "url": "https://www.mountainleverage.com/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e5"
+   ]
+  },
+  {
+   "name": "Movexx International B.V.",
+   "country": "NL",
+   "category": "PC02",
+   "product": "스마트 전동 터그 TT1500-T 등, All-on Automatic (AGV/AMR)",
+   "url": "https://www.movexx.com/",
+   "medical_reference": "Albert Schweitzer 병원 사례, Amphia 이미지(운영 여부 불명)",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "name": "OCS IntelliTrak, Inc. (IntelliTrak)",
+   "country": "US",
+   "category": "PC14",
+   "product": "오버헤드·바닥 컨베이어, IntelliLift VDL, IntelliLogic",
+   "url": "https://www.intellitrak.com/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e7"
+   ]
+  },
+  {
+   "name": "Pesmel Oy (Pesmel North America LLC)",
+   "country": "FI",
+   "category": "PC11",
+   "product": "자동 고층 코일·롤 창고, Material Flow WMS",
+   "url": "https://www.pesmel.com/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "name": "Pickle Robot Co.",
+   "country": "",
+   "category": "PC09",
+   "product": "도크 도어 하역 로봇(Dill Autonomy Engine)",
+   "url": "https://picklerobot.com/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e9"
+   ]
+  },
+  {
+   "name": "Powerhouse Controls",
+   "country": "CA",
+   "category": "PC17",
+   "product": "NEXIA 오케스트레이션(멀티벤더 AMR/AGV·수동 차량 배차, 문·리프트·컨베이어 조정)",
+   "url": "https://www.powerhouse.ca/",
+   "medical_reference": "",
+   "api": "각 제조사 고유 인터페이스(OTTO·KUKA·VisionNav·BlueBotics), VDA 5050 읽기, ISO/FDIS 21423 채택 중, ERP/MES/WMS 연결",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e10",
+    "e11"
+   ]
+  },
+  {
+   "name": "Rocrich AGV Solutions LLC",
+   "country": "US",
+   "category": "PC02",
+   "product": "Rocla·Jungheinrich 기반 AGV(클램프·컨베이어 데크·리치·견인·VNA)",
+   "url": "https://www.rocrich.com/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e12"
+   ]
+  },
+  {
+   "name": "SK International / SK Robotics",
+   "country": "US",
+   "category": "PC02",
+   "product": "AMR 3개 시리즈(검색 요약), 엔지니어링·기계 설계",
+   "url": "https://www.mbtmag.com/operations/product/22954413/sk-international-sk-international-reveals-robotics-company",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "원문 미열람",
+   "evidence_refs": [
+    "e13"
+   ]
+  },
+  {
+   "name": "Skild AI",
+   "country": "",
+   "category": "PC09",
+   "product": "로봇 파운데이션 모델, Mobile Manipulation Platform",
+   "url": "https://www.skild.ai/",
+   "medical_reference": "",
+   "api": "grasping·handover·navigation API",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e14"
+   ]
+  },
+  {
+   "name": "Ningbo Smart-loop (Zhiqian) Intelligent Engineering Co., Ltd. (SmartLoop)",
+   "country": "CN",
+   "category": "PC28",
+   "product": "다층 토트 로봇, 측면 적재 AGV, 리프트업 AGV, IBOX, RCS",
+   "url": "http://www.smart-loop.com",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "홈페이지 주소는 CeMAT Russia 카탈로그 표기(직접 열지 않음)",
+   "evidence_refs": [
+    "e15"
+   ]
+  },
+  {
+   "name": "Synergy Logistics (SnapFulfil, SnapControl)",
+   "country": "",
+   "category": "PC17",
+   "product": "SnapControl 오케스트레이션, SnapFulfil WMS, SnapCart AMR",
+   "url": "https://www.roboticstomorrow.com/news/2023/03/27/synergy-launches-future-of-warehouse-automation-connectivity/20317",
+   "medical_reference": "",
+   "api": "API·CSV, 양방향 MQTT",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "name": "The Raymond Corporation",
+   "country": "US",
+   "category": "PC02",
+   "product": "AGV, Raymond Courier 자동 지게차, AS/RS, 컨베이어·캐러셀",
+   "url": "https://www.raymondcorp.com/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e17"
+   ]
+  },
+  {
+   "name": "Guangdong Titans Intelligent Power Co., Ltd. (Titans Intelligent Power American Inc.)",
+   "country": "CN",
+   "category": "PC03",
+   "product": "AGV 일체형 충전기, AGV/AMR 충전 접점, 무선 충전기",
+   "url": "https://www.gdtitanspower.com/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e18"
+   ]
+  },
+  {
+   "name": "Trew",
+   "country": "US",
+   "category": "PC14",
+   "product": "컨베이어·분류기(TrewSort), 로봇 OEM 협력 통합",
+   "url": "https://www.mmh.com/article/trew_showcases_high_throughput_modular_sortation_trewsort_line_sorter",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "검색 요약 근거",
+   "evidence_refs": [
+    "e19"
+   ]
+  },
+  {
+   "name": "Unbox Robotics",
+   "country": "IN",
+   "category": "PC02",
+   "product": "UnboxSort 로봇 소포 분류",
+   "url": "https://unboxrobotics.com/",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e20"
+   ]
+  },
+  {
+   "name": "WITRON Integrated Logistics (WITRON Logistik + Informatik)",
+   "country": "DE",
+   "category": "PC11",
+   "product": "AS/RS, OPM, AIO, 컨베이어, 제어 소프트웨어",
+   "url": "https://www.mhi.org/members/14010",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "미국 법인 Arlington Heights, IL",
+   "evidence_refs": [
+    "e21"
+   ]
+  },
+  {
+   "name": "ZOWELL Material Handling Equipment North America LLC",
+   "country": "",
+   "category": "PC02",
+   "product": "VNA 지게차, VDA116S(AGV 표기, 검색 요약)",
+   "url": "https://www.directindustry.com/prod/zowell/product-4597707-2653669.html",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "검색 요약 근거",
+   "evidence_refs": [
+    "e22"
+   ]
+  },
+  {
+   "name": "Zion Solutions Group",
+   "country": "US",
+   "category": "PC20",
+   "product": "창고 로봇·자동 반송 통합(Locus·Geekplus·Addverb·Agility)",
+   "url": "https://locusrobotics.com/news/zion-solutions-group-joins-forces-with-locus-robotics-to-supercharge-warehouse-productivity",
+   "medical_reference": "",
+   "api": "",
+   "korea": "",
+   "note": "",
+   "evidence_refs": [
+    "e23",
+    "e24"
+   ]
+  },
+  {
+   "name": "TLD Robotics (TLD·EasyMile)",
+   "country": "FR",
+   "category": "PC02",
+   "product": "EZTow 자율 견인차",
+   "url": "https://www.tld-group.com/technologies/eztow/",
+   "medical_reference": "",
+   "api": "EasyMile 플릿 관리 시스템, 제3자 연동 API",
+   "korea": "",
+   "note": "known_players의 EasyMile과 같은 계열. 새 정보(EZTow 사양)로 적음",
+   "evidence_refs": [
+    "e25"
+   ]
+  }
+ ],
+ "cases": [
+  {
+   "item": "TE-A05",
+   "where": "Albert Schweitzer Hospital(네덜란드로 보임, 병원)",
+   "what": "Movexx 스마트 전동 터그로 병원 물류(사례 제목만 확인)",
+   "period": "",
+   "status": "불명",
+   "detail": "'Efficient logistics at Albert Schweitzer Hospital: ergonomics with smart electric tugs' 사례 제목. 자율 여부 불명",
+   "evidence_refs": [
+    "e6"
+   ]
+  },
+  {
+   "item": "TE-D07",
+   "where": "Nucor Steel(공장)",
+   "what": "Pesmel 자동 고층 코일 창고·포장 라인",
+   "period": "",
+   "status": "불명",
+   "detail": "홈페이지 프로젝트 목록",
+   "evidence_refs": [
+    "e8"
+   ]
+  },
+  {
+   "item": "TE-A15",
+   "where": "이름 없는 고객 DC(창고)",
+   "what": "SnapControl로 AMR·자동 포장 연동",
+   "period": "2023",
+   "status": "불명",
+   "detail": "몇 주 만에 가동(기사)",
+   "evidence_refs": [
+    "e16"
+   ]
+  },
+  {
+   "item": "TE-F08",
+   "where": "845,000 SF DC(미국, 창고)",
+   "what": "Zion·Addverb 설계·시공, GTP 로봇",
+   "period": "2023~",
+   "status": "불명",
+   "detail": "검색 요약",
+   "evidence_refs": [
+    "e24"
+   ]
+  }
+ ],
+ "tech_cards": [],
+ "not_found": [
+  {
+   "item": "G04-012 ONO North America",
+   "queries": [
+    "\"ONO North America\" OR \"ONO Automation\" ASRS VLM",
+    "ONO North America automated storage retrieval"
+   ],
+   "note": ""
+  },
+  {
+   "item": "G04-029 ST Charger",
+   "queries": [
+    "ST Charger on-board off-board charger warehousing AGV forklift",
+    "\"ST Charger\" industrial charger lithium forklift company"
+   ],
+   "note": ""
+  },
+  {
+   "item": "G04-037 Synex Robotics",
+   "queries": [
+    "Synex Robotics AGV AMR company"
+   ],
+   "note": ""
+  },
+  {
+   "item": "G04-051 US Power Solution Industries",
+   "queries": [
+    "\"US Power Solution\" tracked vehicle lithium iron battery actuators"
+   ],
+   "note": ""
+  },
+  {
+   "item": "G04-052 Ulti Robotics",
+   "queries": [
+    "Ulti Robotics warehouse autonomous mobile robot picking arm",
+    "\"Ulti Robotics\""
+   ],
+   "note": ""
+  },
+  {
+   "item": "G04-055 WEIHAI TL POWER",
+   "queries": [
+    "威海 TL Power 叉车充电机 TL POWER charger"
+   ],
+   "note": ""
+  },
+  {
+   "item": "G04-014 PHD Energy Group",
+   "queries": [
+    "PHD Energy Group lithium battery AGV AMR material handling"
+   ],
+   "note": "출품사 설명으로 부품·소재 판정"
+  }
+ ],
+ "collection_notes": [
+  "MapYourShow 출품사 상세 페이지는 WebFetch로 열면 설명 칸이 비어 있음(스크립트 렌더링). 부품·범위 밖 일부 판정은 입력 note의 출품사 설명(S0-01이 사이트 JSON에서 옮긴 것)에 기댐: G04-001, 008, 013, 014, 035, 038, 042, 046, 047, 058.",
+  "MHI 회원 페이지 번호가 MapYourShow exhid와 같은 경우가 있음(Witron 14010, Zion 118226). 그런데 Synex Robotics의 exhid 118014로 연 mhi.org/members/118014는 AiTEN Robotics(중국 쑤저우) 페이지였음. Synex와 AiTEN의 관계는 출처로 확인 못해 판정에 쓰지 않음.",
+  "충전기 판정 기준: AGV·AMR용이라고 출처에 적힌 것(Titans)은 범위 안, 지게차·GSE용만 확인된 것(PosiCharge)은 범위 밖, 배터리 위주 회사(Stryten, Sunlight)는 부품·소재, 회사 자체를 못 찾은 것(ST Charger, WEIHAI TL POWER)은 확인 불가로 둠. 기준이 다르면 다시 볼 것.",
+  "컨베이어·리프트 판정: 자동 반송 설비를 턴키로 만드는 IntelliTrak는 범위 안, 화물 승강기·가위 리프트만 있고 자동 연동 언급이 없는 ONDERLIFT는 범위 밖으로 둠.",
+  "Logisnext Americas와 Rocrich는 모두 Rocla(Logisnext Europe Oy 상표)·Jungheinrich와 이어짐. 자료 간 소유 구조는 페이지에 설명 없음.",
+  "TLD Robotics는 EasyMile(known_players P-1161)과 같은 계열로 보아 '이미 있음'으로 판정(검색 요약: ALVEST가 EasyMile 인수 후 TractEasy와 합침).",
+  "Smart Loop는 S0-01 메모에 '기존 항목'이라 적혀 있으나 known_players.tsv에 없어 범위 안으로 새로 적음.",
+  "막힌 사이트(403·봇 확인·503): regalrexnord.com, witron.de, nord.com, newcold.com, mbtmag.com, mmh.com, automation.com, directindustry.com, skrobotics.us(봇 확인), metalprogetti.com·onoautomation.com·sunlightbatteries.com·lithiumwerks.com·tldrobotics.com·topindustries.com·ultirobotics.com(503). 우회하지 않음.",
+  "검색에 국내 유통·가격 정보는 나오지 않아 prices·domestic_supply는 비움."
+ ]
+}
