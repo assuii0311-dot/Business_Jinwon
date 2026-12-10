@@ -1,0 +1,759 @@
+{
+ "batch": "F1",
+ "records": [
+  {
+   "sheet": "기술 카드",
+   "id": "TE-A01",
+   "edits": [
+    {
+     "col": "용량·처리량",
+     "old": "TUG T3 1,000 lb, T3XL 1,400 lb(B3:e1)",
+     "new": "TUG T3 750 lb, T3XL 1,000 lb(B3:e1)",
+     "ev": [
+      "EV-0065"
+     ],
+     "why": "원문(T3 페이지·사양서): T3 750 lbs, T3 XL 1,000 lbs"
+    },
+    {
+     "col": "용량·처리량",
+     "old": "/ 60kg(2019, B3:e6)",
+     "new": "/ 60kg(2019 개발 중 HOSPI Cargo, B3:e6)",
+     "ev": [
+      "EV-0070"
+     ],
+     "why": "원문: 60kg은 개발 중인 HOSPI Cargo 사양(기본 HOSPI 최대 20kg)"
+    },
+    {
+     "col": "용량·처리량",
+     "old": "LG 서브봇 서랍당 5kg·3칸 15kg(B3:e12)",
+     "new": "LG 서브봇 3칸 15kg(B3:e12)",
+     "ev": [
+      "EV-0076"
+     ],
+     "why": "원문: '3칸의 서랍에 최대 15kg'; 서랍당 5kg 문구 없음"
+    },
+    {
+     "col": "용량·처리량",
+     "old": "FlashBot 층당 10kg, Max 20kg(B3:e17)",
+     "new": "FlashBot Max 20kg·층당 10kg(B3:e17)",
+     "ev": [
+      "EV-0081"
+     ],
+     "why": "원문: '10 kg/layer'는 FlashBot Max 열에만 있음(FlashBot 적재는 'Contact for details'), Max 'Up to 20 kg (10 kg/layer)'"
+    },
+    {
+     "col": "용량·처리량",
+     "old": "고카트 180/250/500kg(B3:e15)",
+     "new": "고카트 180/250kg(B3:e15)",
+     "ev": [
+      "EV-0079"
+     ],
+     "why": "원문: 고카트 180·250만 있고 고카트500(500kg) 없음"
+    },
+    {
+     "col": "연동 방식",
+     "old": "Aethon 승강기 호출 하드웨어",
+     "new": "Aethon 승강기 연동 하드웨어",
+     "ev": [
+      "EV-0067"
+     ],
+     "why": "원문(e3 페이지): 'integrating any brand of mobile robot with elevators of any make'; 승강기 호출 문구는 T3 페이지에만 있음"
+    },
+    {
+     "col": "연동 방식",
+     "old": "FlashBot Max KONE·OTIS 연동(B3:e17)",
+     "new": "FlashBot Max 승강기·출입게이트 연동(B3:e17)",
+     "ev": [
+      "EV-0081"
+     ],
+     "why": "원문: KONE·OTIS 이름 없음, FlashBot Max는 'elevator + turnstile access'"
+    },
+    {
+     "col": "연동 방식",
+     "old": "유진 FMS 엘리베이터·자동문 연동(B3:e15)",
+     "new": "유진 엘리베이터·자동문 연동(B3:e15)",
+     "ev": [
+      "EV-0079"
+     ],
+     "why": "원문: 로봇이 스스로 엘리베이터 호출·자동문 통과; FMS 없음"
+    },
+    {
+     "col": "가격",
+     "old": "Pudu FlashBot 리셀러 정가 28,000달러(B3:e17)",
+     "new": "Pudu FlashBot 리셀러 정가 20,000달러(헤더·개요·사양 표), 28,000달러(비교 표·FAQ)(B3:e17)",
+     "ev": [
+      "EV-0081"
+     ],
+     "why": "원문: 헤더·개요·사양 표 $20,000, 비교 표·FAQ #7 $28,000"
+    }
+   ],
+   "checked": [
+    {
+     "ev": "EV-0065",
+     "result": "고침",
+     "why": "T3 1,000→750 lb, T3XL 1,400→1,000 lb"
+    },
+    {
+     "ev": "EV-0067",
+     "result": "고침",
+     "why": "e3 페이지는 승강기 연동 기술만 적음, '호출'→'연동'"
+    },
+    {
+     "ev": "EV-0070",
+     "result": "고침",
+     "why": "60kg은 개발 중 HOSPI Cargo 사양으로 표기"
+    },
+    {
+     "ev": "EV-0074",
+     "result": "그대로",
+     "why": "카드 글(미국 25개 이상 병원 Moxi)은 원문과 같음; 다른 수치·시점은 카드에 없음"
+    },
+    {
+     "ev": "EV-0076",
+     "result": "고침",
+     "why": "서랍당 5kg 삭제, 3칸 15kg 유지"
+    },
+    {
+     "ev": "EV-0079",
+     "result": "고침",
+     "why": "고카트500·FMS 삭제"
+    },
+    {
+     "ev": "EV-0081",
+     "result": "고침",
+     "why": "정가 두 값 병기, 층당 10kg은 Max로, KONE·OTIS→승강기·출입게이트"
+    },
+    {
+     "ev": "EV-0097",
+     "result": "그대로",
+     "why": "카드는 '고장 시 현장 불편'만 씀; 이 기사엔 없으나 같은 문장이 같은 매체 다른 기사(2026-07-30)에 있음; 시점은 카드에 없음"
+    },
+    {
+     "ev": "EV-0098",
+     "result": "그대로",
+     "why": "카드 글(RaaS 사용량 기반 요금제)은 원문과 같음; 과제명·기간은 카드에 없음"
+    },
+    {
+     "ev": "EV-0110",
+     "result": "그대로",
+     "why": "승강기 혼잡 내용은 같음; 시점은 카드에 없음"
+    },
+    {
+     "ev": "EV-0111",
+     "result": "그대로",
+     "why": "카드에 B3:e47 근거 글 없음"
+    }
+   ]
+  },
+  {
+   "sheet": "기술 카드",
+   "id": "TE-A03",
+   "edits": [],
+   "checked": [
+    {
+     "ev": "EV-0623",
+     "result": "그대로",
+     "why": "카드는 'KONE API(C4:e46)'만 씀; 원문에 Elevator Call API·Service Robot API 있음"
+    }
+   ]
+  },
+  {
+   "sheet": "기술 카드",
+   "id": "TE-A04",
+   "edits": [],
+   "checked": [
+    {
+     "ev": "EV-0079",
+     "result": "그대로",
+     "why": "카드 글(고카트, ISO 13482)은 원문과 같음; 500kg·FMS는 카드에 없음"
+    }
+   ]
+  },
+  {
+   "sheet": "기술 카드",
+   "id": "TE-A09",
+   "edits": [],
+   "checked": [
+    {
+     "ev": "EV-0327",
+     "result": "그대로",
+     "why": "카드 글(궤도 소차 10~30kg, 瑞华康源)은 원문 공개 부분과 같음"
+    }
+   ]
+  },
+  {
+   "sheet": "기술 카드",
+   "id": "TE-A10",
+   "edits": [],
+   "checked": [
+    {
+     "ev": "EV-0327",
+     "result": "그대로",
+     "why": "'약 20%'는 유료 벽 뒤라 미확인이나 같은 표현이 EV-0329 기사(2025-05-22)에 있음"
+    }
+   ]
+  },
+  {
+   "sheet": "기술 카드",
+   "id": "TE-A12",
+   "edits": [
+    {
+     "col": "가격",
+     "old": "호주 전동 터그 5,000~20,000(평균 12,500)AUD(검색 요약, e25)",
+     "new": "호주 전동 터그 10,000~30,000(평균 20,000)달러(검색 요약, e25)",
+     "ev": [
+      "EV-1991"
+     ],
+     "why": "원문: 'ranges from $10,000 to $30,000, averaging $20,000', 통화는 '$'만 표기"
+    }
+   ],
+   "checked": [
+    {
+     "ev": "EV-1991",
+     "result": "고침",
+     "why": "5,000~20,000(평균 12,500)AUD→10,000~30,000(평균 20,000)달러($ 표기)"
+    }
+   ]
+  },
+  {
+   "sheet": "기술 카드",
+   "id": "TE-A14",
+   "edits": [
+    {
+     "col": "연동 방식",
+     "old": "MassRobotics 2.0이 충전·전력을 다룰 예정이라는 보도(D2:e11). ",
+     "new": "",
+     "ev": [
+      "EV-0920"
+     ],
+     "why": "원문에 충전·전력을 다룰 예정이라는 내용 없음"
+    }
+   ],
+   "checked": [
+    {
+     "ev": "EV-0920",
+     "result": "고침",
+     "why": "D2:e11에만 기댄 충전·전력 서술 삭제"
+    }
+   ]
+  },
+  {
+   "sheet": "기술 카드",
+   "id": "TE-A16",
+   "edits": [
+    {
+     "col": "적용 사례",
+     "old": "Aethon TUG 리스 월 $1,500~1,800·RaaS",
+     "new": "Aethon TUG 리스 월 $1,500·RaaS",
+     "ev": [
+      "EV-0387"
+     ],
+     "why": "원문(2008-03-01): 구매 $105,000·리스 월 $1,500; 월 $1,800은 원문에 없음"
+    },
+    {
+     "col": "가격",
+     "old": "일본 배선 로봇 월 3만~10만 엔(B8:e16)",
+     "new": "일본 배선 로봇 월 5만~20만 엔(B8:e16)",
+     "ev": [
+      "EV-0391"
+     ],
+     "why": "원문: '月額で5万円から20万円程度が相場'"
+    }
+   ],
+   "checked": [
+    {
+     "ev": "EV-0380",
+     "result": "그대로",
+     "why": "이 기사엔 '월 30만~60만원' 없으나 같은 문장이 2025-02-19 기사에 있음(수치 같음)"
+    },
+    {
+     "ev": "EV-0381",
+     "result": "그대로",
+     "why": "카드 글(3년 월 66만원)은 원문과 같음"
+    },
+    {
+     "ev": "EV-0387",
+     "result": "고침",
+     "why": "리스 월 $1,500~1,800→$1,500($1,800은 원문에 없음)"
+    },
+    {
+     "ev": "EV-0391",
+     "result": "고침",
+     "why": "월 3만~10만 엔→5만~20만 엔"
+    },
+    {
+     "ev": "EV-0098",
+     "result": "그대로",
+     "why": "카드 글(사용량 기반 RaaS)은 원문과 같음"
+    }
+   ]
+  },
+  {
+   "sheet": "기술 카드",
+   "id": "TE-A17",
+   "edits": [],
+   "checked": [
+    {
+     "ev": "EV-0100",
+     "result": "그대로",
+     "why": "카드는 '2026-10~'로 적어 원문 '오는 10월부터'와 같음; 10-01 일자는 카드에 없음"
+    }
+   ]
+  },
+  {
+   "sheet": "기술 카드",
+   "id": "TE-B02",
+   "edits": [
+    {
+     "col": "용량·처리량",
+     "old": "고카트180·250·500(B3:e15)",
+     "new": "고카트180·250(B3:e15)",
+     "ev": [
+      "EV-0079"
+     ],
+     "why": "원문: 고카트 180·250만 있고 고카트500 없음"
+    },
+    {
+     "col": "적용 사례",
+     "old": "카트형 물품장(B3:e25, E2:e14)",
+     "new": "카트형 물품장(E2:e14)",
+     "ev": [
+      "EV-0089"
+     ],
+     "why": "원문에 카트형 물품장 없음; 다른 근거 E2:e14가 함께 붙어 이 근거 표기만 지움"
+    }
+   ],
+   "checked": [
+    {
+     "ev": "EV-0079",
+     "result": "고침",
+     "why": "고카트500 삭제"
+    },
+    {
+     "ev": "EV-0089",
+     "result": "고침",
+     "why": "B3:e25 표기만 지움"
+    },
+    {
+     "ev": "EV-0099",
+     "result": "그대로",
+     "why": "카드 글(AMR 6대 야간 물품 배송)은 원문과 같음"
+    }
+   ]
+  },
+  {
+   "sheet": "기술 카드",
+   "id": "TE-B04",
+   "edits": [
+    {
+     "col": "작동 원리",
+     "old": "Pudu FlashBot 칸 내 물품 제거 감지(B3:e17), ",
+     "new": "",
+     "ev": [
+      "EV-0081"
+     ],
+     "why": "원문: 'In-compartment removal detection'은 비교 표의 LG Cloi 열 문구이고 FlashBot에는 없음"
+    },
+    {
+     "col": "작동 원리",
+     "old": "HOSPI ID 태그 해제(B3:e6)",
+     "new": "HOSPI 인증 태그(B3:e6)",
+     "ev": [
+      "EV-0070"
+     ],
+     "why": "원문: 'Authentication tag prevents ... tampering and theft', 'ID card recognition'만 있고 태그로 수납부 해제 문구 없음"
+    },
+    {
+     "col": "대표 제품·공급사",
+     "old": "HOSPI ID 태그 잠금 수납부(B3:e6)",
+     "new": "HOSPI 인증 태그 수납부(B3:e6)",
+     "ev": [
+      "EV-0070"
+     ],
+     "why": "원문에 unlock/lock 문구 없음, 인증 태그만 있음"
+    }
+   ],
+   "checked": [
+    {
+     "ev": "EV-0070",
+     "result": "고침",
+     "why": "태그 해제·잠금 표현을 원문의 인증 태그로"
+    },
+    {
+     "ev": "EV-0076",
+     "result": "그대로",
+     "why": "카드 글(서랍 3칸)은 원문과 같음"
+    },
+    {
+     "ev": "EV-0081",
+     "result": "고침",
+     "why": "FlashBot 칸 내 물품 제거 감지 삭제; 잠금 칸은 원문과 같음"
+    }
+   ]
+  },
+  {
+   "sheet": "기술 카드",
+   "id": "TE-B05",
+   "edits": [],
+   "checked": [
+    {
+     "ev": "EV-1390",
+     "result": "그대로",
+     "why": "카드 글(KUKA KMR 스테이션 간 시료 운반, ARChemist)은 원문과 같음; 7자유도·성공률은 이 근거로 카드에 쓰이지 않음"
+    }
+   ]
+  },
+  {
+   "sheet": "기술 카드",
+   "id": "TE-B06",
+   "edits": [
+    {
+     "col": "적용 사례",
+     "old": "삼성창원병원 카트형 물품장(B3:e25), ",
+     "new": "",
+     "ev": [
+      "EV-0089"
+     ],
+     "why": "원문에 카트형 물품장 없음(카트 병동 운반·엘리베이터 호출·스크린도어 통과만 있음); B3:e25에만 기댄 서술"
+    }
+   ],
+   "checked": [
+    {
+     "ev": "EV-0089",
+     "result": "고침",
+     "why": "B3:e25에만 기댄 '카트형 물품장' 사례 삭제"
+    }
+   ]
+  },
+  {
+   "sheet": "기술 카드",
+   "id": "TE-B07",
+   "edits": [],
+   "checked": [
+    {
+     "ev": "EV-0070",
+     "result": "그대로",
+     "why": "카드는 인증 수단으로 'HOSPI ID 태그'만 씀; 원문에 Authentication tag·ID card recognition 있음"
+    },
+    {
+     "ev": "EV-0081",
+     "result": "그대로",
+     "why": "카드는 'Pudu FlashBot(B3:e17)'만 씀; 비밀번호·휴대폰·NFC 인증은 원문과 같음"
+    }
+   ]
+  },
+  {
+   "sheet": "기술 카드",
+   "id": "TE-B08",
+   "edits": [
+    {
+     "col": "대표 제품·공급사",
+     "old": "Pudu FlashBot 물품 제거 감지(B3:e17), ",
+     "new": "",
+     "ev": [
+      "EV-0081"
+     ],
+     "why": "원문: 'In-compartment removal detection'은 비교 표의 LG Cloi 열 문구이고 FlashBot에는 없음"
+    }
+   ],
+   "checked": [
+    {
+     "ev": "EV-0081",
+     "result": "고침",
+     "why": "FlashBot 물품 제거 감지 삭제"
+    }
+   ]
+  },
+  {
+   "sheet": "기술 카드",
+   "id": "TE-C02",
+   "edits": [
+    {
+     "col": "작동 원리",
+     "old": "승강기 무선통신장치와 통신(LG, B3:e31)",
+     "new": "자동문과 블루투스 무선 통신(LG, B3:e31)",
+     "ev": [
+      "EV-0095"
+     ],
+     "why": "원문: 'communicates wirelessly with automatic doors using Bluetooth technology'; 승강기 무선통신장치 문구 없음"
+    },
+    {
+     "col": "작동 원리",
+     "old": "플릿 관리 소프트웨어 경유(유진 FMS, B3:e15)",
+     "new": "로봇이 스스로 엘리베이터 호출(유진, B3:e15)",
+     "ev": [
+      "EV-0079"
+     ],
+     "why": "원문: '스스로 엘리베이터를 호출해 층간 이동'; FMS 없음"
+    },
+    {
+     "col": "적용 사례",
+     "old": "이원의료재단 LG 서브봇(B3:e31)",
+     "new": "이원의료재단(본문 Ewha Medical Foundation, 사진설명 Iwon Medical Foundation) LG 서브봇(B3:e31)",
+     "ev": [
+      "EV-0095"
+     ],
+     "why": "원문 기관명이 본문 'Ewha Medical Foundation', 사진설명 'Iwon Medical Foundation'으로 두 가지"
+    },
+    {
+     "col": "안전·인증",
+     "old": "2021년 기준 승강기 정상운전 제어 방식 규정으로 무선 조작이 불법이라는 지적(B3:e44), ",
+     "new": "",
+     "ev": [
+      "EV-0108"
+     ],
+     "why": "원문(2025-04-10 기사)에 정상운전 제어 규정·무선 조작 불법 지적 없음"
+    }
+   ],
+   "checked": [
+    {
+     "ev": "EV-0623",
+     "result": "그대로",
+     "why": "카드 글(KONE API, KONE)은 원문과 같음; '클라우드'는 C4:e45와 함께 붙은 서술"
+    },
+    {
+     "ev": "EV-0067",
+     "result": "그대로",
+     "why": "카드는 'Aethon(B3:e3, C4:e47)'만 씀"
+    },
+    {
+     "ev": "EV-0079",
+     "result": "고침",
+     "why": "FMS 경유 → 로봇이 스스로 엘리베이터 호출"
+    },
+    {
+     "ev": "EV-0081",
+     "result": "그대로",
+     "why": "카드는 'Pudu(B3:e17, ...)'만 씀"
+    },
+    {
+     "ev": "EV-0095",
+     "result": "고침",
+     "why": "무선통신 대상을 자동문(블루투스)으로, 기관명 두 표기 병기; 검사특례는 원문과 같음"
+    },
+    {
+     "ev": "EV-0099",
+     "result": "그대로",
+     "why": "카드 글(AMR 엘리베이터·자동문)은 원문과 같음"
+    },
+    {
+     "ev": "EV-0108",
+     "result": "고침",
+     "why": "B3:e44에만 기댄 무선 조작 불법 지적 삭제"
+    }
+   ]
+  },
+  {
+   "sheet": "기술 카드",
+   "id": "TE-C03",
+   "edits": [
+    {
+     "col": "적용 사례",
+     "old": "이원의료재단 LG(B3:e31)",
+     "new": "이원의료재단(본문 Ewha Medical Foundation, 사진설명 Iwon Medical Foundation) LG(B3:e31)",
+     "ev": [
+      "EV-0095"
+     ],
+     "why": "원문 기관명이 본문 'Ewha Medical Foundation', 사진설명 'Iwon Medical Foundation'으로 두 가지"
+    }
+   ],
+   "checked": [
+    {
+     "ev": "EV-0623",
+     "result": "그대로",
+     "why": "카드 글(KONE API, KONE)은 원문과 같음"
+    },
+    {
+     "ev": "EV-0095",
+     "result": "고침",
+     "why": "기관명 두 표기 병기; 승강기 무선통신장치 서술은 이 근거(B3:e31)로 쓰이지 않음"
+    }
+   ]
+  },
+  {
+   "sheet": "기술 카드",
+   "id": "TE-C04",
+   "edits": [],
+   "checked": [
+    {
+     "ev": "EV-0099",
+     "result": "그대로",
+     "why": "카드 글(분당서울대병원 자동문 개방)은 원문과 같음"
+    }
+   ]
+  },
+  {
+   "sheet": "기술 카드",
+   "id": "TE-D01",
+   "edits": [
+    {
+     "col": "용량·처리량",
+     "old": "Capsa FLX(유통사 게시): 500lb. ",
+     "new": "",
+     "ev": [
+      "EV-0121"
+     ],
+     "why": "원문(FLX 제품 페이지)에 적재 하중 표기 없음"
+    },
+    {
+     "col": "크기·설치 조건",
+     "old": "Capsa FLX 높이 84인치.",
+     "new": "Capsa FLX 높이 75.5~78.25인치.",
+     "ev": [
+      "EV-0121"
+     ],
+     "why": "원문: 외형 높이 75.5″~78.25″H"
+    }
+   ],
+   "checked": [
+    {
+     "ev": "EV-0120",
+     "result": "그대로",
+     "why": "카드 글(Co/Struc, 12년 보증)은 원문과 같음; 구성·HIPS 문구는 카드에 없음"
+    },
+    {
+     "ev": "EV-0121",
+     "result": "고침",
+     "why": "500lb 삭제, 높이 84인치→75.5~78.25인치"
+    }
+   ]
+  },
+  {
+   "sheet": "기술 카드",
+   "id": "TE-D02",
+   "edits": [],
+   "checked": [
+    {
+     "ev": "EV-0120",
+     "result": "그대로",
+     "why": "카드는 'Herman Miller 등(B4:e7, e8)'만 씀"
+    }
+   ]
+  },
+  {
+   "sheet": "기술 카드",
+   "id": "TE-D03",
+   "edits": [
+    {
+     "col": "적용 사례",
+     "old": "(2024 실증, B3:e25, C7:e27)",
+     "new": "(2024 실증, C7:e27)",
+     "ev": [
+      "EV-0089"
+     ],
+     "why": "원문에 빈 카트 회수·실증사업 내용 없음; 다른 근거 C7:e27가 함께 붙어 이 근거 표기만 지움"
+    }
+   ],
+   "checked": [
+    {
+     "ev": "EV-0089",
+     "result": "고침",
+     "why": "적용 사례에서 B3:e25 표기만 지움; 연동 방식의 로봇 운반 참조는 원문(카트 병동 자율 운반)과 맞아 둠"
+    }
+   ]
+  },
+  {
+   "sheet": "기술 카드",
+   "id": "TE-D04",
+   "edits": [],
+   "checked": [
+    {
+     "ev": "EV-0139",
+     "result": "그대로",
+     "why": "카드 글(RFID 보드 smartpanel, MMIS 보충 요청, 피킹 목록·청구서)은 원문과 어긋나지 않음"
+    },
+    {
+     "ev": "EV-0141",
+     "result": "그대로",
+     "why": "카드 글(저가·고사용 소모품)은 원문과 같음; par 카트 대체는 카드에 없음"
+    }
+   ]
+  },
+  {
+   "sheet": "기술 카드",
+   "id": "TE-D05",
+   "edits": [
+    {
+     "col": "대표 제품·공급사",
+     "old": "Swisslog AutoCarousel·MedCarousel",
+     "new": "Swisslog MedCarousel",
+     "ev": [
+      "EV-0314"
+     ],
+     "why": "원문(Swisslog 호주 사이트)에 AutoCarousel 없음(EvoTec이 나옴)"
+    }
+   ],
+   "checked": [
+    {
+     "ev": "EV-0314",
+     "result": "고침",
+     "why": "이 근거에만 기댄 AutoCarousel 삭제"
+    },
+    {
+     "ev": "EV-0321",
+     "result": "그대로",
+     "why": "카드 글(Pharmacy Carousel, Central Pharmacy Manager 연동)은 원문과 같음; 출시 연도는 카드에 없음"
+    }
+   ]
+  },
+  {
+   "sheet": "기술 카드",
+   "id": "TE-D07",
+   "edits": [
+    {
+     "col": "작동 원리",
+     "old": "최소 포트 2개(B7:e10)",
+     "new": "시스템당 최소 무선 액세스 포인트(AP) 2개(B7:e10)",
+     "ev": [
+      "EV-0302"
+     ],
+     "why": "원문: 'A minimum setup for each system is two APs'(무선 액세스 포인트); 포트 최소 개수 문항 없음"
+    }
+   ],
+   "checked": [
+    {
+     "ev": "EV-1427",
+     "result": "그대로",
+     "why": "카드 글(Medline, 온도 관리 그리드)은 원문과 같음; 로봇 대수는 카드에 없음"
+    },
+    {
+     "ev": "EV-0297",
+     "result": "그대로",
+     "why": "카드 글(자산 매각·Lafayette Systems 인수)은 원문과 같음; BIA 날짜·자산·부채 수치는 카드에 없음"
+    },
+    {
+     "ev": "EV-0302",
+     "result": "고침",
+     "why": "최소 2개는 포트가 아니라 무선 AP"
+    }
+   ]
+  },
+  {
+   "sheet": "기술 카드",
+   "id": "TE-D09",
+   "edits": [
+    {
+     "col": "적용 사례",
+     "old": "(B1:e20~B1:e23)",
+     "new": "(B1:e20~B1:e22)",
+     "ev": [
+      "EV-0027"
+     ],
+     "why": "원문(2025-08-20) 점검 항목은 취급 보고·사용량·재고량 일치·보관 관리 적정 여부; 저장시설·점검부 항목 없음. 다른 근거가 함께 붙어 e23 표기만 뺌"
+    }
+   ],
+   "checked": [
+    {
+     "ev": "EV-0027",
+     "result": "고침",
+     "why": "범위 표기에서 B1:e23만 뺌"
+    },
+    {
+     "ev": "EV-0169",
+     "result": "그대로",
+     "why": "카드 글(체크아웃·체크인 사용자 기록)은 원문과 같음"
+    }
+   ]
+  }
+ ]
+}
