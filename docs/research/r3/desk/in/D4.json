@@ -1,0 +1,379 @@
+{
+ "batch": "D4",
+ "title": "공급사 지속성과 렌탈·RaaS 계약 조건",
+ "search_budget": 25,
+ "targets": [
+  {
+   "id": "R3-14",
+   "target": "공급사 재무·지속성(H-13)",
+   "why": "철수·청산 사례가 여러 주제에 있고 재무 칸이 비어 있다(EV-2118, EV-2120, K-T09-08).",
+   "need": "재무 상태, 단종·EOL 정책, 데이터 반출 조항",
+   "method": "데스크(공시)·RFI",
+   "evidence_ids": "EV-2118, EV-2120, EV-2122, EV-2123"
+  },
+  {
+   "id": "R3-15",
+   "target": "병원 대상 렌탈·RaaS 계약 조건(H-11, H-12)",
+   "why": "약정·위약 자료가 외식·호텔 계약뿐이다(EV-1535, EV-1538, Q-T05-10).",
+   "need": "약정, 위약, 갱신, 보험, 유지보수 포함 범위",
+   "method": "RFI·데스크(임차 공고)",
+   "evidence_ids": "EV-1535, EV-1538, EV-1540"
+  },
+  {
+   "id": "R3-16",
+   "target": "병원 RaaS 요금 원문(H-11)",
+   "why": "병원 RaaS 요금 근거가 원문 대조에서 다르게 나왔다(EV-0098).",
+   "need": "사용량 기반 요금 구조, 기본료, 상한",
+   "method": "데스크·RFI",
+   "evidence_ids": "EV-0098, EV-0389"
+  }
+ ],
+ "hypotheses": [
+  {
+   "id": "H-13",
+   "hypothesis": "작은 고객이 쓰는 로봇·자동화 설비·재고 SW 공급사의 철수·매각·청산·서비스 종료가 되풀이되고, 그 뒤 기존 고객의 지원·부품·데이터 이전은 계약으로 보장되지 않는다.",
+   "counter_hypothesis": "중단·매각 뒤에도 제3자 지원·오픈소스 유지·데이터 내보내기로 기존 고객 운영이 이어진 기록이 대부분이다.",
+   "support_ids_r2": "EV-2118, EV-2119, EV-2120, EV-1178, EV-2415, EV-2416, EV-2398, EV-0601, EV-0293, CA-299, CA-432, CA-649",
+   "oppose_ids_r2": "EV-1327, EV-0857, EV-0911, EV-2123",
+   "r3_check": "철수·매각 뒤 기존 고객 지원 사례(인터뷰). 공급사 단종·EOL 정책과 데이터 반출 조항(RFI). 국내 로봇 공급사 재무(데스크: 공시)."
+  },
+  {
+   "id": "H-11",
+   "hypothesis": "36개월 이상 쓰는 조건에서 렌탈·RaaS·구독의 총지급액은 같은 장비의 일시 구매가와 유지보수비 합보다 크다.",
+   "counter_hypothesis": "약정 기간 총지급액이 구매가와 유지보수비 합과 같거나 작게 계산되는 공개 요금 사례가 나온다.",
+   "support_ids_r2": "EV-1669, EV-0667, EV-1534, EV-0377",
+   "oppose_ids_r2": "EV-0386, EV-1530",
+   "r3_check": "같은 장비의 구매가·유지보수비·렌탈 요금과 포함 범위(RFI·견적). 리스 형태별 세무 처리(규제·세무 자문)."
+  },
+  {
+   "id": "H-12",
+   "hypothesis": "의료기관 대상 로봇 렌탈·RaaS 계약에도 외식·호텔 계약과 같은 12~36개월 약정, 중도 해지 위약 산식, 자동 갱신 조항이 붙는다.",
+   "counter_hypothesis": "병원 계약서·임차 공고에서 약정·위약·갱신 조건이 외식 계약과 다르게(짧은 약정, 위약 없음, 성능 연동 해지 등) 나온다.",
+   "support_ids_r2": "EV-1535, EV-1538, EV-1540, EV-1539, EV-0758, EV-0759",
+   "oppose_ids_r2": "EV-1776",
+   "r3_check": "병원용 반송 로봇 렌탈 계약서와 보험 포함 조항(RFI). 나라장터·병원 임차 공고(데스크)."
+  }
+ ],
+ "known_evidence": [
+  {
+   "id": "EV-2118",
+   "summary": "한국경제(2025-09-26·10-13): 배민 자회사 비로보틱스(2023년 분사, 첫해 매출 100억 원 돌파)가 전체 인력 30% 감축과 렌털·중고 사업 철수를 확정하고 신규 고객 영업을 사실상 중단했다고 보도. 중국 오리온스타의 납품가 인상이 공급망 의존 취약성으로 거론됨. 외식업계에서는 매출 부진으로 유지·보수 비용을 감당하지 못해 로봇을 중도 반납하거나 운영을 포기하는 매장이 있다고 함 (분야: 외식)",
+   "figure": "30",
+   "type": "사실",
+   "source": "한국경제",
+   "url": "https://www.hankyung.com/article/202509260082i",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-2120",
+   "summary": "The Robot Report(2026-12-02): 병원·호텔·공항·매장 안내용 서비스로봇 Mirokaï를 만든 프랑스 Enchanted Tools(2021년 설립)가 후속 투자 유치에 실패해 법정 청산에 들어갔고, 12월 중순까지 운영하며 인수자를 찾는 중(입찰 마감 12-11). 2022-02 €1,500만 시드 투자(Crunchbase 기준)를 받았음. 시제품이 유럽·미국·일본·사우디에서 쓰이고 있다고 하나 배치된 로봇과 고객 처리 방안은 기사에 없음 (",
+   "figure": "15",
+   "type": "사실",
+   "source": "The Robot Report",
+   "url": "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-2122",
+   "summary": "한국IR협의회 기업리서치센터 AI 기업보고서(2026-04-20, 자료: DART)는 클로봇(2017-05-08 설립, 2024-10-28 코스닥 기술성장기업 특례 상장, 최대주주 김창구 대표 15.54%)의 연결 매출을 2023년 242억, 2024년 334억(33,395백만 원), 2025년 414억 원(41,406백만 원), 영업손익을 2023년 -58억, 2024년 -75억(-7,491백만 원), 2025년 -32억 원(-3,181백만 원)으로 적음. 사",
+   "figure": "41,406",
+   "type": "사실",
+   "source": "한국IR협의회 기업리서치센터 AI 기업보고서(네이버 증권 리서치 게시)",
+   "url": "https://stock.pstatic.net/stock-research/company/74/20260421_company_573391000.pdf",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-2123",
+   "summary": "MTN(2026-11-16): 클로봇의 2026년 3분기 누적 연결 매출은 387억 원으로 전년 동기 235억 원보다 64.7% 늘었고, 3분기 영업손실은 약 21억 원(2분기 약 28억 원)이라고 보도. 자회사 로아스(ROAS)는 누적 매출 약 181억 원, 영업이익 약 13억 원이며, 9월부터 두산로지스틱스솔루션(DLS)이 연결 편입됐다고 함 (분야: 물류)",
+   "figure": "387",
+   "type": "사실",
+   "source": "MTN 머니투데이방송",
+   "url": "https://news.mtn.co.kr/article/2026111616280667213",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-1535",
+   "summary": "같은 KT 약관의 해지·비용 조항: 임대형 고객 사유 중도 해지 위약금 = [총 이용료(할인 전 월 이용료×약정 개월)×(남은 약정일수/총 약정일수)×60%] + 철거비 50만원. 설치비 50만원(660㎡ 초과 시 66㎡당 1만원 추가), 고객 사유 AS 출동비 3만원, 이전 설치비 50만원, 고객 사유 수리비는 부품·인건비 실비. 임대형은 연 1회 총 30일 일시정지 가능(약정기간 연장), 약정 만료 후 별도 의사표시가 없으면 신규 가입 요금으로 계속 유지된다",
+   "figure": "60 / 50만 / 50만 / 3만 / 30 / 48 / 4.11~4.18",
+   "type": "사실",
+   "source": "KT 'KT AI 로봇 이용약관'",
+   "url": "https://corp.kt.com/attach/board/BS00000004/10411/KT+AI+%EB%A1%9C%EB%B4%87+%EC%9D%B4%EC%9A%A9%EC%95%BD%EA%B4%80+%EB%B0%8F+%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EC%B2%98%EB%A6%AC%EB%B0%A9%EC%B9%A8_240710.pdf",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-1538",
+   "summary": "그루메엑스(グルメエックス)의 'Keenbot T5 렌탈 이용규약'(2024-05-01 제정, 2025-06-16 개정)은 배선·운반 로봇 Keenbot T5 3년 플랜을 최저 36개월, 이후 12개월 자동 갱신(종료 1개월 전까지 해약 신청 없을 때)으로 정하고, 렌탈품·SW 라이선스·렌탈 지원·보수 지원을 포함하며 첫 달은 무상 기간이다. 계약 성립 후 원칙적으로 취소·해약 불가이고 중도 종료 시 만기까지의 미지급 렌탈료 전액을 일시 지급한다. 납품 후 회사 ",
+   "figure": "36 / 12 / 1 / 14.6 / 4",
+   "type": "사실",
+   "source": "グルメエックス(SoftBank Robotics 게시) 'Keenbot T5 レンタル利用規約'",
+   "url": "https://jp.softbankrobotics.com/hubfs/Keenbot/pdf/gourmet-x_keenbott5_terms_of_use.pdf",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-1540",
+   "summary": "미국 로봇 리셀러 RobotLAB 약관(RaaS 2조)은 조기 해지 시 3개월분 위약금을 물고 첫해에는 첫해 약정액 전액을 내야 하며, 초기 기간은 계약서에 정한 기간으로 로봇 배치일부터 시작해 해지하지 않으면 자동 갱신된다고 적는다. 자사 금융 조기 해지는 잔여 계약 잔액의 50%와 작동 상태 반납, 제3자 금융(Ascentium Capital)은 그 계약을 따른다. 미국 내 보증 수리 운송비는 고객 부담이고 보험 조항은 없다. 지원 플랜은 Basic·Silv",
+   "figure": "3 / 50",
+   "type": "사실",
+   "source": "RobotLAB Terms & Conditions",
+   "url": "https://www.robotlab.com/legal/terms/?hsLang=en",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-0098",
+   "summary": "빅웨이브로보틱스는 한림대성심병원과 2024-06~12 'RaaS 기반 스마트병원 서비스 로봇 운영 선도 모델 개발 및 확산' 과제를 수행하고, 병원 내 사용량 기반 RaaS 요금제를 도입·적용한다고 발표.",
+   "figure": "",
+   "type": "주장",
+   "source": "바이라인네트워크, 빅웨이브로보틱스 병원 내 사용량 기반 RaaS요금제 도입",
+   "url": "https://byline.network/2024/10/14-375/",
+   "source_check": "원문 확인",
+   "verify": "일부 다름",
+   "verify_note": "원문 시점: 기사 2024-10-14, 과제 기간 표기 없음 / 위치: 기사 본문 / 기사(2024-10-14, \"빅웨이브로보틱스, '병원 내 사용량 기반 RaaS요금제' 도입\") 원문: \"앞서 한림대성심병원, 피플앤드테크놀로지와 함께 ‘RaaS 기반 스마트병원 서비스 로봇 운영 선도 모델 개발’을 완료했다\", \"한림대성심병원에 이를 적용하기로 했다고 14일 공개했다\". 과제명에 '및 확산'이 없고, 과제 기간 2024-06~12는 기사에 없음. 요금: \"로봇 1대당 100여만원의 기본료\", \"최대 150만~200만원\". 같은 주소"
+  },
+  {
+   "id": "EV-0389",
+   "summary": "Diligent Robotics를 인수한 Serve Robotics가 Moxi를 운영하는 병원 1곳당 연 20만~40만달러 매출을 예상한다고 보도됨. Moxi는 사용량 기반 구독으로 제공된다고 소개됨.",
+   "figure": "200000~400000",
+   "type": "주장",
+   "source": "PYMNTS",
+   "url": "https://pymnts.com/healthcare/2026/robots-give-hospitals-more-capacity-without-adding-beds",
+   "source_check": "원문 확인",
+   "verify": "일부 다름",
+   "verify_note": "원문 시점: 2026-10-06 / 위치: 기사 본문 (2026-10-06) / 수치는 원문과 같음: '$200,000 to $400,000 a year from each hospital running Diligent's Moxi'. 인수는 원문에 'agreed to acquire Diligent in January'(인수 합의)로 서술. Moxi가 사용량 기반 구독이라는 내용은 원문에 없음(원문은 'counting on recurring revenue', 월 고정료는 NEURA 침대 로봇에 대한 서술) [대조 V3 2026-12-"
+  },
+  {
+   "id": "EV-2119",
+   "summary": "같은 한국경제 기사: KT가 보유 AI 서빙로봇 단말 4,000대를 AJ네트웍스에 전량 매각하고 직접 판매를 중단해 위탁·전대 방식으로만 운영할 계획이라고 보도. 브이디컴퍼니(푸두로보틱스 제품 공급, 국내 서빙로봇 시장 약 80% 점유로 보도)는 부품 가격 인상과 서비스 비용 급증으로 수익성이 나빠졌고, 국산보다 20~30% 싸던 가격 이점도 줄었다고 함. 한국로봇산업협회 기준 국내 서빙로봇 시장의 70% 이상이 중국산 (분야: 외식)",
+   "figure": "4,000",
+   "type": "사실",
+   "source": "한국경제",
+   "url": "https://www.hankyung.com/article/2025101341501",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-1178",
+   "summary": "같은 기사: Diligent는 1억 달러 넘게 투자를 받았고, Serve Robotics가 2026년 1월 Diligent를 2,900만 달러에 인수했다. Diligent는 RaaS(반복 요금) 모델이며 Serve는 병원 1곳당 연 20만~40만 달러 매출을 예상한다. 워싱턴주간호사협회는 2026년 3월 Moxi '부고' 글에서 안전 인력 배치에 투자하라고 요구했다.",
+   "figure": "2,900만; 1억 이상",
+   "type": "사실",
+   "source": "Proof News(Varsha Bansal)",
+   "url": "https://www.proofnews.org/moxi/",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-2415",
+   "summary": "MRPeasy 블로그(2026-06-16): Shopify POS Pro 사용자용 재고 앱 Stocky(수요 예측, 재주문 제안, 발주서 작성·입고, 실사·지점 간 이동)는 2026-08-31 이후 제공되지 않으며 앱스토어에서 이미 내려갔다. Shopify는 재고 업무를 Shopify admin·POS로 옮기라고 권하며, 과거 발주서·실사 자료는 자동 이전되지 않고 공급사 기록은 내보낼 수 없으며 Stocky API도 멈춘다고 적는다. (분야: 소매·이커머스)",
+   "figure": "2026-08-31",
+   "type": "사실",
+   "source": "MRPeasy Blog - Stocky sunset",
+   "url": "https://www.mrpeasy.com/blog/stocky-sunset/",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-2416",
+   "summary": "Shopify 커뮤니티 글타래 'Stocky App Going Away after August 31 2026'(2026-02-04 시작): 판매자들은 Shopify 기본 발주서가 원가·SKU를 넘기지 않고, 기본 주문 예측 보고서가 없으며, 발주서에서 라벨을 한 번에 인쇄하던 기능과 Stocky API에 연결된 라벨 앱이 끊긴다고 우려했다. 오프라인 매장 판매자는 대체 앱 다수가 웹숍용이고 주문 수 기준 요금이라 맞지 않는다고 적었다. (분야: 소매·이커머스)",
+   "figure": "",
+   "type": "의견",
+   "source": "Shopify Community",
+   "url": "https://community.shopify.com/t/stocky-app-going-away-after-august-31-2026/587292",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-2398",
+   "summary": "GitHub aws-robotics/aws-robomaker-hospital-world는 병원에서 로봇 앱을 만들고 시험하는 조직을 위한 Gazebo 병원 시뮬레이션 월드(별 274, 포크 75)였으나 2026-07-21 소유자가 보관(읽기 전용) 처리했고, AWS RoboMaker는 2025-09-10 지원 종료되었으며 코드가 더 이상 유지·지원되지 않으니 운영에 쓰지 말라고 적는다. (분야: 병원)",
+   "figure": "2025-09-10",
+   "type": "사실",
+   "source": "GitHub aws-robotics/aws-robomaker-hospital-world",
+   "url": "https://github.com/aws-robotics/aws-robomaker-hospital-world",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-0601",
+   "summary": "LG 미국 제품 페이지 LDLIM31: 'DISCONTINUED' 표시. 551×1,225×560mm, 73kg, 총 적재 30kg·칸당 7.5kg, 분리형 칸막이로 1~4칸 조정, 도착 시 문이 열리고 물품을 꺼내면 닫힘, 위치별 비밀번호. 'Automatic door: Yes (Purchase modules separately for automatic door connection.)'로 표기하고 승강기 승하차·자동문 감지로 층간 배송(승강기 제조사·시설마다 ",
+   "figure": "30 / 7.5 / 1~4",
+   "type": "주장",
+   "source": "LG Business Solutions, CLOi ServeBot LDLIM31",
+   "url": "https://solutions.lg.com/us/cloi-servebot/lg-ldlim31",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-0293",
+   "summary": "마이크로 풀필먼트 업체 Fabric(구 CommonSense Robotics)이 직원 약 300명 중 약 120명(40%)을 감원하고, 마이크로 풀필먼트 서비스형(MFaaS) 모델에서 고객이 직접 소유하는 플랫폼 모델로 전환한다고 발표했다.",
+   "figure": "40% (약 120명/300명)",
+   "type": "사실",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2022/07/13/fabric-lays-off-40-of-staff-as-it-shifts-strategy-from-service-to-platform",
+   "source_check": "원문 확인",
+   "verify": "일치",
+   "verify_note": "원문 시점: 2022-07-13 / 위치: 본문 / 원문: \"the outfit told its 300-person staff Wednesday that 40% of them would be laid off\", \"being a platform rather than a service\". 약 120명이라는 인원 수, 'CommonSense Robotics'(구 사명), 'MFaaS' 표현은 원문에 없음. [대조 V9 2026-12-08]"
+  },
+  {
+   "id": "EV-1327",
+   "summary": "Konica Minolta 호주 MiR Hook 250 페이지: Konica Minolta가 호주 시장에서 자율 물류 솔루션 판매·지원을 중단했으며, 기존 MiR 고객의 서비스·유지보수·기술지원은 Robotics Automation이 맡는다고 공지 (분야: 공통)",
+   "figure": "",
+   "type": "사실",
+   "source": "Konica Minolta Australia",
+   "url": "https://www.konicaminolta.com.au/products/robotics/mir-hook-250",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-0857",
+   "summary": "OpenBoxes GitHub 릴리스 페이지의 최근 3건은 v0.9.9-hotfix1(11월 21일), v0.9.9(10월 23일), v0.9.8-hotfix1(8월 14일)이다. v0.9.5-hotfix3에서 MySQL 5.7 지원을 공식 중단했다.",
+   "figure": "0.9.9-hotfix1",
+   "type": "사실",
+   "source": "GitHub openboxes releases",
+   "url": "https://github.com/openboxes/openboxes/releases",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-0911",
+   "summary": "Open-RMF 핵심 구현 저장소 rmf_ros2의 태그: 2.15.0(2026-11-13), 2.14.0(2026-11-11), 2.13.0(2026-06-15), 2.12.0(2026-02-23), 2.11.1(2025-07-25), 2.11.0(2025-06-09), 2.10.0(2025-05-10), 2.9.0(2024-11-27). 가장 최근 태그는 2.7.3(2026-11-23, 이전 계열 유지보수판으로 보임). GitHub 'Releases'는 없고",
+   "figure": "2.15.0",
+   "type": "사실",
+   "source": "GitHub open-rmf/rmf_ros2 tags",
+   "url": "https://github.com/open-rmf/rmf_ros2/tags",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-1669",
+   "summary": "로봇 비용 안내 사이트 검색 요약: 피스 피킹 로봇 구매가를 5만~15만 달러로, 통합 비용이 크게 더해질 수 있다고 하며, RaaS를 로봇당 월 2,000~8,000달러로 5년간 구매 대비 30~50% 프리미엄이라고 적음 (분야: 공통 창고)",
+   "figure": "50,000~150,000 / 2,000~8,000 / 30~50",
+   "type": "추정",
+   "source": "Robotomated 'Warehouse robot cost guide'",
+   "url": "https://robotomated.com/learn/cost/warehouse-robot-cost-guide",
+   "source_check": "미확인(검색 결과 요약에서 옮김)",
+   "verify": "페이지 바뀜·삭제",
+   "verify_note": "앞 대조: 페이지 바뀜·삭제 / 다시: 페이지 바뀜·삭제 / HTTP 410 Gone (2026-12-09 재시도) [S6 V29 2026-12-09]"
+  },
+  {
+   "id": "EV-0667",
+   "summary": "샌프란시스코 보건국(SFDPH) 보건위원회 계약 요약(2022-09-06 회의)은 Zuckerberg SF General(ZSFG)과 Laguna Honda(LHH)가 리스해 쓰던 Omnicell 캐비닛·포장기·캐러셀과 라이선스·지원을 사들이는 5년(2022-06-30~2027-06-30) $3,334,120 계약을 적는다. 일회성 장비 구매 ZSFG $2,503,134·LHH $104,748, 연간 지원 ZSFG $453,012·LHH $44,340, 연간 추",
+   "figure": "3,334,120; 2,503,134; 104,748; 453,012; 44,340; 9,881,201; 2,169,510",
+   "type": "사실",
+   "source": "SFDPH Summary of Contract Request to the Health Commission (Contract ID 10000258",
+   "url": "https://www.sf.gov/sites/default/files/2022-09/HC%20Memo%20-%20Omnicell.cleaned.pdf",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-1534",
+   "summary": "KT AI 로봇 이용약관(2024-07-10판) 제1장 AI서빙로봇은 판매형(일시불 2,000만원 또는 12·24·36개월 할부 월 171만·87만·60만원+서비스 이용료 월 5만원), 임대형(약정 12·24·36개월 신규 월 90만·80만·60만원, 재약정 요금제 월 45만·40만·30만원, 재약정 적용 12개월), 유예형(36개월 월 44만원+이용료 5만원, 종료 후 유예대금 300만원)으로 나눈다. 임대형 월 이용료는 단말 임대료와 관제 플랫폼·AI 서비스",
+   "figure": "2,000만 / 171만·87만·60만 / 5만 / 90만·80만·60만 / 45만·40만·30만 / 44만 / 300만",
+   "type": "사실",
+   "source": "KT 'KT AI 로봇 이용약관'",
+   "url": "https://corp.kt.com/attach/board/BS00000004/10411/KT+AI+%EB%A1%9C%EB%B4%87+%EC%9D%B4%EC%9A%A9%EC%95%BD%EA%B4%80+%EB%B0%8F+%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EC%B2%98%EB%A6%AC%EB%B0%A9%EC%B9%A8_240710.pdf",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-0377",
+   "summary": "배민 딜리S 렌탈 요금이 36개월 약정 월 34만원 수준이고, 만기 시 300만원을 내면 로봇을 영구 소유할 수 있다고 보도됨.",
+   "figure": "340000; 3000000",
+   "type": "사실",
+   "source": "CEO스코어데일리",
+   "url": "https://ceoscoredaily.com/page/view/2022061309504039318",
+   "source_check": "원문 확인",
+   "verify": "일치",
+   "verify_note": "위치: 기사 본문 / 기사 「우아한형제들, '배민 서빙로봇' 장기대여 상품 출시」 2022-06-13. '렌탈 요금을 월 34만원(36개월 약정) 수준으로', '약정 만기 시 300만원을 내면 로봇을 영구 소유할 수 있다'. [대조 V4 2026-12-08]"
+  },
+  {
+   "id": "EV-0386",
+   "summary": "로봇 정보 사이트 Robotomated는 Aethon TUG를 구매가 $100,000, 연 유지보수 $15,000~20,000, RaaS 월 $3,500으로 제시함. 같은 사이트 2026년 3월 글은 대당 $120,000~160,000, RaaS 로봇당 월 $3,000~5,000으로 다르게 제시함.",
+   "figure": "100000; 15000~20000; 3500; 120000~160000",
+   "type": "추정",
+   "source": "Robotomated",
+   "url": "https://robotomated.com/explore/delivery/aethon-tug",
+   "source_check": "원문 확인",
+   "verify": "일치",
+   "verify_note": "위치: 제품 페이지(설명·TCO 섹션) / 원문: 현재가 '$100,000', TCO 섹션 'Est. $15,000–$20,000/year (15–20%)'(업계 평균 기준이라고 표기), 설명 'RaaS at $3,500/month', 'Updated Apr 2026'. 요약 후반의 '2026년 3월 글의 대당 $120,000~160,000, RaaS 월 $3,000~5,000'은 이 페이지가 아닌 다른 글 내용으로 이 주소에서는 확인 대상 아님. [대조 V10 2026-12-08]"
+  },
+  {
+   "id": "EV-1530",
+   "summary": "로지투데이(2025-09-09)는 시리우스재팬이 AMR 'FlexSwift' 구독(RaaS) 요금을 월 10만 엔에서 절반인 월 5만 엔(하루 약 1,667엔)으로 낮췄다고 적는다. 현장 조사 프로그램은 도입 약속이 필요 없다. 사례로 EC 물류 STOCKCREW와 시코쿠 고밀도 센터를 든다. 계약 기간·포함 범위는 적혀 있지 않다. (분야: 이커머스 풀필먼트)",
+   "figure": "100,000→50,000 / 1,667",
+   "type": "주장",
+   "source": "LOGISTICS TODAY",
+   "url": "https://www.logi-today.com/841671",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-1539",
+   "summary": "United Robotics Group의 'RaaS 임대·서비스 조건'(2024-10)은 계약을 견적서에 정한 고정 기간으로 두고, 인도 후 3일 안에 결함을 서면 통보하지 않으면 무결함 인도로 간주한다. 회사는 기간 중 마모·노화를 포함한 유지보수를 맡고 유지보수 중 정지는 요금 감액 사유가 아니며, 고객·제3자 귀책 손상 수리는 고객 부담이다. 연속 2회 또는 2개월분 이상 연체, 약정 장소 외 사용 등은 즉시 해지 사유이고, 반납 지연 시 지연 기간 요금의",
+   "figure": "3 / 2 / 125",
+   "type": "사실",
+   "source": "United Robotics Group 'Lease and Service Conditions RaaS'",
+   "url": "https://unitedrobotics.group/legal/lease-and-service-conditions-raas-en.pdf",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-0758",
+   "summary": "외식업체가 서빙로봇·태블릿·키오스크 등 무인화 기기를 렌탈했다가 폐업 등으로 중도 해지할 때 과도한 위약금, 설치비·할인금 반환 요구로 분쟁이 생긴다는 기사. 한국공정거래조정원 약관분쟁조정협의회가 지난 1년간 처리한 분쟁 조정 442건 중 렌탈 계약 분쟁이 124건(28.1%)이고 그중 93건이 외식업 분야였다.",
+   "figure": "442 / 124(28.1%) / 93",
+   "type": "사실",
+   "source": "SBS Biz",
+   "url": "https://biz.sbs.co.kr/amp/article/20000285668",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-0759",
+   "summary": "국내 서빙로봇은 2019년 상용화 후 2021년 약 3,200대 규모, 2022년 국내 누적 판매 추정 5,300여 대로 늘었고, 상당수가 3년 약정 렌털이어서 2023년부터 반환되는 중고 물량이 크게 늘 수 있다는 기사. 비로보틱스(우아한형제들 분사)는 통상 36개월 계약 이후 처분·재정비를 위해 인증 중고 프로그램을 준비했고, 빅웨이브로보틱스는 중고 로봇 마켓플레이스 '마이로봇솔루션'을 운영한다.",
+   "figure": "약 3,200(2021) / 5,300여(2022 누적 추정) / 36",
+   "type": "추정",
+   "source": "아시아경제",
+   "url": "https://view.asiae.co.kr/article/2023031308184485911",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-1776",
+   "summary": "한림대학교 강남성심병원 '로봇수술센터 Robot Surgical System 구매(재공고)' 물품규격서((학)일송학원 관리국 제2025-123-1호)의 공통사항은 설치·작동·교육 무상 제공, 수요기관 담당자 입회 아래 설치 테스트·시험 작동, 무상 하자담보 검수 후 인수일로부터 1년(계약상대자 추가 제안으로 연장 가능), 하자담보 기간 중 위치 이동 시 협의에 따라 무상 또는 실비, 단종 부속품의 수리·동등 부품 교체, 납품일 기준 제조 12개월 이내 장비, 기",
+   "figure": "1; 12; 3; 6",
+   "type": "사실",
+   "source": "한림대학교의료원((학)일송학원 관리국) 입찰 공고",
+   "url": "https://www.hallym.or.kr/chpfile/bid/20250704_F_2_2186.pdf",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  }
+ ],
+ "out": "docs/research/r3/desk/out/D4.json"
+}

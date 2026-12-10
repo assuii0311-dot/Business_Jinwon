@@ -1,0 +1,220 @@
+{
+ "batch": "D3",
+ "title": "경제성 계산 가정과 성과 수치 독립 측정",
+ "search_budget": 25,
+ "targets": [
+  {
+   "id": "R3-03",
+   "target": "운반 로봇 경제성 계산의 가정(H-03)",
+   "why": "핵심 계산 근거가 페이지 바뀜이거나 원문 대조에서 다르게 나왔다(EV-1254, EV-1255, EV-0388).",
+   "need": "가동 시간·인건비·대체 FTE 가정표 원문, LCC 연구 원문",
+   "method": "데스크·RFI",
+   "evidence_ids": "EV-1254, EV-1255, EV-0388"
+  },
+  {
+   "id": "R3-06",
+   "target": "성과 수치의 독립 측정(H-07)",
+   "why": "성공률이 공급사 주장(EV-1340, EV-2002)과 학술 수치(EV-1350, EV-1345)로 갈린다.",
+   "need": "성공·개입 정의가 붙은 원자료, 교대당 개입 횟수",
+   "method": "데스크·인터뷰",
+   "evidence_ids": "EV-1340, EV-2002, EV-1350, EV-1345"
+  }
+ ],
+ "hypotheses": [
+  {
+   "id": "H-03",
+   "hypothesis": "운반 로봇 경제성이 공급사·디렉터리 계산(단기 회수)과 학술·공공 연구(사람보다 비쌀 수 있음)에서 반대로 나오는 것은 가동 시간(24시간 가정), 인건비 단가, 대체 인원 가정의 차이로 설명된다.",
+   "counter_hypothesis": "같은 가동 시간·인건비·대체 인원 가정을 넣어도 두 계열 계산의 방향이 갈린다.",
+   "support_ids_r2": "EV-0388, EV-1254, EV-1255, EV-1250",
+   "oppose_ids_r2": "",
+   "r3_check": "각 계산의 가정표 원문(가동 시간, 인건비, 대체 FTE)과 프라운호퍼 LCC 연구 원문(데스크). 국내 인건비(EV-1100, EV-1103)를 넣은 시산 가정 확인(데스크). 공급사 ROI 계산 가정(RFI)."
+  },
+  {
+   "id": "H-07",
+   "hypothesis": "운반·보관 자동화의 성공률·시간 절감·재고 절감 수치는 공급사·도입 기관 발표보다 독립 측정(학술 파일럿·공공 게재)에서 작게 나온다.",
+   "counter_hypothesis": "독립 측정 수치가 공급사 발표와 같은 크기로 나오거나, 차이가 '성공'·'도입'의 정의 차이로만 설명된다.",
+   "support_ids_r2": "EV-1350, EV-1345, EV-1386, EV-0537, EV-0545, EV-0543",
+   "oppose_ids_r2": "EV-0149, EV-1733, EV-1725, EV-0464",
+   "r3_check": "성공·개입 정의가 붙은 원자료와 FDA MAUDE·리콜 DB(데스크). 교대당 개입 횟수(병원 운영자 인터뷰). 공급사 발표 수치의 측정 방법(RFI)."
+  }
+ ],
+ "known_evidence": [
+  {
+   "id": "EV-1254",
+   "summary": "검색 결과 요약: Robotomated의 '의료 로봇 ROI 분석' 글은 대부분 병원이 인력 재배치와 배송 오류 감소로 12~18개월 안에 ROI를 본다고 주장하고, 300병상·TUG 5대 모형에서 간호 시간 가치를 빼면 연 순절감 $300,000, 회수 38개월이라고 제시한다.",
+   "figure": "12~18 / 5 / 300,000 / 38",
+   "type": "추정",
+   "source": "Robotomated 'Healthcare robot ROI analysis'",
+   "url": "https://robotomated.com/learn/cost/healthcare-robot-roi-analysis",
+   "source_check": "미확인(검색 결과 요약에서 옮김)",
+   "verify": "페이지 바뀜·삭제",
+   "verify_note": "앞 대조: 페이지 바뀜·삭제 / 다시: 페이지 바뀜·삭제 / HTTP 410 Gone (1회 재시도) / 다른 원문 못 찾음 - 검색어: 'robotomated healthcare robot ROI analysis TUG 300-bed payback 38 months'. 같은 발행처의 다른 글(robotomated.com/learn/medical/robots-for-hospital-logistics)을 열었으나 역시 HTTP 410. 검색 결과 요약에는 38개월·$300,000이 400병상 모형으로 나왔으나 원문 확인 안 됨 [S6"
+  },
+  {
+   "id": "EV-1255",
+   "summary": "검색 결과 요약: 프라운호퍼 IMW 연구팀이 병원 반송 로봇의 경제성을 구매부터 폐기까지의 수명주기비용(LCC)으로 분석했고, 로봇이 추가 반송 업무를 맡아 충전 시간을 포함해 24시간 가동할 때 비용 효율이 높아진다고 정리됐다.",
+   "figure": "24",
+   "type": "추정",
+   "source": "Fraunhofer IMW 뉴스 'Analysing the economic efficiency of transport robots'",
+   "url": "https://www.moez.fraunhofer.de/en/news/transportation-robot.html",
+   "source_check": "원문 확인(다른 원문)",
+   "verify": "페이지 바뀜·삭제 → 다른 원문 일치",
+   "verify_note": "앞 대조: 페이지 바뀜·삭제 / 다시: 페이지 바뀜·삭제 / 연 주소: https://www.imw.fraunhofer.de/en/news/transportation-robot.html / 308 → imw.fraunhofer.de 같은 경로, HTTP 404 (2026-12-09 재시도) / 다른 원문 일치: https://ipa.fraunhofer.de/en/press-media/press_releases/a-new-robot-for-the-healthcare.html (Fraunhofer IPA 보도자료(2022-03-11))"
+  },
+  {
+   "id": "EV-0388",
+   "summary": "Relay Robotics는 공식 월 요금을 공개하지 않음. 한 로봇 디렉터리는 RaaS 월 $5,000~15,000을 서비스로봇 일반 추정치로 제시했고, Relay 블로그는 로봇 시간당 비용 $10을 정규직 인건비와 비교하는 계산을 게시함.",
+   "figure": "5000~15000; 10",
+   "type": "추정",
+   "source": "Origin of Bots / Relay Robotics 블로그",
+   "url": "https://relayrobotics.com/blog/cost-savings-of-autonomous-delivery-robots-for-hospitals-and-hotels",
+   "source_check": "원문 확인",
+   "verify": "일부 다름",
+   "verify_note": "원문 수치: FTE $10/시간, Relay 로봇 $3.69/시간 / 원문 시점: 2019-11-06 / 위치: 본문 5) Relay Can Save Thousands Per Month: FTE vs. Relay 아래 표 이미지 / 블로그(2019-11-06, \"Cost Savings of Autonomous Delivery Robots for Hospitals and Hotels\")의 표 이미지(Escenario Example: 24/7 운영, 하루 24회 배송, 회당 10분, \"Average FTE Rate $40 per hou"
+  },
+  {
+   "id": "EV-1340",
+   "summary": "Relay Robotics 홈페이지·병원·호텔 페이지: 잠금 수납함 41L(10갤런)에 크기가 다른 삽입 빈, FAQ는 '인증 옵션이 약사에게 병원 내 모든 약 배송의 검증 가능한 기록을 준다'고 적고 병원 페이지는 '종단 간 chain of custody 추적'을 듦. 수치: 누적 150만 건 이상, 월 2.5만 건 이상(홈), 월 3만 건·병원당 월 800건 이상·병원당 월 150시간 이상 절감(병원 페이지), 성공률 99.8%. 병원 로고 Johns Hop",
+   "figure": "41; 1.5M; 30K; 800",
+   "type": "주장",
+   "source": "Relay Robotics 웹사이트",
+   "url": "https://www.relayrobotics.com/relay-delivery-robots-for-hospitals",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-2002",
+   "summary": "아시아경제(2026-03-16): 카카오모빌리티는 2024년 로보티즈와 업무협약 후 로봇 서비스 '브링(BRING)'을 신라스테이 서초, 반얀트리 클럽 앤 스파 서울 등 호텔에 상용 적용해 왔고, 일평균 로봇 가동률이 도입 초기 대비 약 8배 늘고 배송 성공률 100%, 한 호텔은 QR 주문과 결합해 룸서비스 매출이 약 3배 늘었다고 밝힘. 대수·승강기 연동 언급 없음 (분야: 호텔)",
+   "figure": "8 / 100 / 3",
+   "type": "주장",
+   "source": "아시아경제",
+   "url": "https://view.asiae.co.kr/article/2026031610244491183",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-1350",
+   "summary": "같은 HOSBOT 논문: SmartBox는 SmartRack 서랍에 꽂히면 전기기계식으로 잠기고, 사용자 식별 후 리니어 액추에이터가 잠금을 들어 올리면 5초 안에 손잡이를 들어 서랍을 빼야 하며, 다시 밀어 넣으면 기계적으로 재잠금. 웹 HMI는 사용자명·비밀번호로 접속하고 특정 SmartBox 잠금 해제·내용물 확인·이전 스캔 조회를 제공. 파일럿 3곳(폴란드 우치 의과대 2주, 마드리드 San Carlos 4주·사용자 25명 수용도 70.60/100, 네덜",
+   "figure": "5; 25; 70.60; 88.24; 95",
+   "type": "사실",
+   "source": "IEEE T-ASE HOSBOT 논문",
+   "url": "https://www.iris.unicampus.it/retrieve/f0124249-43e3-4091-a844-11c1871e59d3/Design_and_Performance_Evaluation_of_a_Modular_Mobile_Robot.pdf",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-1345",
+   "summary": "중국 국가인터넷정보판공실 게재 글(2022-06-07, 원 출처 국가약감국 계통 전재): 상하이교통대 의대 부속 루이진병원이 2020년 6월부터 운송 로봇 2대로 정맥배합센터(静配中心)→병동 수액 약품을 운송. 직원이 사번 카드(工号牌)로 로봇 상자 문을 열어 넣고 상자 코드를 스캔해 '적재 완료'를 누르며, 병동 간호사도 사번 카드로 문을 열어 약상자를 꺼내고 PDA로 스캔 서명. 2021년 6월까지 6개 병동, 운송 인력 1명 감축, 출차 2,384회, 43",
+   "figure": "2; 2384; 436800; 46785; 14060; 0.4614",
+   "type": "사실",
+   "source": "中国网信网(cac.gov.cn)",
+   "url": "https://www.cac.gov.cn/2022-06/07/c_1656239237921047.htm",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-1250",
+   "summary": "ScienceDaily(2000-05-22)는 아칸소대 Rossetti의 분석(1998년 버지니아대 보건과학센터 591병상 대상)을 전하며, 사람 운반원 15명(3교대×5명, 1인 평균 $21,344 복리후생 포함) 연 $448,228과 HelpMate 자율 로봇 6대 시스템(초기 구입·설치 $612,500, 연 운영비 $154,500)을 비교했다. 처음에 전부 설치하면 2년 5개월, 4년에 걸쳐 단계 설치하면 3년 6개월에 회수되며 5년간 최대 $600,000",
+   "figure": "448,228 / 612,500 / 154,500 / 2년5개월 / 3년6개월 / 600,000",
+   "type": "추정",
+   "source": "ScienceDaily(University of Arkansas 보도자료, Industrial Engineering Research Confer",
+   "url": "https://www.sciencedaily.com/releases/2000/05/000522082404.htm",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-1386",
+   "summary": "ORB(Operating Room Bot, arXiv 2509.15600, CMU Robotics Institute, IEEE CASE 2025 채택): Fetch 모바일 매니퓰레이터(7자유도 팔, CZ EVS01 흡착 그리퍼, Jetson AGX Orin, ROS2)로 모의 병원 물품실에서 상자·병 3종을 다뤘다. 회수 16/20(80%), 재입고 48/50(96%), 연속 루프 11/12(92%), 평균 소요 회수 3분·재입고 2분·연속 12분. 회수 실패 ",
+   "figure": "80 / 96 / 92",
+   "type": "사실",
+   "source": "arXiv 2509.15600 'ORB: Operating Room Bot'",
+   "url": "https://arxiv.org/html/2509.15600v1",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-0537",
+   "summary": "Mir·Nishwa·Lee의 체계적 문헌고찰(Healthcare, 2026-02)은 PRISMA 2020을 따르고 PROSPERO(CRD420261285936)에 사전 등록했으며, PubMed/MEDLINE·Scopus·Web of Science·IEEE Xplore·ACM DL 5개 DB에서 2020-01~2025-08 연구를 찾아 2,847건 중 17편을 포함했다. 17편 중 병원 물류 연구는 3편(Rondoni 등 HOSBOT·TIAGo, Nam 등 Vib",
+   "figure": "2847→17(물류 3)",
+   "type": "사실",
+   "source": "Healthcare (Basel) 14(5):572, Mir et al. 'Embodied Artificial Intelligence in He",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12985249/",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-0545",
+   "summary": "Babalola 등 'A systematic review of collaborative robots for nurses'(Frontiers in Robotics and AI 11:1398140, 2024-06)는 PRISMA에 따라 ACM·IEEE Xplore·PubMed·Web of Science에서 2018년 이후 문헌 28편을 포함했다. 서비스·물류 범주가 23편이나, TUG·Moxi 같은 상용 배송 로봇을 평가한 동료심사 연구는 포함 문헌에 없었고 저자는",
+   "figure": "28",
+   "type": "사실",
+   "source": "Frontiers in Robotics and AI 11:1398140 (PMID 38899066)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11186321/",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-0543",
+   "summary": "Marmaglio 등 'Autonomous Vehicles for Healthcare Applications: A Review on Mobile Robotic Systems and Drones in Hospital and Clinical Environments'(Electronics 12(23):4791, 2023-11)는 Scopus 단일 DB 검색(2023-04-12 갱신) 333건에서 45편을 포함했다. 지상 자율주행 차량을 다룬 문헌은 18%이고 물류 과",
+   "figure": "333→45",
+   "type": "사실",
+   "source": "Electronics (MDPI) 12(23):4791",
+   "url": "https://mdpi.com/2079-9292/12/23/4791",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-0149",
+   "summary": "스페인 대형병원(Cruces) 고가 의료소모품 RFID 스마트 캐비닛 도입·평가 연구에서 감독 인력이 물류 전 과정에 쓰는 시간이 기존 수기 방식 995분에서 RFID 428분으로 58% 줄었다고 보고한다. 연구는 바코드가 수작업 과정과 관련된 운영 문제를 여전히 안고 있다고 적는다.",
+   "figure": "995; 428; 58",
+   "type": "사실",
+   "source": "Implementation and Evaluation of a RFID Smart Cabinet to Improve Traceability an",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6853857/",
+   "source_check": "원문 확인",
+   "verify": "일치",
+   "verify_note": "위치: Abstract; Results(Time allocation results); Table 3; 바코드 문장은 Introduction / 연 주소: https://pmc.ncbi.nlm.nih.gov/articles/PMC6853857/ / 입력 주소는 301로 pmc.ncbi.nlm.nih.gov로 이동. 원문: '995 min with the traditional manual system vs. 428 min with RFID', 'reduced by 58%'; Introduction: 'barcode technology,"
+  },
+  {
+   "id": "EV-1733",
+   "summary": "Richardson 외(2014, 미국 의료디자인센터 게재)의 응급실 사전·사후 관찰(관찰 565회, 간호사 74명)은 사용 지점 물품 보관을 들인 뒤 간호사가 물품을 찾으러 병실을 나가는 횟수가 12시간 근무당 약 10회에서 1회로, 병상을 떠난 시간이 8시간 근무당 16분에서 2분으로 줄었다고 보고했다. 주간 근무 간호사·단일 병원만 관찰했다(분야: 병원)",
+   "figure": "565; 74; 10→1; 16→2",
+   "type": "사실",
+   "source": "The Center for Health Design(Richardson 외 2014)",
+   "url": "https://healthdesign.org/system/files/Richardson_Rupp_Long_Urquhart_Ricart_Newcomb_Myers_Kane-2014-CHD-KPS.pdf",
+   "source_check": "미확인(검색 결과 요약에서 옮김)",
+   "verify": "열리지 않음",
+   "verify_note": "앞 대조: 열리지 않음 / 다시: 열리지 않음 / HTTP 403 (healthdesign.org, 재시도 1회) / 다른 원문 못 찾음 - 논문 원문(Richardson 외, J Nurs Adm 2014;44(11):606-611, doi:10.1097/NNA.0000000000000133)의 서지 정보는 scholarlyworks.lvhn.org/emergency-medicine/276에서 확인했으나 초록·수치 없음. PubMed는 브라우저 확인 화면, core.ac.uk PDF는 403. 검색 요약에는 '12시간 근무당 10회"
+  },
+  {
+   "id": "EV-1725",
+   "summary": "Metsämuuronen 외(BMC Nursing 2020)는 핀란드 쿠오피오대학병원 수술·마취과(OR)와 중환자실에 ADC를 들이기 전(2014)과 후(2016) 각 5일 관찰과 간호사 설문(346명 중 81명 응답, 23%)을 했다. OR의 약품 불출·준비 시간은 8시간 근무당 55분에서 23분으로 32분 줄었고 ICU는 거의 변화가 없었다. 반면 OR 간호사 94%·ICU 48%가 '다른 사람이 로그인한 상태에서 약을 꺼내는 일'이 매일 있다고 답했고, O",
+   "figure": "55→23; 94; 48; 37/21",
+   "type": "사실",
+   "source": "BMC Nursing(Metsämuuronen·Kokki·Naaranlahti·Kurttila·Heikkilä)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7168878/",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-0464",
+   "summary": "2022-11 보도: 병원약사회 실태조사에서 응답 101개 병원 중 37.6%가 ADC(약품자동불출캐비닛)를 도입·운영 중이며, 사용 병원의 90% 이상이 응급실에 설치했다. 수술실 기준 관련 업무 시간이 하루 평균 10.2시간에서 3.1시간으로 줄었고, 도입 37개 병원 중 11곳은 약사 처방감사 없이 충진약이 사용되었다.",
+   "figure": "37.6; 10.2→3.1; 11/37",
+   "type": "주장",
+   "source": "데일리팜 「응급실 등에 설치, 적시 투약 가능...이제는 ADC시대」",
+   "url": "https://dailypharm.com/user/news/33943",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  }
+ ],
+ "out": "docs/research/r3/desk/out/D3.json"
+}

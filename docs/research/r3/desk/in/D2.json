@@ -1,0 +1,371 @@
+{
+ "batch": "D2",
+ "title": "공공 입찰가와 소형 불출 캐비닛 구성",
+ "search_budget": 25,
+ "targets": [
+  {
+   "id": "R3-27",
+   "target": "병원 배송 로봇 국내 입찰가(H-29, H-30)",
+   "why": "공공 입찰 기록이 2건뿐이다(EV-2111, EV-2112).",
+   "need": "연도별 낙찰가·품목 단가",
+   "method": "데스크(나라장터)",
+   "evidence_ids": "EV-2111, EV-2112, EV-1536"
+  },
+  {
+   "id": "R3-18",
+   "target": "ADC·스마트 캐비닛 소형 구성(H-26)",
+   "why": "의원급 도입 기록이 없고 외래용 제품 소개는 주장이다(EV-0347, EV-0339).",
+   "need": "최소 구성 가격·크기, 국내 의원 도입처",
+   "method": "RFI·데스크(입찰 기록)",
+   "evidence_ids": "EV-0347, EV-0339, EV-1228, EV-1229"
+  }
+ ],
+ "hypotheses": [
+  {
+   "id": "H-29",
+   "hypothesis": "병원·의료용 자동화 장비 가격은 견적형으로만 나오고, 공개 가격은 병원 밖 소형 단품, 공공 입찰 기록, 일부 통신사 약관에서만 나온다.",
+   "counter_hypothesis": "병원용 장비 공급사 다수가 정가·요금표를 공개한다.",
+   "support_ids_r2": "EV-0388, EV-1237, EV-2426, EV-1228, EV-1229",
+   "oppose_ids_r2": "EV-1536, EV-1191, EV-1239, EV-1667, EV-0304",
+   "r3_check": "나라장터 병원용 장비 입찰·낙찰 기록(데스크). 공급사 가격표(RFI·견적)."
+  },
+  {
+   "id": "H-30",
+   "hypothesis": "국내 실내 운반 로봇(병원용 포함) 가격과 렌탈료는 하락하는 방향이다.",
+   "counter_hypothesis": "부품 가격·관세·공급사 철수로 납품가·렌탈료가 오르거나 공급이 줄어든다.",
+   "support_ids_r2": "EV-0378, EV-0376, EV-0379, EV-1530, EV-0395",
+   "oppose_ids_r2": "EV-2118, EV-2119, EV-2456",
+   "r3_check": "국내 병원 배송 로봇의 연도별 납품가(데스크: 입찰 기록). 공급사 가격 변경 이력(RFI)."
+  },
+  {
+   "id": "H-26",
+   "hypothesis": "ADC·스마트 캐비닛·소형 GTP·VLM의 공급사 최소 구성(가격·바닥 면적·높이)은 의원 예산·공간 범위를 넘고, 그래서 중소병원·의원 도입 기록이 드물다.",
+   "counter_hypothesis": "의원급·소형 클리닉에서 최소 구성 자동 보관 장비가 운영된 기록이 있고, 가격 하한이 의원 예산 범위 안에 있다.",
+   "support_ids_r2": "EV-1404, EV-1433, EV-1428, EV-0301, EV-1667, EV-1228, EV-1229",
+   "oppose_ids_r2": "EV-0347, EV-0339, EV-0344, EV-1234, EV-0304, EV-1418",
+   "r3_check": "소형 ACR·ADC 최소 구성의 실제 도입처(RFI·인터뷰). 의원급 공간·천장고 실측(현장 관찰). 나라장터 ADC 입찰 기록(데스크)."
+  }
+ ],
+ "known_evidence": [
+  {
+   "id": "EV-2111",
+   "summary": "(재)경남로봇랜드재단 '서비스로봇 공통플랫폼 제작·실증 사업 로봇 시범운영환경(실내환경) 도입로봇 4종4대 구매·설치'(R25BK01143887-000, 2025-11-12, 제한경쟁)는 추정가격 272,727,273원, 배정예산 300,000,000원. 품목 단가는 안내용로봇 80,300,000원, 자율주행플랫폼로봇 78,100,000원·93,500,000원·48,100,000원. 낙찰자 주식회사 로봇앤모어, 낙찰금액 291,500,000원(106.88%), ",
+   "figure": "291,500,000",
+   "type": "사실",
+   "source": "산군(나라장터 공고 집계)",
+   "url": "https://www.sankun.com/bid-info/_5Vy2Obxq1snJ6MtMpn79xPeoKidiwJcsziKpCjSX6U",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-2112",
+   "summary": "인하대학교 '자율이동로봇 구매'(R26BK01611436-000, 2026-07-01, 일반경쟁)는 추정가격 21,552,564원, 배정예산 23,707,820원. 개찰 결과는 공개되지 않음 (분야: 대학 연구)",
+   "figure": "21,552,564",
+   "type": "사실",
+   "source": "산군(나라장터 공고 집계)",
+   "url": "https://www.sankun.com/bid-info/RGSvesn658iBDPlU0-qbb30vHrDzYAK7dEfX-6rour8",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-1536",
+   "summary": "같은 KT 약관 제3장 AI실내배송로봇은 '음식, 음료, 어매니티, 검체, 서류 등'을 제한된 실내에서 지정 장소로 배송하는 서비스로 정의되며 판매형만 있다. 일시불 4,525만원 또는 12·24·36개월 할부 월 393만·205만·141.5만원(총 4,711만·4,897만·5,092만원)에 서비스 이용료 월 5만원(관제플랫폼·로보케어앱), KT 무선상품 별도 가입이 필요하다. 로봇설치비 450만원/대, 엘리베이터 연동비 500만원/대(환경에 따라 추가), 자동",
+   "figure": "4,525만 / 393만·205만·141.5만 / 5만 / 450만 / 500만 / 180만+60만 / 6.5만",
+   "type": "사실",
+   "source": "KT 'KT AI 로봇 이용약관'",
+   "url": "https://corp.kt.com/attach/board/BS00000004/10411/KT+AI+%EB%A1%9C%EB%B4%87+%EC%9D%B4%EC%9A%A9%EC%95%BD%EA%B4%80+%EB%B0%8F+%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EC%B2%98%EB%A6%AC%EB%B0%A9%EC%B9%A8_240710.pdf",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-0347",
+   "summary": "BD Pyxis MedFlex 1000/2000은 외래·비급성 환경(의원 포함)의 약품 불출과 의료 소모품 보관용 자동 불출 캐비닛으로 소개된다.",
+   "figure": "",
+   "type": "주장",
+   "source": "BD Pyxis MedFlex",
+   "url": "https://bd.com/en-us/products-and-solutions/products/product-families/pyxis-medflex",
+   "source_check": "원문 확인",
+   "verify": "일치",
+   "verify_note": "위치: 제품군 페이지 제목·소개·FAQ / \"BD Pyxis™ MedFlex 1000 and 2000\", \"busy outpatient and non-acute healthcare environments\", physician clinics 등 사용처, \"Medical supply storage with adjustable shelving\". [대조 V11 2026-12-08]"
+  },
+  {
+   "id": "EV-0339",
+   "summary": "Zimbis는 치과 재고관리용 스마트 캐비닛 신제품군을 내놓았으며, 품목이 재주문 수준에 이르면 공급사에 자동 발주하고 통제약물은 DEA 기준 거래 기록을 남긴다고 설명한다. Zimbis 1000은 월 구독으로 제공.",
+   "figure": "",
+   "type": "주장",
+   "source": "Dental Products Report",
+   "url": "https://www.dentalproductsreport.com/view/zimbis-all-new-line-smart-cabinets-introduced-advanced-solution-dental-inventory-mana",
+   "source_check": "원문 확인",
+   "verify": "일부 다름",
+   "verify_note": "원문 시점: 2020-01-09 / 위치: 제품 소개 기사 (2020-01-09) / 자동 발주('ZIMBIS automates the ordering process to the suppliers when items reach reorder levels')와 'ZIMBIS 1000 is available now through a simple monthly subscription'은 원문에 있음. 통제약물 DEA 기준 거래 기록은 원문에 없음('DEA'·'controlled' 문자열 없음); 원문은 'FDA-compliant safe"
+  },
+  {
+   "id": "EV-1228",
+   "summary": "충청남도 천안의료원 '전자동 약품 분배 캐비닛 시스템 1set 구매'(공고번호 R26BK01477841-001, 2026-04-21 변경공고, 일반경쟁)의 추정가격은 154,545,455원(부가세 15,454,545원 별도), 기초금액·배정예산 170,000,000원이며 품목은 '약품장' 1식(규격서 참조)이다. 참가 4개사, 집계 사이트에 공개된 투찰 1건은 파우스 165,000,000원(투찰율 106.76%)이다.",
+   "figure": "154,545,455 / 170,000,000 / 165,000,000",
+   "type": "사실",
+   "source": "산군(나라장터 입찰정보 집계)",
+   "url": "https://www.sankun.com/bid-info/MxEZEtMEQwh65MFfBcVYtgzDOQcyNH1rFb-2-My5204",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-1229",
+   "summary": "(사)전국지방의료원연합회가 공고한 '서산의료원 의료장비 공동구매(약품분배캐비닛 외 1종)'(R26BK01578019-000, 2026-06-12, 일반경쟁)는 추정가격 365,000,000원, 배정예산 401,500,000원, 품목분류 '약품분배기및포장기' 수량 3, 단가 133,833,333원, 납품조건 현장설치도다. 낙찰자 메디노바, 낙찰금액 389,000,000원(낙찰율 106.58%), 참가 2개사로 표시된다.",
+   "figure": "365,000,000 / 401,500,000 / 133,833,333 / 389,000,000",
+   "type": "사실",
+   "source": "산군(나라장터 입찰정보 집계)",
+   "url": "https://www.sankun.com/bid-info/5qE-4EzBt0z8ZhVHRiLzQ-UEuSOGXusjaVCQUb5Hj1w",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-0388",
+   "summary": "Relay Robotics는 공식 월 요금을 공개하지 않음. 한 로봇 디렉터리는 RaaS 월 $5,000~15,000을 서비스로봇 일반 추정치로 제시했고, Relay 블로그는 로봇 시간당 비용 $10을 정규직 인건비와 비교하는 계산을 게시함.",
+   "figure": "5000~15000; 10",
+   "type": "추정",
+   "source": "Origin of Bots / Relay Robotics 블로그",
+   "url": "https://relayrobotics.com/blog/cost-savings-of-autonomous-delivery-robots-for-hospitals-and-hotels",
+   "source_check": "원문 확인",
+   "verify": "일부 다름",
+   "verify_note": "원문 수치: FTE $10/시간, Relay 로봇 $3.69/시간 / 원문 시점: 2019-11-06 / 위치: 본문 5) Relay Can Save Thousands Per Month: FTE vs. Relay 아래 표 이미지 / 블로그(2019-11-06, \"Cost Savings of Autonomous Delivery Robots for Hospitals and Hotels\")의 표 이미지(Escenario Example: 24/7 운영, 하루 24회 배송, 회당 10분, \"Average FTE Rate $40 per hou"
+  },
+  {
+   "id": "EV-1237",
+   "summary": "일본 IT 비교 매체 it-trend의 피킹 시스템 해설(2026-11 갱신)은 피킹 시스템 가격에 대해 공적 기관·조사회사가 공표한 시세 데이터를 확인하지 못했다고 쓰고, 표시기 방식은 표시기 수·배선·설치 공사 비용이 더해져 초기 비용이 커지는 경향이 있으며 제품 참고가격은 공개되지 않아 자료 청구로 확인하라고 안내한다.",
+   "figure": "",
+   "type": "주장",
+   "source": "IT트렌드(it-trend.jp) 피킹 시스템 기사",
+   "url": "https://it-trend.jp/picking-system/article/236-12163",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-2426",
+   "summary": "Cortico 글(NexHealth 가격 점검일 2026-11-19 표기): NexHealth는 예약·커뮤니케이션·서식·결제·보험 확인·분석 모듈 모두 '견적 필요'이고 지점별 설치비는 별도 협상이라고 적는다. Cortico 자체 요금은 FTE당 월 Essentials $86·Premium $119·Elite $199(의원 최소 월 $99), 환자 체크인 키오스크 소프트웨어는 Essentials·Premium에서 월 $150~$225(추가 단말 월 $50, 하드",
+   "figure": "86 / 119 / 199",
+   "type": "사실",
+   "source": "Cortico - NexHealth pricing and alternatives",
+   "url": "https://cortico.health/article/nexhealth-pricing-and-alternatives/",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-1191",
+   "summary": "Pharmazeutische Zeitung(2024-09-11, Treuhand Hannover 뉴스레터 인용): 약국 피킹 로봇(Kommissionierer)은 표준 입문형이 약 7만 유로부터, 모듈형은 10만 유로를 넘고 필수 유지보수 계약은 월 약 400~500유로다. 수명 동안 운영비로 구입가를 한 번 더 지불하게 된다. 컨설팅 경험상 인력 절감은 기대하기 어렵고 고객 증가·피크·결원 대응에 도움이 되며, 비용 상쇄에는 약 10% 고객 증가가 필요하다고 ",
+   "figure": "70,000~; 100,000 초과; 400~500; 10",
+   "type": "추정",
+   "source": "Pharmazeutische Zeitung / Treuhand Hannover",
+   "url": "https://www.pharmazeutische-zeitung.de/wann-lohnt-sich-ein-kommissionierer-149915/",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-1239",
+   "summary": "Voodoo Robotics 가격 페이지는 Starter Kit를 $5,000('일회성 하드웨어+연간 클라우드 라이선스')로 게시하고 구성은 클라우드 디스플레이 장치 10개, Turbo II 라우터 1대, 최대 50대용 클라우드 라이선스라고 적는다. 장치당 가격·볼륨 단가·설치비는 공개하지 않고 구성별 견적이며 '장치당 구독료 없음', 영구 서버 라이선스는 일회성(금액 미기재)이라고 한다.",
+   "figure": "5,000 / 10 / 50",
+   "type": "주장",
+   "source": "Voodoo Robotics Pricing",
+   "url": "https://voodoorobotics.com/pricing/",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-1667",
+   "summary": "Brightpick 가격 페이지(직접 열람): Autopicker RaaS는 로봇당 월 2,190달러부터, 3년 계약(장기 계약 추가 할인), 구현비 로봇당 1,000달러(최소 7만 달러), 설치당 최소 로봇 15대(RaaS·CapEx 공통). RaaS에 로봇·소프트웨어·유지보수·업그레이드·24/7/365 원격 지원·성능·처리량·가동률 보장이 포함되고 토트·랙만 CapEx. ROI는 RaaS 3~6개월, CapEx 1~2년이라고 주장 (분야: 이커머스·풀필먼트)",
+   "figure": "2,190 / 1,000 / 70,000 / 15",
+   "type": "사실",
+   "source": "Brightpick 'Solutions pricing'",
+   "url": "https://brightpick.ai/pricing/",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-0304",
+   "summary": "Pio P100이 2024년 5월 미국에 출시되며 초기 비용 85,999달러부터에 월 구독료가 추가되는 구조로 소개되었다.",
+   "figure": "85,999",
+   "type": "사실",
+   "source": "Robotics Tomorrow",
+   "url": "https://www.roboticstomorrow.com/news/2024/05/08/pio-brings-warehouse-robotics-system-to-the-us-to-automate-inventory-management-and-order-fulfillment-for-e-commerce-brands/22543",
+   "source_check": "원문 확인",
+   "verify": "일치",
+   "verify_note": "위치: 본문 / 원문: 'Starting at $85,999 plus a monthly subscription', 'launched in the U.S. with five new customers', 05/08/24. 월 구독료 금액은 원문에 없음. [대조 V10 2026-12-08]"
+  },
+  {
+   "id": "EV-0378",
+   "summary": "2019년 우아한형제들이 서빙로봇 딜리를 월정액 렌탈로 제공한다고 발표했으며, 2년 계약 기준 월 90만원으로 보도됨.",
+   "figure": "900000",
+   "type": "사실",
+   "source": "와우테일",
+   "url": "https://wowtale.net/2019/11/18/8861/",
+   "source_check": "원문 확인",
+   "verify": "일치",
+   "verify_note": "위치: 기사 본문(2019.11.18) / \"렌탈 가격은 2년 계약 기준 월 90만 원으로 책정됐다.\" [대조 V11 2026-12-08]"
+  },
+  {
+   "id": "EV-0376",
+   "summary": "배민 로봇 자회사 비로보틱스가 서빙로봇 렌탈과 영업배상책임보험이 포함된 안심케어 프로그램을 36개월 약정 월 29만9천원에 제공한다고 보도됨.",
+   "figure": "299000",
+   "type": "사실",
+   "source": "CIO Korea",
+   "url": "https://www.cio.com/article/3519368/%EB%B0%B0%EB%AF%BC-%EB%A1%9C%EB%B4%87-%EC%9E%90%ED%9A%8C%EC%82%AC-%EB%B9%84-%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4-%EC%9B%94-29-9%EB%A7%8C%EC%9B%90-%EC%84%9C%EB%B9%99%EB%A1%9C%EB%B4%87-%EC%83%81.html",
+   "source_check": "원문 확인",
+   "verify": "일치",
+   "verify_note": "위치: 기사 본문 / 원문(2024.04.16, '배민 로봇 자회사 비-로보틱스, 월 29.9만원 서빙로봇 상품 출시'): '299상품은 서빙로봇 렌탈과 함께 영업배상책임보험이 포함된 안심케어 프로그램을 36개월동안 월 29만 9,000원에 제공'. [대조 V10 2026-12-08]"
+  },
+  {
+   "id": "EV-0379",
+   "summary": "인건비 부담 비교 기사(‘30만원 vs 200만원’)에서 서빙로봇이 초기에는 월 50~100만원 수준이었으나 월 30만원 내외 상품이 나왔다고 서술됨.",
+   "figure": "500000~1000000; 약 300000",
+   "type": "사실",
+   "source": "지디넷코리아",
+   "url": "https://zdnet.co.kr/view/?no=20230307165036",
+   "source_check": "원문 확인",
+   "verify": "일치",
+   "verify_note": "위치: 본문 '요금 부담 낮춰…월 30만원 내외' 단락 / 원문: '초기에는 월 50~100만원을 부담해야 했지만 최근 30만원 내외로 이용할 수 있는 상품도 나왔다'. 기사 입력 2023/03/08 15:07(주소 번호는 20230307). [대조 V10 2026-12-08]"
+  },
+  {
+   "id": "EV-1530",
+   "summary": "로지투데이(2025-09-09)는 시리우스재팬이 AMR 'FlexSwift' 구독(RaaS) 요금을 월 10만 엔에서 절반인 월 5만 엔(하루 약 1,667엔)으로 낮췄다고 적는다. 현장 조사 프로그램은 도입 약속이 필요 없다. 사례로 EC 물류 STOCKCREW와 시코쿠 고밀도 센터를 든다. 계약 기간·포함 범위는 적혀 있지 않다. (분야: 이커머스 풀필먼트)",
+   "figure": "100,000→50,000 / 1,667",
+   "type": "주장",
+   "source": "LOGISTICS TODAY",
+   "url": "https://www.logi-today.com/841671",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-0395",
+   "summary": "Interact Analysis는 AGV·AMR 출하량이 두 배가 될 때마다 단가가 약 10~15% 하락할 것으로 보았고, APAC은 평균판매가(ASP)가 낮아 매출 성장이 느릴 것이라고 함.",
+   "figure": "10~15",
+   "type": "추정",
+   "source": "Robotics 24/7 (Interact Analysis 보고서 인용)",
+   "url": "https://www.robotics247.com/article/interact_analysis_report_find_mobile_robots_shipments_grew_70_in_2021",
+   "source_check": "원문 확인",
+   "verify": "일치",
+   "verify_note": "위치: 기사 본문(2022-12-23) / Ash Sharma: 'every time mobile robot (AGV and AMR) shipments double, prices will fall by around 10% to 15%.' / 'revenue growth in APAC regions will be slower out to 2027 because of the lower average selling price (ASP).' [대조 V6 2026-12-08]"
+  },
+  {
+   "id": "EV-2118",
+   "summary": "한국경제(2025-09-26·10-13): 배민 자회사 비로보틱스(2023년 분사, 첫해 매출 100억 원 돌파)가 전체 인력 30% 감축과 렌털·중고 사업 철수를 확정하고 신규 고객 영업을 사실상 중단했다고 보도. 중국 오리온스타의 납품가 인상이 공급망 의존 취약성으로 거론됨. 외식업계에서는 매출 부진으로 유지·보수 비용을 감당하지 못해 로봇을 중도 반납하거나 운영을 포기하는 매장이 있다고 함 (분야: 외식)",
+   "figure": "30",
+   "type": "사실",
+   "source": "한국경제",
+   "url": "https://www.hankyung.com/article/202509260082i",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-2119",
+   "summary": "같은 한국경제 기사: KT가 보유 AI 서빙로봇 단말 4,000대를 AJ네트웍스에 전량 매각하고 직접 판매를 중단해 위탁·전대 방식으로만 운영할 계획이라고 보도. 브이디컴퍼니(푸두로보틱스 제품 공급, 국내 서빙로봇 시장 약 80% 점유로 보도)는 부품 가격 인상과 서비스 비용 급증으로 수익성이 나빠졌고, 국산보다 20~30% 싸던 가격 이점도 줄었다고 함. 한국로봇산업협회 기준 국내 서빙로봇 시장의 70% 이상이 중국산 (분야: 외식)",
+   "figure": "4,000",
+   "type": "사실",
+   "source": "한국경제",
+   "url": "https://www.hankyung.com/article/2025101341501",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-2456",
+   "summary": "Interact Analysis 상반기 점검(2025-06, Rueben Scriven)은 고정형 자동화 전망은 2024년 실적이 좋아 올렸지만 모바일 로봇 전망은 크게 낮췄다고 밝혔다. 이유로 전체 시장(TAM)을 저·중처리량 사이트로 좁혀 과대 추정을 고쳤고, 일부 중국 제조사와 롱테일 업체의 판매·출하 수치가 부풀려진 것을 확인해 수정했으며, 관세로 부품 비용이 올랐다고 적었다. 단기·중기에는 기존 시설 개조(브라운필드)가 배치를 주도해 '더 작고 표적화된",
+   "figure": "공실률 미국 7%·영국 6.5%·베이징 14.8%·상하이 19.2%(2024)",
+   "type": "추정",
+   "source": "Interact Analysis 'Warehouse Automation Market Mid-Year Check'",
+   "url": "https://interactanalysis.com/insight/warehouse-automation-market-mid-year-check/",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-1404",
+   "summary": "Robotics 24/7(2023-05-12): Hai Robotics가 미국 기업용 파일럿 시스템을 내놓았다. 로봇 1~2대, 랙, 토트, 작업대 1개로 구성되고 총액 25만 달러 미만, 6개월 이내 구축, 이후 확장 가능하다고 소개. (분야: 공통)",
+   "figure": "1-2 / <250,000 / ≤6",
+   "type": "주장",
+   "source": "Robotics 24/7",
+   "url": "https://www.robotics247.com/article/hai_robotics_offers_pilot_systems_to_help_u.s_businesses_adopt_automation_leapfrog_competition",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-1433",
+   "summary": "Swisslog Healthcare BoxPicker 사양서(BPS-200, 2021): 약제부용 자동 보관(상온·냉장·이중온도·저높이형), 최소 2모듈(이중온도 3모듈), 최소 시스템 길이 3,525mm(상온), 모듈 폭 1,230mm·깊이 1,602mm·높이 2,991mm(저높이형 2,361mm), 빈 상태 최소 시스템 1,384kg, 최소 시스템 박스 436개(모듈당 240, 작업대 모듈 196), 박스 내부 349×178×77mm·최대 3kg, 시간당 최",
+   "figure": "3,525 / 436 / 220 / 2,991",
+   "type": "주장",
+   "source": "Swisslog Healthcare BoxPicker 사양서",
+   "url": "https://www.swisslog-healthcare.com/-/media/swisslog-healthcare/documents/products-and-services/pharmacy-automation/boxpicker/bps-200-boxpicker-specification.pdf",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-1428",
+   "summary": "Element Logic(AutoStore 통합사): 가장 작은 구성 중 하나가 빈 약 1,500개·로봇 3대·작업대 2개, 독일 Greendonkey는 빈 2,300개 미만·로봇 6대·캐러셀 포트 3개, 노르웨이 Jotron은 빈 1,500여 개(소형 선반 대비 면적 4~5배 절감), Viktoria는 빈 3,200개(인쇄소 옆 옛 정비소에 설치). 투자 회수 기간은 1년 미만~약 6년이라고 소개. (분야: 이커머스·제조·소매)",
+   "figure": "1,500 / 3 / 2 / 2,300 / 6",
+   "type": "주장",
+   "source": "Element Logic",
+   "url": "https://www.elementlogic.net/uk/?p=1481",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-0301",
+   "summary": "AutoStore 유통사 Kardex는 소매점 뒤편 소형 AutoStore 시스템이 약 100만 달러, 다국적 물류센터용 복잡한 시스템은 5,000만 달러 이상이며, 많은 시스템이 평균 300만~600만 달러라고 설명한다.",
+   "figure": "1,000,000 / 3,000,000~6,000,000 / 50,000,000+",
+   "type": "주장",
+   "source": "Kardex 블로그 'How Much Does AutoStore Cost?'",
+   "url": "https://www.kardex.com/en-us/blog/how-much-does-autostore-cost",
+   "source_check": "원문 확인",
+   "verify": "일치",
+   "verify_note": "원문 시점: 2025-07-18 / 위치: 본문 / 원문: 'a small system in the back of a retail store might cost $1,000,000', 'could cost upwards of $50,000,000', 'On average, many AutoStore systems cost between $3,000,000 - $6,000,000.' 게시 2025-07-18 [대조 V1 2026-12-08]"
+  },
+  {
+   "id": "EV-0344",
+   "summary": "Cubex는 동물병원용 자동 재고관리·불출 캐비닛과 클라우드 소프트웨어로, 생체인식·PIN 접근 통제, 통제약물 추적·대사, 실시간 재고, 자동 재주문, 감사 추적을 제공하며 Covetrus가 판매한다.",
+   "figure": "",
+   "type": "주장",
+   "source": "Covetrus Solutions - Cubex",
+   "url": "https://solutions.covetrus.com/cubex",
+   "source_check": "원문 확인",
+   "verify": "일부 다름",
+   "verify_note": "위치: Why Cubex? 절·사용 절차 / 있음: smart cabinets + cloud-based business intelligence, 'Inventory is automatically tracked and re-ordered when stock is low', 통제약물 'secure, accounted for' 자동 기록, fingerprint ID, Covetrus 사이트 판매. 없음: PIN 접근, 감사 추적(audit trail), 통제약물 대사(reconciliation; 원문은 'reconciling charge"
+  },
+  {
+   "id": "EV-1234",
+   "summary": "중고 장비 거래 사이트 Surplus Record에 CareFusion/BD Pyxis 'MedStation 327 anesthesia station ES'(2016~2017년식, 64대 보유) 매물이 $995로 올라 있고 '최근 판매됨'으로 표시된다. 단가 여부는 적혀 있지 않다.",
+   "figure": "995 / 64",
+   "type": "사실",
+   "source": "Surplus Record(판매자 Fram Fram LLC)",
+   "url": "https://surplusrecord.com/listing/carefusion-bd-pyxis-md-medstation-327-anesthesia-station-es-2016-2017-64-available-units-693432/",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  },
+  {
+   "id": "EV-1418",
+   "summary": "Bradford Systems(Modula 판매사) 멸균물품 수직 보관 페이지: Modula LIFT 높이 10~46ft(순적재 최대 132,486lbs), Sintes1 8~23ft, Modula Cube 높이 107.5in(낮은 천장용). 트레이당 최대 2,000lbs, 바닥 면적 최대 90% 절감 주장. Innomed(수술기구) 사례는 308 sq ft 바닥에 1,659 ft³ 저장, VLM 1대당 수술기구 약 2,400개. (분야: 병원 멸균물품·의료기기",
+   "figure": "10-46 / 107.5 / 2,000 / 2,400",
+   "type": "주장",
+   "source": "Bradford Systems",
+   "url": "https://bradfordsystems.com/healthcare/vertical-sterile-supply/",
+   "source_check": "원문 확인",
+   "verify": "",
+   "verify_note": ""
+  }
+ ],
+ "out": "docs/research/r3/desk/out/D2.json"
+}
