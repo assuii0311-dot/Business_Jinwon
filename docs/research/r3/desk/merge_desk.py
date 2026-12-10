@@ -108,6 +108,12 @@ def main(folder):
     hs = awb["가설 로그(R2에서 작성)"]
     hh = [c.value for c in hs[1]]
     cols = ["데스크 지지(2026-12-10)", "데스크 반대(2026-12-10)", "데스크 조건(2026-12-10)", "데스크 메모(2026-12-10)"]
+    pv_path = os.path.join(HERE, "provisional.json")
+    pv = json.load(open(pv_path, encoding="utf-8"))["verdicts"] if os.path.exists(pv_path) else {}
+    PVC = "데스크 잠정 판정(2026-12-10)"
+    if pv and PVC not in hh:
+        hs.cell(row=1, column=len(hh) + 1, value=PVC)
+        hh.append(PVC)
     for c in cols:
         if c not in hh:
             hs.cell(row=1, column=len(hh) + 1, value=c)
@@ -127,14 +133,20 @@ def main(folder):
         opp = sorted(set(ids(b, h.get("oppose_refs")) + hyp_ev.get(hid, {}).get("반대", [])))
         con = sorted(set(ids(b, h.get("condition_refs")) + hyp_ev.get(hid, {}).get("조건", [])))
         memo = []
+        def ev_ref(t, b=b):
+            # 묶음 근거 번호(e12)를 근거 ID로 바꾼다
+            return re.sub(r"(?<![A-Za-z0-9])e(\d+)(?![A-Za-z0-9])", lambda m: refmap.get(f"{b}:e{m.group(1)}", m.group(0)), t)
         if s(h.get("conditions")).strip():
-            memo.append("조건: " + s(h["conditions"]))
+            memo.append("조건: " + ev_ref(s(h["conditions"])))
         if s(h.get("gaps")).strip():
-            memo.append("남은 것: " + s(h["gaps"]))
+            memo.append("남은 것: " + ev_ref(s(h["gaps"])))
         q = h.get("queries", {}) or {}
         memo.append(f"검색어 지지 {len(q.get('support') or [])}개·반대 {len(q.get('oppose') or [])}개 ({b})")
         for c, v in zip(cols, [", ".join(sup), ", ".join(opp), ", ".join(con), "\n".join(memo)]):
             cell = hs.cell(row=rr, column=hci[c], value=v or "없음")
+            cell.alignment = Alignment(wrap_text=True, vertical="top")
+        if hid in pv:
+            cell = hs.cell(row=rr, column=hci[PVC], value=f"{pv[hid][0]}: {pv[hid][1]}")
             cell.alignment = Alignment(wrap_text=True, vertical="top")
     ts = awb["R3 심화 대상(R2 도출)"]
     hdr_row = None
