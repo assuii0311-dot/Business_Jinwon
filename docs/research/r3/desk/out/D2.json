@@ -1,0 +1,27 @@
+{
+  "batch": "D2",
+  "searches_used": 25,
+  "evidence": [
+    {"ref": "e1", "existing_ev": "", "targets": ["R3-18"], "hyps": ["H-26", "H-29"],
+     "stance": {"H-26": "반대", "H-29": "반대"},
+     "summary": "미국 의료용품 유통사 CME Corp 판매 페이지는 Capsa NexsysADC 4T 탁상형 자동 불출 캐비닛을 'As low as $22,681.09'로 게시한다. 구성은 3단 카세트(9빈) 1개, 첫해 연간 소프트웨어·지원비, 원격 구현 포함이고 보증 1년 뒤 연간 지원비가 필수(금액 미기재)다. 크기 60×52×45cm(화면 포함 높이 66cm), 빈 무게 100 lbs, 최대 150 SKU, 설치 최소 면적 25×27인치. 적합 용도로 LTC·critical access hospital·ASC·동물병원·치과 수술 등을 들고 '다른 ADC보다 약 40% 낮은 비용'이라고 적는다. GPO·정부·B2B 가격은 별도 상담.",
+     "figure": "22,681.09 / 60×52×45 / 66 / 100 / 150", "unit": "USD / cm / cm / lbs / SKU", "scale": "탁상형 캐비닛 1대(150 SKU)", "field": "약품 자동 불출(LTC·ASC·동물병원·치과)", "country": "미국",
+     "evidence_type": "사실", "source_name": "CME Corp 상품 페이지 'Capsa Healthcare NexsysADC 4T Compact Tabletop Automated Dispensing Cabinet'",
+     "source_type": "기업 자료", "url": "https://cmecorp.com/capsa-healthcare-nexsysadc-4t-compact-tabletop-automated-dispensing-cabinet.html",
+     "location": "상품 설명·가격 표시('As low as')·Specifications(Cabinet size, Weight, Mounting requirements, Warranty)·Well Suited For", "source_date": "2026-12", "lang": "en",
+     "source_check": "원문 확인", "note": "페이지 날짜 없음(2026-12-10 열람). 가격·치수는 판매 게시값, '40% 낮은 비용'과 용도 목록은 판매사 주장. 의원(physician office)은 용도 목록에 없음. 검색 요약에 나온 CDW 판매가($19,069.99)는 CDW가 403이라 열지 못함."}
+  ],
+  "targets": [
+    {"id": "R3-27", "need": []},
+    {"id": "R3-18", "need": []}
+  ],
+  "hypotheses": [
+    {"id": "H-29", "queries": {"support": [], "oppose": []}, "support_refs": [], "oppose_refs": ["e1"], "condition_refs": [], "conditions": "", "gaps": ""},
+    {"id": "H-30", "queries": {"support": [], "oppose": []}, "support_refs": [], "oppose_refs": [], "condition_refs": [], "conditions": "", "gaps": ""},
+    {"id": "H-26", "queries": {"support": [], "oppose": []}, "support_refs": [], "oppose_refs": ["e1"], "condition_refs": [], "conditions": "", "gaps": ""}
+  ],
+  "prices": [],
+  "cases": [],
+  "not_found": [],
+  "collection_notes": []
+}
