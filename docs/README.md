@@ -28,6 +28,7 @@
 
 - `requirements-decomposition.csv` / `.xlsx` 블루프린트 265단계 요구사항 분해표 1차(기성/개조/신규개발/수동/보류, 운영 단계, 관련 결정). xlsx에 집계·분류 기준 시트 포함
 - `numeric-baseline-template.md` 수치 기준서 양식(운영 규모, 품목, 키트, 공간, 시간, KPI 기준선)
+- `owner-request.md` 발주자께 보낼 자료 요청(2026-12-10): 개원 전 의원 기준 50개(먼저 받을 것 14개), 함께 정해 주셔야 할 것 6개(공사 규격 반영 권한, 공통 기반 예산 구분, 일정 조정 범위, 공급사 접촉 명의와 샘플 시험 예산, 방문·인터뷰 일정, 범위 회의), 자료 다루는 법. 공유용 문서: https://claude.ai/artifact/GkQqCVPWTtCdScXtpGjjmW
 - `rfi-draft.md` 공급사 정보 요청서 초안(공통 12, 자판기 12, AMR 10, 선반 4)
 - `vendor-candidates.md` 장비 후보사 1차 조사(AMR, ADC, 키트 피킹, 보조 장치, 출처)
 
