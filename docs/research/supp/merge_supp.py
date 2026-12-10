@@ -563,3 +563,6 @@ import sys
 FIX = os.path.normpath(os.path.join(B, "..", "fixes", "apply_fixes.py"))
 if os.path.exists(FIX) and glob.glob(os.path.join(os.path.dirname(FIX), "out", "F*.json")):
     subprocess.run([sys.executable, FIX, RES], check=True)
+DESK = os.path.normpath(os.path.join(B, "..", "r3", "desk", "merge_desk.py"))
+if os.path.exists(DESK) and glob.glob(os.path.join(os.path.dirname(DESK), "out", "D*.json")):
+    subprocess.run([sys.executable, DESK, RES], check=True)
