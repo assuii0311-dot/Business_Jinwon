@@ -1,0 +1,1329 @@
+{
+ "batch": "F2",
+ "records": [
+  {
+   "file": "tech-cards.xlsx",
+   "sheet": "기술 카드",
+   "id": "TE-D10",
+   "fields": {
+    "항목 ID": "TE-D10",
+    "세부 분류": "D 보관",
+    "주제": "스마트 선반",
+    "기능": "선반·빈·매트에 붙인 센서(중량, RFID, 카메라)로 재고 수량이나 결품을 자동으로 읽고, 정해진 값 아래로 내려가면 알림·자동 발주를 내는 선반.",
+    "작동 원리": "[중량] 빈·선반·매트 아래 로드셀이 무게를 재고 단위 무게로 나눠 개수로 환산, 무선(Wi-Fi·클라우드)으로 전송, 재주문점 도달 시 메일·FAX·API·ERP로 발주. [카메라] 빈 내부 카메라가 충전율을 판정(Würth iBin) 또는 매장 고정 카메라·이동 로봇이 선반을 주기적으로 촬영해 결품·가격표 대조(Focal Systems, Simbe). [RFID] 선반 레일을 따라 움직이는 리더로 위치 판별(한미IT 프리즈마), RFID 캐비닛(C5:e43, C5:e52).",
+    "대표 제품·공급사": "[병원] PAR Excellence(가중 빈, 특허), S-Mat 스마트매트 클라우드(일본 병원 사례), SupplyPro SupplyScale(B5:e19), Mettler Toledo SmartShelf(B5:e51), 한미IT / [제조] Bossard SmartBin Cloud·flex, Würth iBin·iPLACER·iSCALE pal, FUTEK 로드셀, S-Mat / [소매] Focal Systems, Simbe Robotics Tally",
+    "용량·처리량": "스마트매트 내하중 2kg(A6)~500kg(A3), Bossard 6/20/80kg / 일본 병원 1곳 약 1,500대 매트(日野病院) / 치과 의원 100대, 제조 500대, 호텔 900대",
+    "크기·설치 조건": "스마트매트 A6 14.8×10.5×3.5cm ~ A3 30×40cm, Wi-Fi 2.4GHz(RSSI -70 이상), 0~35℃, 냉장·냉동고 안 사용 가능(조건), IPX3, 건전지 3~5년(하루 1회 계측) / Vizient: 빈 사이 측면 간격 필요, 공조 급기구 근처 경량 품목 주의",
+    "다룰 수 있는 품목": "무게가 일정한 소모품·부품(나사, 의료재료, 기저귀, 린넨, 위생 소모품), 액체는 최대 용량 대비 비율 표시(스마트매트), 진열 상품(소매 카메라)",
+    "적용 사례": "[병원] 日野病院 약 1,500대로 의료재료·린넨 등 가시화, 千手堂病院 정수 점검 주 2~3회→주 1회(e21), 미국 병원 고사용 임상 구역의 가중 빈(Vizient 의견, e16) / [치과 의원] 스마트매트 100대, 재고량 30% 감소(e20) / [제조] 교세라 가고시마 고쿠부 공장·ISS山崎機械 등(e22), Bossard·Würth C-부품 VMI(e27~e29) / [소매] Walmart Canada Focal 70개 매장 시범 후 전 매장(2022, e24), Wakefern ShopRite 20+ 매장 시험(e25), 미국 식료품사 4+35개 매장 시범(e26), Walmart 미국 진열 스캔 로봇 중단(C7:e10) / [호텔] エフ・ジェイホテルズ, 新宿ワシントンホテル(e22)",
+    "연동 방식": "스마트매트: 메일·FAX·타 시스템 API 자동 발주 / Bossard: 클라우드→ARIMS / FUTEK 설명: 재고관리 시스템→유통사 ERP 보충 주문 / Focal: 매장 재고 시스템 연동",
+    "안전·인증": "S-Mat는 ISO/IEC 27001:2013 인증 표기",
+    "위생": "",
+    "유지보수": "건전지 교체(스마트매트 3~5년)",
+    "가격": "스마트매트 요금 비공개(비교 사이트 '문의') / Simbe는 60일 내 3~4배 ROI 주장 / PAR Excellence·Bossard·Würth 가격 미공개 / 가격 참고: 디지털 마약 캐비닛·ADC 가격대는 C5:e18",
+    "리드타임": "",
+    "알려진 문제": "가벼운 품목은 공조 바람에 잘못 셀 수 있음, 빈 간격 필요(Vizient, 검색 요약). 정확도가 설치 환경에 따라 표기보다 나빠질 수 있음(S-Mat 단서). 월마트 미국은 진열 스캔 로봇을 중단(C7:e10).",
+    "출처(근거 ID)": "EV-1607, EV-1608, EV-1609, EV-1610, EV-1611, EV-1612, EV-1613, EV-1614, EV-1615, EV-1616, EV-1617, EV-1618, EV-1619, EV-1620, EV-1172, EV-1621, EV-0171, EV-0203, EV-0684, EV-0692, EV-0765",
+    "상태": "R1 초안(2026-12-07)"
+   },
+   "flagged": [
+    {
+     "ev": "EV-1618",
+     "aliases": [
+      "E8:e27"
+     ],
+     "verify": "일부 다름",
+     "summary": "Würth Industrie Service의 iBin(검색 결과 요약)은 소형 부품 빈 안에 카메라 모듈(광학계+이미지 인식+CPU)을 달아, 빈이 배달될 때 찍은 사진을 충전율 100%로 삼고 이후 남은 재고를 스스로 감시해 필요 시 주문을 낸다고 브로슈어에 적는다. (분야: 제조)",
+     "figure": "",
+     "source_date": "",
+     "url": "https://www.wuerth-industrie.com/web/media/downloads/brochures/en_wis/ibin.pdf",
+     "verify_note": "위치: 브로슈어 2쪽, 6쪽 / 있음: 'Optical system with integrated camera and a centralized, multi-level image recognition system', 'CPU to process, transmit and analyze incoming data', 'In the future, the iBin module will independently monitor the remaining stock in the bin's interior and trigger orders as needed'(미래형 서술). 없음: 배달 시 찍은 사진을 충전율 100%로 삼는다는 문구 [대조 V7 2026-12-08]"
+    },
+    {
+     "ev": "EV-1621",
+     "aliases": [
+      "E8:e31"
+     ],
+     "verify": "일부 다름",
+     "summary": "서울시립대 산업공학 창의설계(캡스톤) 최종보고서(검색 결과 요약)는 로드셀 무게 감지로 재고 소진율을 파악해 주문이 필요한 품목을 자동 주문하는 시스템을 시제품으로 만들었다. 국내 병원·약국·편의점의 무게 센서 선반 상용 도입 사례는 이번 검색에서 확인되지 않았다. (분야: 공통 - 연구)",
+     "figure": "",
+     "source_date": "2022",
+     "url": "https://capstone.uos.ac.kr/mie/images/0/0f/1%EC%A1%B0_5_%EC%B5%9C%EC%A2%85%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf",
+     "verify_note": "위치: 표지·1.1 개발 과제의 개요 / 보고서 '로드셀을 활용한 무게 감지에 따른 자동주문 시스템', 과제팀 '세 공돌이', 개발기간 2022년 3~6월, 제출 2022-06-15. '제품의 무게를 감지하는 시스템을 통하여 재고 소진율을 파악하고 주문이 필요한 품목들을 자동으로 주문'은 같음. 학과는 '서울시립대학교 기계정보공학과'로 적혀 있고 요약의 '산업공학과'와 다름. 요약 뒷문장(국내 상용 도입 사례 미확인)은 조사자 메모. pdftotext로 읽음 [대조 V8 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "tech-cards.xlsx",
+   "sheet": "기술 카드",
+   "id": "TE-E01",
+   "fields": {
+    "항목 ID": "TE-E01",
+    "세부 분류": "E 출고 통제·디스펜싱",
+    "주제": "약품 자동 분배 캐비닛(ADC)",
+    "기능": "병동·응급실·수술실·외래 등 진료 현장에 약품을 보관하고, 인증된 사용자가 약사 검토를 거친 환자 처방(프로파일 모드)이나 오버라이드·비프로파일 모드로 꺼내며, 모든 인출·반납·폐기·재고 조사를 기록한다. 보충 알림, 마약류 블라인드 카운트·자동 불일치 점검·원격 보고를 한다.",
+    "작동 원리": "메인 캐비닛(콘솔·컴퓨터)에 화면 없는 보조 캐비닛을 연결한다. 서랍별 보안 등급: 잠금 뚜껑 포켓·잠금 빈(한 번에 선택 약 하나만 열림, BD CUBIE·Omnicell 잠금 빈), MiniDrawer, 조명 매트릭스(가이딩 라이트), 저보안 매트릭스(최대 96칸), 리턴 빈. 지문·지정맥 등 생체 인증, 바코드 보충·확인, 약제정보시스템 연동 처방 프로파일. Advantech는 RFID 빈별 전자잠금+중앙 키 이중 잠금.",
+    "대표 제품·공급사": "BD Pyxis MedStation ES(·Pyxis Pro, MedFlex는 1차 B7), Omnicell XT·Titan XT(OmniSphere 클라우드)·구형 OmniRx/Color Touch·XT CSM, 제이브이엠 INTIPharm, Advantech AMiS-870(medTRx), PHC 주사약 불출 시스템(약제부 중앙형, 일본). Swisslog 병동형 ADC는 이번 수집에서 자료 미확보.",
+    "용량·처리량": "Omnicell 1셀 보조 104~1,752품목, 잠금 빈 서랍 최대 24품목, 매트릭스 최대 96빈(2015 사양). Advantech 기본 96 RFID 빈. PHC 주사약 불출 700시용/시간 이상(메이커 주장).",
+    "크기·설치 조건": "Pyxis ES 메인 57.9×67.8cm 바닥, 높이 37.3(0서랍)·70.9(2서랍)·138.2cm(4·6서랍); 보조 7서랍 57.9×68.6×119.4, 반높이 컬럼 78.7×71.1×109.2, 싱글 컬럼 78.7×71.1×201.9, 더블 컬럼 132.1×71.1×201.9cm. Omnicell 1셀 보조 26.75×77.56×24.47in·빈 상태 500lb, 사방 4in 이격, 실내 22℃ 이하, 캐비닛당 콘센트, 내장 UPS, 문 열림 포함 깊이 48in.",
+    "다룰 수 있는 품목": "경구·주사 약품, 마약류(잠금 빈·블라인드 카운트), 냉장 약(ADC 냉장고·MedChill), 진료 재료(INTIPharm 주장, Omnicell 혼합 캐비닛). Lichtner 연구: 다회용 액상 마약류 등 일부 마약류는 ADC에 맞지 않음. / 동물병원 통제약물(부프레노르핀, 안락사 용액, 미다졸람, 부토르파놀, 알팍살론, Simbadol, 하이드로모르폰, 트라마돌, e45)",
+    "적용 사례": "[병원] 국내: 병원약사회 설문 101개 병원 중 37.6% 운영(2022), 38곳→61곳 이상(2023말), 응급실 설치율 90% 이상, 보라매병원(2023-03 조제실, 병동·응급실 등 3곳), 서울성모병원(2015 운용 보고서 인용, 1차 B7 시범 운영 보도). 해외: 샌프란시스코 ZSFG·LHH Omnicell(리스→2022 매입), 시드니 아동병원 ICU Omnicell(2019), VA 의료시설 비프로파일 캐비닛(FY2024), 메인주 정신병원 2곳 Pyxis ES 교체(7년 기간), Advantech 미상 병원, 일본 柏厚生総合病院(약제부 주사약 불출). / [동물병원] 일리노이대 수의과대학 교육병원: ADC(Cubex·Omnicell 예시)로 통제약물 관리, 야생동물 진료소 병동 비축분 8개 통제약물만 ADC에 두고 약사·기술원·승인 인원만 접근, 방사선종양·영상진단은 벽걸이 잠금함(정책 2023-12 시행, e45), 통제약물 매일·비통제약 주 1회 재고조사, 개별 빈 배정, 학생·보조원은 1회 용량만(SOP 검색 요약, e46), Cubex 유지 SOP(B7:e80). Cubex 동물병원 3,500곳 이상 주장(C5:e51). / [실험실] 로체스터대 연구실(동물 연구실 포함) 통제약물 정책은 별도 절차를 두나 ADC 사용 여부는 확인 못함(e47). / [약국·제조] 소매 약국·제조 현장의 ADC형 장비 사례는 이번 수집에서 찾지 못함.",
+    "연동 방식": "약제정보시스템(PIS)·EHR·ADT 연동, BD Coordination Engine·Enterprise Server(VMware), Active Directory; Omnicell OmniCenter 서버·OmniSphere 클라우드(자동 업데이트); Advantech USB·Open API; JVM 처방 연계; 마약류 거래 로그 원격 보고. / 동물병원: ADC 임시 환자 기능으로 HIS 계정 없는 환자 기록, 별도 HIS(RaptorMed)에 투여 병행 기록(e45); Cubex-ezyVet·IDEXX 연동(C5:e51)",
+    "안전·인증": "Omnicell AWS·Supply Mobile Cart CSA·CE 의료 전기기기, 캘리포니아 내진 문서(OPA), OmniSphere HITRUST. 국내 병원약사회 ADC 활용 가이드라인 권고안(충진주기·처방감사 완료 절차·바코드 이용; 검색 요약). VHA 정책은 마약류 전 과정 전자 추적 요구. / 동물병원 ADC 로그를 접근·투여·폐기 거래 기록으로 인정(일리노이대 SOP, e46)",
+    "위생": "",
+    "유지보수": "제조사 원격 지원·현장 지원. SF 사례 연간 지원비 ZSFG $453,012, LHH $44,340. Omnicell XTExtend 콘솔 교체(하위 호환), ServerScale 서버 구독, CarePlus 서비스.",
+    "가격": "판매사 가이드(MedServe) 5년 기준 대당 $30,000~100,000(주장). SF 보건국 5년 계약 $3,334,120(리스 장비 매입 $2,607,882+지원), 이전 리스 최종가 $9,881,201·유지보수 $2,169,510. VA Omnicell 발주 $230,972, $358,686.43(검색 요약). 메인주 Pyxis ES 7년 장비 기간 할인가(금액 미확인). 국내 가격 미확인.",
+    "리드타임": "",
+    "알려진 문제": "약물오류 보고의 약 15%가 ADC를 출처로 적고 그중 23%가 고위험 약물(PA 2005). 우회: 과다 오버라이드, inventory 기능 인출, 처방보다 많은 양 인출, 캐비닛 열린 동안 여러 환자 약 인출. 알파벳 목록에서 유사 이름 약 선택 오류 → 오버라이드 검색 5글자 요구 권고(ISMP). 일부 마약류 부적합으로 금고+종이 장부 병행, 냉장 마약 무증인 접근, 불일치 사유를 일반 'error'로 입력(Lichtner 2023). 비프로파일 캐비닛 일반 코드 인출 23,500건 중 46% 환자 추적 불가(VA OIG 2025). 국내 ADC 도입 37곳 중 11곳 처방감사 없이 사용(2022). 일일 감사로 불일치 33%→13%(검색 요약). 오버라이드율 국가 기준 없음(사우디 연구).",
+    "출처(근거 ID)": "EV-0659, EV-0664, EV-0665, EV-0666, EV-0667, EV-0668, EV-0669, EV-0670, EV-0671, EV-0672, EV-0673, EV-0674, EV-0675, EV-0676, EV-0677, EV-0678, EV-0679, EV-0680, EV-0681, EV-0682, EV-0693, EV-0323, EV-0347, EV-0373, EV-1719, EV-1720, EV-1721, EV-0372, EV-0691",
+    "상태": "R1 초안(2026-12-07)"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0682",
+     "aliases": [
+      "C5:e41"
+     ],
+     "verify": "일부 다름",
+     "summary": "미국 보훈부(VA)의 Omnicell ADC 관련 발주가 검색 결과에 금액 합계로만 나왔다: 인디애나폴리스 기존 시스템 부속·서비스 $230,972, 머스코지 기본+옵션 총액 $358,686.43, 앵커리지 발주는 Omnicell NAC FSS 계약 고정가에서 할인 적용.",
+     "figure": "230,972; 358,686.43",
+     "source_date": "2025",
+     "url": "https://www.highergov.com/contract-opportunity/6530-automated-disp-36c25025n0995-award-36f79723d007336c25025n0995-omnicell-inc-2d16e",
+     "verify_note": "원문 수치: $230,972.11 (인디애나폴리스만) / 원문 시점: 2025-09-08 (Award Date) / 위치: Award Notice 36C25025N0995 Overview / 이 페이지는 인디애나폴리스 RLR VAMC 건만 다룸: Omnicell, Reported Award $230,972, Award Date Sept. 8, 2025. 머스코지 $358,686.43와 앵커리지 할인 발주는 이 페이지에 없음. [대조 V11 2026-12-08]"
+    },
+    {
+     "ev": "EV-0323",
+     "aliases": [
+      "B7:e31"
+     ],
+     "verify": "일부 다름",
+     "summary": "BD는 약제 자동화 포트폴리오로 의약품 보관, 재고관리, 조제 준비·포장, 불출을 제시하며 브랜드로 Pyxis(ADC), Rowa(약국 로봇), Parata(블리스터 포장·바이알 충전), Cato를 운영한다. 제네바대학병원(HUG)에 Pyxis·Rowa·Cato를 함께 적용한 사례를 소개.",
+     "figure": "",
+     "source_date": "",
+     "url": "https://www.bd.com/en-us/products-and-solutions/solutions/medication-management-solutions/enterprise-medication-management-solution",
+     "verify_note": "위치: Enterprise Medication Management Solutions 페이지(Acute/Ambulatory 제품 목록) / 페이지는 제품을 Acute·Ambulatory로 묶어 HealthSight Inventory Optimization, Pyxis Logistics, Pyxis MedStation ES, Pyxis MedBank, ATP 2 Pouch Packager, Parata ULTRA/XF/IntelliVault/IntelliCab/Max 2를 소개함. Rowa는 링크 주소(rowa.de)에만 있고 본문에 없음. Cato와 제네바대학병원(HUG) 사례는 없음(고객 사례는 AdventHealth). curl은 403, WebFetch로 열림. [대조 V11 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "tech-cards.xlsx",
+   "sheet": "기술 카드",
+   "id": "TE-E02",
+   "fields": {
+    "항목 ID": "TE-E02",
+    "세부 분류": "E 출고 통제·디스펜싱",
+    "주제": "소모품 캐비닛",
+    "기능": "진료재료·소모품을 현장에 보관하고 사용 기록, 자동 보충·발주, 유효기간·로트·일련번호 추적, 환자·시술별 과금을 한다.",
+    "작동 원리": "① 개방형(open access): 선반에 두고 바코드 스캔·버튼으로 사용 기록, 담요·장갑·수액 같은 저가·부피 큰 품목. ② 잠금형(secure access): 사용자 인증 후 문·서랍이 열리고 품목 단위로 기록. ③ 하이브리드: 잠금+개방 혼합(Pyxis 소모품 설치 대부분, 검색 요약). ④ RFID형: UHF 태그 부착 품목을 캐비닛 안테나가 주기적으로 읽어(예: 30분마다) 꺼낸 품목·사용자를 자동 기록, 태그는 1회용. ⑤ 개방 구조 RFID: 천장·벽 고정 안테나와 핸드헬드 리더로 방 전체 재고 추적(Owens & Minor). / ⑥ 실험실 시약장형: RFID 리더·센서를 붙여 DB로 내용물 관리, 이상 시 관리자 모바일 실시간 경고(e48)",
+    "대표 제품·공급사": "BD Pyxis SupplyStation(더블·반높이 싱글 컬럼, 메인·보조, EC 대용량), Omnicell XT Supply·SupplyXpert·RFID Cabinet, Cardinal Health RFID(재고 관리), Terso Solutions RFID 캐비닛 4종·냉장고·냉동고, Owens & Minor 개방 구조 RFID, Cubex(동물병원), Zimbis(치과, 1차 B7), Henry Schein(1차 B7), 1차: Capsa FLX 모듈 캐비닛, Avery Dennison RFID 태그. / 斯科信息 Cykeo(중국, e4), 新智物连(중국, e3)",
+    "용량·처리량": "Terso: Countertop·Compact·Midsize·Large(치수 비공개). Omnicell 혼합 캐비닛 1셀 보조 104~1,752품목. Owens & Minor 개방 구조 재고 정확도 최대 99.9%(주장).",
+    "크기·설치 조건": "Terso: 인터넷 연결 필수, 사이트 적격성 점검(공간·전원·네트워크 포트·방화벽) 2~4시간, Terso 또는 인증 설치자 설치. Omnicell 사방 4in 이격.",
+    "다룰 수 있는 품목": "고가 소모품, 스텐트·임플란트·생물제제·조직, 고가 특수의약품(냉장), 저가 벌크 소모품(개방형).",
+    "적용 사례": "[병원] Adventist Health White Memorial 카테터실(Cardinal RFID, 2018 보도), 미국 대형 소아병원(Texas Children's로 보임; Terso/Cardinal RFID 냉장고, 이번 e1에서 같은 수치 확인), 1차: 스페인 Cruces 병원 RFID 캐비닛(995→428분), 호주 의료기업 RFID. / [동물병원] Cubex 동물병원 3,500곳 이상(주장). [치과] Zimbis(1차 B7). / [실험실] 한국 시약장 RFID·센서 관리 시스템 연구(2016, e48), 생물 실험실 RFID 캐비닛 연구(B7:e64). / [제조·공구·창고] 중국 Cykeo RFID 스마트 캐비닛 출하의 약 3분의 2가 산업·전력·도서관·창고·공구 관리(주장, e4), SupplyPro SmartDrawer·MSC 800DS 같은 서랍형 MRO 캐비닛(e8, e9, TE-E07).",
+    "연동 방식": "Terso Jetstream·Stratosphere 오픈 API(docs.tersosolutions.com), API로 원격 문 열림; Cubex PIMS·공급사 양방향 연동(ezyVet 등); Pyxis MMIS·ORIS·EHR·청구 연동; Omnicell SupplyXpert·Insights.",
+    "안전·인증": "Terso 변경 불가 거래 로그로 DEA 기록 지원(주장). 개별 캐비닛 안전 인증 자료는 미확보.",
+    "위생": "",
+    "유지보수": "Terso Assure 지원 서비스, 설치 시 태깅 지원·교육·재고 확인. 태그 사전 평가·테스트 필요.",
+    "가격": "Terso·Cubex·Zimbis 가격 비공개(견적). Owens & Minor는 개방 구조 RFID가 캐비닛 대비 배포비를 경우에 따라 90% 넘게 줄인다고 주장. RFID 과금 포착 개선 초기 $42,000 절감 사례(검색 요약). 1차 B4 e26: RFID로 재보급 인건비 최대 18% 감소 추정(신시내티대). / RFID 태그 단가 범위는 TE-E03 카드(e5, e6) 참조",
+    "리드타임": "",
+    "알려진 문제": "품목을 꺼낼 때 버튼을 눌러야 하는 방식은 응급 시 거의 지켜지지 않아 우회가 생기고, 과금 코드 없이 $45,000어치 소모품을 내준 사례(White Memorial). 한 캐비닛 안 다수 RFID 태그는 전자파 간섭으로 인식 오류 가능(1차 B7 e64). 바코드 방식은 수작업 관련 운영 문제(1차 Cruces). RFID 태그는 대부분 재사용 불가.",
+    "출처(근거 ID)": "EV-0666, EV-0683, EV-0684, EV-0685, EV-0686, EV-0687, EV-0688, EV-0689, EV-0690, EV-0691, EV-0692, EV-0693, EV-0138, EV-0149, EV-0150, EV-0322, EV-0339, EV-0344, EV-0356, EV-1677, EV-1678, EV-1679, EV-1682, EV-1683, EV-1722",
+    "상태": "R1 초안(2026-12-07)"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0322",
+     "aliases": [
+      "B7:e30"
+     ],
+     "verify": "일부 다름",
+     "summary": "Omnicell XT 자동 공급(소모품) 캐비닛은 병동·수술 환경용으로 보충 자동화와 로트·일련번호·유효기간 추적 기능을 내세운다.",
+     "figure": "",
+     "source_date": "",
+     "url": "https://www.omnicell.com/points-of-care/xt-automated-supply-dispensing-cabinets/",
+     "verify_note": "위치: 제품 페이지 / 원문: 'automating the replenishment process, reducing stockouts, standardizing workflows for clinicians, improving charge capture, and achieving greater inventory control', 'Improves nurse workflow'. 로트·일련번호·유효기간 추적, 수술 환경 용도 문구는 페이지에 없음. [대조 V10 2026-12-08]"
+    },
+    {
+     "ev": "EV-0339",
+     "aliases": [
+      "B7:e47"
+     ],
+     "verify": "일부 다름",
+     "summary": "Zimbis는 치과 재고관리용 스마트 캐비닛 신제품군을 내놓았으며, 품목이 재주문 수준에 이르면 공급사에 자동 발주하고 통제약물은 DEA 기준 거래 기록을 남긴다고 설명한다. Zimbis 1000은 월 구독으로 제공.",
+     "figure": "",
+     "source_date": "",
+     "url": "https://www.dentalproductsreport.com/view/zimbis-all-new-line-smart-cabinets-introduced-advanced-solution-dental-inventory-mana",
+     "verify_note": "원문 시점: 2020-01-09 / 위치: 제품 소개 기사 (2020-01-09) / 자동 발주('ZIMBIS automates the ordering process to the suppliers when items reach reorder levels')와 'ZIMBIS 1000 is available now through a simple monthly subscription'은 원문에 있음. 통제약물 DEA 기준 거래 기록은 원문에 없음('DEA'·'controlled' 문자열 없음); 원문은 'FDA-compliant safeguards'로 표기 [대조 V3 2026-12-08]"
+    },
+    {
+     "ev": "EV-0344",
+     "aliases": [
+      "B7:e52"
+     ],
+     "verify": "일부 다름",
+     "summary": "Cubex는 동물병원용 자동 재고관리·불출 캐비닛과 클라우드 소프트웨어로, 생체인식·PIN 접근 통제, 통제약물 추적·대사, 실시간 재고, 자동 재주문, 감사 추적을 제공하며 Covetrus가 판매한다.",
+     "figure": "",
+     "source_date": "",
+     "url": "https://solutions.covetrus.com/cubex",
+     "verify_note": "위치: Why Cubex? 절·사용 절차 / 있음: smart cabinets + cloud-based business intelligence, 'Inventory is automatically tracked and re-ordered when stock is low', 통제약물 'secure, accounted for' 자동 기록, fingerprint ID, Covetrus 사이트 판매. 없음: PIN 접근, 감사 추적(audit trail), 통제약물 대사(reconciliation; 원문은 'reconciling charges'), '실시간 재고' 문구 [대조 V7 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "tech-cards.xlsx",
+   "sheet": "기술 카드",
+   "id": "TE-E05",
+   "fields": {
+    "항목 ID": "TE-E05",
+    "세부 분류": "E 출고 통제·디스펜싱",
+    "주제": "산업 자판기: 나선형",
+    "기능": "공구·보호구·소모품을 칸(나선)별로 담아 사용자 인증 뒤 낱개 또는 정해진 수량을 배출하고 사용 기록·재고를 남기는 산업용 자판기",
+    "작동 원리": "선반마다 모터로 도는 금속 나선(코일)에 상품을 피치 사이에 끼워 두고, 선택 시 나선을 한 바퀴(또는 정해진 각도) 돌려 맨 앞 상품을 앞으로 밀어 떨어뜨린다. 소형 단품용 오거(auger) 나선, 좁은 품목용 V채널 미니 나선, 단일·대형·더블와이드 나선을 섞어 구성한다(B5:e1, B5:e2). 일부 기종은 나선으로 배출이 어려운 품목용 별도 모듈(Apex VDM)을 둔다(B5:e6)",
+    "대표 제품·공급사": "CribMaster ToolBox·Express ToolBox(B5:e1, B5:e2), AutoCrib RDS(B5:e4), SupplyPro SupplyBay(B5:e5), Apex EDGE(B5:e6), Fastenal FAST 5000(B5:e7), Kyocera Unimerco(B5:e12), Hoffmann GARANT Tool24/HOLEX 24seven(B5:e14), 국내 웰킵스인텔리벤 세이프벤·엠알오벤(B5:e13, 배출 방식 미확인)",
+    "용량·처리량": "SupplyBay 최대 70 SKU·평균 35 SKU(B5:e5), AutoCrib RDS 약 70 SKU(B5:e4), Apex EDGE 36~60 SKU·1,080~1,800개(B5:e6), CribMaster 단일 나선 선반당 10 SKU(B5:e1). 경쟁사는 나선형이 보통 60~80종이라고 비교(B5:e59). 로그인부터 수령까지 약 10초(Kyocera Unimerco 주장, B5:e12)",
+    "크기·설치 조건": "Apex EDGE 3000NA 폭 30in·무게 695lb(B5:e6). Fastenal FAST 5000은 110V 단일 콘센트와 인터넷 연결 필요(B5:e7)",
+    "다룰 수 있는 품목": "나선 피치 사이에 들어가는 포장·단품: 공구 인서트, 용접 팁, 배터리 등(B5:e1). 2.5in 나선은 피치 수 5~32개, 칸 깊이 약 4.04~0.53in(B5:e2). 상업용 기준 코일 간격 11.2~116.3mm, 상품 두께는 간격보다 0.1in 이상 작아야 함(B5:e3) / 병원에서는 시설 MRO·보호구 위주(B5:e60, e25)",
+    "적용 사례": "[제조·산업] Fastenal FASTBin·FASTVend 합계 2025년 말 136,638대(B5:e8), 10,000·50,000번째 설치와 활성 100,000대 이상 보도(B5:e61), 사례 자료에 Sulzer 등(B5:e60), AutoCrib 산업 자판기 20,000대 이상 설치, 대상 산업 목록에 의료 없음(e40). / [학교·공공] Fastenal 대학 시설관리 작업장, Winona 공립학교, 새크라멘토시(검색 요약, e50). / [병원] Mercy Health: 285병상 병원 시설관리팀이 FAST 5000으로 MRO 구매·유지보수 소모품 관리(B5:e60, 이번 검색 요약 보완) / 제3자 조사는 의료용과 비의료용 자판기를 나눠 의료 쪽 공급사로 CareFusion·Omnicell을 들고, 비의료 사용자는 Fastenal 48.5%·CribMaster 24%(e49) / SecuraStock은 병원 PPE·시설 MRO 자판기를 '나선형의 2~4배' 용량(250 SKU)으로 내세움(e25) / 영국 Derby Teaching Hospitals NHS FT 소모품 자판기(배출 방식 미기재, e24). 병원 간호 현장의 나선형 자판기 사례는 찾지 못함.",
+    "연동 방식": "Fastenal은 기계가 웹서버로 통신을 시작하고 AES 암호화(B5:e7). Kyocera Unimerco 최소 재고 자동 재주문(B5:e12), Hoffmann ERP 연동(B5:e14)",
+    "안전·인증": "",
+    "위생": "",
+    "유지보수": "Fastenal은 지역 직원이 구성·배출 시험을 한다고 설명(B5:e9). 공급사가 보충·관리를 맡는 VMI형 운영이 많음(B5:e9, B5:e12)",
+    "가격": "산업용 나선 자판기의 공개 가격은 찾지 못함(AutoCrib 견적 요청 방식, B5:e4). 상업용 나선 자판기는 $3,000~6,000(B5:e54)",
+    "리드타임": "",
+    "알려진 문제": "상품이 트레이 앞 끝에 걸리거나 넓은 칸에서 나선 사이로 미끄러져 배출이 막힘(B5:e10). 상품 걸림, 모터·배선 고장, 배출 센서 오염(B5:e11). 공개 배출 실패율 수치는 찾지 못함",
+    "출처(근거 ID)": "EV-0153, EV-0154, EV-0155, EV-0156, EV-0157, EV-0158, EV-0159, EV-0160, EV-0161, EV-0162, EV-0163, EV-0164, EV-0165, EV-0166, EV-0206, EV-0211, EV-0212, EV-0213, EV-1698, EV-1699, EV-1714, EV-1723, EV-1724",
+    "상태": "R1 초안(2026-12-07)"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0156",
+     "aliases": [
+      "B5:e4"
+     ],
+     "verify": "일부 다름",
+     "summary": "AutoCrib RDS는 나선(helix-coil) 방식 산업 자판기로 최대 약 70 SKU를 둔다고 소개되고, 업계지 기사도 나선형 기계를 약 70개 SKU 규모로 설명한다. 가격은 견적 요청 방식이다.",
+     "figure": "70",
+     "source_date": "2003",
+     "url": "https://ctemag.com/wp-content/uploads/legacy/archive_pdf/0403-ToolVend.pdf",
+     "verify_note": "원문 시점: 2004-03 (MARCH 2004 / VOLUME 56 / NUMBER 3) / 위치: 본문(carousel vs coil 단락) / 원문: 'a helix, or coil, design that only dispenses about 70 different SKUs'(carousel 방식 대형기는 2,500 SKU 이상과 비교). 필자는 AutoCrib CEO Steve Pixley이며 기사에서 소개하는 AutoCrib 제품은 carousel 기반 'RoboCrib'(소형 1,000 SKU 이상, 대형 2,500 SKU 이상). 'AutoCrib RDS'가 나선 방식 70 SKU라는 내용과 가격(견적 요청) 언급은 이 PDF에 없음. 발행 시점은 2004년 3월호(요약 2003). [대조 V10 2026-12-08]"
+    },
+    {
+     "ev": "EV-0158",
+     "aliases": [
+      "B5:e6"
+     ],
+     "verify": "일부 다름",
+     "summary": "Apex EDGE 시리즈(나선형)는 36 고유 SKU·총 1,080개부터 최대 60 SKU·1,800개까지 담고, 나선으로 배출하기 어려운 품목을 낱개로 배출하는 VDM(Versatile Dispensing Module)을 둔다. EDGE 3000NA 사양은 최대 36 SKU, 무게 695lb, 폭 30in.",
+     "figure": "36~60 / 1,080~1,800 / 695 / 30",
+     "source_date": "2022-06",
+     "url": "https://apexsupplychain.com/wp-content/uploads/2022/06/Apex_EDGE_Series.pdf",
+     "verify_note": "원문 수치: EDGE 3000: 36 SKUs/1,080, Width 30\", Weight 445 lbs; EDGE 5000·5000E: 60 SKUs/1,800 / 위치: 브로슈어 2쪽 모델 사양 / 원문 EDGE 3000 'Max Capacity: 36 unique SKUs, 1,080 total products', EDGE 5000/5000E '60 unique SKUs, 1,800 total products', VDM 'single-item dispensing of batteries, aerosol cans and other hard-to-vend items' 있음. EDGE 3000 사양은 'Width: 30\" / 765 mm', 'Weight: 445 lbs. / 205 kg'로, 695lb와 'EDGE 3000NA' 모델명은 원문에 없음. 문서 표기 'ASCT EDGE SERIES | 211021', © 2022 [대조 V12 2026-12-08]"
+    },
+    {
+     "ev": "EV-0162",
+     "aliases": [
+      "B5:e10"
+     ],
+     "verify": "일부 다름",
+     "summary": "나선 자판기의 배출 실패 원인으로 상품이 트레이 앞 끝에 걸려 나선 배출이 막히는 현상, 넓은 칸에서 포장이 나선 사이로 옆으로 미끄러져 걸리는 현상이 특허 배경에 기술된다.",
+     "figure": "",
+     "source_date": "",
+     "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6772906",
+     "verify_note": "위치: Background / Detailed Description / 연 주소: https://patents.google.com/patent/US6772906B2/en / 원문에는 'the product gets hung up or does not make it all the way to a location that is accessible to the customer', 'the product is not quite able to fall from the dispensing mechanism'(배경), 'gets hung up or not quite pushed off of the tray'(상세 설명)가 있으나 '트레이 앞 끝에 걸려 나선 배출이 막힘'이라는 구체 서술은 없음. '넓은 칸에서 포장이 나선 사이로 옆으로 미끄러져 걸림'은 이 특허에 없음(요약은 '외' 다른 특허를 함께 언급, 입력에 다른 주소 없음). image-ppubs PDF 대신 Google Patents로 열람 [대조 V1 2026-12-08]"
+    },
+    {
+     "ev": "EV-0211",
+     "aliases": [
+      "B5:e59"
+     ],
+     "verify": "일부 다름",
+     "summary": "SecuraStock은 한 캐비닛에 250 SKU를 넣는 산업 자판기를 내세우며, 나선형 기계는 보통 60~80종 고유 부품을 담는다고 비교한다. 나선에 맞지 않는 공구·자산용으로 SecuraLocker를 둔다.",
+     "figure": "250 / 60~80",
+     "source_date": "",
+     "url": "https://securastock.com/securastock",
+     "verify_note": "위치: 제품 페이지 / 원문: \"Up to 250 SKUs (2-4 times the Capacity of Coil Machines)\"(250은 최대치), \"Most coil and carousel machines hold 60 to 80 unique parts.\"(대상: coil·carousel 기계). SecuraLocker는 \"SecuraLocker supports modular expansions so you can adapt to changing needs\"로만 나오며, 나선에 맞지 않는 공구·자산용이라는 설명은 없음. [대조 V9 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "tech-cards.xlsx",
+   "sheet": "기술 카드",
+   "id": "TE-E06",
+   "fields": {
+    "항목 ID": "TE-E06",
+    "세부 분류": "E 출고 통제·디스펜싱",
+    "주제": "산업 자판기: 락커형",
+    "기능": "문이 달린 칸마다 전자 잠금을 두고 인증된 사용자에게 해당 칸만 열어 주는 방식으로 큰 품목·고가 공구의 지급, 체크아웃·체크인(반납)을 관리",
+    "작동 원리": "모터 구동 래치가 칸 문을 열고 LED 상태등으로 칸을 표시한다(B5:e20). 칸 단위 저울을 붙이면 무게로 꺼낸 수량을 계산(AutoLocker FX Scale, SupplyScale, B5:e19, B5:e20). 사용자는 직원 코드·사원증 등으로 인증(B5:e17)",
+    "대표 제품·공급사": "Apex Axcess 6000·6100(B5:e15), AutoCrib AutoLocker FX/FX Scale(B5:e20), SupplyPro SupplyLocker(B5:e18), Fastenal 락커(B5:e17), MSC ControlPoint 락커(B5:e22), Hilti 커넥티드 락커(B5:e21), SecuraStock SecuraLocker(B5:e59), 일본 Fuji Electric 락커형 자판기(B5:e23), Selectivend ClearVision(B5:e24) / 병원: SecuraStock SecuraLocker(e25), ABG Systems White Box(e21)",
+    "용량·처리량": "Apex 6100 유닛당 최대 36도어, 컨트롤러당 108도어(B5:e15). SupplyLocker 모듈 조합 11~77칸(B5:e18). Selectivend 20칸(B5:e24)",
+    "크기·설치 조건": "SupplyLocker 보조 캐비닛 79.50×38.00×26.70in, 274lb(B5:e18). Fuji Electric H1,854×W1,785×D650mm(B5:e23). Selectivend 30 1/8×25 3/8×73 5/16in(B5:e24)",
+    "다룰 수 있는 품목": "나선에 맞지 않는 크거나 무거운 품목, 전동 공구·배터리 같은 반납형 자산(B5:e17, B5:e22, B5:e59). 저울 락커는 장갑부터 연마 디스크·스프레이 캔까지(B5:e20) / 병원: 의료공학 공구·교정 시험장비(e25), 수술복(e21, e23)",
+    "적용 사례": "[학교] Fastenal 고등교육기관 사례 자료(전동 공구 체크아웃·체크인, B5:e17), 대학 시설관리 작업장마다 자판기 2대·락커 세트 2개(검색 요약, e50). [소매] Apex 2016년 클릭앤콜렉트용 대형 칸 출시(B5:e16). [공공·조선소] Puget Sound 해군 조선소 IT 체크아웃 락커(e28). / [병원] SecuraStock SecuraLocker: 의료공학(biomed) 공구·교정 시험장비 일련번호 체크아웃, 교정 만기 알림(e25) / Derby Teaching Hospitals NHS FT가 큰 품목용 터치스크린 락커·캐비닛을 중앙 데이터 허브에 연결할 계획(e24) / 수술복: UNMC 배지로 여는 RFID 수술복 캐비닛(e23), ABG Systems White Box(락커 문·선반·옷걸이 모듈, e21), BWH 반납기(e20) / 직원 약 수령 락커(Phoebe Putney, e29; TE-E12 참조).",
+    "연동 방식": "Apex Trajectory 클라우드 플랫폼으로 사용 기록과 자동 알림(B5:e15). SupplyLocker는 메인 또는 보조로 다른 유닛과 연결(B5:e18)",
+    "안전·인증": "",
+    "위생": "Fuji Electric 모델은 냉장 대응(B5:e23)",
+    "유지보수": "",
+    "가격": "중국 스마트 락커 FOB US$900~1,800(B5:e25). 산업용 락커 자판기 공개 가격은 찾지 못함",
+    "리드타임": "Fuji Electric 2025년 4월 출시 예정으로 예약 접수(B5:e23)",
+    "알려진 문제": "무게 감지 락커는 아주 가벼운 품목을 정확히 감지하지 못할 수 있고 수량 표시 오류 도움말이 있음(Hilti, B5:e21)",
+    "출처(근거 ID)": "EV-0167, EV-0168, EV-0169, EV-0170, EV-0171, EV-0172, EV-0173, EV-0174, EV-0175, EV-0176, EV-0177, EV-0211, EV-1694, EV-1695, EV-1697, EV-1698, EV-1699, EV-1702, EV-1703, EV-1724",
+    "상태": "R1 초안(2026-12-07)"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0169",
+     "aliases": [
+      "B5:e17"
+     ],
+     "verify": "일부 다름",
+     "summary": "Fastenal 락커형 자판기는 전동 공구와 배터리 같은 부속의 체크아웃·체크인을 자동으로 통제·추적하고, 직원 코드로 접근을 통제해 마지막 사용자를 확인한다. 2011년 기사는 FAST 5000에 큰 품목 배출과 비소모품 체크아웃·체크인용 Auto Locker를 옵션으로 붙일 수 있다고 적었다.",
+     "figure": "",
+     "source_date": "2011-06",
+     "url": "https://ohsonline.com/articles/2011/06/01/24-7-supply.aspx",
+     "verify_note": "위치: 기사 1~2쪽(2011-06-01, 2쪽은 ?Page=2) / 2쪽에 'Fastenal offers a locked unit that checks out tools and requires users to check them back', 'the check-in/check-out locker will send a message to the supervisor', 'by knowing who checked them out'이 있음. 'Auto Locker' 명칭, FAST 5000에 붙이는 옵션, 큰 품목 배출, 전동 공구·배터리 체크아웃, 직원 코드 접근은 원문에 없음(원문은 'People are swiping their cards') [대조 V5 2026-12-08]"
+    },
+    {
+     "ev": "EV-0170",
+     "aliases": [
+      "B5:e18"
+     ],
+     "verify": "원문에 없음",
+     "summary": "SupplyPro SupplyLocker(2026 데이터시트)는 호환 모듈 조합으로 11~77개 보관 칸을 두며 단독 메인 또는 보조(Auxiliary)로 설치한다. 보조 캐비닛 외형은 79.50in(H)×38.00in(W)×26.70in(D), 무게 274lb.",
+     "figure": "11~77 / 79.50×38.00×26.70 / 274",
+     "source_date": "2026",
+     "url": "https://www.supplypro.com/Content/pdfs/SupplyPro SupplyLocker Data Sheet_2026.pdf",
+     "verify_note": "원문 시점: Copyright © 2026 (문서번호 067-00043-26) / 위치: 1쪽 FEATURES, 2쪽 CONFIGURATION REQUIREMENTS / 데이터시트 2쪽 분량. \"Secure storage with capacity for 11-77 items per system\", \"providing from 11 – 77 storage locations\", \"Available as a Main or Auxiliary\", \"Install the new SupplyLocker as a standalone Main or as an Auxiliary\"는 있음. 보조 캐비닛 외형 79.50in×38.00in×26.70in, 무게 274lb는 이 문서에 없음(문서에는 칸별 내부 치수와 \"STANDARD DEPTH: 23.75” D\"만 있음). 출처명의 별도 'SupplyLocker Auxiliary Data Sheet'는 이 주소가 아님 [대조 V2 2026-12-08]"
+    },
+    {
+     "ev": "EV-0175",
+     "aliases": [
+      "B5:e23"
+     ],
+     "verify": "일부 다름",
+     "summary": "Fuji Electric은 2025년 4월 출시 예정 락커형 자판기를 예약 접수했다. 설치 치수 H1,854×W1,785×D650mm, 칸 크기 조절, 냉장 대응, 실물이 보이는 창, 품절 시 결제 차단 기능.",
+     "figure": "1,854×1,785×650",
+     "source_date": "2025",
+     "url": "https://mono.ipros.com/en/cg3/Locker-type vending machine/",
+     "verify_note": "위치: 목록 항목 'Refrigerated locker vending machine' / 목록 페이지의 게재사는 'じはんきや（株式会社朝日ビバレッジ）'. 원문: 'We are accepting reservations for the \"Locker-Type Vending Machine\" manufactured by Fuji Electric' — 예약 접수 주체는 게재사, Fuji Electric은 제조사로 표기(요약은 'Fuji Electric이 예약 접수'). 2025년 4월 출시 예정, 'Height 1,854mm × Width 1,785mm × Depth 650mm', 칸 크기 조절, 냉장(상온 겸용), 'Display showing actual products', 'payment will not be processed if the product is sold out'은 같음. [대조 V4 2026-12-08]"
+    },
+    {
+     "ev": "EV-0177",
+     "aliases": [
+      "B5:e25"
+     ],
+     "verify": "일부 다름",
+     "summary": "중국 스마트 셀프 락커 제조사 목록에서 한 업체는 FOB 단가를 상품당 US$900~1,800으로 표시한다.",
+     "figure": "900~1,800",
+     "source_date": "",
+     "url": "https://kr.made-in-china.com/factory/smart-type-self-locker.html",
+     "verify_note": "원문 수치: US$ 900.00 - 1,800.00 / 1 상품 (MOQ), 'FOB' 표기 없음 / 위치: 공장 목록, Winnsen Industry Co., Ltd.(장쑤) 상품 4건 / 가격 수치는 같음. 페이지 전체(HTML 포함)에 'FOB' 문자열이 없고 가격 뒤에는 '1 상품 (MOQ)'만 붙어 있음. 업체는 Winnsen Industry Co., Ltd.(장쑤) [대조 V8 2026-12-08]"
+    },
+    {
+     "ev": "EV-0211",
+     "aliases": [
+      "B5:e59"
+     ],
+     "verify": "일부 다름",
+     "summary": "SecuraStock은 한 캐비닛에 250 SKU를 넣는 산업 자판기를 내세우며, 나선형 기계는 보통 60~80종 고유 부품을 담는다고 비교한다. 나선에 맞지 않는 공구·자산용으로 SecuraLocker를 둔다.",
+     "figure": "250 / 60~80",
+     "source_date": "",
+     "url": "https://securastock.com/securastock",
+     "verify_note": "위치: 제품 페이지 / 원문: \"Up to 250 SKUs (2-4 times the Capacity of Coil Machines)\"(250은 최대치), \"Most coil and carousel machines hold 60 to 80 unique parts.\"(대상: coil·carousel 기계). SecuraLocker는 \"SecuraLocker supports modular expansions so you can adapt to changing needs\"로만 나오며, 나선에 맞지 않는 공구·자산용이라는 설명은 없음. [대조 V9 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "tech-cards.xlsx",
+   "sheet": "기술 카드",
+   "id": "TE-E08",
+   "fields": {
+    "항목 ID": "TE-E08",
+    "세부 분류": "E 출고 통제·디스펜싱",
+    "주제": "상업 자판기 배출 방식",
+    "기능": "상업용 자판기에서 선택된 상품을 수납부에서 취출구까지 옮기는 배출 구조",
+    "작동 원리": "나선식: 나선을 돌려 상품을 밀어 낙하(B5:e3, B5:e28). 엘리베이터·승강식: 모터 구동 플랫폼이 상품 앞까지 올라가 받아 취출구로 내려 줌, 광전 센서로 배출 확인(B5:e26, B5:e27). X-Y 배출 장치: BevMax처럼 운반 장치가 X-Y로 움직여 상품을 받아 옴(B5:e29). 벨트식: 트레이 바닥 평벨트나 버킷 내부 구동 벨트로 상품을 앞으로 보냄(B5:e28, B5:e37). 로봇 픽업형: x-y 이동 픽 기구와 z축 피커(진공 흡착 포함)(B5:e32), XY 로봇팔+엘리베이터(B5:e33). 락커형: 칸 문을 열어 꺼내게 함(TE-E06 참조, B5:e23). 종래 일본 자판기는 높이 차로 자연 낙하·활강(B5:e37)",
+    "대표 제품·공급사": "Crane Merchant(나선, B5:e3), Crane BevMax(X-Y, B5:e29), Evoke Elevator(B5:e30), VMFS(판매, B5:e26), Selectivend(B5:e38), SNBC(로봇팔, B5:e33), Fuji Electric(락커형, B5:e23), igus(갠트리 부품, B5:e31), 국내 한성쇼케이스(엘리베이터 주장, B5:e34), 동서테크(위생용품 자판기, B5:e35)",
+    "용량·처리량": "BevMax MEDIA2 35·45 셀렉션, 20oz 병 280·360개, BevMax Classic 8초 배출(B5:e29). Evoke 최대 60 셀렉션(B5:e30). Selectivend 26 셀렉션(B5:e38)",
+    "크기·설치 조건": "Selectivend 스낵 29×35×72in(B5:e38)",
+    "다룰 수 있는 품목": "나선식은 코일 간격 범위 안의 포장 스낵·소형 음료(B5:e3, B5:e26). 엘리베이터·X-Y식은 유리병, 도시락, 전자제품, 큰 포장(판매사 주장, B5:e26). 로봇 픽업형은 약국·화장품 시장 대상(B5:e33) / 병원·사업장: 수술복·보호구·소모품(e20, e24, e26)",
+    "적용 사례": "[소매·화장품] 일본 로프트 화장품 샘플 자판기 '로후보' 시범 설치(2026-08, B5:e58). / [병원] 병원 안 상업형 자판기의 배출 방식을 밝힌 자료는 찾지 못함. 배출 방식이 적히지 않은 병원 사례: BWH scrubEX 수술복 배출기(한 벌 약 4초, e20), ABG White C 슬롯형 수술복 배출기(e21), Derby NHS 소모품 자판기(e24), 사업장 PPE 자판기 Selectivend Sani-Center(29×35×72in, e26). [학교] MIT IT 액세서리·마스크 자판기(e27).",
+    "연동 방식": "",
+    "안전·인증": "Crane R290 콤보는 UL·cUL·FCC·CE, Energy Star 4.0 언급(검색 요약)",
+    "위생": "",
+    "유지보수": "",
+    "가격": "나선식 약 $3,500~6,000, 엘리베이터식 약 $7,500~12,000(판매사 비교, B5:e26). SNBC XY 로봇팔 기기 $4,000~4,500(판매자 게시, B5:e33)",
+    "리드타임": "",
+    "알려진 문제": "나선 회전 힘과 낙하 충격으로 상품 손상, 공간 손실, 상품별 나선 교체 필요(특허 배경, B5:e28). 나선식은 상품 크기·무게 변화에 취약하다는 제조사 주장(B5:e34). 방식별 파손률을 비교한 독립 자료는 찾지 못함",
+    "출처(근거 ID)": "EV-0155, EV-0175, EV-0178, EV-0179, EV-0180, EV-0181, EV-0182, EV-0183, EV-0184, EV-0185, EV-0186, EV-0187, EV-0188, EV-0189, EV-0190, EV-0210, EV-1694, EV-1695, EV-1698, EV-1700, EV-1701",
+    "상태": "R1 초안(2026-12-07)"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0175",
+     "aliases": [
+      "B5:e23"
+     ],
+     "verify": "일부 다름",
+     "summary": "Fuji Electric은 2025년 4월 출시 예정 락커형 자판기를 예약 접수했다. 설치 치수 H1,854×W1,785×D650mm, 칸 크기 조절, 냉장 대응, 실물이 보이는 창, 품절 시 결제 차단 기능.",
+     "figure": "1,854×1,785×650",
+     "source_date": "2025",
+     "url": "https://mono.ipros.com/en/cg3/Locker-type vending machine/",
+     "verify_note": "위치: 목록 항목 'Refrigerated locker vending machine' / 목록 페이지의 게재사는 'じはんきや（株式会社朝日ビバレッジ）'. 원문: 'We are accepting reservations for the \"Locker-Type Vending Machine\" manufactured by Fuji Electric' — 예약 접수 주체는 게재사, Fuji Electric은 제조사로 표기(요약은 'Fuji Electric이 예약 접수'). 2025년 4월 출시 예정, 'Height 1,854mm × Width 1,785mm × Depth 650mm', 칸 크기 조절, 냉장(상온 겸용), 'Display showing actual products', 'payment will not be processed if the product is sold out'은 같음. [대조 V4 2026-12-08]"
+    },
+    {
+     "ev": "EV-0180",
+     "aliases": [
+      "B5:e28"
+     ],
+     "verify": "원문에 없음",
+     "summary": "특허 배경은 나선(스파이럴) 방식을 가장 널리 쓰는 방식으로 들면서 상품 공간 손실, 기울어진 적재, 상품별 나선 교체 필요를 단점으로 적고, 나선의 힘과 배출구 낙하 충격을 상품 손상 원인으로 든다. 트레이에 평벨트를 적용해 상품을 밀어내는 벨트식 설계도 특허에 있다.",
+     "figure": "",
+     "source_date": "",
+     "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11145154",
+     "verify_note": "위치: Background / 연 주소: https://patents.google.com/patent/US11145154B2/en / US11145154 원문에는 나선이 '가장 널리 쓰는 방식'이라는 서술, 상품 공간 손실, 기울어진 적재, 나선의 힘·낙하 충격에 의한 손상, 평벨트식 설계가 없음. 원문에 있는 것은 나선을 'shall be replaced whenever a change of format is required', 나선 사이에 상품이 'jammed between the turns', 걸림으로 인한 손상품 폐기 감소(발명 장점) 정도. 발명은 판형 푸셔가 달린 순환 스크루 구동. 요약은 '외' 다른 특허를 함께 언급(입력에 다른 주소 없음). image-ppubs PDF 대신 Google Patents로 열람 [대조 V1 2026-12-08]"
+    },
+    {
+     "ev": "EV-0181",
+     "aliases": [
+      "B5:e29"
+     ],
+     "verify": "일부 다름",
+     "summary": "Crane BevMax 4 브로슈어는 X-Y 상품 배출 장치가 문 아래쪽에 숨겨져 들어간다고 하고, BevMax Classic 사양서는 8초 안에 상품을 배출한다고 적는다. BevMax MEDIA2 R290은 723(협폭)·713(광폭) 모델이 35·45 셀렉션, 20oz 병 기준 280·360개를 담는다.",
+     "figure": "8 / 35·45 / 280·360",
+     "source_date": "2023",
+     "url": "https://CranePI.com/sites/default/files/2023-03/BevMax%20Classic%20Cut%20Sheet%202023.pdf",
+     "verify_note": "원문 수치: 8초; 35·45 셀렉션; 280·360병(BevMax Classic R290 Narrow 40\\\"·Wide 47\\\") / 위치: Speed 문단, 'Bevmax classic r290 Specifications' 표 / 이 URL은 BevMax Classic Refresh(Model 5800-4) 사양서. \"BevMax Classic delivers product in only 8 seconds\"는 같음. Selection 35/45, Capacity(20 oz bottles) 280/360은 원문에서 BevMax Classic R290의 Narrow/Wide 모델 값이며, 'MEDIA2', '723', '713' 표기는 없음. BevMax 4 브로슈어의 'X-Y 배출 장치가 문 아래쪽에 숨겨짐' 내용은 이 파일에 없음. PDF(pdftotext)로 확인. [대조 V9 2026-12-08]"
+    },
+    {
+     "ev": "EV-0183",
+     "aliases": [
+      "B5:e31"
+     ],
+     "verify": "일부 다름",
+     "summary": "igus는 자판기 리프트용 수평·수직 XY 갠트리 구성을 비교하는 백서를 내고, 화장품·건강기능식품 등으로 자판기 품목이 넓어진다고 적는다. 소형 약국용 자동 의약품 배출 장치에 drylin XYZ 갠트리를 쓴 사례를 소개한다.",
+     "figure": "",
+     "source_date": "2026-01",
+     "url": "https://blog.igus.ca/wp-content/uploads/2026/01/USA_vending-machine_whitepaper.pdf",
+     "verify_note": "위치: 백서 3쪽(시장 동향), 6쪽(Gantry designs) / 가로·세로 방향 XY 갠트리(및 XYZ) 비교, 'cosmetics, nutritional supplements, or even footwear' 품목 확대는 있음. 소형 약국용 자동 의약품 배출 장치에 drylin XYZ 갠트리를 쓴 사례는 이 PDF에 없음. PDF 메타데이터 수정일 2025-12-10 [대조 V7 2026-12-08]"
+    },
+    {
+     "ev": "EV-0186",
+     "aliases": [
+      "B5:e34"
+     ],
+     "verify": "원문에 없음",
+     "summary": "한성쇼케이스 공식 블로그는 스프링(나선) 회전 방식이 상품 크기·무게 변화에 취약하다고 하고, 자사 최신 제품의 정밀 엘리베이터 배출은 엘리베이터가 내려와 상품을 받아 전달해 낙하 충격·걸림이 거의 없다고 주장한다.",
+     "figure": "",
+     "source_date": "",
+     "url": "https://blog.hansungshowcase.kr/90026",
+     "verify_note": "원문 시점: 2025-12-30 / 현재 글 제목 '냉장자판기 구매 전 반드시 확인해야 할 5가지 핵심 체크리스트'(Dec 30, 2025). 본문(Q1~Q5: 온도관리, 판매 품목, 스펙, 유지보수, ROI)에 스프링·나선·엘리베이터·배출·낙하·걸림·크기·무게 단어가 없음. [대조 V9 2026-12-08]"
+    },
+    {
+     "ev": "EV-0188",
+     "aliases": [
+      "B5:e36"
+     ],
+     "verify": "원문에 없음",
+     "summary": "1995년 기사는 국내 자판기 시장에 삼성전자, LG산전, 합동정밀이 차례로 들어왔고 두산기계, 롯데기공, 해태전자, 만도기계 등이 음료 자판기 시장을 겨냥했으며 시장 규모를 약 2천억원으로 전망했다. 롯데기공은 1992년 자판기 사업에 진출했다.",
+     "figure": "2,000",
+     "source_date": "1995-04",
+     "url": "https://m.etnews.com/199504110087",
+     "verify_note": "위치: 기사 전체 (1995-04-11, 제목 '[화요특집] 업체별 주력제품 소개') / 원문에 '2천억'·'2000억'·'시장규모'·'합동정밀' 문자열 없음. 원문은 업체별 주력제품 소개로, 진출 시점은 삼성전자 78년(커피자판기), LG산전 80년, 해태전자 90년 12월, 롯데기공 92년('92년 자판기사업에 처음 진출한 롯데기공'), 만도기계·두산기계 93년. 금액은 업체별 매출(LG산전·삼성전자 각 '7백억원' 이상, 해태전자 1백50억원, 롯데기공 약 1백억원, 만도기계 목표 2백억원, 두산기계 약 70억원)만 있음 [대조 V3 2026-12-08]"
+    },
+    {
+     "ev": "EV-0210",
+     "aliases": [
+      "B5:e58"
+     ],
+     "verify": "일부 다름",
+     "summary": "일본 잡화점 로프트에 화장품 샘플 자판기 '로후보'가 시범 설치됐다. 고객이 QR코드를 스캔하고 설문에 답하면 샘플을 받으며 어퓨·바닐라코·달바 등 한국 브랜드 샘플도 들어 있다.",
+     "figure": "",
+     "source_date": "2026-08",
+     "url": "https://www.insight.co.kr/news/504106",
+     "verify_note": "원문 시점: 2025-05-22 / 위치: 본문 / 기사 날짜 2025.05.22(요약 시점 2026-08). 제목 '\"한국 화장품이 공짜!\"... 매일 손님들 줄 선다는 일본 화장품 자판기'. 3월에 로프트 3개 매장에 '로후보(ロフボ)' 시범 설치, 로프트 앱 QR코드를 자판기에 스캔, 설문 응답 뒤 샘플, 어퓨·바닐라코·달바 샘플은 요약과 같음 [대조 V8 2026-12-08]"
+    },
+    {
+     "ev": "EV-1700",
+     "aliases": [
+      "F1:e26"
+     ],
+     "verify": "일부 다름",
+     "summary": "Cintas PPE 자판기 안내(검색 요약): 사용 보고서, 직원별 접근 설정, 범용 출입 배지 호환을 제공한다. 같은 검색에서 Selectivend Sani-Center PPE 자판기(29×35×72in, 카드 결제형·무결제형)가 webstaurantstore에 판매 게시됨. (분야: 사업장 공통)",
+     "figure": "",
+     "source_date": "",
+     "url": "https://cintas.com/firstaidsafety/safetysupplies/ppe-vending",
+     "verify_note": "위치: 본문(Online portal, 문제-해결 항목) / 연 주소: https://www.cintas.com/firstaidsafety/safetysupplies/ppe-vending/ / 사용 보고서는 있음('detailed usage reports', 'automated reports that tell you who is accessing equipment'). 접근 수단은 'secure PIN or keycard access', 'Keycard and PIN access'로 적혀 있고 범용 출입 배지 호환·직원별 접근 설정 문구는 없음. Selectivend·webstaurantstore 부분은 이 주소 대상 아님 [대조 V7 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "tech-cards.xlsx",
+   "sheet": "기술 카드",
+   "id": "TE-E09",
+   "fields": {
+    "항목 ID": "TE-E09",
+    "세부 분류": "E 출고 통제·디스펜싱",
+    "주제": "약국 박스 피커",
+    "기능": "상자 포장 완제품 의약품을 입고 때 자동으로 재고 칸에 넣고, 처방·주문이 들어오면 로봇 그리퍼가 꺼내 조제대·카운터·컨베이어로 보내며 로트·유효기간·선입선출을 관리하는 약국 자동 보관·출고 로봇(e15, E4:e46).",
+    "작동 원리": "입고 박스를 광학 스캐너로 3차원 외형을 측정한 뒤 그리퍼가 고밀도 보관 공간에 적재(e15). GS1 코드로 사용기한·로트 기록, 프리로케이션 보관, 선입선출 출고, 더블 암 피킹(E4:e46, E9:e24). 그리퍼가 한 번에 같은·다른 약 1~8상자를 집거나(e18) 최대 9팩을 동시에 배출(E9:e23). EasyLoad 같은 입고 자동화 장치(e16, B7:e71). Swisslog BoxPicker는 약을 표준 박스(내부 349×178×77mm, 최대 3kg)에 담아 모듈형 선반에 보관하고 작업자 스테이션으로 가져오는 방식(E4:e34). 중국 로봇팔형은 비전과 중량 센서를 결합(e17).",
+    "대표 제품·공급사": "BD Rowa Vmax·Smart·EasyLoad·Pickup(국내 유통 트리콤솔루션, e16), Swisslog Healthcare BoxPicker(E4:e34), 蘇州艾隆科技 I-Lego(e17), 하이얼 바이오메디컬 HOH-KF-Smart(e17), Galbot G1 휴머노이드(약국 창고 피킹, e17). 조제(낱알·파우치) 자동화: 제이브이엠 메니스, 크레템(e19).",
+    "용량·처리량": "Rowa Vmax 저장 약 3초, 출고 8~12초(브라질 약국 E9:e23, 중국 푸젠 병원 e18). 제2오사카경찰병원 Vmax 상시 7,000~8,000상자(100정 환산), 최대 1만 상자 상정(E4:e46). BoxPicker 최소 시스템 436박스, 시간당 최대 220회 동작(E4:e34). 하이얼 HOH-KF-Smart 1,500종 이상·20,000상자(e17). 상하이 제7인민병원 시간당 360세트·720개, 상자당 약 10초(e17). 규격 상자 피킹 성공률 99% 이상(e17). 트리콤 '수 초 내' 이송(e15).",
+    "크기·설치 조건": "Vmax(제2오사카) 폭 약 1.6m·높이 약 2.5m·깊이 약 10m(E4:e46). BoxPicker 모듈 폭 1,230·깊이 1,602·높이 2,991mm(저높이형 2,361mm), 최소 2모듈·최소 길이 3,525mm, 빈 상태 1,384kg, 480V 3상, 압축공기 120psi(E4:e34). 브라질 Vmax 160 약 107ft² 공간 절감 추정(E9:e23). Rowa Smart는 좁은 공간용·설치 기간 짧음(정량 없음, e16).",
+    "다룰 수 있는 품목": "포장이 규칙적인 상자 약(e18). 이형 포장·주사제·내복액은 따로 처리(e18). 얇은 비닐 파우치·둥근 앰플·정전기 포장은 미끄러짐·파손 위험(e17). BoxPicker는 상온·냉장·이중온도형(E4:e34). 트리콤은 물류 자동화 대상으로 보석·화장품·스마트폰 같은 소형 다품종도 제시(e16).",
+    "적용 사례": "[병원] Cohen Children's Medical Center(뉴욕) BoxPicker 5모듈(E4:e35) / 제2오사카경찰병원 Vmax 2024-03(일본 병원 첫 도입 보도, E4:e46) / 중국 푸젠성 병원 외래약국 Vmax(e18) / 상하이 제7인민병원 로봇 시스템(e17) / 艾隆 중국 1,400개 이상 의료기관(주장, e17) / 제네바대학병원 Pyxis·Rowa·Cato(B7:e31) / 리즈 St James's 병원 안 Boots 외래약국 10년 넘은 로봇을 Rowa로 교체(B7:e73). [소매 약국] 상파울루 독립 약국 Vmax 160(2022-01, E9:e23) / 맨체스터 Elliott Street Pharmacy Vmax·EasyLoad(2026-04, B7:e71) / 베이징 무인 약국 휴머노이드(2026-03 보도, e17). [한국] 트리콤솔루션이 BD Rowa를 국내 유통하나 국내 설치 약국·병원은 확인 못함(e15, e16).",
+    "연동 방식": "약국 시스템에서 처방 입력 → 피킹·이송(e15). 중국에서는 병원별 레거시 HIS와의 상호운용성 부족이 문제로 지적(e17). Swisslog Pharmacy Manager 소프트웨어(B7:e22).",
+    "안전·인증": "BoxPicker 출입 제한·스캔 입출고 검증, 소음 70dBA 미만(E4:e34). 콜드체인·향정신성 의약품 물리 보안 표준 미비 지적(중국, e17).",
+    "위생": "BoxPicker 클린룸 직접 연결 가능(E4:e34).",
+    "유지보수": "독일 약국 로봇 필수 유지보수 계약 월 약 400~500유로, 핫라인·정비 대응 시간이 중요(D7:e26).",
+    "가격": "독일 약국 피킹 로봇 입문형 약 7만 유로부터, 모듈형 10만 유로 초과(2024, D7:e26). 중국 종합병원용 전자동 시스템 수억~수십억 원(블로그, e17). 국내 가격 미확인.",
+    "리드타임": "Rowa Smart는 설치 기간이 짧다고 소개(정량 없음, e16).",
+    "알려진 문제": "인력 절감 기대가 어렵고 비용 상쇄에 고객 약 10% 증가 필요(독일 컨설팅 의견, D7:e26). 이형 포장 처리 불가(e18). 중소 병원·영세 약국 투자 회수 기간이 길다(e17). 브라질 연구는 BD 후원·단일 기관(E9:e23).",
+    "출처(근거 ID)": "EV-1689, EV-1690, EV-1691, EV-1692, EV-1693, EV-1433, EV-1434, EV-1445, EV-1650, EV-1651, EV-1191, EV-0314, EV-0323, EV-0363, EV-0365",
+    "상태": "R1 초안(2026-12-07)"
+   },
+   "flagged": [
+    {
+     "ev": "EV-1693",
+     "aliases": [
+      "F1:e19"
+     ],
+     "verify": "일부 다름",
+     "summary": "다음 뉴스 기사 '로봇이 약 제조…제이브이엠·유비케어 뜬다'(2025-08-29, 검색 요약): 제이브이엠의 '메니스'는 다관절 로봇 팔을 내장한 자동 조제 시스템이고, 크레템도 약국 자동화 장비 공급 기업으로 소개된다. (분야: 약국/병원)",
+     "figure": "",
+     "source_date": "2025-08",
+     "url": "https://v.daum.net/v/20250829150901123",
+     "verify_note": "위치: 기사 본문(한국경제TV, 2025. 8. 29. 15:09) / 제목 '로봇이 약 제조…'제이브이엠·유비케어' 뜬다' 일치. '다관절 로봇팔이 탑재된 '메니스'라는 제품도 있습니다.' 확인. 기사에 '크레템'은 없음(HTML 검색 0건) [대조 V6 2026-12-08]"
+    },
+    {
+     "ev": "EV-0314",
+     "aliases": [
+      "B7:e22"
+     ],
+     "verify": "일부 다름",
+     "summary": "Swisslog Healthcare 호주 사이트는 병원 환경에 특화된 기송관 시스템과 운송 로봇, 약제 자동화(BoxPicker, PillPick, AutoCarousel)와 중앙약국에서 병동까지 재고를 추적하는 Pharmacy Manager 소프트웨어를 제품군으로 소개한다. 미국 사이트는 기송관과 자율 서비스 로봇으로 약품 운송을 자동화한다고 설명.",
+     "figure": "",
+     "source_date": "",
+     "url": "https://www.swisslog-healthcare.com/en-au",
+     "verify_note": "위치: 호주 사이트 제품 소개 / 원문: \"pneumatic tube systems (PTS) and autonomous transport robots\", \"Robotic dispensing systems such as BoxPicker or EvoTec\", PTS는 \"can be integrated directly, for example, with the PillPick unit dose system\", \"The software Pharmacy Manager monitors and optimizes all medication stocks, from the central pharmacy to the wards.\" AutoCarousel은 이 페이지에 없음(대신 EvoTec이 나옴). 미국 사이트 설명은 이 URL에 없음. [대조 V9 2026-12-08]"
+    },
+    {
+     "ev": "EV-0323",
+     "aliases": [
+      "B7:e31"
+     ],
+     "verify": "일부 다름",
+     "summary": "BD는 약제 자동화 포트폴리오로 의약품 보관, 재고관리, 조제 준비·포장, 불출을 제시하며 브랜드로 Pyxis(ADC), Rowa(약국 로봇), Parata(블리스터 포장·바이알 충전), Cato를 운영한다. 제네바대학병원(HUG)에 Pyxis·Rowa·Cato를 함께 적용한 사례를 소개.",
+     "figure": "",
+     "source_date": "",
+     "url": "https://www.bd.com/en-us/products-and-solutions/solutions/medication-management-solutions/enterprise-medication-management-solution",
+     "verify_note": "위치: Enterprise Medication Management Solutions 페이지(Acute/Ambulatory 제품 목록) / 페이지는 제품을 Acute·Ambulatory로 묶어 HealthSight Inventory Optimization, Pyxis Logistics, Pyxis MedStation ES, Pyxis MedBank, ATP 2 Pouch Packager, Parata ULTRA/XF/IntelliVault/IntelliCab/Max 2를 소개함. Rowa는 링크 주소(rowa.de)에만 있고 본문에 없음. Cato와 제네바대학병원(HUG) 사례는 없음(고객 사례는 AdventHealth). curl은 403, WebFetch로 열림. [대조 V11 2026-12-08]"
+    },
+    {
+     "ev": "EV-0363",
+     "aliases": [
+      "B7:e71"
+     ],
+     "verify": "일부 다름",
+     "summary": "BD 영국 사례: 맨체스터 독립약국 Elliott Street Pharmacy가 2026년 4월 리모델링 완료와 함께 BD Rowa Vmax(EasyLoad) 로봇을 들였다. BD는 단일 독립약국부터 지역 허브·허브앤스포크까지 모듈형 시스템을 제안하고 하드웨어 선택 전 업무 흐름 분석부터 한다고 설명.",
+     "figure": "",
+     "source_date": "2026-06",
+     "url": "https://www.bd.com/en-uk/about-bd/news-and-media/news/2026/6-7-2026",
+     "verify_note": "위치: 기사 'Beyond the box: Why the future of pharmacy automation starts before you buy the robot'(07-06-2026, Jad Jaroudi) / 모듈형 확장(\"from single site independents to regional chains and larger hub and spoke models\")과 장비 추천 전 업무 흐름 분석(\"analyse dispensing workflows, stock handling demands...\")은 있음. Elliott Street Pharmacy, 맨체스터, 2026년 4월 리모델링, Rowa Vmax(EasyLoad)는 이 기사에 없음(특정 약국·모델명 언급 없음). [대조 V11 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "tech-cards.xlsx",
+   "sheet": "기술 카드",
+   "id": "TE-E11",
+   "fields": {
+    "항목 ID": "TE-E11",
+    "세부 분류": "E 출고 통제·디스펜싱",
+    "주제": "병원 내 소모품 자판기",
+    "기능": "병원 직원(일부는 환자·방문객)에게 수술복·보호구·표준 소모품·소생 장비 등을 배지 인증이나 결제로 24시간 내주고, 사용자별 인출 기록·지급 한도·재고 부족 알림을 남기는 자판기. 병원 밖에서는 사무실·학교·공장의 IT 액세서리·보호구 자판기가 같은 방식.",
+    "작동 원리": "수술복: 배지를 리더에 대면 사전 등록 사이즈 한 벌이 약 4초에 나오고, 크레딧(2~3)을 쓰고 반납기에 돌려주면 회복, 옷마다 칩이 있어 60일 미반납 시 요금(e20). 캐비닛 문을 배지로 열고 RFID 태그 의류의 인출을 추적하는 방식(e23), 락커 문·선반·옷걸이 모듈형과 슬롯형, RFID 반납 수거함(e21). 소모품: 중앙 자판기가 승인 품목을 내주고 유효기간을 자동 관리(e24). PPE·MRO: 배지·PIN·모바일 접근, 동작 추적 카메라 4대, 선택형 스마트 빈(e25). 학교: ID 탭 후 품목 선택, 기간별 한도(e27). 공장: 사원증·지문, 개인별 한도(B5:e13).",
+    "대표 제품·공급사": "[병원] scrubEX(e20), ABG Systems White Box·White C·White Case·White Basket(유통 R.W. Martin, e21), Medline 수술복 배출기(e22), e-Tradeway(영국, e24), SecuraStock(e25), Fastenal FAST 5000(B5:e60). [병원 밖] Cintas PPE 자판기(e26), Selectivend Sani-Center PPE 자판기(e26), 웰킵스인텔리벤 세이프벤·엠알오벤(B5:e13).",
+    "용량·처리량": "scrubEX 기기당 128벌, 약 4초/벌, BWH 평일 1,536벌 공급(e20). SecuraStock 최대 250 SKU(e25). 세이프벤 60종(B5:e13). MIT 9곳(e27).",
+    "크기·설치 조건": "Selectivend Sani-Center 29×35×72in(e26). SecuraStock 단일 사이트 도입 8~14주(e25).",
+    "다룰 수 있는 품목": "수술복 상·하의·재킷(e20, e23), 마스크·장갑 등 보호구(e25, e26, B5:e13), 소생 장비를 포함한 표준 소모품(e24), 시설 MRO(e25, B5:e60), IT 액세서리(HDMI·USB-C 어댑터·랜선·마이크·헤드셋·웹캠, e27, e28), KF94 마스크(e27).",
+    "적용 사례": "[병원] Brigham and Women's Hospital scrubEX(2018-08~, e20) / UNMC·Nebraska Medicine RFID 수술복 캐비닛 교체(2024-10, e23) / Stanford GME ScrubEX(검색 요약, e20 메모) / Derby Teaching Hospitals NHS FT e-Tradeway 1대 시범→확대 계획(e24) / Mercy Health 285병상 시설관리 FAST 5000(B5:e60, 이번 검색 요약 보완) / SecuraStock 익명 다지점 의료 시스템(e25). 국내 병원 사례는 찾지 못함. [학교] MIT 캠퍼스 9곳 무료 IT·마스크 자판기(e27), 미시간대 Tech Shop Express 유료 자판기(e28 메모), Fastenal 대학 시설관리 작업장(e50). [공공·조선소] Puget Sound 해군 조선소 IT 자판기·체크아웃 락커(e28). [제조·건설] 웰킵스인텔리벤 세이프벤·엠알오벤(B5:e13).",
+    "연동 방식": "병원 신분증 리더, 재고 부족 시 물류부서 자동 알림(e20). SecuraSmart 부서·자산·작업지시별 비용 청구, 비용센터 내보내기(e25). Derby는 큰 품목용 터치스크린 락커·캐비닛을 중앙 데이터 허브에 연결할 계획(e24). NAVSEA는 티켓 승인 후 배지 수령(e28). Cintas 범용 출입 배지 호환(e26).",
+    "안전·인증": "SecuraStock 카메라·경보·변조 방지(e25).",
+    "위생": "UNMC는 RFID로 반납 수술복 안에 날카로운 물건을 남긴 사람을 찾아 교육(e23). 수술복 반납 수거함 별도(e20, e21).",
+    "유지보수": "SecuraStock 3년 보증(e25). Derby 유효기간 자동 관리(e24).",
+    "가격": "BWH 미반납 수술복 수수료 연 40만 달러 이상 절감 기대(e20). 수술복 배출기 사용량 30~40% 감소 주장(Medline, e22). 개인 한도로 분실·오남용 20~30% 감소 자체 조사(B5:e13). 장비 가격은 공개 자료 없음.",
+    "리드타임": "SecuraStock 단일 사이트 8~14주, 다지점 월 1~2곳(e25).",
+    "알려진 문제": "성과 수치는 대부분 병원 소식지·공급사 주장이며 독립 평가 자료는 찾지 못함(e20, e22, e25). 수술복 미반납·사재기가 도입 배경(e20).",
+    "출처(근거 ID)": "EV-1694, EV-1695, EV-1696, EV-1697, EV-1698, EV-1699, EV-1700, EV-1701, EV-1702, EV-1724, EV-0165, EV-0212",
+    "상태": "R1 초안(2026-12-07)"
+   },
+   "flagged": [
+    {
+     "ev": "EV-1700",
+     "aliases": [
+      "F1:e26"
+     ],
+     "verify": "일부 다름",
+     "summary": "Cintas PPE 자판기 안내(검색 요약): 사용 보고서, 직원별 접근 설정, 범용 출입 배지 호환을 제공한다. 같은 검색에서 Selectivend Sani-Center PPE 자판기(29×35×72in, 카드 결제형·무결제형)가 webstaurantstore에 판매 게시됨. (분야: 사업장 공통)",
+     "figure": "",
+     "source_date": "",
+     "url": "https://cintas.com/firstaidsafety/safetysupplies/ppe-vending",
+     "verify_note": "위치: 본문(Online portal, 문제-해결 항목) / 연 주소: https://www.cintas.com/firstaidsafety/safetysupplies/ppe-vending/ / 사용 보고서는 있음('detailed usage reports', 'automated reports that tell you who is accessing equipment'). 접근 수단은 'secure PIN or keycard access', 'Keycard and PIN access'로 적혀 있고 범용 출입 배지 호환·직원별 접근 설정 문구는 없음. Selectivend·webstaurantstore 부분은 이 주소 대상 아님 [대조 V7 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "tech-cards.xlsx",
+   "sheet": "기술 카드",
+   "id": "TE-E12",
+   "fields": {
+    "항목 ID": "TE-E12",
+    "세부 분류": "E 출고 통제·디스펜싱",
+    "주제": "스마트 픽업 락커",
+    "기능": "보내는 쪽(약사, 택배 기사, 직원, 매장 직원)이 칸에 물건을 넣으면 받는 사람에게 코드·링크 알림이 가고, 받는 사람이 인증해 시간 제약 없이 꺼내 가는 무인 수령 락커. 사용 이력을 남긴다.",
+    "작동 원리": "칸마다 전자 잠금(카나덴은 무선 스마트 락으로 열 사이 배선 없음, F1:e37). 넣는 쪽: 운송장을 스캔해 칸을 고르고 도어락을 연다(F1:e35), 별매 조작 태블릿 안내(F1:e37), 양면형은 뒤쪽에서 넣고 앞쪽에서 꺼냄(F1:e38). 받는 쪽 인증: 락커 코드 전자 알림(F1:e29), 이메일 QR+문자 숫자 코드+생년월일+결제(F1:e31), 문자 링크+병원 Wi-Fi+생년월일(F1:e30), ID+비밀번호(F1:e36), NFC 태그 스캔(F1:e35), QR·수령 코드(F1:e38), 배지 출입 구역 안에 설치(F1:e29). 냉장 칸(F1:e31), 거래 카메라 기록(F1:e31), 충격 센서 경보(F1:e35). / 유니폼 디스펜서: 지문 인증 후 로봇팔이 맞는 사이즈를 6초 안에 내주고, 반납하지 않으면 새 세트를 받을 수 없음(e26). 작업복 캐비닛: 터치스크린 PIN·출입카드 인증 후 해당 문 열림, 사용한 옷을 수거함에 넣으면 동작 센서가 RFID 읽기 시작(e27)",
+    "대표 제품·공급사": "Parcel Pending by Quadient(F1:e32), Pitney Bowes Japan 풀타임@box(F1:e36), カナデン 오피스용 멀티 락커(F1:e37), インタセクト・コミュニケーションズ 양면형(F1:e38), Synapxe PILBOX(F1:e33 메모), BD Rowa Pickup(F1:e16), Apex 클릭앤콜렉트 대형 칸(B5:e16), Selectivend ClearVision(B5:e24). / Polytex 유니폼 디스펜서 D200·D300(e26), IRG Systems·Pozi Technologies·Keonn 작업복 스마트 캐비닛(e27)",
+    "용량·처리량": "한국 논문 시스템당 최대 64함(F1:e34). 카나덴 최소 2열~최대 99함(F1:e37). 양면형 기본 6실·12문(F1:e38). Denver Health 3대(F1:e31). / Polytex D200 약 600벌, D300 약 1,200벌(e26). 국내 공공 안심택배함 데이터는 칸 개수·칸 깊이·너비·높이를 항목으로 둠(e10)",
+    "크기·설치 조건": "양면형 폭 82.5×깊이 40×높이 100cm, 실 수·크기 변경 가능, 큰 공사 없음(F1:e38). 풀타임@box 함 크기 SS·S·M·L 4종, 설치 후 증설(F1:e36). 카나덴 S~XL 4종 열 단위 조합(F1:e37). Selectivend 20칸 30 1/8×25 3/8×73 5/16in(B5:e24).",
+    "다룰 수 있는 품목": "처방약(냉장 포함, F1:e31; 냉장·냉동·통제약물·대형은 제외하는 곳도 있음, F1:e30), 개인 택배·소포(F1:e32, F1:e34, F1:e35), 비품·시설 열쇠(F1:e36), 테이크아웃·EC 상품·세탁물(F1:e38). / 직원 유니폼·수술복·린넨(e26, e27)",
+    "적용 사례": "[병원 직원] Phoebe Putney Memorial Hospital 직원 약제 락커(2025-10, F1:e29) / Singapore General Hospital 직원 24시간 약 수령 락커(검색 요약, F1:e33) / NHS 병원 직원 개인 택배 락커 제안(Parcel Pending, F1:e32). [병원 환자] Guy's Hospital Boots 외래약국 락커(F1:e30) / Denver Health 외래약국 락커 3대(2022-07, F1:e31). [사무실] Pitney Bowes 풀타임@box(F1:e36), 카나덴 오피스 락커(F1:e37). [택배·공동주택] 한국 스마트 택배함 연구 2건(F1:e34, F1:e35). [소매·외식] 양면형 락커 테이크아웃·BOPIS·푸드코트(F1:e38). [물류] Parcel Pending 락커 네트워크(F1:e32). 국내 병원 직원 락커·사내 택배함 연동 사례는 찾지 못함. / [병원 직원 유니폼] 포르투갈 Centro Hospitalar de Entre Douro e Vouga Polytex 유니폼 디스펜서(수술 부문부터, 2024 기사, e26), 헝가리 시립병원 작업복 RFID 캐비닛(2023 기사, e27) / [제조] 산업체 작업복 캐비닛(e27) / [공공 택배] 국내 전국안심택배함 표준데이터(지자체 공공장소 무인택배함, e10) / [국내 병원] 국내 병원 직원용 스마트 락커·유니폼 지급함 기사는 G10 재확인에서도 미발견",
+    "연동 방식": "풀타임@box: 법인 시스템 SSO, 사내 SNS·비즈니스 채팅(비품 빈 상태·도착 알림), 비품·열쇠 대여 예약 시스템, 조직·직원 데이터 API(F1:e36). Pitney Bowes UK는 맞춤 흐름에 API를 쓸 수 있다고 안내(F1:e36 메모). 카나덴 메일 통지(사진·해제 코드)(F1:e37). 양면형은 네트워크·POS 연동 없이 단독(F1:e38). 한국 시제품은 Wi-Fi로 서버(Spring, Firebase)와 통신(F1:e35). 병원 약제: 약사 조제 완료 후 전자 알림(F1:e29), 이메일·문자(F1:e31). / Polytex Total Care Manager·Cloud TCM, 세탁 카트 리더·출입구 안테나(e26). 작업복 캐비닛은 클라우드·로컬 서버, WLAN·LAN·셀룰러, 지급함·수거함을 터미널이 제어(e27)",
+    "안전·인증": "Denver 카메라 기록(F1:e31). Guy's 한 번 닫으면 재개방 불가(F1:e30). 한국 논문은 무선통신 보안 강화 알고리즘 제안(F1:e34).",
+    "위생": "",
+    "유지보수": "Parcel Pending이 설치·유지보수·지원 담당(주장, F1:e32).",
+    "가격": "Parcel Pending은 병원 투자 없이 설치 가능하다고 주장(F1:e32). 중국 스마트 락커 FOB 900~1,800달러(B5:e25). 다른 제품은 가격 문의. / 작업복 캐비닛 비용 목표는 전담 세탁 인력 1명 인건비 수준(e27). 포르투갈 병원 의류 구매비 연 약 15만 유로→절반 이하, ROI 약 2년 이하 예상(e26)",
+    "리드타임": "",
+    "알려진 문제": "스마트폰이 없거나 냉장·통제약물·대형 약, 상담이 필요한 경우 락커 수령 불가(F1:e30). 무선통신 보안 취약 지적(F1:e34). 수령 기한(72시간, F1:e30) 이후 처리 방식은 자료에 없음. / 도입 전 직원의 유니폼 사재기(한 직원이 50벌 보관)와 연간 분실(e26)",
+    "출처(근거 ID)": "EV-1703, EV-1704, EV-1705, EV-1706, EV-1707, EV-1708, EV-1709, EV-1710, EV-1711, EV-1712, EV-1690, EV-0168, EV-0176, EV-0177, EV-2176, EV-2192, EV-2193",
+    "상태": "R1 초안(2026-12-07)"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0177",
+     "aliases": [
+      "B5:e25"
+     ],
+     "verify": "일부 다름",
+     "summary": "중국 스마트 셀프 락커 제조사 목록에서 한 업체는 FOB 단가를 상품당 US$900~1,800으로 표시한다.",
+     "figure": "900~1,800",
+     "source_date": "",
+     "url": "https://kr.made-in-china.com/factory/smart-type-self-locker.html",
+     "verify_note": "원문 수치: US$ 900.00 - 1,800.00 / 1 상품 (MOQ), 'FOB' 표기 없음 / 위치: 공장 목록, Winnsen Industry Co., Ltd.(장쑤) 상품 4건 / 가격 수치는 같음. 페이지 전체(HTML 포함)에 'FOB' 문자열이 없고 가격 뒤에는 '1 상품 (MOQ)'만 붙어 있음. 업체는 Winnsen Industry Co., Ltd.(장쑤) [대조 V8 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "tech-cards.xlsx",
+   "sheet": "기술 카드",
+   "id": "TE-E13",
+   "fields": {
+    "항목 ID": "TE-E13",
+    "세부 분류": "E 출고 통제·디스펜싱",
+    "주제": "캐비닛·자판기 소프트웨어",
+    "기능": "캐비닛·자판기·락커의 사용자 인증·권한, 거래(지급·반납·폐기) 기록과 감사 추적, 재고·재주문점·자동 발주, 보고서·대시보드, 부서·작업·환자별 비용 배분, 원격 모니터링·경고, 외부 시스템 연동을 맡는 관리 소프트웨어.",
+    "작동 원리": "기기 쪽 컨트롤러(로컬 SQL 서버)가 클라우드와 HTTPS(TCP 443, SSL)로 통신(AutoCrib, e39). Fastenal은 기계가 웹서버로 통신을 시작하고 AES 암호화(B5:e7). 웹 브라우저로 어디서나 접근(MSC, e8). 메인보드 원격 관리 도구로 모니터링·조기 경고·소프트웨어 업데이트·BIOS 복구(Advantech DeviceOn, e43).",
+    "대표 제품·공급사": "[제조] AutoCrib Arcturus(e39), MSC 웹 소프트웨어(e8), Apex Trajectory(B5:e15), Fastenal(B5:e7), Hoffmann Tool24 소프트웨어(e10), 1sourcevend API(e41). [병원] SecuraSmart(e25), Terso Jetstream·Stratosphere(C5:e42), Cubex MashuraOS(C5:e51), BD Pyxis(Enterprise Server·Coordination Engine), Omnicell OmniCenter·OmniSphere(C5 카드). [사무실] Pitney Bowes 풀타임@box(e36). [상업 자판기] Advantech DeviceOn(e43).",
+    "용량·처리량": "",
+    "크기·설치 조건": "MSC 800DS 전용 이더넷·보안 인터넷 연결(e8). Terso 모든 장치 인터넷 필수(C5:e42).",
+    "다룰 수 있는 품목": "",
+    "적용 사례": "[병원] Pyxis·Omnicell ADC·소모품 캐비닛의 PIS·EHR·ADT·ORIS·MMIS·청구 연동(C5 카드) / Terso API 원격 문 열림(C5:e42) / SecuraStock 병원 부서별 계량·비용센터 내보내기(e25) / BWH 수술복 기계 재고 부족 자동 알림(e20) / Phoebe Putney 약사 조제 후 락커 코드 알림(e29). [동물병원] Cubex-ezyVet·IDEXX Cornerstone 연동(C5:e51, B7:e53), 일리노이대 VTH ADC 임시 환자 기능과 WMC HIS(RaptorMed) 병행 기록(e45). [제조] AutoCrib REST API·ERP 웹서비스(e39), MSC 펀치아웃(Coupa·SAP Ariba·Workday·Taulia)과 자판기 보충 주문·VMI 스캔 표시(e42), 1sourcevend ERP 연동 API(e41), Hoffmann ERP 연동(B5:e14), Kyocera Unimerco 최소 재고 자동 재주문(B5:e12). [사무실] 풀타임@box SSO·채팅·예약·인사 데이터 API(e36). [상업 자판기] Advantech 원격 관리(e43), 한국 IoT 자판기 설계 연구(e44).",
+    "연동 방식": "REST API, ERP 웹서비스(e39). 전자조달 펀치아웃(cXML·OCI), EDI, API(e42 메모). 보고서 파일 내보내기(Excel·탭 구분·RTF·HTML, e8). 오픈 API(Terso, C5:e42). PIMS 양방향 연동(Cubex, C5:e51). SSO·채팅·예약 연동(e36).",
+    "안전·인증": "SSL(e39), AES(B5:e7), OmniSphere HITRUST(C5 카드).",
+    "위생": "",
+    "유지보수": "클라우드 방식으로 현장 서버 유지비 제거 주장(e39). 원격 소프트웨어 업데이트·BIOS 복구(e43). Omnicell ServerScale 서버 구독(C5 카드).",
+    "가격": "소프트웨어 단독 가격은 공개 자료 없음.",
+    "리드타임": "",
+    "알려진 문제": "중국 병원에서 병원별 레거시 HIS와 상호운용성 부족(e17). 펀치아웃만으로는 ERP 전기·대금 지급까지 연결되지 않고, Coupa 연동은 구현이 무겁고 길다는 사용자 의견(e42 메모의 검색 요약). VA 비프로파일 캐비닛 일반 코드 인출의 환자 추적 불가(C5 카드). 공급사 API 문서 원문은 이번에 확인하지 않음.",
+    "출처(근거 ID)": "EV-1682, EV-1684, EV-1691, EV-1694, EV-1699, EV-1703, EV-1710, EV-1713, EV-1714, EV-1715, EV-1716, EV-1717, EV-1718, EV-1719, EV-0159, EV-0164, EV-0166, EV-0167, EV-0683, EV-0691, EV-0345",
+    "상태": "R1 초안(2026-12-07)"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0345",
+     "aliases": [
+      "B7:e53"
+     ],
+     "verify": "원문에 없음",
+     "summary": "동물병원 진료관리 소프트웨어 ezyVet에서 약품 오더를 만들면 Cubex 캐비닛으로 자동 전송되어 불출되며 캐비닛 보관 품목 기록이 동기화된다.",
+     "figure": "",
+     "source_date": "",
+     "url": "https://ezyvet.com/integration/cubex",
+     "verify_note": "위치: 연동 페이지 본문 / 약품 오더가 Cubex 캐비닛으로 자동 전송·불출된다는 문장과 캐비닛 보관 품목 기록 동기화 문장은 없음. 있는 것은 'All records transferred between ezyVet and CUBEX will be listed'(실패 이벤트 대시보드), 'Inventory is automatically tracked and re-ordered when stock is low' [대조 V8 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "tech-cards.xlsx",
+   "sheet": "기술 카드",
+   "id": "TE-F01",
+   "fields": {
+    "항목 ID": "TE-F01",
+    "세부 분류": "F 피킹·키팅",
+    "주제": "수동 피킹 도구",
+    "기능": "피킹 리스트(종이·데이터), 술식별 세트 리스트·선호카드, SPD 카드(정수 카드), 선반 라벨·수량 표지·배치도, 태블릿·화면 지시처럼 사람이 키트·주문 물품을 모을 때 무엇을 몇 개 어디서 집는지 알려주는 수동 피킹 도구",
+    "작동 원리": "[병원] 수술예정표에서 술식별 피킹리스트를 뽑아 전날 피킹카트에 싣고 수술센터 직원이 승인, 쓰지 않은 재료는 잔수를 리스트에 적고 선반에 되돌림(e16). SPD 카드 방식은 품목 기본명칭 등이 적힌 카드로 정수 보충·소비를 관리(e18). 수술 전날 선호카드 픽리스트로 피킹·스캔해 케이스카트로 보냄(B6:e48). 적정 재고량·물품명·처방코드 라벨, 유효기간 4주 이내 빨간 테이프, 멸균실 진료재료 배치도(D6:e31 같은 문헌 77~79쪽). [제조] 종이 피킹리스트, pick-by-light, 태블릿 단계별 시각 지시로 부품 빈을 안내(e49, e50), 키팅 담당자가 부품 목록 신호를 받아 키트를 만듦(e51)",
+    "대표 제품·공급사": "トリオシステムプランズ TrioBuppin(병원 물류시스템, e16), Tecsys(선호카드·공급망 SW, B6:e52), Omnicell OptiFlex SS(선호카드 자동화, C5:e58), Zebra(태블릿 키팅 지시, e50), CJ대한통운 차세대 DAS(작업자별 태블릿·이동식 카트 표시기, E9:e38)",
+    "용량·처리량": "横浜市立大学附属市民総合医療センター 반송 품목: 진료재료 약 27,000품목, 수술 세트(술식 세트) 약 985, 의약품 약 2,700품목, 구급카트 90대(2021-09 기준, e18). 盛岡赤十字病院 7개 과 92종 피킹리스트(E6:e11)",
+    "크기·설치 조건": "피킹카트·케이스카트, SPD 창고 배치도(병원 직원도 위치를 알 수 있게 작성, e16)",
+    "다룰 수 있는 품목": "진료재료, 처치용 세트, 술식별 세트, 체위 유지 물품, 마취별 사용 물품(e16), 자동차 조립 부품 키트(e49), 전자 부품 키트(e51)",
+    "적용 사례": "[병원] 仙台市立病院 SPD 위탁(2024-04~2027-03, 술식별 세트 피킹리스트·전날 17시 피킹카트 적재, e16) / 横浜市立大学附属市民総合医療センター(SPD 카드 방식, 술식별 술전 준비·피킹, 2022-04~2027-03, e18) / 盛岡赤十字病院 SPD 업자 환자별 1주일분 피킹(2018-10~, E6:e11) / 고려대 안산병원 수술실 라벨·배치도 개선(2011, D6:e31) / 미국 병원 선호카드 픽리스트 케이스카트(B6:e48) / [제조] 스웨덴 자동차 키팅 다중 사례(종이 리스트에서 pick-by-light로 전환, e49), 전자 위탁제조 린 키팅(e51), Zebra 태블릿 지시(e50) / [풀필먼트] CJ대한통운 태블릿·카트 표시기 DAS(E9:e38) / [의원] 국내 의원급 키트 준비 피킹 도구 사례는 미발견",
+    "연동 방식": "수술예정표 정보 기반 피킹리스트 생성, 리스트 데이터 수시 등록·수정(e16). SPD 시스템 정수카드 작성·판독, 의사청구 실 출력, 로트 추적, 전자카르테·환자정보 시스템 연계(e18). 원내 관리 시스템과 인터넷 발주 시스템은 네트워크로 직접 결합하지 않고 외부 기록매체로 연계하도록 요구(e18)",
+    "안전·인증": "",
+    "위생": "",
+    "유지보수": "피킹리스트는 병원 직원과 정기 협의로 최신 유지(e16). 부서 정수는 소비 실적에 따라 연 1회 이상 재검토(e18)",
+    "가격": "",
+    "리드타임": "예정 수술은 전날 11시 마감, 전날 17시까지 피킹카트 적재, 예정 외 수술은 당일 18시까지 접수(e16)",
+    "알려진 문제": "오래되거나 부정확한 선호카드가 수술 중 문 열림의 23% 원인(B6:e49). pick-by-light 고장 시 종이 리스트로 돌아가면 오품 오류 증가, 작업자 주의가 흩어지면 다음 작업을 놓침, 신제품 투입 때 오품 오류(e49). 재소독 물품은 포장 형태가 바뀌어 구성물 파악이 어려움(D6:e31 같은 문헌, 품명·담당자 서명 라벨로 대응)",
+    "출처(근거 ID)": "EV-1793, EV-1795, EV-1825, EV-1826, EV-1827, EV-1520, EV-1158, EV-0261, EV-0262, EV-0265, EV-0698, EV-1665",
+    "상태": "R1 초안(2026-12-07)"
+   },
+   "flagged": [
+    {
+     "ev": "EV-1827",
+     "aliases": [
+      "F2:e51"
+     ],
+     "verify": "일부 다름",
+     "summary": "검색 결과 요약: IPC 기술자료의 린 키팅 사례(전자 위탁제조사)는 키팅 담당자가 키팅할 부품 목록이 담긴 신호를 받아 키트를 만들고, 잘못된 키트로 생기는 설비 정지를 없애는 데 초점을 둠 (분야: 전자 제조)",
+     "figure": "",
+     "source_date": "",
+     "url": "https://www.ipc.org/system/files/technical_resource/E9%26S06_03.pdf",
+     "verify_note": "위치: Introduction 중 Toyota SPS 문단, Lean Kitting 절 / 연 주소: https://www.electronics.org/system/files/technical_resource/E9%26S06_03.pdf / ipc.org 주소가 301로 electronics.org로 넘어감. 논문 'Lean Kitting: A Case Study'(Vujosevic 외). '부품 목록이 담긴 신호를 받아 키팅'은 원문에서 Toyota의 Set Pallet System(San Antonio Tundra 공장) 설명(\"SPS introduces kitting personnel that receive a signal with list of parts to be kitted\")이며 전자 위탁제조사 사례 설명이 아님. 전자 위탁제조사 사례의 목표는 \"Eliminate waste related to machine downtime caused by invalid kitting\", \"making sure machine downtime due to kitting problems does not happen\"으로 같음. PDF(pdftotext)로 확인. [대조 V9 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "tech-cards.xlsx",
+   "sheet": "기술 카드",
+   "id": "TE-F03",
+   "fields": {
+    "항목 ID": "TE-F03",
+    "세부 분류": "F 피킹·키팅",
+    "주제": "피킹투라이트(PTL)",
+    "기능": "선반·빈 위치마다 붙인 표시기(램프·숫자·e-ink)가 집을 위치와 수량을 켜서 알리고 작업자가 버튼으로 완료를 확인하는 피킹 지원. 같은 하드웨어로 주문별 분배(put-to-light)와 키팅에도 씀",
+    "작동 원리": "상위 WMS·ERP가 주문을 내리면 제어기(컨트롤러·게이트웨이·호스트 컨트롤러)가 해당 표시기를 켬. 유선은 표시기까지 전원·통신 배선, 무선은 배터리 구동에 920MHz 특정소전력 무선(아이오이, 샤프)이나 클라우드 연결(Voodoo) 사용. 전자라벨 LED 점멸과 버튼 확인으로 같은 기능을 하는 방식도 있음(e2, TE-F05)",
+    "대표 제품·공급사": "아이오이시스템(NW2991-JP, NW2978 등), 샤프 무선 DPS(RW-DC01A 컨트롤러, RW-DT01A 표시기), Banner Engineering PTL110, Voodoo Robotics Cloud Display Device, BITO, Panasonic Logiscend e-tag, Ekko. ESL 방식: SoluM Newton·Industrial Tag(e2)",
+    "용량·처리량": "SoluM ESL LED 피킹 사례 피킹 리드타임 40분→10분(공급사 주장, e2)",
+    "크기·설치 조건": "유선은 빈마다 전기 설치 필요(Ekko 빈당 25~150유로). 무선은 배선 없이 선반·랙·팔레트·카트·반송 로봇에 부착",
+    "다룰 수 있는 품목": "위치 표시 방식이라 품목 자체 제약은 자료에 없음. 의료 키트 조립 시 주사기 피킹 예시(Banner). United Medco는 저회전·대형 품목을 PTL 밖에서 처리. 자동차 부품 키트(e49)",
+    "적용 사례": "[의료용품 유통] United Medco(직판형 의료용품 공급사) PTL(B6:e9) / [의료기기 제조사 물류] 일본 의료기기 제조사 DPS+컨베이어(효율 약 17% 주장, B6:e11) / [의약품 유통] 동원아이팜 DPS+AMR(B6:e15), 국내 의약품 유통사 고물동 구역 DPS 도입 추세(B6:e16) / [제조] 스웨덴 자동차 키팅 사례 pick-by-light·place-by-light(e49), DAU D&D 전자라벨 LED+버튼 확인(e2) / [병원] 병원 안 PTL 직접 운영 사례는 이번에도 미발견. 인접으로 병원 카트 충전·pick-to-light 선반(E9:e3, E9:e4, 검색 요약), MultiCare 전자라벨 원격 점멸(e7)",
+    "연동 방식": "WMS·ERP 연동, Voodoo는 클라우드 경유 연동",
+    "안전·인증": "",
+    "위생": "",
+    "유지보수": "무선 표시기 배터리: 아이오이 NW2991-JP 교환 없이 1년, BITO 5년 보증, Panasonic e-tag 5~6년, Voodoo AAA 2개로 수년(사용 빈도에 따라 다름)",
+    "가격": "Ekko 예시 200모듈 약 55,000유로(모듈 150유로, 칸당 설치 100유로, 제어기·배선 5,000유로). 2009년 램프당 약 50달러. SEO 글 SKU면당 150~250달러. Voodoo PoC 키트 5,000달러부터. 3PL 블로그 중규모 시설 PTL 25만~80만 달러. 일본 NW2978은 중소기업 생력화 투자 보조금 카탈로그 등록(URL 미특정). 국내 표시기 가격은 미발견",
+    "리드타임": "",
+    "알려진 문제": "유선 PTL은 배선 인프라 때문에 넓은 구역으로 확장하기 어렵다는 서술(MMH). 가격 자료끼리 편차가 크고 SEO 페이지 수치가 서로 맞지 않음. pick-by-light 고장 시 종이 리스트로 돌아가면 오품 오류 증가, 확인을 되돌릴 수 없어 놓친 작업을 종이로 추적, place-by-light는 작업자가 시간을 아끼려 확인을 몰아서 누를 수 있음(e49)",
+    "출처(근거 ID)": "EV-0214, EV-0215, EV-0216, EV-0217, EV-0218, EV-0219, EV-0220, EV-0221, EV-0222, EV-0223, EV-0224, EV-0225, EV-0226, EV-0227, EV-0228, EV-0229, EV-1779, EV-1784, EV-1825, EV-1630, EV-1631",
+    "상태": "R1 초안(2026-12-07)"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0218",
+     "aliases": [
+      "B6:e5"
+     ],
+     "verify": "일부 다름",
+     "summary": "3PL 블로그는 중규모 시설 기준 PTL 시스템을 25만~80만 달러, 기본 자동 피킹 25만 달러부터, AMR 기반 GTP 100만~300만 달러로 제시.",
+     "figure": "250000~800000",
+     "source_date": "",
+     "url": "https://www.buske.com/blog/automated-warehouse-picking",
+     "verify_note": "원문 수치: Basic pick-to-light $250,000~$800,000(시설 규모·SKU 수에 따라); AMR GTP $1M~$3M(mid-size); basic systems from around $250,000 to $5M+ / 원문 시점: 2026-07-16 (업데이트 2026-07-17) / 위치: 본문 비용 항목, Key Takeaways / 원문 'Basic pick-to-light systems: $250,000 to $800,000 depending on facility size and SKU count'로 '중규모 시설 기준'은 PTL이 아니라 'AMR-based GTP systems: $1 million to $3 million for mid-size facilities'에 붙어 있음. 기본 자동 피킹은 'from around $250,000 for basic systems to $5 million or more for full robotic deployments' [대조 V12 2026-12-08]"
+    },
+    {
+     "ev": "EV-0225",
+     "aliases": [
+      "B6:e12"
+     ],
+     "verify": "일부 다름",
+     "summary": "샤프는 충전이 필요 없는 무선 디지털 피킹·분배(DPS/DAS) 시스템과 호스트 컨트롤러(RW-DC01A), 무선 표시기(RW-DT01A)를 판매.",
+     "figure": "",
+     "source_date": "",
+     "url": "https://jp.sharp/business/dps/solution/dps/",
+     "verify_note": "위치: 솔루션 소개 페이지 / 페이지 제목 '無線デジタルピッキングシステム（DPS／DAS）'은 있음. '充電'·'電池'·'RW-DC01A'·'RW-DT01A'·'ホストコントローラ' 문자열은 이 페이지에 없음 [대조 V3 2026-12-08]"
+    },
+    {
+     "ev": "EV-0228",
+     "aliases": [
+      "B6:e15"
+     ],
+     "verify": "일부 다름",
+     "summary": "동원아이팜이 기존 DPS에 AMR을 결합한 자율주행로봇 피킹 시스템 특허를 취득. 로봇이 이동을 맡고 작업자는 피커존에서 피킹만 하며, 회사는 작업 속도 30% 이상 향상을 주장.",
+     "figure": "30",
+     "source_date": "2026-07",
+     "url": "https://www.dailypharm.com/user/news/340750",
+     "verify_note": "위치: 기사 본문 / 기사 2026-07-23. 원문 표기: '기존 의약품 피킹 시스템(DPC)에 자율주행로봇(AMR)을 접목한 기술'이며, DPS는 'AMR 로봇은 고정식 컨베이어(DPS)나 바닥 QR코드가 필요한 무인운반차(AGV)와 달리'로 대비 대상으로 나옴(요약은 '기존 DPS에 AMR을 결합'). 피커존·'작업 속도가 30% 이상 향상'은 원문과 같음. [대조 V4 2026-12-08]"
+    },
+    {
+     "ev": "EV-0229",
+     "aliases": [
+      "B6:e16"
+     ],
+     "verify": "원문에 없음",
+     "summary": "의약품 유통업계가 물동량 많은 구역에 DPS를 도입해 오배송을 줄이는 추세이며, 피코이노베이션 평택센터는 렌탈 방식 자율주행 피킹 로봇(트위니)을 도입해 피킹 인력이 10명에서 6명으로 줄었다고 보도.",
+     "figure": "10→6",
+     "source_date": "",
+     "url": "https://www.dailypharm.com/user/news/339815",
+     "verify_note": "위치: 기사 본문 / 기사 「자동화에 AI·로봇 장착…디지털로 진화하는 의약품 유통업계」(2026-06-29)는 열림. '물동량이 많은 구역에는 디지털 피킹 시스템(DPS)을 도입해 오배송 가능성을 최소화하고 있다' 문장은 있음. 피코이노베이션·평택센터·트위니·렌탈·피킹 인력 10명→6명은 본문에 없음('피코이노'는 관련기사 제목 목록에만 나옴). [대조 V4 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "tech-cards.xlsx",
+   "sheet": "기술 카드",
+   "id": "TE-F04",
+   "fields": {
+    "항목 ID": "TE-F04",
+    "세부 분류": "F 피킹·키팅",
+    "주제": "풋월(put-to-light)",
+    "기능": "앞단에서 여러 주문을 한꺼번에 모아 온 물품을 주문(고객·매장·환자·부서)별 칸에 나눠 넣는 분배(put) 설비. 칸마다 표시기(램프·숫자)·셔터·게이트로 넣을 곳과 수량을 알리고, 반대편에서 완성 주문을 꺼내 포장한다. 일본에서는 DAS(디지털 어소트 시스템, 種まき형)라는 이름으로 쓰임",
+    "작동 원리": "상위 WMS·WES가 토탈 피킹(배치·존 피킹, AS/RS, 유닛 소터) 결과를 받아 품목 바코드 스캔 시 해당 주문 칸의 표시기를 켬. 안내는 RF 스캐너·음성·표시등(처리 속도는 RF가 가장 낮고 표시등이 가장 높다는 업체 설명). 변형: 맞는 칸의 뚜껑만 열리는 셔터 방식(아이오이 SAS), 프로젝션 매핑, 투입구 게이트 개폐, 작업자별 태블릿+이동식 카트 표시기(CJ대한통운 차세대 DAS). 투입 시스템·반출 컨베이어와 결합 가능",
+    "대표 제품·공급사": "Honeywell Intelligrated Put Wall, 아이오이시스템 SAS(셔터 어소트)·DAS 표시기, 다이후쿠(DAS 등록상표), 샤프 무선 DPS/DAS(B6:e12), Voodoo Robotics(put-to-light 겸용, B6:e6·e7), Medical Modular System(MMS, 단회 용량 준비용 PTL 선반), 딥파인(스마트글라스 가상 DAS, C8 players)",
+    "용량·처리량": "공개 처리량 수치 미발견. 아이오이 SAS 도입 공정 생산성 약 30% 향상(미스미, 주장), CJ대한통운 차세대 DAS 분류 생산성 약 14% 향상 기대(주장)",
+    "크기·설치 조건": "칸 크기 조정 가능한 캐비닛형(고정·이동), 넣는 쪽과 꺼내는 쪽 두 작업 위치. 토탈 피킹 물품 대기 공간과 분배 작업 공간이 필요(히타치). 무선 표시기는 배선 없이 카트·선반에 부착(B6 TE-F03 카드)",
+    "다룰 수 있는 품목": "칸 크기 안에 들어가는 낱개 품목. Honeywell은 같은 벽에 작은 것부터 큰 것까지 칸 크기를 섞을 수 있다고 함. 미스미 사례는 다품종 변량 B2B 부품, 병원 쪽은 환자별 단회 용량 약품(카트 충전)",
+    "적용 사례": "[병원] 병원 약제부의 환자별 서랍 카트 충전(cart fill)과 서랍 세트 2벌 교환(교재, 검색 요약), MMS 단회 용량 PTL 선반(검색 요약). 병원 내 put-to-light 직접 사례는 미발견 / [제조 부품 유통] 미스미 서일본유통센터 SAS(소규모 센터로 소개, 생산성 30%·오분류 제로 근접 주장) / [이커머스] 일본 EC 기업 간이 DAS→DPS+피스 소터(검색 요약), 이커머스 웨이브 피킹 후 복수 구역 주문만 풋월로 보내는 방식(MMH 검색 요약) / [3PL] CJ대한통운 차세대 DAS(이동식 카트 표시기) / [의료용품 유통] United Medco PTL(B6:e9)",
+    "연동 방식": "WMS·WES에서 주문 데이터, 바코드 스캔으로 칸 지정. Honeywell은 하드웨어와 WES 소프트웨어를 함께 제공",
+    "안전·인증": "",
+    "위생": "",
+    "유지보수": "무선 표시기 배터리 교체 주기는 TE-F03 카드 참조(B6)",
+    "가격": "풋월 전용 공개 가격 미발견. 표시기 단가·PTL 설치비는 TE-F03 카드(B6:e1~e6) 참조. 아이오이 SAS는 '비교적 저렴'하다는 고객 발언만 있음",
+    "리드타임": "미스미는 SAS 도입까지 약 2년 검토",
+    "알려진 문제": "DAS는 수량이 맞게 나뉘었는지 스스로 확인하지 못해 오출하 방지책이 필요(히타치). 정해진 동선을 차례로 도는 방식은 특정 거래처 물량이 몰리면 뒤 작업이 대기(CJ대한통운). 간이 DAS의 생산성·정확도 한계(아이오이 EC 사례). 셔터 닫힘 시간 2초를 0.1초로 줄여 달라는 현장 요구(미스미)",
+    "출처(근거 ID)": "EV-1628, EV-1629, EV-1630, EV-1631, EV-1632, EV-1633, EV-1634, EV-1665, EV-1666, EV-0219, EV-0220, EV-0222, EV-0225",
+    "상태": "R1 초안(2026-12-07)"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0225",
+     "aliases": [
+      "B6:e12"
+     ],
+     "verify": "일부 다름",
+     "summary": "샤프는 충전이 필요 없는 무선 디지털 피킹·분배(DPS/DAS) 시스템과 호스트 컨트롤러(RW-DC01A), 무선 표시기(RW-DT01A)를 판매.",
+     "figure": "",
+     "source_date": "",
+     "url": "https://jp.sharp/business/dps/solution/dps/",
+     "verify_note": "위치: 솔루션 소개 페이지 / 페이지 제목 '無線デジタルピッキングシステム（DPS／DAS）'은 있음. '充電'·'電池'·'RW-DC01A'·'RW-DT01A'·'ホストコントローラ' 문자열은 이 페이지에 없음 [대조 V3 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "tech-cards.xlsx",
+   "sheet": "기술 카드",
+   "id": "TE-F09",
+   "fields": {
+    "항목 ID": "TE-F09",
+    "세부 분류": "F 피킹·키팅",
+    "주제": "A-프레임 자동 피킹",
+    "기능": "소형 고회전 품목을 A자 모양으로 배치한 수직 채널에서 주문별로 자동 배출하는 피스 피킹 기계",
+    "작동 원리": "채널에 품목을 세로로 적재하고, 중앙을 지나는 컨베이어 벨트의 주문 할당 구간이나 토트로 이젝터가 품목을 떨어뜨림. 벨트 끝에서 주문 빈에 투입. 보충은 저부하 시간에 사람이 하고 피크 시간에 자동 피킹",
+    "대표 제품·공급사": "SSI SCHAEFER A-Frame, Conveyco A-Frame Automatic Dispenser, SI Systems 휴대형 A-frame(16채널), KNAPP(사양 미확인)",
+    "용량·처리량": "SSI 최대 40,000개/시간(주장), SSI 브로셔 사례 1,600빈/시간, 위키 3,000~5,000개/시간. 배출에서 주문 빈까지 60초(SSI 사례)",
+    "크기·설치 조건": "전용 바닥 공간 필요(위키). 16채널 휴대형 모델 존재(2011)",
+    "다룰 수 있는 품목": "원통형·직육면체 포장. 두통약, 점비제, 반창고 등 소형 고회전 포장 단위. 형상·포장이 균일해야 한다는 서술. 채널 크기 조정 가능(Conveyco). 화장품, 의약품, 헬스·뷰티, 사무용품, 콘택트렌즈",
+    "적용 사례": "[의약품 도매] SSI 의약품 도매(2022 하반기 가동, 12만 품목 이상 취급군, B6:e18), Alliance Healthcare 엑서터(고회전 품목 전용, 나머지 수작업, B6:e23) / [소매 약국 유통] 북미 소매 약국(A-Frame+로봇 피킹, B6:e24) / [국내 인접] 지오영 AutoStore(B6:e26), 화장품 이커머스 한익스프레스 남사센터는 AMR 오더피킹(e47), 중소 제약 공동물류 피코이노베이션은 렌탈 AMR 피킹(e48, B6:e16). 국내 A-프레임 도입 사례는 이번에도 미확인 / [병원] 병원 약제부·SPD의 A-프레임 사례 미발견",
+    "연동 방식": "기존 시스템 통합 가능하다는 SSI 주장 외 미확인",
+    "안전·인증": "",
+    "위생": "",
+    "유지보수": "보충 작업이 별도로 필요(저부하 시간 수작업 보충)",
+    "가격": "위키 추정 50만 달러~수백만 달러. 2011년 SI Systems 16채널 휴대형은 작업자 1인 비용과 비슷하다는 기사(금액 없음). 채널당 가격 미확인",
+    "리드타임": "",
+    "알려진 문제": "형상 균일 요구, 저회전 품목은 수작업 병행. 처리량 수치가 출처마다 단위·크기가 다름. 위키는 3교대·고물량 SKU 운영에서 비용 효과가 크다고 서술",
+    "출처(근거 ID)": "EV-0230, EV-0231, EV-0232, EV-0233, EV-0234, EV-0235, EV-0236, EV-0237, EV-0238, EV-0239, EV-0229, EV-1823, EV-1824",
+    "상태": "R1 초안(2026-12-07)"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0230",
+     "aliases": [
+      "B6:e17"
+     ],
+     "verify": "일부 다름",
+     "summary": "SSI SCHAEFER A-Frame은 원통형·직육면체 포장을 시간당 최대 40,000개 자동 피킹해 수집 벨트에 주문별로 배출. 설정 가능한 제품 채널이 핵심이며, 저부하 시간에 보충하고 피크 시간에 자동 피킹하는 방식. 기존 시스템에 통합 가능하다고 함.",
+     "figure": "40000",
+     "source_date": "",
+     "url": "https://www.ssi-schaefer.com/en-sg/products/order-picking/automated-picking/a-frame-19504",
+     "verify_note": "위치: 제품 소개 본문 / 연 주소: https://www.ssi-schaefer.com/en-asia/products/picking-handling/automated-picking/a-frame-1451986 / 입력 주소가 en-asia 주소로 자동 이동. 'Up to 40,000 products, whether cylindrical or rectangular, can be picked per hour', 'configurable product channels is the key feature', 저부하 시 보충·피크 시 자동 피킹, 'effortlessly integrated into existing systems'는 원문에 있음. '수집 벨트에 주문별로 배출' 내용은 페이지에서 찾지 못함 [대조 V5 2026-12-08]"
+    },
+    {
+     "ev": "EV-0231",
+     "aliases": [
+      "B6:e18"
+     ],
+     "verify": "일부 다름",
+     "summary": "SSI SCHAEFER 의약품 도매 사례: A-Frame이 120,000개를 크게 넘는 의약품 품목 대부분을 수용하고, 배출부터 주문 빈 투입까지 60초. 두통약·점비제·반창고 같은 소형 고회전 포장 단위에 쓰이며 2022년 하반기 가동.",
+     "figure": "120000",
+     "source_date": "2022",
+     "url": "https://ssi-schaefer.com/en-us/pharmaceutical-wholesaler-continues-technology-partnership-with-ssi-schaefer-1479710",
+     "verify_note": "원문 시점: 2023-08-28(게시일) / 위치: 뉴스 본문 / 연 주소: https://www.ssi-schaefer.com/en-us/newsroom/news/pharmaceutical-wholesaler-continues-technology-partnership-with-ssi-schaefer-1479710 / 입력 주소 HTTP 404, web.archive.org는 WebFetch로 열리지 않음 → WebSearch로 같은 발행처 새 주소(newsroom/news) 확인. 'comprising well over 120,000 pharmaceutical products', 'The entire process takes just 60 seconds', 두통약·비강 스프레이·반창고, 'commissioned in the second half of 2022'는 원문에 있음. 게시일은 Aug 28, 2023으로 source_date 2022와 다름(2022는 가동 시점) [대조 V5 2026-12-08]"
+    },
+    {
+     "ev": "EV-0229",
+     "aliases": [
+      "B6:e16"
+     ],
+     "verify": "원문에 없음",
+     "summary": "의약품 유통업계가 물동량 많은 구역에 DPS를 도입해 오배송을 줄이는 추세이며, 피코이노베이션 평택센터는 렌탈 방식 자율주행 피킹 로봇(트위니)을 도입해 피킹 인력이 10명에서 6명으로 줄었다고 보도.",
+     "figure": "10→6",
+     "source_date": "",
+     "url": "https://www.dailypharm.com/user/news/339815",
+     "verify_note": "위치: 기사 본문 / 기사 「자동화에 AI·로봇 장착…디지털로 진화하는 의약품 유통업계」(2026-06-29)는 열림. '물동량이 많은 구역에는 디지털 피킹 시스템(DPS)을 도입해 오배송 가능성을 최소화하고 있다' 문장은 있음. 피코이노베이션·평택센터·트위니·렌탈·피킹 인력 10명→6명은 본문에 없음('피코이노'는 관련기사 제목 목록에만 나옴). [대조 V4 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "tech-cards.xlsx",
+   "sheet": "기술 카드",
+   "id": "TE-F11",
+   "fields": {
+    "항목 ID": "TE-F11",
+    "세부 분류": "F 피킹·키팅",
+    "주제": "로봇팔 피스 피킹",
+    "기능": "로봇팔(또는 갠트리·이동형 매니퓰레이터)과 비전으로 토트·선반에서 낱개 품목을 집어 주문 용기·봉투·바구니에 넣는 피스 피킹",
+    "작동 원리": "2D·3D 카메라와 학습형 인식 소프트웨어(SightWorks, SIMATIC Robot Pick AI, Galaxy Brain 등)가 품목과 파지점을 찾고, 흡착·핑거 그리퍼로 집음. AutoStore·셔틀 포트에 붙여 GTP 포트를 피킹 포트로 쓰거나(Nomagic, RightHand+Element Logic), AMR에 팔을 얹어 랙 토트에서 직접 피킹(Brightpick), 병원·약국에서는 선반 상자를 큰 팔이 꺼내고 작은 팔이 3D 비전으로 약을 집는 2단 구성(ABB, 상하이 제7인민병원) 또는 갠트리+그리퍼 상자 피킹(BD Rowa Vmax)",
+    "대표 제품·공급사": "RightHand Robotics RightPick, Nomagic(Pick·Pack·Sort·Spot), OSARO(피스 피킹·봉투 포장·키팅), ABB Item Picker·IRB 2600/1200, Mecalux+Siemens SIMATIC Robot Pick AI, Brightpick Autopicker, Galbot G1(약국), Omnicell XR2(병원 중앙약국), BD Rowa Vmax(약국·병원), XYZ Robotics(D1 players), Locus(Nexera 인수)",
+    "용량·처리량": "ABB Item Picker 시간당 최대 1,400개·정확도 99.5% 초과(검색 요약, 주장), Mecalux+Siemens 시간당 최대 1,000회, RightPick 최소 3초 사이클, Omnicell XR2 대당 평균 시간당 700개(병원 자체 보고), 상하이 제7인민병원 RML 시간당 360키트·약품 약 720개, Galbot 약국 주문당 접수~출고 약 90초·하루 400~500건(회사 제공), BD Rowa Vmax 160 입고 약 3초·출고 8~12초",
+    "크기·설치 조건": "Brightpick 최소 배치 15대, 현장 설치 3~4주, 발주~설치 4~7개월. BD Rowa Vmax(일본 병원) 폭 약 1.6m·높이 약 2.5m·깊이 약 10m, 상한 1만 상자. 브라질 약국 Vmax 도입으로 약 107 sq ft 공간 절감 추정",
+    "다룰 수 있는 품목": "Brightpick 2.5kg 이하·지름 20mm 이상, 토트 650×450×320mm 이내, 의료기기·냉장 식품·폴리백 의류. Galbot 약국: 상자약·병·블리스터·일부 유리병, 1만 종 이상. RightPick·Nomagic '수백만 SKU'(주장). 광택 포장, 블리스터 손상, 시럽병·연포장·이형 기기는 파지 조정 필요(Galbot)",
+    "적용 사례": "[병원] 텍사스아동병원 Omnicell XR2 5대(시간당 700개/대, 24/7), The Christ Hospital XR2 오류율 0%·약사 0.77·기사 1.76 FTE 절감(AJHP 2025, 검색 요약), 상하이 제7인민병원 ABB 2단 로봇, 제2오사카경찰병원 BD Rowa Vmax(2024-03, 일본 병원 최초) / [약국] 상하이 라오바이싱다야오팡 Galbot G1(2026, 회사 제공 수치), 베이징 약국 24시간 운영 인력 50% 이상 감소(회사 주장), 브라질 소매 약국 BD Rowa Vmax 160(2022-01~, 업무 시간 36~53% 감소, BD 후원 연구) / [온라인 약국·이커머스] apo.com Group·Apotea(RightHand 고객 추천사), APO.com·Lyko·Zalando 등(Nomagic 고객) / [의약품 도매] 지오영 다관절 피킹 로봇(B6:e26), 북미 소매 약국 A-Frame+로봇 피킹(B6:e24)",
+    "연동 방식": "AutoStore·셔틀 포트 연동(Element Logic, Nomagic), WMS 연동(Item), 약국 시스템·상위 오더 연동(XR2, Vmax). Nomagic 24/7 원격 모니터링, OSARO HyperCare",
+    "안전·인증": "OSARO SOC 2 Type II(2026-08, 정보보안)",
+    "위생": "",
+    "유지보수": "Brightpick RaaS는 유지보수·업그레이드·24/7/365 원격 지원 포함. Item은 성공률 98% 미만이면 군을 멈추고 그리퍼·카메라 로그 점검을 권함",
+    "가격": "Brightpick RaaS 로봇당 월 2,190달러부터(3년), 구현비 로봇당 1,000달러(최소 7만 달러), 최소 15대(원문). 비용 안내 사이트: 피스 피킹 로봇 구매 5만~15만 달러, RaaS 로봇당 월 2,000~8,000달러(5년 30~50% 프리미엄, 검색 요약). 시장조사: 2025년 설치 중 RaaS 60.30%(추정). Brightpick 2025-06 출시가 월 1,900달러(B7:e13)",
+    "리드타임": "Brightpick 발주~설치 4~7개월, 현장 설치 3~4주",
+    "알려진 문제": "로봇팔 피커는 완전 자율이 아니어서 사람 개입이 필요(업계지). 속도만 높고 예외 처리가 많으면 운영 부담(검색 요약). Galbot 약국의 광택 인식·블리스터 손상 문제. 공급사 정리: Zebra가 Fetch 기반 AMR 사업부 정리(2025-12, 로봇 보조 피킹 포함). 병원·약국 성과 수치 다수가 병원 자체 보고·후원 연구",
+    "출처(근거 ID)": "EV-1635, EV-1636, EV-1637, EV-1638, EV-1639, EV-1640, EV-1641, EV-1642, EV-1643, EV-1644, EV-1645, EV-1647, EV-1648, EV-1649, EV-1650, EV-1651, EV-1667, EV-1668, EV-1669, EV-1670, EV-0237, EV-0239, EV-0305, EV-0306",
+    "상태": "R1 초안(2026-12-07)"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0306",
+     "aliases": [
+      "B7:e14"
+     ],
+     "verify": "일부 다름",
+     "summary": "Brightpick 가격 페이지·FAQ는 Autopicker를 로봇당 월 2,190달러부터(미국, 최소 3년)로 게시하고, RaaS 설명 페이지는 설치 규모·계약 기간에 따라 로봇당 월 1,900~2,200달러, 선불 로봇당 1,000달러(최소 7만 달러)라고 적고 있다. 월 요금에 소프트웨어, 원격 지원, 현장 서비스, 예방정비 포함.",
+     "figure": "2,190 / 1,900~2,200 / 1,000 / 70,000",
+     "source_date": "2025~2026",
+     "url": "https://brightpick.ai/resources/how-brightpicks-raas-works/",
+     "verify_note": "원문 수치: 2,190 USD/로봇/월(설치 규모·계약 기간에 따라); 1,000 USD/로봇 선불; 70,000 USD 최소 / 위치: Monthly pricing / Upfront fee / Contract Term / 이 주소는 2025-06-10 블로그 'How Brightpick's Robots-as-a-Service works'. 원문: 'Monthly pricing: $2,190 per robot, depending on installation size and contract length', 'Upfront fee: $1,000 per robot, with a $70,000 minimum', 'The minimum duration is 3 years'. 요약의 RaaS 페이지 '로봇당 월 1,900~2,200달러' 범위는 원문에 없음(본문에 1,900·2,200 없음). 월 요금 포함 항목(로봇, 소프트웨어, 24/7 원격 지원, 현장 서비스, 예방정비)은 같음. 가격 페이지·FAQ는 이 주소가 아니라 확인 안 함. [대조 V4 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "tech-cards.xlsx",
+   "sheet": "기술 카드",
+   "id": "TE-F12",
+   "fields": {
+    "항목 ID": "TE-F12",
+    "세부 분류": "F 피킹·키팅",
+    "주제": "협동로봇 키팅 셀",
+    "기능": "협동로봇(사람과 같은 공간에서 일하는 힘 제한형 로봇팔)이 부품·약품·시료를 집어 키트·랙·트레이로 나누거나 담는 작업 셀. 사람이 피킹하고 로봇이 분류하는 협업형과 로봇 단독형이 있음",
+    "작동 원리": "협동로봇+비전(바코드 스캐너, 색 인식 카메라, 3D 스테레오)+그리퍼. 겐토프테 병원은 1대가 시료를 스캔·마개 색 판독 후 4개 랙으로 분류, 다른 1대가 랙을 분석기 피더에 적재. Chalmers 모델은 AGV 위 협동로봇이 작업자가 공유 칸에 떨군 부품을 여러 키트로 분배. TUM 연구는 협동로봇 2대+리니어 유닛, 실시간 힘 측정·컴플라이언스 제어",
+    "대표 제품·공급사": "Universal Robots(UR5 등), Omron TM S 시리즈(ISO 클린룸 Class 3), Fanuc CRX-10iA(블리스터 투입, 검색 요약만), Roboception(3D 비전), 코보시스 AMMR(C4 players), Enabled Robotics·NONEAD 모바일 매니퓰레이터(C8 players), Rethink Robotics(2025 중단)",
+    "용량·처리량": "겐토프테 병원 하루 약 3,000시료·분당 7~8튜브(주장). Danfoss 키팅 셀 사이클 40초→25초, 부품당 12초→7초(검색 요약). TUM 실험 1회 102초. Chalmers: 사이클 타임은 수작업과 비슷하고 편차가 작음",
+    "크기·설치 조건": "",
+    "다룰 수 있는 품목": "혈액 시료 튜브(병원), 멸균 후 내시경(연구), 조립 부품(제조), 블리스터·주사기(제약 제조, 검색 요약)",
+    "적용 사례": "[병원 검사실] 덴마크 겐토프테 병원 UR5 2대 혈액 시료 분류·적재(시료 20% 증가에도 인원 추가 없음, 주장) / [병원 재처리·연구] TUM 내시경 멸균 후 취급 협동로봇(ICRA 2025, 실험 50회 100%) / [병원·제약, 일본] UR 일본 법인 화학·의약품 업계 사례 자료(시료 처리 대기 단축) / [제조] Danfoss 키팅 셀(3D 비전), Chalmers·Padua 협동로봇 지원 배치 키트 준비 모델(조립·예비부품·수리·B2B) / [중단] Rethink Robotics 2018 파산 후 2025년 재중단",
+    "연동 방식": "MiR AMR과 UR의 Modbus TCP 연동 사례(D2:e42)",
+    "안전·인증": "국내 KTL 로봇시험인증센터의 ISO 10218-1 기반 협동로봇 안전인증(D4:e11). TUM 연구는 사람이 경로를 막은 10회 모두 충돌 감지. Omron TM S ISO 클린룸 Class 3(검색 요약)",
+    "위생": "Omron TM S ISO 클린룸 Class 3(검색 요약)",
+    "유지보수": "제조사 중단 시 기존 고객 지원·IP 향방이 발표되지 않은 사례(Rethink, 2025)",
+    "가격": "협동로봇 키팅 셀 가격 공개 자료 미발견",
+    "리드타임": "",
+    "알려진 문제": "Rethink Sawyer의 정밀도·반복 정밀도 문제(직렬 탄성 액추에이터), 제품 준비 부족으로 판매 미달 후 사업 중단. Danfoss 셀은 재작업 후에야 사이클 단축. 병원 키트 조립 협동로봇 운영 사례는 이번 수집에서 미확인",
+    "출처(근거 ID)": "EV-1646, EV-1652, EV-1653, EV-1654, EV-1655, EV-1656, EV-1657, EV-1658, EV-0951, EV-1034, EV-0739, EV-0246",
+    "상태": "R1 초안(2026-12-07)"
+   },
+   "flagged": [
+    {
+     "ev": "EV-1657",
+     "aliases": [
+      "E9:e30"
+     ],
+     "verify": "일부 다름",
+     "summary": "Universal Robots 물류 업종 페이지 검색 요약: 협동로봇은 부품을 정밀하게 배열하거나 포장해 완성품을 만드는 조립·키팅 작업에 능하다고 소개 (분야: 제조·물류)",
+     "figure": "",
+     "source_date": "",
+     "url": "https://www.universal-robots.com/industries/logistics/robotic-packing-robotic-kitting-packing",
+     "verify_note": "위치: Robotic Kitting + Packing 페이지 본문 / 원문 해당 문장: \"Cobots handle repetitive picking, sorting, and packing tasks with precision, while AMRs keep workstations supplied and move completed kits efficiently downstream.\" 부품을 배열해 완성품을 만드는 '조립' 작업에 능하다는 서술은 없음. 현재 페이지는 UR 협동로봇과 MiR AMR 조합(Teradyne Robotics)을 소개 [대조 V2 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "tech-cards.xlsx",
+   "sheet": "기술 카드",
+   "id": "TE-F13",
+   "fields": {
+    "항목 ID": "TE-F13",
+    "세부 분류": "F 피킹·키팅",
+    "주제": "키트 검수",
+    "기능": "키트·트레이·출고 박스 내용물의 누락, 초과, 만료, 구성 오류를 확인",
+    "작동 원리": "RFID 일괄 판독(품목별 태그를 스테이션 안 리더가 비가시선으로 동시에 읽음), 중량 검사(체크웨이어가 기준 중량과 비교, 출고 박스 중량 검수대가 오류 박스를 라인에서 제외, e40), 비전 검사(카메라와 AI로 기구 식별·카운트시트 대조, 완성 키트 머신비전 확인 e50), 소프트웨어 카운트시트(멸균 공급 추적 SW에서 기구별 확인·기록), 포장·출고 영상 기록(움직임 감지 녹화, 송장번호 검색, e41)",
+    "대표 제품·공급사": "Bluesight KitCheck(RFID 약품 키트), Mettler-Toledo·Minebea Intec(체크웨이어), Roboflow(비전 AI), PRF 라이선싱 기술(비전 시제품), Getinge T-DOC/T-DOC Select CountAssure, STERIS SPM, Censis CensiTrac(TrayTrac), 리얼패킹(포장 영상 기록, e41), Zebra(키트 머신비전, e50)",
+    "용량·처리량": "KitCheck는 수 초 안에 결과를 낸다고 주장",
+    "크기·설치 조건": "KitCheck 스테이션은 여러 크기(트레이·빈·구급차 키트용), 모바일 카트형 소형 스테이션",
+    "다룰 수 있는 품목": "약품 키트(크래시카트, 마취 트레이, 구급차 키트), 수술기구 트레이(150개 기구 복잡 트레이 언급), 의약품 포장(설명서 누락 검출), 이커머스 출고 박스(e40), 신선식품·일반 출고 화물(e41)",
+    "적용 사례": "[병원] 미국 노스캐롤라이나 병원 회수 약품 추적(Kit Check, B6:e28), 분당서울대병원 RFID 수술기구 트래킹(2023-04, 멸균 의뢰 오류 월 10.3→3.8건 발표, B6:e38), Hospital Cruces RFID 스마트 캐비닛(995→428분, B6:e40), KitCheck 1,000곳 이상·CensiTrac 1,300곳 이상 병원 주장 / [제약 포장] 체크웨이어 설명서 누락 검출(B6:e29) / [이커머스 풀필먼트] CJ대한통운 군포 스마트풀필먼트센터 중량 검수(2022 르포, e40) / [3PL] 리얼패킹 영상 기록(미국 뉴저지 물류센터, 신선식품 3PL, e41) / [제조] Zebra 완성 키트 머신비전 확인 제안(e50)",
+    "연동 방식": "리얼패킹 CMS 3.0 화주사·센터별 워크스페이스, 송장번호 검색(e41)",
+    "안전·인증": "체크웨이어는 EU·러시아·일본에서 형식승인·정기 검정 법정 요구(Minebea 서술). Roboflow는 ISO 13485, 21 CFR 820, AAMI ST79 기록 지원 주장",
+    "위생": "",
+    "유지보수": "리얼패킹 영상 보관 3개월로 늘린 사례(e41)",
+    "가격": "리얼패킹 한 사례 투입 비용 연 360만 원 미만, 2개월 무료 PoC(e41). 다른 방식 가격은 미확인",
+    "리드타임": "",
+    "알려진 문제": "중량 방식은 한두 개 경량 구성품 누락 검출이 어려운 경우가 있음(Minebea). 비전 방식은 비슷한 형상 기구 구분과 금속 광택 반사가 과제(Roboflow). PRF 기술은 TRL 3으로 임상 검증 전. RFID 태그는 고온 세척·멸균 내구성 문제(TE-I08 참고). 영상 기록은 사후 입증 수단으로, 브랜디드 콘텐츠의 수치는 독립 검증 없음(e41)",
+    "출처(근거 ID)": "EV-0240, EV-0241, EV-0242, EV-0243, EV-0244, EV-0245, EV-0246, EV-0247, EV-0248, EV-0249, EV-0250, EV-0251, EV-0252, EV-0253, EV-1816, EV-1817, EV-1826",
+    "상태": "R1 초안(2026-12-07)"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0249",
+     "aliases": [
+      "B6:e36"
+     ],
+     "verify": "원문에 없음",
+     "summary": "STERIS SPM은 수술 트레이 조립을 화면상 카운트시트로 기록하는 기능을 이점으로 듦.",
+     "figure": "",
+     "source_date": "",
+     "url": "https://www.steris.com/healthcare/products/spm-surgical-asset-tracking-software",
+     "verify_note": "페이지('SPM Workflow Solution and Surgical Asset Tracking Software | STERIS')는 열렸으나 트레이 조립을 화면상 카운트시트로 기록하는 기능을 이점으로 든 문장 없음. count sheet는 FAQ의 교육('how to create count sheets')·'tips for quick count sheet entry'에만 나옴. 조립 관련은 'RST AIM Tray Assembly' 연동 언급뿐. [대조 V10 2026-12-08]"
+    },
+    {
+     "ev": "EV-0251",
+     "aliases": [
+      "B6:e38"
+     ],
+     "verify": "일부 다름",
+     "summary": "분당서울대병원이 2023년 4월 RFID 수술기구 트래킹 시스템을 구축: 고정형 안테나·휴대용 리더·수술세트 부착 태그로 재처리 단계를 실시간 반영. 중앙공급파트 멸균 의뢰 오류가 월 10.3건에서 3.8건으로, 수술실 간호사 업무 만족도가 51.05점에서 80.75점으로 바뀌었다고 발표. 바코드는 하나씩 근접 확인해야 하나 RFID는 여러 세트를 동시에 인식한다고 설명.",
+     "figure": "10.3→3.8",
+     "source_date": "2023-04",
+     "url": "https://dailymedi.com/news/news_view.php?wr_id=896835",
+     "verify_note": "위치: 본문(기사 입력 2023.04.20) / '월 평균 오류 건수는 월 10.3건에서 3.8건으로 감소', 업무 만족도 51.05점→80.75점, 바코드는 개별 확인·RFID는 많은 수술세트 동시 인식은 원문에 있음. '고정형 안테나·휴대용 리더' 표현은 원문에 없음(원문: '중앙공급실 여러 곳에 설치된 RFID 장비') [대조 V5 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "tech-cards.xlsx",
+   "sheet": "기술 카드",
+   "id": "TE-F15",
+   "fields": {
+    "항목 ID": "TE-F15",
+    "세부 분류": "F 피킹·키팅",
+    "주제": "시술 키트 조립 공정",
+    "기능": "시술·수술별로 필요한 일회용 기구·드레이프·가운·거즈·주사기 등을 하나의 멸균 팩·트레이로 묶거나(제조사형), 병원(또는 SPD 위탁업자)이 술식별 리스트·선호카드에 따라 세트를 조립해 케이스카트·피킹카트로 모으는(병원형) 공정",
+    "작동 원리": "제조사형: 입고 검사, 작업지시 확인, 피킹, 클린룸 조립, 조립 후 검토, EO 또는 전자선 멸균, 생물학적 지표로 출하 판정(Medline 서술). 병원형: 수술 일정 입력, 시술·의사별 선호카드에서 픽리스트 생성, 전날 바코드 스캔 피킹, 케이스카트로 수술실 이송(B6:e48). 일본 SPD 위탁형: 술식별 세트 피킹리스트를 데이터화하고 전날 17시까지 피킹카트에 적재해 수술센터 직원 승인, 미사용 재료 잔수 기입·반납, 처치 세트는 멸균실에서 피킹리스트에 따라 조립(e16, e25). 원외 창고에서 조립한 재료 세트를 원내에서 조합(E6:e11)",
+    "대표 제품·공급사": "Medline(맞춤 시술 트레이, 라레도 공장 e39), 호기메디칼(프리미엄 수술 키트, 오페라마스터), 케이엠헬스케어(DOWOO 일회용 수술팩), Owens & Minor SurgiTrack(케이스 피킹 외주), BD Pyxis ProcedureStation, Tecsys(선호카드·공급망 SW), RRD(키팅 위탁), Brentwood(트레이 성형), トリオシステムプランズ TrioBuppin(SPD 물류시스템, e16), Arcamed(의료용 케이스·트레이 위탁 제조, e37)",
+    "용량·처리량": "Medline 전 세계 하루 125,000개 이상(주장). 横浜市立大学附属市民総合医療センター 술식 세트 약 985(e18). 盛岡赤十字病院 재료 세트 외회용 5→12종, 기계출용 17→33종, 7개 과 92종 피킹리스트(E6:e11)",
+    "크기·설치 조건": "전용 클린룸(Medline), ISO 14644-1 Class 8 클린룸(RRD), 자사 멸균 시설(Medline, 호기메디칼 전자선 멸균). Medline 라레도 250,000 sq ft 시술 트레이 공장(북미 4곳 중 하나, e39, 검색 요약). 병원 멸균실 백실러 4대 등 설비(e25)",
+    "다룰 수 있는 품목": "일회용 기구, 드레이프, 가운, 거즈, 주사기, 시술별 구성품, 처치용 의료기재, 체위 유지 물품(e16)",
+    "적용 사례": "[의료기기 제조사] 호기메디칼 쓰쿠바 키트 공장(2003), 쓰쿠바 신공장(2017, 로봇 자동화), Medline 클린룸 조립·라레도 공장(e39), RRD 키팅 위탁, Arcamed 트레이 세척 협동로봇 제안(2024 학생 과제, e37) / [병원·SPD 위탁] 仙台市立病院 술식별 세트·처치 세트 조립(2024-04~, e16, e25), 横浜市立大学附属市民総合医療センター 술식별 술전 준비·피킹(2022-04~, e18), 盛岡赤十字病院 SPD 업자 환자별 피킹(2018-10~, E6:e11), 국내 병원들 DOWOO 수술팩 통일, St. Rita's Medical Center 룸 중심 공급(간호사 외출 89% 감소), 197병상 병원 케이스 피킹·기록 시간 62% 감소, Sanford Health 선호카드 정확도 90% 이상, MGH 커스텀팩 연구 / [병원 로봇 인접] 삼성서울병원 ORchestra 휴머노이드 수술 보조 로봇 도구 인식·전달·회수 시연(2026-09, e33~e35), 倉敷中央病院 SUNABACO 피지컬 AI 器械出し支援·기구 세척·원내 물류 실증 MOU(2026-10, e36), TUM 대학병원 AR 기구 준비 안내 연구(e13) / 병원 안에서 수술·주사 키트 조립을 협동로봇 셀로 하는 운영 사례는 한국어·일본어 검색에서도 미발견. 병원 밖 협동로봇은 의료기기·의약품 조립·포장(Omron 클린룸 인증, E9:e31)과 검사실 시료 처리(E9:e26)가 기존 자료에 있음",
+    "연동 방식": "수술 일정·선호카드 시스템에서 픽리스트 자동 생성(병원형), BD Pyxis는 ORIS 연동. 피킹리스트 데이터 수시 등록·수정(e16), SPD 시스템과 전자카르테 연계(e18). 기구 종류 식별 후 DB로 포장·라벨 방식을 정해 라벨러·포장기·이송 장치에 지시하는 특허(e38)",
+    "안전·인증": "검증된 EtO 멸균(Medline)",
+    "위생": "클린룸 조립, EO·전자선 멸균. 병원 세트는 멸균 종류별 화학적 인디케이터 동봉(e25)",
+    "유지보수": "",
+    "가격": "한국형 ARPA-H 수술 보조 로봇 과제 정부 출연금 175억원(2025-07~2029-12, e34). 키트 조립 설비 가격은 미확인",
+    "리드타임": "호기메디칼은 신공장으로 납기 단축을 목표로 한다고 서술. 병원 SPD는 예정 수술 전날 11시 마감·17시 적재(e16)",
+    "알려진 문제": "EO 멸균 일정 비유연성(RRD). 부정확한 선호카드가 수술 중 문 열림의 23% 원인(Medtronic). MGH에서 커스텀팩 재고 수준·선호카드 대응 분석이 없었다는 논문 서술. 병원 수술 보조 로봇은 2026년 기준 시연·과제 단계이며 2029년 첫 임상시험 목표(e34)",
+    "출처(근거 ID)": "EV-0254, EV-0255, EV-0256, EV-0257, EV-0258, EV-0259, EV-0260, EV-0261, EV-0262, EV-0263, EV-0264, EV-0265, EV-0266, EV-0267, EV-0268, EV-0269, EV-0246, EV-1790, EV-1793, EV-1795, EV-1801, EV-1809, EV-1810, EV-1811, EV-1812, EV-1813, EV-1814, EV-1815, EV-1520, EV-1653, EV-1658",
+    "상태": "R1 초안(2026-12-07)"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0257",
+     "aliases": [
+      "B6:e44"
+     ],
+     "verify": "일부 다름",
+     "summary": "호기메디칼은 프리미엄 수술 키트 전용 공장을 지어 공장 상당 부분을 기계·로봇으로 자동화했고, 수작업에서 생길 수 있는 오품 혼입·균 부착·이물 혼입 위험을 로봇 생산으로 줄인다고 함. 세계 최대급 전자선 멸균 설비를 갖춤.",
+     "figure": "",
+     "source_date": "",
+     "url": "https://hogy.co.jp/english/company/equipment.html",
+     "verify_note": "위치: 설비 소개 페이지 / 전용 공장·로봇 자동화·위험 저감은 원문과 같음('Much of the plant is automated via advanced machines and robots', 'Human-derived errors such as including incorrect items', 'bacterial adhesion and foreign matter inclusion'). 멸균 설비는 원문에 'safe and clean large-scale, electron-beam sterilization facilities'로 표기되어 '세계 최대급' 표현 없음 [대조 V3 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "tech-cards.xlsx",
+   "sheet": "기술 카드",
+   "id": "TE-G04",
+   "fields": {
+    "항목 ID": "TE-G04",
+    "세부 분류": "G 반송·트레이 핸들링",
+    "주제": "버퍼",
+    "기능": "다음 공정·장비·로봇이 받을 수 있을 때까지 트레이·토트·랙·카트를 줄 세워 기다리게 하는 구간(대기열)과 임시 보관 스테이션",
+    "작동 원리": "축적(accumulation) 버퍼는 제품끼리 부딪치지 않게 컨베이어 위에 붙잡아 두고, 공간을 줄이려 수직 스파이럴을 쓰며, 병합·분류 버퍼가 따로 있다(e15). 병원 CSSD: 적재 대기열(loading queue)에 랙을 올려 두면 셔틀이 다음 빈 세척기에 넣고, 세척 후 하역 컨베이어·반송 시스템이 랙을 모은다(e12, e14). 버퍼 스테이션(Depot)이 바스켓·컨테이너·랙·카트의 중간 보관·픽업·드롭 지점 역할(e13). 로봇 피킹 앞 버퍼는 입구·대기열·픽업·예외 4구역으로 나누고 위치 수를 상류 변동·사이클 타임·허용 대기 시간으로 계산(e16). 빈 토트를 돌려보내 균형을 맞추고 쌓아 두는 컨베이어 논리 특허(E1:e23)",
+    "대표 제품·공급사": "Belimed WA 290(e12), Getinge Automatiq Depot·FSLC·FSUC(e13, e14), MMM UPL C-Shuttle(Ecolab 호주 소개, e14), Cisco-Eagle(SI, e15), EVST(e16)",
+    "용량·처리량": "Belimed: 셔틀 1대가 세척기 최대 8대(2대면 16대), 적재 측 최대 18랙 위치(셔틀 2대), 단일·병렬 적재 구간 최대 7랙, 반송 시스템 최대 6랙, RT-SYS 청정 측 3랙·오염 측 6~7랙(e12). 전용 입력 대기 컨베이어·하역 컨베이어 각 1랙(e14). 물류 루프 컨베이어 토트 100개(E5:e10). 검사센터 검체 저장고 최대 61만 개(e6)",
+    "크기·설치 조건": "Belimed는 공간에 따라 폐쇄 루프(CL)·직접 도킹(DD)·직선 하역(SO)·직선 적재(SI) 배치를 고르며, SI형이 가장 적은 공간을 쓴다고 함(e12)",
+    "다룰 수 있는 품목": "세척 랙·세척 카트·멸균 바스켓·컨테이너·선반 랙(e12~e14), 토트(e15, E1:e23), 부품(e16)",
+    "적용 사례": "[병원 CSSD] Belimed WA 290·Getinge Automatiq·MMM C-Shuttle 세척기 적재 대기열과 버퍼 스테이션(e12~e14) / [병원] Greenville Memorial Hospital AGV 케이스 카트 적재 플랫폼(detent) 용량이 차면 AGV가 승강기에 타지 못해 정체(E1:e37, E1:e38) / [물류센터] 축적·병합·분류 버퍼(e15), Walmart 빈 토트 버퍼 특허(E1:e23), Waytek 루프 컨베이어(E5:e10) / [제조] 미니로드 로봇 피킹 앞 버퍼(e16) / [수탁 검사센터] GC녹십자의료재단 검체 저장고(e6)",
+    "연동 방식": "랙 코딩으로 세척기(WD 290 IQ)가 프로그램을 자동 선택하고 시스템이 다음 빈 세척기를 고름(e12). 버퍼 출구에는 존재 감지 이상의 픽업 준비 신호가 필요하다는 서술(e16)",
+    "안전·인증": "셔틀은 버튼으로 멈춰 수동 적재·정비를 할 수 있고 재시작은 주 패널에서만(e12)",
+    "위생": "CSSD 버퍼는 오염 측과 청정 측을 게이트(Gate-S) 또는 이중 게이트(Sluice)로 나눔(e12)",
+    "유지보수": "고른 세척기 사용으로 정비 일정 계획을 쉽게 한다는 회사 측 말(e12)",
+    "가격": "",
+    "리드타임": "",
+    "알려진 문제": "버퍼는 공간·비용을 쓰고 정의상 효율을 낮춘다(e15). 버퍼에는 누락·비뚤어짐·이중 공급·센서 차단·픽업 실패에 대한 예외 처리 경로가 필요(e16). 병원 AGV 적재 플랫폼 용량이 차면 정체·세척기 유휴 발생(E1:e38)",
+    "출처(근거 ID)": "EV-1839, EV-1840, EV-1841, EV-1842, EV-1843, EV-1833, EV-1292, EV-1306, EV-1307, EV-1468",
+    "상태": "R1 초안(2026-12-07)"
+   },
+   "flagged": [
+    {
+     "ev": "EV-1841",
+     "aliases": [
+      "F3:e14"
+     ],
+     "verify": "원문에 없음",
+     "summary": "같은 검색에서 Getinge 글은 독립형 적재 컨베이어가 다음 세척 카트를 먼저 비는 세척기로 보내고 셔틀이 적재 컨베이어에서 다음 카트를 자동으로 집는다고 하고, Belimed 전용 입력 대기 컨베이어는 랙 1개를 두었다가 세척기가 비면 자동 적재하며 하역 컨베이어 용량은 랙 1개, Belimed 축적 라인(accumulation line)은 배치 카트를 임시 보관해 적재·하역 용량을 늘린다고 검색됨. Ecolab(호주) 페이지의 MMM UPL C-Shuttle은 Concept 15.30 세척기용으로 랙을 임시 보관하며 여러 세척기를 고르게 쓴다고 소개됨. (분야: 병원 CSSD)",
+     "figure": "1",
+     "source_date": "",
+     "url": "https://www.getinge.com/dk/insights/articles/sterile-reprocessing/automated-solutions-in-the-cssd/",
+     "verify_note": "원문 시점: 2025-03 / 위치: 본문(Getinge 'Automation helps to optimize your CSSD', 2025년 3월) / Getinge 부분은 원문에 있음: \"The wash carts are loaded onto the automatic loading conveyor\", \"as soon as one of the washer-disinfectors is available, the shuttle automatically picks up the next wash cart and delivers it to the free washer-disinfector\"('standalone' 표현은 없음). Belimed 입력 대기·하역 컨베이어(랙 1개), Belimed 축적 라인, Ecolab(MMM) C-Shuttle 내용과 수치 '1 랙'은 이 페이지에 없음. [대조 V9 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "tech-cards.xlsx",
+   "sheet": "기술 카드",
+   "id": "TE-G07",
+   "fields": {
+    "항목 ID": "TE-G07",
+    "세부 분류": "G 반송·트레이 핸들링",
+    "주제": "위치 결정·정렬",
+    "기능": "컨베이어 위 트레이·토트·팔레트를 정해진 자리에 세우고(스토퍼), 중심과 방향을 맞추고(정렬 가이드·센터링), 도착·정위치·스토퍼 상태를 감지(위치 센서)",
+    "작동 원리": "공압 실린더가 레버로 정지 롤러를 인접 롤러 축 중심으로 최대 90도 들어 올려 트레이를 세우고 센서가 상·하 위치를 감지(e17). 양쪽 푸셔의 스토퍼가 평행 가이드를 따라 중심선으로 모이는 센터링, 포토아이 신호로 올라오는 팝업 스톱 그리드, 센서 출력으로 닫히는 게이트형 스토퍼(e18). 단동·당김형 공압 롤러 스토퍼와 근접 센서, 복동형 스토퍼(e19). 스토퍼+리프터로 팔레트를 들어 위치를 정함(e20). 로봇 픽업 전 스토퍼·가이드·지지대가 높이를 유지(e16). AMR 도킹 쪽은 V-마커·바닥 코드·센터링 부품(C4:e3, C4:e14, E2:e31)",
+    "대표 제품·공급사": "Festo STAF·DFSP(e19), MISUMI inCAD 위치결정 기구 예(e20), Lockheed Martin 팝업 트레이 스톱 특허(e17), Pepperl+Fuchs safePGV(C4:e14)",
+    "용량·처리량": "식품 슬라이스 라인 분당 100~130피트로 오는 스택을 팝업 그리드로 정지(e18)",
+    "크기·설치 조건": "Festo 작동 압력 1~10bar(STAF 약 1.5~10bar), DFSP 행정 5~30mm·피스톤 지름 50mm(e19). 팝업 롤러 스톱은 기존 컨베이어에 후장착하도록 롤러 부품을 씀(e17)",
+    "다룰 수 있는 품목": "우편 트레이(e17), 식품 스택·제품(e18), 팔레트·워크 팔레트(e20)",
+    "적용 사례": "[우편 물류] 축적 컨베이어의 우편 트레이 정지·분기(e17) / [제조·식품] 팔레타이저 열 형성, 식품 라인 정지(e18), 팔레트 반송 위치결정(e20), 미니로드 버퍼 픽업 위치(e16) / [병원] 병원 컨베이어(검체 트랙 포함) 스토퍼 자료는 미발견. 병원 AMR-카트 정렬 예: HOSBOT 반사 띠 2개+3D 프린팅 센터링 부품(E2:e31), CSSD 세척기 도킹 모듈(e12)",
+    "연동 방식": "스토퍼 상·하 위치 센서(e17), 센서 출력으로 게이트 제어(e18), 근접 센서(e19). AMR-고정 스테이션 핸드셰이크는 TE-B06 참조(C4:e3)",
+    "안전·인증": "",
+    "위생": "",
+    "유지보수": "Festo STAF-32-20은 '단종 예정 제품, 2022년까지 사용 가능' 표시(e19)",
+    "가격": "",
+    "리드타임": "",
+    "알려진 문제": "블레이드형 팝업 스톱은 간섭·여유·비용 문제, 기존 스톱은 면적·비용·기구 복잡성이 크다는 특허 배경 서술(e17). 회전 정렬 어긋남이 화물 걸림 원인(C4:e13). 단순 존재 감지만으로는 픽업 준비 확인이 부족하다는 서술(e16)",
+    "출처(근거 ID)": "EV-1843, EV-1844, EV-1845, EV-1846, EV-1847, EV-1839, EV-0591, EV-0593, EV-0594, EV-1348",
+    "상태": "R1 초안(2026-12-07)"
+   },
+   "flagged": [
+    {
+     "ev": "EV-1845",
+     "aliases": [
+      "F3:e18"
+     ],
+     "verify": "일부 다름",
+     "summary": "같은 검색의 특허들: 컨베이어 양쪽의 푸셔가 각각 평행 가이드를 따라 움직이는 스토퍼 2개 이상으로 반송물을 중심선으로 모으는 센터링 장치(US6446786), 공압 실린더로 작동하는 위치 결정 스톱, 센서 출력으로 게이트를 닫아 흐름을 멈추는 스토퍼 게이트(US6235998), 식품 슬라이스 라인에서 분당 100~130피트로 오는 스택을 포토아이 신호로 바닥 팝업 스톱 그리드가 세우는 구조(US6854582)가 검색됨. (분야: 제조·식품)",
+     "figure": "100~130",
+     "source_date": "",
+     "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6446786",
+     "verify_note": "위치: US6446786 Abstract; US6854582 Background; US6235998 Summary·Detailed Description / 연 주소: https://patents.google.com/patent/US6446786B1/en / US6446786(센터링 장치: 양쪽 푸셔, 스토퍼 2개 이상, 평행 가이드)과 US6854582('traveling along the conveyor from 100 to 130 feet per minute', 'abruptly stopped by the pop up stop grids, triggered by photo eye sensors')는 원문과 같음. 단 US6854582의 이 구조는 배경기술의 기존 장치(A•180 AUTOLOADER) 서술. US6235998: 원문은 센서(초음파 레벨 센서)가 게이트를 여는 쪽으로 서술('the stopper gate 110 opens and stays open until the product level drops'), 닫힘은 인접 계량기 상태에 연동('the stopper gate that is adjacent the weigher that is now accepting product is closed'). 요약의 '센서 출력으로 게이트를 닫아'와 다름. 공압 실린더 위치 결정 스톱은 특허번호가 없어 확인하지 않음. image-ppubs PDF 대신 Google Patents로 열람 [대조 V1 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "tech-cards.xlsx",
+   "sheet": "기술 카드",
+   "id": "TE-H01",
+   "fields": {
+    "항목 ID": "TE-H01",
+    "세부 분류": "H 수취·전달",
+    "주제": "패스박스",
+    "기능": "청정실·수술실·검사실과 바깥 사이 벽에 매립해 두 문을 동시에 열지 않고 물품을 넘기는 이중문 전달함. 의료용 소형 검체 패스스루(환자 구역에서 검사실로 검체 전달)도 같은 계열(C6:e5, C6:e6) / 대형 물품용으로 자동문·컨베이어를 붙인 에어샤워 패스박스도 있음(e42)",
+    "작동 원리": "문-문 인터록: 한쪽 문이 열리면 반대쪽 문이 잠김. 전자석 잠금은 표시등·부저로 알리고 정전 시와 비상 해제 스위치로 풀림, 방폭 구역용은 기계식(C6:e1). 검체용 소형은 스프링 장력식 인터록·내부 래치(C6:e5, C6:e6). 옵션: 살균등(UV, 문이 열리면 꺼지도록 인터록에 배선, C6:e8), HEPA 정화 동적형(약 1m3/min, 0.3μm 99.99% 이상, C6:e1) / 에어샤워형은 제트 노즐로 물품 표면 먼지를 불어냄(NPB-868J 노즐 4개, e43), 대형형은 HEPA 4개로 에어제트·순환(e42)",
+    "대표 제품·공급사": "Airtech PB06(HPB/APB/EPB/BHPB, JP, C6:e1), 三建設備工業(JP, 검색 결과만), Suzhou Pharma Machinery PH-01~03(CN, C6:e2), Clean Air Products CAP18W(US, C6:e3), CleanPro(US, C6:e4), Terra Universal(US, 가격 미확인), ASI 10-8154·Bobrick B-50517(US, 검체용, C6:e5, C6:e6), 웅비티에스 WBPB-300/600·양문형 WBPS(KR, C6:e9, C6:e10) / 日本エアーテック 自動扉付シャワーパスボックス AASB06-20.27.20(JP, e42), ニットー冷熱製作所 NPB-555·666·868J·868R(JP, e43). 시장 보고서 주요 기업 17곳(Terra Universal, ESCO Micro, Nicomac, Pharmaclean 등, e44)",
+    "용량·처리량": "내부 500x500x500~700x700x700mm(C6:e2, C6:e12), 610x610x610mm(24 in, C6:e3), 검체용 약 337x152x324mm(13-1/4 x 6 x 12-3/4 in, C6:e5), 343x279x343mm(13.5 x 11 x 13.5 in, C6:e6) / 대형형 처리 풍량 에어제트 시 약 56m3/min, 순환 시 약 15m3/min(e42)",
+    "크기·설치 조건": "벽 개구에 매립하고 장착 플랜지(옵션)로 마감(C6:e1). 검체용: 개구 11-1/2 x 11 in, 벽 두께 1-3/4~5-1/2 in(C6:e5) / 개구 12 3/8 in 정사각, 벽 3~10 in(C6:e6). 'Embedded or Floor' 설치(C6:e2). 전자석형 AC100V 약 30VA, HEPA형 약 60VA(C6:e1). 외형은 내부보다 폭 약 120~160mm 큼(C6:e2, C6:e3) / 대형형 외형 W2500×D2656×H3250mm, AC200V 3상 약 4,200VA(컨베이어 제외, e42). 설치 방식은 바닥형·벽걸이, 조작은 자동·수동으로 구분(e44)",
+    "다룰 수 있는 품목": "내부 치수 이내의 의료 물품·검체·자재 / 문서·물질·샘플·공구(시장 보고서 용도 구분, e44)",
+    "적용 사례": "[병원] 병원 클린룸 패스박스 시공(베트남 시공사 서술, C6:e7), 의원·검사실 검체 패스스루(C6:e5, C6:e6). 국내 병원 설치 사례·조달 단가는 1차·5차 한국어 검색에서도 찾지 못함 / [공장·클린룸 공통] 일본 제조사의 클린룸 물품 수수용 표준형·에어샤워형·자동문 대형형(e42, e43), 제약 GMP 표기 중국 제품(C6:e2) / [시장] 최종 사용자 구분 전자·식품음료·의료·의약품, 세계 시장 2025년 9억 5,620만 달러→2030년 12억 9,416만 달러 추정(e44)",
+    "연동 방식": "",
+    "안전·인증": "CE·ISO·GMP 표기(C6:e2). 정전 시 전자석 해제와 비상 해제 스위치(C6:e1). UV는 문 개방 시 자동 소등(C6:e8)",
+    "위생": "병원용은 스테인리스·UV 소켓을 요구한다는 시공사 서술(C6:e7). 바닥판 SUS304 헤어라인, 본체 강판 소부도장, 바이오용 전 SUS 사양(C6:e1). 304 스테인리스 #4 마감·이중벽(C6:e3). 분리 세척 드립 트레이(C6:e5) / 대형형 HEPA×4, 0.3μm 99.99% 이상(e42)",
+    "유지보수": "작업 후 내부 청소와 UV 약 30분, 컨트롤러·UV·인터록 점검, 동적형 필터 교체일 기록과 차압 점검(C6:e7). UV 램프 연 1회 또는 8,000~10,000시간 교체 서술(C6:e8, 출처 대응 불확실)",
+    "가격": "검체용 ASI $359.95(C6:e5), Bobrick $905.28(C6:e6). 클린룸형 CleanPro 약 $2,900(12 in)~$5,400(30 in)(C6:e4), Clean Air Products 24 in $3,604(C6:e3), Suzhou US$800(1~4개)·700(5개 이상)(C6:e2), 인도 ₹48,000(C6:e11). 국내 웅비티에스는 가격협의(C6:e9). 나라장터 단가 미확인 / 일본 제조사 제품 가격은 문의(e42, e43)",
+    "리드타임": "日本エアーテック 대형형 납기 문의(e42)",
+    "알려진 문제": "판매 페이지 사양 불일치: 웅비티에스 제품명은 스테인리스인데 소재란은 알루미늄(C6:e10), Clean Air Products 가격 블록 옆 SKU와 개스킷 재질 표기 불일치(C6:e3), ASI 모델 번호 표기 불일치(C6:e5) / 식품공장·연구소의 패스박스 도입 사례는 일본어 검색에서도 찾지 못함(제품 페이지만 확인)",
+    "출처(근거 ID)": "EV-0700, EV-0701, EV-0702, EV-0703, EV-0704, EV-0705, EV-0706, EV-0707, EV-0708, EV-0709, EV-0710, EV-0711, EV-1911, EV-1912, EV-1913",
+    "상태": "R1 초안(2026-12-07)"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0703",
+     "aliases": [
+      "C6:e4"
+     ],
+     "verify": "일부 다름",
+     "summary": "CleanPro 전용접 스테인리스 패스스루 챔버(인터록 문, 벽 장착 브래킷): 12인치 큐브 약 $2,900, 24인치 약 $4,000, 30인치 약 $5,400, 다른 목록은 시작가 $3,138.",
+     "figure": "2,900 / 4,000 / 5,400",
+     "source_date": "",
+     "url": "https://gotopac.com/cleanpro-csspfg-pass-through.html",
+     "verify_note": "원문 수치: 12in: Special Price $3,741.64 / Regular Price $3,818.00; 24in: $5,142.06 / $5,247.00; 30in: $6,991.32 / $7,134.00 (14in $4,002.32, 18in $4,373.74) / 위치: 제품 페이지 Grouped product items 가격표 / 인터록 문('Interlocking doors')과 벽 장착 브래킷('Wall mounting brackets included')은 원문과 같음. 가격은 요약($2,900 / $4,000 / $5,400, 시작가 $3,138)과 다름. 원문 12in 25개 구매 단가도 $3,283.48로 $3,138은 페이지에 없음 [대조 V1 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "tech-cards.xlsx",
+   "sheet": "기술 카드",
+   "id": "TE-H04",
+   "fields": {
+    "항목 ID": "TE-H04",
+    "세부 분류": "H 수취·전달",
+    "주제": "시술실 교체 카트",
+    "기능": "시술실·병동·기내 갤리처럼 쓰는 곳에 미리 채운 카트(트롤리)를 통째로 가져다 두고, 쓰던 카트를 회수해 중앙에서 다시 채우는 운영 방식과 그 카트. 관련 기존 카드: E8 TE-D03(카트 교환 보충), E1 TE-O03·TE-O04(케이스 카트·캐리어 교환)",
+    "작동 원리": "같은 카트를 2대 이상 순환하며 한 번의 맞교환으로 보충(교환 카트 정의 E1:e4, 응급카트 교환 E8:e9·E8:e10). 수술 케이스 카트: 선호 카드 기반 피킹→중앙공급 구성→수술실→사용 후 오염 카트 회수·세척(B6:e48, E1:e39, E1:e40). 병원 로봇 실증: 로봇이 치료 물품 카트를 병동에 두고 사용 끝난 카트를 물류창고로 회수(e10). 표준 'Smart Box'를 실은 물류 카트가 정해진 시간·경로로 중앙공급실에서 수술실·약제실로 배송(e7). 항공 기내식: 케이터링 업체가 편별 트롤리를 채워 편명·갤리·적재 위치 라벨을 붙이고 트럭으로 기체에 가져가 이전 트롤리와 맞바꾼 뒤, 회수 트롤리를 기지·창고에서 비우고 다시 채움(e8, e9). 제조: AGV 터거가 가득 찬 키팅 카트를 두고 빈 카트를 회수(E8:e14)",
+    "대표 제품·공급사": "[병원] 명세CMK 드리고 SL(e7), 삼성창원병원 실증 스마트 로봇물류 업체 2곳(업체명 미표기, e10), Southwest Solutions Group 교환 카트(E8:e11), Nexel 교환 트럭·Omnicell(E8 TE-D03) / [항공 기내식] Gate Gourmet(gategroup, e8), Unifi Aviation(e9) / [제조] Creform 키팅 카트+AGV(E8:e14), Zebra(Fetch)·OTTO 카트 AMR(E1:e22, E1 TE-O04)",
+    "용량·처리량": "기내식 트럭 하역 10~30분, 갤리당 보통 2명(e9). 삼성창원병원 실증 약 7개월, 로봇 24시간 운행 서술(e10). Greenville Memorial AGV 11대가 하루 케이스 카트 110대 이송(E3:e15)",
+    "크기·설치 조건": "기내 트롤리는 갤리 적재 위치에 밀어 넣고 풋브레이크·회전 래치로 고정(e8)",
+    "다룰 수 있는 품목": "주사기·반창고·거즈 등 치료 물품(e10), 수액·약품·수술도구·린넨(e7), 기내식·음료·면세품(예냉 트롤리, 드라이아이스 칸, e8)",
+    "적용 사례": "[병원] 삼성창원병원 카트형 물품장 배송·빈 카트 회수 로봇 실증(2024-06~12, e10; B3:e25·C7:e27과 같은 사례), 명세CMK 드리고 SL 중앙공급실→수술실·약제실 배송 카트(KIMES 2023 전시, e7), 미주리대 응급카트·약물 트레이 교환(E8:e9), 일본 定数カート交換方式(E8:e12), 미국 수술 케이스 카트 순환(E1:e37, E1:e39), 미국 health system 일일 카트 교환 시 바코드 추적(e17) / [항공 기내식] 하노버 공항 Gate Gourmet 트롤리 교체(2019 동행기, e8), Unifi Aviation 카트 교체·창고 재보충(2023, e9) / [호텔] 웨스틴 조선 서울 객실 정비 카트를 대체하는 카트형 로봇 개발 발표(C7:e9) / [제조·유통] 항공우주 공급사 AGV 키팅 카트 교환(E8:e14), Waytek 주문 카트 AMR 교환(E1:e22), Cardinal Health EZ-Cart(E1:e42). 외래 시술실(피부 시술 등) 단위로 카트째 교체하는 운영 사례는 이번 수집에서 찾지 못함",
+    "연동 방식": "트롤리 라벨 번호와 갤리 적재 위치 번호를 맞춤(e8). 일일 카트 교환 때 약제 기사가 모바일 바코드로 반출을 추적하고 간호사는 투약기록(MAR)에서 확인(e17)",
+    "안전·인증": "기내 트롤리 풋브레이크·회전 래치 고정(e8)",
+    "위생": "케이스 카트는 케이스마다 자동 카트 세척기로 오염 제거(E1:e40)",
+    "유지보수": "",
+    "가격": "",
+    "리드타임": "",
+    "알려진 문제": "항공 쪽 출처가 블로그·업계지로 운영 매뉴얼 수준 자료는 확인 못함(e8, e9). 드리고 SL 기사는 카트째 교체 여부를 명시하지 않음(e7). 케이스 카트 AGV 증차 시 승강기 대기·혼잡(E1:e38)",
+    "출처(근거 ID)": "EV-1876, EV-1877, EV-1878, EV-1879, EV-1886, EV-1273, EV-1291, EV-1306, EV-1307, EV-1308, EV-1309, EV-1311, EV-1376, EV-1600, EV-1601, EV-1602, EV-1603, EV-1605, EV-0089, EV-0261, EV-0764, EV-0782",
+    "상태": "R1 초안(2026-12-07)"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0089",
+     "aliases": [
+      "B3:e25"
+     ],
+     "verify": "원문에 없음",
+     "summary": "삼성창원병원이 한국로봇산업진흥원 2024 서비스로봇 실증사업(2024-06~12)으로 스튜디오쓰리에스코리아·유엔에스네트윅스와 물류 이송 로봇, 카트형 물품장, 스마트 통합관제센터를 구축. 로봇이 주사기·붕대·거즈 카트를 병동으로 옮기고 빈 카트를 회수, 엘리베이터 자동 호출·스크린 도어 통과. 부울경 병원 중 첫 대규모 물류 이송 로봇 도입으로 보도.",
+     "figure": "7",
+     "source_date": "2024-12",
+     "url": "https://www.asiae.co.kr/en/article/2024120313082185739",
+     "verify_note": "위치: 기사 본문(Published 03 Dec. 2024) / 연 주소: https://view.asiae.co.kr/en/article/2024120313082185739 / 원문에 있는 것: 부울경 병원 중 첫 대형 물류이송로봇 기반 시스템, 카트를 병동으로 자율 운반, 엘리베이터 자동 호출·스크린도어 통과, 2021년부터 SMART 구축사업, 'demonstration' 언급. 원문에 없는 것: 한국로봇산업진흥원 2024 서비스로봇 실증사업, 2024-06~12(7개월) 기간, 스튜디오쓰리에스코리아·유엔에스네트윅스, 카트형 물품장, 스마트 통합관제센터, 주사기·붕대·거즈, 빈 카트 회수. www.asiae.co.kr 주소는 view.asiae.co.kr로 302 이동 [대조 V7 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "tech-cards.xlsx",
+   "sheet": "기술 카드",
+   "id": "TE-H05",
+   "fields": {
+    "항목 ID": "TE-H05",
+    "세부 분류": "H 수취·전달",
+    "주제": "시술실 앞 수취함",
+    "기능": "칸마다 전자 잠금이 있는 락커에 담당자가 물품을 넣고, 수령인이 코드·QR·바코드·카드·ID 팔찌로 자기 칸만 열어 꺼내게 하는 수취함(병원 약 수령 락커, 사내 우편 락커, 매장 픽업 락커)",
+    "작동 원리": "적재: 소포·칸 바코드 스캔 후 적재(e14, e22), 약사가 잠긴 뒷면에서 환자별 약 적재(e11). 알림: 적재 후 수령인 알림(e14), 문자 고유 링크(e12), 이메일 QR(e41), 처방 준비 시 코드 메시지(e48), 앱 주문 완료 바코드(e40). 개방: 바코드·PIN 스캔(e14), 휴대폰 링크(e12), QR(e41), 기존 RFID 직원증 로그인 시 배정 문이 낮은 번호부터 차례로 열림(e11), 환자 ID 팔찌(e13). 구성: 칸마다 터치스크린을 둔 키오스크형과 스마트폰 블루투스로 최대 64칸을 제어하는 저가형(e16)",
+    "대표 제품·공급사": "[병원] Spacesaver 양면 패스스루 락커+ControLoc(e11), Kinetic-ID Pod Lockers(NHS Grampian 공동 개발, e13), Guy's Hospital 114칸(공급사 미표기, e12) / [사무실·캠퍼스] Pitney Bowes(e14, e22), Parcel Pending(e23) / [공공·리테일·우편] 서울교통공사 T-Locker 또타라커(e15), CJ올리브영 픽업락커(공급사 미표기, e40), USPS Smart Lockers(e41). 관련 기존: Apex·SupplyPro·AutoCrib·Fuji Electric 락커형 자판기(B5 TE-E06), uLog Locker(C4:e24)",
+    "용량·처리량": "Guy's Hospital 114칸(e12). 서울 지하철 279개 역 346개소 5,557함, 2019년 약 117만 건·월평균 약 9.7만 건(e15). 블루투스 제어 최대 64칸(e16). 올리브영 시범 2개 매장 픽업 주문의 86% 락커 전달(e40)",
+    "크기·설치 조건": "Guy's Tower Wing 1층 승강기 로비 근처(e12), 원내 약국 옆 배지 출입 보안 구역(e48), 올리브영 매장 안(2곳)·매장 밖(1곳 예정)(e40), 우체국 로비 24시간 접근(e41), 벽체 매립 양면형(e11)",
+    "다룰 수 있는 품목": "외래 처방약(e12), 직원 처방약(e48, e49), 환자별 약·고가 마약류(e11), 입원 환자 자가 투약약(e13), 소포·IT 수리 장비(e14), 화장품 온라인 주문 상품(e40)",
+    "적용 사례": "[병원] Guy's Hospital 외래 약국 락커 114칸(2026-09~, e12), Maisonneuve-Rosemont 병원 약제부 양면 약 락커(시점 불명, e11), NHS Grampian·Royal Aberdeen Children's Hospital 병상 약 락커 평가(2024-06~, e13), Phoebe Putney Memorial 직원 약국 락커(검색 요약, e48), Singapore General Hospital 직원 24시간 약 락커(검색 요약, e49). 국내 병원의 시술실·병동 앞 개인 수취함 사례는 한국어 검색에서 찾지 못함 / [사무실·캠퍼스] 사내 우편실 스마트 락커(e14), 캠퍼스 후면 적재 락커(e23) / [매장 픽업] 올리브영 신용산점·역삼중앙점 픽업락커(2026-09 시범, e40), Apex 클릭앤콜렉트 락커(2016, B5:e16) / [공공·우편] 서울 지하철 무인 물품보관함(2018 하반기~, 앱 2020-04, e15), USPS 우체국 로비 락커(2023-10~, e41) / [공동주택] 무인 택배함 비용·보안 연구(2018, e16)",
+    "연동 방식": "추적 소프트웨어·대시보드·알림(e14), 수령인 바코드·QR(e22, e41), 앱 주문 시스템 바코드(e40), RFID 직원증·감사 로그(e11), 무인 택배함 서버-로봇 관제 연동 특허(E2:e24)",
+    "안전·인증": "2018 국토교통부 범죄예방 건축고시 제10조 4항이 신규 아파트 무인 택배 시설 설치를 권장한다는 논문 인용(e16, 고시 원문 미확인)",
+    "위생": "",
+    "유지보수": "",
+    "가격": "키오스크형 공동 택배함 10칸 약 3백만원대, 스마트폰 제어형 약 1백만원(2018, 논문 서술, e16). 중국 스마트 셀프 락커 FOB US$900~1,800(B5:e25)",
+    "리드타임": "",
+    "알려진 문제": "모든 약이 락커 대상은 아님(e12). 키오스크형은 설치·관리 비용 때문에 대형 아파트가 꺼리고, 저가 개인형은 비밀번호를 기사와 수령인이 공유해야 하는 보안 문제(e16). 기술에 익숙지 않은 직원용 단계별 안내 필요(e49). 락커 저울은 아주 가벼운 품목을 못 잡을 수 있음(B5:e21)",
+    "출처(근거 ID)": "EV-1880, EV-1881, EV-1882, EV-1883, EV-1884, EV-1885, EV-1891, EV-1892, EV-1909, EV-1910, EV-1917, EV-1918, EV-0168, EV-0173, EV-0177, EV-0604, EV-1341",
+    "상태": "R1 초안(2026-12-07)"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0177",
+     "aliases": [
+      "B5:e25"
+     ],
+     "verify": "일부 다름",
+     "summary": "중국 스마트 셀프 락커 제조사 목록에서 한 업체는 FOB 단가를 상품당 US$900~1,800으로 표시한다.",
+     "figure": "900~1,800",
+     "source_date": "",
+     "url": "https://kr.made-in-china.com/factory/smart-type-self-locker.html",
+     "verify_note": "원문 수치: US$ 900.00 - 1,800.00 / 1 상품 (MOQ), 'FOB' 표기 없음 / 위치: 공장 목록, Winnsen Industry Co., Ltd.(장쑤) 상품 4건 / 가격 수치는 같음. 페이지 전체(HTML 포함)에 'FOB' 문자열이 없고 가격 뒤에는 '1 상품 (MOQ)'만 붙어 있음. 업체는 Winnsen Industry Co., Ltd.(장쑤) [대조 V8 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "tech-cards.xlsx",
+   "sheet": "기술 카드",
+   "id": "TE-I01",
+   "fields": {
+    "항목 ID": "TE-I01",
+    "세부 분류": "I 식별·추적",
+    "주제": "2D 바코드 판독",
+    "기능": "의약품·의료기기·물류 단위에 인쇄된 GS1 DataMatrix·QR 등 2D 코드와 1D 바코드를 읽어 품목코드(GTIN·UDI-DI)·유효기간·로트·일련번호를 얻는 판독",
+    "작동 원리": "이미저(카메라형) 스캐너가 코드를 촬영해 소프트웨어로 디코딩하며 인쇄 품질이 낮은 코드도 읽는다고 주장, 들면 핸드헬드·내려놓으면 핸즈프리로 자동 전환(e2). 산업용 무선 2D 리더(e4), 컨베이어 고정형 스캔 터널(E5:e11), AI가 글자 영역을 찾아 OCR과 바코드 리더를 함께 쓰는 입고 라인(e18). GS1 데이터 구조 (01)GTIN (17)유효기간 (10)로트 (21)일련번호(D6:e10). 국내 규정: 의료기기 바코드는 EAN-13·GS1-128·GS1 DataMatrix 중 하나, RFID를 쓰면 바코드 병기(D6:e8). 의약품 표준코드(KD코드) 13자리, 전문의약품은 GS1-128(D6:e9). 일련번호 제도 2015-01 시행, 출하 시 심평원 보고(D6:e10, D6:e11, e1). UDI 표시 의무는 등급별 2019-07~2022-07(D6:e2, D6:e5)",
+    "대표 제품·공급사": "Zebra DS2200-HC(유선 DS2208-HC·무선 DS2278-HC, e2), Datalogic PowerScan PM8500(e4), Keyence SR-2000(e18), Cognex 스캔 터널(E5:e11), Dynamsoft 바코드 SDK(e7)",
+    "용량·처리량": "DS2200-HC 이동 공차 13mil UPC 초당 최대 13cm, 핸즈프리 스와이프 초당 최대 76.2cm, 무선형 배터리 충전당 110,000회(분당 60회 스캔 시)(e2). 2019년 미국 도매 시설 스캔 바코드의 74.3%가 일련번호 요건 충족(e3). 판독률 99.9% 이상 주장(e7, 조건 미공개)",
+    "크기·설치 조건": "DS2208-HC 16.5×6.6×9.9cm·161.6g, DS2278-HC 17.5×6.6×9.0cm·214g, 주변 조명 0~107,600lux(e2). PM8500 무선·IP65(e4)",
+    "다룰 수 있는 품목": "판독 거리 Data Matrix 10mil 0.8~15.7cm, QR 20mil 0~27.9cm, UPC 13mil 1.3~36.8cm, 최소 해상도 Data Matrix 6.0mil(e2). 환자 손목밴드·약품 용기·IV 백·시편 트레이(e2), 의약품 상자·케이스(e1, e3), 원자재 팔레트 라벨(e4). 정형외과 나사 같은 일부 멸균 임플란트는 스캔 안 됨(e5)",
+    "적용 사례": "[병원] 미국 10개 의료 시스템 심도자실·수술실 UDI 스캔(2018 면담, e5), 일본 의료기관 GS1-128 운용 어려움·수술실 판독 불가 재료 과제(2019, e6), 의료용 스캐너 용도로 침상·약국·혈액 제제 관리(e2), 국내 ADC 브로셔 2D 바코드(C5:e23), 중국 병원 물류 코드 스캔 출고·서명(E2:e38) / [의약품 유통] 국내 도매 출하 시 2D 바코드 스캔·RFID로 심평원 일련번호 보고(e1), 미국 3대 도매 DSCSA 판독성 조사 2018→2019(e3) / [제조] 이탈리아 동물용 의약품 제조사 원자재 팔레트·완제품 Data Matrix(e4) / [풀필먼트] 3PL SHIP8 Cognex 스캔 터널(E5:e11) / [도매 물류센터] 일본 도매사 입고 라인 Keyence 바코드 리더+OCR(e18) / [검사실] 협동로봇이 시료를 바코드 스캐너에 넣음(E9:e26)",
+    "연동 방식": "USB, RS232, 키보드 웨지, TGCS(IBM) 46XX, RS485, Bluetooth 4.0 Class 2 33피트(10m)·직렬 포트·HID 프로필(e2). 리더 데이터를 무선으로 주 시스템에 실시간 전송(e4). 국내 의료기기 공급내역 보고 앱이 바코드·QR로 보고(D6:e7)",
+    "안전·인증": "DS2200-HC IP52, 1.5m 콘크리트 낙하, 0.5m 텀블 250회, EN 60950-1·UL 60950-1, IEC 62471(LED), EN 55032 Class B(e2). PM8500 IP65(e4)",
+    "위생": "DS2200-HC 소독 가능 하우징, 승인 세척제 목록은 제품 가이드 참조(e2)",
+    "유지보수": "",
+    "가격": "",
+    "리드타임": "",
+    "알려진 문제": "2D 바코드 옆 인쇄 숫자가 함께 읽혀 일련번호 끝에 '[GS'가 붙는 보고 오류(국내, 2021, e1). 한 라벨에 형식이 다른 바코드 여러 개, 일부 멸균 임플란트 스캔 불가, 직원 'scan fatigue', 받은 UDI를 다른 시스템에 넘기지 못하는 IT(e5). 의료기관 실운용이 매우 어렵다는 일본 정부 자료(e6). 일반약 1D·전문약 2D·RFID 혼재로 출고 지연(데일리팜 검색 요약, collection_notes 참고). 2D 판독 가능 비율이 2018년 15~21%대였던 시기가 있었음(e3)",
+    "출처(근거 ID)": "EV-1919, EV-1920, EV-1921, EV-1922, EV-1923, EV-1924, EV-1925, EV-1936, EV-1128, EV-1129, EV-1132, EV-1134, EV-1135, EV-1136, EV-1137, EV-1138, EV-0664, EV-1469, EV-1653, EV-1355",
+    "상태": "R1 초안(2026-12-07)"
+   },
+   "flagged": [
+    {
+     "ev": "EV-1925",
+     "aliases": [
+      "F5:e7"
+     ],
+     "verify": "원문에 없음",
+     "summary": "검색 결과 요약: 바코드 SDK 업체 Dynamsoft 블로그는 제약 규제 준수에서 스캔 속도와 정확도가 중요하다고 하며 고급 알고리즘으로 99.9% 이상 판독률을 낸다고 주장한다. 고객명·측정 방법은 밝히지 않는다 (분야: 의약품)",
+     "figure": "99.9",
+     "source_date": "",
+     "url": "https://www.dynamsoft.com/blog/insights/scan-speed-vs-accuracy-pharma-compliance/",
+     "verify_note": "글(2026-03-24 'Why Scan Speed and Accuracy Are Critical for Pharmaceutical Compliance')은 열렸으나 99.9% 등 판독률 수치 없음. 'high first-pass read rates', 'Advanced algorithms can reconstruct damaged or low-contrast symbols' 정도만 있음. 고객 사례로 Vault Health(COVID-19 검사 키트 14자리 식별자 스캔)를 듦. [대조 V10 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "tech-cards.xlsx",
+   "sheet": "기술 카드",
+   "id": "TE-I02",
+   "fields": {
+    "항목 ID": "TE-I02",
+    "세부 분류": "I 식별·추적",
+    "주제": "UHF·HF RFID",
+    "기능": "전파로 태그를 비접촉·비가시선으로 읽어 품목·용기·자산을 식별하고 여러 개를 한 번에 세는 판독(LF·HF·UHF)",
+    "작동 원리": "LF·HF·UHF 니어필드는 보통 최대 약 30cm, UHF 파필드는 환경에 따라 수 m(e8). HF(13.56MHz, ISO 15693) 리드 헤드는 0~55mm에서 캐리어 밑면 태그만 읽어 잘못된 할당을 줄임(E2:e34). UHF 리더를 용기에 넣어 내부 품목을 읽는 방식(E2:e32). 고정형 리더 아래를 지나야 읽히는 수동 라벨 방식(e13). 온메탈 태그는 스페이서·페라이트층으로 안테나를 금속면과 떼어 놓음(e9). 의료기기에 RFID를 쓸 때 SGTIN-96·SGTIN-198, 바코드 병기(D6:e8)",
+    "대표 제품·공급사": "HID Global(e8), Zebra FX7500 고정형 리더(e13), Metalcraft Universal Eco Mini·Eco Mini Plus 온메탈(e10), Trace-ID 저가 온메탈(e11), Redbeam(e9), Impinj 리더(e45), Avery Dennison(B4:e38, e47), Terso·Omnicell·BD·Cardinal 캐비닛(C5:e42~e56), 한미IT 프리즈마(D7:e7), CAEN R4320C(E2:e32), Pepperl+Fuchs IQH1(E2:e34)",
+    "용량·처리량": "Redbeam 표기 판독 거리: 인레이·라벨 5~30ft, 온메탈 3~20ft, 반수동 최대 100ft, 능동 100~300ft 이상(e9). 쿡메디칼 시범사업 1인 재고실사 바코드 120분→RFID 약 16분대, 정확도 90~95%(D7:e5). 캐비닛 전체 재고 몇 초 내 99.99% 주장(B7:e49)",
+    "크기·설치 조건": "Hull 대학 교육병원 캠퍼스 전체에 고정형 리더 650대 이상·안테나 400개 이상(e13). Terso 사이트 적격성 방문 2~4시간, 인터넷 연결 필요(C5:e42)",
+    "다룰 수 있는 품목": "표준 UHF 라벨은 금속에서 읽히지 않거나 불안정해 온메탈 태그가 필요(e9, e10). 의료 환경의 체액·수분이 UHF 추적에 큰 문제라는 특허 배경(e14). 여러 물품을 한 캐비닛에 넣으면 전자파 간섭으로 인식 오류(B7:e64)",
+    "적용 사례": "[병원] 덴마크 오르후스 대학병원 자산 20여 종 추적, 미국 캔자스 세인트루크 병원 재고 추적으로 재고 가치 약 50만 달러 감소(e12), 영국 Hull 대학 교육병원 자산 추적(e13), 국내 건국대병원·공단일산병원 치료재료 RFID 시범(D7:e5, D7:e6), 스페인 Cruces 병원 RFID 캐비닛(B4:e37), 미국 카테터실 RFID 캐비닛(C5:e45) / [소매·제조] Walmart 공급사·서비스 뷰로가 온메탈 태그 시험, 금속 재공품 추적(e10) / [제약 유통] 한미약품 500여 종 RFID(D7:e7) / [식품 유통] 영국 크레이트 UHF 추적(e45) / [로봇 운반] HOSBOT SmartBox UHF 리더(E2:e32)",
+    "연동 방식": "고정형 리더·안테나 망과 모바일 컴퓨터·관리 소프트웨어(e12, e13). 캐비닛은 인터넷 연결 필요(C5:e42)",
+    "안전·인증": "",
+    "위생": "",
+    "유지보수": "",
+    "가격": "수동 라벨·인레이 $0.04~0.25, 수동 온메탈 $0.75~5.00, 내구·특수 $3~15, 반수동 $2~15, 능동 $15~50 이상. 표준 라벨 1,000개 $0.15~0.25, 1만 개 $0.10~0.15, 5만 개 $0.07~0.10, 10만 개 이상 $0.04~0.07(e9). 표준 UHF 태그 약 5센트, Metalcraft 새 온메탈은 기존 온메탈의 약 절반(e10). Trace-ID 저가 온메탈 소량 20~55센트(e11). 오토클레이브 태그 개당 약 $8.5~35.8(C6:e33, TE-I08 카드). 국내 원화 단가는 찾지 못함",
+    "리드타임": "",
+    "알려진 문제": "금속 표면에서 표준 UHF 라벨 판독 실패(e9, e10). 물·체액에 의한 UHF 성능 저하(e14). 캐비닛 내 전자파 간섭(B7:e64). 수동 라벨은 리더 아래를 지나야 읽혀 리더를 많이 깔아야 함(e13). 소량 구매 시 단가가 대량보다 최대 5배(e9). 쿡메디칼 시범 정확도 90~95%(D7:e5)",
+    "출처(근거 ID)": "EV-1926, EV-1927, EV-1928, EV-1929, EV-1930, EV-1931, EV-1932, EV-1963, EV-1965, EV-1135, EV-1170, EV-1171, EV-1172, EV-0149, EV-0150, EV-0341, EV-0356, EV-0683, EV-0686, EV-0732, EV-1349, EV-1351",
+    "상태": "R1 초안(2026-12-07)"
+   },
+   "flagged": [
+    {
+     "ev": "EV-1932",
+     "aliases": [
+      "F5:e14"
+     ],
+     "verify": "원문에 없음",
+     "summary": "검색 결과 요약: 위생 재료 RFID 추적 방법에 관한 미국 특허 US 9,959,387 배경 기술은 체액·수분이 많은 의료 환경에서 'UHF 태그를 쓰면 물이 RFID 추적에 큰 문제가 된다(water poses a major problem to RFID tracking if UHF tags are being used)'고 적는다 (분야: 병원)",
+     "figure": "",
+     "source_date": "",
+     "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9959387",
+     "verify_note": "위치: Background / 연 주소: https://patents.google.com/patent/US9959387B2/en / 'water poses a major problem to RFID tracking if UHF tags are being used' 문장과 'water'라는 단어가 원문에 없음. 원문은 오차 원인으로 'devices which, due to the particular content of metal or liquid parts, can generate incorrect detections'를 들고, UHF는 'offers a good reading capacity even in the presence of metal materials and/or liquids'라고 적음. image-ppubs PDF 대신 Google Patents로 열람 [대조 V1 2026-12-08]"
+    }
+   ]
+  }
+ ]
+}

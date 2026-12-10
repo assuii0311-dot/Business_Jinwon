@@ -1,0 +1,1289 @@
+{
+ "batch": "F4",
+ "records": [
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-005",
+   "fields": {
+    "사례 ID": "CA-005",
+    "조사 항목 ID": "CS-01",
+    "도입처": "서울대학교병원 대한외래(KR)",
+    "무엇을": "LG 클로이 서브봇(서랍형) 1호, 혈액 검체·처방약·수액·진단시약·소모품 운반",
+    "시점": "2020-07~",
+    "현재 상태": "불명",
+    "상세": "3칸 서랍 최대 15kg. 이후 운영 상태 자료 없음",
+    "근거 ID": "EV-0093",
+    "수집 묶음": "B3"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0093",
+     "aliases": [
+      "B3:e29"
+     ],
+     "verify": "일부 다름",
+     "summary": "LG전자가 2020년 7월 서울대학교병원 대한외래에 클로이 서브봇(서랍형) 1호를 공급, 혈액 검체·처방약·수액·진단시약·소모품 운반 용도. 3칸 서랍 최대 15kg.",
+     "figure": "15",
+     "source_date": "2020-07",
+     "url": "https://lg.co.kr/media/release/22615",
+     "verify_note": "원문 시점: 2020-10-29 / 위치: 보도자료 본문(2020.10.29 'LG전자, LG 클로이 서브봇, 의료기관에 속속 도입') / 연 주소: https://www.lg.co.kr/media/release/22615 / 이 주소의 보도자료는 이원의료재단·국립암센터에 각 2대 공급(2020.10.29) 내용이며 '서랍 하나에 최대 5kg씩 ... 최대 15kg'은 있음. 서울대병원 대한외래 1호 공급(2020-07)과 혈액 검체·처방약·수액·진단시약·소모품 운반 문구는 이 주소에 없음(같은 사이트 release/22115, 2020.07.08 보도자료에 있음) [대조 V7 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-006",
+   "fields": {
+    "사례 ID": "CA-006",
+    "조사 항목 ID": "CS-01",
+    "도입처": "이원의료재단(KR, 검사기관)",
+    "무엇을": "LG 클로이 서브봇, 검체 운반, 승강기 승하차",
+    "시점": "2020-10~",
+    "현재 상태": "불명",
+    "상세": "LG가 행정안전부 승강기 안전검사 검사특례를 받은 뒤 승강기 승하차 기능을 적용한 첫 사례로 소개",
+    "근거 ID": "EV-0095",
+    "수집 묶음": "B3"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0095",
+     "aliases": [
+      "B3:e31"
+     ],
+     "verify": "일부 다름",
+     "summary": "LG 클로이 서브봇의 의료기관(이원의료재단) 검체 운반 적용(2020-10). 승강기 승하차 기능 적용 제품은 LG전자가 행정안전부로부터 '승강기 안전검사의 검사특례 인정'을 받은 뒤 처음 나온 것이라고 소개. LG 클로이는 승강기의 무선통신장치와 통신하는 방식.",
+     "figure": "",
+     "source_date": "2020-10",
+     "url": "https://www.asiae.co.kr/en/article/2020102908225697768",
+     "verify_note": "위치: 기사 본문(Published 29 Oct. 2020) / 연 주소: https://view.asiae.co.kr/en/article/2020102908225697768 / 검체 운반, '승강기 안전검사의 검사특례 인정'(Elevator Safety Inspection Special Case Recognition) 이후 처음 승강기 승하차 기능 적용은 일치. 원문의 무선통신 대상은 자동문: 'communicates wirelessly with automatic doors using Bluetooth technology'. 승강기 무선통신장치와 통신한다는 문구 없음. 기관명은 본문 'Ewha Medical Foundation', 사진설명 'Iwon Medical Foundation' [대조 V7 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-008",
+   "fields": {
+    "사례 ID": "CA-008",
+    "조사 항목 ID": "CS-01",
+    "도입처": "국립암센터(KR)",
+    "무엇을": "LG 클로이 서브봇, 진단검사의학과-병리과 검체 운반",
+    "시점": "~2023-03 보도 시점",
+    "현재 상태": "불명",
+    "상세": "도입 시기 미확인",
+    "근거 ID": "EV-0094",
+    "수집 묶음": "B3"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0094",
+     "aliases": [
+      "B3:e30"
+     ],
+     "verify": "원문에 없음",
+     "summary": "국립암센터에서 클로이 서브봇이 진단검사의학과와 병리과를 왕복하며 검체를 운반하고 있다고 보도.",
+     "figure": "",
+     "source_date": "2023-03",
+     "url": "https://zdnet.co.kr/view/?no=20230311123751",
+     "verify_note": "이 주소의 기사('로봇 간 인수인계 하는 미래병원 만들어야죠', 2023/03/11)는 한림대성심병원 서비스 로봇 이야기이며 국립암센터·클로이 서브봇·진단검사의학과·병리과 언급 없음. [대조 V10 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-012",
+   "fields": {
+    "사례 ID": "CA-012",
+    "조사 항목 ID": "CS-01",
+    "도입처": "분당서울대병원(KR)",
+    "무엇을": "자율주행 이송로봇(AMR) 6대, 헬스케어혁신파크 물류센터→병동·수술실 의료물품 야간 배송",
+    "시점": "2023-03~",
+    "현재 상태": "불명",
+    "상세": "KT 5G 특화망 기반, 엘리베이터 호출·자동문 개방, 약 250~300m 구간. 제조사 미확인",
+    "근거 ID": "EV-0099",
+    "수집 묶음": "B3"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0099",
+     "aliases": [
+      "B3:e35"
+     ],
+     "verify": "일부 다름",
+     "summary": "분당서울대병원은 2023년 3월 도입한 자율주행 이송로봇(AMR) 6대로 헬스케어혁신파크 물류센터(본관에서 직선 약 300m)의 의료물품을 워킹갤러리를 거쳐 병동·수술실로 야간 배송. 약 250m 배송 구간에서 엘리베이터 호출·자동문 개방. KT와 5G 특화망 기반으로 구축(과기정통부 5G 융합서비스 사업).",
+     "figure": "6 / 300 / 250",
+     "source_date": "2023-07",
+     "url": "https://zdnet.co.kr/view/?no=20230726175214",
+     "verify_note": "위치: 본문('해가 지면 로봇이 움직인다' 단락) / 원문: '지난 3월 병원에 도입한 6대의 자율주행 이송로봇이 물류센터에 쌓여있는 의료물품을 병동과 수술실로 배송', 물류센터는 '분당서울대병원 헬스케어 혁신파크 지하 1층', '약 250미터 가량의 배송 거리를 ... 저절로 엘리베이터를 잡고, 자동문을 열어가며 이동', 워킹 갤러리·야간 배송 언급 있음. 요약의 '본관에서 직선 약 300m', 'KT와 5G 특화망', '과기정통부 5G 융합서비스 사업'은 이 기사에 없음(5G는 'AI와 5G의 시대에도 유효' 문장에만 나옴). [대조 V10 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-014",
+   "fields": {
+    "사례 ID": "CA-014",
+    "조사 항목 ID": "CS-01",
+    "도입처": "한림대성심병원(KR)",
+    "무엇을": "빅웨이브로보틱스 등 의료서비스로봇, 약·검체·물품 배송 로봇 '나르미' 등",
+    "시점": "2023 이전~",
+    "현재 상태": "운영 중",
+    "상세": "2024년 배송로봇 16대 3만1,782건, 간호사 94% 계속 사용 희망. 2026-07 보도 11종 78대·누적 8만 건, 나르미 월 약 1,700건. 마약류·고가약 제외, 비밀번호 보안. 사용량 기반 RaaS 요금제. 고장 시 불편 반응도 보도",
+    "근거 ID": "EV-0091, EV-0096, EV-0097, EV-0098",
+    "수집 묶음": "B3"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0097",
+     "aliases": [
+      "B3:e33"
+     ],
+     "verify": "일부 다름",
+     "summary": "한림대성심병원 의료서비스로봇 사용 5만 건 돌파 보도: 가장 많이 쓰인 로봇은 배송로봇(16대) 3만1,782건. 간호사 109명 대상 조사에서 90% 이상이 단순업무 경감, 94%가 계속 사용 희망. 도입 초기 불신, 실제 로봇 고장 시 '답답하다'는 반응도 언급.",
+     "figure": "16 / 31,782 / 94",
+     "source_date": "2024",
+     "url": "https://dailymedi.com/news/news_view.php?wr_id=920939",
+     "verify_note": "원문 시점: 2025-01-21(기사 입력), 집계 기준 2024-12-31 / 위치: 본문(기사 입력 2025.01.21) / 배송로봇(16대) 3만1782건, '간호사 109명 중 90% 이상이 단순업무가 경감됐다', '94%는 계속 사용을 희망'은 원문에 있음. '도입 초기 불신·고장 나자 답답하다는 반응'은 이 기사에 없음(같은 문장은 wr_id=938895 기사, 2026.07.30에 있음). 기사 입력일은 2025.01.21로 source_date 2024와 다름 [대조 V5 2026-12-08]"
+    },
+    {
+     "ev": "EV-0098",
+     "aliases": [
+      "B3:e34"
+     ],
+     "verify": "일부 다름",
+     "summary": "빅웨이브로보틱스는 한림대성심병원과 2024-06~12 'RaaS 기반 스마트병원 서비스 로봇 운영 선도 모델 개발 및 확산' 과제를 수행하고, 병원 내 사용량 기반 RaaS 요금제를 도입·적용한다고 발표.",
+     "figure": "",
+     "source_date": "2024-10",
+     "url": "https://byline.network/2024/10/14-375/",
+     "verify_note": "원문 시점: 기사 2024-10-14, 과제 기간 표기 없음 / 위치: 기사 본문 / 기사(2024-10-14, \"빅웨이브로보틱스, '병원 내 사용량 기반 RaaS요금제' 도입\") 원문: \"앞서 한림대성심병원, 피플앤드테크놀로지와 함께 ‘RaaS 기반 스마트병원 서비스 로봇 운영 선도 모델 개발’을 완료했다\", \"한림대성심병원에 이를 적용하기로 했다고 14일 공개했다\". 과제명에 '및 확산'이 없고, 과제 기간 2024-06~12는 기사에 없음. 요금: \"로봇 1대당 100여만원의 기본료\", \"최대 150만~200만원\". 같은 주소 직접 요청은 403이라 WebFetch 결과로만 확인 [대조 V2 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-017",
+   "fields": {
+    "사례 ID": "CA-017",
+    "조사 항목 ID": "CS-01",
+    "도입처": "삼성창원병원(KR)",
+    "무엇을": "물류 이송 로봇·카트형 물품장·스마트 통합관제센터, 병동 소모품 카트 이송·빈 카트 회수",
+    "시점": "2024-06~",
+    "현재 상태": "불명",
+    "상세": "한국로봇산업진흥원 2024 서비스로봇 실증(2024-06~12), 스튜디오쓰리에스코리아·유엔에스네트윅스. 엘리베이터 자동 호출·스크린 도어 통과. 2024-12 도입 보도 이후 상태 미확인",
+    "근거 ID": "EV-0089",
+    "수집 묶음": "B3"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0089",
+     "aliases": [
+      "B3:e25"
+     ],
+     "verify": "원문에 없음",
+     "summary": "삼성창원병원이 한국로봇산업진흥원 2024 서비스로봇 실증사업(2024-06~12)으로 스튜디오쓰리에스코리아·유엔에스네트윅스와 물류 이송 로봇, 카트형 물품장, 스마트 통합관제센터를 구축. 로봇이 주사기·붕대·거즈 카트를 병동으로 옮기고 빈 카트를 회수, 엘리베이터 자동 호출·스크린 도어 통과. 부울경 병원 중 첫 대규모 물류 이송 로봇 도입으로 보도.",
+     "figure": "7",
+     "source_date": "2024-12",
+     "url": "https://www.asiae.co.kr/en/article/2024120313082185739",
+     "verify_note": "위치: 기사 본문(Published 03 Dec. 2024) / 연 주소: https://view.asiae.co.kr/en/article/2024120313082185739 / 원문에 있는 것: 부울경 병원 중 첫 대형 물류이송로봇 기반 시스템, 카트를 병동으로 자율 운반, 엘리베이터 자동 호출·스크린도어 통과, 2021년부터 SMART 구축사업, 'demonstration' 언급. 원문에 없는 것: 한국로봇산업진흥원 2024 서비스로봇 실증사업, 2024-06~12(7개월) 기간, 스튜디오쓰리에스코리아·유엔에스네트윅스, 카트형 물품장, 스마트 통합관제센터, 주사기·붕대·거즈, 빈 카트 회수. www.asiae.co.kr 주소는 view.asiae.co.kr로 302 이동 [대조 V7 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-020",
+   "fields": {
+    "사례 ID": "CA-020",
+    "조사 항목 ID": "CS-01",
+    "도입처": "인제대 해운대백병원(KR)",
+    "무엇을": "마로솔(빅웨이브로보틱스) 안내로봇, 배송로봇 추가 도입 계획",
+    "시점": "2024-07~",
+    "현재 상태": "불명",
+    "상세": "2024 서비스로봇 실증사업. 배송로봇은 계획 단계로 보도",
+    "근거 ID": "EV-0104",
+    "수집 묶음": "B3"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0104",
+     "aliases": [
+      "B3:e40"
+     ],
+     "verify": "일부 다름",
+     "summary": "마로솔(빅웨이브로보틱스)이 인제대 해운대백병원과 '2024 서비스로봇 실증사업'에 선정, 안내로봇을 지하 1층~2층 검사실 구역에 배치(2024-07 본격 가동). 병원은 배송로봇을 추가 도입해 사용 기구·약제 배송도 대체할 계획이라고 밝힘.",
+     "figure": "",
+     "source_date": "2024-05",
+     "url": "https://www.venturesquare.net/926644/",
+     "verify_note": "원문 시점: 2024-05-30 / 위치: 본문 (2024.05.30) / 선정·배치·배송로봇 추가 계획은 원문에 있음: '안내로봇을 검사실이 밀집한 지하 1층부터 2층까지 배치해', '배송로봇을 추가로 도입해 사용한 기구나 약제의 배송도 로봇으로 대체할 계획'. 2024-07 본격 가동 시점은 원문에 없음('7월'·'가동' 문자열 없음). 회사명은 원문에 '마로솔'만 있고 '빅웨이브로보틱스' 표기 없음 [대조 V3 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-021",
+   "fields": {
+    "사례 ID": "CA-021",
+    "조사 항목 ID": "CS-01",
+    "도입처": "충남대병원(KR)",
+    "무엇을": "실내·외 연계 자율주행 배송로봇 '뉴비' 2대, 검체·정규약 건물 간 배송",
+    "시점": "2026-10-01~",
+    "현재 상태": "운영 중",
+    "상세": "2026년 서비스로봇 실증사업, 의료재활센터~본관 실외 보행로 포함",
+    "근거 ID": "EV-0100",
+    "수집 묶음": "B3"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0100",
+     "aliases": [
+      "B3:e36"
+     ],
+     "verify": "일부 다름",
+     "summary": "충남대병원이 한국로봇산업진흥원 '2026년 서비스로봇 실증사업'으로 2026-10-01부터 대전충청권역 의료재활센터와 본관 사이 실내·외 연계 자율주행 배송로봇 '뉴비' 2대를 운영. 검체를 본관 검체접수실·응급검사실·혈액은행으로, 정규약을 본관 약국에서 재활센터로 배송.",
+     "figure": "2",
+     "source_date": "2026-09",
+     "url": "https://dailymedi.com/news/news_view.php?wr_id=941000",
+     "verify_note": "원문 시점: '오는 10월부터'(일자 없음) / 위치: 본문(기사 입력 2026.09.30) / 원문: '오는 10월부터 실내·외 자율주행 배송 로봇 운영을 시작'. 요약의 '2026-10-01' 일자(1일)는 원문에 없음. 사업명('2026년 서비스로봇 실증사업'), 뉴비 2대, 검체(본관 검체접수실·응급검사실·혈액은행)·정규약(본관 약국→재활센터) 경로는 원문과 같음 [대조 V5 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-026",
+   "fields": {
+    "사례 ID": "CA-026",
+    "조사 항목 ID": "TE-A01",
+    "도입처": "미국 병원 25~30개 이상",
+    "무엇을": "Diligent Robotics Moxi, 병원 물품·약제 배송",
+    "시점": "~2025",
+    "현재 상태": "운영 중",
+    "상세": "Moxi 1.0 약 100대, 누적 100만 건 배송·승강기 10만 회(주장). 승강기 혼잡이 주요 과제로 보도",
+    "근거 ID": "EV-0074, EV-0110",
+    "수집 묶음": "B3"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0074",
+     "aliases": [
+      "B3:e10"
+     ],
+     "verify": "일부 다름",
+     "summary": "Diligent Robotics Moxi: 2025년 Moxi 2.0 공개 시점 기준 미국 25개 이상 병원에 배치, Moxi 1.0 약 100대. 누적 병원 배송 100만 건, 자율 승강기 탑승 10만 회라고 발표. Moxi 2.0은 2025년 10월 공개.",
+     "figure": "25+ / 100 / 1,000,000 / 100,000",
+     "source_date": "2025-10",
+     "url": "https://www.therobotreport.com/five-years-operation-shape-diligent-robotics-rollout-moxi-2-0/",
+     "verify_note": "원문 수치: more than 25 hospitals; (단일 병원 사례) more than 40,000 deliveries / 원문 시점: 2026-08-17 / 위치: 본문 / 원문 'The company has deployed the robot in more than 25 hospitals across the U.S.', 'The company first unveiled Moxi 2.0 in October 2025.'는 있음. Moxi 1.0 약 100대, 누적 배송 100만 건, 자율 승강기 탑승 10만 회는 원문에 없음('Moxi 1.0', '100', 'million'(Diligent 관련) 문구 없음). 배송 수치는 한 병원 인용 'it has completed more than 40,000 deliveries'만 있음. 기사 날짜는 'August 17, 2026'(입력 source_date 2025-10) [대조 V12 2026-12-08]"
+    },
+    {
+     "ev": "EV-0110",
+     "aliases": [
+      "B3:e46"
+     ],
+     "verify": "일부 다름",
+     "summary": "CBS Austin: 병원 승강기는 수가 많고 자주 붐벼 Moxi의 가장 큰 과제 중 하나라고 소개.",
+     "figure": "",
+     "source_date": "2025",
+     "url": "https://cbsaustin.com/news/tech-this-out/meet-moxi-20-the-austin-built-robot-running-hospital-errands-so-nurses-dont-have-to",
+     "verify_note": "원문 시점: 2026-11-25 / 위치: 본문 'Learning to ride the elevator' / 기사 'Meet Moxi 2.0: The Austin-Built Robot Running Hospital Errands So Nurses Don't Have To' 게재 2026-11-25(datePublished 2026-11-25T17:45). 'One of the biggest challenges for Moxi is the hospital elevator. Hospitals have a lot of them, and they're often crowded.' 내용은 같고 시점이 다름(요약 2025). [대조 V4 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-039",
+   "fields": {
+    "사례 ID": "CA-039",
+    "조사 항목 ID": "TE-E06",
+    "도입처": "미국 고등교육기관(Fastenal 사례)",
+    "무엇을": "Fastenal 락커형 자판기로 전동 공구·배터리 체크아웃·체크인",
+    "시점": "2013년 사례 자료 게시",
+    "현재 상태": "불명",
+    "상세": "직원 코드로 접근 통제, 마지막 사용자 확인",
+    "근거 ID": "EV-0169",
+    "수집 묶음": "B5"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0169",
+     "aliases": [
+      "B5:e17"
+     ],
+     "verify": "일부 다름",
+     "summary": "Fastenal 락커형 자판기는 전동 공구와 배터리 같은 부속의 체크아웃·체크인을 자동으로 통제·추적하고, 직원 코드로 접근을 통제해 마지막 사용자를 확인한다. 2011년 기사는 FAST 5000에 큰 품목 배출과 비소모품 체크아웃·체크인용 Auto Locker를 옵션으로 붙일 수 있다고 적었다.",
+     "figure": "",
+     "source_date": "2011-06",
+     "url": "https://ohsonline.com/articles/2011/06/01/24-7-supply.aspx",
+     "verify_note": "위치: 기사 1~2쪽(2011-06-01, 2쪽은 ?Page=2) / 2쪽에 'Fastenal offers a locked unit that checks out tools and requires users to check them back', 'the check-in/check-out locker will send a message to the supervisor', 'by knowing who checked them out'이 있음. 'Auto Locker' 명칭, FAST 5000에 붙이는 옵션, 큰 품목 배출, 전동 공구·배터리 체크아웃, 직원 코드 접근은 원문에 없음(원문은 'People are swiping their cards') [대조 V5 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-040",
+   "fields": {
+    "사례 ID": "CA-040",
+    "조사 항목 ID": "TE-E08",
+    "도입처": "로프트(일본 잡화점)",
+    "무엇을": "화장품 샘플 자판기 '로후보'(QR 스캔+설문 후 샘플 지급)",
+    "시점": "2026-08 시범 설치",
+    "현재 상태": "불명",
+    "상세": "한국 브랜드(어퓨, 바닐라코, 달바) 샘플 포함. 배출 방식·제조사 미확인",
+    "근거 ID": "EV-0210",
+    "수집 묶음": "B5"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0210",
+     "aliases": [
+      "B5:e58"
+     ],
+     "verify": "일부 다름",
+     "summary": "일본 잡화점 로프트에 화장품 샘플 자판기 '로후보'가 시범 설치됐다. 고객이 QR코드를 스캔하고 설문에 답하면 샘플을 받으며 어퓨·바닐라코·달바 등 한국 브랜드 샘플도 들어 있다.",
+     "figure": "",
+     "source_date": "2026-08",
+     "url": "https://www.insight.co.kr/news/504106",
+     "verify_note": "원문 시점: 2025-05-22 / 위치: 본문 / 기사 날짜 2025.05.22(요약 시점 2026-08). 제목 '\"한국 화장품이 공짜!\"... 매일 손님들 줄 선다는 일본 화장품 자판기'. 3월에 로프트 3개 매장에 '로후보(ロフボ)' 시범 설치, 로프트 앱 QR코드를 자판기에 스캔, 설문 응답 뒤 샘플, 어퓨·바닐라코·달바 샘플은 요약과 같음 [대조 V8 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-043",
+   "fields": {
+    "사례 ID": "CA-043",
+    "조사 항목 ID": "TE-F03",
+    "도입처": "동원아이팜(한국, 의약품 유통)",
+    "무엇을": "DPS에 AMR을 결합한 자율주행로봇 피킹 시스템",
+    "시점": "2026-07 특허 취득 보도",
+    "현재 상태": "불명",
+    "상세": "로봇이 이동, 작업자는 피커존에서 피킹. 작업 속도 30% 이상 향상(회사 주장)",
+    "근거 ID": "EV-0228",
+    "수집 묶음": "B6"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0228",
+     "aliases": [
+      "B6:e15"
+     ],
+     "verify": "일부 다름",
+     "summary": "동원아이팜이 기존 DPS에 AMR을 결합한 자율주행로봇 피킹 시스템 특허를 취득. 로봇이 이동을 맡고 작업자는 피커존에서 피킹만 하며, 회사는 작업 속도 30% 이상 향상을 주장.",
+     "figure": "30",
+     "source_date": "2026-07",
+     "url": "https://www.dailypharm.com/user/news/340750",
+     "verify_note": "위치: 기사 본문 / 기사 2026-07-23. 원문 표기: '기존 의약품 피킹 시스템(DPC)에 자율주행로봇(AMR)을 접목한 기술'이며, DPS는 'AMR 로봇은 고정식 컨베이어(DPS)나 바닥 QR코드가 필요한 무인운반차(AGV)와 달리'로 대비 대상으로 나옴(요약은 '기존 DPS에 AMR을 결합'). 피커존·'작업 속도가 30% 이상 향상'은 원문과 같음. [대조 V4 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-044",
+   "fields": {
+    "사례 ID": "CA-044",
+    "조사 항목 ID": "TE-F03",
+    "도입처": "피코이노베이션 평택센터(한국, 의약품 유통)",
+    "무엇을": "트위니 자율주행 피킹 로봇 렌탈",
+    "시점": "",
+    "현재 상태": "불명",
+    "상세": "피킹 인력 10명→6명, 나머지 인력은 검수·품질관리로 재배치. 렌탈에 유지보수 포함",
+    "근거 ID": "EV-0229",
+    "수집 묶음": "B6"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0229",
+     "aliases": [
+      "B6:e16"
+     ],
+     "verify": "원문에 없음",
+     "summary": "의약품 유통업계가 물동량 많은 구역에 DPS를 도입해 오배송을 줄이는 추세이며, 피코이노베이션 평택센터는 렌탈 방식 자율주행 피킹 로봇(트위니)을 도입해 피킹 인력이 10명에서 6명으로 줄었다고 보도.",
+     "figure": "10→6",
+     "source_date": "",
+     "url": "https://www.dailypharm.com/user/news/339815",
+     "verify_note": "위치: 기사 본문 / 기사 「자동화에 AI·로봇 장착…디지털로 진화하는 의약품 유통업계」(2026-06-29)는 열림. '물동량이 많은 구역에는 디지털 피킹 시스템(DPS)을 도입해 오배송 가능성을 최소화하고 있다' 문장은 있음. 피코이노베이션·평택센터·트위니·렌탈·피킹 인력 10명→6명은 본문에 없음('피코이노'는 관련기사 제목 목록에만 나옴). [대조 V4 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-045",
+   "fields": {
+    "사례 ID": "CA-045",
+    "조사 항목 ID": "TE-F09",
+    "도입처": "의약품 도매사(이름 미확인)",
+    "무엇을": "SSI SCHAEFER A-Frame",
+    "시점": "2022 하반기 가동~",
+    "현재 상태": "불명",
+    "상세": "12만 품목 이상 취급군 대부분 수용, 배출에서 주문 빈까지 60초, 소형 고회전 품목",
+    "근거 ID": "EV-0231",
+    "수집 묶음": "B6"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0231",
+     "aliases": [
+      "B6:e18"
+     ],
+     "verify": "일부 다름",
+     "summary": "SSI SCHAEFER 의약품 도매 사례: A-Frame이 120,000개를 크게 넘는 의약품 품목 대부분을 수용하고, 배출부터 주문 빈 투입까지 60초. 두통약·점비제·반창고 같은 소형 고회전 포장 단위에 쓰이며 2022년 하반기 가동.",
+     "figure": "120000",
+     "source_date": "2022",
+     "url": "https://ssi-schaefer.com/en-us/pharmaceutical-wholesaler-continues-technology-partnership-with-ssi-schaefer-1479710",
+     "verify_note": "원문 시점: 2023-08-28(게시일) / 위치: 뉴스 본문 / 연 주소: https://www.ssi-schaefer.com/en-us/newsroom/news/pharmaceutical-wholesaler-continues-technology-partnership-with-ssi-schaefer-1479710 / 입력 주소 HTTP 404, web.archive.org는 WebFetch로 열리지 않음 → WebSearch로 같은 발행처 새 주소(newsroom/news) 확인. 'comprising well over 120,000 pharmaceutical products', 'The entire process takes just 60 seconds', 두통약·비강 스프레이·반창고, 'commissioned in the second half of 2022'는 원문에 있음. 게시일은 Aug 28, 2023으로 source_date 2022와 다름(2022는 가동 시점) [대조 V5 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-050",
+   "fields": {
+    "사례 ID": "CA-050",
+    "조사 항목 ID": "TE-F13",
+    "도입처": "분당서울대병원(한국)",
+    "무엇을": "RFID 수술기구 트래킹 시스템(고정형 안테나, 휴대용 리더, 수술세트 태그)",
+    "시점": "2023-04~",
+    "현재 상태": "불명",
+    "상세": "멸균 의뢰 오류 월 10.3→3.8건, 수술실 간호사 업무 만족도 51.05→80.75점(병원 발표). 세계 최초라고 보도됨",
+    "근거 ID": "EV-0251, EV-0252",
+    "수집 묶음": "B6"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0251",
+     "aliases": [
+      "B6:e38"
+     ],
+     "verify": "일부 다름",
+     "summary": "분당서울대병원이 2023년 4월 RFID 수술기구 트래킹 시스템을 구축: 고정형 안테나·휴대용 리더·수술세트 부착 태그로 재처리 단계를 실시간 반영. 중앙공급파트 멸균 의뢰 오류가 월 10.3건에서 3.8건으로, 수술실 간호사 업무 만족도가 51.05점에서 80.75점으로 바뀌었다고 발표. 바코드는 하나씩 근접 확인해야 하나 RFID는 여러 세트를 동시에 인식한다고 설명.",
+     "figure": "10.3→3.8",
+     "source_date": "2023-04",
+     "url": "https://dailymedi.com/news/news_view.php?wr_id=896835",
+     "verify_note": "위치: 본문(기사 입력 2023.04.20) / '월 평균 오류 건수는 월 10.3건에서 3.8건으로 감소', 업무 만족도 51.05점→80.75점, 바코드는 개별 확인·RFID는 많은 수술세트 동시 인식은 원문에 있음. '고정형 안테나·휴대용 리더' 표현은 원문에 없음(원문: '중앙공급실 여러 곳에 설치된 RFID 장비') [대조 V5 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-053",
+   "fields": {
+    "사례 ID": "CA-053",
+    "조사 항목 ID": "TE-F15",
+    "도입처": "호기메디칼 쓰쿠바 공장(일본)",
+    "무엇을": "프리미엄 수술 키트 전용 공장(기계·로봇 자동화), 전자선 멸균",
+    "시점": "2003 키트 공장, 2017 신공장~",
+    "현재 상태": "운영 중",
+    "상세": "로봇 생산으로 오품 혼입·이물 위험을 줄인다고 서술, 신공장으로 생산능력 증가",
+    "근거 ID": "EV-0257, EV-0258, EV-0259",
+    "수집 묶음": "B6"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0257",
+     "aliases": [
+      "B6:e44"
+     ],
+     "verify": "일부 다름",
+     "summary": "호기메디칼은 프리미엄 수술 키트 전용 공장을 지어 공장 상당 부분을 기계·로봇으로 자동화했고, 수작업에서 생길 수 있는 오품 혼입·균 부착·이물 혼입 위험을 로봇 생산으로 줄인다고 함. 세계 최대급 전자선 멸균 설비를 갖춤.",
+     "figure": "",
+     "source_date": "",
+     "url": "https://hogy.co.jp/english/company/equipment.html",
+     "verify_note": "위치: 설비 소개 페이지 / 전용 공장·로봇 자동화·위험 저감은 원문과 같음('Much of the plant is automated via advanced machines and robots', 'Human-derived errors such as including incorrect items', 'bacterial adhesion and foreign matter inclusion'). 멸균 설비는 원문에 'safe and clean large-scale, electron-beam sterilization facilities'로 표기되어 '세계 최대급' 표현 없음 [대조 V3 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-061",
+   "fields": {
+    "사례 ID": "CA-061",
+    "조사 항목 ID": "TE-M01",
+    "도입처": "Takeoff Technologies 고객 식료품 체인(미국·호주 등)",
+    "무엇을": "Takeoff 마이크로 풀필먼트 센터",
+    "시점": "~2024-05(Chapter 11)",
+    "현재 상태": "불명",
+    "상세": "Takeoff 파산 후 고객 컨소시엄이 DIP 금융 제공, Woolworths가 소프트웨어 인수(단일 출처). 개별 MFC 운영 지속 여부 미확인.",
+    "근거 ID": "EV-0295, EV-0296",
+    "수집 묶음": "B7"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0295",
+     "aliases": [
+      "B7:e3"
+     ],
+     "verify": "일부 다름",
+     "summary": "식료품 마이크로 풀필먼트 업체 Takeoff Technologies가 2024년 5월 델라웨어에서 Chapter 11을 신청하고 자산 매각 절차를 밟았으며, 고객사 컨소시엄이 약 960만 달러의 DIP 금융을 제공했다. 무역채무 약 1,290만 달러.",
+     "figure": "9.6 / 12.9",
+     "source_date": "2024-05",
+     "url": "https://grocerydive.com/news/takeoff-technologies-chapter-11-grocery-ecommerce/717640",
+     "verify_note": "원문 수치: 9.6(DIP 금융); 무역채무 수치 없음 / 원문 시점: 2024-05-31 / 위치: Dive Brief / 원문: \"filed for Chapter 11 on Thursday\", \"United States Bankruptcy Court for the District of Delaware\", \"with a plan to seek buyers for some or all of its assets\", \"a consortium of its customers will provide approximately $9.6 million in debtor-in-possession financing\". 무역채무 약 1,290만 달러(12.9)는 기사에 없음. [대조 V9 2026-12-08]"
+    },
+    {
+     "ev": "EV-0296",
+     "aliases": [
+      "B7:e4"
+     ],
+     "verify": "일부 다름",
+     "summary": "제3자 파산 추적 사이트에 따르면 Takeoff 사건은 자사 시스템을 쓰던 식료품 체인들이 자금을 댔고 그중 Woolworths가 소프트웨어를 가져갔으며, 계열사 사건은 2025년에 단계적으로 종결되고 본 사건은 2026년 초까지 진행 중이었다.",
+     "figure": "",
+     "source_date": "2026",
+     "url": "https://elevenflo.com/blog/takeoff-technologies-bankruptcy",
+     "verify_note": "원문 시점: 페이지 'Updated Dec 4, 2026' / 위치: 본문 / 원문: 'Five grocery customers that ran micro-fulfillment centers on its systems financed the case'(Woolworths Group, Albertsons, Village Super Market 등), 2024-08-16 법원이 Woolworths에 소프트웨어 포함 자산 매각 승인. 계열사 사건은 '단계적 종결'이 아니라 2025-12-11 final decree로 일괄 종결(2025-12-31 효력). 본 사건은 'Only the lead case remains open', 채권 이의 기한 2026-12-28로 적혀 있음(요약은 '2026년 초까지 진행 중'). [대조 V10 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-062",
+   "fields": {
+    "사례 ID": "CA-062",
+    "조사 항목 ID": "TE-M01",
+    "도입처": "Walmart(미국) 매장 연계 LFC",
+    "무엇을": "Alert Innovation Alphabot, Fabric, Dematic",
+    "시점": "2019 Salem NH 시범~",
+    "현재 상태": "불명",
+    "상세": "Alert Innovation 사업은 2025년 Symbotic에 매각, 이후 Symbotic SymMicro로 이어짐. Fabric 시스템 운영 현황 미확인.",
+    "근거 ID": "EV-0299, EV-0300",
+    "수집 묶음": "B7"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0299",
+     "aliases": [
+      "B7:e7"
+     ],
+     "verify": "일부 다름",
+     "summary": "Walmart가 Alert Innovation(Alphabot)을 포함한 Advanced Systems and Robotics 사업을 Symbotic에 매각하기로 했다. 종결 시 2억 달러, APD 주문량에 따른 최대 3.5억 달러 조건부 대가. Walmart는 개발 프로그램에 5.2억 달러를 대고 400개 APD를 다년간 구매·배치하기로 했다(12년 계약).",
+     "figure": "200 / 350 / 520 / 400",
+     "source_date": "2025-01",
+     "url": "https://www.therobotreport.com/symbotic-acquiring-walmart-robotics-unit-520m-building-new-tech/",
+     "verify_note": "원문 수치: $200 million at close / up to $350 million / $520 million(including $230 million at closing) / 400 APDs, multi-year / 위치: 본문 / 원문 '$200 million in cash at close', 'up to $350 million in additional contingent consideration' 일치. $520M은 원문에서 'Walmart plans to pay Symbotic a total of $520 million, including $230 million at closing'(새 시스템 개발 대가)로 적힘. 400 APD는 'If performance criteria are achieved, Walmart will purchase and deploy systems for 400 APDs at stores ... over a multi-year period'로, '12년 계약'은 원문에 없음. Alert Innovation은 'In 2022, the company bought Alert Innovation, which became Walmart Advanced Systems & Robotics'로 언급되나 Alphabot은 언급 없음. 기사 날짜 January 16, 2025 [대조 V12 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-066",
+   "fields": {
+    "사례 ID": "CA-066",
+    "조사 항목 ID": "TE-M02",
+    "도입처": "고려대구로병원(한국)",
+    "무엇을": "도구공간 자율주행 이송 로봇(야간 약제 배송, 수술실 검체 이송)",
+    "시점": "~2023-07 실증 완료",
+    "현재 상태": "불명",
+    "상세": "엘리베이터와 인터넷망 직접 통신. 실증 이후 상시 운영 여부 미확인.",
+    "근거 ID": "EV-0333",
+    "수집 묶음": "B7"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0333",
+     "aliases": [
+      "B7:e41"
+     ],
+     "verify": "원문에 없음",
+     "summary": "도구공간은 고려대구로병원과 야간 약제 배송과 수술실 검체 이송 실증을 마쳤으며, 로봇이 인터넷망으로 엘리베이터와 직접 통신해 별도 하드웨어 없이 층간 이동한다고 밝혔다.",
+     "figure": "",
+     "source_date": "2023-07",
+     "url": "https://zdnet.co.kr/view/?no=20230726175214",
+     "verify_note": "이 주소의 기사(분당서울대병원 이송로봇, 2023/07/26)에 도구공간·고려대구로병원·야간 약제 배송·수술실 검체 이송·엘리베이터 직접 통신 언급 없음. [대조 V10 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-067",
+   "fields": {
+    "사례 ID": "CA-067",
+    "조사 항목 ID": "TE-M02",
+    "도입처": "충남대병원(한국)",
+    "무엇을": "뉴빌리티 실내·외 연계 배송로봇",
+    "시점": "2026-10~",
+    "현재 상태": "운영 중",
+    "상세": "건물 간 실외 배송 실증.",
+    "근거 ID": "EV-0335",
+    "수집 묶음": "B7"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0335",
+     "aliases": [
+      "B7:e43"
+     ],
+     "verify": "일부 다름",
+     "summary": "충남대병원은 2026년 10월부터 뉴빌리티와 함께 실내·외(건물 간) 연계 배송로봇 실증을 진행한다고 밝혔다.",
+     "figure": "",
+     "source_date": "2026-10",
+     "url": "https://dailymedi.com/news/news_view.php?wr_id=941000",
+     "verify_note": "원문 시점: 2026-09-30(기사 입력) / 위치: 본문 / '오는 10월부터 실내·외 자율주행 배송 로봇 운영', ㈜뉴빌리티와 함께 추진은 원문에 있음. 기사 입력일은 2026.09.30으로 source_date 2026-10과 다름(10월은 운영 시작 시점) [대조 V5 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-074",
+   "fields": {
+    "사례 ID": "CA-074",
+    "조사 항목 ID": "TE-M02",
+    "도입처": "제네바대학병원 HUG(스위스)",
+    "무엇을": "BD Pyxis, Rowa, Cato",
+    "시점": "불명",
+    "현재 상태": "불명",
+    "상세": "BD 사례로 소개.",
+    "근거 ID": "EV-0323",
+    "수집 묶음": "B7"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0323",
+     "aliases": [
+      "B7:e31"
+     ],
+     "verify": "일부 다름",
+     "summary": "BD는 약제 자동화 포트폴리오로 의약품 보관, 재고관리, 조제 준비·포장, 불출을 제시하며 브랜드로 Pyxis(ADC), Rowa(약국 로봇), Parata(블리스터 포장·바이알 충전), Cato를 운영한다. 제네바대학병원(HUG)에 Pyxis·Rowa·Cato를 함께 적용한 사례를 소개.",
+     "figure": "",
+     "source_date": "",
+     "url": "https://www.bd.com/en-us/products-and-solutions/solutions/medication-management-solutions/enterprise-medication-management-solution",
+     "verify_note": "위치: Enterprise Medication Management Solutions 페이지(Acute/Ambulatory 제품 목록) / 페이지는 제품을 Acute·Ambulatory로 묶어 HealthSight Inventory Optimization, Pyxis Logistics, Pyxis MedStation ES, Pyxis MedBank, ATP 2 Pouch Packager, Parata ULTRA/XF/IntelliVault/IntelliCab/Max 2를 소개함. Rowa는 링크 주소(rowa.de)에만 있고 본문에 없음. Cato와 제네바대학병원(HUG) 사례는 없음(고객 사례는 AdventHealth). curl은 403, WebFetch로 열림. [대조 V11 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-075",
+   "fields": {
+    "사례 ID": "CA-075",
+    "조사 항목 ID": "PL-20",
+    "도입처": "Elliott Street Pharmacy(영국 맨체스터, 독립약국)",
+    "무엇을": "BD Rowa Vmax(EasyLoad) 약국 로봇",
+    "시점": "2026-04~",
+    "현재 상태": "운영 중",
+    "상세": "리모델링과 함께 도입. 직원 복지를 장기 효과로 언급(BD 자료).",
+    "근거 ID": "EV-0363",
+    "수집 묶음": "B7"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0363",
+     "aliases": [
+      "B7:e71"
+     ],
+     "verify": "일부 다름",
+     "summary": "BD 영국 사례: 맨체스터 독립약국 Elliott Street Pharmacy가 2026년 4월 리모델링 완료와 함께 BD Rowa Vmax(EasyLoad) 로봇을 들였다. BD는 단일 독립약국부터 지역 허브·허브앤스포크까지 모듈형 시스템을 제안하고 하드웨어 선택 전 업무 흐름 분석부터 한다고 설명.",
+     "figure": "",
+     "source_date": "2026-06",
+     "url": "https://www.bd.com/en-uk/about-bd/news-and-media/news/2026/6-7-2026",
+     "verify_note": "위치: 기사 'Beyond the box: Why the future of pharmacy automation starts before you buy the robot'(07-06-2026, Jad Jaroudi) / 모듈형 확장(\"from single site independents to regional chains and larger hub and spoke models\")과 장비 추천 전 업무 흐름 분석(\"analyse dispensing workflows, stock handling demands...\")은 있음. Elliott Street Pharmacy, 맨체스터, 2026년 4월 리모델링, Rowa Vmax(EasyLoad)는 이 기사에 없음(특정 약국·모델명 언급 없음). [대조 V11 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-094",
+   "fields": {
+    "사례 ID": "CA-094",
+    "조사 항목 ID": "EC-01",
+    "도입처": "UCSF(미국)",
+    "무엇을": "Aethon TUG 원내 이송",
+    "시점": "불명",
+    "현재 상태": "불명",
+    "상세": "프로그램 비용이 병원 인프라 개조 포함 약 600만달러로 보도됨.",
+    "근거 ID": "EV-0387",
+    "수집 묶음": "B8"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0387",
+     "aliases": [
+      "B8:e12"
+     ],
+     "verify": "일부 다름",
+     "summary": "과거 보도에서 Aethon TUG는 구매 $105,000 또는 리스 월 $1,500(Machine Design), 서비스 포함 리스 월 약 $1,800(Computerworld)로 소개됨. UCSF 프로그램은 병원 인프라 개조 포함 약 600만달러가 들었다고 보도됨.",
+     "figure": "105000; 1500; 1800; 6000000",
+     "source_date": "",
+     "url": "https://www.machinedesign.com/archive/robots-making-rounds",
+     "verify_note": "원문 수치: 105,000; 1,500 (1,800·6,000,000 없음) / 원문 시점: 2008-03-01 / 위치: 기사 본문 / 'The price tag is $105,000 for purchase or $1,500 per month for a lease.'는 있음. 월 $1,800(Computerworld)과 UCSF 약 600만달러는 이 기사에 없음. 기사 날짜 March 1, 2008 [대조 V8 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-101",
+   "fields": {
+    "사례 ID": "CA-101",
+    "조사 항목 ID": "LG-06",
+    "도입처": "한국 전국 제약사·도매상",
+    "무엇을": "의약품 일련번호 출하 시 공급내역 보고(의약품관리종합정보센터)",
+    "시점": "2019-01~",
+    "현재 상태": "운영 중",
+    "상세": "2019.1.1 본격 시행, 시행 첫 주 도매업체 1,000곳 이상 보고율 100%, 행정처분 기준 보고율 50%에서 반기 5%씩 상향. 요양기관은 보고 주체가 아니며 2018년 정부 측은 단체 반발로 요양기관 확대를 시도하지 못했다고 밝힘",
+    "근거 ID": "EV-0484, EV-0485, EV-0486",
+    "수집 묶음": "C2"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0486",
+     "aliases": [
+      "C2:e4"
+     ],
+     "verify": "일부 다름",
+     "summary": "2018년 12월 보도는 일련번호제도 정착의 남은 과제로 요양기관 참여를 들었다. 정부 측은 제도 취지상 요양기관 참여가 필요하지만 관련 단체 반발로 시도하지 못했고, 법령상 일련번호 제도 적용 범위는 제약사와 유통업체에 한정된다고 밝혔다. 복지부 연구('의약품 공급내역 보고제도의 효과분석 및 발전방안')에 요양기관 확대 비용 효과 분석이 담겼다.",
+     "figure": "",
+     "source_date": "2018-12",
+     "url": "https://dailypharm.com/user/news/79391",
+     "verify_note": "위치: 기사 본문 / 기사 2018-12-19. 원문에 있는 것: 요양기관 참여가 '일련번호 제도의 마지막 작업', 복지부 '의약품 공급내역 보고제도의 효과분석 및 발전방안' 연구에 '요양기관 확대 관련 비용 효과 분석이 담겼다'. 반발 주체는 원문에서 '제약업계와 유통업계 반발로 수차례 시범사업을 거쳐 내년부터 본격적으로 전문의약품에 한해 공급업체 일련번호 출하시보고가 전면 시행'. 요약의 '정부 측이 요양기관 참여가 필요하지만 관련 단체 반발로 시도하지 못했고, 법령상 적용 범위가 제약사·유통업체에 한정된다고 밝혔다'는 발언은 본문에 없음. [대조 V4 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-164",
+   "fields": {
+    "사례 ID": "CA-164",
+    "조사 항목 ID": "PL-15",
+    "도입처": "전국 메이커스페이스(한국, 중기부)",
+    "무엇을": "일반랩·전문랩·제조전문형 협업랩 운영",
+    "시점": "2018~",
+    "현재 상태": "운영 중",
+    "상세": "2018년 65곳→2022년 227곳→2026년 47곳(일반랩 9곳). 2026년 9월 유휴장비 700대. 2026년 제조전문형 모델 도입",
+    "근거 ID": "EV-0823, EV-0824",
+    "수집 묶음": "C8"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0824",
+     "aliases": [
+      "C8:e26"
+     ],
+     "verify": "일부 다름",
+     "summary": "중기부는 2026년부터 메이커 스페이스에 시제품부터 초도양산까지 지원하는 '제조전문형 모델'을 도입하고 주관기관을 전년 8개에서 13개 내외(기관당 7억원 내외)로 늘려 모집한다고 검색됨.",
+     "figure": "13; 700000000",
+     "source_date": "2026",
+     "url": "https://www.kised.or.kr/menu.es?mid=a10211010000",
+     "verify_note": "위치: 메이커 스페이스 개요(지원예산 및 규모, 지원내용) / 원문: '(예산현황) 154.7억원 (지원규모) 13개 내외의 기관(기업) (1개당 7억원 내외)', '시제품 제작부터 초도양산까지 지원'. '제조전문형 모델' 명칭, '2026년부터 도입', '전년 8개에서 늘려' 문구는 이 페이지에 없음 [대조 V7 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-290",
+   "fields": {
+    "사례 ID": "CA-290",
+    "조사 항목 ID": "TE-O02",
+    "도입처": "[병원] 삼성창원병원(한국)",
+    "무엇을": "카트형 물품장+물류 이송 로봇+통합관제(치료재료 카트 병동 이송·빈 카트 회수)",
+    "시점": "2024-06 실증~2024-12 구축 보도",
+    "현재 상태": "불명",
+    "상세": "직원이 카트를 채우면 로봇이 병동까지 운송, 승강기 자동 호출·스크린 도어 통과, 야간 운영(1차). 부울경 첫 대규모 물류 로봇 도입이라고 보도. 로봇 대수·제조사·인계 인증 방식 미확인",
+    "근거 ID": "EV-1332, EV-0089",
+    "수집 묶음": "E2"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0089",
+     "aliases": [
+      "B3:e25"
+     ],
+     "verify": "원문에 없음",
+     "summary": "삼성창원병원이 한국로봇산업진흥원 2024 서비스로봇 실증사업(2024-06~12)으로 스튜디오쓰리에스코리아·유엔에스네트윅스와 물류 이송 로봇, 카트형 물품장, 스마트 통합관제센터를 구축. 로봇이 주사기·붕대·거즈 카트를 병동으로 옮기고 빈 카트를 회수, 엘리베이터 자동 호출·스크린 도어 통과. 부울경 병원 중 첫 대규모 물류 이송 로봇 도입으로 보도.",
+     "figure": "7",
+     "source_date": "2024-12",
+     "url": "https://www.asiae.co.kr/en/article/2024120313082185739",
+     "verify_note": "위치: 기사 본문(Published 03 Dec. 2024) / 연 주소: https://view.asiae.co.kr/en/article/2024120313082185739 / 원문에 있는 것: 부울경 병원 중 첫 대형 물류이송로봇 기반 시스템, 카트를 병동으로 자율 운반, 엘리베이터 자동 호출·스크린도어 통과, 2021년부터 SMART 구축사업, 'demonstration' 언급. 원문에 없는 것: 한국로봇산업진흥원 2024 서비스로봇 실증사업, 2024-06~12(7개월) 기간, 스튜디오쓰리에스코리아·유엔에스네트윅스, 카트형 물품장, 스마트 통합관제센터, 주사기·붕대·거즈, 빈 카트 회수. www.asiae.co.kr 주소는 view.asiae.co.kr로 302 이동 [대조 V7 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-336",
+   "fields": {
+    "사례 ID": "CA-336",
+    "조사 항목 ID": "TE-D07",
+    "도입처": "[의료용품 유통] Medline Libertyville DC(미국)",
+    "무엇을": "AutoStore 로봇 47대, 토트 27,570(Swisslog)",
+    "시점": "2013~",
+    "현재 상태": "불명",
+    "상세": "하루 최대 12,500 낱개 라인, 네트워크 전체 약 1,500대(검색 요약)",
+    "근거 ID": "EV-1427",
+    "수집 묶음": "E4"
+   },
+   "flagged": [
+    {
+     "ev": "EV-1427",
+     "aliases": [
+      "E4:e28"
+     ],
+     "verify": "일부 다름",
+     "summary": "검색 요약(Robotics 24/7 등): Medline은 2013년 Swisslog와 미국 첫 AutoStore를 도입했고, 일리노이 Libertyville DC(60만 sq ft)는 로봇 47대가 토트 27,570개·저장 위치 37,750개를 다루며 하루 최대 12,500 낱개 라인을 처리. Grayslake 신시설은 1억 4천만 달러 투자, GTP 작업대 13개, 온도 관리 그리드. 전 네트워크에서 약 1,500대 사용. (분야: 의료용품 유통)",
+     "figure": "47 / 27,570 / 12,500 / 1,500",
+     "source_date": "",
+     "url": "https://www.robotics247.com/article/medline_builds_on_success_with_mobile_robots",
+     "verify_note": "원문 수치: 43 대(Libertyville 초기 도입); 1,463 대(18개 사이트) / 원문 시점: 2022-11-15 / 위치: 기사 본문(2022-11-15) / 원문 'sported 43 bots in a relatively small area plus four goods-to-person workstations'(요약은 47대), 'is using 1,463 AutoStore bots across 18 sites'(요약은 약 1,500대). 2013년 Swisslog와 미국 첫 AutoStore, 600,000-square-foot DC, 27,570 totes, 37,750 storage locations, up to 12,500 lines per day, $140 million, 13 GTP 작업대, 온도 관리 그리드는 일치 [대조 V6 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-371",
+   "fields": {
+    "사례 ID": "CA-371",
+    "조사 항목 ID": "CS-17",
+    "도입처": "Takeoff Technologies·Fabric·Attabotics 고객 사이트 — 미국·캐나다 등(분야: 식료품·이커머스 MFC)",
+    "무엇을": "MFC 기술 공급사",
+    "시점": "~2022(Fabric 전략 전환)·2024-05(Takeoff Chapter 11)·2025(Attabotics 자산 매각)",
+    "현재 상태": "중단",
+    "상세": "원자료 연결: B7:e1~e6, D7:e43(Fabric 현재 홈페이지: MFC 약 1.5만 sq ft·5천~1.4만 SKU·주 20만 개).",
+    "근거 ID": "EV-0293, EV-0295, EV-0297, EV-0298, EV-1208",
+    "수집 묶음": "E5"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0295",
+     "aliases": [
+      "B7:e3"
+     ],
+     "verify": "일부 다름",
+     "summary": "식료품 마이크로 풀필먼트 업체 Takeoff Technologies가 2024년 5월 델라웨어에서 Chapter 11을 신청하고 자산 매각 절차를 밟았으며, 고객사 컨소시엄이 약 960만 달러의 DIP 금융을 제공했다. 무역채무 약 1,290만 달러.",
+     "figure": "9.6 / 12.9",
+     "source_date": "2024-05",
+     "url": "https://grocerydive.com/news/takeoff-technologies-chapter-11-grocery-ecommerce/717640",
+     "verify_note": "원문 수치: 9.6(DIP 금융); 무역채무 수치 없음 / 원문 시점: 2024-05-31 / 위치: Dive Brief / 원문: \"filed for Chapter 11 on Thursday\", \"United States Bankruptcy Court for the District of Delaware\", \"with a plan to seek buyers for some or all of its assets\", \"a consortium of its customers will provide approximately $9.6 million in debtor-in-possession financing\". 무역채무 약 1,290만 달러(12.9)는 기사에 없음. [대조 V9 2026-12-08]"
+    },
+    {
+     "ev": "EV-0297",
+     "aliases": [
+      "B7:e5"
+     ],
+     "verify": "일부 다름",
+     "summary": "Attabotics가 2025-07-02 캐나다 파산·지급불능법(BIA)상 제안 의향서를 제출했고, 2025-09-17 미국 켄터키의 LaFayette Systems(Lafayette Engineering)가 6개 입찰 중 최고가로 IP·장비·재고 등 사실상 전 자산을 인수했다. 2025-03-31 기준 자산 3,160만 달러, 부채 약 7,380만 달러.",
+     "figure": "31.6 / 73.8",
+     "source_date": "2025-09",
+     "url": "https://betakit.com/attabotics-story-ends-with-asset-sale-to-kentucky-engineering-firm/",
+     "verify_note": "원문 수치: 자산·부채 수치 없음 / 위치: 기사 본문(2025-09-25) / Sept. 17 거래, Lafayette Systems(켄터키)가 \"substantially all of Attabotics' assets, including all intellectual property, equipment, and inventory\" 인수, \"Lafayette's bid was the highest of six\" 확인. 2025-07-02 BIA 제안 의향서 날짜와 2025-03-31 기준 자산 3,160만·부채 7,380만 달러 수치는 기사에 없음. 기사에는 매출 2022년 $11.4M, 2024년 $3M, 누적 지분투자 약 $220M CAD가 있음. Lafayette Systems는 Lafayette Engineering 공동창업자가 지난달 설립한 별도 회사로 적힘. [대조 V11 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-514",
+   "fields": {
+    "사례 ID": "CA-514",
+    "조사 항목 ID": "TE-H04",
+    "도입처": "삼성창원병원(한국 창원) [병원]",
+    "무엇을": "로봇이 치료 물품 카트를 병동에 두고 사용 끝난 카트를 물류창고로 회수, 카트형 물품장·통합관제센터",
+    "시점": "2024-06~2024-12(실증)",
+    "현재 상태": "불명",
+    "상세": "한국로봇산업진흥원 2024 서비스 로봇 실증사업, 스마트 로봇물류 업체 2곳 참여, 1,000병상 이하 중형 병원 확산 모델 시험. B3:e25·C7:e27과 같은 사례",
+    "근거 ID": "EV-1879, EV-0089, EV-0782",
+    "수집 묶음": "F4"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0089",
+     "aliases": [
+      "B3:e25"
+     ],
+     "verify": "원문에 없음",
+     "summary": "삼성창원병원이 한국로봇산업진흥원 2024 서비스로봇 실증사업(2024-06~12)으로 스튜디오쓰리에스코리아·유엔에스네트윅스와 물류 이송 로봇, 카트형 물품장, 스마트 통합관제센터를 구축. 로봇이 주사기·붕대·거즈 카트를 병동으로 옮기고 빈 카트를 회수, 엘리베이터 자동 호출·스크린 도어 통과. 부울경 병원 중 첫 대규모 물류 이송 로봇 도입으로 보도.",
+     "figure": "7",
+     "source_date": "2024-12",
+     "url": "https://www.asiae.co.kr/en/article/2024120313082185739",
+     "verify_note": "위치: 기사 본문(Published 03 Dec. 2024) / 연 주소: https://view.asiae.co.kr/en/article/2024120313082185739 / 원문에 있는 것: 부울경 병원 중 첫 대형 물류이송로봇 기반 시스템, 카트를 병동으로 자율 운반, 엘리베이터 자동 호출·스크린도어 통과, 2021년부터 SMART 구축사업, 'demonstration' 언급. 원문에 없는 것: 한국로봇산업진흥원 2024 서비스로봇 실증사업, 2024-06~12(7개월) 기간, 스튜디오쓰리에스코리아·유엔에스네트윅스, 카트형 물품장, 스마트 통합관제센터, 주사기·붕대·거즈, 빈 카트 회수. www.asiae.co.kr 주소는 view.asiae.co.kr로 302 이동 [대조 V7 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-770",
+   "fields": {
+    "사례 ID": "CA-770",
+    "조사 항목 ID": "TE-O02",
+    "도입처": "Leopoldina-Krankenhaus Schweinfurt(독일, 병원)",
+    "무엇을": "1981년 자동 물품 운반 설비 현대화, Caesar 차량",
+    "시점": "1981~(현대화 시점 불명)",
+    "현재 상태": "불명",
+    "상세": "350kg 롤 컨테이너 견인",
+    "근거 ID": "EV-2705",
+    "수집 묶음": "S1-01"
+   },
+   "flagged": [
+    {
+     "ev": "EV-2705",
+     "aliases": [],
+     "verify": "열리지 않음 → 다른 원문 원문에 없음",
+     "summary": "독일 산업지: 1981년 설치된 슈바인푸르트 레오폴디나 병원 자동 물품 운반 설비를 현대화해 Caesar 차량이 최대 350kg 스테인리스 롤 컨테이너 밑으로 들어가 연결 볼트를 내밀어 끈다. 다른 기사(로베르트 보쉬 병원 구형 설비)는 컨테이너를 엘리베이터 칸 안팎으로 자동 옮기고 컨테이너의 스위치로 목적지를 지정했다고 검색 요약에 나온다(원문 403). (분야: 병원)",
+     "figure": "350",
+     "source_date": "불명",
+     "url": "https://www.industrial-production.de/foerdertechnik/material-handling---fahrerlose-transportsysteme---modernisierung-nach-mass.htm",
+     "verify_note": "HTTP 403 / 다른 원문 원문에 없음: https://www.spie-automation-solutions.com/mlr/en/mlr-references/ceasar-plattform-wagon-leopoldina-hospital-schweinfurt/ (MLR 레퍼런스 페이지 본문) - 시공사 MLR 레퍼런스 페이지(rofa-group.com 주소가 301로 이 주소로 이동). 원문: \"The AMT specialist MLR modernized the automated material transport system (AMT) in the Leopoldina Hospital in Schweinfurt.\" \"In addition to 17 new Caesar series automated guided vehicles (AGV), the MLR engineers replaced the elevator controls and changed out drive motors on the friction roller conveyors.\" 1981년, 350kg 스테인리스 롤 컨테이너, 밑으로 들어가 연결 볼트를 내미는 방식, 로베르트 보쉬 병원은 이 페이지에 없음. 검색어: Leopoldina Krankenhaus Schweinfurt AWT Modernisierung Fahrzeuge Aufzüge [S6 V10 2026-12-09]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-780",
+   "fields": {
+    "사례 ID": "CA-780",
+    "조사 항목 ID": "TE-E12",
+    "도입처": "저장대 쯔진강 캠퍼스(菜鸟), 캠퍼스",
+    "무엇을": "小蛮驴 22대 驿站→기숙사 배송",
+    "시점": "2020-11",
+    "현재 상태": "불명",
+    "상세": "누적 3만 건, 27개 동",
+    "근거 ID": "EV-2806",
+    "수집 묶음": "S1-03"
+   },
+   "flagged": [
+    {
+     "ev": "EV-2806",
+     "aliases": [],
+     "verify": "일부 다름",
+     "summary": "알리 다모원 물류 로봇 小蛮驴가 2020년 쌍11에 저장대 쯔진강 캠퍼스에 22대 투입, 菜鸟驿站에서 27개 기숙사동으로 누적 3만 건 배송. 1대 하루 최대 500건, 1회 적재 상한 상용 크기 택배 50건 기준(보도). 역참→로봇 적재의 자동화 여부는 미기재. (분야: 캠퍼스 배송)",
+     "figure": "22 / 30000 / 27 / 500 / 50",
+     "source_date": "2020-11",
+     "url": "https://developer.aliyun.com/article/783136",
+     "verify_note": "원문 시점: 2021-03-26(게시) / 위치: 본문 / '由达摩院小蛮驴带队的22个机器人进入浙大紫金港校区', '把需要配送的包裹从菜鸟驿站分送27栋宿舍楼', '截至11日共完成3万件包裹的配送'는 있음. 연도는 '今年天猫双11'로만 적힘. 1대 하루 최대 500건, 1회 적재 50건 수치는 원문에 없음. 역참 적재 방식 기재 없음 [S6 V26 2026-12-09]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-784",
+   "fields": {
+    "사례 ID": "CA-784",
+    "조사 항목 ID": "TE-E01",
+    "도입처": "Texas Children's Hospital / The Christ Hospital(미국), 병원",
+    "무엇을": "Omnicell XR2 캐비닛 보충 봉투 생성",
+    "시점": "2025 이전~",
+    "현재 상태": "운영 중",
+    "상세": "XR2 주문 70% 이상 처리(Christ Hospital 3단계)",
+    "근거 ID": "EV-2815",
+    "수집 묶음": "S1-03"
+   },
+   "flagged": [
+    {
+     "ev": "EV-2815",
+     "aliases": [],
+     "verify": "일부 다름",
+     "summary": "Omnicell 백서(검색 발췌): Texas Children's에서 중앙약국 로봇 XR2가 자동 보충 보고서에 따라 캐비닛별 약 봉투를 만들고, 약국 재고 기사가 봉투를 들고 가 ADC를 채움. The Christ Hospital(555병상) 연구(AJHP 2025)에서 XR2가 3단계에 주문의 70% 이상 처리. 캐비닛까지의 이동·적재는 사람. (분야: 병원 약제부)",
+     "figure": "70 / 555",
+     "source_date": "2025",
+     "url": "https://omnicell.com/link/e1a49573bab94e86946a79a3d25b1270.aspx",
+     "verify_note": "원문 시점: 2022-10(PDF 작성일 2022-10-06) / 위치: 백서 'A day of the workflow' 1~6단계 / PDF는 Texas Children's Hospital 백서: 매일 아침 'automated restock reports'가 XR2로 전송, XR2가 캐비닛별 약 봉투 준비, 'Pharmacy inventory technicians use the cabinet bags to restock'. The Christ Hospital(555병상), AJHP 2025, 3단계 주문 70% 이상은 이 PDF에 없음 [S6 V03 2026-12-09]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-786",
+   "fields": {
+    "사례 ID": "CA-786",
+    "조사 항목 ID": "TE-O04",
+    "도입처": "FUJI·インダストリーアルファ 실증(일본 소매점)",
+    "무엇을": "야간 무인 카고차 잠입 운반, FMS 다대 제어",
+    "시점": "불명",
+    "현재 상태": "불명",
+    "상세": "백야드→진열대 앞",
+    "근거 ID": "EV-2850",
+    "수집 묶음": "S1-04"
+   },
+   "flagged": [
+    {
+     "ev": "EV-2850",
+     "aliases": [],
+     "verify": "페이지 바뀜·삭제 → 다른 원문 일부 다름",
+     "summary": "FUJI와 인더스트리알파의 소매점 야간 진열 보충 실증: 폐점 후 어두운 매장에서 FUJI AMR이 백야드의 카고차를 인식해 잠입·운반, 진열대 앞까지 이동. 인더스트리알파 FMS가 여러 대 제어. 별도로 FUJI 다기능 반송 로봇(카인즈 요시카와미나미점)은 최대 500kg, 시간대별 유닛 교체 운용. (분야: 리테일)",
+     "figure": "500",
+     "source_date": "",
+     "url": "https://www.logi-today.com/608256",
+     "verify_note": "HTTP 404 / 다른 원문 일부 다름: https://www.logi-today.com/889247 (본문(2025-12-16)) - 같은 발행처 기사 'FUJI、次世代型カインズで多機能搬送ロボを実証'(2025-12-16): 카인즈 요시카와미나미점, '最大500キロの荷物を積載可能', 시간대에 따라 유닛을 바꿔 심야 무인 반송·개점 전 청소·낮 판촉 지원. 인더스트리알파 FMS와의 야간 진열 보충 실증 부분은 이 기사에 없음(검색 결과에 나온 같은 발행처 logi-today.com/592043은 404). 검색어: 'FUJI インダストリーアルファ 夜間 品出し 実証 AMR カゴ車' [S6 V22 2026-12-09]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-789",
+   "fields": {
+    "사례 ID": "CA-789",
+    "조사 항목 ID": "TE-B05",
+    "도입처": "미국 병원 30곳 이상(병원)",
+    "무엇을": "Moxi 약제·검체·물품 배달",
+    "시점": "2018~",
+    "현재 상태": "운영 중",
+    "상세": "2022년 15대 운영·60대 예정, 2023년 약 100대·25개 병원 보도, 누적 100만 건",
+    "근거 ID": "EV-2891, EV-2893, EV-2941",
+    "수집 묶음": "S1-05"
+   },
+   "flagged": [
+    {
+     "ev": "EV-2891",
+     "aliases": [],
+     "verify": "일부 다름",
+     "summary": "Diligent Robotics의 Moxi는 AMR 베이스 위에 로봇팔을 단 모바일 매니퓰레이션 로봇으로, 약 100대의 Moxi 1.0이 미국 25개 병원에 배치되었다는 보도가 있다(2023년 투자 기사). 약품·검체·물품 배달에 쓰인다. (분야: 병원)",
+     "figure": "100; 25",
+     "source_date": "2023-09",
+     "url": "https://techcrunch.com/2023/09/21/diligent-raises-25-million-to-triple-its-nursing-robots-reach/?guccounter=1",
+     "verify_note": "원문 수치: north of 100 Moxi units; 22 hospital systems (연말까지 예상) / 위치: 기사 본문 / TechCrunch 2023-09-21: \"north of 100 Moxi units deployed across 22 hospital systems in the U.S. by end of year\"로 연말 예상치이며 단위가 병원 25곳이 아니라 병원 시스템 22곳. 로봇팔·모바일 매니퓰레이션 서술과 약품·검체 배달 서술은 기사에 없고 물품 운반·엘리베이터 탑승을 적음. [S6 V09 2026-12-09]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-796",
+   "fields": {
+    "사례 ID": "CA-796",
+    "조사 항목 ID": "TE-F11",
+    "도입처": "Zalando·Fiege 등(독일, 이커머스)",
+    "무엇을": "Magazino TORU 신발 상자 피킹",
+    "시점": "불명",
+    "현재 상태": "운영 중",
+    "상세": "Zalando 57대",
+    "근거 ID": "EV-2930",
+    "수집 묶음": "S1-05"
+   },
+   "flagged": [
+    {
+     "ev": "EV-2930",
+     "aliases": [],
+     "verify": "일부 다름",
+     "summary": "Magazino TORU는 주로 신발 상자 피킹용으로, 흡착 그리퍼나 적응형 그리퍼로 상자를 집는다. 고객 Zalando(총 57대로 확대), Fiege(30대 주문), ITG(Puma), Schuurman. 과금은 픽당 지불 모델이며 기사 제목은 '픽당 6센트'. (분야: 이커머스 물류)",
+     "figure": "57; 30; 0.06",
+     "source_date": "",
+     "url": "https://logistik-heute.de/news/robotik-zalando-stockt-seine-robotikflotten-auf-35097.html",
+     "verify_note": "원문 수치: Lahr TORU 8→18대(2021 Cyber Week), 2022년 2분기까지 28대 / 원문 시점: 2021-10-28 / 위치: 본문 / 기사 제목은 'Robotik: Zalando stockt seine Robotikflotten auf'(픽당 6센트 아님). 본문은 Lahr에서 TORU가 신발 상자를 집어 옮긴다는 내용과 Idealworks 운반 로봇 시험. 57대, Fiege 30대, ITG(Puma), Schuurman, 흡착·적응형 그리퍼, 픽당 과금·6센트는 찾지 못함. [S6 V11 2026-12-09]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-839",
+   "fields": {
+    "사례 ID": "CA-839",
+    "조사 항목 ID": "TE-A01",
+    "도입처": "한림대성심병원(KR, 병원)",
+    "무엇을": "서비스로봇 28대(배송 포함)",
+    "시점": "2022-07~",
+    "현재 상태": "불명",
+    "상세": "72대 확대 계획, 간호사 스테이션 전달",
+    "근거 ID": "EV-3300, EV-3329",
+    "수집 묶음": "S1-11"
+   },
+   "flagged": [
+    {
+     "ev": "EV-3329",
+     "aliases": [],
+     "verify": "일부 다름",
+     "summary": "한림대성심병원 배송 로봇은 혼잡 시간을 피해 늦은 오후·야간에 운용되며 승강기와 통신해 자동으로 타고, 약은 병동 간호사 스테이션까지 전달한 뒤 의료진이 환자에게 복약 안내를 한다. 전년 28대 도입, 3,000건 이상 서비스, 올해 72대 추가 계획. (분야: 병원)",
+     "figure": "28",
+     "source_date": "2023-03",
+     "url": "https://zdnet.co.kr/view/?no=20230308185900",
+     "verify_note": "재확인: 일부 다름 위치: 본문 / 기사 2023-03-08. 운용 시간('혼잡시간대를 피해 늦은 오후나 야간에 운용'), 승강기 통신, '병동 간호사실에 약을 가져다주면 의료진이 복약지도' 일치. 대상 다름: 28대·3천건·72대는 배송 로봇이 아니라 서비스 로봇 전체 수치로 적힘('작년에서 28대가 도입됐지만', '지난해에만 3천건 이상의 로봇 서비스', '추후 72대의 서비스 로봇이 도입될 예정'). [S6 V38 재확인 표본 2026-12-09]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-854",
+   "fields": {
+    "사례 ID": "CA-854",
+    "조사 항목 ID": "TE-E11",
+    "도입처": "江苏省肿瘤医院(중국, 병원)",
+    "무엇을": "智慧二级库 일반 소모품 스마트 캐비닛",
+    "시점": "불명",
+    "현재 상태": "불명",
+    "상세": "검색 요약만 확인",
+    "근거 ID": "EV-3412",
+    "수집 묶음": "S1-12"
+   },
+   "flagged": [
+    {
+     "ev": "EV-3412",
+     "aliases": [],
+     "verify": "일부 다름",
+     "summary": "江苏省肿瘤医院 의료 소모품 '智慧二级库' 프로젝트는 일반 소모품 스마트 캐비닛을 하드웨어·소프트웨어로 감시 관리한다. SPD-HIS 연동은 '三码归一'(가격 코드·자재 코드·의보 코드 대응)으로 설명된다. (분야: 병원)",
+     "figure": "",
+     "source_date": "2022",
+     "url": "https://zgylqxzz.xml-journal.net/article/doi/10.3969/j.issn.1671-7104.2022.06.022",
+     "verify_note": "위치: 초록 / 논문 '基于SPD供应链的医用耗材全过程精准管理实践'(陈云芝 등). 초록에 기관명(江苏省肿瘤医院) 없음, '智慧二级库'·일반 소모품 스마트 캐비닛 감시 언급 없음. SPD가 'HIS、手术麻醉系统、内控管理系统等对接', '实现植入介入类、高值耗材三码归一'(물자 코드·국가 의보 소모품 코드·수가 코드)로 적어 三码归一 대상이 고가·이식 소모품임. 본문 전체는 보지 못함. [S6 V19 2026-12-09]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-873",
+   "fields": {
+    "사례 ID": "CA-873",
+    "조사 항목 ID": "TE-M04",
+    "도입처": "중국 무인 로봇 식당 일부",
+    "무엇을": "조리 로봇+전채 로봇",
+    "시점": "불명",
+    "현재 상태": "중단",
+    "상세": "일부 대형 로봇 식당 프로젝트 폐점 보도",
+    "근거 ID": "EV-3568",
+    "수집 묶음": "S1-14"
+   },
+   "flagged": [
+    {
+     "ev": "EV-3568",
+     "aliases": [],
+     "verify": "일부 다름",
+     "summary": "검색 요약: 무인 식당 기사들은 주문 후 백엔드가 볶음 작업을 조리 로봇에 배정하고 자율주행 전채 로봇이 식탁까지 나른다고 하며, 일부 대형 로봇 식당 프로젝트가 문을 닫았고 초기 투자가 크다는 점도 지적한다. (분야: 식당)",
+     "figure": "",
+     "source_date": "2022-03",
+     "url": "https://www.chinanews.com.cn/cj/2022/03-18/9705226.shtml",
+     "verify_note": "위치: 기사 본문 / '机器人做饭、送餐 智慧餐厅如何更有智慧？'(2022-03-18, 人民日报海外版 전재). 베이징 동계올림픽 미디어센터 식당: '点餐、做菜、送餐等环节都没有人工参与'. 다른 점: 백엔드가 볶음 작업을 조리 로봇에 배정한다는 설명 없음, 요리는 자율주행 로봇이 아니라 천장 유리 레일로 '从天而降'. 일부 무인 식당이 문을 닫았다는 내용은 있으나 초기 투자가 크다는 언급은 없음. [S6 V19 2026-12-09]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-874",
+   "fields": {
+    "사례 ID": "CA-874",
+    "조사 항목 ID": "TE-E12",
+    "도입처": "인디애나 병원(미국)",
+    "무엇을": "Ottobot + Arrive Point 스마트 우편함 비동기 배송",
+    "시점": "2025-11 발표",
+    "현재 상태": "불명",
+    "상세": "연동 세부 미공개",
+    "근거 ID": "EV-3554",
+    "수집 묶음": "S1-14"
+   },
+   "flagged": [
+    {
+     "ev": "EV-3554",
+     "aliases": [],
+     "verify": "일부 다름",
+     "summary": "검색 요약: Ottonomy와 Arrive AI가 인디애나 병원에서 비동기 로봇 의료 배송을 시작한다고 2025년 11월 발표했다. Arrive 스마트 우편함은 드론·지상 로봇·사람 배달원 모두 넣고 꺼낼 수 있으며 실시간 추적·관리 연쇄 기록을 제공한다. 연동 세부는 없다. (분야: 병원)",
+     "figure": "",
+     "source_date": "2025-11",
+     "url": "https://robotics247.com/article/ottonomy_arrive_ai_partner_to_launch_asynchronous_robotic_medical_deliveries_at_indiana_hospital",
+     "verify_note": "원문 시점: 2025-11-03 / 위치: 본문 / 연 주소: https://www.robotics247.com/article/ottonomy_arrive_ai_partner_to_launch_asynchronous_robotic_medical_deliveries_at_indiana_hospital / 발표일 2025-11-03, 병원은 Hancock Regional Hospital(Hancock Health). 원문은 수납함을 'Arrive Points'(smart receptacles)로 부르며, 직원이 검체를 넣으면 Ottobot을 부르고 Ottobot이 다른 Arrive Point로 배송, 'secure chain-of-custody' 언급. 드론·사람 배달원·실시간 추적은 원문에 없음. 301 리디렉션으로 www 주소에서 엶. [S6 V13 2026-12-09]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-875",
+   "fields": {
+    "사례 ID": "CA-875",
+    "조사 항목 ID": "NEW",
+    "도입처": "Radisson Blu Zurich Airport, NYX Hotel Munich",
+    "무엇을": "JEEVES 미니바 로봇",
+    "시점": "불명",
+    "현재 상태": "불명",
+    "상세": "취리히는 Schindler 엘리베이터 제어 개조, 뮌헨은 엔지니어 동행",
+    "근거 ID": "EV-3530",
+    "수집 묶음": "S1-14"
+   },
+   "flagged": [
+    {
+     "ev": "EV-3530",
+     "aliases": [],
+     "verify": "일부 다름",
+     "summary": "검색 요약: Robotise JEEVES는 최대 300개 미니바를 대체한다고 하며, 손님이 객실 전화·앱으로 부르면 온다. 높이 124cm, 100kg, 레이저·3D 카메라로 엘리베이터 이용. Radisson Blu 취리히 공항은 Schindler 엘리베이터 제어를 개조했고 NYX 뮌헨은 당분간 엔지니어가 동행해 엘리베이터를 다룬다. 월 비용은 서비스 직원 한 명 수준이라 한다. (분야: 호텔)",
+     "figure": "300",
+     "source_date": "2024-07",
+     "url": "https://press.igus.eu/summer-holiday-2-0-service-robot-brings-a-drink-directly-to-your-room/",
+     "verify_note": "위치: 보도자료 본문 / 원문에 있는 것: 객실 전화·앱으로 요청, 높이 124cm·100kg, 레이저·3D 카메라·거리 센서로 엘리베이터 포함 자율 주행, 로봇 1대가 미니바 최대 300개 대체 가능. 원문에 없는 것: Radisson Blu 취리히 공항 Schindler 엘리베이터 제어 개조, NYX 뮌헨 엔지니어 동행, 월 비용이 서비스 직원 1명 수준. 페이지에서 날짜는 확인 못함 [S6 V20 2026-12-09]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-893",
+   "fields": {
+    "사례 ID": "CA-893",
+    "조사 항목 ID": "TE-A14",
+    "도입처": "충남대학교병원(한국, 병원)",
+    "무엇을": "뉴비 2대 검체·처방약 배송, 로봇 스테이션(충전·관제)",
+    "시점": "2026-10~",
+    "현재 상태": "운영 중",
+    "상세": "실증사업",
+    "근거 ID": "EV-0100",
+    "수집 묶음": "S2-01"
+   },
+   "flagged": [
+    {
+     "ev": "EV-0100",
+     "aliases": [
+      "B3:e36"
+     ],
+     "verify": "일부 다름",
+     "summary": "충남대병원이 한국로봇산업진흥원 '2026년 서비스로봇 실증사업'으로 2026-10-01부터 대전충청권역 의료재활센터와 본관 사이 실내·외 연계 자율주행 배송로봇 '뉴비' 2대를 운영. 검체를 본관 검체접수실·응급검사실·혈액은행으로, 정규약을 본관 약국에서 재활센터로 배송.",
+     "figure": "2",
+     "source_date": "2026-09",
+     "url": "https://dailymedi.com/news/news_view.php?wr_id=941000",
+     "verify_note": "원문 시점: '오는 10월부터'(일자 없음) / 위치: 본문(기사 입력 2026.09.30) / 원문: '오는 10월부터 실내·외 자율주행 배송 로봇 운영을 시작'. 요약의 '2026-10-01' 일자(1일)는 원문에 없음. 사업명('2026년 서비스로봇 실증사업'), 뉴비 2대, 검체(본관 검체접수실·응급검사실·혈액은행)·정규약(본관 약국→재활센터) 경로는 원문과 같음 [대조 V5 2026-12-08]"
+    }
+   ]
+  },
+  {
+   "file": "case-log.xlsx",
+   "sheet": "사례",
+   "id": "CA-895",
+   "fields": {
+    "사례 ID": "CA-895",
+    "조사 항목 ID": "TE-A15",
+    "도입처": "Tartu University Hospital(에스토니아, 병원)",
+    "무엇을": "이종 로봇 플릿 ICU 검체 운반 현장 시험",
+    "시점": "2022",
+    "현재 상태": "불명",
+    "상세": "배터리 수치 미확인",
+    "근거 ID": "EV-3681",
+    "수집 묶음": "S2-01"
+   },
+   "flagged": [
+    {
+     "ev": "EV-3681",
+     "aliases": [],
+     "verify": "열리지 않음 → 다른 원문 일부 다름",
+     "summary": "검색 요약: 2022 Frontiers/PubMed 논문은 에스토니아 타르투대학병원에서 이종 로봇 플릿이 중환자실 검체를 운반한 현장 시험을 다뤘다. 검색 요약 범위에서는 배터리·가동률 수치가 보이지 않았다. (분야: 병원)",
+     "figure": "",
+     "source_date": "2022",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/36081845/",
+     "verify_note": "PubMed가 브라우저 확인(봇 확인) 화면을 돌려줬다. / 다른 원문 일부 다름: https://www.frontiersin.org/articles/10.3389/frobt.2022.922835/full (본문(초록·결과·한계)) - Frontiers in Robotics and AI 원문(2022-08-23) 'Scalable and heterogenous mobile robot fleet-based task automation in crowded hospital environments—a field test'. 타르투대병원에서 'transported blood samples from ICU to the lab'. 다만 병원 현장 배치는 TIAGo 1대였고 이종 플릿(TIAGo·Jackal) 제어는 'in a testing environment'에서 검증했다고 적음. 배터리·가동률 수치 없음. 검색어: 'Frontiers Robotics AI 2022 heterogeneous robot fleet Tartu University Hospital intensive care samples field trial'. [S6 V24 2026-12-09]"
+    }
+   ]
+  }
+ ]
+}

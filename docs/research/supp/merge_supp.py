@@ -556,3 +556,10 @@ json.dump(summary, open(os.path.join(B, "merge_summary.json"), "w", encoding="ut
 json.dump({f"{k[0]}:{k[1]}": v for k, v in sorted(refmap.items())}, open(os.path.join(B, "ev_map.json"), "w", encoding="utf-8"),
           ensure_ascii=False, indent=0)
 print(json.dumps(summary, ensure_ascii=False))
+
+# 원문 대조 정정(2026-12-10, fixes/)을 다시 적용한다. 기준 파일에서 다시 만들면 정정이 사라지기 때문이다.
+import subprocess
+import sys
+FIX = os.path.normpath(os.path.join(B, "..", "fixes", "apply_fixes.py"))
+if os.path.exists(FIX) and glob.glob(os.path.join(os.path.dirname(FIX), "out", "F*.json")):
+    subprocess.run([sys.executable, FIX, RES], check=True)
