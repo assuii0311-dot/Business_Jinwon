@@ -8,17 +8,22 @@ PDF: node docs/onepager/make_pdf.js work-plan-effort
 비용 = MD × 2026 공표 노임 × 배수(개인 전문가 계약 1.2~1.5). 하한 = MD 하한 × 1.2, 상한 = MD 상한 × 1.5,
 기준값 = MD 중앙 × 1.35. 장비·제작비와 인건비 외 경비는 합계 제외.
 """
+import math
 from datetime import date, timedelta
 from html import escape
 from pathlib import Path
 
-from effort_data import END, EXPENSES, MULT, ROLES, START, STREAMS, TASKS, workdays
+from effort_data import END, EXPENSES, MULT, ROLES, START, STREAMS, TASKS as ALL, workdays
 
 OUT = Path(__file__).resolve().parents[1] / "html" / "work-plan-effort" / "index.html"
 AS_OF = date(2026, 12, 15)
+TASKS = [t for t in ALL if t[6] != "A1"]  # 합계는 방안 3 선정 기준, 방안 1 선정 시 과업은 표에만 표시
 RK = [r[0] for r in ROLES]
 RATE = {r[0]: r[3] for r in ROLES}
 RNAME = {r[0]: r[1] for r in ROLES}
+SIDE = {r[0]: r[5] for r in ROLES}
+LEAD = [r for r in RK if SIDE[r] == "총괄"]
+SHORT = {"pm": "총괄", "pl": "기획·분석", "me": "기구", "fw": "펌웨어·전장", "ta": "시험 보조", "rb": "제어·연동", "sw": "OS(발주자)"}
 MID = sum(MULT) / 2
 
 
@@ -37,9 +42,11 @@ def man(won):
     return f"{rest:,}만"
 
 
-def cost(mds, which):
+def cost(mds, which, side=None):
     tot = 0
     for r, (lo, hi) in mds.items():
+        if side and SIDE[r] != side:
+            continue
         if which == "lo":
             tot += lo * RATE[r] * MULT[0]
         elif which == "hi":
@@ -64,7 +71,8 @@ def mend(m):
 def monthly(tasks):
     ms = months()
     load = {r: [0.0] * len(ms) for r in RK}
-    for _st, _n, a, b, mds, _b2 in tasks:
+    for t in tasks:
+        a, b, mds = t[2], t[3], t[4]
         tot = workdays(a, b)
         for i, m in enumerate(ms):
             lo, hi = max(a, m, START), min(b, mend(m))
@@ -110,11 +118,11 @@ def stream_bars():
     data = []
     for n in order:
         ts = [t for t in TASKS if t[0] == n]
-        lo = sum(cost(t[4], "lo") for t in ts)
-        hi = sum(cost(t[4], "hi") for t in ts)
-        mid = sum(cost(t[4], "mid") for t in ts)
-        mdl = sum(sum(v[0] for v in t[4].values()) for t in ts)
-        mdh = sum(sum(v[1] for v in t[4].values()) for t in ts)
+        lo = sum(cost(t[4], "lo", "총괄") for t in ts)
+        hi = sum(cost(t[4], "hi", "총괄") for t in ts)
+        mid = sum(cost(t[4], "mid", "총괄") for t in ts)
+        mdl = sum(sum(v[0] for r, v in t[4].items() if r in LEAD) for t in ts)
+        mdh = sum(sum(v[1] for r, v in t[4].items() if r in LEAD) for t in ts)
         data.append((n, lo, mid, hi, mdl, mdh))
     top = max(d[3] for d in data)
     for n, lo, mid, hi, mdl, mdh in data:
@@ -139,6 +147,8 @@ def heat():
                       else '<td class="hc z"><span>·</span></td>')
         tot = sum(load[r])
         rows.append(f'<tr><th>{e(RNAME[r])}{" <small>발주자 측</small>" if r == "sw" else ""}</th>{cells}<td class="tt">{tot:.0f}</td></tr>')
+    ppl = [sum(math.ceil(load[r][i] / avail[i] - 1e-9) for r in LEAD if load[r][i] / avail[i] >= 0.05) for i in range(len(ms))]
+    rows.append(f'<tr class="pp"><th>총괄 측 투입 인원<small>부분 투입 포함</small></th>{"".join(f"<td><b>{n}명</b></td>" for n in ppl)}<td></td></tr>')
     return (f'<div class="tw"><table class="heat"><thead><tr><th></th>{head}<th>MD</th></tr></thead>'
             f'<tbody>{"".join(rows)}</tbody></table></div>'), ms, load, avail
 
@@ -146,18 +156,23 @@ def heat():
 def task_tables():
     out = []
     for n in [1, 2, 3, 4, 5, 0]:
+        shown = [t for t in ALL if t[0] == n]
         ts = [t for t in TASKS if t[0] == n]
         rows = []
-        for _st, name, a, b, mds, b2 in ts:
+        for _st, name, a, b, mds, b2, alt in shown:
             cells = [f"{mds[r][0]}~{mds[r][1]}" if r in mds else "" for r in RK]
-            tag = ' <em class="b2">방안 2</em>' if b2 else ""
-            rows.append([f"<b>{e(name)}</b>{tag}", f"{a.month}/{a.day}~{b.month}/{b.day}", *cells,
-                         f"{man(cost(mds, 'lo'))}~{man(cost(mds, 'hi'))}"])
-        lo = sum(cost(t[4], "lo") for t in ts)
-        hi = sum(cost(t[4], "hi") for t in ts)
+            tag = (' <em class="b2">방안 2</em>' if b2 else "") + {"A1": ' <em class="b2">방안 1 선정 시, 합계 제외</em>',
+                                                                "A3": ' <em class="b2">방안 3 선정 시</em>'}.get(alt, "")
+            lead = cost(mds, "hi", "총괄")
+            cc = f"{man(cost(mds, 'lo', '총괄'))}~{man(lead)}" if lead else ""
+            if "sw" in mds:
+                cc += f"<small>발주자 측 {man(cost(mds, 'lo', '발주자'))}~{man(cost(mds, 'hi', '발주자'))}</small>"
+            rows.append([f"<b>{e(name)}</b>{tag}", f"{a.month}/{a.day}~{b.month}/{b.day}", *cells, cc])
+        lo = sum(cost(t[4], "lo", "총괄") for t in ts)
+        hi = sum(cost(t[4], "hi", "총괄") for t in ts)
         sums = [f"{md_sum(ts, r, 0)}~{md_sum(ts, r, 1)}" if md_sum(ts, r, 1) else "" for r in RK]
         rows.append(["<b>소계</b>", "", *[f"<b>{x}</b>" for x in sums], f"<b>{man(lo)}~{man(hi)}</b>"])
-        head = ["과업", "기간", *[RNAME[r] for r in RK], "비용"]
+        head = ["과업", "기간", *[SHORT[r] for r in RK], "비용(총괄 측)"]
         out.append(f'<div class="tblk" style="--c:var(--s{n})"><h3 class="dt">{sw(n)}{e(stream_name(n))}</h3>'
                    + table(head, rows, "stack tk") + "</div>")
     return "".join(out)
@@ -180,19 +195,19 @@ def scenarios():
     no2 = [t for t in TASKS if not t[5]]
     rows = []
     for name, ts, note in [
-        ("기준: 3개 방안 병행(3/19까지), 이후 선정 방안 1개 + 방안 2", base, "작업 계획 일정 기준"),
+        ("기준: 3개 방안 병행(3/19까지), 이후 선정 방안 1개 + 방안 2", base, "작업 계획 일정 기준, 방안 3 선정 기준 합산"),
         ("방안 2 보류(1/29 개념 판정)", no2, "방안 2 기본 설계·제작사·시제품·2호·3단계 전환 제외. 3단계 경로는 방안 1·3 인계 개조로 별도 검토"),
     ]:
         a_lo, a_hi, a_c = totals(ts, "총괄")
         b_lo, b_hi, b_c = totals(ts, "발주자")
         ms, load, avail = monthly(ts)
-        peak = max(load["pm"][i] / avail[i] for i in range(len(ms)))
-        q1 = sum(load["pm"][i] for i in range(4)) / sum(avail[:4])
+        pk = max(range(len(ms)), key=lambda i: load["pm"][i] / avail[i])
+        peak = load["pm"][pk] / avail[pk]
         rows.append([f"<b>{e(name)}</b><br><small>{e(note)}</small>", f"{a_lo}~{a_hi} MD",
                      f"{man(a_c['lo'])}~{man(a_c['hi'])}<br><small>기준값 {man(a_c['mid'])}</small>",
                      f"{b_lo}~{b_hi} MD<br><small>{man(b_c['lo'])}~{man(b_c['hi'])}</small>",
-                     f"{q1:.1f}명분(최대 {peak:.1f})"])
-    return table(["경우", "총괄 측 MD", "총괄 측 비용", "발주자 측 OS 연동", "12~3월 총괄 부하"], rows, "stack sc")
+                     f"{peak:.1f}명분({ms[pk].month}월)"])
+    return table(["경우", "총괄 측 MD", "총괄 측 비용", "발주자 측 OS 연동", "자동화 총괄 월 최대 부하"], rows, "stack sc")
 
 
 def expenses():
@@ -210,21 +225,24 @@ def build():
     heat_html, ms, load, avail = heat()
     pm_f = [load["pm"][i] / avail[i] for i in range(len(ms))]
     peak_i = max(range(len(ms)), key=lambda i: pm_f[i])
-    q1 = sum(load["pm"][i] for i in range(4)) / sum(avail[:4])
-    over = [f"{ms[i].month}월 {pm_f[i]:.1f}" for i in range(len(ms)) if pm_f[i] > 1.0]
+    ppl = [sum(math.ceil(load[r][i] / avail[i] - 1e-9) for r in LEAD if load[r][i] / avail[i] >= 0.05) for i in range(len(ms))]
+    over = [f"{RNAME[r]} {ms[i].month}월 {load[r][i] / avail[i]:.1f}" for r in LEAD for i in range(len(ms)) if load[r][i] / avail[i] > 1.0]
+    alt1 = totals([t for t in ALL if t[6] != "A3"], "총괄")
     no2 = [t for t in TASKS if not t[5]]
     n_lo, n_hi, n_c = totals(no2, "총괄")
     facts = [
-        ("산정 범위", "작업 계획의 5개 업무 수행 인력: 자동화 총괄, 기구 설계, 장치 펌웨어·전장, 시험·측정·자료 보조, 제어·연동 SW(로봇 제어, 출고 장치·OS 연동). 발주자 측 OS 연동 개발 별도 표기"),
-        ("합계 제외", "장비·제작·설치비(공급사·제작사 견적, 비용 상한으로 관리), 인건비 외 경비(별도 참고), 원내 협조 시간"),
+        ("산정 범위", "작업 계획 5개 업무의 총괄 측 팀: 자동화 총괄, 기획·분석 지원, 기구 설계, 장치 펌웨어·전장, 시험·측정·자료 보조, 제어·연동 SW. 발주자 측 OS 연동 개발 별도 표기"),
+        ("인력 투입", "일정은 외부 요인(공급사, 휴일, 인증 기간, 시제품 제작, 로봇 납품) 기준. 역할별 월 부하 1.0명분 초과 시 인원 추가"),
         ("단가 기준", "2026 공표 노임(일) × 1.2~1.5(개인 전문가 계약). 하한 = MD 하한 × 1.2, 상한 = MD 상한 × 1.5"),
+        ("선정 방안", f"방안 3 선정 기준 합산(국내 인증 취득·직접 설치 포함). 방안 1 선정 시 개조 상세 설계로 대체, 기준값 {man(alt1[2]['mid'])}"),
+        ("합계 제외", "장비·제작·양산비(공급사·제작사 견적, 비용 상한으로 관리), 인건비 외 경비(별도 참고), 원내 협조 시간"),
         ("기간", "2026-12-16~2027-11-30, 근무일 기준(공휴일·대체공휴일 제외)"),
     ]
     figs = [
         (f"{a_lo}~{a_hi}", "총괄 측 투입 MD", f"발주자 측 OS 연동 {b_lo}~{b_hi} MD 별도"),
         (man(a_c["mid"]), "총괄 측 적정 비용(기준값)", f"{man(a_c['lo'])}~{man(a_c['hi'])}"),
-        (f"{pm_lo}~{pm_hi}", "자동화 총괄 MD", f"12~3월 평균 {q1:.1f}명분"),
-        (f"{pm_f[peak_i]:.1f}명분", f"총괄 부하 최대({ms[peak_i].month}월)", "1인 처리량 초과 → 보조·범위 축소 필요"),
+        (f"{max(ppl)}명", "총괄 측 최대 투입 인원", f"{'·'.join(f'{ms[i].month}월' for i in range(len(ms)) if ppl[i] == max(ppl))}, 부분 투입 포함"),
+        (f"{pm_f[peak_i]:.1f}명분", f"자동화 총괄 월 최대 부하({ms[peak_i].month}월)", f"자동화 총괄 {pm_lo}~{pm_hi} MD"),
     ]
     html = TEMPLATE
     for k, v in {
@@ -234,8 +252,8 @@ def build():
         "{{BARS}}": stream_bars(),
         "{{HEAT}}": heat_html,
         "{{OVER}}": ", ".join(over) or "없음",
-        "{{RBOVER}}": ", ".join(f"{ms[i].month}월 {load['rb'][i] / avail[i]:.1f}" for i in range(len(ms)) if load["rb"][i] / avail[i] > 1.0) or "없음",
-        "{{Q1}}": f"{q1:.1f}",
+        "{{PMPEAK}}": f"{pm_f[peak_i]:.1f}명분({ms[peak_i].month}월)",
+        "{{PPL}}": f"{min(ppl)}~{max(ppl)}명",
         "{{TASKS}}": task_tables(),
         "{{ROLES}}": role_table(),
         "{{SCEN}}": scenarios(),
@@ -250,6 +268,8 @@ def build():
     print(f"총괄 측 {a_lo}~{a_hi} MD, {man(a_c['lo'])}~{man(a_c['hi'])} (기준 {man(a_c['mid'])})")
     print(f"발주자 측 {b_lo}~{b_hi} MD, {man(b_c['lo'])}~{man(b_c['hi'])}")
     print("총괄 월별", " ".join(f"{m.month}:{f:.2f}" for m, f in zip(ms, pm_f)))
+    print("투입 인원", " ".join(f"{m.month}:{n}" for m, n in zip(ms, ppl)))
+    print("1.0 초과", over, "방안 1 선정 시 기준", man(alt1[2]["mid"]))
     print(f"방안 2 보류 시 총괄 측 {n_lo}~{n_hi} MD, 기준 {man(n_c['mid'])}")
 
 
@@ -259,7 +279,7 @@ TEMPLATE = """<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>배송 자동화 인력·비용 산정</title>
-<meta name="claude:search" content="의원 물품 배송 자동화 작업 계획 일정 기준 인력 투입과 적정 비용 산정(개조식). 업무별 비용 막대(기준값과 하한~상한 범위), 역할×월 투입 명분 열지도(총괄 1인 처리량 초과 월 표시), 업무별 과업 표(역할별 MD와 비용), 역할별 공표 노임과 적용 단가, 방안 2 보류 경우 비교, 인건비 외 경비 참고, 산정 전제와 근거. 흰 바탕, 세리프 제목, 업무별 색, A4 가로 PDF.">
+<meta name="claude:search" content="의원 물품 배송 자동화 작업 계획 일정 기준 인력 투입과 적정 비용 산정(개조식). 업무별 비용 막대(기준값과 하한~상한 범위), 역할×월 투입 명분 열지도(1.0명분 초과 역할 인원 추가, 월별 투입 인원), 업무별 과업 표(역할별 MD와 비용), 역할별 공표 노임과 적용 단가, 방안 2 보류 경우 비교, 인건비 외 경비 참고, 산정 전제와 근거. 흰 바탕, 세리프 제목, 업무별 색, A4 가로 PDF.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Noto+Serif+KR:wght@600;700&family=Inter:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
@@ -323,6 +343,8 @@ td{padding:8px 12px 8px 0;border-bottom:1px solid var(--rule);vertical-align:top
 .hc.ov span{box-shadow:inset 0 0 0 2.5px var(--ink);font-weight:700}
 .hc.z span{color:var(--mute);background:none}
 .heat .tt{font-weight:700}
+.tk td:not(:first-child){white-space:nowrap}.tk td small{display:block;color:var(--mute)}
+.heat .pp th,.heat .pp td{border-top:2px solid var(--ink);font-size:14px}.heat .pp th small{color:var(--mute)}
 .call{margin:16px 0 0;padding:14px 18px;border:2px solid var(--ink);border-radius:8px;font-size:16px}
 .call li{padding:3px 0 3px 18px;position:relative}.call li::before{content:"";position:absolute;left:2px;top:13px;width:7px;height:7px;background:var(--ink);border-radius:1px}
 .tblk{margin-top:28px}.tblk:first-of-type{margin-top:0}
@@ -351,6 +373,7 @@ body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .tblk,tr,.bars li,.call,.figs{break-inside:avoid}
 .dt{break-after:avoid}
 .heat{min-width:0}
+.heat th,.heat td{padding-block:3px}h2,.h2s{break-after:avoid}
 .facts li{padding:6px 0;font-size:15px}.figs{margin-top:18px}.h2s{margin-top:24px}
 .bars li{padding:5px 0}
 td{padding:5px 12px 5px 0}th{padding:6px 12px 4px 0}
@@ -373,14 +396,13 @@ ul.bl li{padding:4px 0 4px 20px}ul.bl li::before{top:12px}
 <nav class="toc"><div class="scroll"><a href="#month">월별 투입</a><a href="#tasks">과업별 투입</a><a href="#scen">경우 비교</a><a href="#roles">역할별 단가·합계</a><a href="#basis">경비·전제·근거</a></div></nav>
 
 <section class="band alt" id="month"><div class="in">
-<h2>월별 투입: 12~3월 총괄 업무 평균 {{Q1}}명분, 1인 처리량 초과</h2>
-<div class="lg"><span><i class="b" style="background:color-mix(in srgb,var(--heat) 30%,var(--bg))"></i>낮음</span><span><i class="b" style="background:var(--heat)"></i>높음(명분 = 월 MD ÷ 근무일)</span><span><i class="b" style="box-shadow:inset 0 0 0 2.5px var(--ink)"></i>1.0명분 초과</span></div>
+<h2>월별 투입: 역할별 월 부하 1.0명분 이내, 총괄 측 {{PPL}}</h2>
+<div class="lg"><span><i class="b" style="background:color-mix(in srgb,var(--heat) 30%,var(--bg))"></i>낮음</span><span><i class="b" style="background:var(--heat)"></i>높음(명분 = 월 MD ÷ 근무일)</span><span><i class="b" style="box-shadow:inset 0 0 0 2.5px var(--ink)"></i>1.0명분 초과: 인원 추가</span></div>
 {{HEAT}}
 <ul class="call">
-<li><b>총괄 1.0명분 초과 월:</b> {{OVER}}. 개원(1/15) 대응과 3개 방안 병행 설계·협의 집중</li>
-<li><b>대응:</b> 시험·측정·자료 보조 1명(12~3월), 기구 설계·장치 펌웨어 인력 12월 착수, 1/29 개념 판정 때 방안 2 범위 축소 검토</li>
-<li><b>미조치 시:</b> 협력사 선정(3/19) 2~3주 지연</li>
-<li><b>제어·연동 SW 1.0명분 초과 월:</b> {{RBOVER}}. 출고 장치·OS 연동(4/19~6/11)과 로봇 제어 연동(4/19~6/25) 병행 → 개발자 2명 분담</li>
+<li><b>인력 투입 원칙:</b> 일정은 외부 요인(공급사 회신·출하, 설·춘절, 인증 처리 기간, 시제품 제작 기간, 로봇 납품) 기준, 역할별 월 부하 1.0명분 초과 시 인원 추가</li>
+<li><b>자동화 총괄:</b> 결정·협의·설계 검토 중심, 월 최대 {{PMPEAK}}. 비용 상한·가격 모델·계약 조건·단계적 적용 안 초안은 기획·분석 지원, 설계 실무는 기구 설계·장치 펌웨어·전장</li>
+<li><b>1.0명분 초과 역할:</b> {{OVER}} → 제어·연동 SW 개발자 2명(출고 장치·OS 연동 4/19~6/11, 로봇 제어 연동 4/19~6/25)</li>
 </ul>
 <h3 class="h2s" id="scen">경우 비교: 방안 2 보류 시 총괄 측 기준값 {{SAVE}} 감소</h3>
 {{SCEN}}
@@ -405,7 +427,8 @@ ul.bl li{padding:4px 0 4px 20px}ul.bl li::before{top:12px}
 <li>엔지니어링 노임(기구 설계, 시험 보조): 2026 적용 등급별 단가의 2차 자료(건설부문 표기). 원문 확인 필요</li>
 <li>배수 1.2~1.5: 개인 전문가 계약 기준(경비·비가동·사업 위험). 업체 외주 시 제경비·기술료 가산으로 상승(SW 제경비율 2022 개정 시 30%P 상향)</li>
 <li>MD: 과업 범위·기간 기준 추정. 공급사 회신·샘플 결과·1/29 판정에 따라 조정</li>
-<li>방안 1·3 제작 관리는 선정 1개 기준. 공급사·제작사 인력(제작·설치·현장 인수시험 수행)은 견적에 포함</li>
+<li>방안 1·3은 선정 1개만 진행. 합계는 방안 3 선정 기준(국내 인증 취득·직접 설치 포함), 방안 1 선정 시 개조 상세 설계(직접)로 대체. 공급사·제작사 인력(제작·양산·운송)은 견적에 포함</li>
+<li>기획·분석 지원: KOSA 업무분석가 노임 기준. 비용 상한·가격 모델·계약 조건·단계적 적용 안·운영 절차서 초안, 공급사 질의·인증 서류 관리</li>
 <li>제어·연동 SW: 구조 설계(1/4~1/29) → 상세 설계(3/22~4/16, OS·출고 장치·로봇 연동 명세) → 출고 장치·OS 연동 개발(4/19~6/11), 로봇 제어 연동 개발(4/19~6/25) → 통합 시험. 출고 장치 통신 규격·로봇 관제 API 문서 제공 전제. 미제공·공급사 커스텀 개발 시 공급사 견적으로 이동 또는 MD 증가</li>
 <li>OS 측 연동(발주자 측): 의원 운영 시스템(OS)의 주문 전달·완료 수신·배송 상태 표시, 연동 명세 검토, 통합 시험 참여. 발주자 내부 수행 시 내부 인건비, 외주 시 동일 단가 기준</li>
 <li>원내 협조 시간(실측 기록, 시범 운영, 교육 수강) 제외</li>
