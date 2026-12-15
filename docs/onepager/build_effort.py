@@ -192,7 +192,7 @@ def scenarios():
                      f"{man(a_c['lo'])}~{man(a_c['hi'])}<br><small>기준값 {man(a_c['mid'])}</small>",
                      f"{b_lo}~{b_hi} MD<br><small>{man(b_c['lo'])}~{man(b_c['hi'])}</small>",
                      f"{q1:.1f}명분(최대 {peak:.1f})"])
-    return table(["경우", "총괄 측 MD", "총괄 측 비용", "발주자 측 연동 SW", "12~3월 총괄 부하"], rows, "stack sc")
+    return table(["경우", "총괄 측 MD", "총괄 측 비용", "발주자 측 OS 연동", "12~3월 총괄 부하"], rows, "stack sc")
 
 
 def expenses():
@@ -215,13 +215,13 @@ def build():
     no2 = [t for t in TASKS if not t[5]]
     n_lo, n_hi, n_c = totals(no2, "총괄")
     facts = [
-        ("산정 범위", "작업 계획의 5개 업무 수행 인력: 자동화 총괄, 기구 설계, 제어·임베디드, 시험·측정·자료 보조. 발주자 측 연동 SW 개발 별도 표기"),
+        ("산정 범위", "작업 계획의 5개 업무 수행 인력: 자동화 총괄, 기구 설계, 제어·임베디드, 시험·측정·자료 보조, 로봇 제어 연동 개발. 발주자 측 OS 연동 개발 별도 표기"),
         ("합계 제외", "장비·제작·설치비(공급사·제작사 견적, 비용 상한으로 관리), 인건비 외 경비(별도 참고), 원내 협조 시간"),
         ("단가 기준", "2026 공표 노임(일) × 1.2~1.5(개인 전문가 계약). 하한 = MD 하한 × 1.2, 상한 = MD 상한 × 1.5"),
         ("기간", "2026-12-16~2027-11-30, 근무일 기준(공휴일·대체공휴일 제외)"),
     ]
     figs = [
-        (f"{a_lo}~{a_hi}", "총괄 측 투입 MD", f"발주자 측 연동 SW {b_lo}~{b_hi} MD 별도"),
+        (f"{a_lo}~{a_hi}", "총괄 측 투입 MD", f"발주자 측 OS 연동 {b_lo}~{b_hi} MD 별도"),
         (man(a_c["mid"]), "총괄 측 적정 비용(기준값)", f"{man(a_c['lo'])}~{man(a_c['hi'])}"),
         (f"{pm_lo}~{pm_hi}", "자동화 총괄 MD", f"12~3월 평균 {q1:.1f}명분"),
         (f"{pm_f[peak_i]:.1f}명분", f"총괄 부하 최대({ms[peak_i].month}월)", "1인 처리량 초과 → 보조·범위 축소 필요"),
@@ -350,6 +350,11 @@ body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .tblk,tr,.bars li,.call,.figs{break-inside:avoid}
 .dt{break-after:avoid}
 .heat{min-width:0}
+.facts li{padding:6px 0;font-size:15px}.figs{margin-top:18px}.h2s{margin-top:24px}
+.bars li{padding:5px 0}
+td{padding:5px 12px 5px 0}th{padding:6px 12px 4px 0}
+ul.bl li{padding:4px 0 4px 20px}ul.bl li::before{top:12px}
+.tblk{margin-top:20px}
 }
 </style></head>
 <body>
@@ -399,7 +404,8 @@ body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 <li>배수 1.2~1.5: 개인 전문가 계약 기준(경비·비가동·사업 위험). 업체 외주 시 제경비·기술료 가산으로 상승(SW 제경비율 2022 개정 시 30%P 상향)</li>
 <li>MD: 과업 범위·기간 기준 추정. 공급사 회신·샘플 결과·1/29 판정에 따라 조정</li>
 <li>방안 1·3 제작 관리는 선정 1개 기준. 공급사·제작사 인력(제작·설치·현장 인수시험 수행)은 견적에 포함</li>
-<li>연동 SW 개발: 의원 운영 시스템(OS) 쪽 개발. 발주자 내부 수행 시 내부 인건비, 외주 시 동일 단가 기준</li>
+<li>로봇 제어 연동 개발: 출고 장치 완료 → 로봇 호출·작업 지시 → 도착·도킹 확인 → 인계 → 복귀의 순서 제어, 실패·재시도·수동 전환, 상태 모니터링. 로봇 공급사 관제 API 제공 전제. API 미제공·공급사 커스텀 개발 시 공급사 견적으로 이동 또는 MD 증가</li>
+<li>OS 연동 개발(발주자 측): 의원 운영 시스템(OS)의 주문 전달·완료 수신·배송 상태 표시. 발주자 내부 수행 시 내부 인건비, 외주 시 동일 단가 기준</li>
 <li>원내 협조 시간(실측 기록, 시범 운영, 교육 수강) 제외</li>
 </ul>
 <h3 class="h2s">근거</h3>
