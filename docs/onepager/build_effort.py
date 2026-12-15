@@ -180,7 +180,7 @@ def scenarios():
     no2 = [t for t in TASKS if not t[5]]
     rows = []
     for name, ts, note in [
-        ("기준: 3개 방안 병행(3/19까지), 이후 선정 방안 1개 + 방안 2", base, "v2 일정 그대로"),
+        ("기준: 3개 방안 병행(3/19까지), 이후 선정 방안 1개 + 방안 2", base, "작업 계획 일정 기준"),
         ("방안 2 보류(1/29 개념 판정)", no2, "방안 2 기본 설계·제작사·시제품·2호·3단계 전환 제외. 3단계 경로는 방안 1·3 인계 개조로 별도 검토"),
     ]:
         a_lo, a_hi, a_c = totals(ts, "총괄")
@@ -215,7 +215,7 @@ def build():
     no2 = [t for t in TASKS if not t[5]]
     n_lo, n_hi, n_c = totals(no2, "총괄")
     facts = [
-        ("산정 범위", "v2 일정의 5개 업무 수행 인력: 자동화 총괄, 기구 설계, 제어·임베디드, 시험·측정·자료 보조. 발주자 측 연동 SW 개발 별도 표기"),
+        ("산정 범위", "작업 계획의 5개 업무 수행 인력: 자동화 총괄, 기구 설계, 제어·임베디드, 시험·측정·자료 보조. 발주자 측 연동 SW 개발 별도 표기"),
         ("합계 제외", "장비·제작·설치비(공급사·제작사 견적, 비용 상한으로 관리), 인건비 외 경비(별도 참고), 원내 협조 시간"),
         ("단가 기준", "2026 공표 노임(일) × 1.2~1.5(개인 전문가 계약). 하한 = MD 하한 × 1.2, 상한 = MD 상한 × 1.5"),
         ("기간", "2026-12-16~2027-11-30, 근무일 기준(공휴일·대체공휴일 제외)"),
@@ -258,7 +258,7 @@ TEMPLATE = """<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>배송 자동화 인력·비용 산정</title>
-<meta name="claude:search" content="의원 물품 배송 자동화 작업 계획 v2 기준 인력 투입과 적정 비용 산정(개조식). 업무별 비용 막대(기준값과 하한~상한 범위), 역할×월 투입 명분 열지도(총괄 1인 처리량 초과 월 표시), 업무별 과업 표(역할별 MD와 비용), 역할별 공표 노임과 적용 단가, 방안 2 보류 경우 비교, 인건비 외 경비 참고, 산정 전제와 근거. 흰 바탕, 세리프 제목, 업무별 색, A4 가로 PDF.">
+<meta name="claude:search" content="의원 물품 배송 자동화 작업 계획 일정 기준 인력 투입과 적정 비용 산정(개조식). 업무별 비용 막대(기준값과 하한~상한 범위), 역할×월 투입 명분 열지도(총괄 1인 처리량 초과 월 표시), 업무별 과업 표(역할별 MD와 비용), 역할별 공표 노임과 적용 단가, 방안 2 보류 경우 비교, 인건비 외 경비 참고, 산정 전제와 근거. 흰 바탕, 세리프 제목, 업무별 색, A4 가로 PDF.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Noto+Serif+KR:wght@600;700&family=Inter:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
@@ -355,7 +355,7 @@ body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 <body>
 <main>
 <header class="band top"><div class="in">
-<p class="kick">작업 계획 v2 기준 인력 투입·적정 비용 산정 · {{AS_OF}} 기준</p>
+<p class="kick">작업 계획 일정 기준 인력 투입·적정 비용 산정 · {{AS_OF}} 기준</p>
 <h1>배송 자동화 인력 투입과 적정 비용</h1>
 <ul class="facts">{{FACTS}}</ul>
 <ul class="figs">{{FIGS}}</ul>
@@ -373,7 +373,7 @@ body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 <ul class="call">
 <li><b>총괄 1.0명분 초과 월:</b> {{OVER}}. 개원(1/15) 대응과 3개 방안 병행 설계·협의 집중</li>
 <li><b>대응:</b> 시험·측정·자료 보조 1명(12~3월), 기구 설계·제어 인력 12월 착수, 1/29 개념 판정 때 방안 2 범위 축소 검토</li>
-<li><b>미조치 시:</b> 협력사 선정 2~3주 추가 지연(v2 일정 검토 전제)</li>
+<li><b>미조치 시:</b> 협력사 선정(3/19) 2~3주 지연</li>
 </ul>
 <h3 class="h2s" id="scen">경우 비교: 방안 2 보류 시 총괄 측 기준값 {{SAVE}} 감소</h3>
 {{SCEN}}

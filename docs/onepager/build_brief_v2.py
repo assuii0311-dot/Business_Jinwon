@@ -46,8 +46,8 @@ FACTS = [
     ("현재 단계", "개념 설계(요구 정의 대부분 완료)"),
     ("핵심 과제", "비용 상한 안에 드는 개념 설계, 출고 장치→로봇 무인 인계"),
     ("협력사 선정 전 확정", "개념 판정(1/29), 단계적 적용 안(3/5), 비용 상한·가격 모델(3/12)"),
-    ("v1 대비 조정", "협력사 선정 2/26→3/19, 1단계 개시 5~6월→6월 말~7월 중순, 3단계 8월→11월"),
-    ("조정 사유", "설 연휴·중국 춘절, 개원 초기 실측, 계약·개조 설계·시범 운영 기간, 인증·통관"),
+    ("일정 고려 요소", "연말연시·설 연휴·중국 춘절, 개원 초기 안정화, 계약 협상, 개조 설계, 인증·통관, 시범 운영 2주, 시제품 제작 기간, 총괄 부하"),
+    ("수동 운영 기간", "1/15~6/11(방안 1), 1/15~6/25(방안 3), 이후 시범 운영 2주"),
     ("미확정", "출고 장치·로봇 기종, 적용 범위, 비용"),
 ]
 
@@ -197,37 +197,21 @@ GANTT = [
     (5, "3단계 비용 재확인", [(D(2027, 8, 17), D(2027, 9, 17), "", "")]),
 ]
 
-# 일정 검토: 현실 요소, 영향, 조정
+# 일정 고려 요소: 요소, 영향, 일정 반영
 REVIEW = [
     ("연말연시(12/25, 1/1)", "국내 공급사 회신 지연", "회신 마감 1/15, 보완 질의 ~1/29"),
-    ("개원(1/15) 준비·초기 안정화", "총괄·원내 인력 집중, 개원 첫 주 운영 기록 비대표", "실측 1/25 착수, 개념 판정 1/29 유지(범위 축소 검토)"),
+    ("개원(1/15) 준비·초기 안정화", "총괄·원내 인력 집중, 개원 첫 주 운영 기록 비대표", "실측 1/25 착수, 개념 판정 1/29(범위 축소 검토)"),
     ("설 연휴(2/6~2/9)", "2월 근무일 2일 감소, 휴진 시 실측 공백", "실측 기간 2/26까지, 방안 1 데모 2/15 이후"),
     ("중국 춘절(공식 2/5~2/13, 공장 휴무 1월 말~2월 말)", "방안 3 샘플 출하·제작 지연", "춘절 전 출하 조건, 미출하 시 3월 초 도착 → 샘플 시험 3/2~3/12"),
     ("선정 후 계약 협상", "보증·AS·개조 범위·인증 책임 협상 필요", "선정 3/19 → 계약 3/31"),
-    ("개조 설계·승인(v1 누락)", "개조 사양 확정·도면 승인 전 제작 불가", "방안 1 개조 설계 4/1~4/16 추가"),
+    ("개조 설계·승인", "개조 사양 확정·도면 승인 전 제작 불가", "방안 1 개조 설계 4/1~4/16, 승인 후 제작"),
     ("인증·통관(방안 3)", "전기안전·전파 인증 완료 후 통관, 시험 처리 기간(시험기관 안내 접수 후 45일 이내), 공장심사 시 추가", "샘플로 3/22 인증 착수, 6/4 완료 목표, 통관 6/11"),
-    ("시범 운영 2주(v1 누락)", "공급~운영 절차의 시범 운영 미반영", "1단계 개시 = 현장 인수시험 + 시범 운영 2주"),
+    ("시범 운영 2주", "현장 인수시험만으로는 운영 절차·교육 검증 부족", "1단계 개시 = 현장 인수시험 + 시범 운영 2주"),
     ("로봇 도입·도킹 연동", "2단계 전 로봇 납품·지도 작성·도킹 연동 필요", "2단계 = 1단계 개시 + 5주"),
     ("방안 2 시제품 제작 기간", "1대 맞춤 제작: 상세 설계·부품 조달·조립·펌웨어(추정 10~12주)", "시제품 1호 3/29~6/18, 판정 7/16, 3단계 11월~"),
-    ("총괄 1인 부하", "12~3월 3개 방안 병행 + 개원 대응, 총괄 업무 약 1.1명분(1월 1.4명분, 인력 산정 기준)", "시험·자료 보조 1명 전제, 1/29 판정 때 방안 2 범위 축소 검토(미조치 시 선정 2~3주 추가 지연)"),
-    ("공휴일(3/1, 5/3, 5/5, 5/13, 7/19, 8/16, 9/14~16 등)", "근무일 감소", "착수일·결정일을 근무일로 조정"),
+    ("총괄 1인 부하", "12~3월 3개 방안 병행 + 개원 대응, 총괄 업무 약 1.1명분(1월 1.4명분, 인력 산정 기준)", "시험·자료 보조 1명 전제, 1/29 판정 때 방안 2 범위 축소 검토(미조치 시 협력사 선정 2~3주 지연)"),
+    ("공휴일(3/1, 5/3, 5/5, 5/13, 7/19, 8/16, 9/14~16 등)", "근무일 감소", "착수일·결정일 근무일 배치"),
 ]
-
-# v1 대비 변경: 항목, v1, v2, 차이
-CHANGES = [
-    ("협력사·제품 선정", "2/26", "3/19(계약 3/31)", "+3주"),
-    ("단계적 적용 안 확정", "2/19", "3/5", "+2주"),
-    ("비용 상한 확정·가격 모델", "2/24", "3/12", "+2주"),
-    ("방안 2 제작사 선정", "3/5", "3/26", "+3주"),
-    ("1단계 개시, 방안 1", "5월(5/3)", "6/28", "+8주"),
-    ("1단계 개시, 방안 3", "6월(6/1)", "7/12", "+6주"),
-    ("2단계 전환", "6월·7월", "8/2·8/17", "+7~9주"),
-    ("방안 2 시제품 판정", "5/28", "7/16", "+7주"),
-    ("3단계 선정", "7/30", "9/17", "+7주"),
-    ("3단계 완전 자동", "8월~", "11월~", "+3개월"),
-    ("수동 운영 기간", "1/15~4/30(방안 3은 5월)", "1/15~6/11(방안 3은 6/25)", "+6주"),
-]
-
 
 def months():
     out, m = [], D(2027, 1, 1)
@@ -375,9 +359,8 @@ def hard_cards():
 
 
 def review_tables():
-    a = table(["현실 요소", "영향", "일정 조정"], [(f"<b>{e(x)}</b>", e(y), e(z)) for x, y, z in REVIEW])
-    b = table(["항목", "v1", "v2", "차이"], [(f"<b>{e(x)}</b>", e(y), f"<b>{e(z)}</b>", e(w)) for x, y, z, w in CHANGES], "stack chg")
-    return a, b
+    a = table(["고려 요소", "영향", "일정 반영"], [(f"<b>{e(x)}</b>", e(y), e(z)) for x, y, z in REVIEW])
+    return a
 
 
 def stream_legend():
@@ -401,8 +384,7 @@ def build():
         "{{DECT}}": decision_tables(),
         "{{GANTT}}": gantt(),
         "{{SLEG}}": stream_legend(),
-        "{{REVIEW}}": review_tables()[0],
-        "{{CHANGES}}": review_tables()[1],
+        "{{REVIEW}}": review_tables(),
         "{{NHARD}}": str(len(HARD)),
         "{{SELD}}": md(SEL),
     }.items():
@@ -418,7 +400,7 @@ TEMPLATE = """<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>배송 자동화 작업 계획 요약 v2</title>
-<meta name="claude:search" content="의원 물품 배송 자동화 작업 계획 요약 v2(개조식, 외부 공유용). 일정 현실성 검토(연휴·춘절, 개원 초기 실측, 계약·개조 설계·시범 운영, 인증·통관, 총괄 부하)와 v1 대비 변경 표 포함. 5개 업무(개념 설계, 협력사 선정, 제작, 단계적 적용, 비용 및 가격 모델 설계)를 색으로 구분해 업무 범위, 의사결정 포인트와 시점(레인별 다이아몬드 지도와 표), 간트형 진행 계획, 주요 난관을 정리. 협력사 선정(3/19) 전 확정 구간을 음영으로 강조. 흰 바탕, 세리프 제목, A4 가로 여러 쪽 PDF.">
+<meta name="claude:search" content="의원 물품 배송 자동화 작업 계획 요약 v2(개조식, 외부 공유용). 일정 고려 요소(연휴·춘절, 개원 초기 안정화, 계약 협상, 개조 설계, 시범 운영, 인증·통관, 시제품 제작 기간, 총괄 부하) 포함. 5개 업무(개념 설계, 협력사 선정, 제작, 단계적 적용, 비용 및 가격 모델 설계)를 색으로 구분해 업무 범위, 의사결정 포인트와 시점(레인별 다이아몬드 지도와 표), 간트형 진행 계획, 주요 난관을 정리. 협력사 선정(3/19) 전 확정 구간을 음영으로 강조. 흰 바탕, 세리프 제목, A4 가로 여러 쪽 PDF.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Noto+Serif+KR:wght@600;700&family=Inter:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
@@ -525,7 +507,6 @@ td{padding:9px 12px 9px 0;border-bottom:1px solid var(--rule);vertical-align:top
 .dt{display:flex;align-items:center;font-size:19px;margin:0 0 6px}
 .dec{table-layout:fixed}.dec th:first-child{width:11rem}.dec th:nth-child(2){width:36%}.dec th:nth-child(3){width:30%}
 .dec td:first-child{white-space:nowrap}
-.chg td:nth-child(2){color:var(--mute)}
 .dec td:first-child .dm{position:relative;display:inline-block;top:auto;transform:rotate(45deg);margin:0 10px 0 3px;width:12px;height:12px;vertical-align:-1px}
 .gr{display:grid;grid-template-columns:17rem minmax(0,1fr)}
 .gl{font-size:14px;line-height:1.25;padding:5px 10px 5px 0;border-bottom:1px solid var(--rule);display:flex;align-items:center;justify-content:space-between;gap:2px 8px;flex-wrap:wrap}
@@ -549,7 +530,7 @@ body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .band{padding:0}
 .alt{background:none}
 .toc{display:none}
-#review,#goal,#scope,#hard,#decide,#plan{break-before:page}
+#goal,#scope,#hard,#decide,#plan{break-before:page}
 .ws:first-of-type{border-top:0;padding-top:0}
 .ws,.hg li,tr,.mr,.gr,.goal,.over,.ceil,.dblk h3,.call{break-inside:avoid}
 .dt{break-after:avoid}
@@ -567,7 +548,7 @@ body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 <body>
 <main>
 <header class="band top"><div class="in">
-<p class="kick">작업 계획 요약 v2 · {{AS_OF}} 기준 · 일정 현실성 검토 반영</p>
+<p class="kick">작업 계획 요약 · {{AS_OF}} 기준</p>
 <h1>의원 물품 배송 자동화 작업 계획</h1>
 <ul class="facts">{{FACTS}}</ul>
 <ul class="figs">{{FIGS}}</ul>
@@ -576,14 +557,7 @@ body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 <div class="mw"><div class="mapin">{{MAP}}</div></div>
 </div></header>
 
-<nav class="toc"><div class="scroll"><a href="#review">일정 검토</a><a href="#goal">목표·업무 구성</a><a href="#scope">업무 범위</a><a href="#hard">주요 난관</a><a href="#decide">의사결정</a><a href="#plan">진행 계획</a></div></nav>
-
-<section class="band" id="review"><div class="in">
-<h2>일정 검토: 현실 요소 반영, 협력사 선정 3/19·1단계 개시 6월 말~7월 중순</h2>
-{{REVIEW}}
-<h3 class="h3s pb">v1 대비 변경</h3>
-{{CHANGES}}
-</div></section>
+<nav class="toc"><div class="scroll"><a href="#goal">목표·업무 구성</a><a href="#scope">업무 범위</a><a href="#hard">주요 난관</a><a href="#decide">의사결정</a><a href="#plan">진행 계획</a><a href="#factors">일정 고려 요소</a></div></nav>
 
 <section class="band alt" id="goal"><div class="in">
 <h2>목표 구조: 사람은 보충만, 선별·인계·배송은 자동</h2>
@@ -614,6 +588,8 @@ body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 <div class="lg" style="margin:-8px 0 14px">{{SLEG}}<span><i class="b go"></i>진행</span><span><i class="b run"></i>자동화 가동</span><span><i class="b man"></i>수동 운영</span><span><i class="b cond"></i>조건부</span><span><i class="b pre"></i>협력사 선정 전 구간</span></div>
 <div class="gw"><div class="gin">{{GANTT}}</div></div>
 <p class="note">일정은 추정치, 공급사 회신·샘플 도착·인증 기간에 따라 변동. 방안 1·3은 3/19 선정 1개만 진행. 방안 1·3 모두 불가 시 방안 2 현장 투입(11월)까지 수동 운영. 전제: 12~3월 총괄 보조 인력 1명</p>
+<h3 class="h3s pb" id="factors">일정 고려 요소: 협력사 선정 3/19, 1단계 개시 6월 말~7월 중순</h3>
+{{REVIEW}}
 </div></section>
 </main>
 </body>
