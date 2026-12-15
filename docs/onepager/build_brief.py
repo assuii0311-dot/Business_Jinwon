@@ -1,11 +1,13 @@
-"""배송 자동화 작업 계획 한 장 요약(외부 공유용)을 만든다.
+"""배송 자동화 작업 계획 요약(외부 공유용)을 만든다.
 
 python3 docs/onepager/build_brief.py
 → docs/html/work-plan-brief/index.html
-PDF: node docs/onepager/make_pdf.js (A4 가로 1쪽)
+PDF: node docs/onepager/make_pdf.js (A4 가로, 여러 쪽, 절마다 새 쪽)
 
-외부 공유용이라 사람·의원 이름, 비용 숫자, 공급사 이름은 넣지 않는다.
-작성 기준: 개조식·명사형 종결, 문서 자체를 설명하는 문장 없음, 작성자 관점 표현 없음, 내부 용어 대신 독자가 아는 말.
+외부 공유용: 사람·의원 이름, 비용 숫자, 공급사·제품 이름 제외.
+작성 기준: docs/writing-guide.md(개조식·명사형 종결, 메타 문장·작성자 관점 없음).
+구성 기준: 5개 업무(개념 설계, 협력사 선정, 제작, 단계적 적용, 비용 및 가격 모델 설계).
+업무 색은 dataviz 범주 순서 1~5(validate_palette.js 밝은·어두운 모드 통과, 밝은 모드 대비 경고 → 모든 표시에 이름표).
 """
 from datetime import date
 from html import escape
@@ -16,6 +18,7 @@ AS_OF = date(2026, 12, 15)
 T0, T1 = date(2026, 12, 15), date(2027, 9, 30)
 TOTAL = (T1 - T0).days + 1
 D = date
+SEL = D(2027, 2, 26)  # 협력사 선정 완료
 
 
 def e(s):
@@ -26,120 +29,330 @@ def pct(d):
     return (d - T0).days / TOTAL * 100
 
 
+def md(d):
+    return f"{d.month}/{d.day}"
+
+
+STREAMS = ["개념 설계", "협력사 선정", "제작", "단계적 적용", "비용 및 가격 모델 설계"]
+
+
+def sw(n):
+    return f'<i class="sw" style="--c:var(--s{n})"></i>'
+
+
+FACTS = [
+    ("현재 단계", "개념 설계(요구 정의 대부분 완료)"),
+    ("핵심 과제", "비용 상한 안에 드는 개념 설계, 출고 장치→로봇 무인 인계"),
+    ("협력사 선정 전 확정", "개념 판정(1/29), 단계적 적용 안(2/19), 비용 상한·가격 모델(2/24)"),
+    ("미확정", "출고 장치·로봇 기종, 적용 범위, 비용"),
+]
+
+FIGS = [
+    ("1/15", "개원", "수동 운영 시작"),
+    ("2/26", "협력사·제품 선정", "1·2단계 담당 방안 확정"),
+    ("5~6월", "1단계 자동 출고", "방안 1은 5월, 방안 3은 6월"),
+    ("8월~", "3단계 완전 자동", "시제품 판정 통과 시"),
+]
+
 GOAL = [
     ("보충", "사람", "물품 대량 보충만 수행"),
     ("선별·인계", "출고 장치", "시술별 물품 자동 선별 후 로봇 인계"),
     ("배송·복귀", "로봇", "시술실 하차 후 복귀, 반복"),
 ]
 
-FACTS = [
-    ("현재 단계", "개념 설계(요구 정의 대부분 완료)"),
-    ("미확정", "출고 장치·로봇 기종, 적용 범위, 비용"),
-    ("핵심 과제", "비용 상한 내 개념 설계, 장치→로봇 무인 인계"),
+# 업무 개요: 번호, 기간, 핵심 결정, 2/26 전 확정 표시
+OVER = [
+    (1, "12/16~1/29", "1/29 방안별 계속·축소·보류", "1/29 확정"),
+    (2, "12/22~2/26", "2/26 협력사·1·2단계 담당 방안", "2/26 완료"),
+    (3, "3월~7월", "인수시험 합격, 5/28 방안 2 시제품 판정", ""),
+    (4, "안 수립 1/4~2/19, 적용 5월~", "2/19 단계적 적용 안", "2/19 확정"),
+    (5, "1/4~2/24", "2/24 비용 상한·가격 모델", "2/24 확정"),
 ]
 
-STAGES = [("요구 정의", "대부분 완료", "done"), ("개념 설계", "현재", "now"), ("협력사 선정", "2월", ""), ("제작", "3~7월", ""), ("단계적 적용", "방안별 5월~", "")]
-
-DIRS = [
-    ("1", "기존 제품 소폭 커스텀", "기성 출고 장치·로봇 구매 후 배출구·주문 연동·도킹만 개조", "일정 유리 / 공급사 개조 수용 여부가 관건"),
-    ("2", "독자 설계·제작", "사물함·자판기형 출고 장치 설계·제작, 로봇 도킹 일체 설계", "무인 인계에 가장 근접 / 최장 기간, 품질 책임 부담"),
-    ("3", "중국 제품 + 인증", "해외 기성품 도입 후 국내 인증 취득·설치", "선택 폭 넓음 / 인증 기간·국내 AS가 관건"),
+# 의사결정: 업무, 시점(날짜 또는 (시작, 끝)), 시점 표기, 지도 이름, 결정 사항, 판단 기준, 필요 입력, 지도 이름표 위치(u 위, d 아래)
+DEC = [
+    (1, D(2026, 12, 20), "12/20", "도면 반영", "공간 요건 도면 반영(문턱, 통로·문 폭, 전원, Wi-Fi, 설치 공간)", "3개 방안 공통 최대 요건 수용", "실측 평면도, 인테리어·설비 도면", "d"),
+    (1, D(2027, 1, 8), "1/8", "공통 인터페이스", "공통 인터페이스 규격(트레이·통 치수, 도킹 높이·허용 오차, 출고 명령·완료·실패 신호)", "3개 방안 모두 수용 가능", "방안별 후보 사양", "u"),
+    (1, D(2027, 1, 29), "1/29", "개념 판정", "방안별 계속·축소·보류, 2월 시험 항목", "설계 기준 충족, 비용 상한 1차안 이내, 1단계 개시 가능 시점, 공급·AS 가능성", "방안별 개념안, 비용 상한 1차안", "d l"),
+    (2, D(2026, 12, 22), "12/22", "공급사 질의", "질의 수신처·범위(국내 방안 1, 해외 방안 3)", "방안별 3곳 이상, 외부 연동·개조 수용 질의 포함", "대표 품목, 예상 물량", "u"),
+    (2, D(2027, 1, 5), "1/5", "샘플 대상", "샘플·데모 시험 대상 장비", "배출 방식, 외부 연동 기능, 개조 수용 여부", "공급사 회신", "d"),
+    (2, SEL, "2/26", "협력사·제품 선정", "1·2단계 담당 방안(1 또는 3)과 협력사, 계약 조건(보증, 부품 공급 기간, 고장 대응 시간)", "5년 총비용 ≤ 비용 상한, 배출 시험 결과, 공급·AS 조건", "단계적 적용 안(2/19), 비용 상한·가격 모델(2/24)", "d"),
+    (2, D(2027, 3, 5), "3/5", "방안 2 제작사", "방안 2 기구·제어 제작사", "견적·일정, 도면·소스 권리", "방안 2 기본 설계", "u"),
+    (3, (D(2027, 4, 30), D(2027, 5, 31)), "4월 말 / 5월 말", "선정 방안 인수시험", "선정 방안 출하·가동 가부(방안 1은 4월 말, 방안 3은 5월 말)", "공장·현장 인수시험: 대표 품목 배출, 연동, 인증 완료(방안 3)", "인수시험 기준", "u"),
+    (3, D(2027, 5, 28), "5/28", "시제품 판정", "방안 2 현장 투입 여부, 3단계 경로", "시제품 배출·인계 시험", "시제품 1호", "d"),
+    (4, D(2027, 2, 19), "2/19", "적용 안 확정", "단계적 적용 안: 단계별 적용 범위(층·방·품목), 전환 조건, 수동 복귀 절차, 단계별 담당 방안·개시 시점", "개원 운영 실측과 정합, 방안별 개시 시점 반영", "개원 운영 기록, 방안별 개념안", "u"),
+    (4, (D(2027, 5, 3), D(2027, 5, 31)), "5/3 / 6/1", "1단계 개시", "1단계(자동 출고) 개시(방안 1은 5/3, 방안 3은 6/1)", "현장 인수시험 합격, 운영 절차·교육·예비 부품 준비 완료", "인수시험 결과", "d"),
+    (4, (D(2027, 6, 2), D(2027, 7, 1)), "6월 / 7월", "2단계 전환", "2단계(로봇 운반) 전환(1단계 개시 + 1개월)", "출고·재고 대조 합격, 물품 오류율 수동 이하", "1단계 운영 기록", "u"),
+    (4, D(2027, 7, 30), "7/30", "3단계 선정", "3단계(완전 자동) 제품·전환 시점", "100회 연속 사람 개입 2회 이하, 5년 총비용 재확인", "1·2단계 운영 기록, 시제품 판정", "d"),
+    (5, D(2027, 1, 22), "1/22", "상한 1차안", "효과 지표, 비용 상한 1차안", "비용 상한 = 연간 효과 × 회수 기간 3년과 예산 상한 중 낮은 값", "운영 가정, 예산 상한", "u"),
+    (5, D(2027, 2, 24), "2/24", "상한 확정·가격 모델", "비용 상한 확정, 가격 모델 결정(일시 구매·리스·구독 등)", "개원 4주 실측 효과, 5년 총비용 환산 비교", "실측 기록, 공급사 견적", "d"),
+    (5, D(2027, 7, 30), "7/30", "3단계 비용 재확인", "3단계 제품 5년 총비용 재확인", "1·2단계 비용·효과 실적", "운영 비용 실적", "u"),
 ]
 
-WORK = [
-    ("제품 제작", "방안별 설계 → 협력사 협의·선정 → 제작, 샘플·데모 배출 시험, 독자 설계 시제품 판정"),
-    ("단계적 적용", "개원 시 수동 운영 → 자동 출고(1단계) → 로봇 운반(2단계) → 완전 자동(3단계) 순 전환. 방안별 개시 시점 상이, 장애 시 수동 복귀 절차 수립"),
-    ("사업화", "효과·지출 상한 설정 → 5년 총비용 기준 제품 최종 선정, 공급·설치·운영·AS 구조 및 프로세스 설계"),
-    ("공통 기반", "도면 확정 전 공간 요건 반영(문턱, 통로·문 폭, 전원, Wi-Fi, 설치 공간), 3개 방안 공통 인터페이스(트레이·도킹·명령) 정의, 의원 운영 시스템 주문·완료 연동 설계"),
+# 업무 범위: 기간, 핵심 결정, 항목
+WORK = {
+    1: ("12/16~1/29(방안 2 기본 설계 ~3/12)", "1/29 방안별 계속·축소·보류", [
+        "3개 방안 병행 설계, 동일 요구·공통 비용 항목 기준 비교",
+        "공통 기반: 공간 요건 도면 반영(12/20), 공통 인터페이스 규격(1/8), 의원 운영 시스템(OS) 주문·완료 연동 구조",
+        "방안별 개념안(1/22) → 개념 판정(1/29)",
+    ]),
+    2: ("12/22~2/26(방안 2 제작사 ~3/5)", "2/26 협력사·1·2단계 담당 방안·계약 조건", [
+        "공급사 질의 발송(12/22): 국내(방안 1)·해외(방안 3), 방안별 3곳 이상",
+        "샘플·데모 배출 시험(2월): 대표 품목 배출, 외부 연동 확인",
+        "계약 조건 설계: 보증 기간, 부품 공급 기간, 고장 대응 시간, 단종·철수 통지",
+        "방안 2 제작사·부품 공급처 선정(~3/5): 도면·소스 권리 포함",
+        "선정 기준: 5년 총비용 ≤ 비용 상한, 시험 결과, 공급·AS 조건",
+    ]),
+    3: ("3월~7월", "인수시험 합격, 5/28 방안 2 시제품 판정", [
+        "방안 1: 개조 제작·설치(3~4월)",
+        "방안 3: 양산·인증·통관·설치(3~5월), 인증 기간에 따라 변동",
+        "방안 2: 시제품 1호(3~4월) → 시험·판정(5/28) → 2호·인증·현장 설치(6~7월)",
+        "방안 1·3은 2/26 선정 1개만 제작, 공장·현장 인수시험 후 가동",
+    ]),
+    4: ("안 수립 1/4~2/19, 적용 5월~", "2/19 단계적 적용 안, 단계별 개시·전환", [
+        "단계적 적용 안 수립(~2/19): 단계별 적용 범위(층·방·품목), 전환 조건, 수동 복귀 절차, 단계별 담당 방안·개시 시점",
+        "운영 구조 수립(1단계 개시 전): 보충·재고 대조, 장애 1차(원내)·2차(공급사) 대응, 예비 부품, 교육·절차서",
+    ]),
+    5: ("1/4~2/24", "1/22 비용 상한 1차안, 2/24 상한 확정·가격 모델 결정", [
+        "효과 지표: 사람 시간 감소(키팅·운반·인수), 물품 오류·누락 감소, 시술 정시 시작, 재고 정확도",
+        "공통 비용 항목: 설계·개발, 출고 장치, 로봇, 수취·도킹, 인증·운송, 설치·인프라, 연동·시험·교육, 연간 운영비. 3개 방안 동일 기준 산정",
+        "최종 선정 기준: 5년 총비용 ≤ 비용 상한, 효과 시험 입증, 공급·AS 구조 성립",
+    ]),
+}
+
+OPTS = [
+    ("방안 1", "기존 제품 소폭 커스텀", "기성 출고 장치·로봇 구매, 배출구·주문 연동·도킹만 개조", "일정 유리, 검증된 기구", "공급사 개조 수용 여부", "5월"),
+    ("방안 2", "독자 설계·제작", "사물함·자판기형 출고 장치 설계·제작, 로봇 도킹 일체 설계", "무인 인계에 가장 근접, 사양·원가 통제", "최장 기간, 품질·AS 책임", "8월~(3단계)"),
+    ("방안 3", "중국 제품 + 인증", "해외 기성품 도입, 국내 인증 취득·설치", "제품 선택 폭 넓음", "인증 기간, 국내 AS", "6월"),
+]
+
+PHASES = [
+    ("0", "수동 운영", "없음(운영 기록)", "키팅·운반·인수 전부", "1/15", "4주 운영 기록 확보"),
+    ("1", "자동 출고", "장치가 선별·트레이 적재", "운반·인계", "방안 1 5월, 방안 3 6월", "출고·재고 대조 합격, 오류율 수동 이하"),
+    ("2", "로봇 운반", "로봇 운반·하차·복귀", "장치→로봇 트레이 이동(건당 1회)", "1단계 + 1개월", "시나리오 통과, 정시 시작률 목표 충족"),
+    ("3", "완전 자동", "인계까지 무인", "보충만", "8월~(조건부)", "100회 연속 사람 개입 2회 이하"),
+]
+
+CEIL = [
+    ("연간 효과", "사람 시간 감소 × 인건비 + 오류·지연 감소분"),
+    ("효과 기준 상한", "연간 효과 × 회수 기간 3년"),
+    ("예산 상한", "발주처 지출 한도"),
+    ("비용 상한", "효과 기준 상한과 예산 상한 중 낮은 값"),
+]
+
+PRICE = [
+    ("일시 구매 + 유지보수", "초기 일시 지출, 연간 유지보수", "5년 총비용 대체로 낮음, 자산 보유", "유지보수 요율, 보증·부품 공급 기간"),
+    ("리스·렌탈", "월 납입, 만기 반납·인수", "초기 부담 작음, 교체 용이", "금리·중도 해지 조건, 인수 가격"),
+    ("구독(장비 + SW + AS)", "월 요금, 약정 기간", "가동률 보장·정지 기간 감액 계약 가능", "가동률 보장, 해지·철수 조건"),
+    ("건당 과금", "배송 건수 비례", "효과와 지출 연동", "제공 여부, 최저 요금"),
 ]
 
 HARD = [
-    ("장치→로봇 무인 인계 사례 부재", "출고 장치에서 로봇으로 사람 없이 물품을 넘기는 상용 사례 미확인(전 방안). 완전 자동의 핵심 과제, 해결 전까지 건당 1회 수작업 잔존"),
-    ("의료 키팅용 기성품 부재", "기성 자판기·불출기는 결제 후 단품 배출 구조. 시술별 다품목 선별에 개조 또는 독자 설계 필요, 품목 형상·크기 상이"),
-    ("현 시점 비용 산정 불가", "설계 미완료, 적용 범위·예산 상한·효과 실측 부재. 공통 비용 항목 선확정, 비용 상한은 개원 4주 실측 후 확정(2/24)"),
-    ("개원 시점 자동화 불가", "설계·제작·인증 기간상 개원은 수동 운영. 자동 출고 개시는 방안 1 선정 시 5월, 방안 3 선정 시 6월"),
-    ("3개 방안 병행 부담", "설계·협력사 협의 동시 진행. 공통 인터페이스·비용 항목으로 통합 관리, 1/29 판정으로 범위 축소"),
-    ("인증·규제 미확인", "수입품 전파·전기 인증 기간, 장치의 의료기기 해당 여부, 전문의약품·마약류 보관 기준 미확인. 해당 품목은 자동 출고 대상에서 제외"),
-    ("공급·AS 중단 위험", "단종, 해외 AS 지연, 제작사 의존. 계약 시 부품 공급 기간·고장 대응 시간 명시 필요"),
-    ("도면 확정 전 공간 반영 필요", "12/20경 도면 확정 전 통로·전원·설치 공간 미반영 시 재공사 발생"),
+    ("기술", "장치→로봇 무인 인계 사례 부재", "출고 장치에서 로봇으로 사람 없이 넘기는 상용 사례 미확인(전 방안). 완전 자동의 핵심", "1·2단계는 건당 1회 수작업 허용, 인계는 방안 2 설계·샘플 시험으로 별도 해결"),
+    ("기술", "의료 키팅용 기성품 부재", "기성 자판기·불출기는 결제 후 단품 배출 구조, 품목 형상·크기 상이", "개조 범위 명세, 실물 배출 시험, 부적합 품목은 수동 유지"),
+    ("일정", "개원 시점 자동화 불가", "설계·제작·인증 기간상 개원은 수동 운영", "단계적 적용, 방안 1 5월·방안 3 6월 개시"),
+    ("일정", "3개 방안 병행 부담", "설계·협력사 협의 동시 진행", "공통 인터페이스·공통 비용 항목으로 통합 관리, 1/29 범위 축소"),
+    ("일정", "도면 확정 전 공간 반영", "12/20경 도면 확정, 미반영 시 재공사", "3개 방안 공통 최대 요건으로 선반영"),
+    ("비용", "현 시점 비용 산정 불가", "설계 미완료, 적용 범위·예산 상한·효과 실측 부재", "공통 비용 항목 선확정, 비용 상한 1차안(1/22) → 확정(2/24)"),
+    ("규제·공급", "인증·규제 미확인", "수입품 전파·전기 인증 기간, 의료기기 해당 여부, 전문의약품·마약류 보관 기준", "시험기관 견적 선확보, 해당 품목 자동 출고 제외, 규제 자문"),
+    ("규제·공급", "공급·AS 중단 위험", "단종, 해외 AS 지연, 제작사 의존", "계약에 부품 공급 기간·고장 대응 시간·철수 통지 명시, 원내 예비 부품"),
 ]
 
-# 일정: 이름, 보조 이름, [(시작, 끝, 막대 글, 종류)]. 종류: "" 설계·선정·제작, "k" 자동화 가동, "o" 수동 운영, "d" 조건부
-TL = [
-    ("방안 1", "커스텀", [(D(2026, 12, 16), D(2027, 1, 22), "설계", ""), (D(2027, 1, 23), D(2027, 2, 26), "공급사 협의·선정", ""),
-                       (D(2027, 3, 2), D(2027, 4, 30), "개조 제작·설치", ""), (D(2027, 5, 1), D(2027, 5, 31), "1단계 자동 출고", "k"),
-                       (D(2027, 6, 1), D(2027, 9, 30), "2단계 로봇 운반(인계 개조 시 3단계)", "k")]),
-    ("방안 3", "중국+인증", [(D(2026, 12, 16), D(2027, 1, 15), "설계·인증 경로", ""), (D(2027, 1, 16), D(2027, 2, 26), "샘플 시험·선정", ""),
-                        (D(2027, 3, 2), D(2027, 5, 31), "양산·인증·통관·설치", ""), (D(2027, 6, 1), D(2027, 6, 30), "1단계 자동 출고", "k"),
-                        (D(2027, 7, 1), D(2027, 9, 30), "2단계 로봇 운반(인계 개조 시 3단계)", "k")]),
-    ("방안 2", "독자 설계", [(D(2026, 12, 16), D(2027, 3, 12), "설계·제작사 선정", ""), (D(2027, 3, 15), D(2027, 4, 30), "시제품 1호", ""),
-                        (D(2027, 5, 3), D(2027, 5, 28), "시험·판정", ""), (D(2027, 6, 1), D(2027, 7, 30), "2호·인증·현장 설치", ""),
-                        (D(2027, 8, 2), D(2027, 9, 30), "3단계 완전 자동(판정 통과 시)", "d")]),
-    ("개원 운영", "", [(D(2027, 1, 15), D(2027, 4, 30), "0단계 수동 운영", "o"), (D(2027, 5, 1), D(2027, 5, 31), "방안 3 선정 시 연장", "d")]),
-    ("사업화", "", [(D(2027, 1, 4), D(2027, 2, 26), "비용 상한·제품 선정", ""), (D(2027, 3, 1), D(2027, 4, 30), "공급·설치·운영 구조", ""),
-                 (D(2027, 6, 1), D(2027, 7, 30), "3단계 제품 선정", "")]),
+# 진행 계획: 업무, 이름, [(시작, 끝, 종류, 글)]. 종류: "" 진행, run 자동화 가동, man 수동 운영, cond 조건부
+GANTT = [
+    (1, "공간 요건 도면 반영", [(D(2026, 12, 16), D(2026, 12, 19), "", "")]),
+    (1, "공통 인터페이스·공통 비용 항목", [(D(2026, 12, 16), D(2027, 1, 8), "", "")]),
+    (1, "방안별 개념안·개념 판정", [(D(2027, 1, 4), D(2027, 1, 29), "", "")]),
+    (1, "방안 2 기본 설계", [(D(2026, 12, 16), D(2027, 3, 12), "", "")]),
+    (2, "공급사 질의·회신(방안 1·3)", [(D(2026, 12, 22), D(2027, 1, 22), "", "")]),
+    (2, "샘플·데모 배출 시험", [(D(2027, 2, 1), D(2027, 2, 20), "", "")]),
+    (2, "계약 조건 설계·협력사 선정", [(D(2027, 1, 11), SEL, "", "")]),
+    (2, "방안 2 제작사 선정", [(D(2027, 1, 11), D(2027, 3, 5), "", "")]),
+    (3, "방안 1 개조 제작·설치(선정 시)", [(D(2027, 3, 2), D(2027, 4, 30), "", "")]),
+    (3, "방안 3 양산·인증·통관·설치(선정 시)", [(D(2027, 3, 2), D(2027, 5, 31), "", "")]),
+    (3, "방안 2 시제품 1호·시험·판정", [(D(2027, 3, 15), D(2027, 5, 28), "", "")]),
+    (3, "방안 2 2호·인증·현장 설치", [(D(2027, 6, 1), D(2027, 7, 30), "cond", "판정 통과 시")]),
+    (4, "단계적 적용 안 수립", [(D(2027, 1, 4), D(2027, 2, 19), "", "")]),
+    (4, "운영 구조·교육", [(D(2027, 3, 2), D(2027, 4, 30), "", ""), (D(2027, 5, 1), D(2027, 5, 31), "cond", "방안 3 시")]),
+    (4, "0단계 수동 운영", [(D(2027, 1, 15), D(2027, 4, 30), "man", "수동 운영"), (D(2027, 5, 1), D(2027, 5, 31), "cond", "방안 3 시")]),
+    (4, "1·2단계, 방안 1 선정 시", [(D(2027, 5, 3), D(2027, 5, 31), "run", "1단계"), (D(2027, 6, 1), T1, "run", "2단계")]),
+    (4, "1·2단계, 방안 3 선정 시", [(D(2027, 6, 1), D(2027, 6, 30), "run", "1단계"), (D(2027, 7, 1), T1, "run", "2단계")]),
+    (4, "3단계 완전 자동", [(D(2027, 8, 2), T1, "cond", "판정 통과 시")]),
+    (5, "효과 지표·비용 상한 1차안", [(D(2027, 1, 4), D(2027, 1, 22), "", "")]),
+    (5, "개원 4주 실측", [(D(2027, 1, 15), D(2027, 2, 12), "", "")]),
+    (5, "가격 모델 비교(5년 총비용)·결정", [(D(2027, 2, 1), D(2027, 2, 24), "", "")]),
+    (5, "비용 상한 확정", [(D(2027, 2, 13), D(2027, 2, 24), "", "")]),
+    (5, "3단계 비용 재확인", [(D(2027, 6, 1), D(2027, 7, 30), "", "")]),
 ]
 
-MILES = [
-    (D(2026, 12, 20), "도면 확정"), (D(2027, 1, 15), "개원"), (D(2027, 1, 29), "개념 판정"),
-    (D(2027, 2, 26), "제품 선정"), (D(2027, 5, 28), "시제품 판정"), (D(2027, 7, 30), "3단계 선정"),
-]
 
-COND = [
-    ("1·2단계", "2/26 방안 1·3 중 1개 선정. 자동 출고 개시: 방안 1은 5월, 방안 3은 6월(인증 기간에 따라 지연 가능). 방안 1·3 모두 불가 시 8월까지 수동 운영"),
-    ("3단계", "5/28 시제품 판정 통과 시 방안 2로 8월 개시, 또는 방안 1·3의 인계 개조 시 개시"),
-]
-
-NOW = [("12/18", "도면 대조·공간 반영 요청"), ("12/22", "공급사 질의 발송"), ("1/8", "공통 인터페이스·비용 항목 확정"), ("1/22", "방안별 개념안 3건")]
-
-
-def timeline():
-    months = []
-    m = D(2027, 1, 1)
+def months():
+    out, m = [], D(2027, 1, 1)
     while m <= T1:
-        months.append(m)
+        out.append(m)
         m = D(m.year + (m.month == 12), m.month % 12 + 1, 1)
-    grid = "".join(f'<i class="vl" style="left:{pct(d):.2f}%"></i>' for d in months)
-    keys = "".join(f'<i class="vl key" style="left:{pct(d):.2f}%"></i>' for d, _ in MILES)
-    head = '<div class="tr th"><div class="tl"></div><div class="tk"><span class="mo" style="left:0">12월</span>'
-    head += "".join(f'<span class="mo" style="left:{pct(d):.2f}%">{d.month}월</span>' for d in months) + "</div></div>"
-    rows = [head]
-    for name, sub, bars in TL:
-        bs = ""
-        for s, t, lab, kind in bars:
-            left, width = pct(s), pct(t) - pct(s) + 100 / TOTAL
-            bs += f'<b class="bar {kind}" style="left:{left:.2f}%;width:{width:.2f}%" title="{e(lab)}">{e(lab)}</b>'
-        lab = f"{e(name)}<small>{e(sub)}</small>" if sub else e(name)
-        rows.append(f'<div class="tr"><div class="tl">{lab}</div><div class="tk">{grid}{keys}{bs}</div></div>')
-    ms = "".join(
-        f'<span class="ms{" r" if i == len(MILES) - 1 else ""}" style="left:{pct(d):.2f}%"><i></i><em>{d.month}/{d.day}</em>{e(t)}</span>'
-        for i, (d, t) in enumerate(MILES)
-    )
-    rows.append(f'<div class="tr tm"><div class="tl">판정 시점</div><div class="tk">{ms}</div></div>')
+    return out
+
+
+DAY = 100 / TOTAL
+SELX = pct(SEL) + DAY  # 2/26 끝
+
+
+def axis():
+    ms = months()
+    grid = "".join(f'<i class="vl" style="left:{pct(d):.2f}%"></i>' for d in ms)
+    band = f'<i class="pre" style="width:{SELX:.2f}%"></i><i class="sel" style="left:{SELX:.2f}%"></i>'
+    head = '<span class="mo" style="left:0">12월</span>' + "".join(
+        f'<span class="mo" style="left:{pct(d):.2f}%">{d.month}월</span>' for d in ms)
+    head += f'<span class="selab" style="left:{SELX:.2f}%">2/26 협력사 선정</span>'
+    return grid, band, head
+
+
+def last_day(when):
+    return when[1] if isinstance(when, tuple) else when
+
+
+def decision_map():
+    grid, band, head = axis()
+    rows = [f'<div class="mr mh"><div class="ml"></div><div class="mt">{head}</div></div>']
+    for n, name in enumerate(STREAMS, 1):
+        marks = ""
+        items = [d for d in DEC if d[0] == n]
+        # 범위 먼저, 점은 위에
+        for no, when, lab, short, *_r, pos in items:
+            if isinstance(when, tuple):
+                a, b = pct(when[0]), pct(when[1]) + DAY
+                marks += f'<i class="rng" style="left:{a:.2f}%;width:{b - a:.2f}%"></i>'
+        for no, when, lab, short, *_r, pos in items:
+            if isinstance(when, tuple):
+                c = (pct(when[0]) + pct(when[1]) + DAY) / 2
+            else:
+                c = pct(when) + DAY / 2
+                marks += f'<i class="dm{" f" if when <= SEL else ""}" style="left:{c:.2f}%"></i>'
+            al = " l" if c < 7 else (" r" if c > 93 else "")
+            marks += f'<span class="lab {pos}{al}" style="left:{c:.2f}%"><b>{e(lab)}</b>{e(short)}</span>'
+        rows.append(f'<div class="mr" style="--c:var(--s{n})"><div class="ml">{sw(n)}{e(name)}</div>'
+                    f'<div class="mt">{grid}{band}<i class="axl"></i>{marks}</div></div>')
     return "".join(rows)
 
 
+def gantt():
+    grid, band, head = axis()
+    rows = [f'<div class="gr gh"><div class="gl"></div><div class="gt">{head}</div></div>']
+    last = None
+    for n, name, bars in GANTT:
+        if n != last:
+            rows.append(f'<div class="gr gg" style="--c:var(--s{n})"><div class="gl">{sw(n)}{e(STREAMS[n - 1])}</div>'
+                        f'<div class="gt">{grid}{band}</div></div>')
+            last = n
+        s0, t9 = bars[0][0], bars[-1][1]
+        when = f"{md(s0)}~" if t9 == T1 else f"{md(s0)}~{md(t9)}"
+        bs = ""
+        for s, t, kind, txt in bars:
+            left, width = pct(s), pct(t) - pct(s) + DAY - 0.2
+            bs += f'<b class="bar {kind}" style="left:{left:.2f}%;width:{width:.2f}%">{e(txt)}</b>'
+        rows.append(f'<div class="gr" style="--c:var(--s{n})"><div class="gl"><span>{e(name)}</span><small>{when}</small></div>'
+                    f'<div class="gt">{grid}{band}{bs}</div></div>')
+    return "".join(rows)
+
+
+def table(head, rows, cls="stack"):
+    th = "".join(f"<th>{e(h)}</th>" for h in head)
+    body = "".join(
+        "<tr>" + "".join(f'<td data-l="{e(h)}">{c}</td>' for h, c in zip(head, r)) + "</tr>" for r in rows)
+    return f'<div class="tw"><table class="{cls}"><thead><tr>{th}</tr></thead><tbody>{body}</tbody></table></div>'
+
+
+def overview():
+    out = []
+    for n, period, decide, tag in OVER:
+        t = f'<p class="tag">협력사 선정 전 · {e(tag)}</p>' if tag else '<p class="tag no">협력사 선정 후</p>'
+        out.append(f'<li style="--c:var(--s{n})"><h3>{sw(n)}{e(STREAMS[n - 1])}</h3>{t}'
+                   f'<dl><dt>기간</dt><dd>{e(period)}</dd><dt>핵심 결정</dt><dd>{e(decide)}</dd></dl></li>')
+    return "".join(out)
+
+
+def work_blocks():
+    out = []
+    for n, name in enumerate(STREAMS, 1):
+        period, decide, items = WORK[n]
+        lis = "".join(f"<li>{e(x)}</li>" for x in items)
+        extra = ""
+        if n == 1:
+            extra = "<h4>3개 방안</h4>" + table(
+                ["방안", "구성", "장점", "관건", "1단계 개시(추정)"],
+                [(f"<b>{e(a)}</b><br>{e(b)}", e(c), e(d), e(f), e(g)) for a, b, c, d, f, g in OPTS])
+        if n == 4:
+            extra = "<h4>단계 구성</h4>" + table(
+                ["단계", "자동 범위", "사람 몫", "개시(추정)", "완료·전환 조건"],
+                [(f"<b>{a}단계 {e(b)}</b>", e(c), e(d), e(f), e(g)) for a, b, c, d, f, g in PHASES])
+        if n == 5:
+            ceil = "".join(f'<li><b>{e(a)}</b><span>{e(b)}</span></li>' for a, b in CEIL)
+            extra = (f'<h4>비용 상한 산정</h4><ol class="ceil">{ceil}</ol>'
+                     '<p class="when"><b>1/22</b>1차안(운영 가정 기준) → 개념 판정 입력'
+                     '<b>2/24</b>확정(개원 4주 실측 반영) → 협력사 선정 기준</p>'
+                     "<h4>가격 모델(지불 방식) 비교: 5년 총비용 환산</h4>"
+                     + table(["가격 모델", "지출 형태", "장점", "확인 사항"],
+                             [(f"<b>{e(a)}</b>", e(b), e(c), e(d)) for a, b, c, d in PRICE]))
+        tag = next(t for m, _p, _d, t in OVER if m == n)
+        flag = f'<p class="tag">협력사 선정 전 · {e(tag)}</p>' if tag else ""
+        out.append(
+            f'<article class="ws" id="w{n}" style="--c:var(--s{n})"><header><h3>{sw(n)}{e(name)}</h3>{flag}'
+            f'<dl><dt>기간</dt><dd>{e(period)}</dd><dt>핵심 결정</dt><dd>{e(decide)}</dd></dl></header>'
+            f'<div class="wb"><ul class="bl">{lis}</ul>{extra}</div></article>')
+    return "".join(out)
+
+
+def decision_tables():
+    out = []
+    for n, name in enumerate(STREAMS, 1):
+        rows = []
+        for no, when, lab, short, what, crit, inp, pos in DEC:
+            if no != n:
+                continue
+            f = " f" if last_day(when) <= SEL else ""
+            rows.append((f'<i class="dm{f}"></i><b>{e(lab)}</b>', e(what), e(crit), e(inp)))
+        out.append(f'<div class="dblk" style="--c:var(--s{n})"><h3 class="dt">{sw(n)}{e(name)}</h3>'
+                   + table(["시점", "결정 사항", "판단 기준", "필요 입력"], rows, "stack dec") + "</div>")
+    return "".join(out)
+
+
+def hard_cards():
+    groups = []
+    for g in ["기술", "일정", "비용", "규제·공급"]:
+        cards = "".join(
+            f'<li><h4>{e(t)}</h4><p><b>현황</b><span>{e(a)}</span></p><p><b>대응</b><span>{e(b)}</span></p></li>'
+            for gg, t, a, b in HARD if gg == g)
+        groups.append(f'<div class="hg"><h3>{e(g)}</h3><ul>{cards}</ul></div>')
+    return "".join(groups)
+
+
+def stream_legend():
+    return "".join(f"<span>{sw(n)}{e(s)}</span>" for n, s in enumerate(STREAMS, 1))
+
+
 def build():
-    goal = "".join(f"<li><span>{i + 1} {e(a)} · {e(who)}</span>{e(g)}</li>" for i, (a, who, g) in enumerate(GOAL))
-    facts = "".join(f"<dt>{e(a)}</dt><dd>{e(b)}</dd>" for a, b in FACTS)
-    cond = "".join(f"<li><b>{e(a)}</b>{e(b)}</li>" for a, b in COND)
-    stages = "".join(f'<li class="{c}"><b>{e(a)}</b><span>{e(b)}</span></li>' for a, b, c in STAGES)
-    dirs = "".join(
-        f'<li><b>방안 {n} {e(name)}</b><span>{e(what)}<small>{e(note)}</small></span></li>' for n, name, what, note in DIRS
-    )
-    work = "".join(f'<li><b>{e(a)}</b> {e(b)}</li>' for a, b in WORK)
-    hard = "".join(f'<li><b>{e(a)}</b><span>{e(b)}</span></li>' for a, b in HARD)
-    now = "".join(f'<li><em>{e(d)}</em>{e(t)}</li>' for d, t in NOW)
+    npre = sum(1 for d in DEC if last_day(d[1]) <= SEL)
     html = TEMPLATE
     for k, v in {
         "{{AS_OF}}": f"{AS_OF.year}-{AS_OF.month:02d}-{AS_OF.day:02d}",
-        "{{GOAL}}": goal, "{{FACTS}}": facts, "{{COND}}": cond, "{{STAGES}}": stages, "{{DIRS}}": dirs, "{{WORK}}": work,
-        "{{HARD}}": hard, "{{TIMELINE}}": timeline(), "{{NOW}}": now,
+        "{{FACTS}}": "".join(f"<li><b>{e(a)}</b><span>{e(b)}</span></li>" for a, b in FACTS),
+        "{{FIGS}}": "".join(f"<li><b>{e(a)}</b><span>{e(b)}</span><small>{e(c)}</small></li>" for a, b, c in FIGS),
+        "{{MAP}}": decision_map(),
+        "{{NDEC}}": str(len(DEC)),
+        "{{NPRE}}": str(npre),
+        "{{GOAL}}": "".join(f"<li><b>{e(a)}</b><span>{e(w)}</span><small>{e(t)}</small></li>" for a, w, t in GOAL),
+        "{{OVER}}": overview(),
+        "{{WORK}}": work_blocks(),
+        "{{HARD}}": hard_cards(),
+        "{{DECT}}": decision_tables(),
+        "{{GANTT}}": gantt(),
+        "{{SLEG}}": stream_legend(),
     }.items():
         html = html.replace(k, v)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(html, encoding="utf-8")
-    print(OUT, len(html))
+    print(OUT, len(html), f"결정 {len(DEC)}건, 2/26 전 {npre}건")
 
 
 TEMPLATE = """<!DOCTYPE html>
@@ -148,155 +361,191 @@ TEMPLATE = """<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>배송 자동화 작업 계획 요약</title>
-<meta name="claude:search" content="의원 물품 배송 자동화 작업 계획 한 장 요약(개조식). 목표 구조(보충은 사람, 선별·인계는 출고 장치, 배송·복귀는 로봇), 진행 단계(개념 설계), 업무 범위(3개 방안 개념 설계, 제품 제작, 단계적 적용, 사업화, 공통 기반), 주요 난관 8가지, 방안별 2026년 12월부터 2027년 9월까지 진행 일정과 판정 시점. 민트 색 머리, 2단 본문, 간트형 일정. A4 가로 1쪽 PDF로 인쇄된다.">
+<meta name="claude:search" content="의원 물품 배송 자동화 작업 계획 요약(개조식, 외부 공유용). 5개 업무(개념 설계, 협력사 선정, 제작, 단계적 적용, 비용 및 가격 모델 설계)를 색으로 구분해 업무 범위, 의사결정 포인트와 시점(레인별 다이아몬드 지도와 표), 간트형 진행 계획, 주요 난관 8건을 정리. 협력사 선정(2/26) 전 확정 구간을 음영으로 강조. 흰 바탕, 세리프 제목, A4 가로 여러 쪽 PDF.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Noto+Serif+KR:wght@600;700&family=Inter:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0b0b0b);--ink:light-dark(#111,#f1f1f1);--mute:light-dark(#555,#a8a8a8);--line:light-dark(#e2e2e2,#2b2b2b);--soft:light-dark(#f3f3f3,#171717);--mint:#b8f5d0;--field:light-dark(#b8f5d0,#0f1a14);--hd:"Space Grotesk","Noto Sans KR",sans-serif}
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#0d1416);--ink:light-dark(#14161a,#e6ecec);--mute:light-dark(#596068,#9aa7a9);--rule:light-dark(#d9dde0,#29373a);--soft:light-dark(#f4f6f7,#132022);--band:light-dark(#e8ecef,#1a2b2e);--teal:light-dark(#0b5d63,#5cb7bc);
+--s1:light-dark(#257de0,#338ced);--s2:light-dark(#f47230,#e76624);--s3:light-dark(#00b894,#00a888);--s4:light-dark(#f2a600,#d28e05);--s5:light-dark(#ee7fac,#e24d8b);
+--hd:"Libre Caslon Text","Noto Serif KR",serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
-.sheet{max-width:1180px;margin:0 auto;padding:28px 28px 32px}
-h1,h2,h3{font-family:var(--hd);letter-spacing:-.01em;margin:0}
+html{scroll-padding-top:60px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:var(--hd);font-weight:700;line-height:1.2;margin:0}
+h1{font-size:clamp(32px,4.6vw,50px);line-height:1.1}
+h2{font-size:clamp(24px,3vw,32px);margin-bottom:18px}
+h3{font-size:20px}
+h4{font-size:15.5px;margin:22px 0 8px}
 ul,ol{margin:0;padding:0;list-style:none}
-.top{background:var(--field);border-radius:10px;padding:20px 22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:22px;align-items:start}
-.kick{font-size:12.5px;font-weight:700;margin:0 0 4px}
-h1{font-size:30px;line-height:1.2}
-.facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:3px 12px;margin:10px 0 0;font-size:14px}
-.facts dt{font-weight:700}.facts dd{margin:0}
-.goal h2,.stg h2{font-size:12.5px;margin:0 0 6px;font-family:inherit}
-.goal ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
-.goal li{border:1.5px solid var(--ink);border-radius:6px;padding:7px 9px;font-size:13.5px;line-height:1.4;font-weight:500;background:var(--bg)}
-.goal li span{display:block;font-family:var(--hd);font-weight:700;font-size:13px}
-.stg{margin-top:10px}
-.stg ol{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
-.stg li{padding:5px 7px;border-radius:5px;font-size:12.5px;line-height:1.3;border:1px solid color-mix(in srgb,var(--ink) 30%,transparent)}
-.stg li b{display:block;font-size:13px}.stg li span{font-size:11.5px}
-.stg li.done{opacity:.6}
-.stg li.now{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:26px;margin-top:20px}
-h2.sec{font-size:18px;padding-bottom:6px;border-bottom:2px solid var(--ink);margin-bottom:10px}
-h2.sec small{font-family:"Noto Sans KR",sans-serif;font-weight:400;font-size:12.5px;color:var(--mute);margin-left:8px}
-.sub{font-size:13.5px;margin:0 0 6px}
-.dirs li{display:grid;grid-template-columns:9.4em minmax(0,1fr);gap:8px;padding:5px 0;border-bottom:1px solid var(--line);font-size:13.5px;line-height:1.45}
-.dirs li b{font-size:13.5px}
-.dirs li small{display:block;font-size:12.5px;color:var(--mute)}
-.work{margin-top:10px;counter-reset:w 1}
-.work li{counter-increment:w;padding:6px 0 6px 1.6em;position:relative;font-size:13.5px;line-height:1.5;border-bottom:1px solid var(--line)}
-.work li::before,.w1::before{content:counter(w);position:absolute;left:0;font-family:var(--hd);font-weight:700}
-.w1{position:relative;padding-left:1.6em;font-weight:700;margin:0 0 4px;font-size:14px}.w1::before{content:"1"}
-.work li:last-child{border-bottom:0}
-.hard{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.hard li{border:1px solid var(--line);border-left:3px solid var(--ink);border-radius:4px;padding:7px 10px;font-size:13px;line-height:1.48}
-.hard li b{display:block;font-size:13.5px;margin-bottom:2px}
-.hard li span{color:color-mix(in srgb,var(--ink) 82%,var(--bg))}
-.plan{margin-top:20px}
-.tlw{overflow-x:auto}
-.tlin{min-width:760px}
-.tr{display:grid;grid-template-columns:8.6rem minmax(0,1fr);align-items:center;min-height:25px}
-.tr:not(.th):not(.tm) .tk{height:30px}.tr:not(.th):not(.tm) .bar{top:6px}
-.tl{font-size:12.5px;font-weight:700;line-height:1.15}
-.tl small{font-weight:400;font-size:11px;color:var(--mute);margin-left:4px}
-.ch{font-size:12.5px;font-family:inherit;margin:0 0 2px}
-.cond{font-size:12.5px;line-height:1.5}
-.cond li{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:6px}
-.tk{position:relative;height:25px;border-bottom:1px solid var(--line)}
-.th .tk{height:20px;border-bottom:1.5px solid var(--ink)}
-.mo{position:absolute;bottom:2px;font-size:11.5px;font-weight:700;padding-left:3px}
-.vl{position:absolute;top:0;bottom:0;width:1px;background:var(--line)}
-.vl.key{background:none;border-left:1.3px dashed color-mix(in srgb,var(--ink) 55%,transparent)}
-.bar{position:absolute;top:4px;height:17px;border-radius:3px;border:1.2px solid var(--ink);background:var(--soft);font-size:11px;font-weight:500;line-height:15px;padding:0 5px;white-space:nowrap;overflow:hidden;text-overflow:clip}
-.bar.k{background:var(--mint);color:#0b0b0b}
-.bar.o{background:var(--bg)}
-.bar.d{background:var(--bg);border-style:dashed}
-.tm .tk{height:46px;border-bottom:0}
-.ms{position:absolute;top:2px;transform:translateX(-50%);font-size:11px;font-weight:700;text-align:center;white-space:nowrap;line-height:1.2;display:flex;flex-direction:column;align-items:center}
-.ms i{width:9px;height:9px;border:1.5px solid var(--ink);background:var(--bg);transform:rotate(45deg);margin-bottom:3px}
-.ms em{font-style:normal;font-family:var(--hd);font-weight:700}
-.ms.r{transform:translateX(-50%)}
-.pfoot{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:start;margin-top:8px}
-.nowl{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12.5px;margin-top:12px;padding-top:8px;border-top:1px solid color-mix(in srgb,var(--ink) 25%,transparent)}
-.nowl::before{content:"단기 일정";font-weight:700}
-.nowl em{font-style:normal;font-family:var(--hd);font-weight:700;margin-right:4px}
-.note{font-size:11.5px;color:var(--mute);margin:6px 0 0}
-.lg{display:grid;grid-template-columns:auto auto;gap:2px 12px;font-size:11.5px;color:var(--mute);white-space:nowrap}
-.lg i{display:inline-block;width:18px;height:9px;border:1.2px solid var(--ink);border-radius:2px;margin-right:4px;vertical-align:-1px}
-.lg .k{background:var(--mint)}.lg .o{background:var(--bg)}.lg i:not(.k):not(.o):not(.d){background:var(--soft)}.lg .d{border-style:dashed}
-@media screen and (max-width:860px){.top,.cols{grid-template-columns:minmax(0,1fr)}.sheet{padding:16px}h1{font-size:25px}.pfoot{grid-template-columns:minmax(0,1fr)}}
-@media screen and (max-width:560px){.goal ol,.hard{grid-template-columns:minmax(0,1fr)}.stg ol{grid-template-columns:repeat(2,minmax(0,1fr))}.dirs li{grid-template-columns:minmax(0,1fr);gap:0}}
-@page{size:A4 landscape;margin:8mm 9mm}
+.sw{display:inline-block;flex:none;width:14px;height:14px;border-radius:3px;background:var(--c);margin-right:8px;vertical-align:-1px}
+.top{border-top:6px solid var(--ink)}
+.kick{font-weight:600;font-size:14px;color:var(--mute);margin:0 0 10px}
+.facts{margin:22px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px;border-top:1px solid var(--rule)}
+.facts li{display:grid;grid-template-columns:10.5rem minmax(0,1fr);gap:14px;font-size:17px;padding:9px 0;border-bottom:1px solid var(--rule)}
+.facts b{font-weight:700}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 18px;margin:28px 0 0}
+.figs li{padding:12px 0 0;border-top:2px solid var(--ink)}
+.figs b{display:block;font-family:var(--hd);font-size:clamp(28px,3.4vw,40px);line-height:1.1}
+.figs span{display:block;font-weight:700;margin-top:6px}
+.figs small{display:block;color:var(--mute);font-size:14px}
+.maph{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 20px;margin:38px 0 10px}
+.maph h2{font-size:22px;margin:0}
+.lg{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13.5px;color:var(--mute)}
+.lg span{display:inline-flex;align-items:center;gap:6px}
+.lg .sw{margin-right:0}
+.lg .dm{position:static;transform:rotate(45deg);margin:0 3px;--c:var(--ink)}
+.lg i.b{display:inline-block;width:24px;height:12px;border-radius:3px;--c:var(--mute)}
+.tw,.mw,.gw{overflow-x:auto}
+.mapin,.gin{min-width:1040px}
+.mr{display:grid;grid-template-columns:11.5rem minmax(0,1fr)}
+.ml{display:flex;align-items:center;font-weight:700;font-size:15px;line-height:1.25;padding-right:10px;border-bottom:1px solid var(--rule)}
+.mt{position:relative;height:76px;border-bottom:1px solid var(--rule)}
+.mh .mt{height:46px;border-bottom:2px solid var(--ink)}.mh .ml{border-bottom:2px solid var(--ink)}
+.mo{position:absolute;bottom:5px;font-size:13px;font-weight:700;padding-left:5px}
+.selab{position:absolute;top:0;font-size:13px;font-weight:700;padding-left:6px;white-space:nowrap}
+.vl{position:absolute;top:0;bottom:0;width:1px;background:var(--rule)}
+.pre{position:absolute;top:0;bottom:0;left:0;background:var(--band)}
+.sel{position:absolute;top:0;bottom:0;width:0;border-left:2px solid var(--ink)}
+.axl{position:absolute;left:0;right:0;top:50%;height:1px;background:color-mix(in srgb,var(--c) 45%,transparent)}
+.dm{position:absolute;top:50%;width:14px;height:14px;border:2.5px solid var(--c);background:var(--bg);transform:translate(-50%,-50%) rotate(45deg);z-index:2}
+.dm.f{background:var(--c)}
+.rng{position:absolute;top:50%;height:10px;transform:translateY(-50%);border:2.5px solid var(--c);background:var(--bg);border-radius:5px;z-index:1}
+.lab{position:absolute;transform:translateX(-50%);font-size:13px;line-height:1.25;text-align:center;white-space:nowrap;z-index:3}
+.lab b{margin-right:5px}
+.lab.u{bottom:calc(50% + 11px)}.lab.d{top:calc(50% + 11px)}
+.lab.l{transform:translateX(-8px);text-align:left}.lab.r{transform:translateX(calc(-100% + 8px));text-align:right}
+.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-block:1px solid var(--rule);padding-inline:max(5vw,16px)}
+.scroll{display:flex;gap:4px;overflow-x:auto;padding-block:6px;max-width:1240px;margin:0 auto}
+.scroll a{flex:none;color:inherit;text-decoration:none;font-size:14px;font-weight:600;padding:8px 12px;border-radius:6px}
+.scroll a:hover,.scroll a:focus-visible{background:var(--soft)}
+.alt{background:var(--soft)}
+.goal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.goal li{position:relative;padding:18px 20px;background:var(--bg);border:1px solid var(--rule);border-radius:8px}
+.goal li:not(:last-child)::after{content:"→";position:absolute;right:-16px;top:50%;transform:translateY(-50%);font-size:20px;font-weight:700;z-index:1}
+.goal b{display:block;font-family:var(--hd);font-size:22px}
+.goal span{display:block;font-size:14px;font-weight:700;color:var(--mute);margin-top:2px}
+.goal small{display:block;font-size:15.5px;margin-top:6px}
+.h3s{font-size:21px;margin:34px 0 12px}
+.over{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.over li{padding:16px;background:var(--bg);border:1px solid var(--rule);border-radius:8px}
+.over h3{display:flex;align-items:center;font-size:17.5px;line-height:1.3;min-height:2.6em}
+.over dl{margin:8px 0 0;font-size:14.5px}
+.over dt,.ws dt{font-weight:700;color:var(--mute);font-size:13px;margin-top:8px}
+.over dd,.ws dd{margin:0}
+.tag{display:inline-block;margin:6px 0 0;padding:3px 9px;border-radius:4px;background:var(--ink);color:var(--bg);font-size:13px;font-weight:700}
+.tag.no{background:transparent;color:var(--mute);box-shadow:inset 0 0 0 1px var(--rule)}
+.call{margin:16px 0 0;padding:14px 18px;border:2px solid var(--ink);border-radius:8px;font-size:16px}
+.call b{font-weight:700}
+.ws{display:grid;grid-template-columns:minmax(0,17rem) minmax(0,1fr);gap:28px;padding:28px 0;border-top:1px solid var(--rule)}
+.ws:first-of-type{border-top:0;padding-top:0}
+.ws h3{display:flex;align-items:center;font-size:23px;margin:0}
+.ws h3 .sw{width:18px;height:18px}
+.ws dl{margin:6px 0 0;font-size:14.5px}
+.bl li{position:relative;padding:7px 0 7px 20px;border-bottom:1px solid var(--rule)}
+.bl li:first-child{padding-top:0}
+.bl li::before{content:"";position:absolute;left:2px;top:16px;width:8px;height:8px;background:var(--c);border-radius:2px}
+.bl li:first-child::before{top:9px}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th{text-align:left;font-size:13px;color:var(--mute);font-weight:700;padding:8px 12px 6px 0;border-bottom:2px solid var(--ink)}
+td{padding:9px 12px 9px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.ceil{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.ceil li{position:relative;padding:12px 14px;border:1px solid var(--rule);border-radius:8px}
+.ceil li:last-child{border:2.5px solid var(--c)}
+.ceil b{display:block;font-size:15px}.ceil span{font-size:14px;color:var(--mute)}
+.when{margin:12px 0 0;font-size:14.5px}.when b{margin:0 6px 0 14px;padding:1px 7px;border-radius:4px;background:var(--ink);color:var(--bg);font-size:13px}.when b:first-child{margin-left:0}
+.hgs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 36px}
+.hg h3{font-size:19px;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+.hg li{padding:12px 0;border-bottom:1px solid var(--rule)}
+.hg h4{margin:0 0 6px;font-size:16.5px}
+.hg p{margin:3px 0;font-size:14.5px;display:grid;grid-template-columns:3em minmax(0,1fr);gap:8px}
+.hg p b{color:var(--mute);font-size:13px;padding-top:1px}
+.dblk{margin-top:26px}.dblk:first-of-type{margin-top:0}
+.dt{display:flex;align-items:center;font-size:19px;margin:0 0 6px}
+.dec{table-layout:fixed}.dec th:first-child{width:11rem}.dec th:nth-child(2){width:36%}.dec th:nth-child(3){width:30%}
+.dec td:first-child{white-space:nowrap}
+.dec td:first-child .dm{position:relative;display:inline-block;top:auto;transform:rotate(45deg);margin:0 10px 0 3px;width:12px;height:12px;vertical-align:-1px}
+.gr{display:grid;grid-template-columns:17rem minmax(0,1fr)}
+.gl{font-size:14px;line-height:1.25;padding:5px 10px 5px 0;border-bottom:1px solid var(--rule);display:flex;align-items:center;justify-content:space-between;gap:2px 8px;flex-wrap:wrap}
+.gl small{color:var(--mute);font-size:13px;white-space:nowrap}
+.gt{position:relative;border-bottom:1px solid var(--rule);min-height:34px}
+.gh .gt{height:46px;border-bottom:2px solid var(--ink)}.gh .gl{border-bottom:2px solid var(--ink)}
+.gg .gl{font-weight:700;font-size:16px;justify-content:flex-start;padding-top:16px}.gg .gt{min-height:46px}
+.bar{position:absolute;top:50%;transform:translateY(-50%);height:20px;border-radius:4px;font-size:13px;font-weight:600;line-height:20px;padding:0 6px;white-space:nowrap;overflow:hidden;color:var(--ink);background:var(--c)}
+.bar.run{background:color-mix(in srgb,var(--c) 32%,var(--bg));box-shadow:inset 0 0 0 2px var(--c)}
+.bar.man{background:var(--bg);box-shadow:inset 0 0 0 2px var(--c)}
+.bar.cond{background:var(--bg);border:2px dashed var(--c);line-height:16px}
+.lg .b.go{background:var(--c)}.lg .b.run{background:color-mix(in srgb,var(--c) 32%,var(--bg));box-shadow:inset 0 0 0 2px var(--c)}.lg .b.man{box-shadow:inset 0 0 0 2px var(--c)}.lg .b.cond{border:2px dashed var(--c)}.lg .b.pre{background:var(--band);box-shadow:inset 0 0 0 1px var(--mute)}
+.note{font-size:14.5px;margin:14px 0 0}
+@media screen and (max-width:900px){.facts{grid-template-columns:minmax(0,1fr);gap:0}.over{grid-template-columns:repeat(2,minmax(0,1fr))}.over h3{min-height:0}.ws{grid-template-columns:minmax(0,1fr);gap:14px}.hgs{grid-template-columns:minmax(0,1fr)}.ceil{grid-template-columns:repeat(2,minmax(0,1fr))}.figs{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}}
+@media screen and (max-width:600px){.facts li{grid-template-columns:minmax(0,1fr);gap:0}.facts{grid-template-columns:minmax(0,1fr)}.over,.goal{grid-template-columns:minmax(0,1fr)}.goal li:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-21px;transform:translateX(-50%)}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start;width:auto!important;white-space:normal!important}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mute);font-size:13px}}
+@page{size:A4 landscape;margin:9mm 10mm}
 @media print{
 :root{color-scheme:light}
-body{font-size:8.6pt;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.sheet{max-width:none;padding:0}
-.top{padding:3.2mm 4mm;gap:5mm;border-radius:2mm}
-.kick{font-size:7.4pt;margin:0 0 .5mm}
-h1{font-size:17pt}
-.facts{font-size:8.2pt;margin-top:1.6mm;gap:.4mm 3mm}
-.goal h2,.stg h2{font-size:7.4pt;margin-bottom:1mm}
-.goal li{font-size:8pt;padding:1.2mm 1.8mm}.goal li span{font-size:7.6pt}
-.stg{margin-top:2mm}
-.stg li{padding:.9mm 1.4mm}.stg li b{font-size:7.8pt}.stg li span{font-size:7pt}
-.cols{gap:6mm;margin-top:2.6mm}
-h2.sec{font-size:10.4pt;padding-bottom:1mm;margin-bottom:1.6mm}
-h2.sec small{font-size:7.4pt}
-.sub,.w1{font-size:8.1pt;margin-bottom:1mm}
-.dirs li{font-size:7.8pt;padding:.8mm 0;line-height:1.38}.dirs li b{font-size:7.9pt}.dirs li small{font-size:7.3pt}
-.work{margin-top:1.4mm}
-.work li{font-size:7.9pt;padding:.9mm 0 .9mm 1.6em;line-height:1.42}
-.hard{gap:1.6mm}
-.hard li{font-size:7.6pt;padding:1.2mm 2mm;line-height:1.4}.hard li b{font-size:8pt;margin-bottom:.3mm}
-.plan{margin-top:2.4mm}
-.tlin{min-width:0}
-.tr{grid-template-columns:27mm minmax(0,1fr);min-height:0}
-.tl{font-size:7.4pt}.tl small{font-size:6.6pt;margin-left:1mm}
-.ch{font-size:7.4pt;margin-bottom:.3mm}.cond{font-size:7.3pt;line-height:1.38}
-.tk{height:4.6mm}.th .tk{height:4mm}.tr:not(.th):not(.tm) .tk{height:5mm}.tr:not(.th):not(.tm) .bar{top:.9mm}
-.mo{font-size:7pt}
-.bar{top:.7mm;height:3.2mm;line-height:2.9mm;font-size:6.6pt;padding:0 1.2mm}
-.tm .tk{height:8.6mm}
-.ms{font-size:6.8pt}.ms i{width:2mm;height:2mm;margin-bottom:.6mm}
-.pfoot{margin-top:1.4mm}
-.nowl{font-size:7.6pt;margin-top:2.2mm;padding-top:1.4mm;gap:.6mm 3.4mm}
-.note,.lg{font-size:6.9pt}.note{margin-top:1mm}
+body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.band{padding:0}
+.alt{background:none}
+.toc{display:none}
+#goal,#scope,#hard,#decide,#plan{break-before:page}
+.ws:first-of-type{border-top:0;padding-top:0}
+.ws,.hg li,tr,.mr,.gr,.goal,.over,.ceil,.dblk h3,.call{break-inside:avoid}
+.dt{break-after:avoid}
+.dblk{break-inside:avoid}
+.mt{height:70px}
+.gt{min-height:25px}.gg .gt{min-height:32px}.gg .gl{padding-top:8px}.gl{padding-block:1px}
+.bar{height:17px;line-height:17px;font-size:12px}.bar.cond{line-height:13px}
+#plan h2{margin-bottom:10px}
+.mapin,.gin{min-width:0}
 }
 </style></head>
 <body>
-<main class="sheet">
-<header class="top">
-<div>
+<main>
+<header class="band top"><div class="in">
 <p class="kick">작업 계획 요약 · {{AS_OF}} 기준</p>
 <h1>의원 물품 배송 자동화 작업 계획</h1>
-<dl class="facts">{{FACTS}}</dl>
-<ul class="nowl">{{NOW}}</ul>
-</div>
-<div>
-<div class="goal"><h2>목표 구조</h2><ol>{{GOAL}}</ol></div>
-<div class="stg"><h2>진행 단계</h2><ol>{{STAGES}}</ol></div>
-</div>
-</header>
+<ul class="facts">{{FACTS}}</ul>
+<ul class="figs">{{FIGS}}</ul>
+<div class="maph"><h2>의사결정 {{NDEC}}건 중 {{NPRE}}건이 협력사 선정(2/26) 전</h2>
+<div class="lg"><span><i class="dm f"></i>2/26 전 결정</span><span><i class="dm"></i>2/26 후 결정</span><span><i class="b pre"></i>협력사 선정 전 구간</span></div></div>
+<div class="mw"><div class="mapin">{{MAP}}</div></div>
+</div></header>
 
-<div class="cols">
-<section>
-<h2 class="sec">업무 범위</h2>
-<p class="w1">개념 설계: 3개 방안 병행 설계, 동일 요구·비용 항목 기준 비교, 1/29 방안별 계속·축소·보류 판정</p>
-<ul class="dirs">{{DIRS}}</ul>
-<ol class="work">{{WORK}}</ol>
-</section>
-<section>
-<h2 class="sec">주요 난관</h2>
-<ul class="hard">{{HARD}}</ul>
-</section>
-</div>
+<nav class="toc"><div class="scroll"><a href="#goal">목표·업무 구성</a><a href="#scope">업무 범위</a><a href="#hard">주요 난관</a><a href="#decide">의사결정</a><a href="#plan">진행 계획</a></div></nav>
 
-<section class="plan">
-<h2 class="sec">진행 계획<small>2026.12~2027.9 · 일정은 추정치, 자료·결정 시점, 공급사 회신, 샘플 도착, 인증 기간에 따라 변동</small></h2>
-<div class="tlw"><div class="tlin">{{TIMELINE}}</div></div>
-<div class="pfoot">
-<div><h3 class="ch">방안별 적용 시점</h3><ul class="cond">{{COND}}</ul></div>
-<div class="lg"><span><i></i>설계·선정·제작</span><span><i class="k"></i>자동화 가동</span><span><i class="o"></i>수동 운영</span><span><i class="d"></i>조건부</span></div>
-</div>
-</section>
+<section class="band alt" id="goal"><div class="in">
+<h2>목표 구조: 사람은 보충만, 선별·인계·배송은 자동</h2>
+<ol class="goal">{{GOAL}}</ol>
+<h3 class="h3s">업무 구성: 5개 업무 병행</h3>
+<ul class="over">{{OVER}}</ul>
+<p class="call"><b>협력사 선정(2/26) 전 확정 필요:</b> 개념 판정(1/29), 단계적 적용 안(2/19), 비용 상한·가격 모델(2/24). 협력사·제품 선정의 기준과 계약 조건의 입력</p>
+</div></section>
+
+<section class="band" id="scope"><div class="in">
+<h2>업무 범위: 업무별 작업과 결정</h2>
+{{WORK}}
+</div></section>
+
+<section class="band alt" id="hard"><div class="in">
+<h2>주요 난관: 기술·일정·비용·규제 8건</h2>
+<div class="hgs">{{HARD}}</div>
+</div></section>
+
+<section class="band" id="decide"><div class="in">
+<h2>의사결정 포인트와 시점</h2>
+<div class="lg" style="margin:-8px 0 18px"><span><i class="dm f"></i>협력사 선정(2/26) 전 결정</span><span><i class="dm"></i>협력사 선정 후 결정</span></div>
+{{DECT}}
+</div></section>
+
+<section class="band alt" id="plan"><div class="in">
+<h2>진행 계획: 단계적 적용 안·비용 및 가격 모델은 2/26 전 완료</h2>
+<div class="lg" style="margin:-8px 0 14px">{{SLEG}}<span><i class="b go"></i>진행</span><span><i class="b run"></i>자동화 가동</span><span><i class="b man"></i>수동 운영</span><span><i class="b cond"></i>조건부</span><span><i class="b pre"></i>협력사 선정 전 구간</span></div>
+<div class="gw"><div class="gin">{{GANTT}}</div></div>
+<p class="note">일정은 추정치, 공급사 회신·샘플 도착·인증 기간에 따라 변동. 방안 1·3은 2/26 선정 1개만 진행. 방안 1·3 모두 불가 시 방안 2 현장 투입(8월)까지 수동 운영</p>
+</div></section>
 </main>
 </body>
 </html>

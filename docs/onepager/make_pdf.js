@@ -10,7 +10,7 @@ const { chromium } = require('playwright');
   await p.goto('file://' + path.join(dir, 'index.html'), { waitUntil: 'networkidle' });
   await p.evaluate(() => document.fonts.ready);
   await p.emulateMedia({ media: 'print', colorScheme: 'light' });
-  await p.pdf({ path: path.join(dir, 'work-plan-brief.pdf'), preferCSSPageSize: true, printBackground: true });
+  await p.pdf({ path: path.join(dir, 'work-plan-brief.pdf'), preferCSSPageSize: true, scale: 0.8, printBackground: true });
   await b.close();
   console.log(path.join(dir, 'work-plan-brief.pdf'));
 })();
