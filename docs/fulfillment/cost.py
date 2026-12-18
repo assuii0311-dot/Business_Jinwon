@@ -50,3 +50,26 @@ if __name__ == "__main__":
     print("소계", sub, "예비비", cont, "합계", total, "장비", equip)
     for o in OPEX: print(o[0], o[2:5])
     print("연간", opex)
+
+
+# ---- 대안: 박스 피커 없이 큐브형만(빈 약 2,500·로봇 7·로봇팔 포트 2 + 수동 포트 1) ----
+def totals(items, imp_names):
+    """설치비(수입 장비 합 × RATE)와 예비비를 다시 계산해 (하한, 기준, 상한) 합계를 낸다."""
+    base = [i for i in items if i[1] != "운송·통관·설치·시운전"]
+    imp_ = [sum(i[3+k] for i in base if i[1] in imp_names) for k in range(3)]
+    s = [sum(i[3+k] for i in base) + round(imp_[k]*RATE[k]) for k in range(3)]
+    return [s[k] + round(s[k]*CONT[k]) for k in range(3)]
+
+CUBE_EXTRA = ("장비", "큐브 확장", "빈 약 700·로봇 2 추가", 120, 160, 220, "추정: 기준 큐브 값의 약 30%")
+ARM2 = ("장비", "로봇팔 피킹 셀 추가", "2번째 셀", 66, 132, 198, "피스 피킹 로봇 구매 $5만~15만(추정)")
+CUBE_ONLY = [i for i in ITEMS if i[1] != "박스 피커"] + [CUBE_EXTRA, ARM2]
+cube_only = totals(CUBE_ONLY, IMPORT + ["큐브 확장", "로봇팔 피킹 셀 추가"])
+assert totals(ITEMS, IMPORT) == total
+
+# ---- 다른 대안의 참고 금액(백만 원) ----
+VLM3 = (m(3*61206, USD), m(3*96470, USD))           # PR-0023·PR-0030, 본체만
+PICK_AMR_YEAR = m(4*2190*12, USD)                    # PR-0504, 4대 대여 연간
+PICK_AMR_SETUP = m(70e3, USD)                        # PR-0505, 최소 구축비
+
+if __name__ == "__main__":
+    print("큐브 단독", cube_only, "VLM 3대", VLM3, "피킹 AMR 연", PICK_AMR_YEAR, "구축", PICK_AMR_SETUP)
