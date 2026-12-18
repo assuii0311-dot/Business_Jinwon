@@ -1,0 +1,397 @@
+<title>병원 물류 풀필먼트 샘플</title>
+<meta name="claude:search" content="80평(약 264 m²) 소규모 병원 물류 풀필먼트센터 샘플 설계. 약품·진료재료 5,000종을 입고·검수, 적치는 사람이, 불출·로봇 인계·배송은 자동으로 처리하는 창고 배치도와 공정, 품목 배분, 처리량 점검, 구축비·운영비 산정, 시스템 구성. 큐브형 자동창고, 약국용 박스 피커, 로봇팔 피킹, 컨베이어, 자율주행 배송 로봇을 쓴 평면도 형식의 자료.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&family=Noto+Sans+KR:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#04140d);--ink:light-dark(#0b0f0d,#e6f4ec);--mute:light-dark(#4d5a53,#9fb7aa);
+--em:#00a86b;--emd:light-dark(#007a4e,#38d39a);--emt:light-dark(#d4f3e5,#0d3a27);--emt2:light-dark(#a9e6cb,#145a3c);
+--pk:light-dark(#ffd6e0,#5a2635);--pki:light-dark(#9c1f45,#ffb3c6);
+--gr:light-dark(#e9ecea,#1b2a22);--gr2:light-dark(#c9cfcb,#2f4338);--line:light-dark(#0b0f0d,#cfe6da);--card:light-dark(#f6f8f7,#0a2017)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 "Schibsted Grotesk","Noto Sans KR",system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.08;font-weight:800;margin:0 0 14px;letter-spacing:-.01em}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.15;font-weight:800;margin:0 0 8px}
+h3{font-size:18px;margin:0 0 6px}
+p{margin:0 0 10px}
+.lead{font-size:18px;max-width:62ch}
+.mute{color:var(--mute)}
+.hero{background:var(--em);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + clamp(32px,5vw,60px))}
+.hero .mute{color:#e3fff3}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;margin-top:26px;border-top:3px solid #fff}
+.kpis div{padding:14px 14px 4px 0}
+.kpis b{display:block;font-size:clamp(28px,4vw,40px);line-height:1.05;font-weight:800}
+.kpis span{font-size:14px}
+.plan{background:var(--bg)}
+.scroll{overflow-x:auto}
+svg.fp{width:100%;min-width:760px;height:auto;display:block}
+svg text{font-family:"Schibsted Grotesk","Noto Sans KR",sans-serif;fill:var(--ink)}
+.leg{display:flex;flex-wrap:wrap;gap:8px 20px;margin:14px 0 0;font-size:14px}
+.leg i{display:inline-block;width:16px;height:16px;vertical-align:-3px;margin-right:6px;border:1.5px solid var(--line)}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:0;border-top:3px solid var(--ink)}
+.step{padding:16px 16px 18px 0;border-right:1px solid var(--gr2)}
+.step:last-child{border-right:0}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:2px 8px;margin-bottom:8px}
+.t-h{background:var(--pk);color:var(--pki)}.t-a{background:var(--em);color:#fff}.t-x{background:var(--gr);color:var(--ink)}
+.step ul,.box ul{margin:6px 0 0;padding-left:18px}
+.step li,.box li{margin-bottom:4px;font-size:15px}
+.num{font-size:44px;font-weight:800;line-height:1;color:var(--emd)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px 9px 0;border-bottom:1px solid var(--gr2);vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:600;border-bottom:2px solid var(--ink)}
+td.r,th.r{text-align:right}
+.bar{display:flex;height:42px;margin:14px 0 8px;border:2px solid var(--ink)}
+.bar div{display:flex;align-items:center;padding:0 10px;font-size:14px;font-weight:700;white-space:nowrap;overflow:hidden}
+.alt{background:var(--pk)}
+.alt h2,.alt h3{color:var(--pki)}
+.cmp{display:grid;gap:10px;margin-top:14px}
+.cmp .row{display:grid;grid-template-columns:9.5em 1fr;gap:12px;align-items:center;font-size:15px}
+.cmp .tr{background:light-dark(#fff,#2b0f18);height:30px;position:relative}
+.cmp .fill{height:100%;display:flex;align-items:center;padding-left:8px;font-weight:700;font-size:14px;white-space:nowrap}
+.dk{background:var(--card)}
+.arch{display:grid;gap:6px;margin-top:10px}
+.arch .lv{display:grid;grid-template-columns:8.5em 1fr;gap:10px;align-items:stretch}
+.arch .lb{font-size:13px;color:var(--mute);padding-top:10px}
+.arch .bx{display:flex;flex-wrap:wrap;gap:6px}
+.arch .bx span{color:var(--ink);border:2px solid var(--ink);padding:8px 10px;font-size:14px;font-weight:600;background:var(--bg)}
+.arch .bx span.a{background:var(--emt)}
+.arch .bx span.h{background:var(--pk)}
+.box{background:var(--card);padding:16px 18px}
+.chk td:nth-child(4){font-weight:700}
+.ok{color:var(--emd)}.warn{color:var(--pki)}
+.ck{border-top-color:var(--ink)}
+.cost{display:grid;gap:8px;margin-top:8px}
+.crow{display:grid;grid-template-columns:minmax(0,15em) 1fr 4.2em;gap:12px;align-items:center;font-size:15px}
+.crow small{display:block;color:var(--mute);font-size:13px}
+.crow b{text-align:right}
+.ctr{position:relative;height:22px;background:var(--gr)}
+.cr{position:absolute;top:4px;bottom:4px;background:var(--emt2)}
+.cb{position:absolute;top:0;bottom:0;width:4px;margin-left:-2px;background:var(--emd)}
+tr.tot td{font-weight:800;border-top:2px solid var(--ink)}
+@media(max-width:600px){.crow{grid-template-columns:1fr 4em}.crow .ctr{grid-column:1/-1;grid-row:2}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--gr2)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute);font-size:12.5px}.stack td:empty{display:none}.step{border-right:0;border-bottom:1px solid var(--gr2)}.cmp .row{grid-template-columns:1fr}.arch .lv{grid-template-columns:1fr}.arch .lb{padding-top:0}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+
+<section class="band hero"><div class="in">
+<h1>80평 병원 물류 풀필먼트센터<br>샘플 설계</h1>
+<p class="lead">약품·진료재료 5,000종 중 4,500종(90%)은 주문부터 로봇 인계·배송까지 무인 처리. 사람은 입고·검수와 적치만 담당. 자판기 대신 큐브형 자동창고와 약국용 박스 피커를 주 저장·불출 장치로 사용.</p>
+<div class="kpis">
+<div><b>264 m²</b><span>80평, 18 × 14.7 m, 유효 높이 4.0 m 가정</span></div>
+<div><b>5,000종</b><span>상급종합병원 약품·진료재료</span></div>
+<div><b>90%</b><span>무인 불출 대상 품목 비율</span></div>
+<div><b>1,200</b><span>하루 처리 라인 목표(토트 약 200개)</span></div>
+<div><b>8대</b><span>배송 로봇(롤러 탑 7, 견인 1)</span></div>
+<div><b>23.0억</b><span>구축비 기준(13.0억~36.5억, 부가세 별도)</span></div>
+</div>
+</div></section>
+
+<section class="band plan"><div class="in">
+<h2>배치도: 왼쪽은 사람, 오른쪽은 기계</h2>
+<p class="mute">입고 문(왼쪽)에서 로봇 출구(오른쪽 아래)까지 한 방향 흐름. 번호는 공정 순서. 1칸 = 1 m.</p>
+<div class="scroll">
+<svg class="fp" viewBox="-20 -20 1840 1600" role="img" aria-label="80평 풀필먼트센터 평면 배치도">
+<defs>
+<pattern id="g1" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="var(--gr2)" stroke-width="1.5"/></pattern>
+<pattern id="cube" width="44" height="40" patternUnits="userSpaceOnUse"><rect width="44" height="40" fill="var(--emt)"/><path d="M44 0H0V40" fill="none" stroke="var(--emt2)" stroke-width="3"/></pattern>
+<marker id="ar" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--pki)"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--emd)"/></marker>
+</defs>
+<rect x="0" y="0" width="1800" height="1470" fill="url(#g1)"/>
+
+<!-- 입고·검수 -->
+<rect x="0" y="0" width="500" height="520" fill="var(--pk)"/>
+<text x="24" y="52" font-size="40" font-weight="800">입고·검수</text>
+<text x="24" y="92" font-size="30" class="m">약 26 m² · 2명(주간)</text>
+<rect x="60" y="140" width="190" height="150" fill="none" stroke="var(--line)" stroke-width="3" stroke-dasharray="14 8"/>
+<text x="76" y="225" font-size="30">하차·대기</text>
+<rect x="290" y="140" width="180" height="80" fill="var(--bg)" stroke="var(--line)" stroke-width="3"/>
+<text x="304" y="192" font-size="28">검수대 1</text>
+<rect x="290" y="240" width="180" height="80" fill="var(--bg)" stroke="var(--line)" stroke-width="3"/>
+<text x="304" y="292" font-size="28">검수대 2</text>
+<rect x="60" y="340" width="410" height="80" fill="var(--bg)" stroke="var(--line)" stroke-width="3"/>
+<text x="76" y="392" font-size="28">소분·라벨 작업대</text>
+<rect x="60" y="440" width="200" height="60" fill="var(--gr)" stroke="var(--line)" stroke-width="2"/>
+<text x="72" y="481" font-size="26">불량 격리</text>
+<rect x="290" y="440" width="180" height="60" fill="var(--gr)" stroke="var(--line)" stroke-width="2"/>
+<text x="300" y="481" font-size="26">관제·서버</text>
+
+<!-- 냉장·마약 -->
+<rect x="0" y="540" width="500" height="180" fill="var(--gr)"/>
+<rect x="40" y="580" width="110" height="110" fill="var(--bg)" stroke="var(--line)" stroke-width="3"/>
+<rect x="170" y="580" width="110" height="110" fill="var(--bg)" stroke="var(--line)" stroke-width="3"/>
+<text x="56" y="645" font-size="26">냉장</text><text x="186" y="645" font-size="26">냉장</text>
+<rect x="310" y="595" width="80" height="80" fill="var(--ink)"/>
+<text x="404" y="632" font-size="26">마약</text><text x="404" y="664" font-size="26">금고</text>
+
+<!-- 대용량 랙 -->
+<rect x="0" y="740" width="500" height="730" fill="var(--gr)"/>
+<text x="24" y="790" font-size="36" font-weight="800">대용량 랙</text>
+<text x="24" y="828" font-size="28">수액·대형 박스 350종</text>
+<g fill="var(--gr2)" stroke="var(--line)" stroke-width="2.5">
+<rect x="30" y="860" width="440" height="90"/><rect x="30" y="1080" width="440" height="90"/>
+</g>
+<text x="44" y="917" font-size="26">경량 랙 (케이스)</text>
+<text x="44" y="1137" font-size="26">유동 랙 (선입선출)</text>
+<g fill="var(--bg)" stroke="var(--line)" stroke-width="2.5">
+<rect x="40" y="1280" width="120" height="150"/><rect x="190" y="1280" width="120" height="150"/><rect x="340" y="1280" width="120" height="150"/>
+</g>
+<text x="44" y="1262" font-size="26">교체 카트(정수 보충)</text>
+
+<!-- 통로 -->
+<rect x="500" y="0" width="150" height="1470" fill="none"/>
+<text transform="translate(590 900) rotate(-90)" font-size="28" class="m">주 통로 1.5 m</text>
+
+<!-- 박스 피커 -->
+<rect x="700" y="30" width="850" height="160" fill="var(--em)"/>
+<text x="730" y="102" font-size="36" font-weight="800" style="fill:#fff">박스 피커</text>
+<text x="730" y="148" font-size="28" style="fill:#fff">박스 의약품 1,500종 · 약 8천 상자</text>
+<rect x="650" y="50" width="50" height="120" fill="var(--pk)" stroke="var(--line)" stroke-width="2.5"/>
+<text x="1275" y="110" font-size="26" style="fill:#fff">집게 로봇 자동 입출고</text>
+
+<!-- 큐브 -->
+<rect x="700" y="340" width="880" height="800" fill="url(#cube)" stroke="var(--emd)" stroke-width="6"/>
+<rect x="740" y="380" width="520" height="150" fill="var(--bg)" opacity=".92"/>
+<text x="760" y="440" font-size="40" font-weight="800">큐브형 자동창고</text>
+<text x="760" y="488" font-size="28">빈 약 1,800개 · 9단 적층 · 3,000종</text>
+<g fill="var(--em)" stroke="var(--line)" stroke-width="2">
+<rect x="880" y="640" width="88" height="80"/><rect x="1144" y="760" width="88" height="80"/><rect x="1364" y="560" width="88" height="80"/><rect x="1012" y="960" width="88" height="80"/><rect x="1320" y="960" width="88" height="80"/>
+</g>
+<text x="760" y="1110" font-size="26">상부 로봇 5대(초록 사각형)가 빈을 꺼내 포트로 전달</text>
+<rect x="650" y="420" width="50" height="160" fill="var(--pk)" stroke="var(--line)" stroke-width="2.5"/>
+<text transform="translate(680 820) rotate(-90)" font-size="26">수동 포트(적치·예외)</text>
+
+<!-- 로봇팔 셀 -->
+<rect x="1580" y="460" width="130" height="320" fill="var(--emt2)" stroke="var(--line)" stroke-width="2.5"/>
+<circle cx="1645" cy="620" r="34" fill="var(--em)" stroke="var(--line)" stroke-width="3"/>
+<path d="M1645 620 L1690 570 L1712 600" fill="none" stroke="var(--line)" stroke-width="10" stroke-linecap="round"/>
+<text x="1592" y="500" font-size="26">로봇팔</text>
+<text x="1592" y="760" font-size="26">피킹 셀</text>
+
+<!-- 토트 투입 -->
+<rect x="1580" y="30" width="200" height="160" fill="var(--gr)" stroke="var(--line)" stroke-width="2.5"/>
+<text x="1594" y="90" font-size="26">빈 토트 투입</text>
+<text x="1594" y="126" font-size="26">·라벨 부착</text>
+
+<!-- 컨베이어 -->
+<g fill="none" stroke="var(--ink)" stroke-width="2">
+<rect x="1720" y="190" width="60" height="1040" fill="var(--gr2)"/>
+<rect x="1360" y="1170" width="420" height="60" fill="var(--gr2)"/>
+</g>
+<path d="M1750 220V1140M1730 1200H1400" stroke="var(--emd)" stroke-width="8" fill="none" marker-end="url(#ag)" stroke-dasharray="1 0"/>
+<text transform="translate(1764 470) rotate(-90)" font-size="24">주문 토트 컨베이어</text>
+<rect x="1620" y="860" width="180" height="80" fill="var(--bg)" stroke="var(--line)" stroke-width="2.5"/>
+<text x="1634" y="910" font-size="24">무게·영상 검수</text>
+<rect x="1620" y="1000" width="180" height="70" fill="var(--bg)" stroke="var(--line)" stroke-width="2.5"/>
+<text x="1634" y="1045" font-size="24">봉인·출고 등록</text>
+
+<!-- 인계 도크 -->
+<rect x="1360" y="1240" width="420" height="140" fill="var(--emt)"/>
+<g fill="var(--em)" stroke="var(--line)" stroke-width="3">
+<rect x="1410" y="1250" width="110" height="80" rx="10"/><rect x="1590" y="1250" width="110" height="80" rx="10"/>
+</g>
+<text x="1560" y="1372" font-size="26" font-weight="700">인계 도크 2</text>
+
+<!-- 충전·대기 -->
+<rect x="650" y="1180" width="250" height="280" fill="var(--gr)"/>
+<text x="664" y="1230" font-size="26">빈 토트</text><text x="664" y="1264" font-size="26">세척·보관</text>
+<g fill="var(--emt2)" stroke="var(--line)" stroke-width="2">
+<rect x="930" y="1380" width="70" height="70" rx="8"/><rect x="1020" y="1380" width="70" height="70" rx="8"/><rect x="1110" y="1380" width="70" height="70" rx="8"/><rect x="1200" y="1380" width="70" height="70" rx="8"/>
+<rect x="930" y="1290" width="70" height="70" rx="8"/><rect x="1020" y="1290" width="70" height="70" rx="8"/><rect x="1110" y="1290" width="70" height="70" rx="8"/><rect x="1200" y="1290" width="70" height="70" rx="8"/>
+</g>
+<text x="930" y="1260" font-size="26">로봇 충전·대기 8면</text>
+
+<!-- 벽·문 -->
+<rect x="0" y="0" width="1800" height="1470" fill="none" stroke="var(--ink)" stroke-width="14"/>
+<rect x="-10" y="150" width="20" height="240" fill="var(--pki)"/>
+<rect x="1790" y="1390" width="20" height="70" fill="var(--emd)"/>
+<rect x="1500" y="1460" width="290" height="20" fill="var(--emd)"/>
+<text x="24" y="128" font-size="26" font-weight="700" style="fill:var(--pki)">← 입고 문</text>
+<text x="1500" y="1520" font-size="28" font-weight="700" style="fill:var(--emd)">로봇 출구(자동문) → 승강기</text>
+
+<!-- 흐름 -->
+<g stroke="var(--pki)" stroke-width="7" fill="none" marker-end="url(#ar)">
+<path d="M20 270H70"/>
+<path d="M260 380C560 380 560 120 640 110"/>
+<path d="M470 380C600 420 600 500 640 500"/>
+<path d="M250 500C250 640 250 700 250 850"/>
+<path d="M200 430C200 520 200 540 200 570"/>
+</g>
+<g stroke="var(--emd)" stroke-width="7" fill="none" marker-end="url(#ag)">
+<path d="M1550 160C1650 160 1680 200 1710 220"/>
+<path d="M1580 620H1700"/>
+<path d="M1465 1340C1465 1420 1600 1430 1700 1440"/>
+</g>
+<g font-size="30" font-weight="800">
+<circle cx="40" cy="232" r="24" fill="var(--pki)"/><text x="31" y="243" style="fill:var(--bg)">1</text>
+<circle cx="560" cy="250" r="24" fill="var(--pki)"/><text x="551" y="261" style="fill:var(--bg)">2</text>
+<circle cx="1640" cy="410" r="24" fill="var(--emd)"/><text x="1631" y="421" style="fill:var(--bg)">3</text>
+<circle cx="1340" cy="1300" r="24" fill="var(--emd)"/><text x="1331" y="1311" style="fill:var(--bg)">4</text>
+<circle cx="1480" cy="1420" r="24" fill="var(--emd)"/><text x="1471" y="1431" style="fill:var(--bg)">5</text>
+</g>
+</svg>
+</div>
+<div class="leg">
+<span><i style="background:var(--pk)"></i>사람 작업 구역</span>
+<span><i style="background:var(--em)"></i>자동 저장·불출 장치</span>
+<span><i style="background:var(--emt)"></i>자동 이송·인계</span>
+<span><i style="background:var(--gr)"></i>예외 품목·보조 구역</span>
+</div>
+</div></section>
+
+<section class="band" style="background:var(--card)"><div class="in">
+<h2>공정 다섯 단계: 사람 손은 두 단계까지</h2>
+<p class="mute">요청 과업 4개 중 불출을 '불출'과 '로봇 인계'로 나눠 표시.</p>
+<div class="steps">
+<div class="step"><span class="tag t-h">1 입고·검수 · 유인</span><h3>하차부터 등록까지</h3><ul>
+<li>거래명세서와 수량 대조</li><li>바코드·UDI 스캔, 로트·유효기간 등록</li><li>불량·오배송 격리</li><li>로봇이 집기 어려운 품목은 출고 단위로 소분·봉투 포장 후 라벨</li></ul></div>
+<div class="step"><span class="tag t-h">2 적치 · 유인</span><h3>구역은 시스템이 지정</h3><ul>
+<li>박스 의약품: 박스 피커 투입구에 넣으면 자동 저장</li><li>소형 품목: 큐브 수동 포트에 올라온 빈 칸에 넣고 스캔</li><li>수액·대형: 대용량 랙</li><li>냉장·마약: 전용 냉장고·이중 잠금 금고</li></ul></div>
+<div class="step"><span class="tag t-a">3 불출 · 자동</span><h3>주문이 토트로</h3><ul>
+<li>주문 수신 → 토트 생성·라벨</li><li>박스 피커가 상자 배출 → 토트 투입</li><li>큐브가 빈을 포트로 → 로봇팔이 낱개 피킹·스캔 검증</li><li>무게·영상 검수 → 봉인</li></ul></div>
+<div class="step"><span class="tag t-a">4 로봇 인계 · 자동</span><h3>컨베이어 끝에서 로봇으로</h3><ul>
+<li>로봇이 도크에 정밀 도킹</li><li>도크·로봇 롤러 동시 구동으로 토트 2개 이송</li><li>도착 확인 센서로 인계 완료 기록</li></ul></div>
+<div class="step"><span class="tag t-a">5 배송 · 자동</span><h3>부서 앞까지</h3><ul>
+<li>로봇 관제가 경로·순서 배정</li><li>자동문·승강기 연동</li><li>사원증 인증 후 수령, 빈 토트 회수</li><li>대용량은 정해진 회차에 교체 카트 견인</li></ul></div>
+</div>
+</div></section>
+
+<section class="band"><div class="in">
+<div>
+<h2>5,000종 배분: 형태별로 장치를 나눔</h2>
+<p class="mute">품목 비율은 가정. 실제 품목 마스터(규격·월 출고량)로 다시 배분 필요.</p>
+<div class="bar">
+<div style="width:30%;background:var(--em);color:#fff">박스 1,500</div>
+<div style="width:60%;background:var(--emt2)">큐브 3,000</div>
+<div style="width:7%;background:var(--gr2)"></div>
+<div style="width:3%;background:var(--ink)"></div>
+</div>
+<p class="mute" style="font-size:14px">초록 = 무인 불출 4,500종(90%) · 회색 = 대용량 350종(카트 교체) · 검정 = 냉장·마약 150종(유인)</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>구역</th><th>대상 품목</th><th class="r">종</th><th>장치</th><th>불출</th></tr></thead>
+<tbody>
+<tr><td>박스 피커</td><td>경구제·주사제·외용제 등 박스 포장 의약품</td><td class="r">1,500</td><td>약국용 박스 피커(집게 로봇이 상자를 무작위 위치에 저장·배출)</td><td class="ok">자동</td></tr>
+<tr><td>큐브형 자동창고</td><td>소형 진료재료(주사기·카테터·드레싱 등), 낱개·소분 의약품</td><td class="r">3,000</td><td>빈 적층식 자동창고 + 로봇팔 피킹 포트 1 + 수동 포트 1</td><td class="ok">자동</td></tr>
+<tr><td>대용량 랙</td><td>수액, 대형 거즈·기저귀 박스, 대용량 소모품</td><td class="r">350</td><td>경량·유동 랙, 교체 카트 + 견인 로봇</td><td class="warn">반자동</td></tr>
+<tr><td>냉장</td><td>백신·인슐린·생물학적 제제</td><td class="r">120</td><td>의약품 냉장고(온도 기록)</td><td class="warn">유인</td></tr>
+<tr><td>마약·향정</td><td>법정 관리 품목</td><td class="r">30</td><td>이중 잠금 금고</td><td class="warn">유인</td></tr>
+</tbody></table></div>
+</div>
+<div class="box split" style="margin-top:24px"><div>
+<h3>무인 불출이 가능한 이유</h3>
+<ul>
+<li>박스 의약품은 박스 피커가 집게로 상자를 집어 배출: 사람 없이 저장·출고</li>
+<li>소형 품목은 큐브가 빈을 포트로 가져오고 로봇팔이 낱개를 집음</li>
+<li>로봇팔이 집기 어려운 포장(투명 파우치, 긴 카테터, 연질 포장)은 입고 때 사람이 출고 단위 봉투로 소분: 유인 허용 단계에서 형태를 표준화</li>
+<li>로봇팔 실패분만 수동 포트로 넘김: 예외 처리 동선 1곳</li>
+</ul>
+</div><div><h3>무인에서 뺀 것과 이유</h3>
+<ul>
+<li>수액·대형 박스: 빈에 들어가지 않고 무거움 → 부서별 정수 교체 카트를 사람이 채우고 로봇이 견인</li>
+<li>냉장: 온도 이탈 시간 관리, 박스 피커 냉장형은 별도 검토</li>
+<li>마약·향정: 이중 잠금·대면 인수 규정</li>
+</ul>
+</div></div>
+</div></section>
+
+<section class="band alt"><div class="in split">
+<div>
+<h2>자판기형이 맞지 않는 이유</h2>
+<p>5,000종을 담으려면 장치 수가 수십~백여 대로 늘어남. 칸 하나에 품목 하나라 저장 밀도도 낮음.</p>
+<div class="cmp" id="cmp"></div>
+<p style="font-size:14px;margin-top:12px">장치당 품목 수: 나선형 자판기 약 70종, 락커형 최대 36칸(기술 카드 TE-E05·E06). 큐브·박스 피커 면적은 이 배치도 기준.</p>
+</div>
+<div>
+<h3>자판기형의 다른 한계</h3>
+<ul>
+<li>나선형은 떨어뜨려 배출: 앰플·바이알·유리 포장에 부적합</li>
+<li>장치마다 별도 연동·고장 지점: 70대면 관리 부담이 운영 이점을 넘음</li>
+<li>품목 추가·규격 변경 때마다 나선·칸 교체</li>
+<li>의원 규모(수십~수백 종)에서는 유효: 기존 의원 사업의 출고 장치 방향과 구분</li>
+</ul>
+<h3 style="margin-top:16px">대신 고른 장치의 공통점</h3>
+<ul>
+<li>칸 크기가 품목에 맞춰 바뀜(빈 칸막이, 상자 무작위 저장)</li>
+<li>장치 1대가 수천 종 담당</li>
+<li>배출 지점이 1~2곳이라 컨베이어 하나로 합류 가능</li>
+</ul>
+</div>
+</div></section>
+
+<section class="band"><div class="in">
+<h2>처리량 점검: 피크 시간에 로봇팔과 배송 로봇이 가장 빠듯</h2>
+<p class="mute">수요 가정: 20개 부서, 하루 1,200 라인·토트 200개(토트당 6라인), 피크 시간 15%. 장치 능력은 기술 카드의 공급사·사례 수치이므로 시뮬레이션·시험으로 확인 필요.</p>
+<div class="scroll"><table class="stack chk">
+<thead><tr><th>지점</th><th>피크 수요</th><th>능력(근거)</th><th>판단</th></tr></thead>
+<tbody>
+<tr><td>박스 피커</td><td>시간당 63 라인(35%)</td><td>출고 1회 8~12초 → 시간당 300회 이상(TE-E09 사례)</td><td class="ok">여유</td></tr>
+<tr><td>큐브 빈 반출</td><td>시간당 약 100빈(55%) + 적치</td><td>로봇 5대, 소형 구성 사례 로봇 3대·포트 2(TE-D07)</td><td class="ok">적정</td></tr>
+<tr><td>로봇팔 피킹</td><td>시간당 약 200개(라인당 2개)</td><td>실제 운영 시간당 수백 개, 공급사 주장 최대 1,000개 이상(TE-F11)</td><td class="warn">빠듯: 실패율에 좌우</td></tr>
+<tr><td>컨베이어·검수</td><td>시간당 토트 30개</td><td>일반 롤러 컨베이어 능력 대비 낮음</td><td class="ok">여유</td></tr>
+<tr><td>배송 로봇</td><td>시간당 15회(토트 2개/회)</td><td>왕복 25분(승강기 포함 가정) → 6.3대 필요, 롤러 탑 7대</td><td class="warn">빠듯: 승강기 대기에 좌우</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="band" id="cost" style="background:var(--card)"><div class="in">
+<h2>구축비: 기준 23.0억, 범위 13.0억~36.5억</h2>
+<p class="mute">부가세 별도. 해외 가격은 2026-12-03 환율(달러 1,319.6원, 유로 1,428.61원). 근거는 기존 조사 가격 비교표의 공개 게시가·사례가이고 '추정'은 이 안에서 처음 잡은 값이라 견적으로 바꿔야 함.</p>
+<div class="kpis ck">
+<div><b>23.0억</b><span>구축비 기준(예비비 포함)</span></div>
+<div><b>15.2억</b><span>그중 장비(66%)</span></div>
+<div><b>2.2억</b><span>연간 운영비 기준(1.1억~4.2억)</span></div>
+<div><b>약 51만 원</b><span>무인 품목 1종당 구축비(기준 ÷ 4,500종)</span></div>
+</div>
+<h3 style="margin-top:26px">항목별 기준값과 범위(표 단위 백만 원)</h3>
+<p class="mute" style="font-size:14px">막대 = 하한~상한, 세로선 = 기준값.</p>
+<div class="cost"><div class="crow"><span>큐브형 자동창고<small>빈 1,800·로봇 5·포트 2</small></span><div class="ctr"><div class="cr" style="left:41.7%;width:58.3%"></div><div class="cb" style="left:66.7%"></div></div><b>5.3억</b></div><div class="crow"><span>로봇팔 피킹 셀<small>1셀(비전·그리퍼 포함)</small></span><div class="ctr"><div class="cr" style="left:8.3%;width:16.7%"></div><div class="cb" style="left:16.7%"></div></div><b>1.3억</b></div><div class="crow"><span>박스 피커<small>1,500종·약 8천 상자</small></span><div class="ctr"><div class="cr" style="left:21.6%;width:41.7%"></div><div class="cb" style="left:41.7%"></div></div><b>3.3억</b></div><div class="crow"><span>컨베이어·검수·봉인·인계 도크<small>약 16 m, 무게·영상 검수, 도크 2</small></span><div class="ctr"><div class="cr" style="left:10.1%;width:21.5%"></div><div class="cb" style="left:18.9%"></div></div><b>1.5억</b></div><div class="crow"><span>배송 로봇<small>롤러 탑 7 + 견인 1</small></span><div class="ctr"><div class="cr" style="left:24.0%;width:26.5%"></div><div class="cb" style="left:35.4%"></div></div><b>2.8억</b></div><div class="crow"><span>충전기·관제 서버<small>충전 8면</small></span><div class="ctr"><div class="cr" style="left:1.9%;width:3.2%"></div><div class="cb" style="left:3.2%"></div></div><b>0.2억</b></div><div class="crow"><span>랙·카트·작업대·냉장·금고·토트<small>랙 2열, 교체 카트 3, 냉장 2, 금고 1, 토트 300</small></span><div class="ctr"><div class="cr" style="left:5.7%;width:9.5%"></div><div class="cb" style="left:9.5%"></div></div><b>0.8억</b></div><div class="crow"><span>WMS·WES 구축<small>재고·로트, 장치 작업 배분, 병원 시스템 연동</small></span><div class="ctr"><div class="cr" style="left:12.6%;width:25.3%"></div><div class="cb" style="left:22.7%"></div></div><b>1.8억</b></div><div class="crow"><span>승강기·자동문 연동<small>승강기 2, 자동문 4</small></span><div class="ctr"><div class="cr" style="left:3.8%;width:11.4%"></div><div class="cb" style="left:7.6%"></div></div><b>0.6억</b></div><div class="crow"><span>운송·통관·설치·시운전<small>수입 장비 대상</small></span><div class="ctr"><div class="cr" style="left:7.2%;width:30.4%"></div><div class="cb" style="left:18.7%"></div></div><b>1.5억</b></div><div class="crow"><span>공간 공사<small>바닥 보강, 전기·네트워크, 자동문</small></span><div class="ctr"><div class="cr" style="left:5.1%;width:13.9%"></div><div class="cb" style="left:10.1%"></div></div><b>0.8억</b></div><div class="crow"><span>설계·사업관리·통합 시험<small>총괄 측</small></span><div class="ctr"><div class="cr" style="left:7.6%;width:11.4%"></div><div class="cb" style="left:12.6%"></div></div><b>1.0억</b></div></div>
+<div class="scroll" style="margin-top:22px"><table class="stack">
+<thead><tr><th>묶음</th><th>항목</th><th class="r">하한</th><th class="r">기준</th><th class="r">상한</th><th>근거</th></tr></thead>
+<tbody><tr><td>장비</td><td>큐브형 자동창고</td><td class="r">330</td><td class="r"><b>528</b></td><td class="r">792</td><td>소형 시스템 P100 $15.3만·P600 $48.0만(PR-1238·1239), 소형 GTP $25만(PR-1169)</td></tr><tr><td>장비</td><td>로봇팔 피킹 셀</td><td class="r">66</td><td class="r"><b>132</b></td><td class="r">198</td><td>피스 피킹 로봇 구매 $5만~15만(가격 범위, 추정)</td></tr><tr><td>장비</td><td>박스 피커</td><td class="r">171</td><td class="r"><b>330</b></td><td class="r">501</td><td>약국 설치 €12만(PR-0343), 대형 기종 $38만(PR-0362)</td></tr><tr><td>장비</td><td>컨베이어·검수·봉인·인계 도크</td><td class="r">80</td><td class="r"><b>150</b></td><td class="r">250</td><td>소형 컨베이어 설치 포함 $2.5만~3.5만/구간(가격 범위), 검수·봉인은 추정</td></tr><tr><td>장비</td><td>배송 로봇</td><td class="r">190</td><td class="r"><b>280</b></td><td class="r">400</td><td>중국산 롤러 탑 $1.8만~3만(PR-0451), 국내 병원 공급 5,000만/대(PR-0299)</td></tr><tr><td>장비</td><td>충전기·관제 서버</td><td class="r">15</td><td class="r"><b>25</b></td><td class="r">40</td><td>충전 스테이션 $1,500~2,500(PR-0011)</td></tr><tr><td>장비</td><td>랙·카트·작업대·냉장·금고·토트</td><td class="r">45</td><td class="r"><b>75</b></td><td class="r">120</td><td>의약품 냉장고 150만~1,034만/대(가격 범위), 나머지 추정</td></tr><tr><td>연동·SW</td><td>WMS·WES 구축</td><td class="r">100</td><td class="r"><b>180</b></td><td class="r">300</td><td>추정: 연동 대상 장치 5종 + 병원 시스템</td></tr><tr><td>연동·SW</td><td>승강기·자동문 연동</td><td class="r">30</td><td class="r"><b>60</b></td><td class="r">120</td><td>추정: 제조사 연동 모듈 단가 미확보</td></tr><tr><td>설치·공사</td><td>운송·통관·설치·시운전</td><td class="r">57</td><td class="r"><b>148</b></td><td class="r">298</td><td>수입 장비(큐브·로봇팔·박스 피커) 합의 10·15·20%</td></tr><tr><td>설치·공사</td><td>공간 공사</td><td class="r">40</td><td class="r"><b>80</b></td><td class="r">150</td><td>추정: 바닥 보강 여부가 좌우</td></tr><tr><td>설치·공사</td><td>설계·사업관리·통합 시험</td><td class="r">60</td><td class="r"><b>100</b></td><td class="r">150</td><td>추정</td></tr><tr><td></td><td>소계</td><td class="r">1,184</td><td class="r"><b>2,088</b></td><td class="r">3,319</td><td></td></tr><tr><td></td><td>예비비 10%</td><td class="r">118</td><td class="r"><b>209</b></td><td class="r">332</td><td>견적 전 단계</td></tr><tr class="tot"><td></td><td>합계</td><td class="r">1,302</td><td class="r"><b>2,297</b></td><td class="r">3,651</td><td></td></tr></tbody></table></div>
+<div class="split" style="margin-top:28px">
+<div><h3>연간 운영비(백만 원)</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>항목</th><th>구성</th><th class="r">하한</th><th class="r">기준</th><th class="r">상한</th><th>근거</th></tr></thead><tbody><tr><td>장비 유지보수</td><td>장비 합계의 8~12%</td><td class="r">72</td><td class="r"><b>152</b></td><td class="r">276</td><td>AMR 케어 플랜 8~12% 추정(가격 범위)</td></tr><tr><td>로봇 관제·WMS 구독</td><td>로봇 8대 + WMS</td><td class="r">31</td><td class="r"><b>46</b></td><td class="r">113</td><td>관제 $200~800/대/월(PR-0433), $3,500/대/년, WMS 50만~100만/월</td></tr><tr><td>소모품·예비 부품</td><td>토트·배터리·그리퍼 패드</td><td class="r">10</td><td class="r"><b>20</b></td><td class="r">35</td><td>추정</td></tr><tr class="tot"><td>합계</td><td></td><td class="r">113</td><td class="r"><b>218</b></td><td class="r">424</td><td></td></tr></tbody></table></div>
+<p class="mute" style="font-size:14px">입고·검수 인력 2명 인건비는 제외.</p></div>
+<div class="box"><h3>비용을 줄이는 선택지</h3><ul>
+<li><b>배송 로봇 중국산 + 국내 인증</b>: 게시가 하단이면 기준 2.8억 → 약 1.9억. 인증·사후 지원 부담 증가, 게시가 상단($3만)이면 차이 거의 없음</li>
+<li><b>로봇팔 대신 포트 유인 피킹</b>: 장비 약 1.3억 감소(설치비 포함 약 1.5억). 피크 시간 피킹 인력 1명 필요, 무인 목표에서 후퇴</li>
+<li><b>박스 피커 빼고 박스 의약품도 큐브에 보관</b>: 약 3.3억 감소, 큐브 빈 약 600개 추가 필요(유효 높이 4 m면 면적 부족 가능)</li>
+<li><b>큐브 구독형</b>: 월 약 $5,000(3년 계약, PR-1240) 형태로 초기 구매비를 운영비로 전환</li>
+<li><b>공간 공사</b>: 바닥 보강이 필요 없으면 하한 쪽</li>
+</ul></div>
+</div>
+</div></section>
+<section class="band dk"><div class="in split">
+<div>
+<h2>시스템 구성</h2>
+<p class="mute">주문은 병원 운영 시스템에서, 장치 작업 배분은 창고 실행 계층에서.</p>
+<div class="arch">
+<div class="lv"><div class="lb">병원</div><div class="bx"><span class="h">병원 운영 시스템(EMR·ERP) 청구</span></div></div>
+<div class="lv"><div class="lb">재고</div><div class="bx"><span>WMS: 재고·로트·유효기간·위치</span></div></div>
+<div class="lv"><div class="lb">실행</div><div class="bx"><span>WES: 토트 생성·장치별 작업 배분·합류 순서</span></div></div>
+<div class="lv"><div class="lb">장치</div><div class="bx"><span class="a">박스 피커</span><span class="a">큐브 제어</span><span class="a">로봇팔 셀</span><span class="a">컨베이어·검수</span></div></div>
+<div class="lv"><div class="lb">배송</div><div class="bx"><span class="a">로봇 관제</span><span class="a">승강기·자동문</span><span class="a">부서 수령 인증</span></div></div>
+</div>
+</div>
+<div>
+<h2>확인할 가정과 위험</h2>
+<table><tbody>
+<tr><td>유효 높이 4.0 m</td><td>3.0 m면 큐브 6단, 빈 약 1,200개로 감소 → 큐브 품목 일부를 박스 피커·랙으로 이동</td></tr>
+<tr><td>바닥 하중</td><td>큐브·박스 피커 집중 하중, 구조 검토 필요</td></tr>
+<tr><td>로봇팔 피킹 성공률</td><td>품목별 시험으로 '로봇 피킹 가능' 판정, 불가 품목은 소분 포장 또는 수동 포트</td></tr>
+<tr><td>품목 비율</td><td>박스·소형·대형 비율이 바뀌면 장치 규모 재산정</td></tr>
+<tr><td>승강기 연동</td><td>왕복 시간과 로봇 대수의 최대 변수</td></tr>
+<tr><td>규정</td><td>냉장 온도 기록, 마약류 이중 잠금·대면 인수 유지</td></tr>
+</tbody></table>
+</div>
+</div></section>
+
+<script>{
+const d=[["나선형 자판기",72,"약 72대"],["락커형 캐비닛",139,"약 139대"],["큐브 + 박스 피커",2,"2대(약 84 m²)"]];
+const max=139;
+document.getElementById('cmp').innerHTML=d.map(([n,v,l],i)=>`<div class="row"><span>${n}</span><div class="tr"><div class="fill" style="width:${Math.max(v/max*100,22)}%;background:${i==2?'var(--em)':'var(--pki)'};color:#fff">${l}</div></div></div>`).join('');
+}</script>
