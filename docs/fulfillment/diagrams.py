@@ -134,9 +134,24 @@ SEC=f'''<section class="band" id="work" style="background:var(--card)"><div clas
 <p class="mute">장치 단면 개념도. 크기 비율은 맞추지 않음. 번호는 작업 순서, 분홍 상자는 품목, 초록 상자는 빈·토트.</p>
 <svg width="0" height="0" style="position:absolute"><defs><marker id="dga" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--emd)"/></marker></defs></svg>
 <div class="dgrid">{cards}</div>
+<h3 style="margin-top:34px;font-size:22px">토트 운반 로봇을 배송과 잇는 형태</h3>
+<p class="mute">토트 운반 로봇이 배송 로봇에 넘기거나 직접 배달할 수 있는지에 대한 판단.</p>
+<div class="hgrid">
+<div class="hc"><span class="tag t-a">가능</span><h4>고정 인계대를 거쳐 넘김</h4><p>토트 운반 로봇 → 롤러 인계대 → 배송 로봇. 토트를 작업대·컨베이어 입구에 내려놓는 것이 원래 기능이고 여러 개를 한 번에 내리는 하역대도 기성품(TE-O07). 뒤쪽은 로봇 인계 도크와 같은 방식.</p></div>
+<div class="hc"><span class="tag t-x">개발 필요</span><h4>로봇끼리 직접 넘김</h4><p>도킹한 배송 로봇 위에 토트 운반 로봇이 토트를 올리는 방식. 조사에서 사례 미확인. 두 로봇의 ±10 mm 정렬, 높이 맞춤, 신호 교환을 따로 개발해야 함 → 고정 인계대 1곳이 싸고 확실.</p></div>
+<div class="hc"><span class="tag t-h">어려움</span><h4>토트 운반 로봇이 직접 배달</h4><p>창고 전용 장비: 바닥 QR 등 정해진 길로 주행, 랙 높이까지 닿는 승강 기구, 0.85 m 랙 통로용 차체(TE-P06). 승강기·자동문 연동, 사람 사이 주행 안전, 잠금 칸·수령 인증이 없음. 로봇팔 탑재 이동 로봇도 같은 이유.</p></div>
+</div>
+<div class="box" style="margin-top:16px"><h3>전제: 토트 하나가 주문 하나일 때만 의미가 있음</h3><ul>
+<li>토트 운반 로봇이 나르는 것은 보관용 토트라서 낱개를 주문 토트에 옮겨 담는 피킹 단계가 여전히 중간에 필요 → 배송 로봇에 바로 넘겨도 공정이 줄지 않음</li>
+<li>쓰임이 생기는 경우: 부서별 정수 보충 키트처럼 키트 단위로 미리 구성한 토트(구성은 입고 단계에서 유인 가능). 이때 토트 운반 로봇은 완성된 주문 토트의 대기 창고</li>
+<li>효과: 밤사이 피킹해 둔 토트를 배송 회차에 맞춰 인계대로 꺼냄 → 피크 시간 배송 로봇 부담 완화</li>
+<li>80평에서는 랙 공간이 추가로 필요해 지금 물량(하루 토트 약 200개)이면 컨베이어 대기 구간이 더 단순</li>
+</ul></div>
 </div></section>
 '''
 CSS='''.dgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:22px;margin-top:18px}
+.hgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px;margin-top:12px}
+.hc{background:var(--bg);padding:16px 18px;border-top:3px solid var(--ink)}.hc h4{margin:2px 0 6px;font-size:17px}.hc p{font-size:15px;margin:0}.hc .tag{margin:0 0 6px}
 .dcard{margin:0;background:var(--bg);padding:18px;border-top:3px solid var(--ink)}
 .dcard h3{margin:0 0 2px}.dcard figcaption{font-size:14px}.dcard .tag{margin:6px 0 0}
 .dcard ol{margin:8px 0 0;padding-left:22px;font-size:15px}.dcard li{margin-bottom:3px}
