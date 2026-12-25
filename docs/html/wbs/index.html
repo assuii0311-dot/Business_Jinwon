@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>배송 자동화 WBS</title>
+<meta name="claude:search" content="의원 물품 배송 자동화의 작업 분해 구조(WBS) 한 장. 업무 6개(개념 설계, 협력사 선정, 제작·개발, 단계적 적용, 비용·가격 모델, 추진 관리) 아래 작업 패키지를 나무 구조로 배치하고, 3/12까지 확정 수행할 패키지와 관문 통과 시에만 수행할 패키지를 실선·점선으로 구분, 관문 날짜 표시. 얼음색 바탕, 잉크색 상자, A4 가로 한 장.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#dff1f7,#06222e);--paper:light-dark(#fff,#0b2d3b);--ink:light-dark(#06222e,#dff1f7);--ink2:light-dark(#3b5866,#a6c3cd);
+--line:light-dark(#b4d2dc,#24505f);--line2:light-dark(#d5e7ed,#173c4a);
+--pink:light-dark(#ff2e7e,#ff5c97);--pinkt:light-dark(#c4124f,#ff7aa9);
+--c1:light-dark(#257de0,#338ced);--c2:light-dark(#f47230,#e76624);--c3:light-dark(#00b894,#00a888);
+--hd:"Space Grotesk","Noto Sans KR",sans-serif;--tx:Inter,"Noto Sans KR",sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--tx);word-break:keep-all;overflow-wrap:anywhere;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.paper{background:var(--paper)}
+.dark{background:var(--ink);color:var(--bg)}
+.in{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:var(--hd);font-weight:700;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(32px,4.4vw,52px);line-height:1.12;max-width:22em;text-wrap:balance}
+h2{font-size:clamp(24px,2.7vw,32px);line-height:1.2;margin-bottom:20px;max-width:34em;text-wrap:balance}
+h3{font-size:20px;line-height:1.3}
+ul,ol{margin:0;padding:0;list-style:none}
+p{margin:0}
+.kick{font-weight:600;font-size:14px;color:var(--ink2);margin-bottom:12px}
+.lede{font-size:17px;line-height:1.6;max-width:62em;margin-top:16px}
+.note{font-size:14px;color:var(--ink2);margin-top:12px}
+.lab{font-size:13px;font-weight:700;color:var(--ink2)}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px}
+.figs li{border-top:3px solid var(--ink);padding-top:10px}
+.figs b{display:block;font-family:var(--hd);font-size:clamp(30px,3.6vw,46px);line-height:1.05}
+.figs .hot b{color:var(--pinkt)}
+.figs span{display:block;font-weight:700;margin-top:6px}
+.figs small{display:block;font-size:14px;color:var(--ink2);line-height:1.45;margin-top:2px}
+.toc{position:sticky;top:0;z-index:5;background:var(--ink);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.scroll{display:flex;gap:2px;overflow-x:auto;padding-block:6px;max-width:1240px;margin:0 auto}
+.scroll a{flex:none;color:var(--bg);text-decoration:none;font-size:14px;font-weight:600;padding:8px 12px;border-radius:6px}
+.scroll a:hover,.scroll a:focus-visible{background:color-mix(in srgb,var(--bg) 16%,transparent);outline:none}
+@media(max-width:900px){.toc{position:static}}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{text-align:left;font-size:13px;color:var(--ink2);font-weight:700;padding:8px 14px 8px 0;border-bottom:2px solid var(--ink)}
+td{padding:12px 14px 12px 0;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.5}
+.sw{display:inline-block;flex:none;width:12px;height:12px;border-radius:3px;background:var(--c);margin-right:7px;vertical-align:-1px}
+.kd{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;white-space:nowrap}
+.kd::before{content:"";width:12px;height:12px;border-radius:3px;background:var(--c)}
+.gate{display:inline-block;font-size:13px;font-weight:700;color:var(--pinkt);border:1.5px solid var(--pink);border-radius:999px;padding:0 8px;white-space:nowrap}
+.chain{display:flex;flex-wrap:wrap;align-items:center;gap:6px 4px}
+.chain span{display:inline-block;border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:2px 10px;font-size:14px;white-space:nowrap}
+.chain span b{font-family:var(--hd);margin-right:5px}
+.chain i{font-style:normal;color:var(--ink2);font-size:13px}
+.split{display:grid;gap:3px;min-width:520px}
+.split div{display:flex;flex-direction:column;justify-content:flex-end;gap:6px}
+.split span{font-weight:700;font-size:15px;line-height:1.3}
+.split span b{font-family:var(--hd);font-size:24px;margin-right:4px}
+.split i{display:block;height:16px;background:var(--c)}
+.split div:first-child i{border-radius:4px 0 0 4px}.split div:last-child i{border-radius:0 4px 4px 0}
+@media screen and (max-width:900px){.figs{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
+@media screen and (max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start;width:auto!important;white-space:normal!important}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--ink2);font-size:13px;font-weight:700}.stack td:empty{display:none}.stack td.first{padding-inline-start:0}.stack td.first::before{display:none}}
+@page{size:A4 landscape;margin:9mm 10mm}
+@media print{
+:root{color-scheme:light;--bg:#fff;--paper:#fff}
+body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.band{padding:0}.band.dark{padding:14px 18px;border-radius:8px}.toc{display:none}
+tr,li,.figs,.split{break-inside:avoid}
+h2,h3{break-after:avoid}
+td{padding:6px 12px 6px 0}th{padding:6px 12px 5px 0}
+}
+
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 32px;margin-bottom:26px}
+.head h1{font-size:clamp(30px,3.8vw,46px)}
+.key{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14px}
+.key span{display:inline-flex;align-items:center;gap:8px}
+.key i{display:inline-block;width:26px;height:16px;border-radius:4px}
+.key .k1{background:var(--paper);border:1px solid var(--line)}
+.key .k2{border:1.5px dashed var(--ink2)}
+.key .k3{width:auto;height:auto;font-style:normal;font-weight:700;color:var(--pinkt)}
+.root{display:block;width:fit-content;margin:0 auto;padding:10px 26px;border-radius:8px;background:var(--ink);color:var(--bg);font:700 20px/1.3 var(--hd);text-align:center;position:relative}
+.root small{display:block;font:600 13px/1.4 var(--tx);color:color-mix(in srgb,var(--bg) 75%,var(--ink))}
+.tree{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0 14px;position:relative;margin-top:36px}
+.tree::before{content:"";position:absolute;top:-18px;left:calc((100% - 70px) / 12);right:calc((100% - 70px) / 12);border-top:2px solid var(--ink)}
+.root::after{content:"";position:absolute;left:50%;top:100%;height:18px;border-left:2px solid var(--ink)}
+.col{position:relative}
+.col::before{content:"";position:absolute;left:50%;top:-18px;height:18px;border-left:2px solid var(--ink)}
+.col h2{display:flex;align-items:baseline;gap:8px;margin:0;padding:10px 12px;border-radius:8px;background:var(--ink);color:var(--bg);font-size:17px;line-height:1.25}
+.col h2 b{font-size:22px;color:light-dark(#ff5c97,#c4124f)}
+.col h2 small{margin-left:auto;font:600 13px var(--tx);color:color-mix(in srgb,var(--bg) 70%,var(--ink))}
+.col ul{margin:0 0 0 12px;padding:6px 0 0 12px;border-left:2px solid var(--line)}
+.col li{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 8px;align-items:baseline;margin-top:8px;padding:8px 10px;border-radius:6px;font-size:15px;line-height:1.35}
+.col li::before{content:"";position:absolute;left:-14px;top:50%;width:12px;border-top:2px solid var(--line)}
+.col li b{font:700 13.5px var(--hd);color:var(--ink2)}
+.col li em{grid-column:2;font-style:normal;font-size:13px;font-weight:700;margin-top:2px}
+.col li .g{color:var(--pinkt)}.col li .d{color:var(--ink2)}
+.fx{background:var(--paper);border:1px solid var(--line)}
+.cd{border:1.5px dashed color-mix(in srgb,var(--ink2) 70%,transparent)}
+.foot{margin-top:24px;font-size:14px;color:var(--ink2)}
+@media screen and (max-width:1000px){.tree{grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 14px}.tree::before,.col::before,.root::after{display:none}}
+@media screen and (max-width:600px){.tree{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 10px}.col ul{margin-left:4px;padding-left:8px}.col li::before{left:-10px;width:8px}.col li{padding:7px 8px;font-size:14.5px}}
+@media screen and (max-width:420px){.tree{grid-template-columns:minmax(0,1fr)}}
+@media print{.band{padding:0}.head{margin-bottom:14px}.tree{margin-top:30px}.col li{margin-top:6px;padding:6px 9px}.foot{margin-top:14px}}
+</style></head>
+<body>
+<main class="band"><div class="in">
+<div class="head">
+<div><p class="kick">작업 분해 구조(WBS) · 내부 작업용 · 2026-12-25 기준</p>
+<h1>배송 자동화 WBS: 업무 6개, 작업 패키지 29개</h1></div>
+<p class="key"><span><i class="k1"></i>확정 수행 18개(구간 1, ~3/12)</span><span><i class="k2"></i>관문·3/12 확정 시 수행 11개</span><span><i class="k3">◆</i>관문</span></p>
+</div>
+<div class="root">배송 자동화<small>로봇 운반 → 자동 출고 → 완전 자동</small></div>
+<div class="tree"><div class="col"><h2><b>1</b>개념 설계<small>7</small></h2><ul><li class="fx"><b>1.1</b><span>확정 도면 대조·마감 반영</span></li><li class="fx"><b>1.2</b><span>공통 인터페이스 규격</span><em class="g">◆ 1/8</em></li><li class="fx"><b>1.3</b><span>OS 연동 요구사항</span></li><li class="fx"><b>1.4</b><span>제어·연동 구조</span></li><li class="fx"><b>1.5</b><span>방안 1 개조 개념</span><em class="g">◆ 1/22</em></li><li class="fx"><b>1.6</b><span>방안 3 인증 경로·설치 요건</span><em class="g">◆ 1/29</em></li><li class="fx"><b>1.7</b><span>방안 2 구조 개념</span><em class="g">◆ 2/5</em></li></ul></div><div class="col"><h2><b>2</b>협력사 선정<small>4</small></h2><ul><li class="fx"><b>2.1</b><span>공급사 질의·샘플 주문</span><em class="g">◆ 1/8</em></li><li class="fx"><b>2.2</b><span>데모·샘플·로봇 시운전</span></li><li class="fx"><b>2.3</b><span>공급사 계약 조건</span></li><li class="cd"><b>2.4</b><span>로봇·방안별 선정·계약</span><em class="d">3/15~</em></li></ul></div><div class="col"><h2><b>3</b>제작·개발<small>5</small></h2><ul><li class="cd"><b>3.1</b><span>방안 1 개조 상세 설계·제작</span></li><li class="cd"><b>3.2</b><span>방안 3 인증·양산·통관</span></li><li class="cd"><b>3.3</b><span>방안 2 기본 설계·시제품</span></li><li class="cd"><b>3.4</b><span>제어·연동 SW 개발</span></li><li class="cd"><b>3.5</b><span>공장·현장 인수시험</span></li></ul></div><div class="col"><h2><b>4</b>단계적 적용<small>5</small></h2><ul><li class="fx"><b>4.1</b><span>단계적 적용 안</span><em class="g">◆ 3/5</em></li><li class="cd"><b>4.2</b><span>운영 절차·교육</span></li><li class="cd"><b>4.3</b><span>1단계 로봇 운반</span><em class="d">5/24</em></li><li class="cd"><b>4.4</b><span>2단계 자동 출고·호출 연동</span><em class="d">6/7~</em></li><li class="cd"><b>4.5</b><span>3단계 완전 자동</span><em class="d">11월~</em></li></ul></div><div class="col"><h2><b>5</b>비용·가격 모델<small>4</small></h2><ul><li class="fx"><b>5.1</b><span>개원 운영 실측</span></li><li class="fx"><b>5.2</b><span>효과 지표·비용 상한 1차안</span><em class="g">◆ 1/22</em></li><li class="fx"><b>5.3</b><span>상한 확정·배분·가격 모델</span><em class="g">◆ 3/12</em></li><li class="cd"><b>5.4</b><span>운영 효과 측정</span></li></ul></div><div class="col"><h2><b>6</b>추진 관리<small>4</small></h2><ul><li class="fx"><b>6.1</b><span>작업 환경·과업 보드</span></li><li class="fx"><b>6.2</b><span>발주자 협의·자료 요청</span></li><li class="fx"><b>6.3</b><span>주간 보고·리스크·결정 기록</span></li><li class="fx"><b>6.4</b><span>구간 2 상세 계획·1단계 계약 자료</span></li></ul></div></div>
+<p class="foot">관문 = 계속·축소·보류 또는 확정 결정 시점. 점선 패키지는 3/12 범위·비용 확정 결과에 따라 수행·제외. 패키지별 기간·산출물·담당은 실행 계획 기준.</p>
+</div></main>
+</body>
+</html>
