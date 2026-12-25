@@ -3,11 +3,12 @@
 python3 docs/onepager/build_wbs_xlsx.py
 → docs/html/wbs/wbs.xlsx
 
+담당자·상태·완료일·비고는 docs/project/board.csv(과업 보드)의 패키지 행에서 가져옴.
 시트: WBS(작업 표, 노란 칸 직접 입력) · 관문(결정 기록) · 요약(수식 집계) · 사용법.
 후행 작업 수·업무 행 기간·진행률·요약 숫자는 모두 수식. 저장 후 recalc.py로 계산값 채움.
 """
+import csv
 import math
-import re
 from datetime import date, datetime
 from pathlib import Path
 
@@ -21,11 +22,12 @@ from build_project_plan import GATES
 from build_wbs import AS_OF, DEP, GROUPS, KIND, W
 
 OUT = Path(__file__).resolve().parents[1] / "html" / "wbs" / "wbs.xlsx"
+BOARD = Path(__file__).resolve().parents[1] / "project" / "board.csv"
 
 FN = "맑은 고딕"
 INK, ICE, PINK, INK2, LINE = "06222E", "DFF1F7", "C4124F", "3B5866", "B8D3DC"
 INPUT = "FFF4C2"
-STATUS = ["예정", "진행", "완료", "보류", "제외"]
+STATUS = ["예정", "진행", "검토", "회신 대기", "완료", "보류", "제외"]
 RESULT = ["계속", "축소", "보류", "확정"]
 
 thin = Side(style="thin", color=LINE)
@@ -48,6 +50,14 @@ def span(per):
         return d("12/28"), None, per
     a, _, b = per.partition("~")
     return d(a), (d(b) if b else None), ("" if b else "종료 미확정")
+
+
+def board():
+    """과업 보드 패키지 행(WBS x.y) → {WBS: 행}."""
+    if not BOARD.exists():
+        return {}
+    with open(BOARD, encoding="utf-8-sig", newline="") as f:
+        return {r["WBS"]: r for r in csv.DictReader(f) if r["WBS"].count(".") == 1}
 
 
 def lines(text, width):
@@ -90,11 +100,12 @@ HR, R0 = 4, 5  # 머리글 행, 첫 데이터 행
 def build_wbs(wb):
     ws = wb.active
     ws.title = "WBS"
-    head(ws, "배송 자동화 WBS", f"내부 작업용 · {AS_OF:%Y-%m-%d} 기준 · 노란 칸 = 직접 입력 · 후행 작업 수 분홍 = 선결과제(3개 이상) · 기간은 실행 계획 기준")
+    head(ws, "배송 자동화 WBS", f"내부 작업용 · 계획 {AS_OF:%Y-%m-%d} 기준 · 노란 칸(담당자·상태·완료일·비고) = 과업 보드 반영 · 후행 작업 수 분홍 = 선결과제(3개 이상) · 기간은 실행 계획 기준")
     header_row(ws, HR, COLS)
     nrows = len(W) + len(GROUPS)
     last = R0 + nrows - 1
     L = lambda name: get_column_letter(C[name])
+    bd = board()
     r = R0
     for g, gname in GROUPS:
         tasks = [w for w in W if w[0].startswith(f"{g}.")]
@@ -116,11 +127,13 @@ def build_wbs(wb):
         r += 1
         for i, name, _sh, per, gate, k, dep, desc, out, pred, need in tasks:
             s, e, note = span(per)
+            b = bd.get(i, {})
             row = {"WBS": i, "업무": gname, "작업": name, "설명": desc, "산출물": out, "시작": s, "종료": e,
                    "관문": d(gate) if gate else None, "주도": KIND[k][0], "방안 결정": DEP[dep][0],
                    "선행 작업": ", ".join(pred), "필요 입력(발주자·외부)": need or None,
                    "후행 작업 수": f'=SUMPRODUCT(--ISNUMBER(SEARCH(", "&{L("WBS")}{r}&",",", "&${L("선행 작업")}${R0}:${L("선행 작업")}${last}&",")))',
-                   "상태": "예정", "비고": note or None}
+                   "담당자": b.get("담당") or None, "상태": b.get("상태") or "예정",
+                   "완료일": d(b["완료일"]) if b.get("완료일") else None, "비고": b.get("메모") or note or None}
             for cname, _ in COLS:
                 cell = ws.cell(r, C[cname], row.get(cname))
                 cell.font = F(color=INK)
@@ -272,7 +285,8 @@ def build_guide(wb):
     head(ws, "사용법", "열 뜻, 입력 칸, 분류 기준")
     rows = [("입력 칸", None),
             ("노란 칸", "WBS 시트의 담당자·상태·완료일·비고, 관문 시트의 결과·결정일·결정 메모. 그 외 칸도 수정 가능"),
-            ("상태", "예정 · 진행 · 완료 · 보류 · 제외 중 선택. 완료는 흐린 글씨, 보류·제외는 취소선"),
+            ("상태", "예정 · 진행 · 검토 · 회신 대기 · 완료 · 보류 · 제외 중 선택. 완료는 흐린 글씨, 보류·제외는 취소선"),
+            ("과업 보드", "노란 칸 값은 docs/project/board.csv에서 다시 만들 때 덮어씀. 계속 쓸 상태는 과업 보드에 기록"),
             ("작업 추가", "업무 행 아래 같은 업무 범위 안에 행 삽입. WBS 번호는 '1.8'처럼 텍스트, 후행 작업 수는 위 행 수식 복사"),
             ("선행 작업", "끝나야 시작할 수 있는 작업의 WBS 번호를 쉼표+공백으로 구분(예: 1.3, 6.2). 후행 작업 수가 이 값으로 계산됨"),
             ("열 뜻", None),
