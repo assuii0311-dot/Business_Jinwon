@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>출고 장치 방안 1~3 정리</title>
+<meta name="claude:search" content="의원 물품 배송 자동화의 출고 장치 개념 설계 정리. 방안 1 국내 기성품 개조, 방안 2 독자 설계·제작, 방안 3 해외 제품 + 국내 인증을 같은 틀(확보한 것, 기대·우려, 비어 있는 것, 개념안에 들어갈 것, 계속·축소·보류 판단)로 정리하고, 단계별 진척 지도와 결정 대기 3건, 세 방안이 맞출 공통 인계 흐름을 보여 줌. 얼음색 바탕, 잉크색 표, 방안별 색 표시.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#dff1f7,#06222e);--paper:light-dark(#fff,#0b2d3b);--ink:light-dark(#06222e,#dff1f7);--ink2:light-dark(#3b5866,#a6c3cd);
+--line:light-dark(#b4d2dc,#24505f);--line2:light-dark(#d5e7ed,#173c4a);
+--pink:light-dark(#ff2e7e,#ff5c97);--pinkt:light-dark(#c4124f,#ff7aa9);
+--c1:light-dark(#257de0,#338ced);--c2:light-dark(#f47230,#e76624);--c3:light-dark(#00b894,#00a888);
+--hd:"Space Grotesk","Noto Sans KR",sans-serif;--tx:Inter,"Noto Sans KR",sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--tx);word-break:keep-all;overflow-wrap:anywhere;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.paper{background:var(--paper)}
+.dark{background:var(--ink);color:var(--bg)}
+.in{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:var(--hd);font-weight:700;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(32px,4.4vw,52px);line-height:1.12;max-width:22em;text-wrap:balance}
+h2{font-size:clamp(24px,2.7vw,32px);line-height:1.2;margin-bottom:20px;max-width:34em;text-wrap:balance}
+h3{font-size:20px;line-height:1.3}
+ul,ol{margin:0;padding:0;list-style:none}
+p{margin:0}
+.kick{font-weight:600;font-size:14px;color:var(--ink2);margin-bottom:12px}
+.lede{font-size:17px;line-height:1.6;max-width:62em;margin-top:16px}
+.note{font-size:14px;color:var(--ink2);margin-top:12px}
+.lab{font-size:13px;font-weight:700;color:var(--ink2)}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px}
+.figs li{border-top:3px solid var(--ink);padding-top:10px}
+.figs b{display:block;font-family:var(--hd);font-size:clamp(30px,3.6vw,46px);line-height:1.05}
+.figs .hot b{color:var(--pinkt)}
+.figs span{display:block;font-weight:700;margin-top:6px}
+.figs small{display:block;font-size:14px;color:var(--ink2);line-height:1.45;margin-top:2px}
+.toc{position:sticky;top:0;z-index:5;background:var(--ink);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.scroll{display:flex;gap:2px;overflow-x:auto;padding-block:6px;max-width:1240px;margin:0 auto}
+.scroll a{flex:none;color:var(--bg);text-decoration:none;font-size:14px;font-weight:600;padding:8px 12px;border-radius:6px}
+.scroll a:hover,.scroll a:focus-visible{background:color-mix(in srgb,var(--bg) 16%,transparent);outline:none}
+@media(max-width:900px){.toc{position:static}}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{text-align:left;font-size:13px;color:var(--ink2);font-weight:700;padding:8px 14px 8px 0;border-bottom:2px solid var(--ink)}
+td{padding:12px 14px 12px 0;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.5}
+.sw{display:inline-block;flex:none;width:12px;height:12px;border-radius:3px;background:var(--c);margin-right:7px;vertical-align:-1px}
+.kd{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;white-space:nowrap}
+.kd::before{content:"";width:12px;height:12px;border-radius:3px;background:var(--c)}
+.gate{display:inline-block;font-size:13px;font-weight:700;color:var(--pinkt);border:1.5px solid var(--pink);border-radius:999px;padding:0 8px;white-space:nowrap}
+.chain{display:flex;flex-wrap:wrap;align-items:center;gap:6px 4px}
+.chain span{display:inline-block;border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:2px 10px;font-size:14px;white-space:nowrap}
+.chain span b{font-family:var(--hd);margin-right:5px}
+.chain i{font-style:normal;color:var(--ink2);font-size:13px}
+.split{display:grid;gap:3px;min-width:520px}
+.split div{display:flex;flex-direction:column;justify-content:flex-end;gap:6px}
+.split span{font-weight:700;font-size:15px;line-height:1.3}
+.split span b{font-family:var(--hd);font-size:24px;margin-right:4px}
+.split i{display:block;height:16px;background:var(--c)}
+.split div:first-child i{border-radius:4px 0 0 4px}.split div:last-child i{border-radius:0 4px 4px 0}
+@media screen and (max-width:900px){.figs{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
+@media screen and (max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start;width:auto!important;white-space:normal!important}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--ink2);font-size:13px;font-weight:700}.stack td:empty{display:none}.stack td.first{padding-inline-start:0}.stack td.first::before{display:none}}
+@page{size:A4 landscape;margin:9mm 10mm}
+@media print{
+:root{color-scheme:light;--bg:#fff;--paper:#fff}
+body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.band{padding:0}.band.dark{padding:14px 18px;border-radius:8px}.toc{display:none}
+tr,li,.figs,.split{break-inside:avoid}
+h2,h3{break-after:avoid}
+td{padding:6px 12px 6px 0}th{padding:6px 12px 5px 0}
+}
+
+h1,h2,.lede,.what{word-break:keep-all}
+h1{font-size:clamp(28px,3.6vw,44px)}
+.hero{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(18px,3vw,36px);margin-top:26px;align-items:start}
+.mx{width:100%;border-collapse:collapse;font-size:14.5px;background:var(--paper);border-radius:10px;overflow:hidden}
+.mx th,.mx td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.mx thead th{font:700 15px var(--hd),var(--tx);border-bottom:2px solid var(--ink)}
+.mx thead small{display:block;font:500 13px var(--tx);color:var(--ink2)}
+.mx tbody th{font-weight:700;white-space:nowrap}
+.mx td b{display:inline-block;width:1.3em;font-size:16px}
+.mx .l2 b{color:var(--ink)}.mx .l1 b{color:var(--ink2)}.mx .l0{color:var(--ink2)}.mx .l0 b{color:var(--ink2);opacity:.7}
+.mx .sum td,.mx .sum th{border-top:2px solid var(--ink);border-bottom:0;font-weight:600}
+.mx .n{font:700 20px var(--hd);width:auto;margin-right:3px}
+.sw{display:inline-block;width:12px;height:12px;border-radius:3px;background:var(--c);margin-right:7px;vertical-align:-1px}
+.dec h2{font-size:20px;margin-bottom:10px;color:var(--bg)}
+.dec ul{margin:0;padding:0;list-style:none}
+.dec li{display:grid;grid-template-columns:3em minmax(0,1fr);gap:2px 10px;padding:10px 0;border-top:1px solid color-mix(in srgb,var(--bg) 25%,transparent)}
+.dec li:first-of-type{border-top:0}
+.dec .k{grid-row:span 3;font:700 18px var(--hd);color:light-dark(#ff5c97,#c4124f)}
+.dec b{font-size:16px}.dec span,.dec small{font-size:14.5px}.dec small{color:color-mix(in srgb,var(--bg) 78%,var(--ink));font-size:13.5px}
+.dec .note{color:color-mix(in srgb,var(--bg) 78%,var(--ink));margin-top:8px}
+.chain.big span{padding:8px 14px;border-radius:10px;font-size:14px;background:var(--paper);white-space:normal}
+.chain.big span b{display:block;font-size:15px;margin:0 0 2px}
+.chain.big .opt{border:2px solid var(--ink)}
+.ins{margin:18px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px}
+.ins li,.kv li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 12px;padding:9px 0;border-top:1px solid var(--line);font-size:15px}
+.ins b,.kv b{font-weight:700}
+.toc2{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.toc2 a{padding:8px 14px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;font-size:15px}
+.opt .kick .sw{width:14px;height:14px}
+.opt h2{margin-bottom:8px}
+.what{font-size:17px;max-width:62em;margin:0 0 20px}
+.g2{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(18px,3vw,40px)}
+.g2 h3,.g3 h3{font-size:17px;margin-bottom:6px}
+.kv{margin:0;padding:0;list-style:none}
+.kv li:first-child{border-top:2px solid var(--c)}
+.gb{display:grid;gap:16px;align-content:start}
+.pl,.mi,.g3 ul{margin:0;padding-left:1.2em;font-size:15px}
+.pl li,.mi li,.g3 li{margin:4px 0}
+.pl li::marker{content:"+  ";color:var(--ink);font-weight:700}
+.mi li::marker{content:"−  ";color:var(--ink);font-weight:700}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.5vw,32px);margin-top:22px;padding-top:16px;border-top:2px solid var(--c)}
+.judge{background:var(--ink);color:var(--bg);border-radius:10px;padding:14px 16px}
+.judge h3{color:var(--bg)}
+.judge p{margin:6px 0;font-size:14.5px}
+.judge .q{font-weight:700;font-size:16px}
+.judge em{display:block;font-style:normal;font-size:13px;font-weight:700;color:light-dark(#ff5c97,#c4124f)}
+.src{font-size:14px;color:var(--ink2)}
+@media screen and (max-width:1000px){.hero,.g2{grid-template-columns:minmax(0,1fr)}.g3{grid-template-columns:minmax(0,1fr)}}
+@media screen and (max-width:700px){.ins{grid-template-columns:minmax(0,1fr)}.ins li,.kv li{grid-template-columns:minmax(0,1fr)}
+.mx thead{display:none}.mx tr{display:grid;grid-template-columns:minmax(0,1fr);padding:8px 0;border-bottom:1px solid var(--line)}.mx th,.mx td{border:0;padding:3px 10px}
+.mx td::before{content:attr(data-l);display:inline-block;width:4.5em;font-size:13px;font-weight:700;color:var(--ink2)}}
+@media print{.band{padding:0}h1{font-size:28px}.lede{font-size:14px}.hero{margin-top:12px;gap:16px}.mx{font-size:12.5px}.mx th,.mx td{padding:4px 8px}
+.toc2{display:none}.opt{break-before:page}.sec2{break-before:page}.sec2 h2{break-after:auto}.chain.big{display:block}.chain.big span{display:inline-block;margin:0 0 6px}.what{font-size:15px;margin-bottom:10px}.kv li,.ins li{padding:5px 0;font-size:13.5px}
+.pl,.mi,.g3 ul{font-size:13.5px}.g3{margin-top:12px;padding-top:10px}}
+</style></head>
+<body>
+<main>
+<section class="band"><div class="in">
+<p class="kick">출고 장치 개념 설계 · 방안 1~3 정리 · 2026-12-30 기준 · 내부 작업용</p>
+<h1>세 방안 모두 개념안 전 단계, 방안 3이 가장 앞서고 공통 인계 기준이 정해지면 개념안 착수</h1>
+<p class="lede">진척은 방안 3 > 방안 1 > 방안 2. 셋 다 3D·치수안·인계 방식이 없고, 막힌 곳은 로봇 형태와 인계 기준. 총괄 측 결정 3건(K-0~K-2) 후 공통 인터페이스 v0 → 방안 3 → 방안 2 → 방안 1(국내 회신 후) 순서로 개념안 작성.</p>
+<div class="hero">
+<div><h3>개념 설계 진척 지도</h3><div class="tw"><table class="mx"><thead><tr><th>단계</th><th><span class="sw" style="--c:var(--c1)"></span>방안 1<small>국내 기성품 개조</small></th><th><span class="sw" style="--c:var(--c2)"></span>방안 2<small>독자 설계·제작</small></th><th><span class="sw" style="--c:var(--c3)"></span>방안 3<small>해외 제품 + 국내 인증</small></th></tr></thead><tbody><tr><th scope="row">정의·요구</th><td class="l2" data-l="방안 1"><b aria-label="있음">●</b>배출구·도킹만 개조</td><td class="l2" data-l="방안 2"><b aria-label="있음">●</b>사물함·자판기형, 무인 인계</td><td class="l2" data-l="방안 3"><b aria-label="있음">●</b>엘리베이터·XY식, 외부 배출</td></tr><tr><th scope="row">후보·구조안</th><td class="l1" data-l="방안 1"><b aria-label="일부">◐</b>국내 후보 목록, 낙하식 위주</td><td class="l1" data-l="방안 2"><b aria-label="일부">◐</b>구조 2안 이름만</td><td class="l2" data-l="방안 3"><b aria-label="있음">●</b>D3·D4 후보, 게시 제원</td></tr><tr><th scope="row">외형·배출구</th><td class="l0" data-l="방안 1"><b aria-label="없음">○</b>공개 자료 없음</td><td class="l0" data-l="방안 2"><b aria-label="없음">○</b>없음(자리에 맞춰 설계)</td><td class="l1" data-l="방안 3"><b aria-label="일부">◐</b>D3 외형만, 배출구 없음</td></tr><tr><th scope="row">외부 명령·완료 신호</th><td class="l0" data-l="방안 1"><b aria-label="없음">○</b>명령표 없음</td><td class="l1" data-l="방안 2"><b aria-label="일부">◐</b>락커 제어 보드 등 부품</td><td class="l1" data-l="방안 3"><b aria-label="일부">◐</b>외부 배출 방법 3가지</td></tr><tr><th scope="row">인계 방식</th><td class="l0" data-l="방안 1"><b aria-label="없음">○</b>개조안 없음</td><td class="l0" data-l="방안 2"><b aria-label="없음">○</b>없음</td><td class="l0" data-l="방안 3"><b aria-label="없음">○</b>없음</td></tr><tr><th scope="row">비용 근거</th><td class="l1" data-l="방안 1"><b aria-label="일부">◐</b>국내 공개가 2건, 개조비 없음</td><td class="l1" data-l="방안 2"><b aria-label="일부">◐</b>부품 일부</td><td class="l1" data-l="방안 3"><b aria-label="일부">◐</b>게시가 다수, 견적 없음</td></tr><tr><th scope="row">인증 근거</th><td class="l1" data-l="방안 1"><b aria-label="일부">◐</b>개조 시 인증 주체 미확인</td><td class="l1" data-l="방안 2"><b aria-label="일부">◐</b>대상 확인, 경로 없음</td><td class="l2" data-l="방안 3"><b aria-label="있음">●</b>경로·기간 근거, 분류 확정 필요</td></tr><tr><th scope="row">개념안(3D·치수)</th><td class="l0" data-l="방안 1"><b aria-label="없음">○</b>회신 후 작성</td><td class="l0" data-l="방안 2"><b aria-label="없음">○</b>공통 인터페이스 후</td><td class="l0" data-l="방안 3"><b aria-label="없음">○</b>공통 인터페이스 후</td></tr><tr class="sum"><th scope="row">합계(8단계)</th><td data-l="방안 1"><b class="n">1</b>있음 · <b class="n">3</b>일부</td><td data-l="방안 2"><b class="n">1</b>있음 · <b class="n">4</b>일부</td><td data-l="방안 3"><b class="n">3</b>있음 · <b class="n">3</b>일부</td></tr></tbody></table></div><p class="note">● 있음 · ◐ 일부 · ○ 없음(문서 근거 기준, 시험 전)</p></div>
+<div class="band dark dec"><h2>먼저 정할 것 3건</h2><ul><li><span class="k">K-0</span><b>설계 처리량</b><span>하루 150명 기준: 운영 시간당 39회, 처리능력 50회</span><small>함께 받아들일 조건: 로봇 2대와 2대째 대기·충전 자리</small></li><li><span class="k">K-1</span><b>로봇 형태·대수</b><span>칸형(잠금 칸 3~4개, 칸 자동문) + 적재 스테이션, 2대</span><small>함께 받아들일 조건: 문 앞 수취 대기 평균 60초 이하</small></li><li><span class="k">K-2</span><b>방안 1·3 인계 범위</b><span>세 방안 인계 기준을 &#x27;적재 스테이션 통에 배출&#x27;로 통일</span><small>함께 받아들일 조건: 2단계는 사람이 통을 칸에 넣어 시작 가능</small></li></ul><p class="note">세 방안 개념안이 모두 이 결정에 달림</p></div>
+</div>
+<nav class="toc2"><a href="#o1">방안 1 국내 기성품 개조</a><a href="#o2">방안 2 독자 설계·제작</a><a href="#o3">방안 3 해외 제품 + 국내 인증</a></nav>
+</div></section>
+<section class="band paper sec2"><div class="in">
+<h2>세 방안은 '통에 배출'까지만 맞추면 되도록 인계 기준을 통일하는 안</h2>
+<div class="chain big"><span class="opt"><b>방안 1·2·3</b>출고 장치: 품목·개수 골라 배출</span><i>→</i><span class=""><b>통</b>운반 단위, 치수 K-3</span><i>→</i><span class=""><b>적재 스테이션</b>공통 설비, 통 → 칸</span><i>→</i><span class=""><b>로봇 칸</b>칸형·잠금, 묶음 배송</span><i>→</i><span class=""><b>문 앞 수취</b>직원이 칸을 열어 꺼냄</span></div>
+<p class="note">적재 스테이션이 장치와 로봇 사이를 끊어, 방안 1~3의 차이는 출고 장치 안에서 끝남. 2단계는 사람이 통을 칸에 넣는 방식으로 시작 가능(K-2 제안).</p>
+<h3 style="margin-top:22px">세 방안 공통 설계 입력</h3>
+<ul class="ins"><li><b>공간</b><span>창고·로봇실 약 5.7 m², 장치 자리 북측 벽 2곳·대당 약 1.20 × 0.88 m 이하(판독). 실내 대기·충전은 로봇 1대까지</span></li><li><b>배송처</b><span>16실(일반 시술실 10, VIP 1, 관리실 5), 편도 평균 13.2 m·최대 24.4 m. 벽 개구 불가 → 문 앞 인계</span></li><li><b>품목</b><span>9개 품목군, 관리행 73개(활성 68), 아침 보유 목표 426단위, 하루 1회 보충. 냉장·마약류 없음</span></li><li><b>출고품</b><span>바이알 Ø17 × 27 mm ~ 팁 세트 100 × 260 × 25 mm, 인도당 평균 3개. 유리 용기 포함 → 낙하 충격 주의</span></li><li><b>자동 출고 대상</b><span>약 48~68행을 장치 2대에 배분, 대당 24~34행(추정). 카트리지·냉매 예비는 수동 보관 후보</span></li><li><b>인증(공통)</b><span>해외·자체 제작품 모두 전기안전·전파 적합성평가 필요, 주문 제작 1대 면제 없음. 자동판매기 KC 분류 미확정</span></li></ul>
+</div></section>
+
+<section class="band paper opt" id="o1" style="--c:var(--c1)"><div class="in">
+<p class="kick"><span class="sw"></span>방안 1 · 국내 기성품 개조</p>
+<h2>방안 1 국내 기성품 개조: 후보 목록 단계, 공급사의 개조 수용이 관건</h2>
+<p class="what">국내 기성 출고 장치(자판기·무인지급기)를 사서 배출구·외부 주문 보드·도킹 자리만 공급사가 개조</p>
+<div class="g2">
+<div><h3>지금까지 확보한 것</h3><ul class="kv"><li><b>후보</b><span>국내 산업용 무인지급기(코일·벨트, EV-3591), 구급함형 자판기(28품목, EV-3380), 화상판매기(EV-3379). 병원용 약품 캐비닛은 사람이 꺼내는 방식이라 제외 후보</span></li><li><b>외형·배출구</b><span>국내 후보 외형·배출구 높이 공개 자료 없음</span></li><li><b>외부 신호</b><span>외부 명령·완료 회신 명령표 없음</span></li><li><b>인계</b><span>개조안 없음. 공통 기준안이면 &#x27;배출구 → 통 배출&#x27; 개조</span></li><li><b>비용</b><span>국내 공개가 2건, 개조비 근거 없음(4판 추정치만)</span></li><li><b>인증</b><span>국내 제품은 KC 보유 가능. 개조 시 인증 주체 미확인(규제 자문 질문 초안 있음)</span></li></ul></div>
+<div class="gb"><div><h3>기대되는 부분</h3><ul class="pl"><li>기구·전장이 검증돼 있어 자동 출고를 가장 빨리 열 수 있음</li><li>국내 공급사면 설치·AS·인증이 갖춰짐</li><li>개발 부담이 작아 총괄 측이 연동·설계에 집중 가능</li></ul></div><div><h3>우려되는 부분</h3><ul class="mi"><li>배출구 위치·외부 명령·완료 회신 개조를 공급사가 받아들일지 미확인</li><li>국내 후보 대부분 낙하식, 엘리베이터식 후보 없음 → 유리 용기 파손 위험</li><li>의료 키팅용 기성품이 없어 품목이 칸에 맞지 않을 수 있음</li><li>가격·사양·단종을 공급사가 정함</li></ul></div></div>
+</div>
+<div class="g3">
+<div><h3>비어 있는 것</h3><ul class=""><li>국내 엘리베이터식 후보 탐색</li><li>후보 외형·배출구 높이·외부 연동(API)</li><li>개조 수용 여부(국내 공급사 회신)</li></ul></div>
+<div><h3>개념안에 들어갈 것</h3><ul class=""><li>대상 기성품 2~3종</li><li>개조 사양: 배출구 → 통 배출 슈트, 외부 주문 보드, 배출 완료 신호</li><li>자리(1.20 × 0.88 m)·스테이션 높이 맞춤표</li></ul><p class="note">공통 인터페이스 v0와 국내 공급사 회신 후(B3)</p></div>
+<div class="judge"><h3>계속·축소·보류 판단</h3><p class="q">국내 기성품을 배출구·도킹 개조만으로 쓸 수 있는가</p><p><em>계속 조건</em>공급사 개조 수용, 설계 기준 충족, 비용 상한 1차안 이내</p><p><em>축소·보류 시</em>축소 시 장치 → 로봇 사람 인계 유지, 보류 시 방안 3 범위 확대</p></div>
+</div>
+</div></section>
+<section class="band opt" id="o2" style="--c:var(--c2)"><div class="in">
+<p class="kick"><span class="sw"></span>방안 2 · 독자 설계·제작</p>
+<h2>방안 2 독자 설계·제작: 구조안 이름만 있음, 무인 인계에 가장 가까운 길</h2>
+<p class="what">사물함·자판기형 출고 장치를 직접 설계하고 협력사가 제작. 배출구와 인계를 처음부터 한 몸으로 설계</p>
+<div class="g2">
+<div><h3>지금까지 확보한 것</h3><ul class="kv"><li><b>구조안</b><span>칸 배출형 락커, XY·승강형(이름만). 락커형은 사람이 꺼내는 방식이라 칸 → 통 이송 기구를 넣을 때만 후보</span></li><li><b>외형·배출구</b><span>없음. 자리 1.20 × 0.88 m 이하와 스테이션 높이에 맞춰 설계 가능</span></li><li><b>외부 신호</b><span>락커 제어 보드 16채널 RS485(EV-3374), PLC 등 부품 근거</span></li><li><b>인계</b><span>설계로 해결. 세 방안 중 유일하게 장치 쪽을 직접 정함</span></li><li><b>비용</b><span>부품 일부만, 원가·제작비 없음</span></li><li><b>인증</b><span>자체 제품도 전기안전·전파 인증 필요, 주문 제작 1대 면제 없음(EV-0439)</span></li></ul></div>
+<div class="gb"><div><h3>기대되는 부분</h3><ul class="pl"><li>배출구와 인계를 한 몸으로 설계해 완전 자동(무인 인계)에 가장 가까움</li><li>품목·공간·통 규격에 맞추고 필요 없는 기능을 빼 원가 목표 설계 가능</li><li>도면·부품표를 가져 단종에 묶이지 않고 수리·증설을 직접 결정</li><li>기성 모듈(XY·승강 모듈, 락커 제어 보드) 조합으로 개발 범위 축소 여지</li></ul></div><div><h3>우려되는 부분</h3><ul class="mi"><li>1호기 설계·제작 기간 미지수, 재설계 가능성</li><li>배출 기구 신뢰도·안전·품질·AS를 직접 책임</li><li>자체 제품 인증 필요</li><li>제작사 역량과 계약(도면·소스 소유)에 좌우, 총괄 측 일이 가장 많음</li></ul></div></div>
+</div>
+<div class="g3">
+<div><h3>비어 있는 것</h3><ul class=""><li>구조안 스케치</li><li>부품표·원가 범위</li><li>제작사 후보</li><li>인증 경로</li></ul></div>
+<div><h3>개념안에 들어갈 것</h3><ul class=""><li>구조 2안 스케치(칸 배출형 + 이송 기구, XY·승강형)</li><li>부품표·원가 범위</li><li>통 배출·인계 구조, 배출 감지</li></ul><p class="note">공통 인터페이스 v0 후(B2)</p></div>
+<div class="judge"><h3>계속·축소·보류 판단</h3><p class="q">독자 설계로 무인 인계 구조를 만들 수 있는가</p><p><em>계속 조건</em>무인 인계 구조 성립, 설계 기준 충족, 비용 상한 1차안 이내</p><p><em>축소·보류 시</em>보류 시 3단계(완전 자동) 제외, 재검토 시점에 다시 판단</p></div>
+</div>
+</div></section>
+<section class="band paper opt" id="o3" style="--c:var(--c3)"><div class="in">
+<p class="kick"><span class="sw"></span>방안 3 · 해외 제품 + 국내 인증</p>
+<h2>방안 3 해외 제품 + 국내 인증: 가장 앞서 있음, 인증 분류와 외형 맞춤이 관건</h2>
+<p class="what">중국 등 해외 제조사의 엘리베이터식·XY 출고 장치를 들여와 국내 인증 후 설치. 개조는 제조사에 요청</p>
+<div class="g2">
+<div><h3>지금까지 확보한 것</h3><ul class="kv"><li><b>후보</b><span>D3 XY + 엘리베이터식(외형 1300 × 1800 × 880 mm, 납기 30일, EV-3353), D4 엘리베이터식(EV-3393, EV-3395)</span></li><li><b>외형·배출구</b><span>D3 외형만, 배출구 높이·위치 없음. 폭 1300 mm면 자리(1.20 m)보다 약 100 mm 큼, 외형 방향 확인 필요</span></li><li><b>외부 신호</b><span>외부 배출 방법 3가지(결제 장치 흉내, 클라우드 API, 제어 보드 시리얼). 원격 배출·완료 회신 문서를 낸 제조사 1곳</span></li><li><b>인계</b><span>없음. 공통 기준안이면 &#x27;배출구 → 통 배출&#x27;을 제조사에 개조 요청</span></li><li><b>비용</b><span>게시가 다수(협상 전), 인증 수수료·시험비 근거, 운송·통관 별도</span></li><li><b>인증</b><span>전기안전 안전확인 대상 품목에 &#x27;자동판매기&#x27;(EV-0437), 전파는 수입자도 대상(EV-3398). 준비 포함 3~6개월, 길게 약 7개월 사례. 자판기 KC 분류는 조사 간 불일치</span></li></ul></div>
+<div class="gb"><div><h3>기대되는 부분</h3><ul class="pl"><li>제품 종류가 많아 배출 방식 선택지가 넓고 게시가가 낮은 편</li><li>원격 배출·완료 회신을 문서로 낸 제조사가 있음</li><li>인증이 모델 단위라 같은 모델 증설·교체 시 재인증 불필요</li></ul></div><div><h3>우려되는 부분</h3><ul class="mi"><li>인증 기간·비용 불확실, 수입자로서 제품 안전·AS 책임</li><li>국내 AS·부품 수급, 품질 편차, 단종 위험</li><li>의료 현장 사례 없음</li><li>운송·통관·춘절로 샘플·납기 지연 가능</li></ul></div></div>
+</div>
+<div class="g3">
+<div><h3>비어 있는 것</h3><ul class=""><li>자판기 KC 분류 확정(시험기관 상담)</li><li>수입자 명의, 국내 AS 방식</li><li>실제 견적, 공식 명령표</li><li>샘플 미주문</li></ul></div>
+<div><h3>개념안에 들어갈 것</h3><ul class=""><li>후보 2~3종 외형·배출구 맞춤표(자리·스테이션 높이)</li><li>개조 요청서: 통 배출, 완료 회신</li><li>인증 경로(분류·기간·명의)</li></ul><p class="note">공통 인터페이스 v0 후 가장 먼저(B1)</p></div>
+<div class="judge"><h3>계속·축소·보류 판단</h3><p class="q">해외 제품을 국내 인증을 거쳐 단계 일정 안에 쓸 수 있는가</p><p><em>계속 조건</em>인증 기간 포함 개시 가능, 설치 요건 충족, 비용 상한 1차안 이내</p><p><em>축소·보류 시</em>보류 시 방안 1 범위 확대</p></div>
+</div>
+</div></section>
+<section class="band"><div class="in">
+<p class="src">근거: 개념 설계 자료(docs/concept/ 현황 진단·A1 설계 입력서·A2 로봇 형태 비교, 2026-12-30), 추진 계획(masterplan), 실행 계획 관문, 저비용 설계 4판, 조사 자료(research/). 후보는 4판 후보 ID와 근거 ID(EV-xxxx)로 표기, 공급사 이름·금액은 근거 기록부 참조. 처리량·로봇 대수는 모의 계산 추정.</p>
+</div></section>
+</main>
+</body>
+</html>
