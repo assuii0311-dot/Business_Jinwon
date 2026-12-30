@@ -47,6 +47,7 @@
 - `html/kickoff-plan/index.html` 배송 자동화 착수 계획(총괄·Claude 직접 수행 기준 과업 45건, 수행 방안·한계·필요사항, 1인 부하와 권고안). 공유 링크: https://claude.ai/artifact/QA24qAEHm24GKqF9RF5FFA
 - `html/project-plan/index.html` 배송 자동화 실행 계획(개념 설계 관문으로 범위 확정, 과업 단위 배분, 구간 1 일정·과업, 첫 2주). 공유 링크: https://claude.ai/artifact/RLiDr1Zn8cJqyXFjS3kmxr
 - `html/wbs/index.html` 배송 자동화 WBS(표 형식: 설명·선행·방안 결정 의존도, 선결과제). 공유 링크: https://claude.ai/artifact/75nmsAeuduvrobbU94EvBX
+- `html/architecture/index.html` 배송 자동화 시스템 아키텍처 초안. 공유 링크: https://claude.ai/artifact/UXkRkaLv7Y6HcnLghUArUk
 - `html/service-requirements/index.html` (대체됨) 2026-12-04 서비스 측면 요건 페이지. 위 링크는 이제 구축 계획을 보여준다
 
 ## 착수용 선작업 (`prework/`)
