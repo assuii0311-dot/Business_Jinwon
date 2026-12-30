@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>배송 자동화 시스템 아키텍처</title>
+<meta name="claude:search" content="의원 물품 배송 자동화의 시스템 아키텍처 초안. 의원 운영 시스템(OS), ROS(가칭), WMS, RCS, 자동문, 로봇, 보관함 7개 구성과 그 사이에 오가는 신호를 상위 시스템·관제·현장 장비 층으로 나눈 블록 다이어그램, 한 건이 흐르는 순서, 연결별 주고받는 내용 표, 정할 것 목록. 얼음색 바탕에 잉크색 상자, 중심 구성은 짙은 상자.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#dff1f7,#06222e);--paper:light-dark(#fff,#0b2d3b);--ink:light-dark(#06222e,#dff1f7);--ink2:light-dark(#3b5866,#a6c3cd);
+--line:light-dark(#b4d2dc,#24505f);--line2:light-dark(#d5e7ed,#173c4a);
+--pink:light-dark(#ff2e7e,#ff5c97);--pinkt:light-dark(#c4124f,#ff7aa9);
+--c1:light-dark(#257de0,#338ced);--c2:light-dark(#f47230,#e76624);--c3:light-dark(#00b894,#00a888);
+--hd:"Space Grotesk","Noto Sans KR",sans-serif;--tx:Inter,"Noto Sans KR",sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--tx);word-break:keep-all;overflow-wrap:anywhere;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.paper{background:var(--paper)}
+.dark{background:var(--ink);color:var(--bg)}
+.in{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:var(--hd);font-weight:700;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(32px,4.4vw,52px);line-height:1.12;max-width:22em;text-wrap:balance}
+h2{font-size:clamp(24px,2.7vw,32px);line-height:1.2;margin-bottom:20px;max-width:34em;text-wrap:balance}
+h3{font-size:20px;line-height:1.3}
+ul,ol{margin:0;padding:0;list-style:none}
+p{margin:0}
+.kick{font-weight:600;font-size:14px;color:var(--ink2);margin-bottom:12px}
+.lede{font-size:17px;line-height:1.6;max-width:62em;margin-top:16px}
+.note{font-size:14px;color:var(--ink2);margin-top:12px}
+.lab{font-size:13px;font-weight:700;color:var(--ink2)}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px}
+.figs li{border-top:3px solid var(--ink);padding-top:10px}
+.figs b{display:block;font-family:var(--hd);font-size:clamp(30px,3.6vw,46px);line-height:1.05}
+.figs .hot b{color:var(--pinkt)}
+.figs span{display:block;font-weight:700;margin-top:6px}
+.figs small{display:block;font-size:14px;color:var(--ink2);line-height:1.45;margin-top:2px}
+.toc{position:sticky;top:0;z-index:5;background:var(--ink);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.scroll{display:flex;gap:2px;overflow-x:auto;padding-block:6px;max-width:1240px;margin:0 auto}
+.scroll a{flex:none;color:var(--bg);text-decoration:none;font-size:14px;font-weight:600;padding:8px 12px;border-radius:6px}
+.scroll a:hover,.scroll a:focus-visible{background:color-mix(in srgb,var(--bg) 16%,transparent);outline:none}
+@media(max-width:900px){.toc{position:static}}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{text-align:left;font-size:13px;color:var(--ink2);font-weight:700;padding:8px 14px 8px 0;border-bottom:2px solid var(--ink)}
+td{padding:12px 14px 12px 0;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.5}
+.sw{display:inline-block;flex:none;width:12px;height:12px;border-radius:3px;background:var(--c);margin-right:7px;vertical-align:-1px}
+.kd{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;white-space:nowrap}
+.kd::before{content:"";width:12px;height:12px;border-radius:3px;background:var(--c)}
+.gate{display:inline-block;font-size:13px;font-weight:700;color:var(--pinkt);border:1.5px solid var(--pink);border-radius:999px;padding:0 8px;white-space:nowrap}
+.chain{display:flex;flex-wrap:wrap;align-items:center;gap:6px 4px}
+.chain span{display:inline-block;border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:2px 10px;font-size:14px;white-space:nowrap}
+.chain span b{font-family:var(--hd);margin-right:5px}
+.chain i{font-style:normal;color:var(--ink2);font-size:13px}
+.split{display:grid;gap:3px;min-width:520px}
+.split div{display:flex;flex-direction:column;justify-content:flex-end;gap:6px}
+.split span{font-weight:700;font-size:15px;line-height:1.3}
+.split span b{font-family:var(--hd);font-size:24px;margin-right:4px}
+.split i{display:block;height:16px;background:var(--c)}
+.split div:first-child i{border-radius:4px 0 0 4px}.split div:last-child i{border-radius:0 4px 4px 0}
+@media screen and (max-width:900px){.figs{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
+@media screen and (max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start;width:auto!important;white-space:normal!important}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--ink2);font-size:13px;font-weight:700}.stack td:empty{display:none}.stack td.first{padding-inline-start:0}.stack td.first::before{display:none}}
+@page{size:A4 landscape;margin:9mm 10mm}
+@media print{
+:root{color-scheme:light;--bg:#fff;--paper:#fff}
+body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.band{padding:0}.band.dark{padding:14px 18px;border-radius:8px}.toc{display:none}
+tr,li,.figs,.split{break-inside:avoid}
+h2,h3{break-after:avoid}
+td{padding:6px 12px 6px 0}th{padding:6px 12px 5px 0}
+}
+
+h1{font-size:clamp(28px,3.6vw,44px);word-break:keep-all}
+.lede{word-break:keep-all}
+figure{margin:26px 0 0;padding:clamp(10px,2vw,22px);background:var(--paper);border-radius:12px}
+figure svg{display:block;width:100%;height:auto;color:var(--ink)}
+figcaption{font-size:14px;color:var(--ink2);margin-top:10px}
+.bd{fill:color-mix(in srgb,var(--ink) 4%,transparent)}
+.bl{font:600 13px var(--tx);fill:var(--ink2)}
+.nd rect{fill:var(--bg);stroke:var(--ink);stroke-width:1.6}
+.nd .nm{font:700 16px var(--hd),var(--tx);fill:var(--ink)}
+.nd .rl{font:500 13px var(--tx);fill:var(--ink2)}
+.hot rect{fill:var(--ink);stroke:var(--ink)}
+.hot .nm{fill:var(--bg);font-size:18px}.hot .rl{fill:color-mix(in srgb,var(--bg) 80%,var(--ink))}
+.ln{fill:none;stroke:currentColor;stroke-width:1.6}
+.pl{fill:none;stroke:var(--c2);stroke-width:2;stroke-dasharray:6 5}
+.ap{fill:var(--c2)}
+.lb{font:600 13px var(--tx);fill:var(--ink)}
+.lp{font:700 13px var(--tx);fill:var(--ink)}
+.flow{margin-top:22px}
+.flow h3,.open h3{margin-bottom:10px}
+.two{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,3vw,40px)}
+.open ul{margin:0;padding:0;list-style:none}
+.open li{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:4px 14px;padding:10px 0;border-top:1px solid var(--line);font-size:15px}
+.open li:first-child{border-top:2px solid var(--ink)}
+.open b{font-weight:700}
+@media screen and (max-width:900px){.two{grid-template-columns:minmax(0,1fr)}}
+@media screen and (max-width:600px){.open li{grid-template-columns:minmax(0,1fr)}.fs{overflow-x:auto}.fs svg{min-width:680px}}
+@media print{.band{padding:0}h1{font-size:28px}.lede{font-size:14.5px;margin-top:6px}figure{margin-top:12px;padding:8px 10px}
+figure svg{max-height:132mm;width:auto;margin:0 auto}.flow{margin-top:10px}.two{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:18px}
+.sec{break-before:page}.open li{padding:6px 0;font-size:13.5px}}
+</style></head>
+<body>
+<main>
+<section class="band"><div class="in">
+<p class="kick">시스템 아키텍처 · 초안 · 2026-12-30 기준</p>
+<h1>ROS(가칭)가 OS 요청을 받아 WMS 출고와 RCS 운반을 잇는 구조</h1>
+<p class="lede">의원 운영 시스템(OS) 준비물 요청 → ROS(가칭) 주문 조정 → WMS가 보관함 배출 지시, RCS가 로봇 배정·운반과 자동문 개폐. 보관함에서 로봇으로 물건이 넘어가는 지점이 신호와 물건 흐름이 만나는 곳.</p>
+<figure><div class="fs"><svg viewBox="0 36 1000 544" role="img" aria-label="의원 운영 시스템(OS)의 요청을 ROS(가칭)가 받아 WMS로 보관함 배출을, RCS로 로봇 운반과 자동문 개폐를 지시하는 구조"><defs><marker id="a0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker><marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ap"/></marker></defs><rect class="bd" x="8" y="43.0" width="984" height="148" rx="10"/><text class="bl" x="24" y="65.0">상위 시스템</text><rect class="bd" x="8" y="233.0" width="984" height="148" rx="10"/><text class="bl" x="24" y="255.0">관제</text><rect class="bd" x="8" y="423.0" width="984" height="148" rx="10"/><text class="bl" x="24" y="445.0">현장 장비</text><polyline class="ln" points="276.0,125 384.0,125" marker-start="url(#a0)" marker-end="url(#a0)"/><text class="lb" x="330.0" y="115" text-anchor="middle">배송 요청 →</text><text class="lb" x="330.0" y="147" text-anchor="middle">← 완료·실패</text><polyline class="ln" points="616.0,125 724.0,125" marker-start="url(#a0)" marker-end="url(#a0)"/><text class="lb" x="670.0" y="115" text-anchor="middle">출고 지시 →</text><text class="lb" x="670.0" y="147" text-anchor="middle">← 완료·재고</text><polyline class="ln" points="500,175.0 500,265.0" marker-start="url(#a0)" marker-end="url(#a0)"/><text class="lb" x="512" y="216.0" text-anchor="start">↓ 운반 작업</text><text class="lb" x="512" y="236.0" text-anchor="start">↑ 위치·상태</text><polyline class="ln" points="500,365.0 500,455.0" marker-start="url(#a0)" marker-end="url(#a0)"/><text class="lb" x="512" y="406.0" text-anchor="start">↓ 이동·적재 명령</text><text class="lb" x="512" y="426.0" text-anchor="start">↑ 위치·배터리</text><polyline class="ln" points="384.0,315 160,315 160,455.0" marker-start="url(#a0)" marker-end="url(#a0)"/><text class="lb" x="284.0" y="305" text-anchor="middle">← 열림 요청</text><text class="lb" x="284.0" y="337" text-anchor="middle">→ 문 상태</text><polyline class="ln" points="840,175.0 840,455.0" marker-start="url(#a0)" marker-end="url(#a0)"/><text class="lb" x="828" y="311.0" text-anchor="end">배출 명령 ↓</text><text class="lb" x="828" y="331.0" text-anchor="end">배출 결과·칸 상태 ↑</text><polyline class="pl" points="724.0,505 616.0,505" marker-end="url(#a1)"/><text class="lp" x="670.0" y="495" text-anchor="middle">물건 인계</text><text class="lp" x="670.0" y="527" text-anchor="middle">방식 미정</text><g class="nd"><rect x="48.0" y="79.0" width="224" height="92" rx="10"/><text class="nm" x="160" y="119" text-anchor="middle">의원 운영 시스템(OS)</text><text class="rl" x="160" y="145" text-anchor="middle">예약·시술·처방 → 준비물 요청</text></g><g class="nd hot"><rect x="388.0" y="79.0" width="224" height="92" rx="10"/><text class="nm" x="500" y="119" text-anchor="middle">ROS(가칭)</text><text class="rl" x="500" y="145" text-anchor="middle">배송 주문 조정·상태 관리</text></g><g class="nd"><rect x="728.0" y="79.0" width="224" height="92" rx="10"/><text class="nm" x="840" y="119" text-anchor="middle">WMS</text><text class="rl" x="840" y="145" text-anchor="middle">품목·재고·칸 위치, 출고 지시</text></g><g class="nd"><rect x="388.0" y="269.0" width="224" height="92" rx="10"/><text class="nm" x="500" y="309" text-anchor="middle">RCS</text><text class="rl" x="500" y="335" text-anchor="middle">로봇 작업 배정·경로·충전</text></g><g class="nd"><rect x="48.0" y="459.0" width="224" height="92" rx="10"/><text class="nm" x="160" y="499" text-anchor="middle">자동문</text><text class="rl" x="160" y="525" text-anchor="middle">로봇 통과 시 개폐</text></g><g class="nd"><rect x="388.0" y="459.0" width="224" height="92" rx="10"/><text class="nm" x="500" y="499" text-anchor="middle">로봇</text><text class="rl" x="500" y="525" text-anchor="middle">창고·로봇실 → 시술실 운반</text></g><g class="nd"><rect x="728.0" y="459.0" width="224" height="92" rx="10"/><text class="nm" x="840" y="499" text-anchor="middle">보관함</text><text class="rl" x="840" y="525" text-anchor="middle">품목 보관·배출(출고 장치)</text></g></svg></div><figcaption>의원 운영 시스템(OS)의 요청을 ROS(가칭)가 받아 WMS로 보관함 배출을, RCS로 로봇 운반과 자동문 개폐를 지시하는 구조. 실선 = 신호·데이터(양방향), 점선 = 물건 인계.</figcaption></figure>
+<div class="flow"><h3>한 건이 흐르는 순서</h3><div class="chain"><span><b>1</b>OS 준비물 요청</span><i>→</i><span><b>2</b>ROS 출고 지시·운반 작업</span><i>→</i><span><b>3</b>보관함 배출</span><i>→</i><span><b>4</b>RCS 로봇 배정·이동(자동문 개폐)</span><i>→</i><span><b>5</b>로봇 적재·시술실 운반</span><i>→</i><span><b>6</b>완료 보고 → OS</span></div></div>
+</div></section>
+<section class="band paper sec"><div class="in two">
+<div><h2>연결마다 오가는 것</h2><div class="tw"><table class="stack"><thead><tr><th>연결</th><th>보내는 것</th><th>돌려받는 것</th></tr></thead><tbody><tr><td class=first data-l="연결">OS → ROS(가칭)</td><td data-l="보내는 것">배송 요청: 방, 품목·수량, 시점</td><td data-l="돌려받는 것">완료·실패, 재고 차감</td></tr><tr><td class=first data-l="연결">ROS(가칭) → WMS</td><td data-l="보내는 것">출고 지시: 주문 번호, 품목·수량</td><td data-l="돌려받는 것">출고 완료·실패, 재고</td></tr><tr><td class=first data-l="연결">WMS → 보관함</td><td data-l="보내는 것">배출 명령: 칸, 개수</td><td data-l="돌려받는 것">배출 결과, 칸 상태(재고·고장)</td></tr><tr><td class=first data-l="연결">ROS(가칭) → RCS</td><td data-l="보내는 것">운반 작업: 출발지(보관함), 목적지(방)</td><td data-l="돌려받는 것">로봇 위치, 작업 상태</td></tr><tr><td class=first data-l="연결">RCS → 로봇</td><td data-l="보내는 것">이동·적재·하역 명령</td><td data-l="돌려받는 것">위치, 배터리, 오류</td></tr><tr><td class=first data-l="연결">RCS → 자동문</td><td data-l="보내는 것">열림·닫힘 요청</td><td data-l="돌려받는 것">문 상태</td></tr><tr><td class=first data-l="연결">보관함 → 로봇</td><td data-l="보내는 것">물건(물리 인계, 적재 방식 미정)</td><td data-l="돌려받는 것">-</td></tr></tbody></table></div></div>
+<div class="open"><h2>정할 것</h2><ul><li><b>ROS(가칭) 범위</b><span>배송 주문 조정만 할지, 재고·칸 관리(WMS 기능)까지 한 프로그램에 둘지</span></li><li><b>RCS</b><span>로봇 공급사 관제 프로그램 사용 여부. 공급사의 외부 연동(API) 제공 조건과 연결</span></li><li><b>보관함 → 로봇 인계</b><span>로봇 형태(칸형·롤러형) 결정에 따라 적재 방식과 인계 신호 결정</span></li><li><b>자동문 연동</b><span>RCS가 직접 개폐할지, 문 제어기·출입 통제 장치를 거칠지</span></li><li><b>이름</b><span>ROS는 로봇 소프트웨어 플랫폼 ROS(Robot Operating System)와 같은 약칭, 정식 이름 정할 때 고려</span></li></ul></div>
+</div></section>
+</main>
+</body>
+</html>
